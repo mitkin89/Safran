@@ -2456,7 +2456,10 @@ body.has-dock-tabs .pinp .pinB { display: none; }
 #wpop .sy-analysis { padding-block: .35em; border-bottom: 1px solid var(--line); }
 #wpop.syriac-word .sy-analysis > bdi[lang=syr] { display: block; font-size: 2.7em; line-height: 1.5; overflow-wrap: anywhere; }
 /* The full dictionary workspace must not inherit the study pane's saved geometry. */
-html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { left: 0 !important; right: 0 !important; top: calc(57px - var(--hdoff, 0px)) !important; bottom: 0 !important; width: auto !important; height: auto !important; max-width: none !important; max-height: none !important; }
+/* Wörterbuch-Reiter: feste Panel-Geometrie; die Leiste wird per transform ein-/ausgeblendet (keine Höhenänderung → kein Relayout der Wortkarte beim Scrollen) */
+html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { left: 0 !important; right: 0 !important; top: 0 !important; bottom: auto !important; width: auto !important; height: 100vh !important; max-width: none !important; max-height: none !important; transform: translateY(calc(57px - var(--hdoff, 0px))); will-change: transform; }
+html[data-tab=dict] body.hd-anim #dictPanel.pinp:is(.docked,.panel-sized) { transition: transform .18s ease; }
+html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) :is(#dictCardWorkspace, #dictOut) { padding-bottom: 57px; }
 html.split[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { right: var(--p2w) !important; }
 .sedra-entry .sedra-language li > span[lang=eng] { font-weight: 600; }
 
