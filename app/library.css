@@ -3351,3 +3351,11 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #wcDict .wcDOth { margin-top: 6px; opacity: .85; }
 #wcDict .wcDOth > summary { cursor: pointer; font-size: 12px; color: var(--muted); }
 #wcBody .wcNormB.on { font-weight: 700; text-decoration: underline; }
+
+#wcOv > details > summary { cursor: pointer; margin: 6px 0; }
+#wcOv .wcOvR { display: grid; grid-template-columns: 150px 1fr; gap: 2px 10px; align-items: center; margin: 7px 0; }
+#wcOv .wcOvN small { color: var(--muted); }
+#wcOv .wcOvB { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); }
+#wcOv .wcOvB i { min-width: 2px; }
+#wcOv .wcOvT { grid-column: 2; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 8px; }
+#wcBody .wcCopy { font-size: 12px; }
