@@ -34,7 +34,7 @@ Bedeutungen aus `oshb-lemmas.js`, keine geprüften Kontextübersetzungen.
 eine eigene Berakhot-Fassung. Die Buchstaben sind die unveränderte Transkription
 der Digital Mishnah (CC BY 4.0). Vokalzeichen stehen nur dort, wo sie Buchstabe
 für Buchstabe an vergrößerten Ausschnitten der Kaufmann-Seitenbilder (archive.org)
-entschieden wurden: 319 Vokalzeichen aus 369 Entscheidungen (229 von Igor Mendel
+entschieden wurden: 414 Vokalzeichen aus 470 Entscheidungen (330 von Igor Mendel
 Itkin, 140 von Claude) bei 8.457 Buchstaben. Die Kandidaten lieferte eine
 automatische Zeichenerkennung; keine Vergleichsausgabe hat Vokale beigesteuert.
 Unsichere Stellen, Dagesch, Schin-/Sin-Punkte und alle nicht entschiedenen

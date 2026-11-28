@@ -31,8 +31,8 @@ not validated contextual translations.
 *Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* is a
 separate Berakhot edition. Its letters are the unchanged Digital Mishnah
 transcription (CC BY 4.0). Vowel signs appear only where they were decided letter
-by letter at enlarged crops of the Kaufmann page images (archive.org): 319 vowel
-signs from 369 decisions (229 by Igor Mendel Itkin, 140 by Claude) on 8,457
+by letter at enlarged crops of the Kaufmann page images (archive.org): 414 vowel
+signs from 470 decisions (330 by Igor Mendel Itkin, 140 by Claude) on 8,457
 letters. Candidates came from an automatic mark detector; no reference edition
 supplied any vowel. Uncertain cases, dagesh, shin/sin dots and all undecided
 letters stay unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
