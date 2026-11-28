@@ -463,12 +463,12 @@ window.LibraryWordCards = (() => {
     if (!greek && !targum) {
       const lemma = fmCur.lemma;
       host.loadPassageStats().then(index => {
-        const root = window.Forms.rootInfo(index?.roots, lemma)?.root;
+        const rinfo = window.Forms.rootInfo(index?.roots, lemma), root = rinfo?.root;
         if (token !== wcToken || !root) return;
         const e = host.esc;
         host.$('#fmHead').insertAdjacentHTML('beforeend', `<div class="wcScope" role="group" aria-label="${e(I18N.t('Suchumfang'))}">
           <button type="button" data-wc-scope="lemma" aria-pressed="${!family}">${e(I18N.t('Dieses Wort'))}${family ? '' : ` <small>${wcNum(fmCur.mdl.total)}</small>`}</button>
-          <button type="button" data-wc-scope="family" aria-pressed="${!!family}">${e(I18N.t('Wurzel'))} <bdi lang="he">${e(root)}</bdi>${(() => { try { const ids = window.Forms.rootEntries(fmCur.D, index.roots).filter(([, r]) => r.root === root).map(([id]) => id), n = ids.reduce((a, id) => a + (window.Forms.model(fmCur.D, id)?.total || 0), 0); return n ? ` <small>${e(I18N.t('{} · {} Wörter', wcNum(n), wcNum(ids.length)))}</small>` : ''; } catch { return ''; } })()}</button></div>`);
+          <button type="button" data-wc-scope="family" aria-pressed="${!!family}">${e(I18N.t('Wurzel'))} <bdi lang="he">${e(root)}</bdi>${(() => { try { const ids = window.Forms.rootEntries(fmCur.D, index.roots).filter(([, r]) => r.root === root && r.lang === rinfo.lang).map(([id]) => id), n = ids.reduce((a, id) => a + (window.Forms.model(fmCur.D, id)?.total || 0), 0); return n ? ` <small>${e(I18N.t('{} · {} Wörter', wcNum(n), wcNum(ids.length)))}</small>` : ''; } catch { return ''; } })()}</button></div>`);
         if (!family) card.querySelector('.wcAct')?.insertAdjacentHTML('beforeend',
           `<button type="button" class="wcRoot" data-root="${host.esc(root)}">${host.esc(I18N.t('Nach Wurzel suchen'))} <bdi lang="he">${host.esc(root)}</bdi></button>`);
       }, () => {});
