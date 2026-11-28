@@ -1,0 +1,70 @@
+'use strict';
+// Berakhot: Kaufmann A50 (Digital Mishnah) with only those vowel signs that were decided at the manuscript images.
+// Input:  kaufmann-image-pointing/decisions.json (letter-level decisions, reviewer and Claude)
+// Output: bundled/own/Mishnah Berakhot/he/<VERSION>.json and its manifest entry.
+// No reference edition (Accordance, Be'eri) supplies any vowel. Letters without a decision stay unpointed.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const ROOT=path.resolve(__dirname,'../..');
+const TITLE='Mishnah Berakhot',VERSION='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images';
+const REL=`own/${TITLE}/he/${VERSION}.json`;
+const SIGN={patah:'ַ',qamats:'ָ',tsere:'ֵ',segol:'ֶ',sheva:'ְ',hiriq:'ִ',holam:'ֹ',qubuts:'ֻ',hpatah:'ֲ',hsegol:'ֱ',hqamats:'ֳ',none:''};
+const sha=(b,a='sha256')=>crypto.createHash(a).update(b).digest('hex');
+const isLetter=c=>c>='א'&&c<='ת';
+
+function build({root=ROOT}={}){
+  const D=require(path.join(root,'mishnah-kaufmann-berakhot-data.js'));
+  const input=JSON.parse(fs.readFileSync(path.join(__dirname,'kaufmann-image-pointing/decisions.json'),'utf8'));
+  const at=new Map();
+  for(const d of input.decisions){
+    if(!(d.vowel in SIGN))throw new Error('Unknown vowel '+d.vowel);
+    const u=D.units[d.ref],w=u&&u.words[d.wordIndex];
+    if(!w||w.originalWord!==d.originalWord)throw new Error('Stale decision '+d.reviewId);
+    const key=d.ref+'/'+d.wordIndex+'/'+d.letterIndex;
+    if(at.has(key))throw new Error('Duplicate decision '+key);
+    at.set(key,d);
+  }
+  const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
+  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,wordsWithDecision:0};
+  for(const ref of refs){
+    const[c,m]=ref.split(':').map(Number),u=D.units[ref],src=u.originalOffsetText;
+    let out='',pos=0;
+    u.words.forEach((w,wi)=>{
+      out+=src.slice(pos,w.originalStart);
+      let li=0,word='',any=false;
+      for(const ch of src.slice(w.originalStart,w.originalEnd)){
+        word+=ch;
+        if(!isLetter(ch))continue;
+        stats.letters++;
+        const d=at.get(ref+'/'+wi+'/'+li);li++;
+        if(!d)continue;
+        if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
+        any=true;stats.decided++;stats[d.decidedBy==='reviewer'?'byReviewer':'byClaude']++;
+        if(SIGN[d.vowel]){word+=SIGN[d.vowel];stats.pointed++;}else stats.checkedNone++;
+      }
+      if(any)stats.wordsWithDecision++;
+      out+=word;pos=w.originalEnd;
+    });
+    out+=src.slice(pos);
+    (text[c-1]=text[c-1]||[])[m-1]=out.replace(/\s+/g,' ').trim();
+  }
+  if(stats.decided!==at.size)throw new Error('Unused decisions: '+(at.size-stats.decided));
+  const doc={
+    language:'he',actualLanguage:'he',title:TITLE,heTitle:'משנה ברכות',versionTitle:VERSION,
+    versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
+    license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
+    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs: decided letter by letter at the Kaufmann A50 page images by Igor Mendel Itkin and Claude (AI); no reference edition supplied any vowel.',
+    categories:['Mishnah','Seder Zeraim'],sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
+    pointingStatus:`Partial: ${stats.pointed} vowel signs on ${stats.letters} letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed`,
+    sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
+    derivedFrom:{digitalMishnahSha256:D.source&&D.source.diplomaticSha256||null,decisionsSha256:sha(fs.readFileSync(path.join(__dirname,'kaufmann-image-pointing/decisions.json'))),imageSource:'https://archive.org/details/Mishnah_Kaufman_ms'},
+    pointingSummary:stats,text};
+  const bytes=JSON.stringify(doc,null,2)+'\n',target=path.join(root,'bundled',REL);
+  fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,bytes);
+  const mf=path.join(root,'bundled/manifest.json'),manifest=JSON.parse(fs.readFileSync(mf,'utf8'));
+  const entry={rel:REL,title:TITLE,heTitle:doc.heTitle,language:'Hebrew',versionTitle:VERSION,categories:doc.categories,kind:'he',hash:sha(bytes,'sha1')};
+  const i=manifest.items.findIndex(e=>e.rel===REL);if(i<0)manifest.items.push(entry);else manifest.items[i]=entry;
+  fs.writeFileSync(mf,JSON.stringify(manifest,null,1)+'\n');
+  return stats;
+}
+if(require.main===module)console.log(JSON.stringify(build()));
+module.exports={build,VERSION,REL};

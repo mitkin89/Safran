@@ -11628,6 +11628,19 @@
    ],
    "kind": "he",
    "hash": "47ba0e20d3dc9b776ccc92abd40b424ce7f06033"
+  },
+  {
+   "rel": "own/Mishnah Berakhot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Berakhot",
+   "heTitle": "משנה ברכות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "e8a76208d0a336bb41415247fb85df333bed0164"
   }
  ]
 }

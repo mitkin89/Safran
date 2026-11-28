@@ -28,6 +28,19 @@ Referenztranskription werden nicht verteilt. Kurzbedeutungen in Wortkarten
 sind eigene redaktionelle Glossen oder sichtbar als biblisch gekennzeichnete
 Bedeutungen aus `oshb-lemmas.js`, keine geprüften Kontextübersetzungen.
 
+## Kaufmann A50 Berakhot: Punktierung nach den Handschriftenbildern
+
+*Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* ist
+eine eigene Berakhot-Fassung. Die Buchstaben sind die unveränderte Transkription
+der Digital Mishnah (CC BY 4.0). Vokalzeichen stehen nur dort, wo sie Buchstabe
+für Buchstabe an vergrößerten Ausschnitten der Kaufmann-Seitenbilder (archive.org)
+entschieden wurden: 267 Vokalzeichen aus 293 Entscheidungen (229 von Igor Mendel
+Itkin, 64 von Claude) bei 8.457 Buchstaben. Die Kandidaten lieferte eine
+automatische Zeichenerkennung; keine Vergleichsausgabe hat Vokale beigesteuert.
+Unsichere Stellen, Dagesch, Schin-/Sin-Punkte und alle nicht entschiedenen
+Buchstaben bleiben unpunktiert. Entscheidungen und Aufbau:
+`tools/mishnah/kaufmann-image-pointing/`.
+
 ## Vokalisierte Kaufmann-Mischna
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe
