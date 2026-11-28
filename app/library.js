@@ -47,8 +47,9 @@
   // Wörterbuch-Reiter: Fläche beginnt direkt unter der Kopfzeile (Höhe hängt vom Fenster ab), in der Seitenleiste bleibt es beim festen Wert
   function dictPlace() {
     const p = document.getElementById('dictPanel'), h = document.querySelector('header');
-    const v = document.documentElement.dataset.tab === 'dict' && h ? (document.body.classList.contains('hd-hidden') ? 0 : Math.round(Math.max(0, h.offsetTop - window.scrollY) + h.offsetHeight)) + 'px' : ''; // ohne die Verschiebung beim Aus-/Einblenden; ausgeblendet = 0
+    const v = document.documentElement.dataset.tab === 'dict' && h ? (Math.round(Math.max(0, h.offsetTop - window.scrollY) + h.offsetHeight)) + 'px' : ''; // ohne die Verschiebung beim Aus-/Einblenden
     if (p) p.style.top = v;
+    if (!v) document.documentElement.classList.remove('hd-dict-up'); // anderer Reiter: Wörterbuch-Leiste zurücksetzen
     document.documentElement.style.setProperty('--dict-top', v || '57px');
   }
   window.addEventListener('resize', dictPlace);
@@ -1955,6 +1956,14 @@
     else hdIdle = setTimeout(() => { if (!document.body.classList.contains('hd-hidden')) hdFlat(false); }, 200); // sonst in der nächsten Scrollpause
   };
   const hdSet = hide => {
+    // Wörterbuch-Reiter: nur eine Klasse auf <html> (Kopfzeile und Panel gleiten per transform) – keine Variablen, keine Messung, kein fixStick
+    const de = document.documentElement;
+    if (hdTab() === 'dict') {
+      if (document.body.classList.contains('hd-hidden')) { document.body.classList.remove('hd-hidden'); }
+      if (de.classList.contains('hd-dict-up') !== hide) de.classList.toggle('hd-dict-up', hide);
+      return;
+    }
+    if (de.classList.contains('hd-dict-up')) de.classList.remove('hd-dict-up');
     if (document.body.classList.contains('hd-hidden') === hide) return;
     document.body.classList.add('hd-anim'); clearTimeout(hdAnimT); hdAnimT = setTimeout(() => document.body.classList.remove('hd-anim'), 260);
     document.body.classList.toggle('hd-hidden', hide); fixStick(); dictPlace();
@@ -1983,11 +1992,18 @@
     if (hdTab() === 'read') { hdScroll(y, dy); hdSettle(); }
   }, { passive: true });
   // Reiter „Wörterbuch“: dort scrollt die Ergebnisliste selbst, nicht die Seite
-  let hdDictY = 0;
+  let hdDictY = 0, hdDictAcc = 0, hdDictT = 0;
   document.addEventListener('scroll', e => {
     if (!['dictOut','dictCardWorkspace'].includes(e.target.id) || hdTab() !== 'dict') return;
     const y = e.target.scrollTop, dy = y - hdDictY; hdDictY = y;
-    hdScroll(y, dy);
+    // Hysterese: erst ab ~80 px in einer Richtung und nicht öfter als alle 400 ms umschalten (kein Flattern durch Scroll-Verankerung)
+    if (!hdAllowed()) { hdSet(false); return; }
+    if (Date.now() - hdUser > 400 || Math.abs(dy) > window.innerHeight * 0.5) { hdDictAcc = 0; return; }
+    hdDictAcc = Math.sign(hdDictAcc) === Math.sign(dy) ? hdDictAcc + dy : dy;
+    const up = document.documentElement.classList.contains('hd-dict-up');
+    if (Date.now() - hdDictT < 400) return;
+    if (hdDictAcc < -80 || (y < 60 && dy < 0)) { if (up) { hdDictT = Date.now(); hdSet(false); } hdDictAcc = 0; }
+    else if (hdDictAcc > 80 && y >= 60) { if (!up) { hdDictT = Date.now(); hdSet(true); } hdDictAcc = 0; }
   }, { capture: true, passive: true });
   // kein Einblenden beim Darüberfahren mit der Maus: die Leiste würde plötzlich unter dem Mauszeiger erscheinen und Fehlklicks auslösen – nur beim Hochscrollen
   document.addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && /^(t|w|[1-9]|Tab)$/.test(e.key)) hdSet(false); });

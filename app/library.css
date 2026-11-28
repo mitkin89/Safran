@@ -987,7 +987,7 @@ body:has(#findBar:not([hidden])) #olBody { padding-bottom: 56px; }
   html[data-tab=dict]:not(.split) #dictSaved { display: block; margin: 0; }
   html[data-tab=dict]:not(.split) #dictHead .lhead { position: absolute; top: 6px; right: 10px; margin: 0; z-index: 4; }
   html[data-tab=dict]:not(.split) #dictSaved { max-height: none; overflow: visible; }
-  html[data-tab=dict]:not(.split) #dictSaved .dsv { position: fixed; top: calc(var(--dict-top, 0px) + 66px); width: calc(12vw - 30px); min-width: 120px; }
+  html[data-tab=dict]:not(.split) #dictSaved .dsv { position: fixed; top: 66px; width: calc(12vw - 30px); min-width: 120px; }
   html[data-tab=dict]:not(.split) #dictSaved .dsv:first-child { left: 14px; }
   html[data-tab=dict]:not(.split) #dictSaved .dsv:last-child { right: 14px; }
   html[data-tab=dict]:not(.split) #dictSaved .dchips { flex-direction: column; flex-wrap: nowrap; align-items: stretch; max-height: calc(100vh - 220px); gap: 3px; }
@@ -1446,7 +1446,7 @@ html.split #formsPanel { right: var(--p2w); }
 #wcBody .wcForms .fmF { border-color: var(--line); background: var(--card); margin: 0; padding: 0 7px; direction: ltr; }
 /* gefilterte Wortkarte: gleiche Formen-Chips wie in der ungefilterten */
 #fmCorpusBody .wcFiltForms { display: flex; flex-wrap: wrap; gap: 4px 6px; }
-#fmCorpusBody .wcFiltForms .fmF { border-color: var(--line); background: var(--card); margin: 0; padding: 0 7px; direction: ltr; cursor: default; }
+#fmCorpusBody .wcFiltForms .fmF { border-color: var(--line); background: var(--card); margin: 0; padding: 0 7px; direction: ltr; cursor: pointer; }
 
 /* ---------- Septuaginta-Morphologie: griechische Wörter im Wort-Popup, in Wortkarte und Formentabelle ---------- */
 :root { --gr-font: "SBL Greek", "SBL BibLit", "Gentium Plus", "Cardo", "GFS Didot", "Palatino Linotype", "Times New Roman", serif; } /* Griechische Schrift: SBL Greek (muss installiert sein), sonst ähnliche Schriften */
@@ -2457,8 +2457,10 @@ body.has-dock-tabs .pinp .pinB { display: none; }
 #wpop.syriac-word .sy-analysis > bdi[lang=syr] { display: block; font-size: 2.7em; line-height: 1.5; overflow-wrap: anywhere; }
 /* The full dictionary workspace must not inherit the study pane's saved geometry. */
 /* Wörterbuch-Reiter: feste Panel-Geometrie; die Leiste wird per transform ein-/ausgeblendet (keine Höhenänderung → kein Relayout der Wortkarte beim Scrollen) */
-html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { left: 0 !important; right: 0 !important; top: 0 !important; bottom: auto !important; width: auto !important; height: 100vh !important; max-width: none !important; max-height: none !important; transform: translateY(calc(57px - var(--hdoff, 0px))); will-change: transform; }
-html[data-tab=dict] body.hd-anim #dictPanel.pinp:is(.docked,.panel-sized) { transition: transform .18s ease; }
+html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { left: 0 !important; right: 0 !important; top: 0 !important; bottom: auto !important; width: auto !important; height: 100vh !important; max-width: none !important; max-height: none !important; transform: translateY(57px); transition: transform .18s ease; }
+html.hd-dict-up[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { transform: none; }
+html.hd-dict-up[data-tab=dict] body header { transform: translateY(-100%); pointer-events: none; }
+html[data-tab=dict] #dictCardWorkspace { overflow-anchor: none; }
 html[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) :is(#dictCardWorkspace, #dictOut) { padding-bottom: 57px; }
 html.split[data-tab=dict] body #dictPanel.pinp:is(.docked,.panel-sized) { right: var(--p2w) !important; }
 .sedra-entry .sedra-language li > span[lang=eng] { font-weight: 600; }

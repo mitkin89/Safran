@@ -28,6 +28,10 @@ module.exports=async({win,js,waitFor})=>{
  await waitFor("document.querySelector('#fmCorpusBody').textContent.includes('Seraim')",'Mishnah coverage');
  await js("document.querySelector('#fmTabs [data-t=concordance]').click()");
  await waitFor("document.querySelector('#fmCorpusBody [data-hit]')",'Mishnah concordance');
+ await js("document.querySelector('#fmTabs [data-t=card]').click()");
+ await waitFor("document.querySelector('#fmCorpusBody .wcFiltForms .fmF[data-f]')",'Filtered most frequent forms');
+ await js("document.querySelector('#fmCorpusBody .wcFiltForms .fmF[data-f]').click()");
+ await waitFor("document.querySelector('#fmCorpusBody [data-filt-refs] [data-hit]')",'Clicking a filtered form lists its passages');
  await js("document.body.classList.add('hd-hidden');document.querySelector('#dictCardWorkspace').scrollTop=0;document.querySelector('#dictCardWorkspace').dispatchEvent(new WheelEvent('wheel',{deltaY:-100,bubbles:true}))");
  assert(await js("!document.body.classList.contains('hd-hidden')"),'Header reappears when scrolling up in card workspace');
  await js("document.querySelector('#dictCardMatches [data-key=\"corpus:אמר\"]').click()");
