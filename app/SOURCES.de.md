@@ -42,6 +42,10 @@ Vergleichsausgabe hat Vokale beigesteuert. Dagesch, Schin-/Sin-Punkte, Cholem
 und alle nicht entschiedenen Buchstaben bleiben unpunktiert. Entscheidungen und
 Aufbau: `tools/mishnah/kaufmann-image-pointing/`.
 
+Für Mischna Peah gibt es dieselbe Art Fassung (fol. 5r–9v): bisher nur die
+2.417 automatisch erkannten und ebenso bestätigten Zeichen; die Prüfung der
+übrigen Stellen am Bild läuft (`tools/mishnah/kaufmann-image-pointing/peah/`).
+
 ## Vokalisierte Kaufmann-Mischna
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe

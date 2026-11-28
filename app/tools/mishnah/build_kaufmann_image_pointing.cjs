@@ -5,15 +5,29 @@
 // No reference edition (Accordance, Be'eri) supplies any vowel. Letters without a decision stay unpointed.
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 const ROOT=path.resolve(__dirname,'../..');
-const TITLE='Mishnah Berakhot',VERSION='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images';
-const REL=`own/${TITLE}/he/${VERSION}.json`;
+const VERSION='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images';
+const zlib=require('zlib');
+// Tractates: Berakhot uses the edited Berakhot unit data; others are rebuilt from the TEI word locations of their Seder.
+const TRACTATES={
+  berakhot:{title:'Mishnah Berakhot',heTitle:'משנה ברכות',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/decisions.json',units:root=>require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).units},
+  peah:{title:'Mishnah Peah',heTitle:'משנה פאה',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/peah/decisions.json',units:()=>wordUnits('kaufmann-zeraim-word-locations.json.gz','Mishnah Peah')},
+};
+function wordUnits(file,title){
+  const W=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'sources',file)))).words,units={};
+  for(const w of Object.values(W)){if(w.title!==title)continue;(units[w.ref]=units[w.ref]||[])[w.wordIndex]=w.originalWord;}
+  const out={};
+  for(const[ref,ws]of Object.entries(units)){let t='',words=[];ws.forEach((w,i)=>{if(i)t+=' ';words.push({originalWord:w,originalStart:t.length,originalEnd:t.length+w.length});t+=w;});out[ref]={originalOffsetText:t,words};}
+  return out;
+}
 const SIGN={patah:'ַ',qamats:'ָ',tsere:'ֵ',segol:'ֶ',sheva:'ְ',hiriq:'ִ',holam:'ֹ',qubuts:'ֻ',hpatah:'ֲ',hsegol:'ֱ',hqamats:'ֳ',none:''};
 const sha=(b,a='sha256')=>crypto.createHash(a).update(b).digest('hex');
 const isLetter=c=>c>='א'&&c<='ת';
 
-function build({root=ROOT}={}){
-  const D=require(path.join(root,'mishnah-kaufmann-berakhot-data.js'));
-  const input=JSON.parse(fs.readFileSync(path.join(__dirname,'kaufmann-image-pointing/decisions.json'),'utf8'));
+function build({root=ROOT,tractate='berakhot'}={}){
+  const T=TRACTATES[tractate];if(!T)throw new Error('Unknown tractate '+tractate);
+  const TITLE=T.title,REL=`own/${TITLE}/he/${VERSION}.json`,DEC=path.join(__dirname,T.decisions);
+  const D={units:T.units(root),source:tractate==='berakhot'?require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).source:null};
+  const input=JSON.parse(fs.readFileSync(DEC,'utf8'));
   const at=new Map();
   for(const d of input.decisions){
     if(!(d.vowel in SIGN))throw new Error('Unknown vowel '+d.vowel);
@@ -49,14 +63,14 @@ function build({root=ROOT}={}){
   }
   if(stats.decided!==at.size)throw new Error('Unused decisions: '+(at.size-stats.decided));
   const doc={
-    language:'he',actualLanguage:'he',title:TITLE,heTitle:'משנה ברכות',versionTitle:VERSION,
+    language:'he',actualLanguage:'he',title:TITLE,heTitle:T.heTitle,versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
     attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings accepted only where a comparison edition agrees; no reference edition supplied any vowel.',
-    categories:['Mishnah','Seder Zeraim'],sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
+    categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs on ${stats.letters} letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
-    derivedFrom:{digitalMishnahSha256:D.source&&D.source.diplomaticSha256||null,decisionsSha256:sha(fs.readFileSync(path.join(__dirname,'kaufmann-image-pointing/decisions.json'))),imageSource:'https://archive.org/details/Mishnah_Kaufman_ms'},
+    derivedFrom:{digitalMishnahSha256:D.source&&D.source.diplomaticSha256||null,decisionsSha256:sha(fs.readFileSync(DEC)),imageSource:'https://archive.org/details/Mishnah_Kaufman_ms'},
     pointingSummary:stats,text};
   const bytes=JSON.stringify(doc,null,2)+'\n',target=path.join(root,'bundled',REL);
   fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,bytes);
@@ -66,5 +80,5 @@ function build({root=ROOT}={}){
   fs.writeFileSync(mf,JSON.stringify(manifest,null,1)+'\n');
   return stats;
 }
-if(require.main===module)console.log(JSON.stringify(build()));
-module.exports={build,VERSION,REL};
+if(require.main===module)console.log(JSON.stringify(build({tractate:process.argv[2]||'berakhot'})));
+module.exports={build,VERSION,TRACTATES};

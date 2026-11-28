@@ -38,6 +38,10 @@ same letter; 2,781 vowel signs on 8,457 letters. No reference edition supplied
 any vowel. Dagesh, shin/sin dots, holam and all undecided letters stay
 unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
 
+Mishnah Peah has the same kind of edition (fol. 5r–9v): so far only the 2,417
+automatic readings confirmed in the same way; the visual review of the remaining
+positions is in progress (`tools/mishnah/kaufmann-image-pointing/peah/`).
+
 ## Vocalized Kaufmann-based Mishnah
 
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the

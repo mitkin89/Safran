@@ -11641,6 +11641,19 @@
    ],
    "kind": "he",
    "hash": "ab334e7b193349beed1952c32da4f3c1d31d50c6"
+  },
+  {
+   "rel": "own/Mishnah Peah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Peah",
+   "heTitle": "משנה פאה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "5f456a6736964723cea80de68cad337222c04023"
   }
  ]
 }
