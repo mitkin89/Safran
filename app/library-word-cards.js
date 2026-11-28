@@ -775,11 +775,6 @@ window.LibraryWordCards = (() => {
     if (fmRest && fmRest.token === token) { fmRestTr(fmRest.h); fmRest = null; } // Zurück/Vor: Fassung, Homonym, Filter und aufgeklappte Zeile des Verlaufseintrags
     if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
     box.hidden = false;
-    if (!wasRest && !wcTrState.family) { // Nr. 7: die häufigste Wiedergabe der gewählten Fassung ist aufgeklappt – Beispielverse ohne Umweg
-      const D0 = wcTrState.src[wcTrState.cur], top = D0 && !D0.grouped && D0.labels ? D0.cells.reduce((m, c) => { m[c.g] = (m[c.g] || 0) + c.n; return m; }, {}) : null;
-      const best = top && Object.entries(top).filter(([g]) => !D0.labels[g]?.other).sort((a, b) => b[1] - a[1])[0];
-      if (best && best[1] >= 3) wcTrState.open = String(best[0]);
-    }
     wcTrRender(); wcOverview(token, R);
   }
   // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
