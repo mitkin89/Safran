@@ -8,6 +8,9 @@ Berakhot nach den Seitenbildern der Handschrift Kaufmann A50
   Digital-Mishnah-Transkription (S07326), das Originalwort, den Buchstaben, das
   Vokalzeichen und wer entschieden hat (`reviewer` = Igor Mendel Itkin,
   `claude` = Claude, KI; der Prüfer kann jede Entscheidung ändern).
+- `auto` heißt: automatisch erkanntes Zeichen, nur übernommen, wo die
+  Vergleichsausgabe am selben Buchstaben denselben Vokal hat (beide Lesungen
+  unabhängig voneinander). Handentscheidungen haben Vorrang.
 - `none` heißt: am Bild geprüft, kein Vokalzeichen.
 - Als „unsicher“ markierte Stellen sind nicht aufgenommen.
 - Kandidaten lieferte eine automatische Zeichenerkennung (eScriptorium/BiblIA

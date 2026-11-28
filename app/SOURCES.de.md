@@ -32,14 +32,15 @@ Bedeutungen aus `oshb-lemmas.js`, keine geprüften Kontextübersetzungen.
 
 *Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* ist
 eine eigene Berakhot-Fassung. Die Buchstaben sind die unveränderte Transkription
-der Digital Mishnah (CC BY 4.0). Vokalzeichen stehen nur dort, wo sie Buchstabe
-für Buchstabe an vergrößerten Ausschnitten der Kaufmann-Seitenbilder (archive.org)
-entschieden wurden: 414 Vokalzeichen aus 470 Entscheidungen (330 von Igor Mendel
-Itkin, 140 von Claude) bei 8.457 Buchstaben. Die Kandidaten lieferte eine
-automatische Zeichenerkennung; keine Vergleichsausgabe hat Vokale beigesteuert.
-Unsichere Stellen, Dagesch, Schin-/Sin-Punkte und alle nicht entschiedenen
-Buchstaben bleiben unpunktiert. Entscheidungen und Aufbau:
-`tools/mishnah/kaufmann-image-pointing/`.
+der Digital Mishnah (CC BY 4.0). Alle Vokalzeichen stammen aus den
+Kaufmann-Seitenbildern (archive.org): 470 Buchstaben wurden an vergrößerten
+Ausschnitten von Hand entschieden (330 von Igor Mendel Itkin, 140 von Claude),
+dazu 2.367 automatisch erkannte Zeichen, die nur übernommen wurden, wo eine
+Vergleichsausgabe – allein als Prüfwerkzeug – am selben Buchstaben denselben
+Vokal hat; zusammen 2.781 Vokalzeichen bei 8.457 Buchstaben. Keine
+Vergleichsausgabe hat Vokale beigesteuert. Dagesch, Schin-/Sin-Punkte, Cholem
+und alle nicht entschiedenen Buchstaben bleiben unpunktiert. Entscheidungen und
+Aufbau: `tools/mishnah/kaufmann-image-pointing/`.
 
 ## Vokalisierte Kaufmann-Mischna
 

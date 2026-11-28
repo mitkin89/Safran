@@ -24,7 +24,7 @@ function build({root=ROOT}={}){
     at.set(key,d);
   }
   const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
-  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,wordsWithDecision:0};
+  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,wordsWithDecision:0};
   for(const ref of refs){
     const[c,m]=ref.split(':').map(Number),u=D.units[ref],src=u.originalOffsetText;
     let out='',pos=0;
@@ -38,7 +38,7 @@ function build({root=ROOT}={}){
         const d=at.get(ref+'/'+wi+'/'+li);li++;
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
-        any=true;stats.decided++;stats[d.decidedBy==='reviewer'?'byReviewer':'byClaude']++;
+        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto'}[d.decidedBy]]++;
         if(SIGN[d.vowel]){word+=SIGN[d.vowel];stats.pointed++;}else stats.checkedNone++;
       }
       if(any)stats.wordsWithDecision++;
@@ -52,7 +52,7 @@ function build({root=ROOT}={}){
     language:'he',actualLanguage:'he',title:TITLE,heTitle:'משנה ברכות',versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
-    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs: decided letter by letter at the Kaufmann A50 page images by Igor Mendel Itkin and Claude (AI); no reference edition supplied any vowel.',
+    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings accepted only where a comparison edition agrees; no reference edition supplied any vowel.',
     categories:['Mishnah','Seder Zeraim'],sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs on ${stats.letters} letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',

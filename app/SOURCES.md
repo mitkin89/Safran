@@ -30,12 +30,13 @@ not validated contextual translations.
 
 *Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images* is a
 separate Berakhot edition. Its letters are the unchanged Digital Mishnah
-transcription (CC BY 4.0). Vowel signs appear only where they were decided letter
-by letter at enlarged crops of the Kaufmann page images (archive.org): 414 vowel
-signs from 470 decisions (330 by Igor Mendel Itkin, 140 by Claude) on 8,457
-letters. Candidates came from an automatic mark detector; no reference edition
-supplied any vowel. Uncertain cases, dagesh, shin/sin dots and all undecided
-letters stay unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
+transcription (CC BY 4.0). All vowel signs were read from the Kaufmann page
+images (archive.org): 470 letters decided by eye on enlarged crops (330 by Igor
+Mendel Itkin, 140 by Claude) and 2,367 automatic mark readings accepted only
+where a comparison edition, used solely as a check, has the same vowel on the
+same letter; 2,781 vowel signs on 8,457 letters. No reference edition supplied
+any vowel. Dagesh, shin/sin dots, holam and all undecided letters stay
+unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
 
 ## Vocalized Kaufmann-based Mishnah
 
