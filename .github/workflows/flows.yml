@@ -1,0 +1,29 @@
+name: Electron flows (all)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 0'
+permissions:
+  contents: read
+jobs:
+  flows:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        flow: [ALEPPO_IL, APPARATUS, BIBLE_DEFAULTS, CONCORDANCE, CORPUS_CARDS, DICT, DICT_CARDS, DOCK, DUAL_DOCK, EXAMPLES, FIELD_SIGLA, GENNOTES, GREEK, GREEK_ABBR, HXEXPL, KAUFMANN, KAUFMANN_BERAKHOT, KAUFMANN_IMAGES, KODASHIM, LZ, MACCABEES, MACC_ALIGNMENT, MAP, MASEARCH, MASORA, MASORA_CONTROLS, MISHNAH, MISHNAH_CORPUS, MISHNAH_MORPH, MISHNAH_ZERAIM, NOTES_WORKSPACE, OUTLINES, PESHITTA, PESHITTA_STATUS, PSALMNOTES, PSAPP, QUMRAN_ALL, RESEARCH, RESEARCH_WITNESSES, SEARCH, STATS, STUDY, SYNTAX, TCSEARCH, TOV, TOVDETAIL, UNIFIED_SEARCH, VERSE_TOOLS, VERSIONS, VERSION_SESSION, WITNESS_REN, WORD_DBL]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Prepare Electron sandbox
+        run: |
+          node node_modules/electron/install.js
+          sudo chown root:root node_modules/electron/dist/chrome-sandbox
+          sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
+      - name: Flow ${{ matrix.flow }}
+        run: env "SAFRAN_SMOKE_${{ matrix.flow }}=1" xvfb-run --auto-servernum npm run test:smoke
