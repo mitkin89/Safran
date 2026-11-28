@@ -65,6 +65,7 @@
       "!interlin-ren.private*",
       "!interlin-ren-buber*",
       "!bundled/manifest.private*.json",
+      "!**/*ccordance*",
       "!bundled/own/Alter on */**",
       "!bundled/own/Rational Bible on */**",
       "!bundled/own/*/de/Zürcher Bibel (2007).json",

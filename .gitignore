@@ -32,6 +32,7 @@ interlin-ren-buber*
 
 # Privat: kommerzielle Accordance-Module (MISH-T) und davon abgeleitete Vergleiche/Texte – nie veröffentlichen
 app/**/*ccordance*
+!app/tests/no-private-material.test.js
 app/**/*Accordance*
 app/tools/mishnah-morph/*-maagarim-followup-pending.*
 app/tools/mishnah-morph/nashim-maagarim-priority1-initial-evidence.json
