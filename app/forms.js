@@ -325,7 +325,7 @@
     const heading = s => s.lemma && o.lemmaLabel ? o.lemmaLabel(s.lemma) + ' · ' + s.title : s.title;
     const nav = mdl.sections.length > 1 ? `<div class="fmNav">${mdl.sections.map((s, i) => `<button type="button" data-sec="${i}">${esc(heading(s))} <small>${s.n}×</small></button>`).join('')}</div>` : '';
     const secs = mdl.sections.map((s, i) => `<details class="fmSec" data-sec="${i}" open><summary><b>${esc(heading(s))}</b>${gl(s)} <small>${s.n}×</small></summary><div class="fmGrid${s.kind === 'verb' ? '' : ' one'}">${s.blocks.map(b => `<div class="fmBlk">${b.title ? `<h4>${esc(b.title)} <small>${b.n}×</small></h4>` : ''}${b.tables.map(table).join('')}</div>`).join('')}</div></details>`).join('');
-    return nav + secs + `<p class="fmNote">${esc(t('Nur im Tanach belegte Formen (Westminster Leningrad Codex, OSHB), ohne Akzente; die Zahl nennt die Häufigkeit. Vorsilben wie ו, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt; Artikel, wajjiqtol/wᵉqatal und Infinitiv mit Präposition stehen wie belegt, ebenso das Perfekt mit ו, das die OSHB nicht als wᵉqatal bestimmt (Unterzeile „mit ו“). Unvokalisierte Ketiv-Formen fehlen.'))}</p>`;
+    return nav + secs + `<p class="fmNote">${o.note ? esc(o.note) : esc(t('Nur im Tanach belegte Formen (Westminster Leningrad Codex, OSHB), ohne Akzente; die Zahl nennt die Häufigkeit. Vorsilben wie ו, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt; Artikel, wajjiqtol/wᵉqatal und Infinitiv mit Präposition stehen wie belegt, ebenso das Perfekt mit ו, das die OSHB nicht als wᵉqatal bestimmt (Unterzeile „mit ו“). Unvokalisierte Ketiv-Formen fehlen.')) }</p>`;
   }
 
   // ---------- Wortkarte: Verteilung auf die Bücher und häufigste Formen ----------
