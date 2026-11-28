@@ -29,3 +29,24 @@ interlin.private*
 interlin-buber*
 interlin-ren.private*
 interlin-ren-buber*
+
+# Privat: kommerzielle Accordance-Module (MISH-T) und davon abgeleitete Vergleiche/Texte – nie veröffentlichen
+app/**/*ccordance*
+app/**/*Accordance*
+app/tools/mishnah-morph/*-maagarim-followup-pending.*
+app/tools/mishnah-morph/nashim-maagarim-priority1-initial-evidence.json
+app/tools/mishnah-morph/moed-nashim-morphology-completion-moed-audit.json
+app/tools/mishnah-morph/audit-kodashim-all-image-bindings-independent.cjs
+app/tools/mishnah-morph/audit-kodashim-image-reading-pass.cjs
+app/tools/mishnah-morph/build-arakhin-expansion-e-b-observations.cjs
+app/tools/mishnah-morph/build-arakhin-root-observations.cjs
+app/tools/mishnah-morph/build-keritot-expansion-e-observations.cjs
+app/tools/mishnah-morph/build-kodashim-expansion-c-observations.cjs
+app/tools/mishnah-morph/build-menachot-b-observations.cjs
+app/tools/mishnah-morph/build-menachot-expansion-e-supplement-observations.cjs
+app/tools/mishnah-morph/check-arakhin-expansion-e-b-observations.cjs
+app/tools/mishnah-morph/check-keritot-expansion-e-observations.cjs
+app/tools/mishnah-morph/check-ketubot-observations.cjs
+app/tools/mishnah-morph/check-menachot-b-observations.cjs
+app/tools/mishnah-morph/check-menachot-expansion-e-supplement-observations.cjs
+app/tools/mishnah/kaufmann-moed-point-countercheck.json

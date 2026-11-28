@@ -1,6 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'..'),D=require('../mishnah-kaufmann-berakhot-data'),P=require('../kaufmann-pointing'),M=require('../mishnah-morph'),B=require('../tools/mishnah-morph/build.cjs'),old=require('../mishnah-morph-data');
+const HAVE_PRIVATE=require('node:fs').existsSync(path.join(root,'tools/mishnah-morph/kaufmann-berakhot-accordance-pointing.json'));
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'mishnah-textcrit-data.js'),'utf8'),ctx);vm.runInNewContext(fs.readFileSync(path.join(root,'mishnah-vocalized/berakhot.js'),'utf8'),ctx);
 const O=JSON.parse(JSON.stringify(ctx.window.MISHNAH_TEXTCRIT)),V=JSON.parse(JSON.stringify(ctx.window.MISHNAH_VOCALIZED[D.title]));
 const sha=(x,a='sha256')=>crypto.createHash(a).update(x).digest('hex');
@@ -37,7 +38,7 @@ test('existing manuscript links retain their original indices and D links are id
   for(const l of D.interlinear.chapters[ch].D.links){assert.deepEqual(l.base,l.reading);const[r,i]=l.base[0];assert.ok(O.witnesses.K.units[r].words[i]);}
  }
 });
-test('published comparisons bind the exact derived file and account for every diplomatic position',()=>{
+test('published comparisons bind the exact derived file and account for every diplomatic position',{skip:!HAVE_PRIVATE},()=>{
  const report=JSON.parse(fs.readFileSync(path.join(root,'tools/mishnah-morph/kaufmann-berakhot-accordance-pointing.json')));
  assert.equal(report.target.datasetSha256,sha(fs.readFileSync(path.join(root,'mishnah-kaufmann-berakhot-data.js'))));assert.equal(report.target.textHash,D.source.textHash);assert.equal(report.reference.units,57);assert.equal(report.reference.usedAsDonor,false);
  assert.equal(Object.values(report.counts).reduce((a,b)=>a+b,0),2170);assert.equal(report.counts['target-open'],549);assert.equal(report.counts.match,1468);assert.equal(report.counts.different,115);assert.equal(report.differencePositions.length,115);

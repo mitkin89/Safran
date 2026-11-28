@@ -44,7 +44,7 @@ module.exports=async({docs,js,waitFor,book})=>{
   assert(await js(`document.querySelector('#mishnahMorphPopup .mhm-loanword')?.textContent.includes(${JSON.stringify(a.loanword.form)})&&document.querySelector('#mishnahMorphPopup .mhm-loanword').textContent.includes('Krauss')`));
   assert(await js("document.querySelector('#mishnahMorphPopup .mhm-dictionaries')?.textContent.includes('Krauss')"));
  }
- const accordanceCards=require('../../tools/mishnah-morph/accordance-reviews.json').flatMap(file=>require('../../tools/mishnah-morph/'+file));
+ const accordanceCards=(()=>{try{return require('../../tools/mishnah-morph/accordance-reviews.json').flatMap(file=>require('../../tools/mishnah-morph/'+file))}catch(e){return []}})();
  const cardGroups=new Map();
  for(const r of accordanceCards){const [ch]=r.ref.split(':').map(Number),key=r.title+'/'+ch;if(!cardGroups.has(key))cardGroups.set(key,[]);cardGroups.get(key).push(r);}
  for(const rows of cardGroups.values()){

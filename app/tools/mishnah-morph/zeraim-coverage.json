@@ -17,10 +17,10 @@
     "mishnayot": 69,
     "words": 2415,
     "statuses": {
-      "candidate": 1861,
-      "ambiguous": 504,
+      "candidate": 1166,
+      "ambiguous": 505,
       "partial": 0,
-      "unresolved": 50
+      "unresolved": 744
     }
   },
   {
@@ -29,10 +29,10 @@
     "mishnayot": 53,
     "words": 1863,
     "statuses": {
-      "candidate": 1425,
+      "candidate": 943,
       "ambiguous": 407,
       "partial": 0,
-      "unresolved": 31
+      "unresolved": 513
     }
   },
   {
@@ -41,10 +41,10 @@
     "mishnayot": 77,
     "words": 2902,
     "statuses": {
-      "candidate": 2264,
+      "candidate": 1312,
       "ambiguous": 589,
       "partial": 0,
-      "unresolved": 49
+      "unresolved": 1001
     }
   },
   {
@@ -53,10 +53,10 @@
     "mishnayot": 89,
     "words": 3154,
     "statuses": {
-      "candidate": 2416,
+      "candidate": 1308,
       "ambiguous": 717,
       "partial": 0,
-      "unresolved": 21
+      "unresolved": 1129
     }
   },
   {
@@ -65,10 +65,10 @@
     "mishnayot": 101,
     "words": 3566,
     "statuses": {
-      "candidate": 2701,
+      "candidate": 1677,
       "ambiguous": 807,
       "partial": 0,
-      "unresolved": 58
+      "unresolved": 1082
     }
   },
   {
@@ -77,10 +77,10 @@
     "mishnayot": 40,
     "words": 1530,
     "statuses": {
-      "candidate": 1144,
+      "candidate": 607,
       "ambiguous": 333,
       "partial": 0,
-      "unresolved": 53
+      "unresolved": 590
     }
   },
   {
@@ -89,10 +89,10 @@
     "mishnayot": 57,
     "words": 2244,
     "statuses": {
-      "candidate": 1768,
+      "candidate": 995,
       "ambiguous": 441,
       "partial": 0,
-      "unresolved": 35
+      "unresolved": 808
     }
   },
   {
@@ -101,10 +101,10 @@
     "mishnayot": 38,
     "words": 1302,
     "statuses": {
-      "candidate": 1007,
+      "candidate": 632,
       "ambiguous": 249,
       "partial": 0,
-      "unresolved": 46
+      "unresolved": 421
     }
   },
   {
@@ -113,10 +113,10 @@
     "mishnayot": 35,
     "words": 1002,
     "statuses": {
-      "candidate": 775,
+      "candidate": 456,
       "ambiguous": 202,
       "partial": 0,
-      "unresolved": 25
+      "unresolved": 344
     }
   },
   {
@@ -125,10 +125,10 @@
     "mishnayot": 39,
     "words": 1310,
     "statuses": {
-      "candidate": 1032,
+      "candidate": 581,
       "ambiguous": 264,
       "partial": 0,
-      "unresolved": 14
+      "unresolved": 465
     }
   }
 ]
