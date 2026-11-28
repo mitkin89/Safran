@@ -444,3 +444,40 @@ Accordance-Bilddurchgang ist kein vollständiger Manuskript- oder
 Ma’agarim-Abgleich. Die sechs tatsächlich neu abgefragten Naschim-Stellen
 stehen separat in `nashim-maagarim-priority1-initial-evidence.json`; die
 vorbereiteten Folgelisten sind weiterhin keine geprüften Korpusabfragen.
+
+## Übertragung der erfassten Morphologie auf die Wortkarten
+
+`transfer-accordance-to-cards.cjs --write` überträgt die positionsgebundenen
+Lex-/Tag-Ablesungen aus den eingefrorenen Moed-, Naschim- und Kodaschim-
+Vergleichen auf die Karten aller 30 Traktate. Die neue Eigenschaft
+`accordanceMorphology` enthält die sichtbare Bestimmung einschließlich
+Quellwort-ID, Bildhash, Drive-ID, Roh-Lexem/-Tag und Prüfstand. Sie erscheint
+als vorrangige Wortbestimmung in der App; die Herkunft ist unter „Quelle und
+Prüfstand“ aufklappbar. Die normale Überschrift und Statuszeile nennen die
+Bezugssoftware nicht. Die maschinelle Ablesung und offene Merkmale bleiben
+kenntlich. Bestehende Formkandidaten stehen davon getrennt darunter.
+
+Die Übertragung erfindet keinen vollständigen Morphologiecode aus bloßen
+Kopfmerkmalen. Nicht gedruckte Suffixe, Bedeutungen und Vokale werden nicht
+ergänzt. Mehrere Quellteile oder mehrere lexikalische Tokens innerhalb eines
+Quellworts erhalten nur einen gekennzeichneten Gruppenbeleg. Unsichere
+Ablesungen, Oberflächenunterschiede und widersprüchliche Angaben bleiben offen.
+
+`accordance-card-transfer-audit.json` dokumentiert 78.855 Kartenpositionen:
+77.144 mit eindeutigen Einzelbelegen, 33 mit abweichenden Angaben und 1.678 mit
+Prüf-/Gruppenbelegen. 1.814 tatsächlich referenzierte Originalbilder wurden
+per SHA geprüft. Das sind keine menschlich bestätigten Analysen. Nezikin und
+Toharot werden durch dieses Werkzeug nicht vorgetäuscht oder als fertig markiert.
+
+Der unabhängige Audit `audit-accordance-card-transfer-independent.cjs` prüft,
+dass nach Entfernen ausschließlich dieser neuen Kartenfelder sowie des
+Übertragungsberichts sämtliche ursprünglichen Daten exakt mit den eingefrorenen
+Ausgangsmodulen übereinstimmen: Text, Vokalisation, Wortgrenzen, Offsets,
+vorherige Analysen, Bedeutungen und Regeln. Die alten Vergleichsberichte bleiben
+historische, reproduzierbare Berichte zu diesen eingefrorenen Entwürfen; die
+aktuellen Moduldateien haben durch die zusätzlichen Kartenfelder neue Hashes.
+
+Der Electron-Test `SAFRAN_SMOKE_ACCORDANCE_CARDS=1` öffnet echte Karten aller
+30 Traktate, darunter zuvor unbestimmte Karten, prüft die sichtbare Grammatik
+und die weiterhin aufklappbare Herkunft. Die automatische Testumgebung verwendet
+ausschließlich lokale Daten und ein isoliertes App-Profil.
