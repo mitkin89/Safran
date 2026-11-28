@@ -3364,3 +3364,5 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #wcBody .wcTrRingW { position: static; width: auto; }
 #wcBody .wcTrStack { display: flex; height: 16px; border-radius: 8px; overflow: hidden; gap: 1px; background: var(--line); }
 #wcBody .wcTrStack i.wcTrS { fill: none; background: var(--c); min-width: 2px; stroke: none; }
+/* Keine Animationen und Übergänge in der ganzen App (Ruckeln auf großen Karten); Dauer 0 statt "none", damit animationend/transitionend weiter feuern */
+*, *::before, *::after { animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }

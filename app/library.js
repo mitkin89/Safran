@@ -1172,7 +1172,7 @@
       const a = first.getBoundingClientRect(), b = last.getBoundingClientRect();
       if (Math.min(a.top, b.top) < viewport.top + 8 || Math.max(a.bottom, b.bottom) > viewport.bottom - 8) {
         if (sc && sc !== document.body) panelScrollTo(first, 'center');
-        else first.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'smooth'});
+        else first.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'auto'});
       }
     },
     selectRow: label => { setCmtRow(label); const row = $$('#rOut .row[data-l]').find(r => r.dataset.l === label); if (row) panelScrollTo(row, 'center'); },
@@ -1743,7 +1743,7 @@
     $$('#rOut .row.playing').forEach(r => r.classList.remove('playing'));
     const c = AU.cur; if (!c || !view || !view.group || view.group.title !== c.book || auChapter() !== c.ch) return;
     const r = [...$$('#rOut .row[data-l]')].find(x => x.dataset.l === String(c.v));
-    if (r) { r.classList.add('playing'); r.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    if (r) { r.classList.add('playing'); r.scrollIntoView({ block: 'center', behavior: 'auto' }); }
     outlineUI.olMark();
   }
   function auBar() {
@@ -2691,7 +2691,7 @@
     if (!p || p === document.body) return;
     const r = el.getBoundingClientRect(), pr = p.getBoundingClientRect();
     const top = r.top - pr.top + p.scrollTop - (block === 'center' ? (p.clientHeight - r.height) / 2 : 0);
-    p.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    p.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
   }
   // Herkunft des nachgeschlagenen Worts (Stelle im Text): als Feld „aus Genesis 25:8“ im Wörterbuch, das Wort bleibt im Text markiert
   let dictSrc = null, dictLastWord = null, dictLastAt = 0, dictCtxRow = null;
@@ -2719,7 +2719,7 @@
   $('#dictOut').addEventListener('click', e => {
     const a = e.target.closest('.dsrc a'); if (!a || !dictSrc) return;
     e.preventDefault();
-    if (dictSrc.row && dictSrc.row.isConnected) { dictSrc.row.scrollIntoView({ block: 'center', behavior: 'smooth' }); dictSrc.row.classList.add('flash'); setTimeout(() => dictSrc && dictSrc.row && dictSrc.row.classList.remove('flash'), 900); }
+    if (dictSrc.row && dictSrc.row.isConnected) { dictSrc.row.scrollIntoView({ block: 'center', behavior: 'auto' }); dictSrc.row.classList.add('flash'); setTimeout(() => dictSrc && dictSrc.row && dictSrc.row.classList.remove('flash'), 900); }
     else jumpTo(dictSrc.ref, false);
   });
   async function openDict(q, only = null, sedraId = null) {
@@ -3231,7 +3231,7 @@
   const cmtFromBtn = () => { if (!cmtOpen) cmtWhole = true; toggleCmt(); }; // Knopf / Cmd+K: das ganze Kapitel; ein Klick auf eine Versnummer: nur dieser Vers
   $('#cmtBtn').onclick = cmtFromBtn;
   $('#cmtWhole').onclick = () => { if(!cmtRow)applyCmtRow();cmtWhole = !cmtWhole; renderCmt(); };
-  $('#cmtBody').addEventListener('click', e => { const h = e.target.closest('.cvn[data-l]'); if (!h) return; const r = $$('#rOut .row[data-l]').find(x => rowVerse(x.dataset.l) === +h.dataset.l); if (r) { r.scrollIntoView({ block: 'center', behavior: 'smooth' }); r.classList.add('flash'); setTimeout(() => r.classList.remove('flash'), 1200); } });
+  $('#cmtBody').addEventListener('click', e => { const h = e.target.closest('.cvn[data-l]'); if (!h) return; const r = $$('#rOut .row[data-l]').find(x => rowVerse(x.dataset.l) === +h.dataset.l); if (r) { r.scrollIntoView({ block: 'center', behavior: 'auto' }); r.classList.add('flash'); setTimeout(() => r.classList.remove('flash'), 1200); } });
   $('#cmtClose').onclick = () => toggleCmt(false);
   // ---------- Fenster anpinnen: neben dem Text festhalten statt darüber zu schweben ----------
   // Je Fenster wird gemerkt, ob es angepinnt ist. Ein angepinntes Fenster steht rechts neben dem Haupttext; öffnet ein zweites angepinntes Fenster, tritt es an die Stelle des ersten
@@ -3257,7 +3257,7 @@
       // Match the actual Hebrew reading, never a translation or an imported word index.
       const cell=row&&[...row.querySelectorAll('.cell[data-rel]')].find(c=>/Westminster/.test(c.dataset.rel));
       const words=cell?[...cell.querySelectorAll('.w[data-l]')]:[],tokens=words.flatMap(word=>D.matchTokens(word.textContent).map(text=>({text,word}))),needle=D.matchTokens(location.phrase),selected=new Set();
-      if(row){await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));if(request!==masoraWordRequest)return false;row.scrollIntoView({block:'center',behavior:'smooth'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}
+      if(row){await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));if(request!==masoraWordRequest)return false;row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}
       if(!needle.length)return !!row;
       for(let i=0;i<=tokens.length-needle.length;i++)if(needle.every((w,j)=>tokens[i+j].text===w))for(let j=0;j<needle.length;j++)selected.add(tokens[i+j].word);
       if(!selected.size)return false;
@@ -3784,7 +3784,7 @@
   }
 
   $('#apWhole').onclick = () => { AP.whole = true; apRender(); };
-  $('#apNav').addEventListener('click', e => { const b = e.target.closest('button[data-b]'); const box = b && $(`#apBody .apBox[data-b="${b.dataset.b}"]`); if (box && !box.hidden) box.scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+  $('#apNav').addEventListener('click', e => { const b = e.target.closest('button[data-b]'); const box = b && $(`#apBody .apBox[data-b="${b.dataset.b}"]`); if (box && !box.hidden) box.scrollIntoView({ block: 'start', behavior: 'auto' }); });
   $('#apBody').addEventListener('click', async e => {
     const dl = e.target.closest('a.lkDict'); if (dl) { e.preventDefault(); linksUI.openDictIn(dl.dataset.q, { id: dl.dataset.did, name: dl.dataset.dn }); return; }
     const sf = e.target.closest('a.lkSef'); if (sf) { e.preventDefault(); window.api.openExternal(sf.dataset.url); return; }
@@ -3800,7 +3800,7 @@
       for(const pane of $$('#apBody .apScope')){const k=pane.dataset.scope,old=pane.querySelector('.apSeg button.on')?.dataset.seg||tab;pane.innerHTML=apStatsScope(apCur[k],k,linksUI.verseOf(cmtRow));pane.querySelector('.apSeg button[data-seg="'+old+'"]')?.click();}apMarkRefresh();return;
     }
     const selection=e.target.closest('[data-ap-select]');if(selection){apSelectEntry(selection);return;}
-    const statVerse=e.target.closest('[data-stat-verse]');if(statVerse){const profile=statVerse.closest('.apProfile');if(profile)profile.querySelectorAll('[data-stat-verse]').forEach(b=>b.classList.toggle('selected',b.dataset.statVerse===statVerse.dataset.statVerse));const row=$$('#rOut .row[data-l]').find(r=>r.dataset.l===statVerse.dataset.statVerse);if(row){setCmtRow(row.dataset.l);row.scrollIntoView({block:'center',behavior:'smooth'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}return;}
+    const statVerse=e.target.closest('[data-stat-verse]');if(statVerse){const profile=statVerse.closest('.apProfile');if(profile)profile.querySelectorAll('[data-stat-verse]').forEach(b=>b.classList.toggle('selected',b.dataset.statVerse===statVerse.dataset.statVerse));const row=$$('#rOut .row[data-l]').find(r=>r.dataset.l===statVerse.dataset.statVerse);if(row){setCmtRow(row.dataset.l);row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}return;}
     { const sc = e.target.closest('.apScopeSw button'); if (sc) { const box = sc.closest('.apBox'); box.querySelectorAll('.apScopeSw button').forEach(b => b.classList.toggle('on', b === sc)); box.querySelectorAll('.apScope').forEach(p => { p.hidden = p.dataset.scope !== sc.dataset.scope; }); apMarkRefresh(); return; }
       const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);apMarkRefresh();if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }

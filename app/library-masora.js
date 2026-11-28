@@ -174,7 +174,7 @@ window.LibraryMasora = (() => {
     body.addEventListener('scroll',()=>getHover?.()?.hideWithin(body),true);
     body.addEventListener('click',async e=>{
       const group=e.target.closest('[data-masora-group]');
-      if(group){body.querySelector('.masora-primary [data-word-group="'+group.dataset.masoraGroup+'"]')?.scrollIntoView({block:'start',behavior:'smooth'});return;}
+      if(group){body.querySelector('.masora-primary [data-word-group="'+group.dataset.masoraGroup+'"]')?.scrollIntoView({block:'start',behavior: 'auto'});return;}
       const target=e.target.closest('[data-masora-target]');
       if(target){
         getHover?.()?.hideWithin(body);
