@@ -458,9 +458,6 @@ window.LibraryWordCards = (() => {
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
       <section class="wcSec" id="wcTr" hidden></section>
-      <section class="wcSec" id="wcLxx" hidden></section>
-      <section class="wcSec" id="wcTgR" hidden></section>
-      <section class="wcSec" id="wcPsR" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
       <section class="wcSec" id="wcTg" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
@@ -481,7 +478,8 @@ window.LibraryWordCards = (() => {
     if (greek) wcHeb(token);
     else if (!targum) {
       wcTrans(token);
-      if (!family) { wcLxx(token); wcTgRen(token); wcPeshittaRen(token); wcQumran(token); wcTargum(token); }
+      // Wiedergabe in Septuaginta, Targumim und Peschitta: als anklickbare Fassung an anderer Stelle (wcLxx/wcTgRen/wcPeshittaRen bleiben für spätere Nutzung erhalten)
+      if (!family) { wcQumran(token); wcTargum(token); }
     }
   }
   // Belegstellen als Zeilen je Buch (wie in der Formentabelle)
