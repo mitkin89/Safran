@@ -1201,8 +1201,7 @@ body.hd-anim #stick, body.hd-anim.head-stick .row.head { transition: top .18s ea
 #headPop .hpt { font-weight: 600; }
 #headPop .hpn { color: var(--muted); margin-top: 4px; }
 #headPop .hph { color: var(--muted); font-size: 11.5px; margin-top: 8px; }
-html[data-tab=dict] #dictPanel { transition: top .18s ease; }
-html[data-tab=dict] #dictSaved .dsv { transition: top .18s ease; }
+/* kein Animieren von top: Panel mit großer Wortkarte würde in jedem Bild neu gelayoutet (Ruckeln beim Ausblenden der Leiste) */
 
 /* Epochenfilter der Karte */
 #mapPer { display: inline-flex; gap: 2px; margin: 0 6px; }
