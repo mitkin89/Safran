@@ -146,7 +146,7 @@
     const rows = [];
     if (par) {
       const name = par.title.replace(/^Parashat /, '');
-      rows.push(`<div class="calRow"><span class="calK">${esc(I18N.t('Wochenabschnitt'))}</span><span class="calV">${lnk(refStart(par.torah), name)} <span class="he" dir="rtl">${esc((par.hebrew || '').replace(/^פרשת /, ''))}</span><small class="muted">${par.torah ? esc(par.torah) + ' · ' : ''}${esc(I18N.t('Schabbat'))}, ${esc(fmtD(par.date, false))}</small></span></div>`);
+      rows.push(`<div class="calRow"><span class="calK">${esc(I18N.t('Wochenabschnitt'))}</span><span class="calV">${lnk(refStart(String(par.torah || '').split(/\s*;\s*/)[0]), name)} <span class="he" dir="rtl">${esc((par.hebrew || '').replace(/^פרשת /, ''))}</span><small class="muted">${par.torah ? esc(par.torah) + ' · ' : ''}${esc(I18N.t('Schabbat'))}, ${esc(fmtD(par.date, false))}</small></span></div>`);
       if (par.haftarah) rows.push(`<div class="calRow"><span class="calK">${esc(I18N.t('Haftara'))}</span><span class="calV">${par.haftarah.split(/\s*[;,]\s*(?=[A-Z1-9I])/).map(h => lnk(refStart(h), h)).join(' · ')}</span></div>`);
     }
     if (bav) rows.push(`<div class="calRow"><span class="calK">${esc(I18N.t('Daf Yomi (Bavli)'))}</span><span class="calV">${lnk(calRef(bav.link), bav.title)} <span class="he" dir="rtl">${esc(bav.hebrew || '')}</span></span></div>`);
