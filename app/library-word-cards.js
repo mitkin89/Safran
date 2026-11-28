@@ -460,6 +460,20 @@ window.LibraryWordCards = (() => {
       <section class="wcSec" id="wcTr" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
+    if (!greek && !targum) { // Verteilung wahlweise je 1000 Wörter des Buches (Jeremia führt sonst vor allem wegen seiner Länge)
+      host.loadPassageStats().then(ix => {
+        if (token !== wcToken || !ix || !ix.books) return;
+        const h4 = card.querySelector('.wcSec h4'); if (!h4) return;
+        const rel = ds.map(x => { const N = ix.books[x.book] && ix.books[x.book].N; return N ? x.n / N * 1000 : 0; }), mx = Math.max(1e-9, ...rel);
+        h4.insertAdjacentHTML('beforeend', ` <button type="button" class="wcLink wcNormB" aria-pressed="false">${host.esc(I18N.t('je 1000 Wörter'))}</button>`);
+        const btn = h4.querySelector('.wcNormB');
+        btn.onclick = () => {
+          const on = btn.getAttribute('aria-pressed') !== 'true'; btn.setAttribute('aria-pressed', String(on)); btn.classList.toggle('on', on);
+          card.querySelectorAll('.wcBar').forEach(b => { const i = ds.findIndex(x => x.book === b.dataset.b); if (i < 0) return; b.style.setProperty('--h', (on ? rel[i] / mx * 100 : ds[i].n / max * 100).toFixed(1)); b.setAttribute('aria-label', fmBook(ds[i].book) + ': ' + (on ? rel[i].toFixed(2) + ' ' + I18N.t('je 1000 Wörter') : ds[i].n)); });
+          const m = card.querySelector('.wcMax'); if (m) m.textContent = on ? mx.toFixed(1) + ' ‰' : wcNum(max);
+        };
+      }, () => {});
+    }
     if (!greek && !targum) {
       const lemma = fmCur.lemma;
       host.loadPassageStats().then(index => {
@@ -559,9 +573,14 @@ window.LibraryWordCards = (() => {
     const hue = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
     const snip = h => { const t = String(h).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 190 ? t.slice(0, 190).replace(/\s+\S*$/, '') + ' …' : t; };
     const entry = x => `<details class="wcDE"><summary><b dir="auto"${/[\u0710-\u074f]/u.test(x.head)?' lang="syr"':''}>${host.esc(x.head)}</b> <span class="snip" dir="ltr">${host.heFix(snip(x.html))}</span></summary><div class="dbody" dir="ltr">${host.heFix(/Gesenius/.test(x.dict || '') && window.GAbk ? window.GAbk.mark(x.html) : window.GreekAbbreviations?window.GreekAbbreviations.mark(x.html,x.dict):x.html)}</div></details>`;
+    const myNum = !greek && !targum && !syriac ? parseInt(String(fmCur.lemma || '').replace(/^\D+/, ''), 10) : NaN;
+    const strongOf = x => { const m = /^\s*H(\d+)/.exec(String(x.head || '').replace(/<[^>]+>/g, '')); return m ? +m[1] : null; };
     done([...by.values()].map(d => {
       const pic = host.portraitOf(d.name);
-      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Reiter „Wörterbuch“ öffnen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}</div>`;
+      // BDB nennt die Strong-Nummer im Stichwort: Einträge zu anderen gleich geschriebenen Wörtern (z. B. דָּבָר „Pest“ statt „Wort“) stehen eingeklappt am Ende
+      const mine = Number.isFinite(myNum) ? d.xs.filter(x => strongOf(x) === myNum) : [], oth = mine.length ? d.xs.filter(x => strongOf(x) !== null && strongOf(x) !== myNum) : [];
+      if (oth.length) d = { ...d, xs: d.xs.filter(x => !oth.includes(x)), oth };
+      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Reiter „Wörterbuch“ öffnen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}${d.oth ? `<details class="wcDOth"><summary>${host.esc(I18N.t('Andere gleich geschriebene Wörter'))} <small>${d.oth.length}</small></summary>${d.oth.map(entry).join('')}</details>` : ''}</div>`;
     }).join(''));
   }
   async function wcSyriacMentions(token){
@@ -876,7 +895,7 @@ window.LibraryWordCards = (() => {
     const lab = g => g.other ? I18N.t('Andere') : g.forms[0];
     // Einzelbelege: Wiedergaben mit nur einem Beleg zusammengefasst (wenn es genug sind und daneben noch andere stehen)
     const ones = gs.filter(g => g.n === 1 && !g.other), fold = !WC_TR_HEX.has(S.cur) && ones.length >= 3 && ones.length < gs.length;
-    const main = fold ? gs.filter(g => g.n !== 1 || g.other) : gs, CAP = 20;
+    const main = fold ? gs.filter(g => g.n !== 1 || g.other) : gs, CAP = 8;
     const shown = S.allRows ? main : main.slice(0, CAP);
     // abweichende Deutung: dieselbe Grundform ist bei einem gleich geschriebenen Lemma deutlich häufiger -> die Fassung liest hier wohl das andere Wort
     const sisIdx = S.sis.filter(s => s.id !== S.lemma && s.src[S.cur]).map(s => { const d = s.src[S.cur], m = new Map(); d.cells.forEach(c => { const L = d.labels[c.g]; if (L && !L.other) m.set(L.forms[0], (m.get(L.forms[0]) || 0) + c.n); }); return { id: s.id, m, total: d.total }; });
