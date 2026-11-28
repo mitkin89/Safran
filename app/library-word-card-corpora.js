@@ -2,7 +2,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
- const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
+ const t=s=>I18N.t(s),names={all:'Alle',Tanach:'Tanach',Mishnah:'Mischna (Seraim)',LXX:'Septuaginta',Josephus:'Josephus',Philo:'Philo',Samaritan:'Samaritanus',Aquila:'Aquila',Symmachus:'Symmachus',Theodotion:'Theodotion'};
  const dimensions={lemma:'Lemma',pos:'Wortart',stem:'Binyan',tense:'Form',mood:'Modus',voice:'Genus verbi',person:'Person',gender:'Genus',number:'Numerus',case:'Kasus',state:'Status',degree:'Steigerung'};
  const labels={pres:'Präsens',imperf:'Imperfekt',fut:'Futur',aor:'Aorist',perf:'Perfekt',plup:'Plusquamperfekt',futperf:'Futur II',ind:'Indikativ',subj:'Konjunktiv',opt:'Optativ',imperat:'Imperativ',inf:'Infinitiv',ptc:'Partizip',act:'Aktiv',mid:'Medium',pass:'Passiv','mid/pass':'Medium/Passiv',sg:'Sg.',pl:'Pl.',dual:'Du.',masc:'m.',fem:'f.',neut:'n.',nom:'Nominativ',gen:'Genitiv',dat:'Dativ',acc:'Akkusativ',voc:'Vokativ'};
  const label=(k,v)=>t(k==='pos'?(gm().POS[v]||v):(labels[v]||v));

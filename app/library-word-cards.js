@@ -206,7 +206,8 @@ window.LibraryWordCards = (() => {
     const LEM=window.OSHB_LEMMAS||{},ids=members?.map(member=>member.lemma)||host.lemIdsFor(LEM[lemma]?.[0]||'');
     const entries=ids.map(id=>({id,lem:LEM[id],total:window.Forms.model(D,id)?.total||0})).filter(e=>e.lem&&e.total).sort((a,b)=>b.total-a.total||a.id.localeCompare(b.id));
     if(entries.length<2)return '';
-    return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(I18N.lang==='de'&&e.lem[2]?e.lem[2]:e.lem[1])} <small>${e.total}</small></button>`).join('')}</span>`;
+    const gl=e=>I18N.lang==='de'&&e.lem[2]?e.lem[2]:e.lem[1],dup=new Set(entries.map(gl).filter((g,i,a)=>a.indexOf(g)!==i));
+    return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${members?'':`<span class="fmHmLbl">${host.esc(I18N.t('Gleich geschrieben:'))}</span>`}${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(gl(e))}${dup.has(gl(e))?` <small class="fmHmId">${host.esc(e.id)}</small>`:''} <small>${e.total}</small></button>`).join('')}</span>`;
   }
   async function openForms(lemma, info, tab, rest) { // rest: Verlaufseintrag, dessen Zustand wiederhergestellt wird (Zurück/Vor)
     fmHistOpen(false, lemma, info, tab, rest);corpora.reset();
@@ -237,7 +238,7 @@ window.LibraryWordCards = (() => {
     fmShowTab();
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
-    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}<span class="fmCnt">${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(mdl.forms.length), lemma))}</span>`);
+    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}<span class="fmCnt">${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma))}</span>`);
     const ST = await loadStems(); if (token !== wcToken) return;
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
@@ -441,7 +442,8 @@ window.LibraryWordCards = (() => {
     // Verteilung: ein Balken je Buch (Reihenfolge des Tanach, griechisch dazu die Apokryphen), in Gruppen; Höhe = Zahl der Belege
     let k = 0;
     const groups = (greek || targum ? D.groups : TANAKH_PARTS).map(([name, cnt]) => { const part = ds.slice(k, k + cnt); k += cnt; return { name, part }; });
-    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i></button>`;
+    const peak = ds.reduce((a, x) => x.n > (a ? a.n : 0) ? x : a, null);
+    const bar = x => `<button type="button" class="wcBar${x.n ? '' : ' zero'}" data-b="${host.esc(x.book)}" style="--h:${(x.n / max * 100).toFixed(1)}" aria-label="${host.esc(fmBook(x.book) + ': ' + x.n)}"><i></i>${x === peak ? `<span class="wcPeak">${host.esc(fmBook(x.book))}</span>` : ''}</button>`;
     const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4);
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
@@ -1534,7 +1536,7 @@ window.LibraryWordCards = (() => {
     });
   }
   {
-    const show=e=>{const bar=e.target.closest('[data-chart-label]');if(!bar)return;const tip=bar.closest('.wcChart').querySelector('.wcTip');tip.textContent=bar.dataset.chartLabel;tip.hidden=false;tip.style.left='0px';};
+    const show=e=>{const bar=e.target.closest('[data-chart-label]');if(!bar)return;const tip=bar.closest('.wcChart').querySelector('.wcTip');tip.textContent=bar.dataset.chartLabel;tip.hidden=false;const c=tip.parentElement.getBoundingClientRect(),r=bar.getBoundingClientRect();tip.style.left=Math.max(0,Math.min(c.width-tip.offsetWidth,r.left-c.left+r.width/2-tip.offsetWidth/2))+'px';};
     const hide=e=>{const bar=e.target.closest('[data-chart-label]');if(bar)bar.closest('.wcChart').querySelector('.wcTip').hidden=true;};
     host.$('#formsPanel').addEventListener('mouseover',show);host.$('#formsPanel').addEventListener('focusin',show);
     host.$('#formsPanel').addEventListener('mouseout',hide);host.$('#formsPanel').addEventListener('focusout',hide);

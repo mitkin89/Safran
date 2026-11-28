@@ -1196,6 +1196,8 @@
     '{} Belege in {} von 39 Büchern': '{} occurrences in {} of 39 books',
     'Am häufigsten:': 'Most frequent:',
     'Klick auf einen Balken zeigt die Stellen des Buches': 'click a bar to list the verses of that book',
+    'Gleich geschrieben:': 'Same spelling:',
+    'Mischna (Seraim)': 'Mishnah (Zeraim)',
     'Häufigste Formen': 'Most frequent forms',
     'alle {} Formen': 'all {} forms',
     'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.': 'Occurrences and forms according to the Westminster Leningrad Codex (OSHB); counted are vocalized words with this lemma. The search “All occurrences” goes by the spelling of the lemma and may also find words spelled the same.',
