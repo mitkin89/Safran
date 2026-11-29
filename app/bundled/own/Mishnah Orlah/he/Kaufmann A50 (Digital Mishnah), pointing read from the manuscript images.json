@@ -19,24 +19,24 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 1379 vowel signs on 4181 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 1382 vowel signs on 4181 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "a96095b72055732998137b24a9ba3daefea1b4c47e62dd98f5defe87b2f13c3a",
+    "decisionsSha256": "f217f3832d863c32d3d44fcef7361f1e495590f61dac2948ee387e2238be476c",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 4181,
-    "decided": 1394,
-    "pointed": 1379,
+    "decided": 1397,
+    "pointed": 1382,
     "checkedNone": 15,
     "byReviewer": 117,
     "byClaude": 0,
     "byAuto": 1205,
-    "byRule": 55,
+    "byRule": 58,
     "byModel": 17,
-    "wordsWithDecision": 725
+    "wordsWithDecision": 726
   },
   "text": [
     [
@@ -70,7 +70,7 @@
       "בשר קדשי קדשים ובשר קדשים קלים שנתבשלו עם בשר התַאֲוָה אָסוּר לַטמאים ומותָר לַטהורים"
     ],
     [
-      "בֶגֶד שְצבָעו בקְלִפי עָורְלָה יִדלק ניתערב בָאחרים כולָם יִדלֵקו דבר' רֶ' מאיר וחכ' או' יַעלה בְאחָד ומָאתַיִם",
+      "בֶגֶד שְצבָעו בקְלִפי עָורְלָה יִדלק ניתערב בָאחרים כולָם יִדלֵקו דבר' רֶ' מאיר וַחֲכָ' או' יַעלה בְאחָד ומָאתַיִם",
       "הצובעַ מְלא הַסִיט בִקְילפֵי עָורְלָה וארָגו בַבֶגֶד וֶאֵין ידועַ אֵיזֶה הוא רֶ' מאִיר או' יִדָלֵק הַבגד וַחֲכָמ' או' יַעלה בְאֶחָד ומָאתַים",
       "הָאורֵג מלוא הַסִיט מִצמֶר הַבְכור בַבגֶד יִדָלֵק הַבגֶד משעַר נַזיר ומפטֶר חֲמור בשַק יִדָלֵק השַק ובַמוקדשִין מקדשִין כָל שהֶן",
       "תבְשִיל שֶבִישְלו בִקלִיפי עָורְלָה יִדלֵק ניתערַב בָאֲחֵרִים יעלֶה באחד ומָאתיִם",
