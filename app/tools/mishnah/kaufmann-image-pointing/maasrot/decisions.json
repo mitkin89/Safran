@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ)"
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move)"
  },
  "decisions": [
   {
@@ -19915,8 +19915,9 @@
    "originalWord": "המעשרות",
    "letterIndex": 4,
    "letter": "ר",
-   "vowel": "holam",
-   "decidedBy": "reviewer"
+   "vowel": "none",
+   "decidedBy": "reviewer",
+   "holamMovedTo": 5
   },
   {
    "reviewId": 61,
@@ -20087,6 +20088,188 @@
    "letter": "כ",
    "vowel": "qamats",
    "decidedBy": "rule"
+  },
+  {
+   "ref": "1:5",
+   "wordIndex": 64,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:5",
+   "wordIndex": 64,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:3",
+   "wordIndex": 19,
+   "originalWord": "אומ'",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:3",
+   "wordIndex": 19,
+   "originalWord": "אומ'",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:5",
+   "wordIndex": 28,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:5",
+   "wordIndex": 28,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:7",
+   "wordIndex": 6,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:3",
+   "wordIndex": 5,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:3",
+   "wordIndex": 5,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:3",
+   "wordIndex": 20,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:3",
+   "wordIndex": 20,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "4:6",
+   "wordIndex": 2,
+   "originalWord": "אומ'",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "4:6",
+   "wordIndex": 2,
+   "originalWord": "אומ'",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:1",
+   "wordIndex": 20,
+   "originalWord": "אומ'",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:1",
+   "wordIndex": 20,
+   "originalWord": "אומ'",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:5",
+   "wordIndex": 24,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:5",
+   "wordIndex": 24,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:8",
+   "wordIndex": 16,
+   "originalWord": "אומ'",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:8",
+   "wordIndex": 16,
+   "originalWord": "אומ'",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "5:5",
+   "folio": "032r",
+   "wordIndex": 12,
+   "originalWord": "המעשרות",
+   "letterIndex": 5,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "rule",
+   "holamFrom": 4
   }
  ]
 }
