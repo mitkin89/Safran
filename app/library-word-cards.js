@@ -1163,7 +1163,10 @@ window.LibraryWordCards = (() => {
       <p class="wcTgK">${TGN.map((t, i) => `<span><i class="t${i}"></i>${host.esc(t)} <small>${wcNum(ct[i])}</small></span>`).join('')}</p>
       <p class="muted wcLxN">${host.esc(I18N.t('Nach einer maschinellen Wort-für-Wort-Zuordnung der Targumim zum Westminster-Text (gleiche Wurzel, gleiche Bedeutung, feste Wiedergaben, Wortfolge); gezählt sind die aramäischen Lexeme ohne Vorsilben (ETCBC Targum Corpus, CC BY-NC 4.0). Klick auf ein Wort schlägt es im Wörterbuch nach.'))}</p>`;
   }
-  // Aramäische Wortkarte: welche hebräischen Wörter geben die Targumim mit diesem aramäischen Wort wieder? (Gegenrichtung von targum-ren.js; Zuordnung über die Konsonanten der Wurzel)
+  // Aramäische Wortkarte: welche hebräischen Wörter geben die Targumim mit diesem aramäischen Wort wieder? (Gegenrichtung von targum-ren.js; Zuordnung über Wurzelkonsonanten und Lexem-Nummern)
+  // Aufbau wie „Hebräische Vorlage“ der griechischen Karte: Quellenwahl, Ring, aufklappbare Zeilen mit Stellen (hebräisches Wort, aramäische Form), Hervorhebung beim Überfahren
+  let aramState = null;
+  const WC_TG_NAMES = ['Onkelos', 'Pseudo-Jonathan', 'Neofiti 1'];
   async function wcAramHeb(token) {
     const card = fmCur, box = host.$('#wcHebrew'); if (!card || card.greek || card.targum || card.peshitta || card.syriac) return;
     let root = card.aramaicRoot?.spelling;
@@ -1173,33 +1176,68 @@ window.LibraryWordCards = (() => {
       const info = window.Forms.rootInfo(index?.roots, card.lemma); if (!info || info.lang !== 'arc') return;
       root = info.root;
     }
-    const X = await loadTgRen(); if (token !== wcToken || card !== fmCur || !X) return;
-    const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' }, norm = w => String(w).replace(/[ךםןףץ]/g, m => FIN[m]).replace(/[^\u05D0-\u05EA]/g, '').replace(/[אהוי]/g, '');
+    const [X, IR] = await Promise.all([loadTgRen(), loadIlRen()]); if (token !== wcToken || card !== fmCur || !X) return;
+    const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' }, norm = w => String(w).replace(/[ךםןףץ]/g, m => FIN[m]).replace(/[^א-ת]/g, '').replace(/[אהוי]/g, '');
     const key = norm(root); if (!key) return;
     const tgIds = new Set((card.aramaicRoot?.members || []).filter(m => m.kind === 'targum').map(m => String(m.id)));
-    const LEM = window.OSHB_LEMMAS || {}, TGN = ['Onkelos', 'Pseudo-Jonathan', 'Neofiti 1'], rows = [];
+    const rows = [];
     for (const [h, [labels, cells]] of Object.entries(X)) {
-      const hit = labels.map(([l, , id]) => norm(l) === key || tgIds.has(String(id))), c = [0, 0, 0];
-      cells.forEach(([g, , o, p, n]) => { if (hit[g]) { c[0] += o; c[1] += p; c[2] += n; } });
-      const n = c[0] + c[1] + c[2]; if (n) rows.push({ h, c, n });
+      const hit = labels.map(([l, , id]) => norm(l) === key || tgIds.has(String(id))), c = [0, 0, 0], cs = [];
+      cells.forEach(([g, code, o, p, n, ro, rp, rn, fo, fp, fn]) => { if (!hit[g]) return; c[0] += o; c[1] += p; c[2] += n; cs.push({ code, c: [o, p, n], refs: [ro, rp, rn], forms: [fo, fp, fn], lex: labels[g][0] }); });
+      if (c[0] + c[1] + c[2]) rows.push({ h, c, cs });
     }
-    rows.sort((x, y) => y.n - x.n);
-    const e = host.esc, total = rows.reduce((a, r) => a + r.n, 0), COLS = ['#3688e8', '#d95420', '#179e78', '#cc9100', '#cc4c86', '#16a400', '#9683dc'];
     card.aramHeb = true; box.hidden = fmTab !== 'card';
-    if (!rows.length) { box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))}</h4><p class="muted">${e(I18N.t('Keine Zuordnungen vorhanden.'))}</p>`; return; }
+    aramState = { card, rows, src: 'all', books: IR?.books || [], root };
+    renderAram();
+  }
+  function aramRows() {
+    const S = aramState, v = r => S.src === 'all' ? r.c[0] + r.c[1] + r.c[2] : r.c[S.src];
+    return S.rows.map(r => ({ ...r, n: v(r) })).filter(r => r.n).sort((x, y) => y.n - x.n);
+  }
+  function renderAram() {
+    const S = aramState; if (!S) return;
+    const e = host.esc, t = (k, ...a) => e(I18N.t(k, ...a)), box = host.$('#wcHebrew'), rows = aramRows(), total = rows.reduce((n, r) => n + r.n, 0), LEM = window.OSHB_LEMMAS || {};
+    const COLS = ['#3688e8', '#d95420', '#179e78', '#cc9100', '#cc4c86', '#16a400', '#9683dc'];
+    const sums = [0, 1, 2].map(k => S.rows.reduce((n, r) => n + r.c[k], 0)), all = sums[0] + sums[1] + sums[2];
     const lab = r => (LEM[r.h]?.[0]) || r.h, gl = r => { const l = LEM[r.h]; return l ? (I18N.lang === 'de' && l[2] ? l[2] : l[1]) : ''; };
+    const btn = (k, text, n) => `<button type="button" data-aram-source="${k}" aria-pressed="${String(S.src) === String(k)}">${e(text)} <small>${wcNum(n)}</small></button>`;
     const pt = (r, a) => [100 + r * Math.sin(a), 100 - r * Math.cos(a)].map(v => v.toFixed(2)).join(' ');
     let ang = 0;
     const arcs = rows.map((r, i) => {
       const end = ang + r.n / total * 2 * Math.PI, big = end - ang > Math.PI ? 1 : 0;
       const d = rows.length === 1 ? 'M 100 6 A 94 94 0 1 1 99.99 6 L 99.99 40 A 60 60 0 1 0 100 40 Z' : `M ${pt(94, ang)} A 94 94 0 ${big} 1 ${pt(94, end)} L ${pt(60, end)} A 60 60 0 ${big} 0 ${pt(60, ang)} Z`;
       ang = end;
-      return `<path class="wcHebSlice" d="${d}" fill="${COLS[i % COLS.length]}"><title>${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)</title></path>`;
+      const label = lab(r) + ': ' + wcNum(r.n) + ' (' + Math.round(r.n / total * 100) + ' %)';
+      return `<path class="wcHebSlice" d="${d}" fill="${COLS[i % COLS.length]}" data-hebrew-slice="${e(r.h)}" role="button" tabindex="0" aria-expanded="false" aria-label="${e(label)}"><title>${e(label)}</title></path>`;
     }).join('');
-    box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))} <small>${e(I18N.t('{} Zuordnungen · {} hebräische Wörter', wcNum(total), wcNum(rows.length)))}</small></h4>
-      <div class="wcHebViz"><svg class="wcHebRing" viewBox="0 0 200 200" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${arcs}<text x="100" y="108" class="wcHebTotal">${wcNum(total)}</text></svg>
-      <div class="wcHebRows">${rows.slice(0, 20).map((r, i) => `<div class="wcHebRow"><span class="sw" style="background:${COLS[i % COLS.length]}"></span><button type="button" class="wcHL wcHebWord" data-hl="${e(r.h)}" title="${e(I18N.t('Hebräische Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(lab(r))}</bdi></button> <small class="muted">${e(gl(r))}</small><span class="t">${r.c.map((v, k) => v ? `${e(TGN[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ')}</span><b>${wcNum(r.n)}</b><small>${r.n / total < 0.01 ? '&lt; 1' : Math.round(r.n / total * 100)} %</small></div>`).join('')}</div></div>
-      <p class="muted">${e(I18N.t('Nach der maschinellen Wort-für-Wort-Zuordnung der Targumim zum hebräischen Text (ETCBC Targum Corpus, CC BY-NC 4.0); gezählt sind aramäische Wörter mit denselben Wurzelkonsonanten wie diese Wurzel, daher können verwandte Wörter mitgezählt sein.'))}</p>`;
+    box.innerHTML = `<h4>${t('Hebräische Vorlage')}</h4>
+      <div class="wcHebSources">${btn('all', I18N.t('Alle'), all)}${WC_TG_NAMES.map((n, k) => sums[k] ? btn(k, n, sums[k]) : '').join('')}</div>
+      <p class="muted">${t('{} Zuordnungen · {} hebräische Wörter', wcNum(total), wcNum(rows.length))}</p>
+      ${rows.length ? `<div class="wcHebViz"><svg class="wcHebRing" viewBox="0 0 200 200" role="group" aria-label="${t('Hebräische Vorlage')}">${arcs}<text x="100" y="100" class="wcHebCenter" lang="arc">${e(S.root)}</text><text x="100" y="123" class="wcHebTotal">${wcNum(total)}</text></svg>
+      <div class="wcHebRows">${rows.map((r, i) => {
+        const p = r.n / total * 100, per = r.c.map((v, k) => v ? `${e(WC_TG_NAMES[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ');
+        return `<details class="wcHebEntry" data-hebrew-lemma="${e(r.h)}" style="--hc:${COLS[i % COLS.length]}"><summary><span class="wcHebLabel"><bdi lang="he" dir="rtl" class="wcHebW">${e(lab(r))}</bdi> <small>${e(gl(r))}</small></span><span class="wcHebBar"><i style="width:${p}%"></i></span><span>${wcNum(r.n)}</span><small>${p < 1 ? '&lt; 1' : Math.round(p)} %</small></summary><button type="button" class="wcHL" data-hl="${e(r.h)}">${t('Hebräische Wortkarte öffnen')}</button><p class="muted">${per}${[...new Set(r.cs.map(c => c.lex))].length ? ' · ' + [...new Set(r.cs.map(c => c.lex))].map(x => `<bdi lang="arc" dir="rtl">${e(x)}</bdi>`).join(' ') : ''}</p><div class="wcHebOccurrences fmRL"></div></details>`;
+      }).join('')}</div></div>` : `<p class="muted">${t('Keine Zuordnungen vorhanden.')}</p>`}
+      <p class="muted">${t('Nach der maschinellen Wort-für-Wort-Zuordnung der Targumim zum hebräischen Text (ETCBC Targum Corpus, CC BY-NC 4.0); gezählt sind aramäische Wörter mit denselben Wurzelkonsonanten wie diese Wurzel, daher können verwandte Wörter mitgezählt sein.')}</p>`;
+  }
+  async function renderAramOccurrences(entry, limit = 12) {
+    const S = aramState, h = entry.dataset.hebrewLemma, box = entry.querySelector('.wcHebOccurrences'), row = S?.rows.find(r => r.h === h);
+    if (!S || !box || !row) return;
+    const occ = [];
+    for (const c of row.cs) for (const w of S.src === 'all' ? [0, 1, 2] : [S.src]) {
+      let ref = 0; const refs = String(c.refs[w] || '').split('.').filter(Boolean).map(d => (ref += parseInt(d, 36)));
+      refs.forEach((r, k) => occ.push({ ref: r, w, i: c.forms[w]?.[k]?.[0], form: c.forms[w]?.[k]?.[1] || '' }));
+    }
+    occ.sort((a, b) => a.ref - b.ref || a.w - b.w);
+    const shown = occ.slice(0, limit), refOf = n => S.books[Math.floor(n / 1e6)] + ' ' + (Math.floor(n / 1000) % 1000) + ':' + (n % 1000);
+    await wcTrCtxLoad(shown.map(o => refOf(o.ref)));
+    if (aramState !== S || !box.isConnected) return;
+    let book = null;
+    box.innerHTML = shown.map(o => {
+      const ref = refOf(o.ref), bi = Math.floor(o.ref / 1e6), words = wcVerseWords.get(ref) || [], heb = o.i ? words[o.i - 1]?.he : '';
+      const head = book === bi ? '' : `<b class="bk">${host.esc(fmBook(S.books[bi]))}</b>`; book = bi;
+      return head + `<div class="wcHebOccurrence"><a href="#" data-ref="${host.esc(ref)}" data-same-lemma="${host.esc(h)}">${Math.floor(o.ref / 1000) % 1000}:${o.ref % 1000}</a><span lang="he" dir="rtl">${host.esc(heb || '—')}</span><span lang="arc" dir="rtl">${host.esc(o.form || '—')}</span><small class="muted">${host.esc(WC_TG_NAMES[o.w])}</small></div>`;
+    }).join('') + (occ.length > limit ? `<button type="button" data-hebrew-more="${limit + 300}">${host.esc(I18N.t('weitere {} Stellen zeigen', Math.min(300, occ.length - limit)))}</button>` : '');
   }
   async function wcPeshittaRen(token) {
     const card = fmCur, sources = await wcScopeSources(card);
@@ -1315,7 +1353,7 @@ window.LibraryWordCards = (() => {
       if(slice.dataset.hebrewSlice!==entry.dataset.hebrewLemma)return;
       slice.setAttribute('aria-expanded',String(entry.open));slice.classList.toggle('selected',entry.open);
     });
-    if(entry.open)renderHebrewOccurrences(entry);
+    if(entry.open)(fmCur?.aramHeb?renderAramOccurrences:renderHebrewOccurrences)(entry);
   },true);
   function toggleHebrewSlice(slice){
     const entry=[...host.$('#wcHebrew').querySelectorAll('.wcHebEntry')].find(x=>x.dataset.hebrewLemma===slice.dataset.hebrewSlice);
@@ -1335,7 +1373,8 @@ window.LibraryWordCards = (() => {
   }
   host.$('#wcHebrew').addEventListener('click',e=>{
     const slice=e.target.closest('.wcHebSlice');if(slice){toggleHebrewSlice(slice);return;}
-    const more=e.target.closest('[data-hebrew-more]');if(more){renderHebrewOccurrences(more.closest('.wcHebEntry'),+more.dataset.hebrewMore);return;}
+    const asrc=e.target.closest('[data-aram-source]');if(asrc&&aramState){const v=asrc.dataset.aramSource;aramState.src=v==='all'?'all':+v;renderAram();return;}
+    const more=e.target.closest('[data-hebrew-more]');if(more){(fmCur?.aramHeb?renderAramOccurrences:renderHebrewOccurrences)(more.closest('.wcHebEntry'),+more.dataset.hebrewMore);return;}
     const source=e.target.closest('[data-hebrew-source]');if(source&&hebState){hebState.source=source.dataset.hebrewSource;renderHebrew();return;}
     const word=e.target.closest('[data-greek-rendering]');if(word){openCorpusForms(word.dataset.greekRendering,true);return;}
     const reverse=e.target.closest('[data-hebrew-reverse]');if(!reverse||!hebState)return;
