@@ -28,6 +28,10 @@ module.exports=async({win,js,waitFor})=>{
  await waitFor("document.querySelector('#fmCorpusBody').textContent.includes('Seraim')",'Mishnah coverage');
  await js("document.querySelector('#fmTabs [data-t=concordance]').click()");
  await waitFor("document.querySelector('#fmCorpusBody [data-hit]')",'Mishnah concordance');
+ await js("document.querySelector('#fmTabs [data-t=card]').click()");
+ await waitFor("document.querySelector('#fmCorpusBody .wcFiltForms .fmF[data-f]')",'Filtered most frequent forms');
+ await js("document.querySelector('#fmCorpusBody .wcFiltForms .fmF[data-f]').click()");
+ await waitFor("document.querySelector('#fmCorpusBody [data-filt-refs] [data-hit]')",'Clicking a filtered form lists its passages');
  await js("document.body.classList.add('hd-hidden');document.querySelector('#dictCardWorkspace').scrollTop=0;document.querySelector('#dictCardWorkspace').dispatchEvent(new WheelEvent('wheel',{deltaY:-100,bubbles:true}))");
  assert(await js("!document.body.classList.contains('hd-hidden')"),'Header reappears when scrolling up in card workspace');
  await js("document.querySelector('#dictCardMatches [data-key=\"corpus:אמר\"]').click()");
@@ -117,6 +121,10 @@ module.exports=async({win,js,waitFor})=>{
  await js("document.querySelector('#wcHebrew .wcHebSlice').dispatchEvent(new KeyboardEvent('keydown',{key:' ',bubbles:true}))");
  await waitFor("document.querySelector('#wcHebrew .wcHebEntry[open]')",'Space opens the segment');
  await js("document.querySelector('#wcHebrew .wcHebEntry').open=false");
+ await js("document.querySelector('#fmCorpusControls [data-corpus=Aquila]').click()");
+ await waitFor("document.querySelector('#wcHebrew [data-hebrew-source=Aquila][aria-pressed=true]')",'Choosing Aquila in the chart switches the Hebrew source');
+ await js("document.querySelector('#fmCorpusControls [data-corpus=all]').click()");
+ await waitFor("document.querySelector('#wcHebrew [data-hebrew-source=all][aria-pressed=true]')",'Choosing all switches the Hebrew source back');
  await waitFor("document.querySelector('#wcHebrew .wcHebSlice').getAttribute('aria-expanded')==='false'",'Row collapse updates diagram');
  for(const source of ['all','Josephus','Philo','LXX']){
   await js(`document.querySelector('#fmCorpusControls [data-corpus=${source}]').click()`);

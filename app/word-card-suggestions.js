@@ -10,7 +10,10 @@ function group(items,hebrew){
   if(item.language!=='Aramäisch'||item.root){out.push(item);continue;}
   const spelling=fold(hebrew(item.rootLabel||item.label));
   // One Aramaic entry across witnesses; source lexemes retain separate meanings and IDs.
-  const old=spelling&&out.find(x=>x.kind==='aramaic'&&x.spelling===spelling);
+  // Plene-/Defektivschreibung (ܚܫܟ / ܚܫܘܟ): gleiche Konsonanten ohne ו/י und mindestens ein gemeinsames Bedeutungswort – derselbe Eintrag
+  const skel=t=>t.replace(/[וי]/g,''),words=m=>new Set(meaning(m.gloss).split(' ').filter(w=>w.length>3).map(w=>w.slice(0,4)));
+  const shares=(x,item)=>{const a=words(item);return x.members.some(m=>{for(const w of words(m))if(a.has(w))return true;return false;});};
+  const old=spelling&&(out.find(x=>x.kind==='aramaic'&&x.spelling===spelling)||out.find(x=>x.kind==='aramaic'&&skel(x.spelling)===skel(spelling)&&shares(x,item)));
   if(old){old.members.push(item);old.count+=item.count||0;continue;}
   out.push({key:'arc:'+spelling,kind:'aramaic',language:'Aramäisch',label:item.label,spelling,count:item.count,members:[item]});
  }

@@ -14,7 +14,7 @@ window.LibraryWordCards = (() => {
     document.body.appendChild(el);
   });
   const corpora=window.LibraryWordCardCorpora.create({$:host.$,esc:host.esc,load:lazyScript,gm:()=>window.GMorph,forms:()=>window.Forms,morph:()=>window.Morph,
-    jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{fmShowTab();fmHistSave();}});
+    jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});
   async function openCorpusForms(head,greek,tab='card',rest){
     if(greek){const D=await host.loadGM(),id=window.GMorph.findLemma(D,head);if(id&&window.GMorph.model(D,id)?.total)return openGForms(id,null,tab,rest);}
     const lemma='corpus:'+head,info={corpus:true,head,greek};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
@@ -450,36 +450,53 @@ window.LibraryWordCards = (() => {
     const top = ds.filter(x => x.n).sort((a, b) => b.n - a.n).slice(0, 4);
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}×</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
-    card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button></div>
+    card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button>${greek || targum ? '' : `<button type="button" class="wcCopy" title="${host.esc(I18N.t('Kopiert Kopf, Verteilung, Formen und Übersetzungen als Text, z. B. für ein Arbeitsblatt'))}">${host.esc(I18N.t('Als Text kopieren'))}</button>`}</div>
       <section class="wcSec"><h4>${host.esc(I18N.t(targum ? 'Verteilung in den Targumim' : greek ? 'Verteilung in der Septuaginta' : 'Verteilung im Tanach'))} <small>${host.esc(greek || targum ? I18N.t('{} Belege in {} von {} Büchern', wcNum(mdl.total), nb, ds.length) : I18N.t('{} Belege in {} von 39 Büchern', wcNum(mdl.total), nb))}</small></h4>
         <div class="wcChart">${window.WordCardChart.controls()}<div class="wcChartViewport"><div class="wcPlot"><span class="wcMax">${wcNum(max)}</span>${groups.map(g => `<div class="wcGrp" style="flex:${g.part.length}"><div class="wcBars">${g.part.map(bar).join('')}</div><div class="wcAx">${host.esc(I18N.t(g.name))}</div></div>`).join('')}</div></div><div class="wcTip" hidden></div></div>
         <div class="wcTop"><span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span></div>
         <div class="wcRefs" id="wcBookRefs"></div></section>
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
+      <section class="wcSec" id="wcColl" hidden></section>
+      <section class="wcSec" id="wcSyn" hidden></section>
       <section class="wcSec" id="wcTr" hidden></section>
+      <section class="wcSec" id="wcOv" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
-      <section class="wcSec" id="wcTg" hidden></section>
       <p class="fmNote">${host.esc(I18N.t(targum ? 'Belegte Wortformen und Bestimmungen aus dem ETCBC Targum Corpus (CC BY-NC 4.0): Onkelos, Neofiti 1 und Pseudo-Jonathan zum Pentateuch. Die Fassungen zählen getrennt; gleich geschriebene Lexeme bleiben getrennt.' : greek ? 'Belege und Formen nach der Septuaginta-Morphologie lxx-morph (Seth Kushniryk, CC BY 4.0), den Wörtern der mitgelieferten Septuaginta-Fassungen zugeordnet (Tanach: CATSS-Text in hebräischer Zählung; deuterokanonische Bücher: Rahlfs). Richter (A und B), Daniel (Septuaginta und Theodotion), Tobit, Susanna und Bel stehen in zwei Fassungen und zählen je für sich; Kurzbedeutungen englisch (STEPBible).' : 'Belege und Formen nach dem Westminster Leningrad Codex (OSHB); gezählt sind vokalisierte Wörter mit diesem Lemma. Die Suche „Alle Stellen“ geht über das Schriftbild des Lemmas und kann gleich geschriebene Wörter mitfinden.'))}</p>`;
+    if (!greek && !targum) { // Verteilung wahlweise je 1000 Wörter des Buches (Jeremia führt sonst vor allem wegen seiner Länge)
+      host.loadPassageStats().then(ix => {
+        if (token !== wcToken || !ix || !ix.books) return;
+        const h4 = card.querySelector('.wcSec h4'); if (!h4) return;
+        const rel = ds.map(x => { const N = ix.books[x.book] && ix.books[x.book].N; return N ? x.n / N * 1000 : 0; }), mx = Math.max(1e-9, ...rel);
+        h4.insertAdjacentHTML('beforeend', ` <button type="button" class="wcLink wcNormB" aria-pressed="false">${host.esc(I18N.t('je 1000 Wörter'))}</button>`);
+        const btn = h4.querySelector('.wcNormB');
+        btn.onclick = () => {
+          const on = btn.getAttribute('aria-pressed') !== 'true'; btn.setAttribute('aria-pressed', String(on)); btn.classList.toggle('on', on);
+          card.querySelectorAll('.wcBar').forEach(b => { const i = ds.findIndex(x => x.book === b.dataset.b); if (i < 0) return; b.style.setProperty('--h', (on ? rel[i] / mx * 100 : ds[i].n / max * 100).toFixed(1)); b.setAttribute('aria-label', fmBook(ds[i].book) + ': ' + (on ? rel[i].toFixed(2) + ' ' + I18N.t('je 1000 Wörter') : ds[i].n)); });
+          const m = card.querySelector('.wcMax'); if (m) m.textContent = on ? mx.toFixed(1) + ' ‰' : wcNum(max);
+        };
+      }, () => {});
+    }
     if (!greek && !targum) {
       const lemma = fmCur.lemma;
       host.loadPassageStats().then(index => {
-        const root = window.Forms.rootInfo(index?.roots, lemma)?.root;
+        const rinfo = window.Forms.rootInfo(index?.roots, lemma), root = rinfo?.root;
         if (token !== wcToken || !root) return;
         const e = host.esc;
         host.$('#fmHead').insertAdjacentHTML('beforeend', `<div class="wcScope" role="group" aria-label="${e(I18N.t('Suchumfang'))}">
           <button type="button" data-wc-scope="lemma" aria-pressed="${!family}">${e(I18N.t('Dieses Wort'))}${family ? '' : ` <small>${wcNum(fmCur.mdl.total)}</small>`}</button>
-          <button type="button" data-wc-scope="family" aria-pressed="${!!family}">${e(I18N.t('Wurzel'))} <bdi lang="he">${e(root)}</bdi>${(() => { try { const ids = window.Forms.rootEntries(fmCur.D, index.roots).filter(([, r]) => r.root === root).map(([id]) => id), n = ids.reduce((a, id) => a + (window.Forms.model(fmCur.D, id)?.total || 0), 0); return n ? ` <small>${e(I18N.t('{} · {} Wörter', wcNum(n), wcNum(ids.length)))}</small>` : ''; } catch { return ''; } })()}</button></div>`);
+          <button type="button" data-wc-scope="family" aria-pressed="${!!family}">${e(I18N.t('Wurzel'))} <bdi lang="he">${e(root)}</bdi>${(() => { try { const ids = window.Forms.rootEntries(fmCur.D, index.roots).filter(([, r]) => r.root === root && r.lang === rinfo.lang).map(([id]) => id), n = ids.reduce((a, id) => a + (window.Forms.model(fmCur.D, id)?.total || 0), 0); return n ? ` <small>${e(I18N.t('{} · {} Wörter', wcNum(n), wcNum(ids.length)))}</small>` : ''; } catch { return ''; } })()}</button></div>`);
         if (!family) card.querySelector('.wcAct')?.insertAdjacentHTML('beforeend',
           `<button type="button" class="wcRoot" data-root="${host.esc(root)}">${host.esc(I18N.t('Nach Wurzel suchen'))} <bdi lang="he">${host.esc(root)}</bdi></button>`);
       }, () => {});
     }
     wcDicts(token);
+    if (!greek && !targum && !family) { wcColl(token); wcSynonyms(token); }
     if (greek) wcHeb(token);
     else if (!targum) {
       wcTrans(token);
       // Wiedergabe in Septuaginta, Targumim und Peschitta: als anklickbare Fassung an anderer Stelle (wcLxx/wcTgRen/wcPeshittaRen bleiben für spätere Nutzung erhalten)
-      if (!family) { wcQumran(token); wcTargum(token); }
+      if (!family) { wcQumran(token); } // Targum-Versliste („In den Targumim“) bewusst ausgeblendet; wcTargum bleibt im Code
     }
   }
   // Belegstellen als Zeilen je Buch (wie in der Formentabelle)
@@ -560,9 +577,14 @@ window.LibraryWordCards = (() => {
     const hue = id => { let h = 0; for (const c of String(id)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
     const snip = h => { const t = String(h).replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim(); return t.length > 190 ? t.slice(0, 190).replace(/\s+\S*$/, '') + ' …' : t; };
     const entry = x => `<details class="wcDE"><summary><b dir="auto"${/[\u0710-\u074f]/u.test(x.head)?' lang="syr"':''}>${host.esc(x.head)}</b> <span class="snip" dir="ltr">${host.heFix(snip(x.html))}</span></summary><div class="dbody" dir="ltr">${host.heFix(/Gesenius/.test(x.dict || '') && window.GAbk ? window.GAbk.mark(x.html) : window.GreekAbbreviations?window.GreekAbbreviations.mark(x.html,x.dict):x.html)}</div></details>`;
+    const myNum = !greek && !targum && !syriac ? parseInt(String(fmCur.lemma || '').replace(/^\D+/, ''), 10) : NaN;
+    const strongOf = x => { const m = /^\s*H(\d+)/.exec(String(x.head || '').replace(/<[^>]+>/g, '')); return m ? +m[1] : null; };
     done([...by.values()].map(d => {
       const pic = host.portraitOf(d.name);
-      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Reiter „Wörterbuch“ öffnen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}</div>`;
+      // BDB nennt die Strong-Nummer im Stichwort: Einträge zu anderen gleich geschriebenen Wörtern (z. B. דָּבָר „Pest“ statt „Wort“) stehen eingeklappt am Ende
+      const mine = Number.isFinite(myNum) ? d.xs.filter(x => strongOf(x) === myNum) : [], oth = mine.length ? d.xs.filter(x => strongOf(x) !== null && strongOf(x) !== myNum) : [];
+      if (oth.length) d = { ...d, xs: d.xs.filter(x => !oth.includes(x)), oth };
+      return `<div class="wcD" style="--dh:${hue(d.id)}"><div class="wcDH"><span>${pic ? `<img class="vpic" src="portraits/${encodeURIComponent(pic.img)}" alt="" data-title="${host.esc(pic.name || '')}" loading="lazy">` : ''}${host.esc(d.name)}</span><button type="button" class="wcDGo" data-q="${host.esc(d.xs[0].query||lem[0])}" data-id="${host.esc(d.id)}" data-name="${host.esc(d.name)}" title="${host.esc(I18N.t('Im Reiter „Wörterbuch“ öffnen'))}">↗ ${host.esc(I18N.t('Wörterbuch'))}</button></div>${d.xs.slice(0, 3).map(entry).join('')}${d.xs.length > 3 ? `<div class="wcDMore" hidden>${d.xs.slice(3).map(entry).join('')}</div><button type="button" class="fmAll wcDMoreB" data-n="${d.xs.length - 3}">${host.esc(I18N.t('+ {} weitere', d.xs.length - 3))}</button>` : ''}${d.oth ? `<details class="wcDOth"><summary>${host.esc(I18N.t('Andere gleich geschriebene Wörter'))} <small>${d.oth.length}</small></summary>${d.oth.map(entry).join('')}</details>` : ''}</div>`;
     }).join(''));
   }
   async function wcSyriacMentions(token){
@@ -669,6 +691,10 @@ window.LibraryWordCards = (() => {
       const vt = a.dataset.gvt;
       return { vt: vt ? '^' + vt.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$' : '^Septuaginta', rtl: false, label: 'Septuaginta', greek: fmCur.lemma };
     }
+    if (a.closest('#wcQum') && fmCur?.lem) { // Qumran-Zeile: Wort mit dem Lemma der Karte markieren
+      const qk = String(fmCur.lem[0]).replace(/[^\u05D0-\u05EA]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+      return { vt: '^Qumran', rtl: true, label: 'Qumran', qumKey: qk };
+    }
     const k = a.closest('#fmBody') ? (fmTrData ? fmTrCur() : 'off') : a.closest('#wcBody') ? (wcTrLive() ? wcTrLive().cur : 'off') : 'off';
     if(WC_TR_HEX.has(k))return {lem:a.dataset.sameLemma||fmCur?.lemma};
     const sameLemma=a.dataset.sameLemma;
@@ -752,9 +778,73 @@ window.LibraryWordCards = (() => {
     const box = host.$('#wcTr'); if (token !== wcToken || !box) return;
     let pick = null; try { pick = localStorage.getItem('wcTrSrc'); } catch { /* egal */ }
     wcTrState = { src: R.src, keys: R.keys, cur: R.keys.includes(pick) ? pick : wcDefaultSource(R.keys), open: null, IR: R.IR, f: {}, lemma, family, sis: sis.length > 1 ? sis : [], allRows: false, refLim: 12, base: lemma, tok: token };
+    const wasRest = !!(fmRest && fmRest.token === token);
     if (fmRest && fmRest.token === token) { fmRestTr(fmRest.h); fmRest = null; } // Zurück/Vor: Fassung, Homonym, Filter und aufgeklappte Zeile des Verlaufseintrags
     if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
-    box.hidden = false; wcTrRender();
+    box.hidden = false;
+    wcTrRender(); wcOverview(token, R);
+  }
+  // Nr. 9: Wortfeld – andere hebräische Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt (Überschneidung der Wiedergaben: Σ min(Anteil dieses Wortes, Anteil des anderen))
+  async function wcSynonyms(token) {
+    const box = host.$('#wcSyn'); if (!box) return;
+    const X = await loadLxx(); if (token !== wcToken || !X || !host.$('#wcSyn')) return;
+    const L = fmCur.lemma, LEM = window.OSHB_LEMMAS || {}, parse = str => { const [tot, , l] = String(str).split('|'); return { tot: +tot, m: new Map(String(l || '').split(',').filter(Boolean).map(x => { const i = x.lastIndexOf(':'); return [x.slice(0, i), +x.slice(i + 1)]; })) }; };
+    if (!X.lem[L]) { box.hidden = true; return; }
+    const A = parse(X.lem[L]), sc = new Map();
+    for (const [g, n] of A.m) {
+      const row = X.gr[g]; if (!row) continue;
+      for (const x of String(row.split('|')[2] || '').split(',').filter(Boolean)) {
+        const i = x.lastIndexOf(':'), h = x.slice(0, i); if (h === L || !LEM[h] || !X.lem[h]) continue;
+        const H = parse(X.lem[h]); if (H.tot < 8) continue;
+        const v = Math.min(n / A.tot, (H.m.get(g) || 0) / H.tot), e = sc.get(h) || { s: 0, best: null, bs: 0 };
+        e.s += v; if (v > e.bs) { e.bs = v; e.best = g; } sc.set(h, e);
+      }
+    }
+    const top = [...sc.entries()].filter(([, e]) => e.s >= 0.12).sort((a, b) => b[1].s - a[1].s).slice(0, 8);
+    if (!top.length) { box.hidden = true; return; }
+    const e = host.esc;
+    box.innerHTML = `<h4>${e(I18N.t('Wortfeld'))} <small>${e(I18N.t('Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt'))}</small></h4><div class="wcSynL">${top.map(([h, x]) => { const l = LEM[h], g = I18N.lang === 'de' && l[2] ? l[2] : l[1]; return `<button type="button" class="wcHL wcSy" data-hl="${e(h)}" title="${e(I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(l[0])}</bdi> ${e(g)} <small>${Math.round(x.s * 100)} % · <bdi lang="grc">${e(x.best)}</bdi></small></button>`; }).join('')}</div><p class="muted wcLxN">${e(I18N.t('Je höher der Prozentsatz, desto mehr gleiche griechische Wiedergaben. Aramäische Entsprechungen und Wörter, die nur in einem Teil der Fälle dasselbe Wort treffen, können dabei sein; das ist keine Synonymenliste im strengen Sinn.'))}</p>`;
+    box.hidden = false;
+  }
+  // Nr. 4: Wortverbindungen im Status constructus (Nomen + folgendes Nomen) aus dem Westminster-Text (Index tools/oshb/build_colloc.py)
+  const loadColloc = () => collocP || (collocP = lazyScript('oshb-colloc.js', () => window.OSHB_COLLOC).catch(() => { collocP = null; return null; }));
+  let collocP = null;
+  async function wcColl(token) {
+    const box = host.$('#wcColl'); if (!box) return;
+    const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;
+    const list = C[fmCur.lemma]; if (!list || !list.length) { box.hidden = true; return; }
+    const e = host.esc, LEM = window.OSHB_LEMMAS || {};
+    const chip = ([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; };
+    const SHOW = 10;
+    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.slice(0, SHOW).map(chip).join('')}</div>${list.length > SHOW ? `<details class="wcCoMore"><summary>${e(I18N.t('+ {} weitere', list.length - SHOW))}</summary><div class="fmRL wcCoL">${list.slice(SHOW).map(chip).join('')}</div></details>` : ''}`;
+    box.hidden = false;
+  }
+  // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
+  function wcOverview(token, R) {
+    const box = host.$('#wcOv'); if (!box || token !== wcToken) return;
+    const keys = R.keys.filter(k => R.src[k] && R.src[k].total >= 1 && R.src[k].labels && !R.src[k].grouped);
+    if (keys.length < 2) { box.hidden = true; return; }
+    const COL = ['#4c78a8', '#e6783c', '#3aa07b', '#d6a21e', '#b45f9a'], e = host.esc;
+    const rows = keys.map(k => {
+      const D = R.src[k], by = new Map();
+      for (const c of D.cells) { const L = D.labels[c.g], name = !L || L.other ? I18N.t('Andere') : String(L.forms[0]); by.set(name, (by.get(name) || 0) + c.n); }
+      const list = [...by.entries()].sort((a, b) => (b[0] === I18N.t('Andere')) - (a[0] === I18N.t('Andere')) || b[1] - a[1]).filter(([n]) => n !== I18N.t('Andere')).concat([...by.entries()].filter(([n]) => n === I18N.t('Andere')));
+      const top = list.slice(0, 5), rest = D.total - top.reduce((a, x) => a + x[1], 0), dir = RTL(D.lang) ? 'rtl' : 'ltr';
+      const pct = n => (n / D.total * 100 < 1 ? '< 1' : Math.round(n / D.total * 100)) + ' %';
+      const seg = top.map(([n, c], i) => `<i style="flex:${c};background:${COL[i]}" title="${e(n + ' ' + pct(c))}"></i>`).join('') + (rest > 0 ? `<i style="flex:${rest};background:#999" title="${e(I18N.t('Andere') + ' ' + pct(rest))}"></i>` : '');
+      const txt = top.slice(0, 3).map(([n, c], i) => `<span><b style="color:${COL[i]}">●</b> <bdi lang="${D.lang}" dir="${dir}">${e(n)}</bdi> ${pct(c)}</span>`).join(' · ');
+      return `<div class="wcOvR"><span class="wcOvN">${e(I18N.t(WC_TR_LABEL[k]).replace(/ \(.*$/, ''))} <small>${wcNum(D.total)}</small></span><div class="wcOvB">${seg}</div><div class="wcOvT">${txt}</div></div>`;
+    }).join('');
+    box.innerHTML = `<details><summary><b>${e(I18N.t('Übersetzer im Vergleich'))}</b> <small>${e(I18N.t('Balken = Anteil der häufigsten Wiedergaben je Quelle'))}</small></summary><div class="wcOv">${rows}</div></details>`;
+    box.hidden = false;
+  }
+  // Nr. 10: Karte als Text (z. B. für ein Arbeitsblatt) in die Zwischenablage
+  async function wcCopyText() {
+    const parts = [host.$('#fmHead').innerText.replace(/\n{2,}/g, '\n').trim()];
+    host.$$('#wcBody .wcSec').forEach(sec => { if (sec.hidden || sec.id === 'wcDict' || sec.id === 'wcQum' || !sec.offsetParent) return; const t = sec.innerText.replace(/\n{3,}/g, '\n\n').trim(); if (t) parts.push(t); });
+    const text = parts.join('\n\n');
+    try { await navigator.clipboard.writeText(text); } catch { return false; }
+    return true;
   }
   // Verse (Buch*1000000 + Kapitel*1000 + Vers), in denen eine Fassung das Lemma einzeln wiedergibt – für den Vergleich zweier Fassungen
   function wcTrVerses(S, k) {
@@ -877,7 +967,7 @@ window.LibraryWordCards = (() => {
     const lab = g => g.other ? I18N.t('Andere') : g.forms[0];
     // Einzelbelege: Wiedergaben mit nur einem Beleg zusammengefasst (wenn es genug sind und daneben noch andere stehen)
     const ones = gs.filter(g => g.n === 1 && !g.other), fold = !WC_TR_HEX.has(S.cur) && ones.length >= 3 && ones.length < gs.length;
-    const main = fold ? gs.filter(g => g.n !== 1 || g.other) : gs, CAP = 20;
+    const main = fold ? gs.filter(g => g.n !== 1 || g.other) : gs, CAP = 8;
     const shown = S.allRows ? main : main.slice(0, CAP);
     // abweichende Deutung: dieselbe Grundform ist bei einem gleich geschriebenen Lemma deutlich häufiger -> die Fassung liest hier wohl das andere Wort
     const sisIdx = S.sis.filter(s => s.id !== S.lemma && s.src[S.cur]).map(s => { const d = s.src[S.cur], m = new Map(); d.cells.forEach(c => { const L = d.labels[c.g]; if (L && !L.other) m.set(L.forms[0], (m.get(L.forms[0]) || 0) + c.n); }); return { id: s.id, m, total: d.total }; });
@@ -1503,6 +1593,7 @@ window.LibraryWordCards = (() => {
     const tf = e.target.closest('.wcTrFV[data-dim]'); if (tf) { fmStep(() => wcTrFilt(tf.dataset.dim, tf.dataset.val)); return; }
     const th = e.target.closest('.wcTrHm[data-lem]'); if (th) { wcTrLemma(th.dataset.lem); return; }
     if (e.target.closest('.wcTrMoreB')) { wcTrMore = !wcTrMore; try { localStorage.setItem('wcTrMore', wcTrMore ? '1' : '0'); } catch { /* egal */ } wcTrRender(); return; }
+    const cp = e.target.closest('.wcCopy'); if (cp) { wcCopyText().then(ok => { const t0 = cp.textContent; cp.textContent = I18N.t(ok ? 'Kopiert ✓' : 'Kopieren nicht möglich'); setTimeout(() => { cp.textContent = t0; }, 1800); }); return; }
     if (e.target.closest('.wcTrAllRows')) { if (wcTrState) { wcTrState.allRows = true; wcTrRender(); } return; }
     const tm = e.target.closest('.wcTrMoreRefs[data-to]'); if (tm) { if (wcTrState) { wcTrState.refLim = +tm.dataset.to; wcTrRender(); } return; }
     const tr = e.target.closest('.wcTrR.can[data-g]'); if (tr && !e.target.closest('a')) { wcTrRefs(tr.dataset.g); return; }

@@ -458,6 +458,20 @@ window.LibraryLinks = (() => {
           for(const [start,stop] of ranges){fragment.append(document.createTextNode(text.slice(end,start)));const mark=document.createElement('span');mark.className='pvhl';mark.textContent=text.slice(start,stop);fragment.append(mark);end=stop;}
           fragment.append(document.createTextNode(text.slice(end)));child.replaceChildren(fragment);
         }
+        if(pick?.qumKey)for(const part of hov.querySelectorAll('.pvp[data-vt]')){ // Qumran (reiner Konsonantentext): Wörter, die das Lemma tragen (ggf. mit Präfix/Suffix)
+          if(!/^Qumran/.test(part.dataset.vt||''))continue;
+          const key=pick.qumKey,walker=document.createTreeWalker(part,NodeFilter.SHOW_TEXT),nodes=[];
+          while(walker.nextNode())nodes.push(walker.currentNode);
+          for(const node of nodes){
+            const text=node.nodeValue,fr=document.createDocumentFragment();let end=0,any=false;
+            for(const m of text.matchAll(/[\u05D0-\u05EA]+/g)){
+              const sk=m[0].replace(/[ךםןףץ]/g,c=>'כמנפצ'['ךםןףץ'.indexOf(c)]);
+              if(!sk.includes(key)||sk.length>key.length+4)continue;
+              fr.append(document.createTextNode(text.slice(end,m.index)));const mk=document.createElement('span');mk.className='pvhl';mk.textContent=m[0];fr.append(mk);end=m.index+m[0].length;any=true;
+            }
+            if(any){fr.append(document.createTextNode(text.slice(end)));node.replaceWith(fr);}
+          }
+        }
         if (pick && pick.lem) pvMark(hov, ref, pick.lem, pick);
         if (pick && pick.greek) pvMarkGreek(hov, ref, pick.greek);
         if (pick && pick.targum) hov.querySelectorAll('.wt[data-l]').forEach(w => { if (w.dataset.l === pick.targum) w.classList.add('pvhl'); });
