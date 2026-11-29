@@ -19,21 +19,21 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 3295 vowel signs on 11442 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 3296 vowel signs on 11442 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "0e21c7f586f96c1a38bddefd9812c3cd8e1d0c234e849242c135ec451e767f8b",
+    "decisionsSha256": "bcfc1211feff99d9925413a9398fbc414a66a5a3684ecd28300a37ba63110b05",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 11442,
-    "decided": 3338,
-    "pointed": 3295,
+    "decided": 3339,
+    "pointed": 3296,
     "checkedNone": 43,
     "byReviewer": 325,
     "byClaude": 0,
-    "byAuto": 2789,
+    "byAuto": 2790,
     "byRule": 183,
     "byModel": 41,
     "wordsWithDecision": 1946
@@ -90,7 +90,7 @@
       "גפן ש היתה נְטועה בַגת או בַנקע נותְנין לָה עֲבודתָה וזורע את הַמותָר רֶ' יוסֵה אוֹמֵ' אִם אין שָם אַרְבַע אמות לא יָבִיא זֶרַע לשָם הַבית שֶבַכרֶם זורעין בתוכו",
       "הנוטֵעַ יָרק בכֶרֶם או המקיים הֲרי זה מְקַדֵש ארְבָעים וחָמֵש גפנים אמָתַיי בִזְמַן שהֵן נטועות עַל אַרבע ארְבַע או עַל חמש חמש הָיו נְטועות על שש שש או עַל שבַע שֶבַע הרי זֶה מקדש נ׳א׳ שש עשרה אמָה לכָל הרוח עגולות אֲבָל לא מרובָעות",
       "הרואה ירָק בַכֶרֶם ואָמַ' כשאגיע לו אֶלקטֶנו מותָר כשֶאחְזור אלְקְטֶנו אִם הוסִיף במאתים אָסור",
-      "הַיָה עובֵר בכרֶם וְנָפלו מִמנו זְרָעים או שיָצאו עִם הַזְבָלִים או עִם הַמים הַזורֵעַ וסיערתו הָרוח לאחריו מותָר וסיעַתו הרוח לפניו רֶ' עֲקִיבה אוֹמֵ' אם עַשָבִים יופַךְ אם אָביב ינַפֵץ אִם הֵבִיאָה דָגָן תִידָלק",
+      "הַיָה עובֵר בכרֶם וְנָפלו מִמנו זְרָעים או שיָצאו עִם הַזְבָלִים או עִם הַמים הַזורֵעַ וסיערתו הָרוחַ לאחריו מותָר וסיעַתו הרוח לפניו רֶ' עֲקִיבה אוֹמֵ' אם עַשָבִים יופַךְ אם אָביב ינַפֵץ אִם הֵבִיאָה דָגָן תִידָלק",
       "המְקַיים קוצִים בַכרֶם רֶ' אליע' או' קִידֵש וַחֲכָמ' או' לא קידֵש אֶלא דָבָר שֶכָמוהו מְקיימים האֵירוס וְהַקִיסוס וְשושַנת הַמֶלֶךְ וְכָל מין זְרעִים אֵינָן כלאַיִם בכֶרֶם הַקנְבֵס רֶ' טַרפון אוֹמֵ' אֵינו כִלְאַיִם בכרם וַחֲכָמ' או' כִלְאַיִם וְהַקִינְרָס כלְאַים בכֶרֶם"
     ],
     [
