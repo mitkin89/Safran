@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Feste Wendungen (Kollokationen) je Westminster-Lemma: Paare unmittelbar benachbarter Inhaltswörter
-(Nomen, Verb, Adjektiv, Eigenname) im selben Vers, gezählt im mitgelieferten Westminster Leningrad Codex.
+"""Wortverbindungen im Status constructus je Westminster-Lemma: ein Nomen im Constructus und das unmittelbar folgende
+Nomen oder der folgende Eigenname (דְּבַר־יְהוָה, בֵּית־אֵל), gezählt im mitgelieferten Westminster Leningrad Codex.
 
 Schreibt oshb-colloc.js: window.OSHB_COLLOC = {lemma: [[side, other, count, surface, ref], ...]}
-  side 'r' = der andere steht rechts (davor-Wort ist dieses Lemma), 'l' = links; surface = häufigste Schreibung
+  side 'r' = dieses Lemma steht im Constructus, der andere folgt, 'l' = dieses Lemma ist das folgende Wort; surface = häufigste Schreibung
   des Paares (ohne Akzente, mit Vokalen, Maqaf bleibt); ref = erste Fundstelle.
 Aufruf: python3 tools/oshb/build_colloc.py
 """
@@ -20,6 +20,10 @@ def pos_of(m):
     if seg.startswith('Np'): return 'Np'
     return seg[0]
 
+def state_of(m):  # Zustand des Hauptwortes bei Nomen: a absolut, c Constructus, d bestimmt
+    seg = m[1:].split('/')[-1]
+    return seg[-1] if seg.startswith('N') and len(seg) >= 5 and not seg.startswith('Np') else ''
+
 for e in manifest['items']:
     if not (e.get('versionTitle') or '').startswith('Westminster'): continue
     doc = json.loads((root / 'bundled' / e['rel']).read_text(encoding='utf-8'))
@@ -27,10 +31,10 @@ for e in manifest['items']:
         for vi, verse in enumerate(ch):
             ws = []
             for m in SPAN.finditer(verse):
-                ws.append((m.group(1).split('/')[-1], pos_of(m.group(2)), ACC.sub('', m.group(3)), m.start(), m.end()))
+                ws.append((m.group(1).split('/')[-1], pos_of(m.group(2)), ACC.sub('', m.group(3)), m.start(), m.end(), state_of(m.group(2))))
             for i in range(len(ws) - 1):
                 a, b = ws[i], ws[i + 1]
-                if a[1] not in ('N', 'Np', 'V', 'A') or b[1] not in ('N', 'Np', 'V', 'A') or a[0] == b[0]: continue
+                if a[1] != 'N' or a[5] != 'c' or b[1] not in ('N', 'Np') or a[0] == b[0]: continue
                 glue = verse[a[4]:b[3]]
                 sep = '־' if '־' in glue else ' '
                 k = (a[0], b[0])

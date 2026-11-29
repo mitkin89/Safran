@@ -451,7 +451,6 @@ window.LibraryWordCards = (() => {
     const tf = F.topForms(mdl, 8);
     const chip = x => `<button type="button" class="fmF${x.pre ? ' pre' : ''}${cur && (!x.lemma || x.lemma === fmCur.lemma) && cur.form === x.f ? ' cur' : ''}" data-i="${x.i}"><span lang="${targum ? 'arc' : greek ? 'grc' : 'he'}" dir="${greek ? 'ltr' : 'rtl'}">${host.esc(x.f)}</span><small>${wcNum(x.n)}×</small>${x.lemma ? `<small class="wcFormLemma" dir="auto">${host.esc(wcLemmaLabel(x.lemma))}</small>` : ''}</button>`;
     card.innerHTML = `<div class="wcAct"><button type="button" class="wcAll" title="${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : targum ? 'Alle Stellen dieses Wortes' : greek ? 'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)' : 'Startet die Suche nach diesem Wort im hebräischen Tanach (Treffer „Alle Formen“)'))}">${host.esc(I18N.t(family ? 'Alle Stellen dieser Wurzel' : 'Alle Stellen dieses Wortes'))} <small>${wcNum(mdl.total)}</small></button>${greek || targum ? '' : `<button type="button" class="wcCopy" title="${host.esc(I18N.t('Kopiert Kopf, Verteilung, Formen und Übersetzungen als Text, z. B. für ein Arbeitsblatt'))}">${host.esc(I18N.t('Als Text kopieren'))}</button>`}</div>
-      <section class="wcSec" id="wcMean" hidden></section>
       <section class="wcSec"><h4>${host.esc(I18N.t(targum ? 'Verteilung in den Targumim' : greek ? 'Verteilung in der Septuaginta' : 'Verteilung im Tanach'))} <small>${host.esc(greek || targum ? I18N.t('{} Belege in {} von {} Büchern', wcNum(mdl.total), nb, ds.length) : I18N.t('{} Belege in {} von 39 Büchern', wcNum(mdl.total), nb))}</small></h4>
         <div class="wcChart">${window.WordCardChart.controls()}<div class="wcChartViewport"><div class="wcPlot"><span class="wcMax">${wcNum(max)}</span>${groups.map(g => `<div class="wcGrp" style="flex:${g.part.length}"><div class="wcBars">${g.part.map(bar).join('')}</div><div class="wcAx">${host.esc(I18N.t(g.name))}</div></div>`).join('')}</div></div><div class="wcTip" hidden></div></div>
         <div class="wcTop"><span class="muted">${host.esc(I18N.t('Am häufigsten:'))}</span> ${top.map(x => `<a data-b="${host.esc(x.book)}">${host.esc(fmBook(x.book))}</a> <small>${wcNum(x.n)}</small>`).join(' · ')} <span class="muted wcHint">· ${host.esc(I18N.t('Klick auf einen Balken zeigt die Stellen des Buches'))}</span></div>
@@ -783,7 +782,7 @@ window.LibraryWordCards = (() => {
     if (fmRest && fmRest.token === token) { fmRestTr(fmRest.h); fmRest = null; } // Zurück/Vor: Fassung, Homonym, Filter und aufgeklappte Zeile des Verlaufseintrags
     if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
     box.hidden = false;
-    wcTrRender(); wcOverview(token, R); wcMeanings(token, R);
+    wcTrRender(); wcOverview(token, R);
   }
   // Nr. 9: Wortfeld – andere hebräische Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt (Überschneidung der Wiedergaben: Σ min(Anteil dieses Wortes, Anteil des anderen))
   async function wcSynonyms(token) {
@@ -807,7 +806,7 @@ window.LibraryWordCards = (() => {
     box.innerHTML = `<h4>${e(I18N.t('Wortfeld'))} <small>${e(I18N.t('Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt'))}</small></h4><div class="wcSynL">${top.map(([h, x]) => { const l = LEM[h], g = I18N.lang === 'de' && l[2] ? l[2] : l[1]; return `<button type="button" class="wcHL wcSy" data-hl="${e(h)}" title="${e(I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(l[0])}</bdi> ${e(g)} <small>${Math.round(x.s * 100)} % · <bdi lang="grc">${e(x.best)}</bdi></small></button>`; }).join('')}</div><p class="muted wcLxN">${e(I18N.t('Je höher der Prozentsatz, desto mehr gleiche griechische Wiedergaben. Aramäische Entsprechungen und Wörter, die nur in einem Teil der Fälle dasselbe Wort treffen, können dabei sein; das ist keine Synonymenliste im strengen Sinn.'))}</p>`;
     box.hidden = false;
   }
-  // Nr. 4: feste Wendungen – häufige Nachbarwörter im Westminster-Text (Index tools/oshb/build_colloc.py)
+  // Nr. 4: Wortverbindungen im Status constructus (Nomen + folgendes Nomen) aus dem Westminster-Text (Index tools/oshb/build_colloc.py)
   const loadColloc = () => collocP || (collocP = lazyScript('oshb-colloc.js', () => window.OSHB_COLLOC).catch(() => { collocP = null; return null; }));
   let collocP = null;
   async function wcColl(token) {
@@ -815,28 +814,7 @@ window.LibraryWordCards = (() => {
     const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;
     const list = C[fmCur.lemma]; if (!list || !list.length) { box.hidden = true; return; }
     const e = host.esc, LEM = window.OSHB_LEMMAS || {};
-    box.innerHTML = `<h4>${e(I18N.t('Feste Wendungen'))} <small>${e(I18N.t('häufige Verbindungen mit dem Nachbarwort im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.map(([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; }).join('')}</div>`;
-    box.hidden = false;
-  }
-  // Nr. 3: Bedeutungsübersicht aus den deutschen Übersetzungen: die häufigsten Wiedergaben über alle Übersetzer, je mit Anteil, Zahl der Übersetzer und einem Beispielvers
-  function wcMeanings(token, R) {
-    const box = host.$('#wcMean'); if (!box || token !== wcToken || fmCur.family) return;
-    const keys = R.keys.filter(k => R.src[k] && R.src[k].lang === 'de' && !R.src[k].grouped && R.src[k].total >= 5);
-    if (keys.length < 2) { box.hidden = true; return; }
-    const books = R.IR && R.IR.books || [], by = new Map(); let tot = 0;
-    for (const k of keys) {
-      const D = R.src[k];
-      for (const c of D.cells) {
-        const L = D.labels[c.g]; if (!L || L.other) continue;
-        const name = String(L.forms[0]); if (!name || name === '*') continue;
-        let m = by.get(name); if (!m) by.set(name, m = { n: 0, srcs: new Set(), ref: null });
-        m.n += c.n; m.srcs.add(k); tot += c.n;
-        const r0 = !m.ref && c.refs ? unB36(c.refs)[0] : null; if (r0 && books[Math.floor(r0 / 1e6)]) { const num = r0; m.ref = books[Math.floor(num / 1e6)] + ' ' + (Math.floor(num / 1000) % 1000) + ':' + (num % 1000); }
-      }
-    }
-    const top = [...by.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 5); if (!top.length || !tot) { box.hidden = true; return; }
-    const e = host.esc, pct = n => (n / tot * 100 < 1 ? '< 1' : Math.round(n / tot * 100)) + ' %';
-    box.innerHTML = `<h4>${e(I18N.t('Bedeutungen in den Übersetzungen'))} <small>${e(I18N.t('häufigste Wiedergaben in {} deutschen Übersetzungen', keys.length))}</small></h4><div class="wcMn">${top.map(([name, m]) => `<span class="wcMnI"><b dir="auto">${e(name)}</b> <small>${pct(m.n)} · ${e(I18N.t('{} von {} Übers.', m.srcs.size, keys.length))}</small>${m.ref ? ` <a data-ref="${e(m.ref)}">${e(fmBook(m.ref.replace(/ \d+:\d+$/, '')) + m.ref.replace(/^.* (\d+:\d+)$/, ' $1'))}</a>` : ''}</span>`).join('')}</div>`;
+    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.map(([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; }).join('')}</div>`;
     box.hidden = false;
   }
   // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
