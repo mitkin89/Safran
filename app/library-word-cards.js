@@ -689,6 +689,10 @@ window.LibraryWordCards = (() => {
       const vt = a.dataset.gvt;
       return { vt: vt ? '^' + vt.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$' : '^Septuaginta', rtl: false, label: 'Septuaginta', greek: fmCur.lemma };
     }
+    if (a.closest('#wcQum') && fmCur?.lem) { // Qumran-Zeile: Wort mit dem Lemma der Karte markieren
+      const qk = String(fmCur.lem[0]).replace(/[^\u05D0-\u05EA]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
+      return { vt: '^Qumran', rtl: true, label: 'Qumran', qumKey: qk };
+    }
     const k = a.closest('#fmBody') ? (fmTrData ? fmTrCur() : 'off') : a.closest('#wcBody') ? (wcTrLive() ? wcTrLive().cur : 'off') : 'off';
     if(WC_TR_HEX.has(k))return {lem:a.dataset.sameLemma||fmCur?.lemma};
     const sameLemma=a.dataset.sameLemma;
