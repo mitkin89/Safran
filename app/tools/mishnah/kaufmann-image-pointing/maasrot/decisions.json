@@ -19862,6 +19862,39 @@
    "letter": "פ",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 99,
+   "ref": "2:3",
+   "folio": "030r",
+   "wordIndex": 0,
+   "originalWord": "המעלה",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 124,
+   "ref": "2:5",
+   "folio": "030r",
+   "wordIndex": 31,
+   "originalWord": "מעשה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 278,
+   "ref": "5:7",
+   "folio": "032r",
+   "wordIndex": 4,
+   "originalWord": "הערימה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

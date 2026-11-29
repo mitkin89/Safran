@@ -64896,6 +64896,17 @@
    "letter": "ל",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 607,
+   "ref": "13:3",
+   "folio": "047r",
+   "wordIndex": 1,
+   "originalWord": "בחמתו",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

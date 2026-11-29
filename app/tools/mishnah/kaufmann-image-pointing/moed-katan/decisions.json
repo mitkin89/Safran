@@ -10181,6 +10181,28 @@
    "letter": "ר",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 52,
+   "ref": "1:10",
+   "folio": "083v",
+   "wordIndex": 4,
+   "originalWord": "מעשה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 124,
+   "ref": "3:5",
+   "folio": "084r",
+   "wordIndex": 15,
+   "originalWord": "לרגל",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

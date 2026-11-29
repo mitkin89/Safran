@@ -32084,6 +32084,28 @@
    "letter": "ל",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 132,
+   "ref": "2:7",
+   "folio": "014r",
+   "wordIndex": 15,
+   "originalWord": "ושלחבירו",
+   "letterIndex": 3,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 316,
+   "ref": "4:4",
+   "folio": "015r",
+   "wordIndex": 21,
+   "originalWord": "הרי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

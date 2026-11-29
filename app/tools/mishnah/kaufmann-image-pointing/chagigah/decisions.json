@@ -11736,6 +11736,28 @@
    "letter": "ל",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 51,
+   "ref": "1:8",
+   "folio": "082r",
+   "wordIndex": 11,
+   "originalWord": "וחגיגות",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 66,
+   "ref": "2:2",
+   "folio": "082r",
+   "wordIndex": 13,
+   "originalWord": "פרחיה",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

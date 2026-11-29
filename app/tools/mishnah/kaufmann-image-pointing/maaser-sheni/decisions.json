@@ -27736,6 +27736,17 @@
    "letter": "ב",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 433,
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 38,
+   "originalWord": "לאבותינו",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

@@ -20423,6 +20423,28 @@
    "letter": "ב",
    "vowel": "tsere",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 275,
+   "ref": "6:10",
+   "folio": "012v",
+   "wordIndex": 16,
+   "originalWord": "ואני",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 317,
+   "ref": "7:4",
+   "folio": "012v",
+   "wordIndex": 13,
+   "originalWord": "ועשרה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

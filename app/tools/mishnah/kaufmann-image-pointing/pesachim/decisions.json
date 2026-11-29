@@ -43482,6 +43482,50 @@
    "letter": "ר",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 372,
+   "ref": "5:8",
+   "folio": "058v",
+   "wordIndex": 30,
+   "originalWord": "חכמים",
+   "letterIndex": 0,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 525,
+   "ref": "7:4",
+   "folio": "059v",
+   "wordIndex": 27,
+   "originalWord": "לאכילה",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 746,
+   "ref": "9:8",
+   "folio": "060v",
+   "wordIndex": 28,
+   "originalWord": "הכהנים",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 771,
+   "ref": "9:9",
+   "folio": "061r",
+   "wordIndex": 117,
+   "originalWord": "מלעשות",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

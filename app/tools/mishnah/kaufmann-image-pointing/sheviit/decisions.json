@@ -38240,6 +38240,17 @@
    "letter": "ש",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 215,
+   "ref": "3:10",
+   "folio": "020r",
+   "wordIndex": 32,
+   "originalWord": "יעשה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

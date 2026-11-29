@@ -19,24 +19,24 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 6432 vowel signs on 21818 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 6433 vowel signs on 21818 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "a03c2c15335de2e7372e6dcb867d99e125c4cb9947100f79e0c28d43ef801e4b",
+    "decisionsSha256": "ce0f1025541bf1a2fab27a1334dee61a4a20191e13e139cb6919efba2f577c6e",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 21818,
-    "decided": 6442,
-    "pointed": 6432,
+    "decided": 6443,
+    "pointed": 6433,
     "checkedNone": 10,
     "byReviewer": 352,
     "byClaude": 0,
     "byAuto": 5799,
     "byRule": 88,
-    "byModel": 203,
-    "wordsWithDecision": 3672
+    "byModel": 204,
+    "wordsWithDecision": 3673
   },
   "text": [
     [
@@ -142,7 +142,7 @@
     [
       "רֶ' אליעזר או' הָאורג שְלושה חוטִים כתְחִילה ואֶחד על הארִיג חַייב וחכ' אומ' בֵין בַתִחִילה בֵין בסוף שיעורו בשְני חוטִים",
       "העושֵה שְנֵי בתֵי נִירִים בנירַיִים ובַקירוס ובנפה ובכברה ובַסָל חַייב התופר שְתי תפִירות וְהַקורֵיע על מנַת לִתפור שתי תְפירות",
-      "הקורעַ בחמתו וְעל מֵתו כָל הַמקלקְלִים פְטורִים והמקלקל על מְנַת לְתַקן שיעורו כמתקן",
+      "הקורעַ בחֲמתו וְעל מֵתו כָל הַמקלקְלִים פְטורִים והמקלקל על מְנַת לְתַקן שיעורו כמתקן",
       "שֵעור הַמְלַבן וְהמְנפס הַצובֵיע והטווה שיעורו כמְלוא רוחַב הַסִיט כַפול הָאורֵיג שני חוטִים שֵיעורו כִמְלוא הסִיט",
       "רֶ' יְהודה או' הצד צִיפור לַמִגְדל וצבי לַביִת חַיָיב וחכמ' אומ' צִיפור לַמִגְדל וצבִי לַגִנה וְלֶחָצר ולביברים רַבַן שִמְעון בֶן גמליא' או' לא כָל הביברים שָווים זה הַכְלָל כל המְחוסר צידה פטור וְשֶאֵינו מְחוסר צידָה חייב",
       "צְבִי שנִיכנַס לבַיִת נָעַל אֶחָד בְפָניו חייב אִם נָעֲלו שְנַיִם פְטורִים לא יכול אחד לִנעול וְנעלו שְנַיִם חייבים רֶ' שִמְעון פוטֵר",

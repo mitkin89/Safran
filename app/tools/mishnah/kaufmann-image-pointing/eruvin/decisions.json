@@ -46811,6 +46811,61 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 328,
+   "ref": "4:10",
+   "folio": "053r",
+   "wordIndex": 26,
+   "originalWord": "הרי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 611,
+   "ref": "8:7",
+   "folio": "055r",
+   "wordIndex": 32,
+   "originalWord": "מעשה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 685,
+   "ref": "9:3",
+   "folio": "055v",
+   "wordIndex": 18,
+   "originalWord": "ואסורים",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 717,
+   "ref": "10:2",
+   "folio": "055v",
+   "wordIndex": 27,
+   "originalWord": "לחבירו",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 818,
+   "ref": "10:13",
+   "folio": "056r",
+   "wordIndex": 23,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

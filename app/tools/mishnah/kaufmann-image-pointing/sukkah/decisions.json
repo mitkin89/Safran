@@ -24099,6 +24099,182 @@
    "letter": "ב",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 4,
+   "ref": "1:1",
+   "folio": "069v",
+   "wordIndex": 14,
+   "originalWord": "לה",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 10,
+   "ref": "1:2",
+   "folio": "069v",
+   "wordIndex": 12,
+   "originalWord": "העליונה",
+   "letterIndex": 5,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 36,
+   "ref": "1:7",
+   "folio": "070r",
+   "wordIndex": 2,
+   "originalWord": "עליה",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 62,
+   "ref": "1:10",
+   "folio": "070r",
+   "wordIndex": 12,
+   "originalWord": "פסולה",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 127,
+   "ref": "2:3",
+   "folio": "070r",
+   "wordIndex": 9,
+   "originalWord": "לה",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 207,
+   "ref": "3:2",
+   "folio": "070v",
+   "wordIndex": 12,
+   "originalWord": "עליו",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 286,
+   "ref": "3:12",
+   "folio": "071r",
+   "wordIndex": 21,
+   "originalWord": "שבעה",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 288,
+   "ref": "3:12",
+   "folio": "071r",
+   "wordIndex": 28,
+   "originalWord": "אסור",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 305,
+   "ref": "3:14",
+   "folio": "071v",
+   "wordIndex": 16,
+   "originalWord": "פטור",
+   "letterIndex": 0,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 322,
+   "ref": "4:3",
+   "folio": "071v",
+   "wordIndex": 9,
+   "originalWord": "ערבה",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 369,
+   "ref": "4:9",
+   "folio": "072r",
+   "wordIndex": 5,
+   "originalWord": "שלזהב",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 370,
+   "ref": "4:9",
+   "folio": "072r",
+   "wordIndex": 19,
+   "originalWord": "עלה",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 423,
+   "ref": "5:5",
+   "folio": "072v",
+   "wordIndex": 28,
+   "originalWord": "הערבים",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 426,
+   "ref": "5:5",
+   "folio": "072v",
+   "wordIndex": 50,
+   "originalWord": "שבת",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 434,
+   "ref": "5:6",
+   "folio": "072v",
+   "wordIndex": 7,
+   "originalWord": "עשר",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 464,
+   "ref": "5:8",
+   "folio": "072v",
+   "wordIndex": 18,
+   "originalWord": "כל",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

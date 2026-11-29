@@ -17257,6 +17257,83 @@
    "letter": "א",
    "vowel": "qamats",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 18,
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 58,
+   "originalWord": "הקטן",
+   "letterIndex": 2,
+   "letter": "ט",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 24,
+   "ref": "1:6",
+   "folio": "073r",
+   "wordIndex": 31,
+   "originalWord": "מתנה",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 26,
+   "ref": "1:6",
+   "folio": "073r",
+   "wordIndex": 49,
+   "originalWord": "אמרתם",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 35,
+   "ref": "1:7",
+   "folio": "073r",
+   "wordIndex": 23,
+   "originalWord": "שלעץ",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 78,
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 34,
+   "originalWord": "היו",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 85,
+   "ref": "2:7",
+   "folio": "073v",
+   "wordIndex": 18,
+   "originalWord": "פסחים",
+   "letterIndex": 1,
+   "letter": "ס",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 188,
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 12,
+   "originalWord": "העפר",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

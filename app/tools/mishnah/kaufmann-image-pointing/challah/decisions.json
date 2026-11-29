@@ -17612,6 +17612,17 @@
    "letter": "ב",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 254,
+   "ref": "4:8",
+   "folio": "038r",
+   "wordIndex": 57,
+   "originalWord": "ואסורה",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

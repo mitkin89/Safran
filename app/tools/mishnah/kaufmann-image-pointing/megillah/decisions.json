@@ -15343,6 +15343,72 @@
    "letter": "י",
    "vowel": "tsere",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 36,
+   "ref": "1:3",
+   "folio": "080r",
+   "wordIndex": 29,
+   "originalWord": "מאחרים",
+   "letterIndex": 2,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 46,
+   "ref": "1:4",
+   "folio": "080r",
+   "wordIndex": 19,
+   "originalWord": "מגילה",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 90,
+   "ref": "2:1",
+   "folio": "080v",
+   "wordIndex": 22,
+   "originalWord": "אשורית",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 99,
+   "ref": "2:3",
+   "folio": "080v",
+   "wordIndex": 2,
+   "originalWord": "שהלך",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 116,
+   "ref": "2:5",
+   "folio": "080v",
+   "wordIndex": 24,
+   "originalWord": "להגשה",
+   "letterIndex": 3,
+   "letter": "ש",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 199,
+   "ref": "3:6",
+   "folio": "081r",
+   "wordIndex": 43,
+   "originalWord": "מצותן",
+   "letterIndex": 3,
+   "letter": "ת",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

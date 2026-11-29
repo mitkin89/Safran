@@ -61,7 +61,7 @@ Die Abkürzung ר׳ (רבי) trägt in diesen Fassungen durchgehend Segol. Das i
 vom Prüfer bestätigte redaktionelle Regel: Alle 44 Entscheidungen am Bild zu
 dieser Abkürzung ergaben Segol.
 
-Weitere 1.476 Stellen in Seraim und Moed stammen von einem Bildklassifikator, der an den
+Weitere 1.549 Stellen in Seraim und Moed stammen von einem Bildklassifikator, der an den
 Entscheidungen des Prüfers trainiert wurde. Sie sind nur übernommen, wo die
 Vergleichsausgabe denselben Vokal auf demselben Buchstaben hat (decidedBy „model“;
 bei Patach und Qamats in der Kreuzvalidierung etwa 98–99 % richtig; Schwa, Segol, Chatef-Patach und Chiriq wurden nach einer Stichprobe des Prüfers von 44 Stellen ohne Fehler übernommen, Zere und „ohne Vokal“ nicht).

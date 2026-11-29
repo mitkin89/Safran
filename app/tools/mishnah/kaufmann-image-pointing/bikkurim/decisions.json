@@ -18229,6 +18229,28 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 40,
+   "ref": "1:5",
+   "folio": "040v",
+   "wordIndex": 18,
+   "originalWord": "עבדים",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 262,
+   "ref": "4:2",
+   "folio": "042r",
+   "wordIndex": 16,
+   "originalWord": "כאנשים",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
   }
  ]
 }

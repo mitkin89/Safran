@@ -18904,6 +18904,94 @@
    "letter": "ך",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 123,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 57,
+   "originalWord": "יענה",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 130,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 70,
+   "originalWord": "הרביעית",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 132,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 74,
+   "originalWord": "שענה",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 202,
+   "ref": "2:8",
+   "folio": "078r",
+   "wordIndex": 14,
+   "originalWord": "ולאחריו",
+   "letterIndex": 3,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 227,
+   "ref": "3:2",
+   "folio": "078v",
+   "wordIndex": 6,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 299,
+   "ref": "3:9",
+   "folio": "079r",
+   "wordIndex": 25,
+   "originalWord": "שגזרו",
+   "letterIndex": 1,
+   "letter": "ג",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 335,
+   "ref": "4:3",
+   "folio": "079r",
+   "wordIndex": 51,
+   "originalWord": "שבת",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 337,
+   "ref": "4:3",
+   "folio": "079r",
+   "wordIndex": 58,
+   "originalWord": "השבת",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }
