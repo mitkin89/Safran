@@ -95,7 +95,7 @@ window.LibraryWordCards = (() => {
     const dictionaries=host.$('#wcDict');
     if(dictionaries)dictionaries.hidden=fmTab!=='card'||!fmCur;
     if(fmCur?.lem?.[0])wcDicts(wcToken);
-    host.$('#wcHebrew').hidden=fmTab!=='card'||!fmCur?.greek;
+    host.$('#wcHebrew').hidden=fmTab!=='card'||!(fmCur?.greek||fmCur?.aramHeb);
     if(fmCur?.greek)wcHeb(wcToken);
     if (fmTab === 'concordance' && !fmCur?.peshitta && !fmCur?.corpusOnly && !corpora.enabled()) wcLoadConcordance(wcConcordance?.token === wcToken ? wcConcordance.mode : fmCur?.family ? 'root' : 'lemma');
     host.hovApi && host.hovApi.hide();
@@ -494,7 +494,7 @@ window.LibraryWordCards = (() => {
     if (!greek && !targum && !family) { wcColl(token); wcSynonyms(token); }
     if (greek) wcHeb(token);
     else if (!targum) {
-      wcTrans(token);
+      wcTrans(token); wcAramHeb(token);
       // Wiedergabe in Septuaginta, Targumim und Peschitta: als anklickbare Fassung an anderer Stelle (wcLxx/wcTgRen/wcPeshittaRen bleiben für spätere Nutzung erhalten)
       if (!family) { wcQumran(token); } // Targum-Versliste („In den Targumim“) bewusst ausgeblendet; wcTargum bleibt im Code
     }
@@ -731,7 +731,16 @@ window.LibraryWordCards = (() => {
     const src = {};
     if (IR) for (const [tr, M] of Object.entries(IR.tr)) { const x = M[lemma]; if (!x) continue; src[tr] = { lang: 'de', labels: x[0].map(f => ({ forms: f })), cells: x[1].map(([g, code, n, refs, f]) => ({ g, code, n, refs, f })), para: x[2] || {} }; }
     const lx = LR && LR[lemma];
-    if (lx) src.LXX = { lang: 'grc', labels: lx[0].map(g => ({ forms: [g], other: g === '*' })), cells: lx[1].map(([g, code, n, refs, forms]) => ({ g, code, n, refs, targets:forms?.map(form=>[null,form]) })) };
+    if (lx) { // Wortgruppen aus Inhaltswort + Funktionswort (z. B. „σκότος αὐτός“) zählen als das Inhaltswort; die Originalformen bleiben je Beleg erhalten
+      const FN = new Set(['αὐτός', 'ὁ', 'καί', 'σύ', 'ἐγώ', 'οὗτος', 'ἐν', 'ἐκ', 'εἰς', 'πρός', 'ἐπί', 'ὅς', 'μή', 'οὐ', 'δέ', 'γάρ', 'ἐάν', 'ὅτι', 'ἵνα', 'ἄν', 'τε']);
+      const labels = lx[0].map(g => ({ forms: [g], other: g === '*' })), idx = new Map(labels.map((L, i) => [L.forms[0], i])), map = labels.map((L, i) => {
+        const w = L.forms[0].split(' ');
+        if (L.other || w.length < 2) return i;
+        const core = w.filter(x => !FN.has(x)); if (!core.length || core.length === w.length) return i;
+        const k = core.join(' '); if (!idx.has(k)) { idx.set(k, labels.length); labels.push({ forms: [k], other: false }); } return idx.get(k);
+      });
+      src.LXX = { lang: 'grc', labels, cells: lx[1].map(([g, code, n, refs, forms]) => ({ g: map[g], code, n, refs, targets: forms?.map(form => [null, form]) })) };
+    }
     const tg = TR && TR[lemma];
     if (tg) ['O', 'PJ', 'N'].forEach((k, i) => { const cells = tg[1].map(c => ({ g: c[0], code: c[1], n: c[2 + i], refs: c[5 + i], targets:c[8+i] })).filter(c => c.n); if (cells.length) src[k] = { lang: 'arc', labels: tg[0].map(([l, gl, id]) => ({ forms: [l], gl, targumLex:id, other: l === '*' })), cells }; });
     // Qumran-Rollen: was die Rollen dort haben, wo der masoretische Text das Wort hat (gleich / andere Schreibweise / andere Lesart)
@@ -832,7 +841,7 @@ window.LibraryWordCards = (() => {
       const top = list.slice(0, 5), rest = D.total - top.reduce((a, x) => a + x[1], 0), dir = RTL(D.lang) ? 'rtl' : 'ltr';
       const pct = n => (n / D.total * 100 < 1 ? '< 1' : Math.round(n / D.total * 100)) + ' %';
       const seg = top.map(([n, c], i) => `<i style="flex:${c};background:${COL[i]}" title="${e(n + ' ' + pct(c))}"></i>`).join('') + (rest > 0 ? `<i style="flex:${rest};background:#999" title="${e(I18N.t('Andere') + ' ' + pct(rest))}"></i>` : '');
-      const txt = top.slice(0, 3).map(([n, c], i) => `<span><b style="color:${COL[i]}">●</b> <bdi lang="${D.lang}" dir="${dir}">${e(n)}</bdi> ${pct(c)}</span>`).join(' · ');
+      const txt = top.map(([n, c], i) => `<span><b style="color:${COL[i]}">●</b> <bdi lang="${D.lang}" dir="${dir}">${e(n)}</bdi> ${pct(c)}</span>`).join(' · ') + (rest > 0 ? ` · <span><b style="color:#999">●</b> ${e(I18N.t('Andere'))} ${pct(rest)}</span>` : '');
       return `<div class="wcOvR"><span class="wcOvN">${e(I18N.t(WC_TR_LABEL[k]).replace(/ \(.*$/, ''))} <small>${wcNum(D.total)}</small></span><div class="wcOvB">${seg}</div><div class="wcOvT">${txt}</div></div>`;
     }).join('');
     box.innerHTML = `<details><summary><b>${e(I18N.t('Übersetzer im Vergleich'))}</b> <small>${e(I18N.t('Balken = Anteil der häufigsten Wiedergaben je Quelle'))}</small></summary><div class="wcOv">${rows}</div></details>`;
@@ -1036,7 +1045,7 @@ window.LibraryWordCards = (() => {
     const onesRow = () => {
       const open = S.open === 'ones', n = ones.length;
       const body = !open ? '' : de ? `<div class="wcTrX"><div class="wcSameChoices">${ones.map(name).join(' ')}</div>${ctx(ones.map(g => g.refs[0]).sort((x, y) => x.num - y.num), 'ones', true)}</div>`
-        : `<div class="wcTrX"><div class="wcTrFm">${ones.map(g => `<span class="fm" lang="${g.lang}"${RTL(g.lang) ? ' dir="rtl"' : ''}>${name(g)}${g.gl ? ` <small>${host.esc(g.gl)}</small>` : ''}</span>`).join('')}</div></div>`;
+        : `<div class="wcTrX"><div class="wcTrFm">${ones.map(g => `<span class="fm" lang="${g.lang}"${RTL(g.lang) ? ' dir="rtl"' : ''}>${name(g)}${g.gl ? ` <small>${host.esc(g.gl)}</small>` : ''}</span>`).join('')}</div>${ones.every(g => g.refs && g.refs.length) ? ctx(ones.map(g => g.refs[0]).sort((x, y) => x.num - y.num), 'ones', true) : ''}</div>`;
       return `<div class="wcTrR c0 can ones${open ? ' open' : ''}" data-g="ones" data-s="rest" role="button" tabindex="0" aria-expanded="${open}">${chev(true)}${sw}<span class="f"><bdi>${host.esc(I18N.t('Einzelbelege'))}</bdi> <small class="muted">(${wcNum(n)})</small></span>${bar(n)}<small class="n">${wcNum(n)}</small><small class="p">${pct(n)}</small></div>${body}`;
     };
     const others = shown.filter(g => g.other), normal = shown.filter(g => !g.other);
@@ -1153,6 +1162,30 @@ window.LibraryWordCards = (() => {
       <p class="wcTgK">${TGN.map((t, i) => `<span><i class="t${i}"></i>${host.esc(t)} <small>${wcNum(ct[i])}</small></span>`).join('')}</p>
       <p class="muted wcLxN">${host.esc(I18N.t('Nach einer maschinellen Wort-für-Wort-Zuordnung der Targumim zum Westminster-Text (gleiche Wurzel, gleiche Bedeutung, feste Wiedergaben, Wortfolge); gezählt sind die aramäischen Lexeme ohne Vorsilben (ETCBC Targum Corpus, CC BY-NC 4.0). Klick auf ein Wort schlägt es im Wörterbuch nach.'))}</p>`;
   }
+  // Aramäische Wortkarte: welche hebräischen Wörter geben die Targumim mit diesem aramäischen Wort wieder? (Gegenrichtung von targum-ren.js; Zuordnung über die Konsonanten der Wurzel)
+  async function wcAramHeb(token) {
+    const card = fmCur, box = host.$('#wcHebrew'); if (!card || card.greek || card.targum) return;
+    const index = await host.loadPassageStats().catch(() => null); if (token !== wcToken || card !== fmCur) return;
+    const info = window.Forms.rootInfo(index?.roots, card.lemma); if (!info || info.lang !== 'arc') { return; }
+    const X = await loadTgRen(); if (token !== wcToken || card !== fmCur || !X) return;
+    const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' }, norm = w => String(w).replace(/[ךםןףץ]/g, m => FIN[m]).replace(/[^\u05D0-\u05EA]/g, '').replace(/[אהוי]/g, '');
+    const key = norm(info.root); if (!key) return;
+    const LEM = window.OSHB_LEMMAS || {}, TGN = ['Onkelos', 'Pseudo-Jonathan', 'Neofiti 1'], rows = [];
+    for (const [h, [labels, cells]] of Object.entries(X)) {
+      const hit = labels.map(([l]) => norm(l) === key), c = [0, 0, 0];
+      cells.forEach(([g, , o, p, n]) => { if (hit[g]) { c[0] += o; c[1] += p; c[2] += n; } });
+      const n = c[0] + c[1] + c[2]; if (n) rows.push({ h, c, n });
+    }
+    rows.sort((x, y) => y.n - x.n);
+    const e = host.esc, total = rows.reduce((a, r) => a + r.n, 0), COLS = ['#3688e8', '#d95420', '#179e78', '#cc9100', '#cc4c86', '#16a400', '#9683dc'];
+    card.aramHeb = true; box.hidden = fmTab !== 'card';
+    if (!rows.length) { box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))}</h4><p class="muted">${e(I18N.t('Keine Zuordnungen vorhanden.'))}</p>`; return; }
+    const lab = r => (LEM[r.h]?.[0]) || r.h, gl = r => { const l = LEM[r.h]; return l ? (I18N.lang === 'de' && l[2] ? l[2] : l[1]) : ''; };
+    box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))} <small>${e(I18N.t('{} Zuordnungen · {} hebräische Wörter', wcNum(total), wcNum(rows.length)))}</small></h4>
+      <div class="wcHebStack" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${rows.map((r, i) => `<i style="flex:${r.n};background:${COLS[i % COLS.length]}" title="${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)"></i>`).join('')}</div>
+      <div class="wcHebRows">${rows.slice(0, 20).map((r, i) => `<div class="wcHebRow"><span class="sw" style="background:${COLS[i % COLS.length]}"></span><button type="button" class="wcHL wcHebWord" data-hl="${e(r.h)}" title="${e(I18N.t('Hebräische Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(lab(r))}</bdi></button> <small class="muted">${e(gl(r))}</small><span class="t">${r.c.map((v, k) => v ? `${e(TGN[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ')}</span><b>${wcNum(r.n)}</b><small>${r.n / total < 0.01 ? '&lt; 1' : Math.round(r.n / total * 100)} %</small></div>`).join('')}</div>
+      <p class="muted">${e(I18N.t('Nach der maschinellen Wort-für-Wort-Zuordnung der Targumim zum hebräischen Text (ETCBC Targum Corpus, CC BY-NC 4.0); gezählt sind aramäische Wörter mit denselben Wurzelkonsonanten wie diese Wurzel, daher können verwandte Wörter mitgezählt sein.'))}</p>`;
+  }
   async function wcPeshittaRen(token) {
     const card = fmCur, sources = await wcScopeSources(card);
     if (token !== wcToken || card !== fmCur) return;
@@ -1224,15 +1257,11 @@ window.LibraryWordCards = (() => {
     if(!hebState)return;
     const S=hebState,e=host.esc,t=(s,...args)=>e(I18N.t(s,...args)),box=host.$('#wcHebrew'),rows=S.groups[S.source],total=rows.reduce((n,r)=>n+r.count,0),LEM=window.OSHB_LEMMAS||{};
     const name=k=>k==='all'?I18N.t('Alle'):k==='LXX'?'Septuaginta':k,colors=['#3688e8','#d95420','#179e78','#cc9100','#cc4c86','#16a400','#9683dc'];
-    const pt=(r,a)=>[100+r*Math.sin(a),100-r*Math.cos(a)].map(x=>x.toFixed(2)).join(' ');
-    let angle=0;
     const arcs=rows.map((r,i)=>{
-      const end=angle+r.count/total*2*Math.PI,big=end-angle>Math.PI?1:0;
-      const d=rows.length===1?'M 100 6 A 94 94 0 1 1 99.99 6 L 99.99 40 A 60 60 0 1 0 100 40 Z':`M ${pt(94,angle)} A 94 94 0 ${big} 1 ${pt(94,end)} L ${pt(60,end)} A 60 60 0 ${big} 0 ${pt(60,angle)} Z`;
-      angle=end;const label=(LEM[r.lemma]?.[0]||r.lemma)+': '+wcNum(r.count)+' ('+Math.round(r.count/total*100)+' %)';
-      return '<path class="wcHebSlice" d="'+d+'" fill="'+colors[i%colors.length]+'" data-hebrew-slice="'+e(r.lemma)+'" role="button" tabindex="0" aria-expanded="false" aria-label="'+e(label)+'"><title>'+e(label)+'</title></path>';
+      const label=(LEM[r.lemma]?.[0]||r.lemma)+': '+wcNum(r.count)+' ('+Math.round(r.count/total*100)+' %)';
+      return '<i class="wcHebSlice" style="flex:'+r.count+';background:'+colors[i%colors.length]+'" data-hebrew-slice="'+e(r.lemma)+'" role="button" tabindex="0" aria-expanded="false" aria-label="'+e(label)+'" title="'+e(label)+'"></i>';
     }).join('');
-    const ring='<svg class="wcHebRing" viewBox="0 0 200 200" role="group" aria-label="'+t('Hebräische Vorlage')+'">'+arcs+'<text x="100" y="100" class="wcHebCenter" lang="grc">'+e(S.head)+'</text><text x="100" y="123" class="wcHebTotal">'+wcNum(total)+'</text></svg>';
+    const ring='<div class="wcHebStack" role="group" aria-label="'+t('Hebräische Vorlage')+'">'+arcs+'</div>';
     box.innerHTML='<h4>'+t('Hebräische Vorlage')+'</h4><div class="wcHebSources">'+Object.entries(S.groups).map(([k,rs])=>'<button type="button" data-hebrew-source="'+k+'" aria-pressed="'+(k===S.source)+'">'+name(k)+' <small>'+wcNum(rs.reduce((n,r)=>n+r.count,0))+'</small></button>').join('')+'</div>'+
       '<p class="muted">'+e(name(S.source))+' · '+t('{} Zuordnungen · {} hebräische Wörter',wcNum(total),wcNum(rows.length))+'</p>'+
       '<p class="muted wcHebCoverage">'+t('Die Grafik zählt Wortzuordnungen, nicht sämtliche Vorkommen. Septuaginta insgesamt: {} Belege; eindeutig zugeordnete CATSS-Belege dieses Lemmas: {}. Erfasst sind bestimmte Tanach-Fassungen; deuterokanonische Bücher und nicht eindeutig zugeordnete Wortgruppen sind hier nicht enthalten.',wcNum(S.lxxTotal),wcNum(S.groups.LXX.reduce((n,r)=>n+r.count,0)))+'</p>'+
