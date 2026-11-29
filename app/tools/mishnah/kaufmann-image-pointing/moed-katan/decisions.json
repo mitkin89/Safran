@@ -10093,6 +10093,94 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 11,
+   "ref": "1:2",
+   "folio": "083r",
+   "wordIndex": 47,
+   "originalWord": "ויוצאין",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 126,
+   "ref": "3:5",
+   "folio": "084r",
+   "wordIndex": 26,
+   "originalWord": "מפסקת",
+   "letterIndex": 2,
+   "letter": "ס",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 146,
+   "ref": "3:8",
+   "folio": "084r",
+   "wordIndex": 11,
+   "originalWord": "לעולם",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 65,
+   "ref": "2:1",
+   "folio": "083v",
+   "wordIndex": 16,
+   "originalWord": "דברי",
+   "letterIndex": 2,
+   "letter": "ר",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 68,
+   "ref": "2:1",
+   "folio": "083v",
+   "wordIndex": 23,
+   "originalWord": "וגומר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 82,
+   "ref": "2:4",
+   "folio": "083v",
+   "wordIndex": 29,
+   "originalWord": "כלים",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 83,
+   "ref": "2:4",
+   "folio": "083v",
+   "wordIndex": 30,
+   "originalWord": "מבית",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 87,
+   "ref": "2:4",
+   "folio": "083v",
+   "wordIndex": 37,
+   "originalWord": "אחרת",
+   "letterIndex": 2,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
   }
  ]
 }

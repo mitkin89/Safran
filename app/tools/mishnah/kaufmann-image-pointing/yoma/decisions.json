@@ -28233,6 +28233,215 @@
    "letter": "י",
    "vowel": "hiriq",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 1,
+   "ref": "1:1",
+   "folio": "061v",
+   "wordIndex": 2,
+   "originalWord": "קודם",
+   "letterIndex": 2,
+   "letter": "ד",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 122,
+   "ref": "3:3",
+   "folio": "062v",
+   "wordIndex": 15,
+   "originalWord": "בקודש",
+   "letterIndex": 3,
+   "letter": "ד",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 17,
+   "ref": "1:3",
+   "folio": "062r",
+   "wordIndex": 22,
+   "originalWord": "למדתה",
+   "letterIndex": 2,
+   "letter": "ד",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 210,
+   "ref": "3:11",
+   "folio": "063r",
+   "wordIndex": 3,
+   "originalWord": "גרמו",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 226,
+   "ref": "4:1",
+   "folio": "063r",
+   "wordIndex": 25,
+   "originalWord": "בשמאלו",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 232,
+   "ref": "4:1",
+   "folio": "063r",
+   "wordIndex": 58,
+   "originalWord": "ברוך",
+   "letterIndex": 3,
+   "letter": "ך",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 235,
+   "ref": "4:2",
+   "folio": "063r",
+   "wordIndex": 7,
+   "originalWord": "כנגד",
+   "letterIndex": 1,
+   "letter": "נ",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 238,
+   "ref": "4:2",
+   "folio": "063r",
+   "wordIndex": 16,
+   "originalWord": "אצל",
+   "letterIndex": 1,
+   "letter": "צ",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 257,
+   "ref": "5:4",
+   "folio": "064r",
+   "wordIndex": 24,
+   "originalWord": "למטן",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 276,
+   "ref": "5:5",
+   "folio": "064r",
+   "wordIndex": 42,
+   "originalWord": "במקומו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 284,
+   "ref": "5:6",
+   "folio": "064r",
+   "wordIndex": 25,
+   "originalWord": "באמה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 332,
+   "ref": "6:4",
+   "folio": "064v",
+   "wordIndex": 7,
+   "originalWord": "מתלשים",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 338,
+   "ref": "6:4",
+   "folio": "064v",
+   "wordIndex": 29,
+   "originalWord": "תשעים",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 359,
+   "ref": "6:7",
+   "folio": "064v",
+   "wordIndex": 13,
+   "originalWord": "והקטירם",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 379,
+   "ref": "7:1",
+   "folio": "065r",
+   "wordIndex": 73,
+   "originalWord": "ועל",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 454,
+   "ref": "8:2",
+   "folio": "065v",
+   "wordIndex": 21,
+   "originalWord": "והשותה",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 516,
+   "ref": "8:9",
+   "folio": "065v",
+   "wordIndex": 76,
+   "originalWord": "מטהר",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 88,
+   "ref": "2:6",
+   "folio": "062v",
+   "wordIndex": 6,
+   "originalWord": "והקרבים",
+   "letterIndex": 2,
+   "letter": "ק",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 99,
+   "ref": "2:7",
+   "folio": "062v",
+   "wordIndex": 32,
+   "originalWord": "שלושה",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
   }
  ]
 }

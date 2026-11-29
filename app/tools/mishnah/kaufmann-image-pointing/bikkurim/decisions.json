@@ -18009,6 +18009,226 @@
    "letter": "מ",
    "vowel": "sheva",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 109,
+   "ref": "2:5",
+   "folio": "041r",
+   "wordIndex": 8,
+   "originalWord": "דרכים",
+   "letterIndex": 0,
+   "letter": "ד",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 115,
+   "ref": "2:6",
+   "folio": "041r",
+   "wordIndex": 1,
+   "originalWord": "שווה",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 120,
+   "ref": "2:7",
+   "folio": "041r",
+   "wordIndex": 1,
+   "originalWord": "מהלכי",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 130,
+   "ref": "2:8",
+   "folio": "041r",
+   "wordIndex": 11,
+   "originalWord": "ויש",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 136,
+   "ref": "2:9",
+   "folio": "041r",
+   "wordIndex": 20,
+   "originalWord": "מטמא",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 16,
+   "ref": "1:3",
+   "folio": "040r",
+   "wordIndex": 8,
+   "originalWord": "התמרים",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 172,
+   "ref": "3:1",
+   "folio": "041v",
+   "wordIndex": 34,
+   "originalWord": "ביכורים",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "hiriq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 178,
+   "ref": "3:2",
+   "folio": "041v",
+   "wordIndex": 20,
+   "originalWord": "הממונה",
+   "letterIndex": 4,
+   "letter": "נ",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 198,
+   "ref": "3:3",
+   "folio": "041v",
+   "wordIndex": 49,
+   "originalWord": "בשלומם",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 202,
+   "ref": "3:4",
+   "folio": "041v",
+   "wordIndex": 12,
+   "originalWord": "המלך",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 208,
+   "ref": "3:5",
+   "folio": "041v",
+   "wordIndex": 8,
+   "originalWord": "לכהנים",
+   "letterIndex": 3,
+   "letter": "נ",
+   "vowel": "hiriq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 23,
+   "ref": "1:3",
+   "folio": "040r",
+   "wordIndex": 30,
+   "originalWord": "ביכוריהם",
+   "letterIndex": 6,
+   "letter": "ה",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 235,
+   "ref": "3:10",
+   "folio": "042r",
+   "wordIndex": 25,
+   "originalWord": "ופטורה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 252,
+   "ref": "4:1",
+   "folio": "042r",
+   "wordIndex": 19,
+   "originalWord": "ויש",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 275,
+   "ref": "4:4",
+   "folio": "042r",
+   "wordIndex": 18,
+   "originalWord": "וחולק",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 293,
+   "ref": "4:5",
+   "folio": "042r",
+   "wordIndex": 47,
+   "originalWord": "ולא",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 3,
+   "ref": "1:1",
+   "folio": "040r",
+   "wordIndex": 16,
+   "originalWord": "והבריך",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "hiriq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 80,
+   "ref": "1:11",
+   "folio": "040v",
+   "wordIndex": 22,
+   "originalWord": "אריסיות",
+   "letterIndex": 3,
+   "letter": "ס",
+   "vowel": "hiriq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 85,
+   "ref": "2:1",
+   "folio": "040v",
+   "wordIndex": 12,
+   "originalWord": "באחד",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 89,
+   "ref": "2:2",
+   "folio": "040v",
+   "wordIndex": 4,
+   "originalWord": "שאין",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
   }
  ]
 }

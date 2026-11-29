@@ -11626,6 +11626,116 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 115,
+   "ref": "3:4",
+   "folio": "082v",
+   "wordIndex": 16,
+   "originalWord": "התרומה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 144,
+   "ref": "3:7",
+   "folio": "083r",
+   "wordIndex": 3,
+   "originalWord": "והמתחיל",
+   "letterIndex": 3,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 157,
+   "ref": "3:8",
+   "folio": "083r",
+   "wordIndex": 24,
+   "originalWord": "ושלישים",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 17,
+   "ref": "1:2",
+   "folio": "082r",
+   "wordIndex": 5,
+   "originalWord": "כסף",
+   "letterIndex": 1,
+   "letter": "ס",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 30,
+   "ref": "1:5",
+   "folio": "082r",
+   "wordIndex": 8,
+   "originalWord": "שלמים",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 31,
+   "ref": "1:5",
+   "folio": "082r",
+   "wordIndex": 13,
+   "originalWord": "אוכלים",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "sheva",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 41,
+   "ref": "1:7",
+   "folio": "082r",
+   "wordIndex": 17,
+   "originalWord": "ממזר",
+   "letterIndex": 2,
+   "letter": "ז",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 57,
+   "ref": "2:1",
+   "folio": "082r",
+   "wordIndex": 0,
+   "originalWord": "אין",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 8,
+   "ref": "1:1",
+   "folio": "082r",
+   "wordIndex": 42,
+   "originalWord": "הילל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 9,
+   "ref": "1:1",
+   "folio": "082r",
+   "wordIndex": 47,
+   "originalWord": "לאחוז",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
   }
  ]
 }
