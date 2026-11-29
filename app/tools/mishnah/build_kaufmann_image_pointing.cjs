@@ -10,8 +10,15 @@ const zlib=require('zlib');
 // Tractates: Berakhot uses the edited Berakhot unit data; others are rebuilt from the TEI word locations of their Seder.
 const TRACTATES={
   berakhot:{title:'Mishnah Berakhot',heTitle:'משנה ברכות',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/decisions.json',units:root=>require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).units},
-  peah:{title:'Mishnah Peah',heTitle:'משנה פאה',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/peah/decisions.json',units:()=>wordUnits('kaufmann-zeraim-word-locations.json.gz','Mishnah Peah')},
 };
+// Further tractates of Zeraim and Moed: text from the TEI word locations, Hebrew title and categories from the Be'eri entry.
+const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim'],
+  'kaufmann-moed-word-locations.json.gz':['Mishnah Shabbat','Mishnah Eruvin','Mishnah Pesachim','Mishnah Yoma','Mishnah Shekalim','Mishnah Sukkah','Mishnah Beitzah','Mishnah Rosh Hashanah',"Mishnah Ta'anit",'Mishnah Megillah','Mishnah Chagigah','Mishnah Moed Katan']};
+const slug=t=>t.replace('Mishnah ','').toLowerCase().replace(/ /g,'-').replace(/'/g,'');
+for(const[file,titles]of Object.entries(SEDER))for(const title of titles){
+  const beeri=()=>JSON.parse(fs.readFileSync(path.join(ROOT,'bundled/manifest.json'),'utf8')).items.find(e=>e.title===title&&/^Mishnah based on the Kaufmann/.test(e.versionTitle));
+  TRACTATES[slug(title)]={title,get heTitle(){return beeri()?.heTitle||title;},get categories(){return beeri()?.categories||['Mishnah'];},decisions:`kaufmann-image-pointing/${slug(title)}/decisions.json`,units:()=>wordUnits(file,title)};
+}
 function wordUnits(file,title){
   const W=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'sources',file)))).words,units={};
   for(const w of Object.values(W)){if(w.title!==title)continue;(units[w.ref]=units[w.ref]||[])[w.wordIndex]=w.originalWord;}
@@ -19,7 +26,7 @@ function wordUnits(file,title){
   for(const[ref,ws]of Object.entries(units)){let t='',words=[];ws.forEach((w,i)=>{if(i)t+=' ';words.push({originalWord:w,originalStart:t.length,originalEnd:t.length+w.length});t+=w;});out[ref]={originalOffsetText:t,words};}
   return out;
 }
-const SIGN={patah:'ַ',qamats:'ָ',tsere:'ֵ',segol:'ֶ',sheva:'ְ',hiriq:'ִ',holam:'ֹ',qubuts:'ֻ',hpatah:'ֲ',hsegol:'ֱ',hqamats:'ֳ',none:''};
+const SIGN={patah:'ַ',qamats:'ָ',tsere:'ֵ',segol:'ֶ',sheva:'ְ',hiriq:'ִ',holam:'ֹ',qubuts:'ֻ',hpatah:'ֲ',hsegol:'ֱ',hqamats:'ֳ',shureq:'ּ',none:''};
 const sha=(b,a='sha256')=>crypto.createHash(a).update(b).digest('hex');
 const isLetter=c=>c>='א'&&c<='ת';
 
