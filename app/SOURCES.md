@@ -46,6 +46,9 @@ differ from Be’eri’s; the analyses remain candidates. Build:
 Mishnah Peah has the same kind of edition (fol. 5r–9v): so far only the 2,417
 automatic readings confirmed in the same way; the visual review of the remaining
 positions is in progress (`tools/mishnah/kaufmann-image-pointing/peah/`).
+The same procedure covers the other nine tractates of Seder Zeraim (Demai to
+Bikkurim, fol. 10r–42v): 20,454 automatic readings confirmed by comparison;
+visual review of the remaining positions is in progress.
 
 ## Vocalized Kaufmann-based Mishnah
 

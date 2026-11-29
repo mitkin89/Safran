@@ -11654,6 +11654,123 @@
    ],
    "kind": "he",
    "hash": "2eb887740ef3c6759ace044fa21acb3071fb05b3"
+  },
+  {
+   "rel": "own/Mishnah Demai/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Demai",
+   "heTitle": "משנה דמאי",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "7ed33c8c75dd65f2180452874e4d617e73e4e395"
+  },
+  {
+   "rel": "own/Mishnah Kilayim/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Kilayim",
+   "heTitle": "משנה כלאים",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "3773d0ce868b186ce705d13ebf723e2baa7c92e2"
+  },
+  {
+   "rel": "own/Mishnah Sheviit/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Sheviit",
+   "heTitle": "משנה שביעית",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "a9cce7db646f497ae6ae0f384bbf830a4d5cedec"
+  },
+  {
+   "rel": "own/Mishnah Terumot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Terumot",
+   "heTitle": "משנה תרומות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "1c42e83ac0e27dbcf4519a5aa79ecf5cdf04fd10"
+  },
+  {
+   "rel": "own/Mishnah Maasrot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Maasrot",
+   "heTitle": "משנה מעשרות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "c2e2716f61e23412698aa8bdb20bfad1de66f85a"
+  },
+  {
+   "rel": "own/Mishnah Maaser Sheni/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Maaser Sheni",
+   "heTitle": "משנה מעשר שני",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "82503e63b7cabcdc3d8a4a5977f83ff1a8de1c5c"
+  },
+  {
+   "rel": "own/Mishnah Challah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Challah",
+   "heTitle": "משנה חלה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "d73b626665a023eb5d7ed0364620c369d323de66"
+  },
+  {
+   "rel": "own/Mishnah Orlah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Orlah",
+   "heTitle": "משנה ערלה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "36535697bb875af713cc0e1b8d225fe620a59d4b"
+  },
+  {
+   "rel": "own/Mishnah Bikkurim/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Bikkurim",
+   "heTitle": "משנה ביכורים",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "5fb5c2a8417d7a878f73e2252b1796a50b7b2a99"
   }
  ]
 }

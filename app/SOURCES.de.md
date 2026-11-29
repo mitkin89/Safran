@@ -50,6 +50,9 @@ bleiben Kandidaten. Aufbau: `tools/mishnah/build_kaufmann_image_morph.cjs`.
 Für Mischna Peah gibt es dieselbe Art Fassung (fol. 5r–9v): bisher nur die
 2.417 automatisch erkannten und ebenso bestätigten Zeichen; die Prüfung der
 übrigen Stellen am Bild läuft (`tools/mishnah/kaufmann-image-pointing/peah/`).
+Dasselbe Verfahren deckt die übrigen neun Traktate von Seder Seraim ab (Demai
+bis Bikkurim, fol. 10r–42v): 20.454 automatisch erkannte und durch Vergleich
+bestätigte Zeichen; die Prüfung der übrigen Stellen am Bild läuft.
 
 ## Vokalisierte Kaufmann-Mischna
 
