@@ -6,7 +6,8 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -13060,6 +13061,281 @@
    "letter": "ה",
    "vowel": "patah",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 1,
+   "ref": "1:1",
+   "folio": "075r",
+   "wordIndex": 5,
+   "originalWord": "בניסן",
+   "letterIndex": 3,
+   "letter": "ס",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 32,
+   "ref": "1:6",
+   "folio": "075r",
+   "wordIndex": 1,
+   "originalWord": "שעברו",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 42,
+   "ref": "1:7",
+   "folio": "075r",
+   "wordIndex": 36,
+   "originalWord": "שראה",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 43,
+   "ref": "1:7",
+   "folio": "075r",
+   "wordIndex": 39,
+   "originalWord": "בירושלם",
+   "letterIndex": 4,
+   "letter": "ש",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 93,
+   "ref": "2:5",
+   "folio": "075v",
+   "wordIndex": 48,
+   "originalWord": "הבאה",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 104,
+   "ref": "2:6",
+   "folio": "075v",
+   "wordIndex": 13,
+   "originalWord": "שבהם",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 115,
+   "ref": "2:7",
+   "folio": "076r",
+   "wordIndex": 5,
+   "originalWord": "וכל",
+   "letterIndex": 1,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 116,
+   "ref": "2:7",
+   "folio": "076r",
+   "wordIndex": 6,
+   "originalWord": "העם",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 118,
+   "ref": "2:7",
+   "folio": "076r",
+   "wordIndex": 8,
+   "originalWord": "אחריו",
+   "letterIndex": 2,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 119,
+   "ref": "2:7",
+   "folio": "076r",
+   "wordIndex": 10,
+   "originalWord": "מקודש",
+   "letterIndex": 3,
+   "letter": "ד",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 189,
+   "ref": "2:9",
+   "folio": "076r",
+   "wordIndex": 94,
+   "originalWord": "נתפרשו",
+   "letterIndex": 2,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 215,
+   "ref": "3:2",
+   "folio": "076r",
+   "wordIndex": 4,
+   "originalWord": "משלפרה",
+   "letterIndex": 3,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 226,
+   "ref": "3:3",
+   "folio": "076r",
+   "wordIndex": 11,
+   "originalWord": "שופר",
+   "letterIndex": 2,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 264,
+   "ref": "3:8",
+   "folio": "076v",
+   "wordIndex": 2,
+   "originalWord": "ירים",
+   "letterIndex": 0,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 270,
+   "ref": "3:8",
+   "folio": "076v",
+   "wordIndex": 22,
+   "originalWord": "כל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 279,
+   "ref": "3:8",
+   "folio": "076v",
+   "wordIndex": 65,
+   "originalWord": "לבם",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 299,
+   "ref": "4:2",
+   "folio": "076v",
+   "wordIndex": 2,
+   "originalWord": "היתה",
+   "letterIndex": 2,
+   "letter": "ת",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 305,
+   "ref": "4:2",
+   "folio": "076v",
+   "wordIndex": 16,
+   "originalWord": "בה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 307,
+   "ref": "4:3",
+   "folio": "076v",
+   "wordIndex": 6,
+   "originalWord": "ובמדינה",
+   "letterIndex": 5,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 308,
+   "ref": "4:3",
+   "folio": "076v",
+   "wordIndex": 14,
+   "originalWord": "יוחנן",
+   "letterIndex": 2,
+   "letter": "ח",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 310,
+   "ref": "4:3",
+   "folio": "076v",
+   "wordIndex": 18,
+   "originalWord": "הלולב",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 311,
+   "ref": "4:4",
+   "folio": "076v",
+   "wordIndex": 0,
+   "originalWord": "בראשונה",
+   "letterIndex": 5,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 343,
+   "ref": "4:6",
+   "folio": "077r",
+   "wordIndex": 23,
+   "originalWord": "שלפורענות",
+   "letterIndex": 5,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 351,
+   "ref": "4:7",
+   "folio": "077r",
+   "wordIndex": 6,
+   "originalWord": "השנה",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 360,
+   "ref": "4:8",
+   "folio": "077r",
+   "wordIndex": 42,
+   "originalWord": "רצה",
+   "letterIndex": 1,
+   "letter": "צ",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

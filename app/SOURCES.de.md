@@ -61,6 +61,11 @@ Die Abkürzung ר׳ (רבי) trägt in diesen Fassungen durchgehend Segol. Das i
 vom Prüfer bestätigte redaktionelle Regel: Alle 44 Entscheidungen am Bild zu
 dieser Abkürzung ergaben Segol.
 
+Weitere 378 Stellen in Seraim und Moed stammen von einem Bildklassifikator, der an den
+Entscheidungen des Prüfers trainiert wurde. Sie sind nur übernommen, wo die
+Vergleichsausgabe denselben Vokal auf demselben Buchstaben hat (decidedBy „model“;
+in der Kreuzvalidierung etwa 98 % richtig).
+
 ## Vokalisierte Kaufmann-Mischna
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe

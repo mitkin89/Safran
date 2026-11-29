@@ -6,7 +6,8 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -11284,6 +11285,72 @@
    "letter": "ה",
    "vowel": "patah",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 3,
+   "ref": "1:1",
+   "folio": "081v",
+   "wordIndex": 11,
+   "originalWord": "ועבדים",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 32,
+   "ref": "1:5",
+   "folio": "082r",
+   "wordIndex": 23,
+   "originalWord": "וזה",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 38,
+   "ref": "1:6",
+   "folio": "082r",
+   "wordIndex": 24,
+   "originalWord": "מעוות",
+   "letterIndex": 3,
+   "letter": "ו",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 49,
+   "ref": "1:7",
+   "folio": "082r",
+   "wordIndex": 48,
+   "originalWord": "התורה",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 137,
+   "ref": "3:6",
+   "folio": "083r",
+   "wordIndex": 10,
+   "originalWord": "נאמנים",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 152,
+   "ref": "3:8",
+   "folio": "083r",
+   "wordIndex": 4,
+   "originalWord": "העזרה",
+   "letterIndex": 2,
+   "letter": "ז",
+   "vowel": "qamats",
+   "decidedBy": "model"
   }
  ]
 }

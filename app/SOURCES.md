@@ -57,6 +57,10 @@ The abbreviation ר׳ (רבי) is pointed with segol throughout these editions, 
 editorial rule confirmed by the reviewer after all 44 image decisions on this
 abbreviation showed segol.
 
+A further 378 positions in Zeraim and Moed come from an image classifier trained on
+the reviewer's decisions. They are accepted only where the comparison edition has the
+same vowel on the same letter (decidedBy "model"; about 98% correct in cross-validation).
+
 ## Vocalized Kaufmann-based Mishnah
 
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the

@@ -6,7 +6,8 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -31126,6 +31127,39 @@
    "letter": "פ",
    "vowel": "qamats",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 69,
+   "ref": "2:1",
+   "folio": "013v",
+   "wordIndex": 2,
+   "originalWord": "שיש",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 248,
+   "ref": "3:4",
+   "folio": "014v",
+   "wordIndex": 29,
+   "originalWord": "מצרי",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 369,
+   "ref": "4:9",
+   "folio": "015v",
+   "wordIndex": 51,
+   "originalWord": "לפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "model"
   }
  ]
 }

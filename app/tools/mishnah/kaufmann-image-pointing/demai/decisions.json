@@ -6,7 +6,8 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -19839,6 +19840,61 @@
    "letter": "ח",
    "vowel": "qamats",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 130,
+   "ref": "4:5",
+   "folio": "011r",
+   "wordIndex": 34,
+   "originalWord": "נאמן",
+   "letterIndex": 3,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 176,
+   "ref": "5:5",
+   "folio": "011v",
+   "wordIndex": 6,
+   "originalWord": "לו",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 209,
+   "ref": "5:10",
+   "folio": "012r",
+   "wordIndex": 17,
+   "originalWord": "מי",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 226,
+   "ref": "6:1",
+   "folio": "012r",
+   "wordIndex": 18,
+   "originalWord": "אמתי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 303,
+   "ref": "7:3",
+   "folio": "012v",
+   "wordIndex": 6,
+   "originalWord": "גרוגרת",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "none",
+   "decidedBy": "model"
   }
  ]
 }

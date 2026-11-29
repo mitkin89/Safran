@@ -19,23 +19,24 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 1970 vowel signs on 7408 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 1971 vowel signs on 7408 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "5705ca94907818d9933ff6b812c010fb0e7030584db90467a5fffd0d0075e41e",
+    "decisionsSha256": "92ce67ec2a3c5464c563ed95cd69f961e780cb4dac1452753e70111a4db6e877",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 7408,
-    "decided": 1971,
-    "pointed": 1970,
-    "checkedNone": 1,
+    "decided": 1976,
+    "pointed": 1971,
+    "checkedNone": 5,
     "byReviewer": 130,
     "byClaude": 0,
     "byAuto": 1832,
     "byRule": 9,
-    "wordsWithDecision": 1139
+    "byModel": 5,
+    "wordsWithDecision": 1141
   },
   "text": [
     [
@@ -82,7 +83,7 @@
       "תָרַם מִן הַדמַיִי עַל הַדְמיִי ומן הדמיי על הַוודיִי תרומָה וְיַחזור ויִתְרום מן הַוודיִי עַל הַדְמַיִי תְרומָה וְלא תאכל עד שיוציא עָליה תרומָה ומַעַשְרות"
     ],
     [
-      "הַמִקבל שדה מישרא' ומן הנכרי ומן הכותִי חולק לִפניהם החוכֵר שדֶה מיש' תורֵם וְנותֵן לו אמ' רֶ' יְהודה אֵמתַיִ בִזְמן שנָתַן לו מִאתָה הַשדה ומאתו הַמין אבַל אִם נָתַן לו מִשָדה אַחרת א ו מִמִין אַחר מְעַשֵר וְנותֵן לו",
+      "הַמִקבל שדה מישרא' ומן הנכרי ומן הכותִי חולק לִפניהם החוכֵר שדֶה מיש' תורֵם וְנותֵן לו אמ' רֶ' יְהודה אֵמָתַיִ בִזְמן שנָתַן לו מִאתָה הַשדה ומאתו הַמין אבַל אִם נָתַן לו מִשָדה אַחרת א ו מִמִין אַחר מְעַשֵר וְנותֵן לו",
       "הַחוכֵר שָדֶה מן הנכרי מְעשֵר וְנותֵן לו רֶ' י הודה או' א ף המקבֵל שְדֵה אֲבותָיו מִן הַגויִ מְעַשֵר וְנותֵן לו",
       "כהן ולוי שקִיבְלו שדֶה מישרא' כַשֵם שֶחולְקִין בחולין כַך חולקִין בתְרומָה רֶ' אלִיעזר או' הַמעַשרות שלהן שֶעַל מְנת כן בַאו",
       "יִשְראֵל שקִיבֵל מִכהֵן ומלוי המעשְרות לַבעָלִים רֶ' ישמעא' אומ' הקרתנִי שֶקִיבל שדֶה מִיְרושַלְמִי מַעְשֵר שִינִי לירושלְמי וחכמ' אומ' יָכול הוא הַקרְתנִי לעלות ו ולאוכלו בִירושלַם",
