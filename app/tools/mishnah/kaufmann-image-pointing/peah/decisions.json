@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move)"
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move); (6) frequent words pointed uniformly where the reviewer's and the confirmed readings agree (at most one exception): see SOURCES"
  },
  "decisions": [
   {
@@ -29902,6 +29902,17 @@
    "letterIndex": 2,
    "letter": "מ",
    "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 442,
+   "ref": "8:9",
+   "folio": "009v",
+   "wordIndex": 29,
+   "originalWord": "שהוא",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
    "decidedBy": "rule"
   }
  ]

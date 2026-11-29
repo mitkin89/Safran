@@ -19,24 +19,24 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 2903 vowel signs on 9529 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 2904 vowel signs on 9529 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "77e4c166f767f6361e81b856dc29e2093318d70da152530cddd8dde5c24b010c",
+    "decisionsSha256": "e5e80c32c0d817d95a2bdca582d02e331b8739f7c65475bd8b9424b6afd29112",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 9529,
-    "decided": 2962,
-    "pointed": 2903,
+    "decided": 2963,
+    "pointed": 2904,
     "checkedNone": 59,
     "byReviewer": 406,
     "byClaude": 0,
     "byAuto": 2417,
-    "byRule": 139,
+    "byRule": 140,
     "byModel": 0,
-    "wordsWithDecision": 1662
+    "wordsWithDecision": 1663
   },
   "text": [
     [
@@ -122,7 +122,7 @@
       "מידה זו אֲמורה בַכהֲנים ובַלְוים ובישרא' הָיה מַצִיל נוטֵל מחצה וְנותן מַחְצָה הָיָה לו דָבר מְמועַט נותן לִפְניהֶם וְהֵן מְחַלְקִין בינֵיהֶן",
       "אין פו חתין לֶעָני הָעובֵר מִמקום לְמקום מִכִכַר בַפונְדְיון מֵאַרבַע סאין בסלַע לן נותְנִין לו פַרנסת לִינה שבת נותְנין לו מְזון שָלוש סְעודות מי שֶיֶש לו מְזון שְתֵי סְעודות לא יטול מן הִתמְחויי מְזון אַרְבע עשרֵה לא יִטול מִן הַקופָה והַקופָה ניגבת בִשְנַיִם ומתחַלקת בשְלשָה",
       "מִי שֶיש לו מָאתיִם זוז לא יטול לֶקט שכְחָה ופיאָה ומַעְשַר עני הָיו לו מַאתַיִם חסר דִינָר אֲפילו אֶלף נותנין לו כְאחַת הרי זה יטול היו ממושכנים בכתובת אִשתו או לְבַעַל חובו הֲרי זֶה יִטול אֵין מחַייבין אותו לִמְכור את ביתו ואת כלי תַשְמִישו",
-      "מי שֶיֶש לו חמשִים זוז הוא נושא וְנותן בָהן הֲרִי זֶה לא יטול וְכל מִי שֶאֵינו צרִיךְ ליטול וְנוטל אינו מֵת מן הַזקנָה עַד שיצ טרך לביריות וכל מי שהוא צריך ליטול ואינו נוטל אינו מת מן הזקנה עד שיפרנס לאחרים משלו על זה נאמ' ברוך הגבר וגו' וכן דיין שלוקח שחד ומטה את הדין אינו מת מן הזיקנה עד שתכהין עיניו שנ' ושחד לא תקח וגו' פרקין ט'"
+      "מי שֶיֶש לו חמשִים זוז הוא נושא וְנותן בָהן הֲרִי זֶה לא יטול וְכל מִי שֶאֵינו צרִיךְ ליטול וְנוטל אינו מֵת מן הַזקנָה עַד שיצ טרך לביריות וכל מי שֶהוא צריך ליטול ואינו נוטל אינו מת מן הזקנה עד שיפרנס לאחרים משלו על זה נאמ' ברוך הגבר וגו' וכן דיין שלוקח שחד ומטה את הדין אינו מת מן הזיקנה עד שתכהין עיניו שנ' ושחד לא תקח וגו' פרקין ט'"
     ]
   ]
 }

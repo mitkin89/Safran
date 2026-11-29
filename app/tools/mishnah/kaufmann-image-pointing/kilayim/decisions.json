@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move); (6) frequent words pointed uniformly where the reviewer's and the confirmed readings agree (at most one exception): see SOURCES",
   "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -33439,6 +33439,138 @@
    "letterIndex": 2,
    "letter": "מ",
    "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 179,
+   "ref": "2:9",
+   "folio": "014r",
+   "wordIndex": 52,
+   "originalWord": "אליעזר",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hsegol",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 181,
+   "ref": "2:9",
+   "folio": "014r",
+   "wordIndex": 52,
+   "originalWord": "אליעזר",
+   "letterIndex": 4,
+   "letter": "ז",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 239,
+   "ref": "3:3",
+   "folio": "014v",
+   "wordIndex": 37,
+   "originalWord": "עקיבה",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 396,
+   "ref": "5:3",
+   "folio": "016r",
+   "wordIndex": 31,
+   "originalWord": "הרי",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 416,
+   "ref": "5:5",
+   "folio": "016r",
+   "wordIndex": 5,
+   "originalWord": "הרי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 477,
+   "ref": "6:2",
+   "folio": "016v",
+   "wordIndex": 50,
+   "originalWord": "הרי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 543,
+   "ref": "7:1",
+   "folio": "017r",
+   "wordIndex": 16,
+   "originalWord": "אפילו",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 557,
+   "ref": "7:3",
+   "folio": "017r",
+   "wordIndex": 17,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 561,
+   "ref": "7:4",
+   "folio": "017r",
+   "wordIndex": 18,
+   "originalWord": "אין",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "tsere",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 572,
+   "ref": "7:6",
+   "folio": "017r",
+   "wordIndex": 22,
+   "originalWord": "אפילו",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 603,
+   "ref": "8:4",
+   "folio": "017v",
+   "wordIndex": 43,
+   "originalWord": "אבל",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 636,
+   "ref": "9:8",
+   "folio": "018r",
+   "wordIndex": 7,
+   "originalWord": "שנ'",
+   "letterIndex": 1,
+   "letter": "נ",
+   "vowel": "segol",
    "decidedBy": "rule"
   }
  ]
