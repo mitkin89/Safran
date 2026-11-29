@@ -822,7 +822,7 @@ window.LibraryWordCards = (() => {
   // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
   function wcOverview(token, R) {
     const box = host.$('#wcOv'); if (!box || token !== wcToken) return;
-    const keys = R.keys.filter(k => R.src[k] && R.src[k].total >= 5 && R.src[k].labels && !R.src[k].grouped);
+    const keys = R.keys.filter(k => R.src[k] && R.src[k].total >= 1 && R.src[k].labels && !R.src[k].grouped);
     if (keys.length < 2) { box.hidden = true; return; }
     const COL = ['#4c78a8', '#e6783c', '#3aa07b', '#d6a21e', '#b45f9a'], e = host.esc;
     const rows = keys.map(k => {
