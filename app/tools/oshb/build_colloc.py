@@ -11,17 +11,21 @@ import json, re, collections, pathlib
 root = pathlib.Path(__file__).resolve().parents[2]
 SPAN = re.compile(r'<span class="w" data-l="([^"]*)" data-m="([^"]*)">([^<]*)</span>')
 ACC = re.compile('[֑-ֽ֯׀׃ׅ׆]')
-MIN, TOP = 3, 8
+MIN, TOP = 1, 20
 pairs = collections.Counter(); surf = collections.defaultdict(collections.Counter); first = {}
 manifest = json.loads((root / 'bundled/manifest.json').read_text(encoding='utf-8'))
 
+def main_seg(m):  # Hauptwort-Segment: das letzte, das kein Suffix (Sp1cs …) ist; Vorsilben (R/, C/, Td/) stehen davor
+    segs = [x for x in m[1:].split('/') if not x.startswith('S')]
+    return segs[-1] if segs else m[1:].split('/')[-1]
+
 def pos_of(m):
-    seg = m[1:].split('/')[-1]
+    seg = main_seg(m)
     if seg.startswith('Np'): return 'Np'
     return seg[0]
 
 def state_of(m):  # Zustand des Hauptwortes bei Nomen: a absolut, c Constructus, d bestimmt
-    seg = m[1:].split('/')[-1]
+    seg = main_seg(m)
     return seg[-1] if seg.startswith('N') and len(seg) >= 5 and not seg.startswith('Np') else ''
 
 for e in manifest['items']:
@@ -49,7 +53,7 @@ for (a, b), n in pairs.items():
     per[a].append(['r', b, n, s, r])
     per[b].append(['l', a, n, s, r])
 out = {k: sorted(v, key=lambda x: -x[2])[:TOP] for k, v in per.items()}
-txt = '// Feste Wendungen je Westminster-Lemma (benachbarte Inhaltswörter, mindestens %d Belege); tools/oshb/build_colloc.py\nwindow.OSHB_COLLOC=%s;\n' % (MIN, json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+txt = '// Wortverbindungen im Status constructus je Westminster-Lemma (auch einmalige Verbindungen); tools/oshb/build_colloc.py\nwindow.OSHB_COLLOC=%s;\n' % json.dumps(out, ensure_ascii=False, separators=(',', ':'))
 (root / 'oshb-colloc.js').write_text(txt, encoding='utf-8')
 print(len(out), 'Lemmata', len(txt) // 1024, 'KB')
 for lem in ('1697',):

@@ -814,7 +814,9 @@ window.LibraryWordCards = (() => {
     const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;
     const list = C[fmCur.lemma]; if (!list || !list.length) { box.hidden = true; return; }
     const e = host.esc, LEM = window.OSHB_LEMMAS || {};
-    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.map(([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; }).join('')}</div>`;
+    const chip = ([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; };
+    const SHOW = 10;
+    box.innerHTML = `<h4>${e(I18N.t('Wortverbindungen (Status constructus)'))} <small>${e(I18N.t('Nomen im Constructus mit dem folgenden Nomen im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.slice(0, SHOW).map(chip).join('')}</div>${list.length > SHOW ? `<details class="wcCoMore"><summary>${e(I18N.t('+ {} weitere', list.length - SHOW))}</summary><div class="fmRL wcCoL">${list.slice(SHOW).map(chip).join('')}</div></details>` : ''}`;
     box.hidden = false;
   }
   // Nr. 6: Übersetzer im Vergleich – je Quelle ein gestapelter Balken der häufigsten Wiedergaben (Anteil an den Belegen)
