@@ -1188,9 +1188,17 @@ window.LibraryWordCards = (() => {
     card.aramHeb = true; box.hidden = fmTab !== 'card';
     if (!rows.length) { box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))}</h4><p class="muted">${e(I18N.t('Keine Zuordnungen vorhanden.'))}</p>`; return; }
     const lab = r => (LEM[r.h]?.[0]) || r.h, gl = r => { const l = LEM[r.h]; return l ? (I18N.lang === 'de' && l[2] ? l[2] : l[1]) : ''; };
+    const pt = (r, a) => [100 + r * Math.sin(a), 100 - r * Math.cos(a)].map(v => v.toFixed(2)).join(' ');
+    let ang = 0;
+    const arcs = rows.map((r, i) => {
+      const end = ang + r.n / total * 2 * Math.PI, big = end - ang > Math.PI ? 1 : 0;
+      const d = rows.length === 1 ? 'M 100 6 A 94 94 0 1 1 99.99 6 L 99.99 40 A 60 60 0 1 0 100 40 Z' : `M ${pt(94, ang)} A 94 94 0 ${big} 1 ${pt(94, end)} L ${pt(60, end)} A 60 60 0 ${big} 0 ${pt(60, ang)} Z`;
+      ang = end;
+      return `<path class="wcHebSlice" d="${d}" fill="${COLS[i % COLS.length]}"><title>${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)</title></path>`;
+    }).join('');
     box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))} <small>${e(I18N.t('{} Zuordnungen · {} hebräische Wörter', wcNum(total), wcNum(rows.length)))}</small></h4>
-      <div class="wcHebStack" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${rows.map((r, i) => `<i class="wcHebSlice" style="flex:${r.n};background:${COLS[i % COLS.length]}" title="${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)"></i>`).join('')}</div>
-      <div class="wcHebRows">${rows.slice(0, 20).map((r, i) => `<div class="wcHebRow"><span class="sw" style="background:${COLS[i % COLS.length]}"></span><button type="button" class="wcHL wcHebWord" data-hl="${e(r.h)}" title="${e(I18N.t('Hebräische Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(lab(r))}</bdi></button> <small class="muted">${e(gl(r))}</small><span class="t">${r.c.map((v, k) => v ? `${e(TGN[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ')}</span><b>${wcNum(r.n)}</b><small>${r.n / total < 0.01 ? '&lt; 1' : Math.round(r.n / total * 100)} %</small></div>`).join('')}</div>
+      <div class="wcHebViz"><svg class="wcHebRing" viewBox="0 0 200 200" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${arcs}<text x="100" y="108" class="wcHebTotal">${wcNum(total)}</text></svg>
+      <div class="wcHebRows">${rows.slice(0, 20).map((r, i) => `<div class="wcHebRow"><span class="sw" style="background:${COLS[i % COLS.length]}"></span><button type="button" class="wcHL wcHebWord" data-hl="${e(r.h)}" title="${e(I18N.t('Hebräische Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(lab(r))}</bdi></button> <small class="muted">${e(gl(r))}</small><span class="t">${r.c.map((v, k) => v ? `${e(TGN[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ')}</span><b>${wcNum(r.n)}</b><small>${r.n / total < 0.01 ? '&lt; 1' : Math.round(r.n / total * 100)} %</small></div>`).join('')}</div></div>
       <p class="muted">${e(I18N.t('Nach der maschinellen Wort-für-Wort-Zuordnung der Targumim zum hebräischen Text (ETCBC Targum Corpus, CC BY-NC 4.0); gezählt sind aramäische Wörter mit denselben Wurzelkonsonanten wie diese Wurzel, daher können verwandte Wörter mitgezählt sein.'))}</p>`;
   }
   async function wcPeshittaRen(token) {
@@ -1264,11 +1272,15 @@ window.LibraryWordCards = (() => {
     if(!hebState)return;
     const S=hebState,e=host.esc,t=(s,...args)=>e(I18N.t(s,...args)),box=host.$('#wcHebrew'),rows=S.groups[S.source],total=rows.reduce((n,r)=>n+r.count,0),LEM=window.OSHB_LEMMAS||{};
     const name=k=>k==='all'?I18N.t('Alle'):k==='LXX'?'Septuaginta':k,colors=['#3688e8','#d95420','#179e78','#cc9100','#cc4c86','#16a400','#9683dc'];
+    const pt=(r,a)=>[100+r*Math.sin(a),100-r*Math.cos(a)].map(x=>x.toFixed(2)).join(' ');
+    let angle=0;
     const arcs=rows.map((r,i)=>{
-      const label=(LEM[r.lemma]?.[0]||r.lemma)+': '+wcNum(r.count)+' ('+Math.round(r.count/total*100)+' %)';
-      return '<i class="wcHebSlice" style="flex:'+r.count+';background:'+colors[i%colors.length]+'" data-hebrew-slice="'+e(r.lemma)+'" role="button" tabindex="0" aria-expanded="false" aria-label="'+e(label)+'" title="'+e(label)+'"></i>';
+      const end=angle+r.count/total*2*Math.PI,big=end-angle>Math.PI?1:0;
+      const d=rows.length===1?'M 100 6 A 94 94 0 1 1 99.99 6 L 99.99 40 A 60 60 0 1 0 100 40 Z':`M ${pt(94,angle)} A 94 94 0 ${big} 1 ${pt(94,end)} L ${pt(60,end)} A 60 60 0 ${big} 0 ${pt(60,angle)} Z`;
+      angle=end;const label=(LEM[r.lemma]?.[0]||r.lemma)+': '+wcNum(r.count)+' ('+Math.round(r.count/total*100)+' %)';
+      return '<path class="wcHebSlice" d="'+d+'" fill="'+colors[i%colors.length]+'" data-hebrew-slice="'+e(r.lemma)+'" role="button" tabindex="0" aria-expanded="false" aria-label="'+e(label)+'"><title>'+e(label)+'</title></path>';
     }).join('');
-    const ring='<div class="wcHebStack" role="group" aria-label="'+t('Hebräische Vorlage')+'">'+arcs+'</div>';
+    const ring='<svg class="wcHebRing" viewBox="0 0 200 200" role="group" aria-label="'+t('Hebräische Vorlage')+'">'+arcs+'<text x="100" y="100" class="wcHebCenter" lang="grc">'+e(S.head)+'</text><text x="100" y="123" class="wcHebTotal">'+wcNum(total)+'</text></svg>';
     box.innerHTML='<h4>'+t('Hebräische Vorlage')+'</h4><div class="wcHebSources">'+Object.entries(S.groups).map(([k,rs])=>'<button type="button" data-hebrew-source="'+k+'" aria-pressed="'+(k===S.source)+'">'+name(k)+' <small>'+wcNum(rs.reduce((n,r)=>n+r.count,0))+'</small></button>').join('')+'</div>'+
       '<p class="muted">'+e(name(S.source))+' · '+t('{} Zuordnungen · {} hebräische Wörter',wcNum(total),wcNum(rows.length))+'</p>'+
       '<p class="muted wcHebCoverage">'+t('Die Grafik zählt Wortzuordnungen, nicht sämtliche Vorkommen. Septuaginta insgesamt: {} Belege; eindeutig zugeordnete CATSS-Belege dieses Lemmas: {}. Erfasst sind bestimmte Tanach-Fassungen; deuterokanonische Bücher und nicht eindeutig zugeordnete Wortgruppen sind hier nicht enthalten.',wcNum(S.lxxTotal),wcNum(S.groups.LXX.reduce((n,r)=>n+r.count,0)))+'</p>'+

@@ -3296,7 +3296,7 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #wcHebrew > h4 { margin:0 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
 .wcHebSources { display:flex; flex-wrap:wrap; gap:8px; }
 .wcHebSources [aria-pressed="true"] { border-color:var(--accent); color:var(--accent); }
-.wcHebViz { display:block; }
+.wcHebViz { display:flex; align-items:flex-start; gap:24px; }
 .wcHebRing { width:210px; height:auto; aspect-ratio:1; flex:none; position:sticky; top:44px; overflow:visible; }
 .wcHebRing text { fill:var(--fg,currentColor); text-anchor:middle; pointer-events:none; }
 .wcHebCenter { font-family:var(--gr-font); font-size:22px; }
