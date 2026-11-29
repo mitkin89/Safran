@@ -16894,6 +16894,138 @@
    "letter": "ל",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 11,
+   "ref": "1:4",
+   "folio": "073r",
+   "wordIndex": 27,
+   "originalWord": "מותרין",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 29,
+   "ref": "1:7",
+   "folio": "073r",
+   "wordIndex": 4,
+   "originalWord": "נידוכים",
+   "letterIndex": 0,
+   "letter": "נ",
+   "vowel": "hiriq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 53,
+   "ref": "1:10",
+   "folio": "073v",
+   "wordIndex": 43,
+   "originalWord": "משלחין",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 82,
+   "ref": "2:7",
+   "folio": "073v",
+   "wordIndex": 6,
+   "originalWord": "מכבדין",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 83,
+   "ref": "2:7",
+   "folio": "073v",
+   "wordIndex": 12,
+   "originalWord": "ביום",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 127,
+   "ref": "3:5",
+   "folio": "074r",
+   "wordIndex": 3,
+   "originalWord": "יזיזינה",
+   "letterIndex": 1,
+   "letter": "ז",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 149,
+   "ref": "3:8",
+   "folio": "074r",
+   "wordIndex": 48,
+   "originalWord": "מיצוי",
+   "letterIndex": 4,
+   "letter": "י",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 155,
+   "ref": "4:1",
+   "folio": "074r",
+   "wordIndex": 29,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 177,
+   "ref": "4:5",
+   "folio": "074v",
+   "wordIndex": 32,
+   "originalWord": "ואין",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 180,
+   "ref": "4:6",
+   "folio": "074v",
+   "wordIndex": 12,
+   "originalWord": "החצר",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 194,
+   "ref": "5:1",
+   "folio": "074v",
+   "wordIndex": 6,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 195,
+   "ref": "5:1",
+   "folio": "074v",
+   "wordIndex": 9,
+   "originalWord": "ומכסים",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "model"
   }
  ]
 }

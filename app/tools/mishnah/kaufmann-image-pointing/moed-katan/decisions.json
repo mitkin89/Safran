@@ -9950,6 +9950,149 @@
    "letter": "ל",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 7,
+   "ref": "1:2",
+   "folio": "083r",
+   "wordIndex": 30,
+   "originalWord": "וחוטטין",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 59,
+   "ref": "2:1",
+   "folio": "083v",
+   "wordIndex": 4,
+   "originalWord": "ואירעו",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 61,
+   "ref": "2:1",
+   "folio": "083v",
+   "wordIndex": 9,
+   "originalWord": "שהיטעוהו",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 69,
+   "ref": "2:2",
+   "folio": "083v",
+   "wordIndex": 11,
+   "originalWord": "שהיטעוהו",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 71,
+   "ref": "2:2",
+   "folio": "083v",
+   "wordIndex": 11,
+   "originalWord": "שהיטעוהו",
+   "letterIndex": 3,
+   "letter": "ט",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 78,
+   "ref": "2:3",
+   "folio": "083v",
+   "wordIndex": 19,
+   "originalWord": "וכולם",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 103,
+   "ref": "3:3",
+   "folio": "084r",
+   "wordIndex": 4,
+   "originalWord": "נשים",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 109,
+   "ref": "3:4",
+   "folio": "084r",
+   "wordIndex": 7,
+   "originalWord": "מאמינו",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 111,
+   "ref": "3:4",
+   "folio": "084r",
+   "wordIndex": 19,
+   "originalWord": "ותפילין",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 144,
+   "ref": "3:7",
+   "folio": "084r",
+   "wordIndex": 35,
+   "originalWord": "ומנחמין",
+   "letterIndex": 3,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 145,
+   "ref": "3:8",
+   "folio": "084r",
+   "wordIndex": 4,
+   "originalWord": "ברחוב",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 148,
+   "ref": "3:9",
+   "folio": "084r",
+   "wordIndex": 2,
+   "originalWord": "בחנוכה",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 154,
+   "ref": "3:9",
+   "folio": "084r",
+   "wordIndex": 26,
+   "originalWord": "שאחת",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
   }
  ]
 }

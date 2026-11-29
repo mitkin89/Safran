@@ -13388,6 +13388,160 @@
    "letter": "י",
    "vowel": "none",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 6,
+   "ref": "1:1",
+   "folio": "038v",
+   "wordIndex": 11,
+   "originalWord": "הפנימי",
+   "letterIndex": 4,
+   "letter": "מ",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 48,
+   "ref": "1:7",
+   "folio": "038v",
+   "wordIndex": 31,
+   "originalWord": "שהמעמיד",
+   "letterIndex": 3,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 53,
+   "ref": "1:8",
+   "folio": "038v",
+   "wordIndex": 4,
+   "originalWord": "שלהם",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 85,
+   "ref": "2:3",
+   "folio": "039r",
+   "wordIndex": 36,
+   "originalWord": "והעורלה",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 88,
+   "ref": "2:4",
+   "folio": "039r",
+   "wordIndex": 12,
+   "originalWord": "אף",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 101,
+   "ref": "2:7",
+   "folio": "039r",
+   "wordIndex": 0,
+   "originalWord": "להקל",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 103,
+   "ref": "2:7",
+   "folio": "039r",
+   "wordIndex": 1,
+   "originalWord": "ולהחמיר",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 153,
+   "ref": "2:14",
+   "folio": "039v",
+   "wordIndex": 4,
+   "originalWord": "שנפלו",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 168,
+   "ref": "2:16",
+   "folio": "039v",
+   "wordIndex": 3,
+   "originalWord": "ושלפיגול",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 191,
+   "ref": "3:2",
+   "folio": "039v",
+   "wordIndex": 19,
+   "originalWord": "באחד",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 209,
+   "ref": "3:6",
+   "folio": "040r",
+   "wordIndex": 17,
+   "originalWord": "יעלו",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 212,
+   "ref": "3:7",
+   "folio": "040r",
+   "wordIndex": 5,
+   "originalWord": "שדרכו",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 219,
+   "ref": "3:7",
+   "folio": "040r",
+   "wordIndex": 27,
+   "originalWord": "וחולפות",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 232,
+   "ref": "3:9",
+   "folio": "040r",
+   "wordIndex": 0,
+   "originalWord": "ספק",
+   "letterIndex": 0,
+   "letter": "ס",
+   "vowel": "sheva",
+   "decidedBy": "model"
   }
  ]
 }
