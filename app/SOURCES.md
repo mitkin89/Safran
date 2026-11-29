@@ -37,6 +37,11 @@ where a comparison edition, used solely as a check, has the same vowel on the
 same letter; 2,781 vowel signs on 8,457 letters. No reference edition supplied
 any vowel. Dagesh, shin/sin dots, holam and all undecided letters stay
 unpointed. Decisions and build: `tools/mishnah/kaufmann-image-pointing/`.
+Word cards for this edition carry Safran’s own Be’eri-based candidate analyses
+over to the same diplomatic word positions (2,073 of 2,171 tokens; spelling or
+abbreviation differences are aligned by consonants). The Kaufmann pointing can
+differ from Be’eri’s; the analyses remain candidates. Build:
+`tools/mishnah/build_kaufmann_image_morph.cjs`.
 
 Mishnah Peah has the same kind of edition (fol. 5r–9v): so far only the 2,417
 automatic readings confirmed in the same way; the visual review of the remaining

@@ -41,6 +41,11 @@ Vokal hat; zusammen 2.781 Vokalzeichen bei 8.457 Buchstaben. Keine
 Vergleichsausgabe hat Vokale beigesteuert. Dagesch, Schin-/Sin-Punkte, Cholem
 und alle nicht entschiedenen Buchstaben bleiben unpunktiert. Entscheidungen und
 Aufbau: `tools/mishnah/kaufmann-image-pointing/`.
+Die Wortkarten dieser Fassung übernehmen Safrans eigene, auf Be’eri gestützte
+Analysekandidaten an denselben diplomatischen Wortpositionen (2.073 von 2.171
+Wörtern; abweichende Schreibung und Abkürzungen über die Konsonanten
+zugeordnet). Die Kaufmann-Punktierung kann von Be’eri abweichen; die Analysen
+bleiben Kandidaten. Aufbau: `tools/mishnah/build_kaufmann_image_morph.cjs`.
 
 Für Mischna Peah gibt es dieselbe Art Fassung (fol. 5r–9v): bisher nur die
 2.417 automatisch erkannten und ebenso bestätigten Zeichen; die Prüfung der
