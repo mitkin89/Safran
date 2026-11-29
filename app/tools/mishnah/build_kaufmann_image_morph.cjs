@@ -31,7 +31,10 @@ function build({root=ROOT}={}){
     const row=[];
     ours.forEach((tk,i)=>{
       stats.tokens++;
-      const j=i<theirs.length&&cons(theirs[i].word)===cons(tk.word)?i:-1;let src=j>=0?D.forms[ids[j]]:null;
+      const j=i<theirs.length&&cons(theirs[i].word)===cons(tk.word)?i:-1;let src=null;
+      // current Be'eri analyses first (they include later context corrections); derived copy only as fallback
+      if(bMap.has(i)){const b0=B.forms[bIds[bMap.get(i)]];if(b0?.analyses?.length&&cons(b0.word)===cons(tk.word))src=b0;}
+      if(!src&&j>=0&&D.forms[ids[j]]?.analyses?.length)src=D.forms[ids[j]];
       if(!(src&&src.analyses?.length)&&bMap.has(i)){const b=B.forms[bIds[bMap.get(i)]];if(b?.analyses?.length){src=b;stats.carriedViaBeeri++;if(cons(b.word)!==cons(tk.word))stats.spellingDiffers=(stats.spellingDiffers||0)+1;}}
       const key=M.normalize(tk.word);
       let entry;

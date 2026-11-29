@@ -2574,5 +2574,91 @@
         "note": "Alternativ adjektivischer Kopf mit nominaler Ergänzung („mächtig an Tapferkeit“); Segal §380(ii) belegt Adjektive im Constructus. Beide Lesarten bleiben sichtbar."
       }
     ]
+  },
+  {
+    "ref": "7:3",
+    "token": 56,
+    "word": "כְּעִנְיָן",
+    "analyses": [
+      {
+        "lemma": "כ/עניין",
+        "morph": "HR/Ncmsa",
+        "rules": [
+          "prefix",
+          "nominal"
+        ],
+        "method": "context",
+        "note": "Entscheidung nach Prüfung einer Merkmalsabweichung (Vergleich nur als Hinweis); כעניין שמברכין: kein Genitiv folgt, sondern ein ש-Satz; daher Status absolutus."
+      }
+    ]
+  },
+  {
+    "ref": "8:2",
+    "token": 10,
+    "word": "הַכּוֹס",
+    "analyses": [
+      {
+        "lemma": "ה/כוס",
+        "morph": "HTd/Ncfsa",
+        "rules": [
+          "article",
+          "nominal"
+        ],
+        "method": "context",
+        "note": "Entscheidung nach Prüfung einer Merkmalsabweichung (Vergleich nur als Hinweis); כוס ist feminin (Jastrow s. v. כּוֹס)."
+      }
+    ]
+  },
+  {
+    "ref": "8:2",
+    "token": 16,
+    "word": "הַכּוֹס",
+    "analyses": [
+      {
+        "lemma": "ה/כוס",
+        "morph": "HTd/Ncfsa",
+        "rules": [
+          "article",
+          "nominal"
+        ],
+        "method": "context",
+        "note": "Entscheidung nach Prüfung einer Merkmalsabweichung (Vergleich nur als Hinweis); כוס ist feminin (Jastrow s. v. כּוֹס)."
+      }
+    ]
+  },
+  {
+    "ref": "8:8",
+    "token": 10,
+    "word": "הַכּוֹס",
+    "analyses": [
+      {
+        "lemma": "ה/כוס",
+        "morph": "HTd/Ncfsa",
+        "rules": [
+          "article",
+          "nominal"
+        ],
+        "method": "context",
+        "note": "Entscheidung nach Prüfung einer Merkmalsabweichung (Vergleich nur als Hinweis); כוס ist feminin (Jastrow s. v. כּוֹס)."
+      }
+    ]
+  },
+  {
+    "ref": "9:2",
+    "token": 47,
+    "word": "רוֹאֶהוּ",
+    "analyses": [
+      {
+        "lemma": "ראה",
+        "morph": "HVqrmsc/Sp3ms",
+        "rules": [
+          "verb",
+          "suffix"
+        ],
+        "method": "context",
+        "root": "ראה",
+        "note": "Entscheidung nach Prüfung einer Merkmalsabweichung (Vergleich nur als Hinweis); Partizip mit Pronominalsuffix steht im Status constructus (Segal, Grammar of Mishnaic Hebrew, zum Partizip mit Suffix)."
+      }
+    ]
   }
 ]
