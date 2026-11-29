@@ -182,7 +182,7 @@ test('all 226 residual positions have explicit source-bound review decisions',()
    counts[d.decision]=(counts[d.decision]||0)+1;
   }
  }
- assert.equal(keys.size,226);assert.deepEqual(counts,review.counts);assert.equal(counts.unresolved,10);
+ assert.equal(keys.size,226);assert.deepEqual(counts,review.counts);assert.equal(counts.unresolved,1);
  const conventions=require('../tools/mishnah-morph/convention-assessment.json');
  for(const p of conventions.items)assert(!keys.has(`${p.ref}:${p.token}`),'previous convention positions must not be double-counted');
  assert.equal(keys.size+conventions.items.length,review.baseline.strictDifferences);

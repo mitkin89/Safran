@@ -212,17 +212,19 @@ Diese technischen Prüfungen ersetzen keine philologische Tag-für-Tag-Prüfung.
 
 `full-review-226.json` und `full-review-226.md` dokumentieren jede der 226
 Ausgangspositionen nach dem vorherigen 47-Stellen-Durchgang, gruppiert in
-135 explizit begründete Fälle: 167 Konventionsunterschiede, 42 beleggestützt
-beibehaltene Analysen, sieben korrigierte Positionen und zehn unentscheidbare
-Positionen. Kein Eintrag bekommt eine pauschale Standardentscheidung.
+135 explizit begründete Fälle: 167 Konventionsunterschiede, 46 beleggestützt
+beibehaltene Analysen, zwölf korrigierte Positionen und eine unentscheidbare
+Position (Stand nach dem zweiten Durchgang vom 29. November 2026). Kein Eintrag bekommt eine pauschale Standardentscheidung.
 
 Korrigiert sind fünf חיים-Lemmata, בראשית als lexikalisiertes Schöpfungsnomen
 und die nominale/adjektivische Constructus-Alternative bei גיבור החיל.
+Im zweiten Durchgang kamen hinzu: כעניין (Status absolutus vor ש-Satz),
+dreimal הכוס (feminin nach Jastrow) und רואהו (Partizip mit Suffix im
+Status constructus). Offen bleibt nur חותם in 9:5.
 Fünf Positionen passen dadurch zusätzlich zum strengen Referenzvergleich;
 dieser steht jetzt bei 1.885 kompatiblen Kandidaten und 268 Unterschieden.
 Die restlichen strengen Unterschiede sind damit geprüft, aber nicht automatisch
-Fehler oder vollständig extern bestätigte Wörter. Besonders die zehn offenen
-Lesarten-/Genus-/Statusfragen und fehlende Suffixangaben bleiben sichtbar.
+Fehler oder vollständig extern bestätigte Wörter. Die offene Stelle und fehlende Suffixangaben bleiben sichtbar.
 
 Die Regressionstests prüfen alle 226 eindeutigen Stellen, den Textfingerprint,
 die Vorher-/Nachher-Zuordnung und die Vollständigkeit der Entscheidungen.

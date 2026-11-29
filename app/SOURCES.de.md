@@ -21,7 +21,7 @@ MISH-T 4.3 wurden über alle 57 Mischnajot von Berakhot (Kapitel 1–9) verglich
 1.885 mit sichtbaren Angaben vereinbare Kandidaten, 268 strenge Merkmals- oder
 Konventionsunterschiede, fünf Wortlautvarianten und ein nur bei Be’eri
 vorhandenes Wort. Dies ist keine Genauigkeitsquote; die Unterschiede sind
-nicht automatisch Fehler. Eine gesonderte Bewertung erklärt davon 47 durch belegte Wortart- oder Lemmakonventionen; Der anschließende Durchgang prüft alle 226 Reststellen: 167 Konventionen, 42 beleggestützt beibehaltene Analysen, sieben Korrekturen und zehn unentscheidbare Stellen. Vier Suffixpositionen sind durch Wortdetails
+nicht automatisch Fehler. Eine gesonderte Bewertung erklärt davon 47 durch belegte Wortart- oder Lemmakonventionen; Der anschließende Durchgang prüft alle 226 Reststellen: 167 Konventionen, 46 beleggestützt beibehaltene Analysen, zwölf Korrekturen und eine unentscheidbare Stelle (nach einem zweiten grammatischen Durchgang am 29. November 2026). Vier Suffixpositionen sind durch Wortdetails
 bestätigt; 205 haben keinen separat sichtbaren Suffix-Tag, darunter drei
 מצותן-Vorkommen mit Formnachweis (3mp). Accordance-Modul und private
 Referenztranskription werden nicht verteilt. Kurzbedeutungen in Wortkarten

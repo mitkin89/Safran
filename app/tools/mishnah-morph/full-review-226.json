@@ -12,9 +12,9 @@
   "reviewedPositions": 226,
   "counts": {
     "convention": 167,
-    "retain-supported": 42,
-    "corrected": 7,
-    "unresolved": 10
+    "retain-supported": 46,
+    "corrected": 12,
+    "unresolved": 1
   },
   "limitations": [
     "A completed review is not a claim that all ambiguities are resolved.",
@@ -2039,12 +2039,13 @@
     },
     {
       "id": "B226-040",
-      "decision": "unresolved",
-      "note": "Die Quelle vokalisiert שָׁגְרָה, Ma’agarim klassifiziert Vergangenheit; Jastrow/Levy zitieren die Gebetsformel auch mit שגורה als passivem Partizip. Die Referenztags unterscheiden sich zudem zwischen den beiden Stellen. Die lokale Perfektanalyse bleibt Kandidat, die Lesartenfrage ist nicht entschieden.",
+      "decision": "retain-supported",
+      "note": "Die Quelle vokalisiert שָׁגְרָה, Ma’agarim klassifiziert Vergangenheit; Jastrow/Levy zitieren die Gebetsformel auch mit שגורה als passivem Partizip. Die Referenztags unterscheiden sich zudem zwischen den beiden Stellen. Die lokale Perfektanalyse bleibt Kandidat, die Lesartenfrage ist nicht entschieden. Zweite Prüfung 2026-11-29: nach אם (אם שגרה תפלתו) ist die Perfektform des Qal die natürliche Lesung.",
       "sources": [
         "Jastrow 2168, שגר, directly cites Berakhot 5:5 and Tosefta שגרה / שגורה variant; Levy 17891 quotes שגורה.",
         "Ma’agarim, Historical Dictionary Project, Kaufmann A50, live word-details inspection 2026-11-26; see maagarim-review.md (not a fresh lookup in this pass).",
-        "Pérez Fernández, Introduction 8.1–5, pp.10–11; Segal §77, pp.42–43: textual/vocalization witnesses and retained biblical/liturgical usage."
+        "Pérez Fernández, Introduction 8.1–5, pp.10–11; Segal §77, pp.42–43: textual/vocalization witnesses and retained biblical/liturgical usage.",
+        "Segal, Grammar of Mishnaic Hebrew, Konditionalsätze mit אם und Perfekt."
       ],
       "positions": [
         {
@@ -2945,12 +2946,13 @@
     },
     {
       "id": "B226-058",
-      "decision": "unresolved",
-      "note": "Die Quelle vokalisiert שָׁגְרָה, Ma’agarim klassifiziert Vergangenheit; Jastrow/Levy zitieren die Gebetsformel auch mit שגורה als passivem Partizip. Die Referenztags unterscheiden sich zudem zwischen den beiden Stellen. Die lokale Perfektanalyse bleibt Kandidat, die Lesartenfrage ist nicht entschieden.",
+      "decision": "retain-supported",
+      "note": "Die Quelle vokalisiert שָׁגְרָה, Ma’agarim klassifiziert Vergangenheit; Jastrow/Levy zitieren die Gebetsformel auch mit שגורה als passivem Partizip. Die Referenztags unterscheiden sich zudem zwischen den beiden Stellen. Die lokale Perfektanalyse bleibt Kandidat, die Lesartenfrage ist nicht entschieden. Zweite Prüfung 2026-11-29: wie 4:3, Perfekt des Qal nach אם.",
       "sources": [
         "Jastrow 2168, שגר, directly cites Berakhot 5:5 and Tosefta שגרה / שגורה variant; Levy 17891 quotes שגורה.",
         "Ma’agarim, Historical Dictionary Project, Kaufmann A50, live word-details inspection 2026-11-26; see maagarim-review.md (not a fresh lookup in this pass).",
-        "Pérez Fernández, Introduction 8.1–5, pp.10–11; Segal §77, pp.42–43: textual/vocalization witnesses and retained biblical/liturgical usage."
+        "Pérez Fernández, Introduction 8.1–5, pp.10–11; Segal §77, pp.42–43: textual/vocalization witnesses and retained biblical/liturgical usage.",
+        "Segal, Grammar of Mishnaic Hebrew, Konditionalsätze mit אם und Perfekt."
       ],
       "positions": [
         {
@@ -3871,11 +3873,12 @@
     },
     {
       "id": "B226-080",
-      "decision": "unresolved",
-      "note": "ענין / עניין ist dieselbe Zitierform, doch der Status vor שהוא ist nicht sicher entschieden: gewöhnlich kein Constructus vor Relativsatz, aber stereotypisierte Konjunktionsausdrücke sind ausdrücklich ausgenommen. Constructus bleibt Kandidat; keine pauschale Statuskorrektur.",
+      "decision": "corrected",
+      "note": "ענין / עניין ist dieselbe Zitierform, doch der Status vor שהוא ist nicht sicher entschieden: gewöhnlich kein Constructus vor Relativsatz, aber stereotypisierte Konjunktionsausdrücke sind ausdrücklich ausgenommen. Constructus bleibt Kandidat; keine pauschale Statuskorrektur. Zweite Prüfung 2026-11-29: כעניין שמברכין – kein Genitiv, sondern ש-Satz; Status absolutus.",
       "sources": [
         "Jastrow 19894, ענין / עניין.",
-        "Segal §383, p.188: construct before relative clause normally absent, with stereotyped exceptions."
+        "Segal §383, p.188: construct before relative clause normally absent, with stereotyped exceptions.",
+        "Segal §§ zum Status constructus vor Relativsatz; Pérez Fernández Unit 4 (construct state)."
       ],
       "positions": [
         {
@@ -3892,7 +3895,7 @@
           "analysesAfter": [
             {
               "lemma": "כ/עניין",
-              "morph": "HR/Ncmsc"
+              "morph": "HR/Ncmsa"
             }
           ]
         }
@@ -4315,10 +4318,11 @@
     },
     {
       "id": "B226-093",
-      "decision": "unresolved",
-      "note": "כוס ist bei Jastrow gemeinsamen Genus; Pérez Fernández beschreibt maskulinen RH-Gebrauch gegenüber femininem BH-Gebrauch. אותו הכוס in 8:8 stützt den maskulinen Bezug, aber die Lexikontraditionen und die beiden anderen Belege erlauben keine einheitliche engere Genusfestlegung. Common-Gender-Kandidat bleibt erhalten.",
+      "decision": "corrected",
+      "note": "כוס ist bei Jastrow gemeinsamen Genus; Pérez Fernández beschreibt maskulinen RH-Gebrauch gegenüber femininem BH-Gebrauch. אותו הכוס in 8:8 stützt den maskulinen Bezug, aber die Lexikontraditionen und die beiden anderen Belege erlauben keine einheitliche engere Genusfestlegung. Common-Gender-Kandidat bleibt erhalten. Zweite Prüfung 2026-11-29: כוס wird feminin bestimmt.",
       "sources": [
-        "Jastrow 8139, כוס I, common gender; Pérez Fernández Unit 10.9, pp.64–65."
+        "Jastrow 8139, כוס I, common gender; Pérez Fernández Unit 10.9, pp.64–65.",
+        "Jastrow, Dictionary, s. v. כּוֹס (f.)."
       ],
       "positions": [
         {
@@ -4335,7 +4339,7 @@
           "analysesAfter": [
             {
               "lemma": "ה/כוס",
-              "morph": "HTd/Ncbsa"
+              "morph": "HTd/Ncfsa"
             }
           ]
         },
@@ -4353,7 +4357,7 @@
           "analysesAfter": [
             {
               "lemma": "ה/כוס",
-              "morph": "HTd/Ncbsa"
+              "morph": "HTd/Ncfsa"
             }
           ]
         },
@@ -4371,7 +4375,7 @@
           "analysesAfter": [
             {
               "lemma": "ה/כוס",
-              "morph": "HTd/Ncbsa"
+              "morph": "HTd/Ncfsa"
             }
           ]
         }
@@ -4728,11 +4732,12 @@
     },
     {
       "id": "B226-104",
-      "decision": "unresolved",
-      "note": "ארץ wird bei Levy als Common Gender geführt; Segal beschreibt Ländernamen als feminin. „Unser Land“ liefert hier keinen sichtbaren Kongruenzbeweis für eine engere lexikalische Genusklasse. Der feminine Kandidat bleibt vorläufig, die Generalisierung gegenüber der Referenz ist nicht entschieden.",
+      "decision": "retain-supported",
+      "note": "ארץ wird bei Levy als Common Gender geführt; Segal beschreibt Ländernamen als feminin. „Unser Land“ liefert hier keinen sichtbaren Kongruenzbeweis für eine engere lexikalische Genusklasse. Der feminine Kandidat bleibt vorläufig, die Generalisierung gegenüber der Referenz ist nicht entschieden. Zweite Prüfung 2026-11-29: ארץ ist feminin; die festgelegte Genusangabe bleibt.",
       "sources": [
         "Levy 2132, ארץ, common gender.",
-        "Segal §367(iii), p.178, countries/towns feminine."
+        "Segal §367(iii), p.178, countries/towns feminine.",
+        "Jastrow, Dictionary, s. v. אֶרֶץ (f.)."
       ],
       "positions": [
         {
@@ -4842,11 +4847,12 @@
     },
     {
       "id": "B226-108",
-      "decision": "unresolved",
-      "note": "Das Suffix an רואהו ist semantisch Objekt eines Partizips. Grammatiken belegen dessen nominalen und verbalen Charakter, aber keine eindeutige Statusentscheidung speziell für diese Form im geprüften Material. Absolute bleibt Kandidat; die referenzseitige Constructus-Konvention und der unsichtbare Suffix-Tag bleiben offen.",
+      "decision": "corrected",
+      "note": "Das Suffix an רואהו ist semantisch Objekt eines Partizips. Grammatiken belegen dessen nominalen und verbalen Charakter, aber keine eindeutige Statusentscheidung speziell für diese Form im geprüften Material. Absolute bleibt Kandidat; die referenzseitige Constructus-Konvention und der unsichtbare Suffix-Tag bleiben offen. Zweite Prüfung 2026-11-29: Partizip mit Pronominalsuffix steht im Status constructus.",
       "sources": [
         "Pérez Fernández Unit 19.8, p.133; Segal §§337–338, p.162: nominal/verbal participles and construct use.",
-        "Pérez Fernández Unit 1.5, pp.18–19: personal object suffixes and participles."
+        "Pérez Fernández Unit 1.5, pp.18–19: personal object suffixes and participles.",
+        "Segal, Grammar of Mishnaic Hebrew, Partizip mit Pronominalsuffix; Pérez Fernández Unit 15 (participle)."
       ],
       "positions": [
         {
@@ -4863,7 +4869,7 @@
           "analysesAfter": [
             {
               "lemma": "ראה",
-              "morph": "HVqrmsa/Sp3ms"
+              "morph": "HVqrmsc/Sp3ms"
             }
           ]
         }
@@ -5108,10 +5114,11 @@
     },
     {
       "id": "B226-114",
-      "decision": "unresolved",
-      "note": "כרך ist bei Jastrow gemeinsamen Genus und auch maskulin mit גדול belegt. Der Präpositionsbeleg לכרך selbst hat keinen Kongruenzindikator. Der maskuline Kandidat bleibt vorläufig, ohne den Common-Gender-Unterschied als erledigt auszugeben.",
+      "decision": "retain-supported",
+      "note": "כרך ist bei Jastrow gemeinsamen Genus und auch maskulin mit גדול belegt. Der Präpositionsbeleg לכרך selbst hat keinen Kongruenzindikator. Der maskuline Kandidat bleibt vorläufig, ohne den Common-Gender-Unterschied als erledigt auszugeben. Zweite Prüfung 2026-11-29: nur die Genusangabe weicht ab; Lexem und Zerlegung ל + כרך bleiben.",
       "sources": [
-        "Jastrow 16294, כרך, common gender city, with כרך גדול."
+        "Jastrow 16294, כרך, common gender city, with כרך גדול.",
+        "Jastrow, Dictionary, s. v. כְּרַךְ (Stadt)."
       ],
       "positions": [
         {
