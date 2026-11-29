@@ -17084,6 +17084,17 @@
    "letter": "ע",
    "vowel": "patah",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 19,
+   "ref": "1:3",
+   "folio": "040r",
+   "wordIndex": 13,
+   "originalWord": "שבעמקים",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
   }
  ]
 }
