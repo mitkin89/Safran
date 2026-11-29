@@ -7,7 +7,7 @@
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
   "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
-  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
+  "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -14571,6 +14571,292 @@
    "originalWord": "קטן",
    "letterIndex": 1,
    "letter": "ט",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 14,
+   "ref": "1:2",
+   "folio": "079v",
+   "wordIndex": 5,
+   "originalWord": "ועיירות",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 21,
+   "ref": "1:2",
+   "folio": "080r",
+   "wordIndex": 40,
+   "originalWord": "ומוקפות",
+   "letterIndex": 3,
+   "letter": "ק",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 47,
+   "ref": "1:4",
+   "folio": "080r",
+   "wordIndex": 21,
+   "originalWord": "לאביונים",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 56,
+   "ref": "1:6",
+   "folio": "080r",
+   "wordIndex": 20,
+   "originalWord": "לנדבות",
+   "letterIndex": 2,
+   "letter": "ד",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 73,
+   "ref": "1:10",
+   "folio": "080r",
+   "wordIndex": 6,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 77,
+   "ref": "1:11",
+   "folio": "080r",
+   "wordIndex": 11,
+   "originalWord": "בכל",
+   "letterIndex": 1,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 81,
+   "ref": "1:11",
+   "folio": "080v",
+   "wordIndex": 21,
+   "originalWord": "נאכלים",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 85,
+   "ref": "2:1",
+   "folio": "080v",
+   "wordIndex": 5,
+   "originalWord": "יצא",
+   "letterIndex": 1,
+   "letter": "צ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 86,
+   "ref": "2:1",
+   "folio": "080v",
+   "wordIndex": 9,
+   "originalWord": "קראה",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 92,
+   "ref": "2:2",
+   "folio": "080v",
+   "wordIndex": 11,
+   "originalWord": "יצא",
+   "letterIndex": 1,
+   "letter": "צ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 110,
+   "ref": "2:4",
+   "folio": "080v",
+   "wordIndex": 16,
+   "originalWord": "המגילה",
+   "letterIndex": 4,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 117,
+   "ref": "2:5",
+   "folio": "080v",
+   "wordIndex": 28,
+   "originalWord": "ולקבלה",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 121,
+   "ref": "2:5",
+   "folio": "080v",
+   "wordIndex": 33,
+   "originalWord": "העגלה",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 122,
+   "ref": "2:6",
+   "folio": "080v",
+   "wordIndex": 1,
+   "originalWord": "הלילה",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 137,
+   "ref": "3:1",
+   "folio": "080v",
+   "wordIndex": 54,
+   "originalWord": "משלרבים",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 174,
+   "ref": "3:4",
+   "folio": "081r",
+   "wordIndex": 26,
+   "originalWord": "לכם",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 180,
+   "ref": "3:4",
+   "folio": "081r",
+   "wordIndex": 37,
+   "originalWord": "ובמעמדות",
+   "letterIndex": 4,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 181,
+   "ref": "3:5",
+   "folio": "081r",
+   "wordIndex": 2,
+   "originalWord": "בפרשת",
+   "letterIndex": 2,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 183,
+   "ref": "3:5",
+   "folio": "081r",
+   "wordIndex": 7,
+   "originalWord": "שבעה",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 200,
+   "ref": "4:1",
+   "folio": "081r",
+   "wordIndex": 5,
+   "originalWord": "קראה",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 201,
+   "ref": "4:1",
+   "folio": "081r",
+   "wordIndex": 5,
+   "originalWord": "קראה",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 234,
+   "ref": "4:4",
+   "folio": "081v",
+   "wordIndex": 17,
+   "originalWord": "שלוש",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 239,
+   "ref": "4:4",
+   "folio": "081v",
+   "wordIndex": 29,
+   "originalWord": "כמה",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 264,
+   "ref": "4:9",
+   "folio": "081v",
+   "wordIndex": 21,
+   "originalWord": "בעריות",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 270,
+   "ref": "4:10",
+   "folio": "081v",
+   "wordIndex": 6,
+   "originalWord": "תמר",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 276,
+   "ref": "4:10",
+   "folio": "081v",
+   "wordIndex": 40,
+   "originalWord": "ירושלם",
+   "letterIndex": 4,
+   "letter": "ל",
    "vowel": "qamats",
    "decidedBy": "model"
   }

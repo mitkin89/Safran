@@ -7,7 +7,7 @@
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
   "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
-  "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
+  "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
   {
@@ -11349,6 +11349,127 @@
    "originalWord": "העזרה",
    "letterIndex": 2,
    "letter": "ז",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 11,
+   "ref": "1:1",
+   "folio": "082r",
+   "wordIndex": 48,
+   "originalWord": "בידו",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 27,
+   "ref": "1:4",
+   "folio": "082r",
+   "wordIndex": 10,
+   "originalWord": "ובאשם",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 50,
+   "ref": "1:8",
+   "folio": "082r",
+   "wordIndex": 5,
+   "originalWord": "להם",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 52,
+   "ref": "1:8",
+   "folio": "082r",
+   "wordIndex": 15,
+   "originalWord": "בסערה",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 53,
+   "ref": "1:8",
+   "folio": "082r",
+   "wordIndex": 15,
+   "originalWord": "בסערה",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 64,
+   "ref": "2:2",
+   "folio": "082r",
+   "wordIndex": 8,
+   "originalWord": "יוחנן",
+   "letterIndex": 2,
+   "letter": "ח",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 68,
+   "ref": "2:2",
+   "folio": "082r",
+   "wordIndex": 29,
+   "originalWord": "שטח",
+   "letterIndex": 1,
+   "letter": "ט",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 95,
+   "ref": "3:1",
+   "folio": "082v",
+   "wordIndex": 30,
+   "originalWord": "התרומה",
+   "letterIndex": 4,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 118,
+   "ref": "3:4",
+   "folio": "082v",
+   "wordIndex": 26,
+   "originalWord": "יקבלה",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 131,
+   "ref": "3:5",
+   "folio": "083r",
+   "wordIndex": 10,
+   "originalWord": "אינן",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "reviewId": 149,
+   "ref": "3:7",
+   "folio": "083r",
+   "wordIndex": 22,
+   "originalWord": "העזרה",
+   "letterIndex": 3,
+   "letter": "ר",
    "vowel": "qamats",
    "decidedBy": "model"
   }
