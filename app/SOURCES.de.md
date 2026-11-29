@@ -59,7 +59,7 @@ Seder Moed (Schabbat bis Moed Katan, fol. 42v–84r) folgt demselben Verfahren:
 Bildlesung.
 Die Abkürzung ר׳ (רבי) trägt in diesen Fassungen durchgehend Segol. Das ist eine
 vom Prüfer bestätigte redaktionelle Regel: Alle 44 Entscheidungen am Bild zu
-dieser Abkürzung ergaben Segol. Ebenso bleiben die Endbuchstaben ם ן ף ץ und ה am Wortende nach einer redaktionellen Regel ohne Vokal (decidedBy „rule“); der Prüfer hat sie nach einer Stichprobe von Bildentscheidungen ohne Gegenbeispiel bestätigt.
+dieser Abkürzung ergaben Segol. Ebenso bleiben die Endbuchstaben ם ן ף ץ und ה am Wortende nach einer redaktionellen Regel ohne Vokal (decidedBy „rule“); der Prüfer hat sie nach einer Stichprobe von Bildentscheidungen ohne Gegenbeispiel bestätigt. Die Abkürzungen חכמ׳ und וחכמ׳ sind nach derselben Art von Regel als חֲכָמ׳ / וַחֲכָמ׳ vokalisiert, entsprechend den Bildentscheidungen des Prüfers (je eine Ausnahme bei ו und כ bleibt erhalten).
 
 Weitere 1.549 Stellen in Seraim und Moed stammen von einem Bildklassifikator, der an den
 Entscheidungen des Prüfers trainiert wurde. Sie sind nur übernommen, wo die
