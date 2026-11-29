@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -38394,6 +38394,138 @@
    "letter": "ס",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 29,
+   "ref": "1:5",
+   "folio": "018v",
+   "wordIndex": 2,
+   "originalWord": "שלשלשה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 162,
+   "ref": "3:5",
+   "folio": "019v",
+   "wordIndex": 22,
+   "originalWord": "אבנים",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 203,
+   "ref": "3:9",
+   "folio": "019v",
+   "wordIndex": 4,
+   "originalWord": "מקום",
+   "letterIndex": 3,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 218,
+   "ref": "3:10",
+   "folio": "020r",
+   "wordIndex": 43,
+   "originalWord": "ומערה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 231,
+   "ref": "4:2",
+   "folio": "020r",
+   "wordIndex": 19,
+   "originalWord": "אוכלין",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 235,
+   "ref": "4:2",
+   "folio": "020r",
+   "wordIndex": 33,
+   "originalWord": "בטובה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 239,
+   "ref": "4:3",
+   "folio": "020r",
+   "wordIndex": 0,
+   "originalWord": "חוכרים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 281,
+   "ref": "5:1",
+   "folio": "020v",
+   "wordIndex": 4,
+   "originalWord": "שנייה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 307,
+   "ref": "5:6",
+   "folio": "020v",
+   "wordIndex": 21,
+   "originalWord": "עגלה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 312,
+   "ref": "5:7",
+   "folio": "020v",
+   "wordIndex": 6,
+   "originalWord": "עשרה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 479,
+   "ref": "8:8",
+   "folio": "022r",
+   "wordIndex": 31,
+   "originalWord": "ואם",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 597,
+   "ref": "10:4",
+   "folio": "023r",
+   "wordIndex": 25,
+   "originalWord": "העדים",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

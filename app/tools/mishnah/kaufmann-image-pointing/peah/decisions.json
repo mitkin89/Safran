@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)"
  },
  "decisions": [
   {
@@ -28779,6 +28779,50 @@
    "letter": "ר",
    "vowel": "segol",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 418,
+   "ref": "8:7",
+   "folio": "009v",
+   "wordIndex": 35,
+   "originalWord": "עשרה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 421,
+   "ref": "8:7",
+   "folio": "009v",
+   "wordIndex": 44,
+   "originalWord": "בשלשה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 427,
+   "ref": "8:8",
+   "folio": "009v",
+   "wordIndex": 19,
+   "originalWord": "נותנין",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 465,
+   "ref": "8:9",
+   "folio": "009v",
+   "wordIndex": 60,
+   "originalWord": "שתכהין",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

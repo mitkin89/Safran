@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions (cross-validated accuracy about 98% where it agrees with the comparison edition), accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -13729,6 +13729,72 @@
    "letter": "ד",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 13,
+   "ref": "1:2",
+   "folio": "038v",
+   "wordIndex": 32,
+   "originalWord": "בעורלה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 34,
+   "ref": "1:5",
+   "folio": "038v",
+   "wordIndex": 35,
+   "originalWord": "יפה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 152,
+   "ref": "2:13",
+   "folio": "039v",
+   "wordIndex": 27,
+   "originalWord": "האחרון",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 155,
+   "ref": "2:14",
+   "folio": "039v",
+   "wordIndex": 10,
+   "originalWord": "לחמץ",
+   "letterIndex": 3,
+   "letter": "ץ",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 174,
+   "ref": "2:17",
+   "folio": "039v",
+   "wordIndex": 11,
+   "originalWord": "לטמאים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 236,
+   "ref": "3:9",
+   "folio": "040r",
+   "wordIndex": 26,
+   "originalWord": "ובסורייה",
+   "letterIndex": 7,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

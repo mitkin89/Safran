@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -18339,6 +18339,160 @@
    "letter": "י",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 48,
+   "ref": "1:6",
+   "folio": "040v",
+   "wordIndex": 16,
+   "originalWord": "ניקצץ",
+   "letterIndex": 4,
+   "letter": "ץ",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 75,
+   "ref": "1:11",
+   "folio": "040v",
+   "wordIndex": 1,
+   "originalWord": "שלשה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 83,
+   "ref": "2:1",
+   "folio": "040v",
+   "wordIndex": 6,
+   "originalWord": "ואסורין",
+   "letterIndex": 6,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 97,
+   "ref": "2:3",
+   "folio": "041r",
+   "wordIndex": 1,
+   "originalWord": "בתרומה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 133,
+   "ref": "2:8",
+   "folio": "041r",
+   "wordIndex": 20,
+   "originalWord": "שוה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 163,
+   "ref": "2:11",
+   "folio": "041v",
+   "wordIndex": 52,
+   "originalWord": "וכזה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 180,
+   "ref": "3:3",
+   "folio": "041v",
+   "wordIndex": 2,
+   "originalWord": "תאינים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 189,
+   "ref": "3:3",
+   "folio": "041v",
+   "wordIndex": 23,
+   "originalWord": "לירושלם",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 191,
+   "ref": "3:3",
+   "folio": "041v",
+   "wordIndex": 28,
+   "originalWord": "לפניהם",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 193,
+   "ref": "3:3",
+   "folio": "041v",
+   "wordIndex": 33,
+   "originalWord": "והסגנים",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 207,
+   "ref": "3:5",
+   "folio": "041v",
+   "wordIndex": 7,
+   "originalWord": "ניתנים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 231,
+   "ref": "3:8",
+   "folio": "041v",
+   "wordIndex": 14,
+   "originalWord": "קלופה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 240,
+   "ref": "3:12",
+   "folio": "042r",
+   "wordIndex": 2,
+   "originalWord": "הביכורין",
+   "letterIndex": 7,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 241,
+   "ref": "3:12",
+   "folio": "042r",
+   "wordIndex": 8,
+   "originalWord": "עבדים",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

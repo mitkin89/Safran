@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -19003,6 +19003,303 @@
    "letter": "י",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 2,
+   "ref": "1:1",
+   "folio": "077r",
+   "wordIndex": 3,
+   "originalWord": "גשמים",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 23,
+   "ref": "1:4",
+   "folio": "077v",
+   "wordIndex": 12,
+   "originalWord": "משחשיכה",
+   "letterIndex": 6,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 27,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 10,
+   "originalWord": "גוזרין",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 32,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 16,
+   "originalWord": "ושותין",
+   "letterIndex": 5,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 34,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 17,
+   "originalWord": "משחשכה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 37,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 18,
+   "originalWord": "ומותרין",
+   "letterIndex": 6,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 38,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 19,
+   "originalWord": "במלאכה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 39,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 20,
+   "originalWord": "וברחיצה",
+   "letterIndex": 6,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 40,
+   "ref": "1:5",
+   "folio": "077v",
+   "wordIndex": 21,
+   "originalWord": "ובסיכה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 49,
+   "ref": "1:6",
+   "folio": "077v",
+   "wordIndex": 23,
+   "originalWord": "המיטה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 54,
+   "ref": "1:6",
+   "folio": "077v",
+   "wordIndex": 55,
+   "originalWord": "עם",
+   "letterIndex": 1,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 69,
+   "ref": "1:7",
+   "folio": "077v",
+   "wordIndex": 37,
+   "originalWord": "היום",
+   "letterIndex": 3,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 73,
+   "ref": "1:7",
+   "folio": "077v",
+   "wordIndex": 41,
+   "originalWord": "ויתן",
+   "letterIndex": 3,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 96,
+   "ref": "2:3",
+   "folio": "077v",
+   "wordIndex": 23,
+   "originalWord": "היה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 107,
+   "ref": "2:4",
+   "folio": "077v",
+   "wordIndex": 5,
+   "originalWord": "שענה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 108,
+   "ref": "2:4",
+   "folio": "077v",
+   "wordIndex": 9,
+   "originalWord": "המוריה",
+   "letterIndex": 5,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 110,
+   "ref": "2:4",
+   "folio": "077v",
+   "wordIndex": 12,
+   "originalWord": "אתכם",
+   "letterIndex": 3,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 127,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 63,
+   "originalWord": "הזה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 129,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 68,
+   "originalWord": "תרועה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 137,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 83,
+   "originalWord": "צעקתכם",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 168,
+   "ref": "2:5",
+   "folio": "078r",
+   "wordIndex": 36,
+   "originalWord": "הזה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 181,
+   "ref": "2:6",
+   "folio": "078r",
+   "wordIndex": 13,
+   "originalWord": "מתענים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 207,
+   "ref": "2:9",
+   "folio": "078v",
+   "wordIndex": 10,
+   "originalWord": "השערים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 243,
+   "ref": "3:4",
+   "folio": "078v",
+   "wordIndex": 23,
+   "originalWord": "זה",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 247,
+   "ref": "3:5",
+   "folio": "078v",
+   "wordIndex": 18,
+   "originalWord": "מתריעים",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 287,
+   "ref": "3:8",
+   "folio": "079r",
+   "wordIndex": 94,
+   "originalWord": "כשם",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 327,
+   "ref": "4:2",
+   "folio": "079r",
+   "wordIndex": 52,
+   "originalWord": "מיתכנסים",
+   "letterIndex": 7,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

@@ -55,7 +55,7 @@ missing from the archive.org scan set, so those positions have no image
 reading.
 The abbreviation ר׳ (רבי) is pointed with segol throughout these editions, an
 editorial rule confirmed by the reviewer after all 44 image decisions on this
-abbreviation showed segol.
+abbreviation showed segol. Likewise the final letters ם ן ף ץ and ה at the end of a word are left without a vowel by editorial rule (decidedBy "rule"), confirmed by the reviewer after a sample of image decisions without a counter-example.
 
 A further 1,549 positions in Zeraim and Moed come from an image classifier trained on
 the reviewer's decisions. They are accepted only where the comparison edition has the

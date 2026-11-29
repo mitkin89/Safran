@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -20511,6 +20511,83 @@
    "letter": "י",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 55,
+   "ref": "2:4",
+   "folio": "010v",
+   "wordIndex": 28,
+   "originalWord": "במידה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 80,
+   "ref": "3:3",
+   "folio": "010v",
+   "wordIndex": 11,
+   "originalWord": "אם",
+   "letterIndex": 1,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 97,
+   "ref": "3:6",
+   "folio": "010v",
+   "wordIndex": 14,
+   "originalWord": "לחלף",
+   "letterIndex": 3,
+   "letter": "ף",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 220,
+   "ref": "5:11",
+   "folio": "012r",
+   "wordIndex": 22,
+   "originalWord": "תרומה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 272,
+   "ref": "6:9",
+   "folio": "012v",
+   "wordIndex": 39,
+   "originalWord": "אתה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 278,
+   "ref": "6:10",
+   "folio": "012v",
+   "wordIndex": 18,
+   "originalWord": "אתה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 290,
+   "ref": "6:11",
+   "folio": "012v",
+   "wordIndex": 23,
+   "originalWord": "נאמן",
+   "letterIndex": 3,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

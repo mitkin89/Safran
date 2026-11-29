@@ -6,7 +6,7 @@
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
   "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
-  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)",
+  "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions)",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
  "decisions": [
@@ -28530,6 +28530,281 @@
    "letter": "י",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 46,
+   "ref": "1:8",
+   "folio": "062r",
+   "wordIndex": 2,
+   "originalWord": "תורמים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 59,
+   "ref": "2:2",
+   "folio": "062r",
+   "wordIndex": 10,
+   "originalWord": "מהן",
+   "letterIndex": 2,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 94,
+   "ref": "2:7",
+   "folio": "062v",
+   "wordIndex": 16,
+   "originalWord": "החזה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 113,
+   "ref": "3:2",
+   "folio": "062v",
+   "wordIndex": 7,
+   "originalWord": "הלבנה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 121,
+   "ref": "3:3",
+   "folio": "062v",
+   "wordIndex": 14,
+   "originalWord": "וכולם",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 124,
+   "ref": "3:4",
+   "folio": "062v",
+   "wordIndex": 4,
+   "originalWord": "לבין",
+   "letterIndex": 3,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 142,
+   "ref": "3:5",
+   "folio": "062v",
+   "wordIndex": 6,
+   "originalWord": "הדם",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 143,
+   "ref": "3:5",
+   "folio": "062v",
+   "wordIndex": 7,
+   "originalWord": "לאברים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 148,
+   "ref": "3:5",
+   "folio": "062v",
+   "wordIndex": 19,
+   "originalWord": "זקן",
+   "letterIndex": 2,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 149,
+   "ref": "3:5",
+   "folio": "062v",
+   "wordIndex": 25,
+   "originalWord": "ומטילים",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 157,
+   "ref": "3:7",
+   "folio": "063r",
+   "wordIndex": 3,
+   "originalWord": "פילוסים",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 189,
+   "ref": "3:9",
+   "folio": "063r",
+   "wordIndex": 4,
+   "originalWord": "לצפון",
+   "letterIndex": 4,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 262,
+   "ref": "5:4",
+   "folio": "064r",
+   "wordIndex": 61,
+   "originalWord": "למעלן",
+   "letterIndex": 4,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 271,
+   "ref": "5:4",
+   "folio": "064r",
+   "wordIndex": 117,
+   "originalWord": "הריקם",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 295,
+   "ref": "5:7",
+   "folio": "064r",
+   "wordIndex": 46,
+   "originalWord": "שכולם",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 297,
+   "ref": "5:7",
+   "folio": "064r",
+   "wordIndex": 56,
+   "originalWord": "ממקום",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 304,
+   "ref": "6:1",
+   "folio": "064v",
+   "wordIndex": 15,
+   "originalWord": "שאינן",
+   "letterIndex": 4,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 313,
+   "ref": "6:1",
+   "folio": "064v",
+   "wordIndex": 76,
+   "originalWord": "מתה",
+   "letterIndex": 2,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 320,
+   "ref": "6:2",
+   "folio": "064v",
+   "wordIndex": 14,
+   "originalWord": "השם",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 341,
+   "ref": "6:5",
+   "folio": "064v",
+   "wordIndex": 9,
+   "originalWord": "מים",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 356,
+   "ref": "6:7",
+   "folio": "064v",
+   "wordIndex": 6,
+   "originalWord": "הנישרפים",
+   "letterIndex": 7,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 447,
+   "ref": "8:1",
+   "folio": "065r",
+   "wordIndex": 25,
+   "originalWord": "אוסרים",
+   "letterIndex": 5,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 472,
+   "ref": "8:5",
+   "folio": "065v",
+   "wordIndex": 2,
+   "originalWord": "מאכילין",
+   "letterIndex": 6,
+   "letter": "ן",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 490,
+   "ref": "8:7",
+   "folio": "065v",
+   "wordIndex": 9,
+   "originalWord": "שם",
+   "letterIndex": 1,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 506,
+   "ref": "8:9",
+   "folio": "065v",
+   "wordIndex": 29,
+   "originalWord": "יום",
+   "letterIndex": 2,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }
