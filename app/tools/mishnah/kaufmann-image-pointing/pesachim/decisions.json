@@ -43526,6 +43526,193 @@
    "letter": "ע",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 195,
+   "ref": "3:5",
+   "folio": "057v",
+   "wordIndex": 35,
+   "originalWord": "כל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 336,
+   "ref": "5:4",
+   "folio": "058v",
+   "wordIndex": 51,
+   "originalWord": "חוץ",
+   "letterIndex": 2,
+   "letter": "ץ",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 807,
+   "ref": "10:1",
+   "folio": "061r",
+   "wordIndex": 9,
+   "originalWord": "אפיל",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "qubuts",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 819,
+   "ref": "10:4",
+   "folio": "061r",
+   "wordIndex": 3,
+   "originalWord": "כוס",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 150,
+   "ref": "3:1",
+   "folio": "057r",
+   "wordIndex": 4,
+   "originalWord": "הבבלי",
+   "letterIndex": 4,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 234,
+   "ref": "4:1",
+   "folio": "057v",
+   "wordIndex": 26,
+   "originalWord": "שעושין",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 179,
+   "ref": "3:4",
+   "folio": "057v",
+   "wordIndex": 13,
+   "originalWord": "וחכמ'",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 633,
+   "ref": "8:5",
+   "folio": "060r",
+   "wordIndex": 8,
+   "originalWord": "שלוש",
+   "letterIndex": 3,
+   "letter": "ש",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 671,
+   "ref": "8:6",
+   "folio": "060v",
+   "wordIndex": 42,
+   "originalWord": "שהייה",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 369,
+   "ref": "5:8",
+   "folio": "058v",
+   "wordIndex": 12,
+   "originalWord": "חכמ'",
+   "letterIndex": 1,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 631,
+   "ref": "8:4",
+   "folio": "060r",
+   "wordIndex": 8,
+   "originalWord": "את",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 242,
+   "ref": "4:2",
+   "folio": "057v",
+   "wordIndex": 10,
+   "originalWord": "או",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 600,
+   "ref": "8:1",
+   "folio": "060r",
+   "wordIndex": 23,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 287,
+   "ref": "4:6",
+   "folio": "058r",
+   "wordIndex": 26,
+   "originalWord": "וחכמ'",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 413,
+   "ref": "6:2",
+   "folio": "059r",
+   "wordIndex": 49,
+   "originalWord": "הזייה",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 254,
+   "ref": "4:3",
+   "folio": "057v",
+   "wordIndex": 30,
+   "originalWord": "יהודה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 656,
+   "ref": "8:6",
+   "folio": "060r",
+   "wordIndex": 23,
+   "originalWord": "עצמן",
+   "letterIndex": 2,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
   }
  ]
 }

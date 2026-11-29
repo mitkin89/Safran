@@ -24275,6 +24275,72 @@
    "letter": "כ",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 154,
+   "ref": "2:5",
+   "folio": "070v",
+   "wordIndex": 19,
+   "originalWord": "וכשנתנו",
+   "letterIndex": 2,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 430,
+   "ref": "5:5",
+   "folio": "072v",
+   "wordIndex": 82,
+   "originalWord": "למוספים",
+   "letterIndex": 6,
+   "letter": "ם",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 239,
+   "ref": "3:6",
+   "folio": "071r",
+   "wordIndex": 34,
+   "originalWord": "יהודה",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "shureq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 29,
+   "ref": "1:5",
+   "folio": "070r",
+   "wordIndex": 14,
+   "originalWord": "לדפנות",
+   "letterIndex": 5,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 448,
+   "ref": "5:6",
+   "folio": "072v",
+   "wordIndex": 55,
+   "originalWord": "שנים",
+   "letterIndex": 1,
+   "letter": "נ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 417,
+   "ref": "5:4",
+   "folio": "072v",
+   "wordIndex": 95,
+   "originalWord": "משתחוי",
+   "letterIndex": 3,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
   }
  ]
 }

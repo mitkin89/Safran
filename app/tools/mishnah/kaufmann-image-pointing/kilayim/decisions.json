@@ -32106,6 +32106,116 @@
    "letter": "ה",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 40,
+   "ref": "1:6",
+   "folio": "013r",
+   "wordIndex": 16,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 204,
+   "ref": "2:11",
+   "folio": "014r",
+   "wordIndex": 16,
+   "originalWord": "תבואה",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "shureq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 76,
+   "ref": "2:1",
+   "folio": "013v",
+   "wordIndex": 27,
+   "originalWord": "וחכמ'",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 585,
+   "ref": "7:8",
+   "folio": "017r",
+   "wordIndex": 4,
+   "originalWord": "ושאינו",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 110,
+   "ref": "2:3",
+   "folio": "013v",
+   "wordIndex": 32,
+   "originalWord": "הרביע",
+   "letterIndex": 4,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 109,
+   "ref": "2:3",
+   "folio": "013v",
+   "wordIndex": 32,
+   "originalWord": "הרביע",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 438,
+   "ref": "5:8",
+   "folio": "016r",
+   "wordIndex": 7,
+   "originalWord": "וחכמ'",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 26,
+   "ref": "1:4",
+   "folio": "013r",
+   "wordIndex": 10,
+   "originalWord": "והחזרר",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 361,
+   "ref": "4:9",
+   "folio": "015v",
+   "wordIndex": 26,
+   "originalWord": "עשרה",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 217,
+   "ref": "3:1",
+   "folio": "014v",
+   "wordIndex": 23,
+   "originalWord": "שלשה",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "holam",
+   "decidedBy": "reviewer"
   }
  ]
 }

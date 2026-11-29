@@ -40765,6 +40765,127 @@
    "letter": "א",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 593,
+   "ref": "9:4",
+   "folio": "028r",
+   "wordIndex": 7,
+   "originalWord": "הטבל",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 19,
+   "ref": "1:5",
+   "folio": "023v",
+   "wordIndex": 24,
+   "originalWord": "החיב",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 113,
+   "ref": "2:4",
+   "folio": "024v",
+   "wordIndex": 45,
+   "originalWord": "יהודה",
+   "letterIndex": 4,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 616,
+   "ref": "9:7",
+   "folio": "028r",
+   "wordIndex": 17,
+   "originalWord": "מלטמא",
+   "letterIndex": 4,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 236,
+   "ref": "4:5",
+   "folio": "025r",
+   "wordIndex": 12,
+   "originalWord": "תרומ",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 39,
+   "ref": "1:7",
+   "folio": "024r",
+   "wordIndex": 31,
+   "originalWord": "יתרום",
+   "letterIndex": 4,
+   "letter": "ם",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 270,
+   "ref": "4:9",
+   "folio": "025v",
+   "wordIndex": 12,
+   "originalWord": "נפלה",
+   "letterIndex": 3,
+   "letter": "ה",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 458,
+   "ref": "7:5",
+   "folio": "027r",
+   "wordIndex": 50,
+   "originalWord": "אח",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 458,
+   "ref": "7:5",
+   "folio": "027r",
+   "wordIndex": 50,
+   "originalWord": "אח",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 2,
+   "ref": "1:1",
+   "folio": "023v",
+   "wordIndex": 13,
+   "originalWord": "שאינו",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 206,
+   "ref": "4:2",
+   "folio": "025r",
+   "wordIndex": 14,
+   "originalWord": "ואוכלן",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

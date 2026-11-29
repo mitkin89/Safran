@@ -10203,6 +10203,28 @@
    "letter": "ל",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 22,
+   "ref": "1:4",
+   "folio": "083r",
+   "wordIndex": 12,
+   "originalWord": "וחכמ'",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 138,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 31,
+   "originalWord": "כשבת",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
   }
  ]
 }

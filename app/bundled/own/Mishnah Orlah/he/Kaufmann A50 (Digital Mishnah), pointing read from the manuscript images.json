@@ -19,24 +19,24 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 1352 vowel signs on 4181 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 1353 vowel signs on 4181 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "808260e635f4e921de41f453c0c0e9b1739302a1f179c4d9847e57d883a4193c",
+    "decisionsSha256": "aa4f0e6957c18a0d6279ba70042a4a580cc72538ff2381fd1dc326377f76ce68",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 4181,
-    "decided": 1358,
-    "pointed": 1352,
-    "checkedNone": 6,
-    "byReviewer": 113,
+    "decided": 1361,
+    "pointed": 1353,
+    "checkedNone": 8,
+    "byReviewer": 116,
     "byClaude": 0,
     "byAuto": 1205,
     "byRule": 23,
     "byModel": 17,
-    "wordsWithDecision": 712
+    "wordsWithDecision": 713
   },
   "text": [
     [
@@ -67,7 +67,7 @@
       "סאור שֶלִתְרומה ושלְכִלְאֵי הכרם שֶנָפלו לְתוךְ עיסָה לא בָזֶה כְדֵי לחַמֵץ וְלא בזֶה כְדֵי לְחַמֵץ וניצטרפו וְחימֵצו אָסור ל זרים ומותָר לַכהנים רֶ' שֵמְעון מַתיר לזָרִים וְלַכהֲנִים",
       "תבְלִים שֶלִתְרומָה ושל כלאי הכרם שֶנָפלו לתוך קְדֵירָה לא בזה כְדי לתבֵל ולא ב זה כְדֵי לְתַבל וניצטרפו ותִיבֵלו אסור לזָרִים ומותָר לַכהֲנִים רֶ' שמעון מַתיר לַזָרים וְלַכהֲנִים",
       "חֲתִיכה שֶלקודשֵי קדשים וְשֶלַפִיגול וְשלנותָר שֶנִיתְבַשְלו עִם החתיכות שלחולין אסור לזרים ומותר לכהנים רֶ' שמעון מתיר לזרים ולכהנים",
-      "בשר קדשי קדשים ובשר קדשים קלים שנתבשלו עם בשר התַאֲוָה אָסור לַטמאים ומותָר לַטהורים"
+      "בשר קדשי קדשים ובשר קדשים קלים שנתבשלו עם בשר התַאֲוָה אָסוּר לַטמאים ומותָר לַטהורים"
     ],
     [
       "בֶגֶד שְצבָעו בקְלִפי עָורְלָה יִדלק ניתערב בָאחרים כולָם יִדלֵקו דבר' רֶ' מאיר וחכ' או' יַעלה בְאחָד ומָאתַיִם",

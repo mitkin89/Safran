@@ -30166,6 +30166,94 @@
    "letter": "ש",
    "vowel": "sheva",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 465,
+   "ref": "8:5",
+   "folio": "069v",
+   "wordIndex": 40,
+   "originalWord": "מאות",
+   "letterIndex": 3,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 15,
+   "ref": "1:3",
+   "folio": "066r",
+   "wordIndex": 35,
+   "originalWord": "ידו",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 194,
+   "ref": "4:4",
+   "folio": "067r",
+   "wordIndex": 42,
+   "originalWord": "המזבח",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 467,
+   "ref": "8:6",
+   "folio": "069v",
+   "wordIndex": 23,
+   "originalWord": "הטומא'",
+   "letterIndex": 1,
+   "letter": "ט",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 222,
+   "ref": "4:7",
+   "folio": "067v",
+   "wordIndex": 33,
+   "originalWord": "זכרים",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 209,
+   "ref": "4:6",
+   "folio": "067r",
+   "wordIndex": 7,
+   "originalWord": "הציבור",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 291,
+   "ref": "5:4",
+   "folio": "068r",
+   "wordIndex": 42,
+   "originalWord": "מוציא",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 17,
+   "ref": "1:3",
+   "folio": "066r",
+   "wordIndex": 41,
+   "originalWord": "הכהנים",
+   "letterIndex": 1,
+   "letter": "כ",
+   "vowel": "holam",
+   "decidedBy": "reviewer"
   }
  ]
 }

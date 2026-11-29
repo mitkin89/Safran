@@ -27747,6 +27747,28 @@
    "letter": "א",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 387,
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 44,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 390,
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 48,
+   "originalWord": "שיני",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
   }
  ]
 }

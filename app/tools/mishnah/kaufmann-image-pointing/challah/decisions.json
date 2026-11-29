@@ -17623,6 +17623,39 @@
    "letter": "א",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 238,
+   "ref": "4:7",
+   "folio": "037v",
+   "wordIndex": 21,
+   "originalWord": "אליעז'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hsegol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 286,
+   "ref": "4:11",
+   "folio": "038r",
+   "wordIndex": 85,
+   "originalWord": "הבכורות",
+   "letterIndex": 3,
+   "letter": "ו",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 107,
+   "ref": "2:7",
+   "folio": "037r",
+   "wordIndex": 38,
+   "originalWord": "מזידה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

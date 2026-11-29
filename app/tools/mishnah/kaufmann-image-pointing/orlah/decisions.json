@@ -13696,6 +13696,39 @@
    "letter": "מ",
    "vowel": "qamats",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 172,
+   "ref": "2:17",
+   "folio": "039v",
+   "wordIndex": 10,
+   "originalWord": "אסור",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "shureq",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 51,
+   "ref": "1:7",
+   "folio": "038v",
+   "wordIndex": 40,
+   "originalWord": "אסור",
+   "letterIndex": 1,
+   "letter": "ס",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 188,
+   "ref": "3:2",
+   "folio": "039v",
+   "wordIndex": 15,
+   "originalWord": "הבגד",
+   "letterIndex": 3,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

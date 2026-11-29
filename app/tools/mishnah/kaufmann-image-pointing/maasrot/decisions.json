@@ -19895,6 +19895,39 @@
    "letter": "ע",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 137,
+   "ref": "2:7",
+   "folio": "030v",
+   "wordIndex": 6,
+   "originalWord": "אמ'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 265,
+   "ref": "5:5",
+   "folio": "032r",
+   "wordIndex": 12,
+   "originalWord": "המעשרות",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "holam",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 61,
+   "ref": "1:5",
+   "folio": "029v",
+   "wordIndex": 47,
+   "originalWord": "אינו",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "tsere",
+   "decidedBy": "reviewer"
   }
  ]
 }

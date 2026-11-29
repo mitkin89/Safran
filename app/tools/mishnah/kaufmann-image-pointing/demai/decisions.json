@@ -20445,6 +20445,72 @@
    "letter": "ע",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 51,
+   "ref": "2:4",
+   "folio": "010r",
+   "wordIndex": 4,
+   "originalWord": "חכמ'",
+   "letterIndex": 0,
+   "letter": "ח",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 319,
+   "ref": "7:5",
+   "folio": "012v",
+   "wordIndex": 9,
+   "originalWord": "או",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "holam",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 53,
+   "ref": "2:4",
+   "folio": "010v",
+   "wordIndex": 19,
+   "originalWord": "במידה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 57,
+   "ref": "2:5",
+   "folio": "010v",
+   "wordIndex": 6,
+   "originalWord": "בדקה",
+   "letterIndex": 2,
+   "letter": "ק",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 177,
+   "ref": "5:5",
+   "folio": "011v",
+   "wordIndex": 12,
+   "originalWord": "מעשר",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 20,
+   "ref": "1:4",
+   "folio": "010r",
+   "wordIndex": 27,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

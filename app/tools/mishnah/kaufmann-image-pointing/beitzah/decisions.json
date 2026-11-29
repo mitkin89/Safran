@@ -17334,6 +17334,39 @@
    "letter": "ע",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 69,
+   "ref": "2:3",
+   "folio": "073v",
+   "wordIndex": 14,
+   "originalWord": "ומחבורה",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "holam",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 64,
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 52,
+   "originalWord": "עליו",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 178,
+   "ref": "4:6",
+   "folio": "074v",
+   "wordIndex": 1,
+   "originalWord": "אליע'",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hsegol",
+   "decidedBy": "reviewer"
   }
  ]
 }

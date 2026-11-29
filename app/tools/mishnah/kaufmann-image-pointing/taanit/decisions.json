@@ -18992,6 +18992,17 @@
    "letter": "ב",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 151,
+   "ref": "2:4",
+   "folio": "078r",
+   "wordIndex": 139,
+   "originalWord": "השביעית",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

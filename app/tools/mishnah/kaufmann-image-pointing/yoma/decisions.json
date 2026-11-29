@@ -28464,6 +28464,72 @@
    "letter": "ח",
    "vowel": "hpatah",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 18,
+   "ref": "1:3",
+   "folio": "062r",
+   "wordIndex": 26,
+   "originalWord": "בשחרית",
+   "letterIndex": 5,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 183,
+   "ref": "3:8",
+   "folio": "063r",
+   "wordIndex": 46,
+   "originalWord": "לפניך",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 399,
+   "ref": "7:4",
+   "folio": "065r",
+   "wordIndex": 4,
+   "originalWord": "ירד",
+   "letterIndex": 0,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 482,
+   "ref": "8:6",
+   "folio": "065v",
+   "wordIndex": 27,
+   "originalWord": "אמ'",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 418,
+   "ref": "7:4",
+   "folio": "065r",
+   "wordIndex": 23,
+   "originalWord": "ידיו",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 75,
+   "ref": "2:4",
+   "folio": "062v",
+   "wordIndex": 12,
+   "originalWord": "איברים",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

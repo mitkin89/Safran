@@ -14678,6 +14678,61 @@
    "letter": "ה",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 239,
+   "ref": "3:5",
+   "folio": "076v",
+   "wordIndex": 0,
+   "originalWord": "שווי",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 274,
+   "ref": "3:8",
+   "folio": "076v",
+   "wordIndex": 42,
+   "originalWord": "ויאמר",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 40,
+   "ref": "1:7",
+   "folio": "075r",
+   "wordIndex": 25,
+   "originalWord": "וכל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 368,
+   "ref": "4:9",
+   "folio": "077r",
+   "wordIndex": 27,
+   "originalWord": "שברך",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 246,
+   "ref": "3:6",
+   "folio": "076v",
+   "wordIndex": 6,
+   "originalWord": "השופרות",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

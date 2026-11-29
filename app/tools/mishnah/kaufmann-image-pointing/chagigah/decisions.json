@@ -11758,6 +11758,61 @@
    "letter": "י",
    "vowel": "qamats",
    "decidedBy": "model"
+  },
+  {
+   "reviewId": 80,
+   "ref": "2:6",
+   "folio": "082v",
+   "wordIndex": 8,
+   "originalWord": "והוחזק",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 150,
+   "ref": "3:7",
+   "folio": "083r",
+   "wordIndex": 26,
+   "originalWord": "השישי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "hpatah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 63,
+   "ref": "2:2",
+   "folio": "082r",
+   "wordIndex": 4,
+   "originalWord": "שלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 85,
+   "ref": "2:6",
+   "folio": "082v",
+   "wordIndex": 31,
+   "originalWord": "כילו",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 134,
+   "ref": "3:5",
+   "folio": "083r",
+   "wordIndex": 29,
+   "originalWord": "יצא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }
