@@ -3374,3 +3374,8 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 #wcColl .wcCoL { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 6px 0; }
 #wcColl .wcCo { border: 1px solid var(--line); border-radius: 8px; padding: 3px 9px; font-size: 14px; text-decoration: none; color: inherit; cursor: pointer; }
 #wcColl .wcCo small { color: var(--muted); font-size: 11px; }
+
+#wcSyn .wcSynL { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 6px 0; }
+#wcSyn .wcSy { font: inherit; font-size: 14px; border: 1px solid var(--line); border-radius: 8px; padding: 3px 9px; background: transparent; color: inherit; cursor: pointer; }
+#wcSyn .wcSy small { color: var(--muted); font-size: 11px; }
+#wcSyn .wcSy:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }

@@ -459,6 +459,7 @@ window.LibraryWordCards = (() => {
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
       <section class="wcSec" id="wcColl" hidden></section>
+      <section class="wcSec" id="wcSyn" hidden></section>
       <section class="wcSec" id="wcTr" hidden></section>
       <section class="wcSec" id="wcOv" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
@@ -491,7 +492,7 @@ window.LibraryWordCards = (() => {
       }, () => {});
     }
     wcDicts(token);
-    if (!greek && !targum && !family) wcColl(token);
+    if (!greek && !targum && !family) { wcColl(token); wcSynonyms(token); }
     if (greek) wcHeb(token);
     else if (!targum) {
       wcTrans(token);
@@ -783,6 +784,28 @@ window.LibraryWordCards = (() => {
     if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
     box.hidden = false;
     wcTrRender(); wcOverview(token, R); wcMeanings(token, R);
+  }
+  // Nr. 9: Wortfeld – andere hebräische Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt (Überschneidung der Wiedergaben: Σ min(Anteil dieses Wortes, Anteil des anderen))
+  async function wcSynonyms(token) {
+    const box = host.$('#wcSyn'); if (!box) return;
+    const X = await loadLxx(); if (token !== wcToken || !X || !host.$('#wcSyn')) return;
+    const L = fmCur.lemma, LEM = window.OSHB_LEMMAS || {}, parse = str => { const [tot, , l] = String(str).split('|'); return { tot: +tot, m: new Map(String(l || '').split(',').filter(Boolean).map(x => { const i = x.lastIndexOf(':'); return [x.slice(0, i), +x.slice(i + 1)]; })) }; };
+    if (!X.lem[L]) { box.hidden = true; return; }
+    const A = parse(X.lem[L]), sc = new Map();
+    for (const [g, n] of A.m) {
+      const row = X.gr[g]; if (!row) continue;
+      for (const x of String(row.split('|')[2] || '').split(',').filter(Boolean)) {
+        const i = x.lastIndexOf(':'), h = x.slice(0, i); if (h === L || !LEM[h] || !X.lem[h]) continue;
+        const H = parse(X.lem[h]); if (H.tot < 8) continue;
+        const v = Math.min(n / A.tot, (H.m.get(g) || 0) / H.tot), e = sc.get(h) || { s: 0, best: null, bs: 0 };
+        e.s += v; if (v > e.bs) { e.bs = v; e.best = g; } sc.set(h, e);
+      }
+    }
+    const top = [...sc.entries()].filter(([, e]) => e.s >= 0.12).sort((a, b) => b[1].s - a[1].s).slice(0, 8);
+    if (!top.length) { box.hidden = true; return; }
+    const e = host.esc;
+    box.innerHTML = `<h4>${e(I18N.t('Wortfeld'))} <small>${e(I18N.t('Wörter, die die Septuaginta mit denselben griechischen Wörtern wiedergibt'))}</small></h4><div class="wcSynL">${top.map(([h, x]) => { const l = LEM[h], g = I18N.lang === 'de' && l[2] ? l[2] : l[1]; return `<button type="button" class="wcHL wcSy" data-hl="${e(h)}" title="${e(I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(l[0])}</bdi> ${e(g)} <small>${Math.round(x.s * 100)} % · <bdi lang="grc">${e(x.best)}</bdi></small></button>`; }).join('')}</div><p class="muted wcLxN">${e(I18N.t('Je höher der Prozentsatz, desto mehr gleiche griechische Wiedergaben. Aramäische Entsprechungen und Wörter, die nur in einem Teil der Fälle dasselbe Wort treffen, können dabei sein; das ist keine Synonymenliste im strengen Sinn.'))}</p>`;
+    box.hidden = false;
   }
   // Nr. 4: feste Wendungen – häufige Nachbarwörter im Westminster-Text (Index tools/oshb/build_colloc.py)
   const loadColloc = () => collocP || (collocP = lazyScript('oshb-colloc.js', () => window.OSHB_COLLOC).catch(() => { collocP = null; return null; }));
