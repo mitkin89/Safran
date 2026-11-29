@@ -121,6 +121,10 @@ module.exports=async({win,js,waitFor})=>{
  await js("document.querySelector('#wcHebrew .wcHebSlice').dispatchEvent(new KeyboardEvent('keydown',{key:' ',bubbles:true}))");
  await waitFor("document.querySelector('#wcHebrew .wcHebEntry[open]')",'Space opens the segment');
  await js("document.querySelector('#wcHebrew .wcHebEntry').open=false");
+ await js("document.querySelector('#fmCorpusControls [data-corpus=Aquila]').click()");
+ await waitFor("document.querySelector('#wcHebrew [data-hebrew-source=Aquila][aria-pressed=true]')",'Choosing Aquila in the chart switches the Hebrew source');
+ await js("document.querySelector('#fmCorpusControls [data-corpus=all]').click()");
+ await waitFor("document.querySelector('#wcHebrew [data-hebrew-source=all][aria-pressed=true]')",'Choosing all switches the Hebrew source back');
  await waitFor("document.querySelector('#wcHebrew .wcHebSlice').getAttribute('aria-expanded')==='false'",'Row collapse updates diagram');
  for(const source of ['all','Josephus','Philo','LXX']){
   await js(`document.querySelector('#fmCorpusControls [data-corpus=${source}]').click()`);
