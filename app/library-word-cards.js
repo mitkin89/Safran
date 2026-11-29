@@ -14,7 +14,7 @@ window.LibraryWordCards = (() => {
     document.body.appendChild(el);
   });
   const corpora=window.LibraryWordCardCorpora.create({$:host.$,esc:host.esc,load:lazyScript,gm:()=>window.GMorph,forms:()=>window.Forms,morph:()=>window.Morph,
-    jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});
+    jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(fmCur?.greek&&hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});
   async function openCorpusForms(head,greek,tab='card',rest){
     if(greek){const D=await host.loadGM(),id=window.GMorph.findLemma(D,head);if(id&&window.GMorph.model(D,id)?.total)return openGForms(id,null,tab,rest);}
     const lemma='corpus:'+head,info={corpus:true,head,greek};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
@@ -43,6 +43,7 @@ window.LibraryWordCards = (() => {
     if(token!==wcToken)return;
     host.$('#fmHead').insertAdjacentHTML('beforeend','<span class="fmCnt">'+api.count(rows).toLocaleString(I18N.loc)+' '+host.esc(I18N.t('Belege'))+'</span>');
     await corpora.attach({rows,aramaic:true,head:item.spelling,only:true,restore:rest?.corpus},()=>token===wcToken);fmShowTab(tab);
+    wcAramHeb(token);
   }
   function loadForms() { // der Index (ca. 2 MB) wird erst beim ersten Wort-Popup geladen
     if (!formsP) formsP = lazyScript('oshb-forms.js', () => window.OSHB_FORMS).catch(e => { formsP = null; throw e; });
@@ -1164,15 +1165,21 @@ window.LibraryWordCards = (() => {
   }
   // Aramäische Wortkarte: welche hebräischen Wörter geben die Targumim mit diesem aramäischen Wort wieder? (Gegenrichtung von targum-ren.js; Zuordnung über die Konsonanten der Wurzel)
   async function wcAramHeb(token) {
-    const card = fmCur, box = host.$('#wcHebrew'); if (!card || card.greek || card.targum) return;
-    const index = await host.loadPassageStats().catch(() => null); if (token !== wcToken || card !== fmCur) return;
-    const info = window.Forms.rootInfo(index?.roots, card.lemma); if (!info || info.lang !== 'arc') { return; }
+    const card = fmCur, box = host.$('#wcHebrew'); if (!card || card.greek || card.targum || card.peshitta || card.syriac) return;
+    let root = card.aramaicRoot?.spelling;
+    if (!root) {
+      if (card.corpusOnly) return;
+      const index = await host.loadPassageStats().catch(() => null); if (token !== wcToken || card !== fmCur) return;
+      const info = window.Forms.rootInfo(index?.roots, card.lemma); if (!info || info.lang !== 'arc') return;
+      root = info.root;
+    }
     const X = await loadTgRen(); if (token !== wcToken || card !== fmCur || !X) return;
     const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' }, norm = w => String(w).replace(/[ךםןףץ]/g, m => FIN[m]).replace(/[^\u05D0-\u05EA]/g, '').replace(/[אהוי]/g, '');
-    const key = norm(info.root); if (!key) return;
+    const key = norm(root); if (!key) return;
+    const tgIds = new Set((card.aramaicRoot?.members || []).filter(m => m.kind === 'targum').map(m => String(m.id)));
     const LEM = window.OSHB_LEMMAS || {}, TGN = ['Onkelos', 'Pseudo-Jonathan', 'Neofiti 1'], rows = [];
     for (const [h, [labels, cells]] of Object.entries(X)) {
-      const hit = labels.map(([l]) => norm(l) === key), c = [0, 0, 0];
+      const hit = labels.map(([l, , id]) => norm(l) === key || tgIds.has(String(id))), c = [0, 0, 0];
       cells.forEach(([g, , o, p, n]) => { if (hit[g]) { c[0] += o; c[1] += p; c[2] += n; } });
       const n = c[0] + c[1] + c[2]; if (n) rows.push({ h, c, n });
     }
@@ -1182,7 +1189,7 @@ window.LibraryWordCards = (() => {
     if (!rows.length) { box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))}</h4><p class="muted">${e(I18N.t('Keine Zuordnungen vorhanden.'))}</p>`; return; }
     const lab = r => (LEM[r.h]?.[0]) || r.h, gl = r => { const l = LEM[r.h]; return l ? (I18N.lang === 'de' && l[2] ? l[2] : l[1]) : ''; };
     box.innerHTML = `<h4>${e(I18N.t('Hebräische Vorlage'))} <small>${e(I18N.t('{} Zuordnungen · {} hebräische Wörter', wcNum(total), wcNum(rows.length)))}</small></h4>
-      <div class="wcHebStack" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${rows.map((r, i) => `<i style="flex:${r.n};background:${COLS[i % COLS.length]}" title="${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)"></i>`).join('')}</div>
+      <div class="wcHebStack" role="img" aria-label="${e(I18N.t('Hebräische Vorlage'))}">${rows.map((r, i) => `<i class="wcHebSlice" style="flex:${r.n};background:${COLS[i % COLS.length]}" title="${e(lab(r))}: ${wcNum(r.n)} (${Math.round(r.n / total * 100)} %)"></i>`).join('')}</div>
       <div class="wcHebRows">${rows.slice(0, 20).map((r, i) => `<div class="wcHebRow"><span class="sw" style="background:${COLS[i % COLS.length]}"></span><button type="button" class="wcHL wcHebWord" data-hl="${e(r.h)}" title="${e(I18N.t('Hebräische Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${e(lab(r))}</bdi></button> <small class="muted">${e(gl(r))}</small><span class="t">${r.c.map((v, k) => v ? `${e(TGN[k])} ${wcNum(v)}` : '').filter(Boolean).join(' · ')}</span><b>${wcNum(r.n)}</b><small>${r.n / total < 0.01 ? '&lt; 1' : Math.round(r.n / total * 100)} %</small></div>`).join('')}</div>
       <p class="muted">${e(I18N.t('Nach der maschinellen Wort-für-Wort-Zuordnung der Targumim zum hebräischen Text (ETCBC Targum Corpus, CC BY-NC 4.0); gezählt sind aramäische Wörter mit denselben Wurzelkonsonanten wie diese Wurzel, daher können verwandte Wörter mitgezählt sein.'))}</p>`;
   }
