@@ -53,6 +53,9 @@ Seder Moed (Shabbat to Moed Katan, fol. 42v–84r) follows the same procedure:
 29,222 automatic readings confirmed by comparison. Folio 63v (Yoma 4:2–5:2) is
 missing from the archive.org scan set, so those positions have no image
 reading.
+The abbreviation ר׳ (רבי) is pointed with segol throughout these editions, an
+editorial rule confirmed by the reviewer after all 44 image decisions on this
+abbreviation showed segol.
 
 ## Vocalized Kaufmann-based Mishnah
 

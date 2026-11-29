@@ -5,7 +5,8 @@
  "decidedBy": {
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
-  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
+  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
  },
  "decisions": [
   {
@@ -11117,6 +11118,51 @@
    "letter": "פ",
    "vowel": "hiriq",
    "decidedBy": "auto"
+  },
+  {
+   "ref": "1:7",
+   "wordIndex": 0,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:7",
+   "wordIndex": 26,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:7",
+   "wordIndex": 8,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:7",
+   "wordIndex": 33,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:8",
+   "wordIndex": 46,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
   }
  ]
 }

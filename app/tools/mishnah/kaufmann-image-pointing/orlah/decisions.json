@@ -5,7 +5,8 @@
  "decidedBy": {
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
-  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel"
+  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
+  "rule": "Editorial rule confirmed by the reviewer: the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah)"
  },
  "decisions": [
   {
@@ -12057,6 +12058,222 @@
    "letter": "פ",
    "vowel": "sheva",
    "decidedBy": "auto"
+  },
+  {
+   "ref": "1:1",
+   "wordIndex": 6,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:2",
+   "wordIndex": 17,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:4",
+   "wordIndex": 15,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:5",
+   "wordIndex": 30,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:6",
+   "wordIndex": 19,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:7",
+   "wordIndex": 11,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:7",
+   "wordIndex": 19,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:7",
+   "wordIndex": 27,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "1:9",
+   "wordIndex": 0,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:1",
+   "wordIndex": 30,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:1",
+   "wordIndex": 35,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:9",
+   "wordIndex": 22,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:10",
+   "wordIndex": 10,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:11",
+   "wordIndex": 16,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:13",
+   "wordIndex": 16,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:14",
+   "wordIndex": 22,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:15",
+   "wordIndex": 23,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "2:16",
+   "wordIndex": 13,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:1",
+   "wordIndex": 10,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:2",
+   "wordIndex": 11,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:6",
+   "wordIndex": 13,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:7",
+   "wordIndex": 1,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:7",
+   "wordIndex": 15,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
+  },
+  {
+   "ref": "3:7",
+   "wordIndex": 33,
+   "originalWord": "ר'",
+   "letterIndex": 0,
+   "letter": "ר",
+   "vowel": "segol",
+   "decidedBy": "rule"
   }
  ]
 }

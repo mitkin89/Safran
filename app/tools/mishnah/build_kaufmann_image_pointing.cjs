@@ -45,7 +45,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     at.set(key,d);
   }
   const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
-  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,wordsWithDecision:0};
+  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,byRule:0,wordsWithDecision:0};
   for(const ref of refs){
     const[c,m]=ref.split(':').map(Number),u=D.units[ref],src=u.originalOffsetText;
     let out='',pos=0;
@@ -59,7 +59,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
         const d=at.get(ref+'/'+wi+'/'+li);li++;
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
-        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto'}[d.decidedBy]]++;
+        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule'}[d.decidedBy]]++;
         if(SIGN[d.vowel]){word+=SIGN[d.vowel];stats.pointed++;}else stats.checkedNone++;
       }
       if(any)stats.wordsWithDecision++;

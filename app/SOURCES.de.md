@@ -57,6 +57,9 @@ Seder Moed (Schabbat bis Moed Katan, fol. 42v–84r) folgt demselben Verfahren:
 29.222 automatisch erkannte und durch Vergleich bestätigte Zeichen. Fol. 63v
 (Joma 4:2–5:2) fehlt im Bildbestand auf archive.org; dort gibt es keine
 Bildlesung.
+Die Abkürzung ר׳ (רבי) trägt in diesen Fassungen durchgehend Segol. Das ist eine
+vom Prüfer bestätigte redaktionelle Regel: Alle 44 Entscheidungen am Bild zu
+dieser Abkürzung ergaben Segol.
 
 ## Vokalisierte Kaufmann-Mischna
 
