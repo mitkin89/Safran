@@ -5,7 +5,7 @@
  "decidedBy": {
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
-  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel; a patah read before a word-final ח or ע counts as agreeing when the comparison edition has it as patah furtivum under that letter (furtive: true)",
+  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel; a patah read before a word-final ח or ע counts as agreeing when the comparison edition has it as patah furtivum under that letter (furtive: true); for words the earlier transfer could not place, the comparison is the reviewer-supplied Accordance text aligned letter by letter, and the image classifier must agree as well (rawComparison: true)",
   "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move); (6) frequent words pointed uniformly where the reviewer's and the confirmed readings agree (at most one exception): see SOURCES",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
@@ -15963,6 +15963,138 @@
    "vowel": "patah",
    "decidedBy": "auto",
    "furtive": true
+  },
+  {
+   "reviewId": 6,
+   "ref": "1:1",
+   "folio": "079v",
+   "wordIndex": 10,
+   "originalWord": "ובחמ'",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 8,
+   "ref": "1:1",
+   "folio": "079v",
+   "wordIndex": 15,
+   "originalWord": "יתר",
+   "letterIndex": 0,
+   "letter": "י",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 50,
+   "ref": "1:5",
+   "folio": "080r",
+   "wordIndex": 21,
+   "originalWord": "בהכרת",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 51,
+   "ref": "1:5",
+   "folio": "080r",
+   "wordIndex": 21,
+   "originalWord": "בהכרת",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 61,
+   "ref": "1:7",
+   "folio": "080r",
+   "wordIndex": 28,
+   "originalWord": "ותגלחת",
+   "letterIndex": 4,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 89,
+   "ref": "2:1",
+   "folio": "080v",
+   "wordIndex": 19,
+   "originalWord": "והל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 204,
+   "ref": "4:1",
+   "folio": "081r",
+   "wordIndex": 20,
+   "originalWord": "ובשבת",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 205,
+   "ref": "4:1",
+   "folio": "081r",
+   "wordIndex": 20,
+   "originalWord": "ובשבת",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 224,
+   "ref": "4:3",
+   "folio": "081r",
+   "wordIndex": 23,
+   "originalWord": "ברכ",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 227,
+   "ref": "4:3",
+   "folio": "081v",
+   "wordIndex": 28,
+   "originalWord": "מזמנים",
+   "letterIndex": 1,
+   "letter": "ז",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 235,
+   "ref": "4:4",
+   "folio": "081v",
+   "wordIndex": 18,
+   "originalWord": "פרש",
+   "letterIndex": 0,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
   }
  ]
 }

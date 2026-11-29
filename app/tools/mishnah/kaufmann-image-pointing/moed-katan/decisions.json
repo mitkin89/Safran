@@ -5,7 +5,7 @@
  "decidedBy": {
   "reviewer": "Igor Mendel Itkin",
   "claude": "Claude (AI), visual reading; reviewer may override",
-  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel",
+  "auto": "Automatic mark detection on the page images, accepted only where an independent comparison edition has the same vowel on the same letter; the comparison edition itself supplies no vowel; for words the earlier transfer could not place, the comparison is the reviewer-supplied Accordance text aligned letter by letter, and the image classifier must agree as well (rawComparison: true)",
   "rule": "Editorial rules confirmed by the reviewer: (1) the abbreviation ר׳ (רבי) is pointed with segol, as in all 44 decisions made at the images (Berakhot, Peah); (2) the final letters ם ן ף ץ and ה at the end of a word carry no vowel (no counter-example among the reviewer's image decisions); (3) the abbreviations חכמ׳ and וחכמ׳ are pointed חֲכָמ׳ / וַחֲכָמ׳, as in the reviewer's image decisions (one exception each for ו and כ); (4) the abbreviations אמ׳ / ואמ׳ are pointed אָמַ׳ and אומ׳ / ואומ׳ as (וְ)אוֹמֵ׳, following the reviewer; (5) a holam read on the letter before ו is placed on the ו (holam male), as the reviewer directed (holamFrom / holamMovedTo mark the move); (6) frequent words pointed uniformly where the reviewer's and the confirmed readings agree (at most one exception): see SOURCES",
   "model": "Image classifier trained on the reviewer's decisions and on automatic readings confirmed by comparison, accepted only where an independent comparison edition has the same vowel on the same letter (cross-validated on the reviewer's decisions: about 98-99% correct for patah and qamats); the comparison edition itself supplies no vowel"
  },
@@ -10809,6 +10809,138 @@
    "letter": "ל",
    "vowel": "none",
    "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 23,
+   "ref": "1:5",
+   "folio": "083r",
+   "wordIndex": 6,
+   "originalWord": "בתחילה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 51,
+   "ref": "1:9",
+   "folio": "083v",
+   "wordIndex": 12,
+   "originalWord": "כתחילה",
+   "letterIndex": 4,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 53,
+   "ref": "1:10",
+   "folio": "083v",
+   "wordIndex": 5,
+   "originalWord": "הדיוט",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "segol",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 86,
+   "ref": "2:4",
+   "folio": "083v",
+   "wordIndex": 34,
+   "originalWord": "להן",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 107,
+   "ref": "3:3",
+   "folio": "084r",
+   "wordIndex": 8,
+   "originalWord": "מתנה",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 121,
+   "ref": "3:5",
+   "folio": "084r",
+   "wordIndex": 7,
+   "originalWord": "בטל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 130,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 7,
+   "originalWord": "כשבת",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "patah",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 131,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 7,
+   "originalWord": "כשבת",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 134,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 15,
+   "originalWord": "כרגלים",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 136,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 26,
+   "originalWord": "כרגלים",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
+  },
+  {
+   "reviewId": 137,
+   "ref": "3:6",
+   "folio": "084r",
+   "wordIndex": 26,
+   "originalWord": "כרגלים",
+   "letterIndex": 2,
+   "letter": "ג",
+   "vowel": "qamats",
+   "decidedBy": "auto",
+   "rawComparison": true
   }
  ]
 }
