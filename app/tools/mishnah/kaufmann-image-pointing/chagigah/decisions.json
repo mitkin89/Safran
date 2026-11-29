@@ -12253,6 +12253,17 @@
    "letter": "א",
    "vowel": "hpatah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 44,
+   "ref": "1:7",
+   "folio": "082r",
+   "wordIndex": 34,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

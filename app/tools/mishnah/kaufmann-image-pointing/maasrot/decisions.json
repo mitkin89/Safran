@@ -20347,6 +20347,72 @@
    "letter": "ג",
    "vowel": "patah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 80,
+   "ref": "1:7",
+   "folio": "030r",
+   "wordIndex": 16,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 94,
+   "ref": "2:1",
+   "folio": "030r",
+   "wordIndex": 28,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 97,
+   "ref": "2:2",
+   "folio": "030r",
+   "wordIndex": 21,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 168,
+   "ref": "3:3",
+   "folio": "030v",
+   "wordIndex": 22,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 197,
+   "ref": "3:9",
+   "folio": "031r",
+   "wordIndex": 5,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 222,
+   "ref": "4:4",
+   "folio": "031v",
+   "wordIndex": 4,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

@@ -21332,6 +21332,72 @@
    "letter": "ג",
    "vowel": "patah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 196,
+   "ref": "5:8",
+   "folio": "011v",
+   "wordIndex": 15,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 210,
+   "ref": "5:10",
+   "folio": "012r",
+   "wordIndex": 27,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 211,
+   "ref": "5:10",
+   "folio": "012r",
+   "wordIndex": 35,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 218,
+   "ref": "5:11",
+   "folio": "012r",
+   "wordIndex": 21,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 258,
+   "ref": "6:8",
+   "folio": "012r",
+   "wordIndex": 14,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 287,
+   "ref": "6:11",
+   "folio": "012v",
+   "wordIndex": 19,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

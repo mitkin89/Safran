@@ -18778,6 +18778,28 @@
    "letter": "ה",
    "vowel": "hpatah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 14,
+   "ref": "1:2",
+   "folio": "040r",
+   "wordIndex": 20,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 99,
+   "ref": "2:3",
+   "folio": "041r",
+   "wordIndex": 9,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

@@ -31047,6 +31047,39 @@
    "letter": "ג",
    "vowel": "patah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 18,
+   "ref": "1:3",
+   "folio": "066r",
+   "wordIndex": 42,
+   "originalWord": "מפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 52,
+   "ref": "1:7",
+   "folio": "066r",
+   "wordIndex": 14,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 229,
+   "ref": "4:7",
+   "folio": "067v",
+   "wordIndex": 56,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

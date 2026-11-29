@@ -66868,6 +66868,193 @@
    "letter": "ע",
    "vowel": "hpatah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 49,
+   "ref": "1:7",
+   "folio": "043r",
+   "wordIndex": 12,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 102,
+   "ref": "2:5",
+   "folio": "043v",
+   "wordIndex": 19,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 106,
+   "ref": "2:5",
+   "folio": "043v",
+   "wordIndex": 25,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 182,
+   "ref": "4:2",
+   "folio": "044r",
+   "wordIndex": 48,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 480,
+   "ref": "10:5",
+   "folio": "046v",
+   "wordIndex": 7,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 557,
+   "ref": "12:1",
+   "folio": "047r",
+   "wordIndex": 4,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 561,
+   "ref": "12:1",
+   "folio": "047r",
+   "wordIndex": 25,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 564,
+   "ref": "12:1",
+   "folio": "047r",
+   "wordIndex": 46,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 586,
+   "ref": "12:4",
+   "folio": "047r",
+   "wordIndex": 34,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 688,
+   "ref": "15:1",
+   "folio": "047v",
+   "wordIndex": 10,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 724,
+   "ref": "16:1",
+   "folio": "048r",
+   "wordIndex": 5,
+   "originalWord": "מפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 872,
+   "ref": "18:3",
+   "folio": "049r",
+   "wordIndex": 18,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 895,
+   "ref": "19:2",
+   "folio": "049r",
+   "wordIndex": 8,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 955,
+   "ref": "20:3",
+   "folio": "049v",
+   "wordIndex": 11,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 990,
+   "ref": "21:2",
+   "folio": "049v",
+   "wordIndex": 35,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 1029,
+   "ref": "22:3",
+   "folio": "050r",
+   "wordIndex": 30,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 1124,
+   "ref": "24:5",
+   "folio": "050v",
+   "wordIndex": 31,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

@@ -45541,6 +45541,138 @@
    "letter": "ק",
    "vowel": "hiriq",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 140,
+   "ref": "2:7",
+   "folio": "057r",
+   "wordIndex": 27,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 145,
+   "ref": "2:8",
+   "folio": "057r",
+   "wordIndex": 19,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 239,
+   "ref": "4:1",
+   "folio": "057v",
+   "wordIndex": 40,
+   "originalWord": "מפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 335,
+   "ref": "5:4",
+   "folio": "058v",
+   "wordIndex": 50,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 366,
+   "ref": "5:7",
+   "folio": "058v",
+   "wordIndex": 41,
+   "originalWord": "מפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 388,
+   "ref": "5:10",
+   "folio": "058v",
+   "wordIndex": 24,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 485,
+   "ref": "6:6",
+   "folio": "059r",
+   "wordIndex": 24,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 494,
+   "ref": "6:6",
+   "folio": "059r",
+   "wordIndex": 43,
+   "originalWord": "מפני",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 594,
+   "ref": "8:1",
+   "folio": "060r",
+   "wordIndex": 6,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 635,
+   "ref": "8:5",
+   "folio": "060r",
+   "wordIndex": 24,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 673,
+   "ref": "8:6",
+   "folio": "060v",
+   "wordIndex": 47,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 690,
+   "ref": "9:1",
+   "folio": "060v",
+   "wordIndex": 21,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

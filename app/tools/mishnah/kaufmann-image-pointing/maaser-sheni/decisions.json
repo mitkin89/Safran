@@ -28697,6 +28697,28 @@
    "letter": "א",
    "vowel": "tsere",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 8,
+   "ref": "1:2",
+   "folio": "032r",
+   "wordIndex": 15,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 322,
+   "ref": "4:11",
+   "folio": "034v",
+   "wordIndex": 37,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

@@ -39430,6 +39430,105 @@
    "letter": "נ",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 57,
+   "ref": "2:1",
+   "folio": "018v",
+   "wordIndex": 0,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 64,
+   "ref": "2:1",
+   "folio": "018v",
+   "wordIndex": 30,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 141,
+   "ref": "3:2",
+   "folio": "019r",
+   "wordIndex": 28,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 188,
+   "ref": "3:8",
+   "folio": "019v",
+   "wordIndex": 0,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 190,
+   "ref": "3:8",
+   "folio": "019v",
+   "wordIndex": 4,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 201,
+   "ref": "3:8",
+   "folio": "019v",
+   "wordIndex": 38,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 551,
+   "ref": "9:5",
+   "folio": "022v",
+   "wordIndex": 40,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 560,
+   "ref": "9:6",
+   "folio": "022v",
+   "wordIndex": 29,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 606,
+   "ref": "10:6",
+   "folio": "023r",
+   "wordIndex": 20,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

@@ -29914,6 +29914,28 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 395,
+   "ref": "8:5",
+   "folio": "009v",
+   "wordIndex": 0,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 452,
+   "ref": "8:9",
+   "folio": "009v",
+   "wordIndex": 42,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

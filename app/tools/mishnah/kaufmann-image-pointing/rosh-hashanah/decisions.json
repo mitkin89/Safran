@@ -15379,6 +15379,50 @@
    "letter": "א",
    "vowel": "hpatah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 24,
+   "ref": "1:3",
+   "folio": "075r",
+   "wordIndex": 35,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 56,
+   "ref": "1:9",
+   "folio": "075v",
+   "wordIndex": 9,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 296,
+   "ref": "4:1",
+   "folio": "076v",
+   "wordIndex": 40,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 367,
+   "ref": "4:9",
+   "folio": "077r",
+   "wordIndex": 24,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

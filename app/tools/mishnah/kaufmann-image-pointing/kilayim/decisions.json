@@ -33572,6 +33572,94 @@
    "letter": "נ",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 31,
+   "ref": "1:4",
+   "folio": "013r",
+   "wordIndex": 16,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 539,
+   "ref": "7:1",
+   "folio": "017r",
+   "wordIndex": 6,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 542,
+   "ref": "7:1",
+   "folio": "017r",
+   "wordIndex": 15,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 568,
+   "ref": "7:5",
+   "folio": "017r",
+   "wordIndex": 15,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 619,
+   "ref": "9:1",
+   "folio": "017v",
+   "wordIndex": 13,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 620,
+   "ref": "9:2",
+   "folio": "017v",
+   "wordIndex": 2,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 628,
+   "ref": "9:4",
+   "folio": "018r",
+   "wordIndex": 16,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 652,
+   "ref": "9:10",
+   "folio": "018r",
+   "wordIndex": 31,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

@@ -42493,6 +42493,116 @@
    "letter": "מ",
    "vowel": "tsere",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 118,
+   "ref": "2:5",
+   "folio": "024v",
+   "wordIndex": 14,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 128,
+   "ref": "2:6",
+   "folio": "024v",
+   "wordIndex": 40,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 160,
+   "ref": "3:4",
+   "folio": "024v",
+   "wordIndex": 7,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 307,
+   "ref": "4:12",
+   "folio": "025v",
+   "wordIndex": 30,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 314,
+   "ref": "4:13",
+   "folio": "025v",
+   "wordIndex": 25,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 425,
+   "ref": "6:6",
+   "folio": "026v",
+   "wordIndex": 19,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 558,
+   "ref": "8:11",
+   "folio": "027v",
+   "wordIndex": 61,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 573,
+   "ref": "9:2",
+   "folio": "028r",
+   "wordIndex": 25,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 623,
+   "ref": "9:7",
+   "folio": "028r",
+   "wordIndex": 28,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 708,
+   "ref": "11:3",
+   "folio": "029r",
+   "wordIndex": 61,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

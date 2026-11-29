@@ -49186,6 +49186,61 @@
    "letter": "ג",
    "vowel": "patah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 255,
+   "ref": "4:2",
+   "folio": "052v",
+   "wordIndex": 5,
+   "originalWord": "עד",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 377,
+   "ref": "5:6",
+   "folio": "053r",
+   "wordIndex": 14,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 413,
+   "ref": "5:9",
+   "folio": "053v",
+   "wordIndex": 18,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 626,
+   "ref": "8:9",
+   "folio": "055r",
+   "wordIndex": 10,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 635,
+   "ref": "8:10",
+   "folio": "055r",
+   "wordIndex": 13,
+   "originalWord": "אין",
+   "letterIndex": 1,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

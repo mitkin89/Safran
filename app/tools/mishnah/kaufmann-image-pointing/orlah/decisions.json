@@ -14031,6 +14031,17 @@
    "letter": "ז",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 214,
+   "ref": "3:7",
+   "folio": "040r",
+   "wordIndex": 12,
+   "originalWord": "אלא",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

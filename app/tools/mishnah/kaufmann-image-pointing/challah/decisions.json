@@ -18141,6 +18141,39 @@
    "letter": "ע",
    "vowel": "hpatah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 46,
+   "ref": "1:8",
+   "folio": "036r",
+   "wordIndex": 13,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 47,
+   "ref": "1:8",
+   "folio": "036r",
+   "wordIndex": 15,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 90,
+   "ref": "2:5",
+   "folio": "036v",
+   "wordIndex": 17,
+   "originalWord": "חייב",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

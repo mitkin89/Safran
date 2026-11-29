@@ -29171,6 +29171,17 @@
    "letter": "ש",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 209,
+   "ref": "3:10",
+   "folio": "063r",
+   "wordIndex": 47,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }

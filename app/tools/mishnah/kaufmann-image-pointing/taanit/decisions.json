@@ -20188,6 +20188,39 @@
    "letter": "ג",
    "vowel": "patah",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 114,
+   "ref": "2:4",
+   "folio": "077v",
+   "wordIndex": 23,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 232,
+   "ref": "3:3",
+   "folio": "078v",
+   "wordIndex": 4,
+   "originalWord": "עליה",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 334,
+   "ref": "4:3",
+   "folio": "079r",
+   "wordIndex": 45,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
   }
  ]
 }

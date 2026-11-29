@@ -23,20 +23,20 @@
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
-    "decisionsSha256": "17a5d0e7bd113a649fed66e2b1aa6cdcbeef4f5268c71c49f53a0871e0cfe4a0",
+    "decisionsSha256": "49187494a098890d43d05b1b4b1801b7adfebc2d6b4b830e41bfa23815ab910e",
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
     "letters": 21818,
-    "decided": 6644,
+    "decided": 6661,
     "pointed": 6587,
-    "checkedNone": 57,
-    "byReviewer": 367,
+    "checkedNone": 74,
+    "byReviewer": 373,
     "byClaude": 0,
     "byAuto": 5799,
-    "byRule": 274,
+    "byRule": 285,
     "byModel": 204,
-    "wordsWithDecision": 3755
+    "wordsWithDecision": 3762
   },
   "text": [
     [

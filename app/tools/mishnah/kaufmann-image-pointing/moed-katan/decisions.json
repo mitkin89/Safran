@@ -10776,6 +10776,39 @@
    "letter": "נ",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 9,
+   "ref": "1:2",
+   "folio": "083r",
+   "wordIndex": 45,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 48,
+   "ref": "1:8",
+   "folio": "083v",
+   "wordIndex": 6,
+   "originalWord": "את",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "none",
+   "decidedBy": "rule"
+  },
+  {
+   "reviewId": 140,
+   "ref": "3:7",
+   "folio": "084r",
+   "wordIndex": 12,
+   "originalWord": "על",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "none",
+   "decidedBy": "reviewer"
   }
  ]
 }
