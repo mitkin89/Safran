@@ -53,6 +53,10 @@ Für Mischna Peah gibt es dieselbe Art Fassung (fol. 5r–9v): bisher nur die
 Dasselbe Verfahren deckt die übrigen neun Traktate von Seder Seraim ab (Demai
 bis Bikkurim, fol. 10r–42v): 20.454 automatisch erkannte und durch Vergleich
 bestätigte Zeichen; die Prüfung der übrigen Stellen am Bild läuft.
+Seder Moed (Schabbat bis Moed Katan, fol. 42v–84r) folgt demselben Verfahren:
+29.222 automatisch erkannte und durch Vergleich bestätigte Zeichen. Fol. 63v
+(Joma 4:2–5:2) fehlt im Bildbestand auf archive.org; dort gibt es keine
+Bildlesung.
 
 ## Vokalisierte Kaufmann-Mischna
 

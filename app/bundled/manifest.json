@@ -11771,6 +11771,162 @@
    ],
    "kind": "he",
    "hash": "5fb5c2a8417d7a878f73e2252b1796a50b7b2a99"
+  },
+  {
+   "rel": "own/Mishnah Shabbat/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Shabbat",
+   "heTitle": "משנה שבת",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "2daf01953d10391d97908d326b78154981f227cd"
+  },
+  {
+   "rel": "own/Mishnah Eruvin/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Eruvin",
+   "heTitle": "משנה עירובין",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "1fc83cfa87740a661c3fb3d1b1c37ffa9dfc98c7"
+  },
+  {
+   "rel": "own/Mishnah Pesachim/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Pesachim",
+   "heTitle": "משנה פסחים",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "32a7d2f7f752cdf882930ae8b74e02a420cf700f"
+  },
+  {
+   "rel": "own/Mishnah Yoma/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Yoma",
+   "heTitle": "משנה יומא",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "ced5b91955305947c8d38d8ced777c4fd26b9119"
+  },
+  {
+   "rel": "own/Mishnah Shekalim/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Shekalim",
+   "heTitle": "משנה שקלים",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "d7ee1d6f6c05e3b944a86cd433b659919d8d4fcc"
+  },
+  {
+   "rel": "own/Mishnah Sukkah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Sukkah",
+   "heTitle": "משנה סוכה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "7ba9745c0097dfc189ef687fa0fce4caa4f175a4"
+  },
+  {
+   "rel": "own/Mishnah Beitzah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Beitzah",
+   "heTitle": "משנה ביצה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "eca222c263a1374a0dee3f2e336c3211aa45d295"
+  },
+  {
+   "rel": "own/Mishnah Rosh Hashanah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Rosh Hashanah",
+   "heTitle": "משנה ראש השנה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "2edb342cbaa0c31e264ea5f6af926c4aceae89c3"
+  },
+  {
+   "rel": "own/Mishnah Ta'anit/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Ta'anit",
+   "heTitle": "משנה תענית",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "a78158b0af77d71cdddf7ee063b322ec45492657"
+  },
+  {
+   "rel": "own/Mishnah Megillah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Megillah",
+   "heTitle": "משנה מגילה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "88ccf0848c2e4f4b17a5b7a7f332c4dbbcf7e24d"
+  },
+  {
+   "rel": "own/Mishnah Chagigah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Chagigah",
+   "heTitle": "משנה חגיגה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "01418b87383c5c85543073c3d64fee2247d8f1ae"
+  },
+  {
+   "rel": "own/Mishnah Moed Katan/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Moed Katan",
+   "heTitle": "משנה מועד קטן",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "133fa747a67c961bf56ffb894c5536925bb75449"
   }
  ]
 }

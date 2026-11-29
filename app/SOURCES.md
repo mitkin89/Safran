@@ -49,6 +49,10 @@ positions is in progress (`tools/mishnah/kaufmann-image-pointing/peah/`).
 The same procedure covers the other nine tractates of Seder Zeraim (Demai to
 Bikkurim, fol. 10r–42v): 20,454 automatic readings confirmed by comparison;
 visual review of the remaining positions is in progress.
+Seder Moed (Shabbat to Moed Katan, fol. 42v–84r) follows the same procedure:
+29,222 automatic readings confirmed by comparison. Folio 63v (Yoma 4:2–5:2) is
+missing from the archive.org scan set, so those positions have no image
+reading.
 
 ## Vocalized Kaufmann-based Mishnah
 
