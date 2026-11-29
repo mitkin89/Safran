@@ -458,6 +458,7 @@ window.LibraryWordCards = (() => {
         <div class="wcRefs" id="wcBookRefs"></div></section>
       <section class="wcSec"><h4>${host.esc(I18N.t('Häufigste Formen'))} <button type="button" class="wcLink" data-go="forms">${host.esc(I18N.t('alle {} Formen', wcNum(tf.kinds)))} →</button></h4>
         <div class="wcForms" dir="ltr">${tf.list.map(chip).join('')}</div><div class="wcRefs" id="wcFormRefs"></div></section>
+      <section class="wcSec" id="wcColl" hidden></section>
       <section class="wcSec" id="wcTr" hidden></section>
       <section class="wcSec" id="wcOv" hidden></section>
       <section class="wcSec" id="wcQum" hidden></section>
@@ -490,6 +491,7 @@ window.LibraryWordCards = (() => {
       }, () => {});
     }
     wcDicts(token);
+    if (!greek && !targum && !family) wcColl(token);
     if (greek) wcHeb(token);
     else if (!targum) {
       wcTrans(token);
@@ -781,6 +783,17 @@ window.LibraryWordCards = (() => {
     if(fmTrPick!=='off')fmTrSelect(wcTrState.cur);
     box.hidden = false;
     wcTrRender(); wcOverview(token, R); wcMeanings(token, R);
+  }
+  // Nr. 4: feste Wendungen – häufige Nachbarwörter im Westminster-Text (Index tools/oshb/build_colloc.py)
+  const loadColloc = () => collocP || (collocP = lazyScript('oshb-colloc.js', () => window.OSHB_COLLOC).catch(() => { collocP = null; return null; }));
+  let collocP = null;
+  async function wcColl(token) {
+    const box = host.$('#wcColl'); if (!box) return;
+    const C = await loadColloc(); if (token !== wcToken || !C || !host.$('#wcColl')) return;
+    const list = C[fmCur.lemma]; if (!list || !list.length) { box.hidden = true; return; }
+    const e = host.esc, LEM = window.OSHB_LEMMAS || {};
+    box.innerHTML = `<h4>${e(I18N.t('Feste Wendungen'))} <small>${e(I18N.t('häufige Verbindungen mit dem Nachbarwort im Tanach, alle Formen zusammengezählt'))}</small></h4><div class="fmRL wcCoL">${list.map(([side, other, n, surface, ref]) => { const g = LEM[other] ? (I18N.lang === 'de' && LEM[other][2] ? LEM[other][2] : LEM[other][1]) : ''; return `<a data-ref="${e(ref)}" class="wcCo" title="${e(I18N.t('Beispielstelle: {}', ref))}"><bdi lang="he" dir="rtl">${e(surface)}</bdi> <small>${wcNum(n)}×${g ? ' · ' + e(g) : ''}</small></a>`; }).join('')}</div>`;
+    box.hidden = false;
   }
   // Nr. 3: Bedeutungsübersicht aus den deutschen Übersetzungen: die häufigsten Wiedergaben über alle Übersetzer, je mit Anteil, Zahl der Übersetzer und einem Beispielvers
   function wcMeanings(token, R) {
