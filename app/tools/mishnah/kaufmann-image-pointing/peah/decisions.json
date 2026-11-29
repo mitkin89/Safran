@@ -611,7 +611,7 @@
    "originalWord": "נחום",
    "letterIndex": 0,
    "letter": "נ",
-   "vowel": "qamats",
+   "vowel": "patah",
    "decidedBy": "reviewer"
   },
   {
@@ -1425,7 +1425,7 @@
    "originalWord": "הפיאה",
    "letterIndex": 3,
    "letter": "א",
-   "vowel": "patah",
+   "vowel": "qamats",
    "decidedBy": "reviewer"
   },
   {
@@ -28646,13 +28646,15 @@
    "decidedBy": "rule"
   },
   {
+   "reviewId": 346,
    "ref": "7:5",
+   "folio": "009r",
    "wordIndex": 12,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
    "ref": "7:5",
@@ -28682,13 +28684,15 @@
    "decidedBy": "rule"
   },
   {
+   "reviewId": 348,
    "ref": "7:7",
+   "folio": "009r",
    "wordIndex": 8,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
    "ref": "7:7",
@@ -28700,67 +28704,81 @@
    "decidedBy": "rule"
   },
   {
+   "reviewId": 349,
    "ref": "7:7",
+   "folio": "009r",
    "wordIndex": 26,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 357,
    "ref": "7:8",
+   "folio": "009r",
    "wordIndex": 16,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 367,
    "ref": "8:1",
+   "folio": "009r",
    "wordIndex": 18,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 399,
    "ref": "8:5",
+   "folio": "009v",
    "wordIndex": 9,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 402,
    "ref": "8:5",
+   "folio": "009v",
    "wordIndex": 22,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 403,
    "ref": "8:5",
+   "folio": "009v",
    "wordIndex": 29,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
+   "reviewId": 406,
    "ref": "8:5",
+   "folio": "009v",
    "wordIndex": 35,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   }
  ]
 }

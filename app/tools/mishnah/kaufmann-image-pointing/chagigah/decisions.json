@@ -11163,6 +11163,127 @@
    "letter": "ר",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 7,
+   "ref": "1:1",
+   "folio": "081v",
+   "wordIndex": 35,
+   "originalWord": "מירושלם",
+   "letterIndex": 5,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 12,
+   "ref": "1:1",
+   "folio": "082r",
+   "wordIndex": 50,
+   "originalWord": "ולעלות",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 14,
+   "ref": "1:1",
+   "folio": "082r",
+   "wordIndex": 51,
+   "originalWord": "מירושלם",
+   "letterIndex": 5,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 18,
+   "ref": "1:2",
+   "folio": "082r",
+   "wordIndex": 6,
+   "originalWord": "וחגיגה",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 35,
+   "ref": "1:5",
+   "folio": "082r",
+   "wordIndex": 39,
+   "originalWord": "כמתנת",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 36,
+   "ref": "1:5",
+   "folio": "082r",
+   "wordIndex": 39,
+   "originalWord": "כמתנת",
+   "letterIndex": 3,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 92,
+   "ref": "2:7",
+   "folio": "082v",
+   "wordIndex": 43,
+   "originalWord": "לחטאת",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 104,
+   "ref": "3:2",
+   "folio": "082v",
+   "wordIndex": 15,
+   "originalWord": "אבל",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 122,
+   "ref": "3:4",
+   "folio": "082v",
+   "wordIndex": 41,
+   "originalWord": "יין",
+   "letterIndex": 0,
+   "letter": "י",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 126,
+   "ref": "3:4",
+   "folio": "082v",
+   "wordIndex": 49,
+   "originalWord": "הגיתות",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 139,
+   "ref": "3:6",
+   "folio": "083r",
+   "wordIndex": 17,
+   "originalWord": "הקודש",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
   }
  ]
 }

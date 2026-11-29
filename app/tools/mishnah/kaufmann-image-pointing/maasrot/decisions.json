@@ -18452,13 +18452,15 @@
    "decidedBy": "rule"
   },
   {
+   "reviewId": 224,
    "ref": "4:4",
+   "folio": "031v",
    "wordIndex": 11,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
    "ref": "4:4",
@@ -18533,13 +18535,15 @@
    "decidedBy": "rule"
   },
   {
+   "reviewId": 286,
    "ref": "5:8",
+   "folio": "032r",
    "wordIndex": 9,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
    "vowel": "segol",
-   "decidedBy": "rule"
+   "decidedBy": "claude"
   },
   {
    "ref": "5:8",
@@ -18549,6 +18553,369 @@
    "letter": "ר",
    "vowel": "segol",
    "decidedBy": "rule"
+  },
+  {
+   "reviewId": 6,
+   "ref": "1:1",
+   "folio": "029v",
+   "wordIndex": 38,
+   "originalWord": "חייב",
+   "letterIndex": 0,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 15,
+   "ref": "1:2",
+   "folio": "029v",
+   "wordIndex": 21,
+   "originalWord": "הפרסקין",
+   "letterIndex": 1,
+   "letter": "פ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 24,
+   "ref": "1:3",
+   "folio": "029v",
+   "wordIndex": 5,
+   "originalWord": "האגסים",
+   "letterIndex": 2,
+   "letter": "ג",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 26,
+   "ref": "1:3",
+   "folio": "029v",
+   "wordIndex": 7,
+   "originalWord": "והפרישים",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 30,
+   "ref": "1:3",
+   "folio": "029v",
+   "wordIndex": 18,
+   "originalWord": "משייכניסו",
+   "letterIndex": 2,
+   "letter": "י",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 68,
+   "ref": "1:6",
+   "folio": "030r",
+   "wordIndex": 14,
+   "originalWord": "משימרח",
+   "letterIndex": 5,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 69,
+   "ref": "1:6",
+   "folio": "030r",
+   "wordIndex": 17,
+   "originalWord": "ממריח",
+   "letterIndex": 3,
+   "letter": "י",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 74,
+   "ref": "1:6",
+   "folio": "030r",
+   "wordIndex": 35,
+   "originalWord": "הצדדים",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 77,
+   "ref": "1:7",
+   "folio": "030r",
+   "wordIndex": 1,
+   "originalWord": "משיקפה",
+   "letterIndex": 3,
+   "letter": "ק",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 82,
+   "ref": "1:7",
+   "folio": "030r",
+   "wordIndex": 28,
+   "originalWord": "ולתמחויי",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 108,
+   "ref": "2:3",
+   "folio": "030r",
+   "wordIndex": 31,
+   "originalWord": "מגיעים",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 122,
+   "ref": "2:5",
+   "folio": "030r",
+   "wordIndex": 22,
+   "originalWord": "אחת",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 126,
+   "ref": "2:5",
+   "folio": "030r",
+   "wordIndex": 35,
+   "originalWord": "בירושלם",
+   "letterIndex": 5,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 128,
+   "ref": "2:5",
+   "folio": "030v",
+   "wordIndex": 43,
+   "originalWord": "הופרש",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 129,
+   "ref": "2:6",
+   "folio": "030v",
+   "wordIndex": 1,
+   "originalWord": "לחבירו",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 132,
+   "ref": "2:6",
+   "folio": "030v",
+   "wordIndex": 15,
+   "originalWord": "מגרגר",
+   "letterIndex": 1,
+   "letter": "ג",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 163,
+   "ref": "3:3",
+   "folio": "030v",
+   "wordIndex": 4,
+   "originalWord": "בזיתים",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 179,
+   "ref": "3:5",
+   "folio": "031r",
+   "wordIndex": 37,
+   "originalWord": "שניכנס",
+   "letterIndex": 4,
+   "letter": "נ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 188,
+   "ref": "3:7",
+   "folio": "031r",
+   "wordIndex": 28,
+   "originalWord": "ודירת",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 194,
+   "ref": "3:8",
+   "folio": "031r",
+   "wordIndex": 14,
+   "originalWord": "אחת",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 202,
+   "ref": "3:10",
+   "folio": "031r",
+   "wordIndex": 5,
+   "originalWord": "לגנה",
+   "letterIndex": 1,
+   "letter": "ג",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 210,
+   "ref": "3:10",
+   "folio": "031r",
+   "wordIndex": 45,
+   "originalWord": "אחר",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 211,
+   "ref": "3:10",
+   "folio": "031r",
+   "wordIndex": 47,
+   "originalWord": "ובירושלם",
+   "letterIndex": 6,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 215,
+   "ref": "4:1",
+   "folio": "031r",
+   "wordIndex": 11,
+   "originalWord": "הפוצע",
+   "letterIndex": 4,
+   "letter": "ע",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 217,
+   "ref": "4:2",
+   "folio": "031v",
+   "wordIndex": 12,
+   "originalWord": "שיתעשרו",
+   "letterIndex": 3,
+   "letter": "ע",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 218,
+   "ref": "4:2",
+   "folio": "031v",
+   "wordIndex": 29,
+   "originalWord": "לחבירו",
+   "letterIndex": 0,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 220,
+   "ref": "4:2",
+   "folio": "031v",
+   "wordIndex": 33,
+   "originalWord": "שיעשר",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 261,
+   "ref": "5:4",
+   "folio": "031v",
+   "wordIndex": 13,
+   "originalWord": "המעשרות",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 264,
+   "ref": "5:5",
+   "folio": "031v",
+   "wordIndex": 0,
+   "originalWord": "הלוקח",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 266,
+   "ref": "5:5",
+   "folio": "032r",
+   "wordIndex": 23,
+   "originalWord": "וילקט",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 277,
+   "ref": "5:7",
+   "folio": "032r",
+   "wordIndex": 3,
+   "originalWord": "בצד",
+   "letterIndex": 1,
+   "letter": "צ",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 285,
+   "ref": "5:8",
+   "folio": "032r",
+   "wordIndex": 7,
+   "originalWord": "ועדשים",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
+  },
+  {
+   "reviewId": 292,
+   "ref": "5:8",
+   "folio": "032r",
+   "wordIndex": 48,
+   "originalWord": "אפ",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "patah",
+   "decidedBy": "reviewer"
   }
  ]
 }
