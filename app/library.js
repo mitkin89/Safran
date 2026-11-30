@@ -3514,7 +3514,7 @@
   let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
   function loLabel(ref) { // „Flora der Juden 5:117“ -> { t: '5. Weinstock. (S. 67)', head: 'Ampelidaceae', par: 117 }
     if (!loOl) return null;
-    if (!loIdx) { loIdx = []; for (const s of loOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) loIdx.push([+m[1] * 100000 + +m[2], it.text, s.head]); } loIdx.sort((a, b) => a[0] - b[0]); }
+    if (!loIdx) { loIdx = []; for (const s of loOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) loIdx.push([+m[1] * 100000 + +m[2], String(it.text).replace(/[\ue000-\uf8ff]/g, ''), String(s.head).replace(/[\ue000-\uf8ff]/g, '')]); } loIdx.sort((a, b) => a[0] - b[0]); }
     const m = String(ref).slice(window.Passage.LOEW.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
     const k = +m[1] * 100000 + +(m[2] || 1); let hit = null;
     for (const e of loIdx) { if (e[0] <= k) hit = e; else break; }
