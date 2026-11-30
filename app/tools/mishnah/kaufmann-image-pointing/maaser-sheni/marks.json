@@ -103,6 +103,50 @@
    "decidedBy": "model"
   },
   {
+   "ref": "1:1",
+   "folio": "032r",
+   "wordIndex": 28,
+   "originalWord": "כל",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2905"
+  },
+  {
+   "ref": "1:1",
+   "folio": "032r",
+   "wordIndex": 29,
+   "originalWord": "הפירות",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2906"
+  },
+  {
+   "ref": "1:1",
+   "folio": "032r",
+   "wordIndex": 34,
+   "originalWord": "מתנת",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2907"
+  },
+  {
+   "ref": "1:1",
+   "folio": "032r",
+   "wordIndex": 35,
+   "originalWord": "חנם",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2908"
+  },
+  {
    "ref": "1:2",
    "folio": "032r",
    "wordIndex": 0,
@@ -235,6 +279,17 @@
   {
    "ref": "1:2",
    "folio": "032r",
+   "wordIndex": 31,
+   "originalWord": "מחללין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2909"
+  },
+  {
+   "ref": "1:2",
+   "folio": "032r",
    "wordIndex": 32,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -261,6 +316,17 @@
    "letter": "מ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:2",
+   "folio": "032r",
+   "wordIndex": 38,
+   "originalWord": "המטבע",
+   "letterIndex": 3,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2910"
   },
   {
    "ref": "1:2",
@@ -315,6 +381,17 @@
   {
    "ref": "1:3",
    "folio": "032r",
+   "wordIndex": 0,
+   "originalWord": "הלוקח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2911"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
    "wordIndex": 5,
    "originalWord": "לבשר",
    "letterIndex": 2,
@@ -325,12 +402,56 @@
   {
    "ref": "1:3",
    "folio": "032r",
+   "wordIndex": 6,
+   "originalWord": "תאווה",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2912"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 9,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2913"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
    "wordIndex": 12,
    "originalWord": "שהעור",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 13,
+   "originalWord": "מרובה",
+   "letterIndex": 3,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2914"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 15,
+   "originalWord": "הבשר",
+   "letterIndex": 1,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2915"
   },
   {
    "ref": "1:3",
@@ -355,12 +476,67 @@
   {
    "ref": "1:3",
    "folio": "032r",
+   "wordIndex": 16,
+   "originalWord": "כדי",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2916"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
    "wordIndex": 20,
    "originalWord": "שדרכן",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 20,
+   "originalWord": "שדרכן",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2917"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 20,
+   "originalWord": "שדרכן",
+   "letterIndex": 3,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2918"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 21,
+   "originalWord": "להימכר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2919"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 25,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2920"
   },
   {
    "ref": "1:3",
@@ -375,12 +551,45 @@
   {
    "ref": "1:3",
    "folio": "032r",
+   "wordIndex": 29,
+   "originalWord": "קליפיהן",
+   "letterIndex": 3,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2921"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
    "wordIndex": 33,
    "originalWord": "שלא",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 33,
+   "originalWord": "שלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2922"
+  },
+  {
+   "ref": "1:3",
+   "folio": "032r",
+   "wordIndex": 37,
+   "originalWord": "בכסף",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2923"
   },
   {
    "ref": "1:3",
@@ -415,6 +624,17 @@
   {
    "ref": "1:4",
    "folio": "032r",
+   "wordIndex": 0,
+   "originalWord": "הלוקח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2924"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
    "wordIndex": 3,
    "originalWord": "שלמים",
    "letterIndex": 0,
@@ -435,6 +655,28 @@
   {
    "ref": "1:4",
    "folio": "032r",
+   "wordIndex": 6,
+   "originalWord": "תאווה",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2925"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
+   "wordIndex": 10,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2926"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
    "wordIndex": 11,
    "originalWord": "כדי",
    "letterIndex": 0,
@@ -451,6 +693,17 @@
    "letter": "ד",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
+   "wordIndex": 13,
+   "originalWord": "פתוחות",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2927"
   },
   {
    "ref": "1:4",
@@ -485,12 +738,89 @@
   {
    "ref": "1:4",
    "folio": "032r",
+   "wordIndex": 18,
+   "originalWord": "להימכר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2928"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
+   "wordIndex": 19,
+   "originalWord": "פתוחות",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2929"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
+   "wordIndex": 22,
+   "originalWord": "הקינקן",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2930"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
+   "wordIndex": 24,
+   "originalWord": "סלי",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2931"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032r",
    "wordIndex": 26,
    "originalWord": "וסלי",
    "letterIndex": 2,
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:4",
+   "folio": "032v",
+   "wordIndex": 35,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2932"
+  },
+  {
+   "ref": "1:5",
+   "folio": "032v",
+   "wordIndex": 0,
+   "originalWord": "הלוקח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2933"
+  },
+  {
+   "ref": "1:5",
+   "folio": "032v",
+   "wordIndex": 4,
+   "originalWord": "המחוברים",
+   "letterIndex": 4,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2934"
   },
   {
    "ref": "1:5",
@@ -511,6 +841,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "032v",
+   "wordIndex": 10,
+   "originalWord": "להגיע",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2935"
   },
   {
    "ref": "1:5",
@@ -547,10 +888,43 @@
    "folio": "032v",
    "wordIndex": 27,
    "originalWord": "מקדש",
+   "letterIndex": 2,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2936"
+  },
+  {
+   "ref": "1:5",
+   "folio": "032v",
+   "wordIndex": 27,
+   "originalWord": "מקדש",
    "letterIndex": 3,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:6",
+   "folio": "032v",
+   "wordIndex": 0,
+   "originalWord": "הלוקח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2937"
+  },
+  {
+   "ref": "1:6",
+   "folio": "032v",
+   "wordIndex": 1,
+   "originalWord": "בהמה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2938"
   },
   {
    "ref": "1:6",
@@ -595,6 +969,17 @@
   {
    "ref": "1:7",
    "folio": "032v",
+   "wordIndex": 6,
+   "originalWord": "מדמי",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2939"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
    "wordIndex": 7,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -625,12 +1010,78 @@
   {
    "ref": "1:7",
    "folio": "032v",
+   "wordIndex": 12,
+   "originalWord": "כנגדן",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2940"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 15,
+   "originalWord": "קיני",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2941"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 17,
+   "originalWord": "קיני",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2942"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 19,
+   "originalWord": "קיני",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2943"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 21,
+   "originalWord": "חטאות",
+   "letterIndex": 1,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2944"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
    "wordIndex": 22,
    "originalWord": "ואשמות",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 23,
+   "originalWord": "מדמי",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2945"
   },
   {
    "ref": "1:7",
@@ -715,6 +1166,28 @@
   {
    "ref": "1:7",
    "folio": "032v",
+   "wordIndex": 36,
+   "originalWord": "ולשתייה",
+   "letterIndex": 5,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2946"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 38,
+   "originalWord": "מדמי",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2947"
+  },
+  {
+   "ref": "1:7",
+   "folio": "032v",
    "wordIndex": 39,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -743,6 +1216,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "1:7",
+   "folio": "032v",
+   "wordIndex": 42,
+   "originalWord": "כנגדו",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2948"
+  },
+  {
    "ref": "2:1",
    "folio": "032v",
    "wordIndex": 0,
@@ -765,12 +1249,34 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 2,
+   "originalWord": "ניתן",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2949"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 4,
    "originalWord": "לישתייה",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 4,
+   "originalWord": "לישתייה",
+   "letterIndex": 5,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2950"
   },
   {
    "ref": "2:1",
@@ -797,10 +1303,32 @@
    "folio": "032v",
    "wordIndex": 8,
    "originalWord": "שדרכו",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2951"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 8,
+   "originalWord": "שדרכו",
    "letterIndex": 3,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 11,
+   "originalWord": "דבר",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2952"
   },
   {
    "ref": "2:1",
@@ -811,6 +1339,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 12,
+   "originalWord": "שדרכו",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2953"
   },
   {
    "ref": "2:1",
@@ -831,6 +1370,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 24,
+   "originalWord": "מפטמין",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2954"
   },
   {
    "ref": "2:1",
@@ -925,12 +1475,56 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 34,
+   "originalWord": "מפוטם",
+   "letterIndex": 3,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2955"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 36,
+   "originalWord": "מפטם",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2956"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 39,
+   "originalWord": "היין",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2957"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 42,
    "originalWord": "דבש",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 43,
+   "originalWord": "תבלים",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2958"
   },
   {
    "ref": "2:1",
@@ -975,12 +1569,45 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 47,
+   "originalWord": "חשבון",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2959"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 48,
+   "originalWord": "דגים",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2960"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 49,
    "originalWord": "שניתבשלו",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 49,
+   "originalWord": "שניתבשלו",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2961"
   },
   {
    "ref": "2:1",
@@ -1001,6 +1628,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 51,
+   "originalWord": "הקפלוטות",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2962"
   },
   {
    "ref": "2:1",
@@ -1065,6 +1703,17 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 54,
+   "originalWord": "והשביחו",
+   "letterIndex": 3,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2963"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 55,
    "originalWord": "השבח",
    "letterIndex": 1,
@@ -1081,6 +1730,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 57,
+   "originalWord": "חשבון",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2964"
   },
   {
    "ref": "2:1",
@@ -1125,6 +1785,17 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 63,
+   "originalWord": "והשביחה",
+   "letterIndex": 3,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2965"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 64,
    "originalWord": "השבח",
    "letterIndex": 1,
@@ -1165,6 +1836,17 @@
   {
    "ref": "2:1",
    "folio": "032v",
+   "wordIndex": 70,
+   "originalWord": "ניכר",
+   "letterIndex": 2,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2966"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
    "wordIndex": 71,
    "originalWord": "השבח",
    "letterIndex": 1,
@@ -1181,6 +1863,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "032v",
+   "wordIndex": 73,
+   "originalWord": "חשבון",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2967"
   },
   {
    "ref": "2:1",
@@ -1261,6 +1954,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 6,
+   "originalWord": "שלמעשר",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2968"
   },
   {
    "ref": "2:2",
@@ -1376,6 +2080,17 @@
   {
    "ref": "2:2",
    "folio": "032v",
+   "wordIndex": 30,
+   "originalWord": "בתרומה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2969"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
    "wordIndex": 33,
    "originalWord": "שהקל",
    "letterIndex": 0,
@@ -1398,10 +2113,32 @@
    "folio": "032v",
    "wordIndex": 34,
    "originalWord": "בכרשנים",
+   "letterIndex": 1,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2970"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 34,
+   "originalWord": "בכרשנים",
    "letterIndex": 3,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 34,
+   "originalWord": "בכרשנים",
+   "letterIndex": 4,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2971"
   },
   {
    "ref": "2:2",
@@ -1412,6 +2149,28 @@
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 35,
+   "originalWord": "ובתלתן",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2972"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 37,
+   "originalWord": "במעשר",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2973"
   },
   {
    "ref": "2:2",
@@ -1456,6 +2215,17 @@
   {
    "ref": "2:2",
    "folio": "032v",
+   "wordIndex": 41,
+   "originalWord": "שלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2975"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
    "wordIndex": 43,
    "originalWord": "בכרשנים",
    "letterIndex": 0,
@@ -1486,12 +2256,45 @@
   {
    "ref": "2:2",
    "folio": "032v",
+   "wordIndex": 43,
+   "originalWord": "בכרשנים",
+   "letterIndex": 4,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2976"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
    "wordIndex": 44,
    "originalWord": "ובתלתן",
    "letterIndex": 2,
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:2",
+   "folio": "032v",
+   "wordIndex": 44,
+   "originalWord": "ובתלתן",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2977"
+  },
+  {
+   "ref": "2:3",
+   "folio": "032v",
+   "wordIndex": 0,
+   "originalWord": "תלתן",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2978"
   },
   {
    "ref": "2:3",
@@ -1546,6 +2349,17 @@
   {
    "ref": "2:3",
    "folio": "032v",
+   "wordIndex": 3,
+   "originalWord": "תאכל",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2979"
+  },
+  {
+   "ref": "2:3",
+   "folio": "032v",
    "wordIndex": 7,
    "originalWord": "בית",
    "letterIndex": 0,
@@ -1562,6 +2376,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:3",
+   "folio": "032v",
+   "wordIndex": 8,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2980"
   },
   {
    "ref": "2:3",
@@ -1624,6 +2449,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "2:3",
+   "folio": "032v",
+   "wordIndex": 22,
+   "originalWord": "משירייתה",
+   "letterIndex": 5,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2981"
+  },
+  {
    "ref": "2:4",
    "folio": "032v",
    "wordIndex": 1,
@@ -1652,6 +2488,61 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 8,
+   "originalWord": "ניטמאו",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2982"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 8,
+   "originalWord": "ניטמאו",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2983"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 12,
+   "originalWord": "יתחלקו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2984"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 13,
+   "originalWord": "לעיסות",
+   "letterIndex": 3,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2985"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 16,
+   "originalWord": "יפדו",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2986"
   },
   {
    "ref": "2:4",
@@ -1726,6 +2617,17 @@
   {
    "ref": "2:4",
    "folio": "032v",
+   "wordIndex": 23,
+   "originalWord": "בטהרה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2987"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
    "wordIndex": 25,
    "originalWord": "בטומאה",
    "letterIndex": 0,
@@ -1742,6 +2644,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:4",
+   "folio": "032v",
+   "wordIndex": 34,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2988"
   },
   {
    "ref": "2:4",
@@ -1776,6 +2689,17 @@
   {
    "ref": "2:5",
    "folio": "033r",
+   "wordIndex": 1,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2989"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
    "wordIndex": 3,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -1806,6 +2730,28 @@
   {
    "ref": "2:5",
    "folio": "033r",
+   "wordIndex": 5,
+   "originalWord": "שניתפזרו",
+   "letterIndex": 4,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2990"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 5,
+   "originalWord": "שניתפזרו",
+   "letterIndex": 5,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2991"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
    "wordIndex": 7,
    "originalWord": "שליקט",
    "letterIndex": 0,
@@ -1822,6 +2768,28 @@
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 7,
+   "originalWord": "שליקט",
+   "letterIndex": 3,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2992"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 8,
+   "originalWord": "ליקט",
+   "letterIndex": 2,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2993"
   },
   {
    "ref": "2:5",
@@ -1858,6 +2826,17 @@
    "folio": "033r",
    "wordIndex": 12,
    "originalWord": "שישלים",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2994"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "שישלים",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
@@ -1872,6 +2851,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 16,
+   "originalWord": "בלל",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2995"
   },
   {
    "ref": "2:5",
@@ -1903,6 +2893,17 @@
    "mark": "dagesh",
    "decidedBy": "reviewer",
    "reviewId": "stichprobe-36"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 22,
+   "originalWord": "המיתלקטין",
+   "letterIndex": 5,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2996"
   },
   {
    "ref": "2:5",
@@ -1943,6 +2944,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:5",
+   "folio": "033r",
+   "wordIndex": 27,
+   "originalWord": "חשבון",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2997"
   },
   {
    "ref": "2:6",
@@ -2067,12 +3079,67 @@
   {
    "ref": "2:6",
    "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "בכל",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2998"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
    "wordIndex": 14,
    "originalWord": "שהיא",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 15,
+   "originalWord": "מחוללת",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-2999"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 17,
+   "originalWord": "המעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3000"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 18,
+   "originalWord": "האלו",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3001"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 21,
+   "originalWord": "היפה",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3002"
   },
   {
    "ref": "2:6",
@@ -2097,12 +3164,45 @@
   {
    "ref": "2:6",
    "folio": "033r",
+   "wordIndex": 25,
+   "originalWord": "מפני",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3003"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
    "wordIndex": 26,
    "originalWord": "שאמרו",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 27,
+   "originalWord": "מחללין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3004"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 28,
+   "originalWord": "כסף",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3005"
   },
   {
    "ref": "2:6",
@@ -2137,6 +3237,50 @@
   {
    "ref": "2:6",
    "folio": "033r",
+   "wordIndex": 33,
+   "originalWord": "שיקיים",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3006"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 33,
+   "originalWord": "שיקיים",
+   "letterIndex": 3,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3007"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 35,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3008"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
+   "wordIndex": 37,
+   "originalWord": "ומחללין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3009"
+  },
+  {
+   "ref": "2:6",
+   "folio": "033r",
    "wordIndex": 39,
    "originalWord": "הכסף",
    "letterIndex": 1,
@@ -2167,12 +3311,56 @@
   {
    "ref": "2:7",
    "folio": "033r",
+   "wordIndex": 1,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3010"
+  },
+  {
+   "ref": "2:7",
+   "folio": "033r",
    "wordIndex": 4,
    "originalWord": "יעשה",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:7",
+   "folio": "033r",
+   "wordIndex": 8,
+   "originalWord": "דינרי",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3011"
+  },
+  {
+   "ref": "2:7",
+   "folio": "033r",
+   "wordIndex": 11,
+   "originalWord": "הילל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3012"
+  },
+  {
+   "ref": "2:7",
+   "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "מתירין",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3013"
   },
   {
    "ref": "2:7",
@@ -2205,6 +3393,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "2:7",
+   "folio": "033r",
+   "wordIndex": 23,
+   "originalWord": "כספן",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3014"
+  },
+  {
    "ref": "2:8",
    "folio": "033r",
    "wordIndex": 0,
@@ -2213,6 +3412,17 @@
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 2,
+   "originalWord": "ממעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3015"
   },
   {
    "ref": "2:8",
@@ -2257,6 +3467,50 @@
   {
    "ref": "2:8",
    "folio": "033r",
+   "wordIndex": 6,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3016"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 8,
+   "originalWord": "בכל",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3017"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 9,
+   "originalWord": "הסלע",
+   "letterIndex": 1,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3018"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3019"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
    "wordIndex": 14,
    "originalWord": "בשקל",
    "letterIndex": 0,
@@ -2277,12 +3531,34 @@
   {
    "ref": "2:8",
    "folio": "033r",
+   "wordIndex": 15,
+   "originalWord": "כסף",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3020"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
    "wordIndex": 16,
    "originalWord": "ובשקל",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 22,
+   "originalWord": "מחללין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3021"
   },
   {
    "ref": "2:8",
@@ -2305,6 +3581,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "2:8",
+   "folio": "033r",
+   "wordIndex": 28,
+   "originalWord": "מתירין",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3022"
+  },
+  {
    "ref": "2:9",
    "folio": "033r",
    "wordIndex": 0,
@@ -2317,12 +3604,34 @@
   {
    "ref": "2:9",
    "folio": "033r",
+   "wordIndex": 1,
+   "originalWord": "סלע",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3023"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
    "wordIndex": 2,
    "originalWord": "שלמעשר",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 2,
+   "originalWord": "שלמעשר",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3024"
   },
   {
    "ref": "2:9",
@@ -2377,12 +3686,56 @@
   {
    "ref": "2:9",
    "folio": "033r",
+   "wordIndex": 6,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3025"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
    "wordIndex": 8,
    "originalWord": "בכל",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 9,
+   "originalWord": "הסלע",
+   "letterIndex": 1,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3026"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3027"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 14,
+   "originalWord": "בשקל",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3028"
   },
   {
    "ref": "2:9",
@@ -2413,6 +3766,28 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 18,
+   "originalWord": "הדנים",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3029"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 22,
+   "originalWord": "בשלשה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3030"
   },
   {
    "ref": "2:9",
@@ -2449,6 +3824,17 @@
    "folio": "033r",
    "wordIndex": 30,
    "originalWord": "בשלשה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3031"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 30,
+   "originalWord": "בשלשה",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
@@ -2477,12 +3863,78 @@
   {
    "ref": "2:9",
    "folio": "033r",
+   "wordIndex": 42,
+   "originalWord": "אספרי",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3034"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
    "wordIndex": 44,
    "originalWord": "שמי",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 44,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3035"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 46,
+   "originalWord": "יניחנה",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3036"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 46,
+   "originalWord": "יניחנה",
+   "letterIndex": 4,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3037"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 49,
+   "originalWord": "כנגדה",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3038"
+  },
+  {
+   "ref": "2:9",
+   "folio": "033r",
+   "wordIndex": 49,
+   "originalWord": "כנגדה",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3039"
   },
   {
    "ref": "2:10",
@@ -2497,12 +3949,56 @@
   {
    "ref": "2:10",
    "folio": "033r",
+   "wordIndex": 3,
+   "originalWord": "בניו",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3040"
+  },
+  {
+   "ref": "2:10",
+   "folio": "033r",
+   "wordIndex": 7,
+   "originalWord": "מניח",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3041"
+  },
+  {
+   "ref": "2:10",
+   "folio": "033r",
+   "wordIndex": 9,
+   "originalWord": "הסלע",
+   "letterIndex": 1,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3042"
+  },
+  {
+   "ref": "2:10",
+   "folio": "033r",
    "wordIndex": 12,
    "originalWord": "שהטהורים",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "2:10",
+   "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "שהטהורים",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3043"
   },
   {
    "ref": "2:10",
@@ -2547,6 +4043,17 @@
   {
    "ref": "3:1",
    "folio": "033r",
+   "wordIndex": 6,
+   "originalWord": "הפירות",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3044"
+  },
+  {
+   "ref": "3:1",
+   "folio": "033r",
    "wordIndex": 8,
    "originalWord": "לירושלם",
    "letterIndex": 4,
@@ -2567,12 +4074,34 @@
   {
    "ref": "3:1",
    "folio": "033r",
+   "wordIndex": 10,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3045"
+  },
+  {
+   "ref": "3:1",
+   "folio": "033r",
    "wordIndex": 14,
    "originalWord": "שנאכלם",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:1",
+   "folio": "033r",
+   "wordIndex": 14,
+   "originalWord": "שנאכלם",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3046"
   },
   {
    "ref": "3:1",
@@ -2589,10 +4118,32 @@
    "folio": "033r",
    "wordIndex": 15,
    "originalWord": "ושנישתם",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3047"
+  },
+  {
+   "ref": "3:1",
+   "folio": "033r",
+   "wordIndex": 15,
+   "originalWord": "ושנישתם",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:1",
+   "folio": "033r",
+   "wordIndex": 15,
+   "originalWord": "ושנישתם",
+   "letterIndex": 5,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3048"
   },
   {
    "ref": "3:1",
@@ -2635,6 +4186,28 @@
    "decidedBy": "model"
   },
   {
+   "ref": "3:1",
+   "folio": "033r",
+   "wordIndex": 22,
+   "originalWord": "חינם",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3049"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 2,
+   "originalWord": "תרומה",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3050"
+  },
+  {
    "ref": "3:2",
    "folio": "033r",
    "wordIndex": 4,
@@ -2663,6 +4236,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 8,
+   "originalWord": "באכילתו",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3051"
   },
   {
    "ref": "3:2",
@@ -2707,6 +4291,28 @@
   {
    "ref": "3:2",
    "folio": "033r",
+   "wordIndex": 23,
+   "originalWord": "פיגול",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3052"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 28,
+   "originalWord": "בתרומה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3053"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
    "wordIndex": 34,
    "originalWord": "בזבחי",
    "letterIndex": 0,
@@ -2727,12 +4333,56 @@
   {
    "ref": "3:2",
    "folio": "033r",
+   "wordIndex": 37,
+   "originalWord": "מותרים",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3054"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 38,
+   "originalWord": "לזרים",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3055"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 40,
+   "originalWord": "בתרומה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3056"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
    "wordIndex": 41,
    "originalWord": "שהיא",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:2",
+   "folio": "033r",
+   "wordIndex": 43,
+   "originalWord": "לזרים",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3057"
   },
   {
    "ref": "3:3",
@@ -2767,12 +4417,34 @@
   {
    "ref": "3:3",
    "folio": "033r",
+   "wordIndex": 12,
+   "originalWord": "המעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3058"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
    "wordIndex": 13,
    "originalWord": "האלו",
    "letterIndex": 2,
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
+   "wordIndex": 14,
+   "originalWord": "מחוללין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3059"
   },
   {
    "ref": "3:3",
@@ -2787,12 +4459,67 @@
   {
    "ref": "3:3",
    "folio": "033r",
+   "wordIndex": 22,
+   "originalWord": "והלא",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3060"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
    "wordIndex": 23,
    "originalWord": "עושה",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
+   "wordIndex": 25,
+   "originalWord": "במעותיו",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3061"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
+   "wordIndex": 28,
+   "originalWord": "כן",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3062"
+  },
+  {
+   "ref": "3:3",
+   "folio": "033r",
+   "wordIndex": 31,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3063"
+  },
+  {
+   "ref": "3:4",
+   "folio": "033r",
+   "wordIndex": 0,
+   "originalWord": "פירות",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3064"
   },
   {
    "ref": "3:4",
@@ -2816,6 +4543,39 @@
   },
   {
    "ref": "3:4",
+   "folio": "033r",
+   "wordIndex": 3,
+   "originalWord": "במדינה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3065"
+  },
+  {
+   "ref": "3:4",
+   "folio": "033r",
+   "wordIndex": 3,
+   "originalWord": "במדינה",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3066"
+  },
+  {
+   "ref": "3:4",
+   "folio": "033v",
+   "wordIndex": 6,
+   "originalWord": "המעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3067"
+  },
+  {
+   "ref": "3:4",
    "folio": "033v",
    "wordIndex": 7,
    "originalWord": "האילו",
@@ -2823,6 +4583,17 @@
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:4",
+   "folio": "033v",
+   "wordIndex": 8,
+   "originalWord": "מחוללין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3068"
   },
   {
    "ref": "3:4",
@@ -2887,6 +4658,17 @@
   {
    "ref": "3:4",
    "folio": "033v",
+   "wordIndex": 26,
+   "originalWord": "שיעלו",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3069"
+  },
+  {
+   "ref": "3:4",
+   "folio": "033v",
    "wordIndex": 27,
    "originalWord": "הפירות",
    "letterIndex": 1,
@@ -2913,6 +4695,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:5",
+   "folio": "033v",
+   "wordIndex": 4,
+   "originalWord": "פירות",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3070"
   },
   {
    "ref": "3:5",
@@ -2963,6 +4756,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 1,
+   "originalWord": "שניגמרה",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3071"
   },
   {
    "ref": "3:6",
@@ -3067,6 +4871,17 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 15,
+   "originalWord": "סלי",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3072"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 17,
    "originalWord": "לגת",
    "letterIndex": 1,
@@ -3123,6 +4938,17 @@
    "letter": "מ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 25,
+   "originalWord": "ויתרום",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3073"
   },
   {
    "ref": "3:6",
@@ -3187,6 +5013,17 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 34,
+   "originalWord": "יפדה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3074"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 36,
    "originalWord": "בכל",
    "letterIndex": 0,
@@ -3247,6 +5084,17 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 49,
+   "originalWord": "שמיי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3075"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 51,
    "originalWord": "הלל",
    "letterIndex": 1,
@@ -3257,6 +5105,17 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 53,
+   "originalWord": "פירות",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3076"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 54,
    "originalWord": "שלא",
    "letterIndex": 0,
@@ -3277,12 +5136,45 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 56,
+   "originalWord": "מלאכתן",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3077"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 58,
    "originalWord": "שיפדה",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 58,
+   "originalWord": "שיפדה",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3078"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 58,
+   "originalWord": "שיפדה",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3079"
   },
   {
    "ref": "3:6",
@@ -3357,12 +5249,45 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 70,
+   "originalWord": "שניגמרה",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3081"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 71,
+   "originalWord": "מלאכתן",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3082"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 72,
    "originalWord": "שבית",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 72,
+   "originalWord": "שבית",
+   "letterIndex": 1,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3083"
   },
   {
    "ref": "3:6",
@@ -3447,12 +5372,45 @@
   {
    "ref": "3:6",
    "folio": "033v",
+   "wordIndex": 82,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3084"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 84,
+   "originalWord": "יפדה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3085"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
    "wordIndex": 86,
    "originalWord": "בכל",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "033v",
+   "wordIndex": 88,
+   "originalWord": "והדמיי",
+   "letterIndex": 2,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3086"
   },
   {
    "ref": "3:7",
@@ -3497,12 +5455,34 @@
   {
    "ref": "3:7",
    "folio": "033v",
+   "wordIndex": 14,
+   "originalWord": "כליפנים",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3087"
+  },
+  {
+   "ref": "3:7",
+   "folio": "033v",
    "wordIndex": 15,
    "originalWord": "מכנגד",
    "letterIndex": 1,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:7",
+   "folio": "033v",
+   "wordIndex": 18,
+   "originalWord": "כלחוץ",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3088"
   },
   {
    "ref": "3:7",
@@ -3617,6 +5597,17 @@
   {
    "ref": "3:7",
    "folio": "033v",
+   "wordIndex": 37,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3089"
+  },
+  {
+   "ref": "3:7",
+   "folio": "033v",
    "wordIndex": 39,
    "originalWord": "מכנגד",
    "letterIndex": 1,
@@ -3659,6 +5650,17 @@
    "folio": "033v",
    "wordIndex": 0,
    "originalWord": "הלשכות",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3090"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 0,
+   "originalWord": "הלשכות",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
@@ -3689,6 +5691,17 @@
    "folio": "033v",
    "wordIndex": 2,
    "originalWord": "בקודש",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3091"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 2,
+   "originalWord": "בקודש",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "shin",
@@ -3703,6 +5716,17 @@
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 7,
+   "originalWord": "וגגותיהם",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3092"
   },
   {
    "ref": "3:8",
@@ -3739,6 +5763,17 @@
    "folio": "033v",
    "wordIndex": 12,
    "originalWord": "לקודש",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3093"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 12,
+   "originalWord": "לקודש",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "shin",
@@ -3763,6 +5798,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 15,
+   "originalWord": "וגגותיהן",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3094"
   },
   {
    "ref": "3:8",
@@ -3833,6 +5879,17 @@
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "033v",
+   "wordIndex": 24,
+   "originalWord": "וגגותיהן",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3095"
   },
   {
    "ref": "3:8",
@@ -3917,6 +5974,39 @@
   {
    "ref": "3:9",
    "folio": "033v",
+   "wordIndex": 2,
+   "originalWord": "שניכנס",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3096"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 4,
+   "originalWord": "וניטמא",
+   "letterIndex": 3,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3097"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 4,
+   "originalWord": "וניטמא",
+   "letterIndex": 4,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3098"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
    "wordIndex": 5,
    "originalWord": "בין",
    "letterIndex": 0,
@@ -3933,6 +6023,28 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 6,
+   "originalWord": "שניטמא",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3099"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 6,
+   "originalWord": "שניטמא",
+   "letterIndex": 4,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3101"
   },
   {
    "ref": "3:9",
@@ -3973,6 +6085,28 @@
    "letter": "נ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 10,
+   "originalWord": "שניטמא",
+   "letterIndex": 4,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3102"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 12,
+   "originalWord": "הטומאה",
+   "letterIndex": 1,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3103"
   },
   {
    "ref": "3:9",
@@ -4057,6 +6191,17 @@
   {
    "ref": "3:9",
    "folio": "033v",
+   "wordIndex": 21,
+   "originalWord": "יפדה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3104"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
    "wordIndex": 23,
    "originalWord": "בפנים",
    "letterIndex": 0,
@@ -4073,6 +6218,39 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 25,
+   "originalWord": "משניטמא",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3105"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 27,
+   "originalWord": "הטומאה",
+   "letterIndex": 1,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3107"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 30,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3108"
   },
   {
    "ref": "3:9",
@@ -4113,6 +6291,28 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 37,
+   "originalWord": "משניטמא",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3109"
+  },
+  {
+   "ref": "3:9",
+   "folio": "033v",
+   "wordIndex": 39,
+   "originalWord": "הטומאה",
+   "letterIndex": 1,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3111"
   },
   {
    "ref": "3:10",
@@ -4159,10 +6359,43 @@
    "folio": "033v",
    "wordIndex": 3,
    "originalWord": "שניטמא",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3112"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 3,
+   "originalWord": "שניטמא",
    "letterIndex": 3,
    "letter": "ט",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 4,
+   "originalWord": "יפדה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3114"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 8,
+   "originalWord": "יקבר",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3115"
   },
   {
    "ref": "3:10",
@@ -4199,10 +6432,43 @@
    "folio": "033v",
    "wordIndex": 18,
    "originalWord": "שניטמא",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3116"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 18,
+   "originalWord": "שניטמא",
    "letterIndex": 3,
    "letter": "ט",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 21,
+   "originalWord": "ניפדה",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3117"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 22,
+   "originalWord": "הלוקח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3118"
   },
   {
    "ref": "3:10",
@@ -4239,6 +6505,17 @@
    "folio": "033v",
    "wordIndex": 25,
    "originalWord": "שניטמא",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3119"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 25,
+   "originalWord": "שניטמא",
    "letterIndex": 4,
    "letter": "מ",
    "mark": "dagesh",
@@ -4253,6 +6530,50 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 28,
+   "originalWord": "שיפדה",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3120"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 28,
+   "originalWord": "שיפדה",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3121"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 33,
+   "originalWord": "אמרתם",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3122"
+  },
+  {
+   "ref": "3:10",
+   "folio": "033v",
+   "wordIndex": 34,
+   "originalWord": "במעשר",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3123"
   },
   {
    "ref": "3:10",
@@ -4317,6 +6638,17 @@
   {
    "ref": "3:10",
    "folio": "034r",
+   "wordIndex": 43,
+   "originalWord": "תאמרו",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3124"
+  },
+  {
+   "ref": "3:10",
+   "folio": "034r",
    "wordIndex": 45,
    "originalWord": "בכסף",
    "letterIndex": 0,
@@ -4377,6 +6709,17 @@
   {
    "ref": "3:11",
    "folio": "034r",
+   "wordIndex": 1,
+   "originalWord": "שלקחו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3125"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
    "wordIndex": 2,
    "originalWord": "בכסף",
    "letterIndex": 0,
@@ -4393,6 +6736,17 @@
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 5,
+   "originalWord": "יקבר",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3126"
   },
   {
    "ref": "3:11",
@@ -4427,6 +6781,50 @@
   {
    "ref": "3:11",
    "folio": "034r",
+   "wordIndex": 16,
+   "originalWord": "וניטמא",
+   "letterIndex": 3,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3127"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 16,
+   "originalWord": "וניטמא",
+   "letterIndex": 4,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3128"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 17,
+   "originalWord": "יפדה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3129"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 21,
+   "originalWord": "יקבר",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3130"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
    "wordIndex": 23,
    "originalWord": "שחוט",
    "letterIndex": 0,
@@ -4437,12 +6835,56 @@
   {
    "ref": "3:11",
    "folio": "034r",
+   "wordIndex": 24,
+   "originalWord": "וניטמא",
+   "letterIndex": 3,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3131"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 24,
+   "originalWord": "וניטמא",
+   "letterIndex": 4,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3132"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
+   "wordIndex": 27,
+   "originalWord": "כפירות",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3133"
+  },
+  {
+   "ref": "3:11",
+   "folio": "034r",
    "wordIndex": 27,
    "originalWord": "כפירות",
    "letterIndex": 1,
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 0,
+   "originalWord": "המשאיל",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3134"
   },
   {
    "ref": "3:12",
@@ -4497,6 +6939,17 @@
   {
    "ref": "3:12",
    "folio": "034r",
+   "wordIndex": 13,
+   "originalWord": "שלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3135"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
    "wordIndex": 17,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -4513,6 +6966,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 18,
+   "originalWord": "משאגפן",
+   "letterIndex": 3,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3136"
   },
   {
    "ref": "3:12",
@@ -4547,12 +7011,34 @@
   {
    "ref": "3:12",
    "folio": "034r",
+   "wordIndex": 25,
+   "originalWord": "באחת",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3137"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
    "wordIndex": 27,
    "originalWord": "משגפן",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 27,
+   "originalWord": "משגפן",
+   "letterIndex": 2,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3138"
   },
   {
    "ref": "3:12",
@@ -4587,6 +7073,28 @@
   {
    "ref": "3:12",
    "folio": "034r",
+   "wordIndex": 32,
+   "originalWord": "שלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3139"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 34,
+   "originalWord": "תורם",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3140"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
    "wordIndex": 37,
    "originalWord": "הכל",
    "letterIndex": 1,
@@ -4615,6 +7123,28 @@
    "decidedBy": "model"
   },
   {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 39,
+   "originalWord": "תורם",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3141"
+  },
+  {
+   "ref": "3:12",
+   "folio": "034r",
+   "wordIndex": 40,
+   "originalWord": "מכל",
+   "letterIndex": 1,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3142"
+  },
+  {
    "ref": "3:13",
    "folio": "034r",
    "wordIndex": 1,
@@ -4627,12 +7157,56 @@
   {
    "ref": "3:13",
    "folio": "034r",
+   "wordIndex": 1,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3144"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 3,
+   "originalWord": "מפתיח",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3145"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
    "wordIndex": 5,
    "originalWord": "לגת",
    "letterIndex": 1,
    "letter": "ג",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 7,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3146"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 9,
+   "originalWord": "מפתיח",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3147"
   },
   {
    "ref": "3:13",
@@ -4669,10 +7243,32 @@
    "folio": "034r",
    "wordIndex": 19,
    "originalWord": "שדרכן",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3148"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 19,
+   "originalWord": "שדרכן",
    "letterIndex": 3,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 20,
+   "originalWord": "להימכר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3149"
   },
   {
    "ref": "3:13",
@@ -4689,10 +7285,32 @@
    "folio": "034r",
    "wordIndex": 24,
    "originalWord": "שדרכן",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3150"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 24,
+   "originalWord": "שדרכן",
    "letterIndex": 3,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 25,
+   "originalWord": "להימכר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3151"
   },
   {
    "ref": "3:13",
@@ -4703,6 +7321,17 @@
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 29,
+   "originalWord": "הקינקן",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3152"
   },
   {
    "ref": "3:13",
@@ -4747,12 +7376,78 @@
   {
    "ref": "3:13",
    "folio": "034r",
+   "wordIndex": 37,
+   "originalWord": "במידה",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3153"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 37,
+   "originalWord": "במידה",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3154"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 39,
+   "originalWord": "הקינקן",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3155"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 40,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3156"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
    "wordIndex": 42,
    "originalWord": "שמעון",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "3:13",
+   "folio": "034r",
+   "wordIndex": 56,
+   "originalWord": "לחולין",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3157"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 0,
+   "originalWord": "המוליך",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3158"
   },
   {
    "ref": "4:1",
@@ -4787,6 +7482,61 @@
   {
    "ref": "4:1",
    "folio": "034r",
+   "wordIndex": 4,
+   "originalWord": "ממקום",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3159"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 5,
+   "originalWord": "היוקר",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3160"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 7,
+   "originalWord": "הזול",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3161"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 9,
+   "originalWord": "ממקום",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3162"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 10,
+   "originalWord": "הזול",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3163"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
    "wordIndex": 12,
    "originalWord": "היוקר",
    "letterIndex": 1,
@@ -4817,12 +7567,45 @@
   {
    "ref": "4:1",
    "folio": "034r",
+   "wordIndex": 16,
+   "originalWord": "המביא",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3164"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
    "wordIndex": 19,
    "originalWord": "הגורן",
    "letterIndex": 1,
    "letter": "ג",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 21,
+   "originalWord": "כדי",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3165"
+  },
+  {
+   "ref": "4:1",
+   "folio": "034r",
+   "wordIndex": 24,
+   "originalWord": "הגת",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3166"
   },
   {
    "ref": "4:1",
@@ -4853,6 +7636,17 @@
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "034r",
+   "wordIndex": 0,
+   "originalWord": "פודים",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3167"
   },
   {
    "ref": "4:2",
@@ -4893,6 +7687,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "034r",
+   "wordIndex": 4,
+   "originalWord": "הזול",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3168"
   },
   {
    "ref": "4:2",
@@ -4967,6 +7772,17 @@
   {
    "ref": "4:2",
    "folio": "034r",
+   "wordIndex": 19,
+   "originalWord": "פודין",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3169"
+  },
+  {
+   "ref": "4:2",
+   "folio": "034r",
    "wordIndex": 20,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -4993,6 +7809,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "034r",
+   "wordIndex": 24,
+   "originalWord": "שדמיו",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3170"
   },
   {
    "ref": "4:2",
@@ -5033,6 +7860,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "034r",
+   "wordIndex": 38,
+   "originalWord": "שקסס",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3171"
   },
   {
    "ref": "4:3",
@@ -5097,6 +7935,17 @@
   {
    "ref": "4:3",
    "folio": "034r",
+   "wordIndex": 10,
+   "originalWord": "מפני",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3172"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
    "wordIndex": 11,
    "originalWord": "שהוא",
    "letterIndex": 0,
@@ -5113,6 +7962,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 14,
+   "originalWord": "בעל",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3173"
   },
   {
    "ref": "4:3",
@@ -5147,6 +8007,17 @@
   {
    "ref": "4:3",
    "folio": "034r",
+   "wordIndex": 21,
+   "originalWord": "ואיסר",
+   "letterIndex": 3,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3174"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
    "wordIndex": 22,
    "originalWord": "שלסלע",
    "letterIndex": 0,
@@ -5159,10 +8030,32 @@
    "folio": "034r",
    "wordIndex": 22,
    "originalWord": "שלסלע",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3175"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 22,
+   "originalWord": "שלסלע",
    "letterIndex": 2,
    "letter": "ס",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 23,
+   "originalWord": "ואיסר",
+   "letterIndex": 3,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3176"
   },
   {
    "ref": "4:3",
@@ -5183,6 +8076,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 29,
+   "originalWord": "הקרן",
+   "letterIndex": 1,
+   "letter": "ק",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3177"
   },
   {
    "ref": "4:3",
@@ -5227,6 +8131,17 @@
   {
    "ref": "4:3",
    "folio": "034r",
+   "wordIndex": 33,
+   "originalWord": "שלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3178"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
    "wordIndex": 36,
    "originalWord": "חמישיתו",
    "letterIndex": 3,
@@ -5267,6 +8182,17 @@
   {
    "ref": "4:3",
    "folio": "034r",
+   "wordIndex": 39,
+   "originalWord": "שלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3179"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
    "wordIndex": 40,
    "originalWord": "בין",
    "letterIndex": 0,
@@ -5283,6 +8209,39 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 41,
+   "originalWord": "שניתן",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3180"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 41,
+   "originalWord": "שניתן",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3181"
+  },
+  {
+   "ref": "4:3",
+   "folio": "034r",
+   "wordIndex": 43,
+   "originalWord": "מתנה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3182"
   },
   {
    "ref": "4:4",
@@ -5357,6 +8316,17 @@
   {
    "ref": "4:4",
    "folio": "034v",
+   "wordIndex": 16,
+   "originalWord": "האילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3183"
+  },
+  {
+   "ref": "4:4",
+   "folio": "034v",
    "wordIndex": 20,
    "originalWord": "המעשר",
    "letterIndex": 1,
@@ -5397,12 +8367,45 @@
   {
    "ref": "4:4",
    "folio": "034v",
+   "wordIndex": 27,
+   "originalWord": "ולבתו",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3184"
+  },
+  {
+   "ref": "4:4",
+   "folio": "034v",
    "wordIndex": 28,
    "originalWord": "הקטנים",
    "letterIndex": 1,
    "letter": "ק",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:4",
+   "folio": "034v",
+   "wordIndex": 28,
+   "originalWord": "הקטנים",
+   "letterIndex": 3,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3185"
+  },
+  {
+   "ref": "4:4",
+   "folio": "034v",
+   "wordIndex": 29,
+   "originalWord": "לעבדו",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3186"
   },
   {
    "ref": "4:4",
@@ -5445,6 +8448,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "4:4",
+   "folio": "034v",
+   "wordIndex": 33,
+   "originalWord": "שידן",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3187"
+  },
+  {
    "ref": "4:5",
    "folio": "034v",
    "wordIndex": 2,
@@ -5457,12 +8471,56 @@
   {
    "ref": "4:5",
    "folio": "034v",
+   "wordIndex": 2,
+   "originalWord": "בגורן",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3188"
+  },
+  {
+   "ref": "4:5",
+   "folio": "034v",
    "wordIndex": 4,
    "originalWord": "בידו",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:5",
+   "folio": "034v",
+   "wordIndex": 9,
+   "originalWord": "הפירות",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3189"
+  },
+  {
+   "ref": "4:5",
+   "folio": "034v",
+   "wordIndex": 10,
+   "originalWord": "האילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3190"
+  },
+  {
+   "ref": "4:5",
+   "folio": "034v",
+   "wordIndex": 13,
+   "originalWord": "מתנה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3191"
   },
   {
    "ref": "4:5",
@@ -5505,6 +8563,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "4:5",
+   "folio": "034v",
+   "wordIndex": 21,
+   "originalWord": "שבבית",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3192"
+  },
+  {
    "ref": "4:6",
    "folio": "034v",
    "wordIndex": 0,
@@ -5513,6 +8582,28 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 1,
+   "originalWord": "ממנו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3193"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 1,
+   "originalWord": "ממנו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3194"
   },
   {
    "ref": "4:6",
@@ -5599,6 +8690,17 @@
    "folio": "034v",
    "wordIndex": 13,
    "originalWord": "ומסתכר",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3196"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 13,
+   "originalWord": "ומסתכר",
    "letterIndex": 4,
    "letter": "כ",
    "mark": "dagesh",
@@ -5639,6 +8741,17 @@
    "folio": "034v",
    "wordIndex": 16,
    "originalWord": "שלמעשר",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3197"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 16,
+   "originalWord": "שלמעשר",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "sin",
@@ -5667,12 +8780,45 @@
   {
    "ref": "4:6",
    "folio": "034v",
+   "wordIndex": 18,
+   "originalWord": "שלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3198"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
    "wordIndex": 19,
    "originalWord": "משך",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 20,
+   "originalWord": "ממנו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3199"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 20,
+   "originalWord": "ממנו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3200"
   },
   {
    "ref": "4:6",
@@ -5723,6 +8869,17 @@
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:6",
+   "folio": "034v",
+   "wordIndex": 25,
+   "originalWord": "לפדותו",
+   "letterIndex": 2,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3201"
   },
   {
    "ref": "4:6",
@@ -5807,6 +8964,17 @@
   {
    "ref": "4:7",
    "folio": "034v",
+   "wordIndex": 0,
+   "originalWord": "הפודה",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3202"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
    "wordIndex": 1,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -5837,12 +9005,56 @@
   {
    "ref": "4:7",
    "folio": "034v",
+   "wordIndex": 9,
+   "originalWord": "דיו",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3203"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
+   "wordIndex": 9,
+   "originalWord": "דיו",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3204"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
+   "wordIndex": 16,
+   "originalWord": "מדבר",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3205"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
    "wordIndex": 18,
    "originalWord": "האשה",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
+   "wordIndex": 21,
+   "originalWord": "גיטה",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3206"
   },
   {
    "ref": "4:7",
@@ -5879,6 +9091,17 @@
    "folio": "034v",
    "wordIndex": 26,
    "originalWord": "וקידושיה",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3208"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
+   "wordIndex": 26,
+   "originalWord": "וקידושיה",
    "letterIndex": 5,
    "letter": "ש",
    "mark": "shin",
@@ -5907,12 +9130,56 @@
   {
    "ref": "4:7",
    "folio": "034v",
+   "wordIndex": 32,
+   "originalWord": "דיו",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3209"
+  },
+  {
+   "ref": "4:7",
+   "folio": "034v",
    "wordIndex": 37,
    "originalWord": "לפרש",
    "letterIndex": 3,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 0,
+   "originalWord": "המניח",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3210"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 0,
+   "originalWord": "המניח",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3211"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 1,
+   "originalWord": "איסר",
+   "letterIndex": 2,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3212"
   },
   {
    "ref": "4:8",
@@ -5927,12 +9194,56 @@
   {
    "ref": "4:8",
    "folio": "034v",
+   "wordIndex": 11,
+   "originalWord": "בפונדיון",
+   "letterIndex": 4,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3213"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
    "wordIndex": 15,
    "originalWord": "איסר",
    "letterIndex": 2,
    "letter": "ס",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 16,
+   "originalWord": "המניח",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3214"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 16,
+   "originalWord": "המניח",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3215"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 27,
+   "originalWord": "באיסר",
+   "letterIndex": 3,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3216"
   },
   {
    "ref": "4:8",
@@ -5953,6 +9264,28 @@
    "letter": "מ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 32,
+   "originalWord": "המניח",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3217"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 33,
+   "originalWord": "איסר",
+   "letterIndex": 2,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3218"
   },
   {
    "ref": "4:8",
@@ -6027,6 +9360,17 @@
   {
    "ref": "4:8",
    "folio": "034v",
+   "wordIndex": 43,
+   "originalWord": "באיסר",
+   "letterIndex": 3,
+   "letter": "ס",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3219"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
    "wordIndex": 44,
    "originalWord": "בית",
    "letterIndex": 0,
@@ -6047,12 +9391,34 @@
   {
    "ref": "4:8",
    "folio": "034v",
+   "wordIndex": 45,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3220"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
    "wordIndex": 54,
    "originalWord": "עשר",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:8",
+   "folio": "034v",
+   "wordIndex": 55,
+   "originalWord": "ובדמיי",
+   "letterIndex": 3,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3221"
   },
   {
    "ref": "4:8",
@@ -6073,6 +9439,61 @@
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:9",
+   "folio": "034v",
+   "wordIndex": 1,
+   "originalWord": "המעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3222"
+  },
+  {
+   "ref": "4:9",
+   "folio": "034v",
+   "wordIndex": 2,
+   "originalWord": "הנימצאין",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3223"
+  },
+  {
+   "ref": "4:9",
+   "folio": "034v",
+   "wordIndex": 4,
+   "originalWord": "אילו",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3224"
+  },
+  {
+   "ref": "4:9",
+   "folio": "034v",
+   "wordIndex": 5,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3225"
+  },
+  {
+   "ref": "4:9",
+   "folio": "034v",
+   "wordIndex": 6,
+   "originalWord": "אפילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3226"
   },
   {
    "ref": "4:9",
@@ -6199,6 +9620,17 @@
    "folio": "034v",
    "wordIndex": 18,
    "originalWord": "שלמתכת",
+   "letterIndex": 2,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3227"
+  },
+  {
+   "ref": "4:10",
+   "folio": "034v",
+   "wordIndex": 18,
+   "originalWord": "שלמתכת",
    "letterIndex": 3,
    "letter": "ת",
    "mark": "dagesh",
@@ -6233,6 +9665,17 @@
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:10",
+   "folio": "034v",
+   "wordIndex": 23,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3228"
   },
   {
    "ref": "4:10",
@@ -6337,6 +9780,39 @@
   {
    "ref": "4:11",
    "folio": "034v",
+   "wordIndex": 8,
+   "originalWord": "דלת",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3230"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
+   "wordIndex": 9,
+   "originalWord": "דמיי",
+   "letterIndex": 0,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3231"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
+   "wordIndex": 12,
+   "originalWord": "תיו",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3232"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
    "wordIndex": 13,
    "originalWord": "תרומה",
    "letterIndex": 0,
@@ -6387,6 +9863,28 @@
   {
    "ref": "4:11",
    "folio": "034v",
+   "wordIndex": 18,
+   "originalWord": "תיו",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3233"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
+   "wordIndex": 19,
+   "originalWord": "תחת",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3234"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
    "wordIndex": 20,
    "originalWord": "תרומה",
    "letterIndex": 0,
@@ -6407,6 +9905,17 @@
   {
    "ref": "4:11",
    "folio": "034v",
+   "wordIndex": 24,
+   "originalWord": "כולם",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3235"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
    "wordIndex": 25,
    "originalWord": "שמות",
    "letterIndex": 0,
@@ -6417,12 +9926,34 @@
   {
    "ref": "4:11",
    "folio": "034v",
+   "wordIndex": 31,
+   "originalWord": "אפילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3236"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
    "wordIndex": 40,
    "originalWord": "אלו",
    "letterIndex": 1,
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:11",
+   "folio": "034v",
+   "wordIndex": 41,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3237"
   },
   {
    "ref": "4:11",
@@ -6443,6 +9974,17 @@
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:12",
+   "folio": "034v",
+   "wordIndex": 1,
+   "originalWord": "לבנו",
+   "letterIndex": 1,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3238"
   },
   {
    "ref": "4:12",
@@ -6467,6 +10009,17 @@
   {
    "ref": "4:12",
    "folio": "035r",
+   "wordIndex": 12,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3239"
+  },
+  {
+   "ref": "4:12",
+   "folio": "035r",
    "wordIndex": 14,
    "originalWord": "שם",
    "letterIndex": 0,
@@ -6483,6 +10036,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "4:12",
+   "folio": "035r",
+   "wordIndex": 20,
+   "originalWord": "חולין",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3240"
   },
   {
    "ref": "4:12",
@@ -6507,12 +10071,45 @@
   {
    "ref": "5:1",
    "folio": "035r",
+   "wordIndex": 0,
+   "originalWord": "כרם",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3241"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
    "wordIndex": 9,
    "originalWord": "ושלקברות",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 9,
+   "originalWord": "ושלקברות",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3242"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 10,
+   "originalWord": "בסיד",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3243"
   },
   {
    "ref": "5:1",
@@ -6524,6 +10121,17 @@
    "mark": "dagesh",
    "decidedBy": "reviewer",
    "reviewId": "stichprobe-37"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 14,
+   "originalWord": "רבן",
+   "letterIndex": 1,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3244"
   },
   {
    "ref": "5:1",
@@ -6558,6 +10166,17 @@
   {
    "ref": "5:1",
    "folio": "035r",
+   "wordIndex": 23,
+   "originalWord": "מניחין",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3245"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
    "wordIndex": 25,
    "originalWord": "המעות",
    "letterIndex": 1,
@@ -6568,12 +10187,78 @@
   {
    "ref": "5:1",
    "folio": "035r",
+   "wordIndex": 27,
+   "originalWord": "כל",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3246"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 28,
+   "originalWord": "הנלקט",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3247"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 29,
+   "originalWord": "מזה",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3248"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
    "wordIndex": 30,
    "originalWord": "מחולל",
    "letterIndex": 3,
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 32,
+   "originalWord": "המעות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3249"
+  },
+  {
+   "ref": "5:1",
+   "folio": "035r",
+   "wordIndex": 33,
+   "originalWord": "האילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3250"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 0,
+   "originalWord": "כרם",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3251"
   },
   {
    "ref": "5:2",
@@ -6608,6 +10293,28 @@
   {
    "ref": "5:2",
    "folio": "035r",
+   "wordIndex": 22,
+   "originalWord": "והירדן",
+   "letterIndex": 2,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3252"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 24,
+   "originalWord": "המזרח",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3253"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
    "wordIndex": 25,
    "originalWord": "משרבו",
    "letterIndex": 1,
@@ -6618,12 +10325,67 @@
   {
    "ref": "5:2",
    "folio": "035r",
+   "wordIndex": 25,
+   "originalWord": "משרבו",
+   "letterIndex": 3,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3254"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 26,
+   "originalWord": "הפירות",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3255"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 28,
+   "originalWord": "שיהא",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3256"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
    "wordIndex": 36,
    "originalWord": "שירצו",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 36,
+   "originalWord": "שירצו",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3257"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 38,
+   "originalWord": "הדבר",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3258"
   },
   {
    "ref": "5:2",
@@ -6688,12 +10450,45 @@
   {
    "ref": "5:2",
    "folio": "035r",
+   "wordIndex": 48,
+   "originalWord": "התנאיי",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3259"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 51,
+   "originalWord": "אמתיי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3260"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
    "wordIndex": 52,
    "originalWord": "שיבנה",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 52,
+   "originalWord": "שיבנה",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3261"
   },
   {
    "ref": "5:2",
@@ -6710,10 +10505,43 @@
    "folio": "035r",
    "wordIndex": 54,
    "originalWord": "המקדש",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3262"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 54,
+   "originalWord": "המקדש",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3263"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 54,
+   "originalWord": "המקדש",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "035r",
+   "wordIndex": 56,
+   "originalWord": "הדבר",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3264"
   },
   {
    "ref": "5:2",
@@ -6724,6 +10552,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
+   "wordIndex": 2,
+   "originalWord": "בית",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3265"
   },
   {
    "ref": "5:3",
@@ -6758,6 +10597,17 @@
   {
    "ref": "5:3",
    "folio": "035r",
+   "wordIndex": 12,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3266"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
    "wordIndex": 14,
    "originalWord": "יש",
    "letterIndex": 1,
@@ -6768,12 +10618,34 @@
   {
    "ref": "5:3",
    "folio": "035r",
+   "wordIndex": 16,
+   "originalWord": "בית",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3267"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
    "wordIndex": 17,
    "originalWord": "שמי",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
+   "wordIndex": 17,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3268"
   },
   {
    "ref": "5:3",
@@ -6798,6 +10670,17 @@
   {
    "ref": "5:3",
    "folio": "035r",
+   "wordIndex": 25,
+   "originalWord": "והעניים",
+   "letterIndex": 4,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3269"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
    "wordIndex": 26,
    "originalWord": "פודין",
    "letterIndex": 0,
@@ -6808,12 +10691,56 @@
   {
    "ref": "5:3",
    "folio": "035r",
+   "wordIndex": 29,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3270"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
    "wordIndex": 31,
    "originalWord": "כלו",
    "letterIndex": 0,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
+   "wordIndex": 31,
+   "originalWord": "כלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3271"
+  },
+  {
+   "ref": "5:3",
+   "folio": "035r",
+   "wordIndex": 32,
+   "originalWord": "לגת",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3272"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
+   "wordIndex": 4,
+   "originalWord": "מניח",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3273"
   },
   {
    "ref": "5:4",
@@ -6848,12 +10775,45 @@
   {
    "ref": "5:4",
    "folio": "035r",
+   "wordIndex": 11,
+   "originalWord": "כמה",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3274"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
+   "wordIndex": 14,
+   "originalWord": "לפדות",
+   "letterIndex": 2,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3275"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
    "wordIndex": 21,
    "originalWord": "מביתו",
    "letterIndex": 1,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
+   "wordIndex": 22,
+   "originalWord": "מניח",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3276"
   },
   {
    "ref": "5:4",
@@ -6878,6 +10838,28 @@
   {
    "ref": "5:4",
    "folio": "035r",
+   "wordIndex": 27,
+   "originalWord": "הנלקט",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3277"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
+   "wordIndex": 28,
+   "originalWord": "מזה",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3278"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
    "wordIndex": 29,
    "originalWord": "מחולל",
    "letterIndex": 3,
@@ -6894,6 +10876,17 @@
    "letter": "מ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:4",
+   "folio": "035r",
+   "wordIndex": 32,
+   "originalWord": "האילו",
+   "letterIndex": 3,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3279"
   },
   {
    "ref": "5:4",
@@ -6938,6 +10931,28 @@
   {
    "ref": "5:5",
    "folio": "035r",
+   "wordIndex": 5,
+   "originalWord": "הכל",
+   "letterIndex": 1,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3280"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
+   "wordIndex": 9,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3281"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
    "wordIndex": 10,
    "originalWord": "שכר",
    "letterIndex": 0,
@@ -6964,6 +10979,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
+   "wordIndex": 15,
+   "originalWord": "שלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3282"
   },
   {
    "ref": "5:5",
@@ -6998,12 +11024,56 @@
   {
    "ref": "5:5",
    "folio": "035r",
+   "wordIndex": 21,
+   "originalWord": "שלו",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3283"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
    "wordIndex": 23,
    "originalWord": "שניתן",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
+   "wordIndex": 23,
+   "originalWord": "שניתן",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3284"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
+   "wordIndex": 23,
+   "originalWord": "שניתן",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3285"
+  },
+  {
+   "ref": "5:5",
+   "folio": "035r",
+   "wordIndex": 25,
+   "originalWord": "מתנה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3286"
   },
   {
    "ref": "5:6",
@@ -7028,6 +11098,28 @@
   {
    "ref": "5:6",
    "folio": "035r",
+   "wordIndex": 4,
+   "originalWord": "שלפסח",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3287"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 4,
+   "originalWord": "שלפסח",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3288"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
    "wordIndex": 5,
    "originalWord": "ושלרביעית",
    "letterIndex": 1,
@@ -7038,12 +11130,34 @@
   {
    "ref": "5:6",
    "folio": "035r",
+   "wordIndex": 5,
+   "originalWord": "ושלרביעית",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3289"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
    "wordIndex": 6,
    "originalWord": "ושלשביעית",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 6,
+   "originalWord": "ושלשביעית",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3290"
   },
   {
    "ref": "5:6",
@@ -7074,6 +11188,17 @@
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 13,
+   "originalWord": "תרומה",
+   "letterIndex": 0,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3291"
   },
   {
    "ref": "5:6",
@@ -7158,6 +11283,17 @@
   {
    "ref": "5:6",
    "folio": "035r",
+   "wordIndex": 26,
+   "originalWord": "מתבערין",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3292"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
    "wordIndex": 27,
    "originalWord": "בכל",
    "letterIndex": 0,
@@ -7188,12 +11324,56 @@
   {
    "ref": "5:6",
    "folio": "035r",
+   "wordIndex": 32,
+   "originalWord": "הביכורין",
+   "letterIndex": 3,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3293"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 33,
+   "originalWord": "ניתנין",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3294"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 34,
+   "originalWord": "לכהנים",
+   "letterIndex": 1,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3295"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
    "wordIndex": 35,
    "originalWord": "בתרומה",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 36,
+   "originalWord": "התבשיל",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3296"
   },
   {
    "ref": "5:6",
@@ -7208,12 +11388,34 @@
   {
    "ref": "5:6",
    "folio": "035r",
+   "wordIndex": 37,
+   "originalWord": "בית",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3297"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
    "wordIndex": 38,
    "originalWord": "שמי",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 38,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3298"
   },
   {
    "ref": "5:6",
@@ -7226,6 +11428,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "5:6",
+   "folio": "035r",
+   "wordIndex": 43,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3299"
+  },
+  {
    "ref": "5:7",
    "folio": "035r",
    "wordIndex": 1,
@@ -7234,6 +11447,28 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 4,
+   "originalWord": "בזמן",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3300"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 5,
+   "originalWord": "הזה",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3301"
   },
   {
    "ref": "5:7",
@@ -7258,6 +11493,28 @@
   {
    "ref": "5:7",
    "folio": "035r",
+   "wordIndex": 8,
+   "originalWord": "הביעור",
+   "letterIndex": 1,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3302"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 9,
+   "originalWord": "בית",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3303"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
    "wordIndex": 10,
    "originalWord": "שמי",
    "letterIndex": 0,
@@ -7278,12 +11535,56 @@
   {
    "ref": "5:7",
    "folio": "035r",
+   "wordIndex": 13,
+   "originalWord": "לחללן",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3304"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 15,
+   "originalWord": "הכסף",
+   "letterIndex": 1,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3305"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 17,
+   "originalWord": "הלל",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3306"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
    "wordIndex": 20,
    "originalWord": "שהן",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "035r",
+   "wordIndex": 21,
+   "originalWord": "כסף",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3307"
   },
   {
    "ref": "5:7",
@@ -7338,6 +11639,17 @@
   {
    "ref": "5:8",
    "folio": "035r",
+   "wordIndex": 8,
+   "originalWord": "בתים",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3308"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035r",
    "wordIndex": 9,
    "originalWord": "שבמדינות",
    "letterIndex": 0,
@@ -7358,6 +11670,28 @@
   {
    "ref": "5:8",
    "folio": "035r",
+   "wordIndex": 9,
+   "originalWord": "שבמדינות",
+   "letterIndex": 2,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3309"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035r",
+   "wordIndex": 13,
+   "originalWord": "פירותיכם",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3310"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035r",
    "wordIndex": 15,
    "originalWord": "שלא",
    "letterIndex": 0,
@@ -7374,6 +11708,17 @@
    "letter": "ל",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035r",
+   "wordIndex": 16,
+   "originalWord": "תגיע",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3311"
   },
   {
    "ref": "5:8",
@@ -7470,10 +11815,32 @@
    "folio": "035v",
    "wordIndex": 29,
    "originalWord": "המעשרות",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3312"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035v",
+   "wordIndex": 29,
+   "originalWord": "המעשרות",
    "letterIndex": 3,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:8",
+   "folio": "035v",
+   "wordIndex": 30,
+   "originalWord": "פטורין",
+   "letterIndex": 0,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3313"
   },
   {
    "ref": "5:8",
@@ -7494,6 +11861,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 4,
+   "originalWord": "ממנו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3314"
   },
   {
    "ref": "5:9",
@@ -7545,6 +11923,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 15,
+   "originalWord": "בספינה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3315"
   },
   {
    "ref": "5:9",
@@ -7611,10 +12000,43 @@
    "folio": "035v",
    "wordIndex": 36,
    "originalWord": "שייזכה",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3318"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 36,
+   "originalWord": "שייזכה",
    "letterIndex": 4,
    "letter": "כ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 38,
+   "originalWord": "לעניים",
+   "letterIndex": 3,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3319"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
+   "wordIndex": 40,
+   "originalWord": "מוסכר",
+   "letterIndex": 3,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3320"
   },
   {
    "ref": "5:9",
@@ -7639,6 +12061,17 @@
   {
    "ref": "5:9",
    "folio": "035v",
+   "wordIndex": 51,
+   "originalWord": "בן",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3321"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
    "wordIndex": 54,
    "originalWord": "מוסכר",
    "letterIndex": 3,
@@ -7659,12 +12092,56 @@
   {
    "ref": "5:9",
    "folio": "035v",
+   "wordIndex": 58,
+   "originalWord": "מזה",
+   "letterIndex": 1,
+   "letter": "ז",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3322"
+  },
+  {
+   "ref": "5:9",
+   "folio": "035v",
    "wordIndex": 59,
    "originalWord": "שכר",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 0,
+   "originalWord": "במנחה",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3323"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 0,
+   "originalWord": "במנחה",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3324"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 4,
+   "originalWord": "מתוודים",
+   "letterIndex": 4,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3325"
   },
   {
    "ref": "5:10",
@@ -7679,12 +12156,34 @@
   {
    "ref": "5:10",
    "folio": "035v",
+   "wordIndex": 7,
+   "originalWord": "הווידויי",
+   "letterIndex": 4,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3326"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
    "wordIndex": 8,
    "originalWord": "ביערתי",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 8,
+   "originalWord": "ביערתי",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3327"
   },
   {
    "ref": "5:10",
@@ -7749,6 +12248,17 @@
   {
    "ref": "5:10",
    "folio": "035v",
+   "wordIndex": 18,
+   "originalWord": "ללוי",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3328"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
    "wordIndex": 20,
    "originalWord": "מעשר",
    "letterIndex": 2,
@@ -7759,12 +12269,45 @@
   {
    "ref": "5:10",
    "folio": "035v",
+   "wordIndex": 23,
+   "originalWord": "נתתיו",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3329"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
    "wordIndex": 26,
    "originalWord": "מעשר",
    "letterIndex": 2,
    "letter": "ש",
    "mark": "sin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 27,
+   "originalWord": "לגר",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3330"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 28,
+   "originalWord": "ליתום",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3331"
   },
   {
    "ref": "5:10",
@@ -7795,6 +12338,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:10",
+   "folio": "035v",
+   "wordIndex": 35,
+   "originalWord": "והפיאה",
+   "letterIndex": 2,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3332"
   },
   {
    "ref": "5:10",
@@ -7835,6 +12389,17 @@
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 0,
+   "originalWord": "ככל",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3333"
   },
   {
    "ref": "5:11",
@@ -7889,12 +12454,67 @@
   {
    "ref": "5:11",
    "folio": "035v",
+   "wordIndex": 12,
+   "originalWord": "להתוודות",
+   "letterIndex": 5,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3334"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 14,
+   "originalWord": "עברתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3335"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 15,
+   "originalWord": "ממצוותיך",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3336"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 18,
+   "originalWord": "מימין",
+   "letterIndex": 2,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3337"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
    "wordIndex": 20,
    "originalWord": "שאינו",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 24,
+   "originalWord": "התלוש",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3338"
   },
   {
    "ref": "5:11",
@@ -7921,6 +12541,17 @@
    "folio": "035v",
    "wordIndex": 30,
    "originalWord": "התלוש",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3339"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 30,
+   "originalWord": "התלוש",
    "letterIndex": 4,
    "letter": "ש",
    "mark": "shin",
@@ -7935,6 +12566,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 35,
+   "originalWord": "הישן",
+   "letterIndex": 1,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3340"
   },
   {
    "ref": "5:11",
@@ -7989,6 +12631,17 @@
   {
    "ref": "5:11",
    "folio": "035v",
+   "wordIndex": 42,
+   "originalWord": "שכחתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3341"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
    "wordIndex": 44,
    "originalWord": "שכחתי",
    "letterIndex": 0,
@@ -8019,6 +12672,28 @@
   {
    "ref": "5:11",
    "folio": "035v",
+   "wordIndex": 46,
+   "originalWord": "ומלהזכיר",
+   "letterIndex": 2,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3342"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
+   "wordIndex": 46,
+   "originalWord": "ומלהזכיר",
+   "letterIndex": 5,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3343"
+  },
+  {
+   "ref": "5:11",
+   "folio": "035v",
    "wordIndex": 47,
    "originalWord": "שמך",
    "letterIndex": 0,
@@ -8029,12 +12704,67 @@
   {
    "ref": "5:12",
    "folio": "035v",
+   "wordIndex": 1,
+   "originalWord": "אכלתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3344"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 3,
+   "originalWord": "ממנו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3345"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 3,
+   "originalWord": "ממנו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3346"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 10,
+   "originalWord": "להיתוודות",
+   "letterIndex": 6,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3347"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
    "wordIndex": 12,
    "originalWord": "ביערתי",
    "letterIndex": 4,
    "letter": "ת",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 14,
+   "originalWord": "בטמא",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3348"
   },
   {
    "ref": "5:12",
@@ -8059,6 +12789,50 @@
   {
    "ref": "5:12",
    "folio": "035v",
+   "wordIndex": 23,
+   "originalWord": "נתתי",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3349"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 24,
+   "originalWord": "ממנו",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3350"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 24,
+   "originalWord": "ממנו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3351"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 27,
+   "originalWord": "לקחתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3352"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
    "wordIndex": 28,
    "originalWord": "ממנו",
    "letterIndex": 1,
@@ -8069,12 +12843,45 @@
   {
    "ref": "5:12",
    "folio": "035v",
+   "wordIndex": 28,
+   "originalWord": "ממנו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3353"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 33,
+   "originalWord": "נתתיו",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3355"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
    "wordIndex": 36,
    "originalWord": "שמעתי",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 36,
+   "originalWord": "שמעתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3356"
   },
   {
    "ref": "5:12",
@@ -8109,6 +12916,17 @@
   {
    "ref": "5:12",
    "folio": "035v",
+   "wordIndex": 44,
+   "originalWord": "ככל",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3357"
+  },
+  {
+   "ref": "5:12",
+   "folio": "035v",
    "wordIndex": 45,
    "originalWord": "אשר",
    "letterIndex": 1,
@@ -8127,6 +12945,17 @@
    "decidedBy": "model"
   },
   {
+   "ref": "5:12",
+   "folio": "035v",
+   "wordIndex": 47,
+   "originalWord": "שמחתי",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3358"
+  },
+  {
    "ref": "5:13",
    "folio": "035v",
    "wordIndex": 0,
@@ -8135,6 +12964,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 1,
+   "originalWord": "ממעון",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3359"
   },
   {
    "ref": "5:13",
@@ -8179,6 +13019,39 @@
   {
    "ref": "5:13",
    "folio": "035v",
+   "wordIndex": 7,
+   "originalWord": "שגזרתה",
+   "letterIndex": 1,
+   "letter": "ג",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3360"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 7,
+   "originalWord": "שגזרתה",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3361"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 10,
+   "originalWord": "אתה",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3362"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
    "wordIndex": 13,
    "originalWord": "שהבטחתנו",
    "letterIndex": 0,
@@ -8189,12 +13062,34 @@
   {
    "ref": "5:13",
    "folio": "035v",
+   "wordIndex": 13,
+   "originalWord": "שהבטחתנו",
+   "letterIndex": 5,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3363"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
    "wordIndex": 14,
    "originalWord": "השקיפה",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 15,
+   "originalWord": "ממעון",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3364"
   },
   {
    "ref": "5:13",
@@ -8219,12 +13114,56 @@
   {
    "ref": "5:13",
    "folio": "035v",
+   "wordIndex": 21,
+   "originalWord": "עמך",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3365"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 24,
+   "originalWord": "בבנים",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3366"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 25,
+   "originalWord": "ובבנות",
+   "letterIndex": 3,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3367"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
    "wordIndex": 28,
    "originalWord": "אשר",
    "letterIndex": 1,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 29,
+   "originalWord": "נתתה",
+   "letterIndex": 2,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3368"
   },
   {
    "ref": "5:13",
@@ -8269,12 +13208,45 @@
   {
    "ref": "5:13",
    "folio": "035v",
+   "wordIndex": 36,
+   "originalWord": "נשבעת",
+   "letterIndex": 2,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3369"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 36,
+   "originalWord": "נשבעת",
+   "letterIndex": 4,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3370"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
    "wordIndex": 41,
    "originalWord": "ודבש",
    "letterIndex": 3,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 42,
+   "originalWord": "כדי",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3371"
   },
   {
    "ref": "5:13",
@@ -8289,12 +13261,56 @@
   {
    "ref": "5:13",
    "folio": "035v",
+   "wordIndex": 43,
+   "originalWord": "שתיתן",
+   "letterIndex": 1,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3372"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 43,
+   "originalWord": "שתיתן",
+   "letterIndex": 3,
+   "letter": "ת",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3373"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
    "wordIndex": 45,
    "originalWord": "בפירות",
    "letterIndex": 0,
    "letter": "ב",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:13",
+   "folio": "035v",
+   "wordIndex": 45,
+   "originalWord": "בפירות",
+   "letterIndex": 1,
+   "letter": "פ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3374"
+  },
+  {
+   "ref": "5:14",
+   "folio": "035v",
+   "wordIndex": 4,
+   "originalWord": "מתודים",
+   "letterIndex": 3,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3375"
   },
   {
    "ref": "5:14",
@@ -8319,12 +13335,45 @@
   {
    "ref": "5:14",
    "folio": "035v",
+   "wordIndex": 21,
+   "originalWord": "ולווים",
+   "letterIndex": 4,
+   "letter": "י",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3376"
+  },
+  {
+   "ref": "5:14",
+   "folio": "035v",
    "wordIndex": 22,
    "originalWord": "שלא",
    "letterIndex": 0,
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:14",
+   "folio": "035v",
+   "wordIndex": 22,
+   "originalWord": "שלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3377"
+  },
+  {
+   "ref": "5:14",
+   "folio": "035v",
+   "wordIndex": 25,
+   "originalWord": "בארץ",
+   "letterIndex": 0,
+   "letter": "ב",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3378"
   },
   {
    "ref": "5:14",
@@ -8349,12 +13398,34 @@
   {
    "ref": "5:15",
    "folio": "035v",
+   "wordIndex": 1,
+   "originalWord": "כהן",
+   "letterIndex": 0,
+   "letter": "כ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3379"
+  },
+  {
+   "ref": "5:15",
+   "folio": "035v",
    "wordIndex": 2,
    "originalWord": "גדול",
    "letterIndex": 0,
    "letter": "ג",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:15",
+   "folio": "035v",
+   "wordIndex": 5,
+   "originalWord": "המעשר",
+   "letterIndex": 1,
+   "letter": "מ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3380"
   },
   {
    "ref": "5:15",
@@ -8379,12 +13450,34 @@
   {
    "ref": "5:15",
    "folio": "036r",
+   "wordIndex": 12,
+   "originalWord": "הנקפין",
+   "letterIndex": 1,
+   "letter": "נ",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3381"
+  },
+  {
+   "ref": "5:15",
+   "folio": "036r",
    "wordIndex": 16,
    "originalWord": "הפטיש",
    "letterIndex": 1,
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:15",
+   "folio": "036r",
+   "wordIndex": 16,
+   "originalWord": "הפטיש",
+   "letterIndex": 2,
+   "letter": "ט",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3382"
   },
   {
    "ref": "5:15",
@@ -8415,6 +13508,17 @@
    "letter": "ש",
    "mark": "shin",
    "decidedBy": "model"
+  },
+  {
+   "ref": "5:15",
+   "folio": "036r",
+   "wordIndex": 25,
+   "originalWord": "הדמיי",
+   "letterIndex": 1,
+   "letter": "ד",
+   "mark": "dagesh",
+   "decidedBy": "reviewer",
+   "reviewId": "dagesch-xlsx-3383"
   }
  ]
 }
