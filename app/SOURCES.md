@@ -87,6 +87,8 @@ carried to each aligned position; the Moed analyses were extended with Safran’
 engine (4,395 further forms). Candidates only, not reviewed. Builder:
 `tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammar rules after Segal and Pérez Fernández: no singular in -י with a 3rd-plural suffix for words ending in -ים/-ין (Segal §§71–72; PF Unit 4.4–9); construct state for an article-less masculine noun before a noun (Segal §§379–381; PF Unit 11.2–5).
 
+Ma’agarim (Historical Dictionary Project, Academy of the Hebrew Language): for 4,277 Moed word positions the reviewer looked up Ma’agarim’s analysis of the Kaufmann Mishnah at that passage (`tools/mishnah-morph/maagarim-moed-evidence.json`, built by `maagarim-evidence.py`; only lemma, homonym, gloss, stem/tense and the passage link are kept). In the image-pointing reading editions, Safran candidates that agree with Ma’agarim’s lemma (and stem/tense) are kept, others give way to forms built from Ma’agarim’s lemma; person, gender, number, state and prefixes are read from the word form (`tools/mishnah-morph/maagarim.cjs`). The word card shows the Ma’agarim lemma with a link to the passage.
+
 ## Vocalized Kaufmann-based Mishnah
 
 **No longer in the library since 30 Nov 2026:** the Be’eri edition (63 tractates) and the Berakhot edition “vocalized after Be’eri” are no longer shown or shipped with the app; copies already imported are removed at the next start. Be’eri remains only an internal basis for the word analyses and the word-boundary check. The Kaufmann editions (image pointing, diplomatic scaffold) stay.

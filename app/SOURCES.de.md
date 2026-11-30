@@ -94,6 +94,8 @@ an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Saf
 Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:
 `tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammatikregeln nach Segal und Pérez Fernández: kein Singular auf -י mit Suffix der 3. Pl. bei Wörtern auf -ים/-ין (Segal §§71–72; PF Unit 4.4–9); Status constructus für ein artikelloses maskulines Nomen vor einem Nomen (Segal §§379–381; PF Unit 11.2–5).
 
+Ma’agarim (Historisches Wörterbuch, Akademie für die hebräische Sprache): Für 4.277 Wortstellen in Moed hat der Bearbeiter die Analyse von Ma’agarim für die Mischna nach Hs. Kaufmann an der Stelle abgefragt (`tools/mishnah-morph/maagarim-moed-evidence.json`, erzeugt mit `maagarim-evidence.py`; nur Grundform, Homonymnummer, Glosse, Stamm/Zeitform und Stellenlink). In den Ausgaben mit Bild-Punktierung bleiben Safran-Kandidaten, die mit der Grundform (und Stamm/Zeitform) übereinstimmen; andere weichen Formen, die aus der Ma’agarim-Grundform gebildet werden; Person, Genus, Numerus, Status und Vorsilben werden aus der Wortform gelesen (`tools/mishnah-morph/maagarim.cjs`). Die Wortkarte zeigt die Ma’agarim-Grundform mit Link zur Stelle.
+
 ## Vokalisierte Kaufmann-Mischna
 
 **Seit 30.11.2026 nicht mehr in der Bibliothek:** Die Be’eri-Ausgabe (63 Traktate) und die Berakhot-Fassung „nach Be’eri punktiert“ werden nicht mehr angezeigt und nicht mehr mit der App ausgeliefert; bereits eingebundene Exemplare werden beim nächsten Start entfernt. Be’eri dient nur noch intern als Grundlage der Wortbestimmungen und der Wortgrenzenprüfung. Die Kaufmann-Fassungen (Bild-Punktierung, diplomatisches Gerüst) bleiben.

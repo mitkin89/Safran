@@ -3171,6 +3171,7 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .mhm-analysis bdi { font-family:"HeDict",serif; font-size:20px; }
 .mhm-analysis p { margin:3px 0 0; }
 .mhm-hints { color:var(--muted); font-size:12px; }
+.mhm-maagarim { font-size:12px; margin:.4em 0; }
 .mhm-grammar { border-top:1px solid var(--line); padding-top:7px; margin-block:4px 8px; }
 .mhm-grammar summary { cursor:pointer; color:var(--muted); font-size:12px; }
 .mhm-grammar ul { margin:7px 0; padding-inline-start:19px; font-size:12px; }

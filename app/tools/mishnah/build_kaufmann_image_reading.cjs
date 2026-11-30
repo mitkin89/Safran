@@ -8,6 +8,7 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto'),vm=require(
 const ROOT=path.resolve(__dirname,'../..');
 const M=require(path.join(ROOT,'mishnah-morph.js'));
 const {VERSION,TRACTATES}=require('./build_kaufmann_image_pointing.cjs');
+const MG=require('../mishnah-morph/maagarim.cjs'),EVIDENCE=MG.loadEvidence(),LEX=MG.corpusLexicon(ROOT);
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),clone=x=>JSON.parse(JSON.stringify(x));
 const FIN={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const cons=s=>String(s).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]);
@@ -45,20 +46,29 @@ function buildOne(root,slug){
   const analysesAt=i=>{const id=map.has(i)?bIds[map.get(i)]:null;return id==null?[]:B.forms[id].analyses||[];};
   const headOnlyNoun=aa=>aa.length&&aa.every(a=>{const p=a.morph.slice(1).split('/'),last=p.filter(x=>/^[NAVP]/.test(x)).at(-1)||'';return /^N[cp]/.test(last)&&!p.includes('Td')&&!/^C/.test(p[0]);});
   const toConstruct=(a,next)=>{const p=a.morph.slice(1).split('/'),k=p.length-1;if(k<0||!/^Nc[mb]sa$/.test(p[k])||p.includes('Td')||/^S/.test(p[k]))return a;if(process.env.NO_CTX||!headOnlyNoun(next))return a;p[k]=p[k].slice(0,4)+'c';return {...a,morph:'H'+p.join('/'),rules:[...new Set([...(a.rules||[]),'context-construct'])]};};
-  (chapters[ci]=chapters[ci]||[])[mi]=ours.map((tk,i)=>{
+  const formAt=(tk,i)=>{
    stats.tokens++;const key=M.normalize(tk.word),id=map.has(i)?bIds[map.get(i)]:null,b=id==null?null:B.forms[id];
-   if(b?.analyses?.length){stats.carried++;const next=analysesAt(i+1),ctx=b.analyses.map(a=>toConstruct(a,next)),changed=ctx.some((a,k)=>a!==b.analyses[k]);if(changed)stats.contextConstruct=(stats.contextConstruct||0)+1;return add({donor:changed?id+'c':id,word:tk.word,key,status:b.status,analyses:ctx.map(a=>{const{note,...rest}=a;if(note&&!/Be.?eri/i.test(note))rest.note=note;return {...rest,rules:[...new Set([...(a.rules||[]).filter(r=>r!=='kaufmann-pointing-transfer'),'position-candidate'])]};}),hints:b.hints||[],count:1});}
+   if(b?.analyses?.length){stats.carried++;const next=analysesAt(i+1),ctx=b.analyses.map(a=>toConstruct(a,next)),changed=ctx.some((a,k)=>a!==b.analyses[k]);if(changed)stats.contextConstruct=(stats.contextConstruct||0)+1;return {donor:changed?id+'c':id,word:tk.word,key,status:b.status,analyses:ctx.map(a=>{const{note,...rest}=a;if(note&&!/Be.?eri/i.test(note))rest.note=note;return {...rest,rules:[...new Set([...(a.rules||[]).filter(r=>r!=='kaufmann-pointing-transfer'),'position-candidate'])]};}),hints:b.hints||[],count:1};}
    if(b)stats.noAnalysis++;else stats.unaligned++;
-   return add({donor:null,word:tk.word,key,status:'unresolved',analyses:[],hints:['Noch keine Bestimmung für dieses Wort.'],count:1});
+   return {donor:null,word:tk.word,key,status:'unresolved',analyses:[],hints:['Noch keine Bestimmung für dieses Wort.'],count:1};
+  };
+  (chapters[ci]=chapters[ci]||[])[mi]=ours.map((tk,i)=>{
+   const f=formAt(tk,i),r=MG.apply(tk.word,f.analyses,EVIDENCE.get(title,ref,tk.word),LEX);
+   if(!r)return add(f);
+   stats['maagarim-'+r.change]=(stats['maagarim-'+r.change]||0)+1;
+   const next=analysesAt(i+1),analyses=r.change==='filled'||r.change==='replaced'?r.analyses.map(a=>toConstruct(a,next)):r.analyses;
+   const hints=r.change==='hint'?[...f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h)),r.hint]:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h));
+   const status=!analyses.length?'unresolved':analyses.length===1?'candidate':'ambiguous';
+   return add({...f,donor:'maagarim:'+sha(JSON.stringify([analyses,hints])),status,analyses,hints});
   });
  }));
  const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
  const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
- const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
  const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
   // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
   interlinearFrom:'mishnah-textcrit',
-  provenance:{pointing:'Vowel signs decided at the Kaufmann A50 page images (tools/mishnah/build_kaufmann_image_pointing.cjs); letters without a decision unpointed.',analysis:'Safran’s own candidate analyses carried to aligned word positions (consonants, abbreviation, or letters apart from ו/י); not reviewed. No Accordance data.',manuscript:'Digital Mishnah Kaufmann transcription, CC BY 4.0'}};
+  provenance:{pointing:'Vowel signs decided at the Kaufmann A50 page images (tools/mishnah/build_kaufmann_image_pointing.cjs); letters without a decision unpointed.',analysis:'Safran’s own candidate analyses carried to aligned word positions (consonants, abbreviation, or letters apart from ו/י); not reviewed. Where the reviewer looked a word up in Ma’agarim (tools/mishnah-morph/maagarim-moed-evidence.json), its lemma and, for verbs, stem and tense select or replace the candidates. No Accordance data.',manuscript:'Digital Mishnah Kaufmann transcription, CC BY 4.0'}};
  const file=`mishnah-kaufmann-image/${slug}.js`,global='MISHNAH_KAUFMANN_IMAGE_'+slug.toUpperCase().replace(/-/g,'_')+'_DATA';
  fs.writeFileSync(path.join(root,file),'// Generated by tools/mishnah/build_kaufmann_image_reading.cjs; image pointing, witness alignment and candidate analyses, not reviewed.\n(function(D){if(typeof module!=="undefined"&&module.exports)module.exports=D;else window.'+global+'=D;})('+JSON.stringify(out)+');\n');
  return {item:{file,global,versionTitle:VERSION,rel,textHash,chapters:doc.text.length},stats};
