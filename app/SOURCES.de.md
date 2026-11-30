@@ -214,3 +214,5 @@ Die Oberfläche gibt es auf Deutsch, Englisch und Hebräisch (Menü ⋯ → Spra
 ## Lizenz dieses Projekts
 
 Der Quellcode dieser App steht unter der [MIT-Lizenz](../LICENSE).
+
+Mischna–Tosefta-Parallelen (alle Traktate außer der geprüften Berakhot-Pilotfassung): Verknüpfungen aus Digital Mishnah `standoff/mtalignment` (umd-mith/mishnah-data, Commit 39389be, CC BY 4.0; 7.837 Verknüpfungen), auf die Kaufmann-Wörter gelegt und automatisch in der gemeinfreien Tosefta (mechon-mamre über Sefaria, `tools/mishnah/sources/tosefta-public-domain-all.json.gz`) gesucht; 7.722 Stellen gefunden, mit Übereinstimmungswert und hervorgehobenen Wörtern. Erzeugt mit `tools/mishnah/build_tosefta.py`; kein Referenztext von Digital Mishnah wird weitergegeben.

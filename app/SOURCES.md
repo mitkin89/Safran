@@ -201,3 +201,5 @@ The interface is available in German, English and Hebrew (⋯ menu → Sprache /
 ## License of this project
 
 The source code of this app is released under the [MIT License](../LICENSE).
+
+Mishnah–Tosefta parallels (all tractates except the reviewed Berakhot pilot): link references from Digital Mishnah `standoff/mtalignment` (umd-mith/mishnah-data, commit 39389be, CC BY 4.0; 7,837 links), placed on the Kaufmann words and, automatically, in the public-domain Tosefta (mechon-mamre via Sefaria, `tools/mishnah/sources/tosefta-public-domain-all.json.gz`; 7,722 passages found, with match score and highlighted words). Built by `tools/mishnah/build_tosefta.py`; no Digital Mishnah reference-text transcription is redistributed.

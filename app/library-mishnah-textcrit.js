@@ -21,7 +21,11 @@ function create(host){
    const file=window.MISHNAH_TEXTCRIT_CATALOG?.[title]?.file||'mishnah-textcrit-data.js';
    pending.set(title,host.load(file,()=>title==='Mishnah Berakhot'?window.MISHNAH_TEXTCRIT:window.MISHNAH_TEXTCRIT_BOOKS?.[title]).catch(err=>{pending.delete(title);throw err;}));
   }
-  const selected=await pending.get(title);if(ticket===request)data=selected;return selected;
+  const selected=await pending.get(title);
+  // Mishnah–Tosefta parallels for the other tractates (Berakhot carries its reviewed pilot links).
+  const tf=window.MISHNAH_TOSEFTA_CATALOG?.[title]?.file;
+  if(tf&&!selected.tosefta&&!window.MISHNAH_TOSEFTA_BOOKS?.[title])await host.load(tf,()=>window.MISHNAH_TOSEFTA_BOOKS?.[title]).catch(()=>null);
+  if(ticket===request)data=selected;return selected;
  }
  async function loadVocalized(title,versionTitle){
   const work=accordanceItem(title,versionTitle),accordance=workingVersion(versionTitle)&&!!work&&(work.versionTitle||ACCORDANCE_VERSION)===versionTitle,derived=accordance||title==='Mishnah Berakhot'&&versionTitle===DERIVED_VERSION;
@@ -121,7 +125,19 @@ function create(host){
    return '<section class="tc-reader-verse" '+vocalizedAttributes()+'data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref)+'</div><div class="mci-grid"><div class="mci-labels">'+['K',...witnesses].map(sig=>'<div class="mci-cell">'+contextButton(sig,sig==='K'?[ref]:[...new Set(links[sig].flatMap(l=>l.reading.map(x=>x[0])))] )+'</div>').join('')+'</div><div class="mci-columns" dir="rtl">'+columns.join('')+'</div></div>'+notes+open+'</section>';
   }).join('')+'<p class="tc-credit">Digital Mishnah · CC BY 4.0 · '+esc(data.interlinear.version===2?'Wortgruppen nach Digital Mishnah; Lücken und Quellenzeichen bleiben erhalten. Automatisch zugeordnet, nicht vollständig philologisch geprüft.':'Gruppen statt erzwungener Einzelwortpaare; offene Wörter stehen getrennt. Nicht vollständig philologisch geprüft.')+'</p>';
  }
+ function toseftaAuto(t,refs){
+  const rs=t.records.filter(r=>r.refs.some(x=>refs.includes(x)));
+  if(!rs.length)return '<p class="muted">'+esc('Für diese Mischna verzeichnet das Projekt keine Tosefta-Parallele.')+'</p>';
+  return '<p class="tc-credit">'+esc('Mischna–Tosefta: Parallelstellen nach Digital Mishnah; die Tosefta-Stelle ist automatisch in der gemeinfreien Ausgabe gesucht.')+'</p>'+rs.map(r=>{
+   const head='Mishnah '+r.refs.join(', ')+' ↔ '+(r.pd?r.pd.title+' '+r.pd.refs.join('–'):(r.toseftaTitle||'Tosefta')+' '+r.projectRefs.join(', '));
+   let body='<p class="muted">'+esc('Die Stelle wurde in der gemeinfreien Tosefta-Ausgabe nicht sicher gefunden.')+'</p>';
+   if(r.pd){const words=r.pd.refs.flatMap(ref=>String(t.reading?.[r.pd.title]?.[ref]||'').split(/\s+/).filter(Boolean)),[a,b]=r.pd.span;
+    body='<div class="tc-mishnah-context" dir="rtl" lang="he">'+words.map((w,i)=>i>=a&&i<=b?'<mark class="tc-tosefta-hit">'+esc(w)+'</mark>':esc(w)).join(' ')+'</div><small>'+esc('Automatisch zugeordnet')+' · '+esc('Übereinstimmung')+' '+Math.round(r.pd.score*100)+' % · '+esc('Projektzählung')+' '+esc(r.projectRefs.join(', '))+' · '+esc(t.source?.tosefta?.[r.pd.title]?.versionTitle||r.pd.title)+' · Public Domain</small>';}
+   return '<section class="tc-reader-verse"><div class="tc-verse-summary">'+esc(head)+'</div>'+body+'<details><summary>'+esc('Quellenverweise')+'</summary><p>'+esc(r.file)+' · '+esc(r.id)+'</p></details></section>';
+  }).join('')+'<p class="tc-credit">Digital Mishnah · CC BY 4.0 · '+esc('Hervorgehoben: die vom Projekt verknüpften Wörter, soweit sie in der gemeinfreien Ausgabe wiedergefunden wurden.')+'</p>';
+ }
  function tosefta(ch,refs){
+  const auto=!data.tosefta&&window.MISHNAH_TOSEFTA_BOOKS?.[title()];if(auto)return toseftaAuto(auto,refs);
   const t=data.tosefta;if(!t)return '<p class="muted">'+esc('Für diesen Traktat sind keine geprüften Mischna–Tosefta-Verknüpfungen eingebunden.')+'</p>';
   const rs=t.records.filter(r=>r.baseWordIds.some(id=>refs.includes(id.split('.').slice(3,5).join(':'))));
   return '<p class="tc-credit">'+esc('Mischna–Tosefta: vorhandene Passagenverknüpfungen des Projekts, keine Einzelwortvarianten.')+'</p>'+rs.map(r=>{
