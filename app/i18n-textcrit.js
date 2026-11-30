@@ -282,6 +282,7 @@
   "Mischna–Tosefta: Parallelstellen nach Digital Mishnah; die Tosefta-Stelle ist automatisch in der gemeinfreien Ausgabe gesucht.": "Mishnah–Tosefta: parallels as linked by Digital Mishnah; the Tosefta passage is located automatically in the public-domain edition.",
   "Die Stelle wurde in der gemeinfreien Tosefta-Ausgabe nicht sicher gefunden.": "The passage was not found with confidence in the public-domain Tosefta edition.",
   "Automatisch zugeordnet": "Matched automatically",
+  "aus deiner Bibliothek (Sefaria)": "from your library (Sefaria)",
   "Übereinstimmung": "Agreement",
   "Hervorgehoben: die vom Projekt verknüpften Wörter, soweit sie in der gemeinfreien Ausgabe wiedergefunden wurden.": "Highlighted: the words linked by the project, as far as they were found in the public-domain edition.",
   "Mischna–Tosefta: vorhandene Passagenverknüpfungen des Projekts, keine Einzelwortvarianten.": "Mishnah–Tosefta: existing project passage links, not individual word variants.",

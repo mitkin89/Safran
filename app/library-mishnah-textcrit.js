@@ -13,7 +13,7 @@ const editionLabel=v=>v===IMAGE_VERSION?'Digital Mishnah · Punktierung nach den
 const DERIVED_LABEL='Digital Mishnah · Punktierung nach Be’eri · teilweise/offen';
 const supports=title=>title==='Mishnah Berakhot'||!!window.MISHNAH_TEXTCRIT_CATALOG?.[title];
 function create(host){
- const esc=s=>host.esc(window.I18N?.textCrit?.(String(s))??s);let data=null,vocalized=null,request=0;const pending=new Map(),vocalizedViews=new Map();
+ const esc=s=>host.esc(window.I18N?.textCrit?.(String(s))??s);let data=null,vocalized=null,request=0;const pending=new Map(),vocalizedViews=new Map(),lieberman={};
  async function load(title='Mishnah Berakhot'){
   if(!supports(title))throw Error('No Digital Mishnah source for '+title);
   const ticket=++request;
@@ -25,6 +25,9 @@ function create(host){
   // Mishnah–Tosefta parallels for the other tractates (Berakhot carries its reviewed pilot links).
   const tf=window.MISHNAH_TOSEFTA_CATALOG?.[title]?.file;
   if(tf&&!selected.tosefta&&!window.MISHNAH_TOSEFTA_BOOKS?.[title])await host.load(tf,()=>window.MISHNAH_TOSEFTA_BOOKS?.[title]).catch(()=>null);
+  // Lieberman's Tosefta (Sefaria) is shown from the reader's own library where it is there; nothing is bundled.
+  const tb=window.MISHNAH_TOSEFTA_BOOKS?.[title];
+  if(tb&&host.readText)for(const lt of Object.keys(tb.source?.lieberman||{}))if(!(lt in lieberman))lieberman[lt]=await host.readText(lt,v=>/^The Tosefta according to/.test(v||'')).catch(()=>null);
   if(ticket===request)data=selected;return selected;
  }
  async function loadVocalized(title,versionTitle){
@@ -138,6 +141,9 @@ function create(host){
   return '<p class="tc-credit">'+esc('Mischna–Tosefta: Parallelstellen nach Digital Mishnah; die Tosefta-Stelle ist automatisch in der gemeinfreien Ausgabe gesucht.')+'</p>'+rs.map(r=>{
    const head='Mishnah '+r.refs.join(', ')+' ↔ '+(r.pd?r.pd.title+' '+r.pd.refs.join('–'):(r.toseftaTitle||'Tosefta')+' '+r.projectRefs.join(', '));
    let body='<p class="muted">'+esc('Die Stelle wurde in der gemeinfreien Tosefta-Ausgabe nicht sicher gefunden.')+'</p>';
+   const lbDoc=r.lb&&lieberman[r.lb.title],lbText=lbDoc&&(Array.isArray(lbDoc.text)?lbDoc.text:lbDoc.text?.['']);
+   if(lbText){const at=ref=>{const[c,h]=ref.split(':').map(Number);return String(lbText[c-1]?.[h-1]||'').replace(/<[^>]+>/g,' ');},words=r.lb.refs.flatMap(ref=>at(ref).split(/\s+/).filter(Boolean)),[a,b]=r.lb.span;
+    return '<section class="tc-reader-verse"><div class="tc-verse-summary">'+esc('Mishnah '+r.refs.join(', ')+' ↔ '+r.lb.title+' '+r.lb.refs.join('–'))+'</div><div class="tc-mishnah-context" dir="rtl" lang="he">'+words.map((w,i)=>i>=a&&i<=b?'<mark class="tc-tosefta-hit">'+esc(w)+'</mark>':esc(w)).join(' ')+'</div><small>'+esc('Automatisch zugeordnet')+' · '+esc('Übereinstimmung')+' '+Math.round(r.lb.score*100)+' % · '+esc('Projektzählung')+' '+esc(r.projectRefs.join(', '))+' · '+esc(lbDoc.versionTitle||r.lb.title)+' · '+esc('aus deiner Bibliothek (Sefaria)')+'</small><details><summary>'+esc('Quellenverweise')+'</summary><p>'+esc(r.file)+' · '+esc(r.id)+'</p></details></section>';}
    if(r.pd){const words=r.pd.refs.flatMap(ref=>String(t.reading?.[r.pd.title]?.[ref]||'').split(/\s+/).filter(Boolean)),[a,b]=r.pd.span;
     body='<div class="tc-mishnah-context" dir="rtl" lang="he">'+words.map((w,i)=>i>=a&&i<=b?'<mark class="tc-tosefta-hit">'+esc(w)+'</mark>':esc(w)).join(' ')+'</div><small>'+esc('Automatisch zugeordnet')+' · '+esc('Übereinstimmung')+' '+Math.round(r.pd.score*100)+' % · '+esc('Projektzählung')+' '+esc(r.projectRefs.join(', '))+' · '+esc(t.source?.tosefta?.[r.pd.title]?.versionTitle||r.pd.title)+' · Public Domain</small>';}
    return '<section class="tc-reader-verse"><div class="tc-verse-summary">'+esc(head)+'</div>'+body+'<details><summary>'+esc('Quellenverweise')+'</summary><p>'+esc(r.file)+' · '+esc(r.id)+'</p></details></section>';

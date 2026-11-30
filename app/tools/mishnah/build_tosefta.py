@@ -44,8 +44,37 @@ def load_textcrit(title):
     i=s.index('window.MISHNAH_TEXTCRIT_BOOKS["'+title+'"]=');j=s.index('=',i)+1
     return json.loads(s[j:].strip().rstrip(';'))
 
+def place(title,text,tw,pc,wide=False):
+    """Best-matching halakha (or two adjacent ones) for the project's Tosefta words, near chapter pc."""
+    q=[skel(w) for w in tw if skel(w)];cands=[]
+    if not q:return None
+    for ci in (range(1,len(text)+1) if wide else range(max(1,pc-2),min(len(text),pc+2)+1)):
+        hs=text[ci-1]
+        for hi in range(1,len(hs)+1):
+            for span in (1,2):
+                if hi+span-1>len(hs):continue
+                ws=[w for h in hs[hi-1:hi-1+span] for w in re.sub('<[^>]+>',' ',h or '').split()]
+                pairs=lcs_pairs(q,[skel(w) for w in ws])
+                if not pairs:continue
+                score=len(pairs)/len(q)-(0.02 if span==2 else 0)
+                cands.append((score,ci,hi,span,pairs[0][1],pairs[-1][1]))
+    if not cands:return None
+    sc,ci,hi,span,a,b=max(cands)
+    return {'title':title,'refs':[f'{ci}:{hi+k}' for k in range(span)],'span':[a,b],'score':round(sc,2)} if sc>=0.5 else None
+
+def load_lieberman():
+    """Sefaria's Tosefta (Lieberman) texts, read only to place the links (refs and word spans are kept,
+    no text is written). Directory with one Sefaria API v3 JSON file per tractate: LIEBERMAN_DIR."""
+    d=os.environ.get('LIEBERMAN_DIR');out={}
+    if not d:return out
+    for f in sorted(Path(d).glob('Tosefta_*_(Lieberman).json')):
+        j=json.loads(f.read_text());v=j['versions'][0]
+        if not v['versionTitle'].startswith('The Tosefta according to'):continue  # later tractates: Sefaria files Mechon Mamre under this title
+        out[j['indexTitle'] if 'indexTitle' in j else f.stem.replace('_',' ')]={'text':v['text'],'versionTitle':v['versionTitle'],'license':v['license']}
+    return out
+
 def main(data,links_only=False):
-    data=Path(data)
+    data=Path(data);global LB;LB=load_lieberman()
     pd_bytes=gzip.decompress((HERE/'sources/tosefta-public-domain-all.json.gz').read_bytes());PD=json.loads(pd_bytes)
     cat=(ROOT/'mishnah-textcrit-catalog.js').read_text();CAT=json.loads(cat[cat.index('=')+1:].rstrip().rstrip(';'))
     bycoord={tuple(v['coordinate']):t for t,v in CAT.items()}
@@ -93,27 +122,15 @@ def main(data,links_only=False):
             tid='.'.join(r['toseftaWordIds'][0].split('.')[:3]) if r['toseftaWordIds'] else None
             tw=[TW.get(tid,{}).get(i,'') for i in r['toseftaWordIds']]
             projectRefs=sorted({':'.join(i.split('.')[3:5]) for i in r['toseftaWordIds']},key=lambda x:tuple(map(int,x.split(':'))))
-            pdinfo=PD.get(tid);best=None
-            if pdinfo and tw:
-                text=pdinfo['text'];q=[skel(w) for w in tw if skel(w)]
-                pc=int(projectRefs[0].split(':')[0]) if projectRefs else 1
-                cands=[]
-                for ci in range(max(1,pc-2),min(len(text),pc+2)+1):
-                    hs=text[ci-1]
-                    for hi in range(1,len(hs)+1):
-                        for span in (1,2):
-                            if hi+span-1>len(hs):continue
-                            ws=[w for h in hs[hi-1:hi-1+span] for w in re.sub('<[^>]+>',' ',h).split()]
-                            pairs=lcs_pairs(q,[skel(w) for w in ws])
-                            if not pairs:continue
-                            score=len(pairs)/len(q)-(0.02 if span==2 else 0)
-                            cands.append((score,ci,hi,span,pairs[0][1],pairs[-1][1]))
-                if cands:
-                    sc,ci,hi,span,a,b=max(cands)
-                    if sc>=0.5:best={'title':pdinfo['title'],'refs':[f'{ci}:{hi+k}' for k in range(span)],'span':[a,b],'score':round(sc,2)}
-            out.append({'id':r['id'],'file':r['file'],'fileSha256':r['fileSha256'],'refs':refs,'base':base,'baseUnresolved':len(unres),'projectRefs':projectRefs,'toseftaTitle':PD[tid]['title'] if tid in PD else None,'pd':best,'words':len(tw)})
+            pdinfo=PD.get(tid)
+            pc=int(projectRefs[0].split(':')[0]) if projectRefs else 1
+            best=place(pdinfo['title'],pdinfo['text'],tw,pc) if pdinfo and tw else None
+            lb=None
+            if pdinfo and tw and LB.get(pdinfo['title']+' (Lieberman)'):
+                lt=pdinfo['title']+' (Lieberman)';lb=place(lt,LB[lt]['text'],tw,pc) or place(lt,LB[lt]['text'],tw,pc,wide=True)
+            out.append({'id':r['id'],'file':r['file'],'fileSha256':r['fileSha256'],'refs':refs,'base':base,'baseUnresolved':len(unres),'projectRefs':projectRefs,'toseftaTitle':PD[tid]['title'] if tid in PD else None,'pd':best,**({'lb':lb} if lb else {}),'words':len(tw)})
         out_links['books'][title]=out
-        st={'links':len(out),'placed':sum(1 for x in out if x['pd']),'mishnahWords':sum(len(x['base']) for x in out),'mishnahUnresolved':sum(x['baseUnresolved'] for x in out)};stats[title]=st
+        st={'links':len(out),'placed':sum(1 for x in out if x['pd']),'lieberman':sum(1 for x in out if x.get('lb')),'mishnahWords':sum(len(x['base']) for x in out),'mishnahUnresolved':sum(x['baseUnresolved'] for x in out)};stats[title]=st
         if links_only:continue
         used={}
         for x in out:
@@ -121,7 +138,8 @@ def main(data,links_only=False):
                 p=PD[next(k for k,v in PD.items() if v['title']==x['pd']['title'])]
                 for ref in x['pd']['refs']:a,b=map(int,ref.split(':'));used.setdefault(p['title'],{})[ref]=re.sub('<[^>]+>',' ',p['text'][a-1][b-1]).strip()
         src={t:{'versionTitle':v['versionTitle'],'license':v['license'],'source':v['versionSource']} for t,v in PD.items() if v['title'] in used for t in [v['title']]}
-        book={'title':title,'source':{'project':'Digital Mishnah','commit':COMMIT,'alignment':out_links['url'],'tosefta':src},'records':out,'reading':used}
+        lbsrc={x['lb']['title']:{'versionTitle':LB[x['lb']['title']]['versionTitle'],'license':LB[x['lb']['title']]['license'],'source':'Sefaria'} for x in out if x.get('lb')}
+        book={'title':title,'source':{'project':'Digital Mishnah','commit':COMMIT,'alignment':out_links['url'],'tosefta':src,**({'lieberman':lbsrc} if lbsrc else {})},'records':out,'reading':used}
         slug=re.sub(r'[^a-z]+','-',title.lower().replace("'",'')).strip('-')
         (ROOT/'mishnah-tosefta').mkdir(exist_ok=True)
         js='// Generated by tools/mishnah/build_tosefta.py: Digital Mishnah Mishnah–Tosefta links, public-domain Tosefta text.\nwindow.MISHNAH_TOSEFTA_BOOKS=window.MISHNAH_TOSEFTA_BOOKS||{};window.MISHNAH_TOSEFTA_BOOKS['+json.dumps(title)+']='+json.dumps(book,ensure_ascii=False,separators=(',',':'))+';\n'
@@ -129,6 +147,6 @@ def main(data,links_only=False):
         catalog[title]={'file':f'mishnah-tosefta/{slug}.js',**st}
     (HERE/'tosefta-links-all.json').write_text(json.dumps(out_links,ensure_ascii=False,separators=(',',':'))+'\n')
     if not links_only:(ROOT/'mishnah-tosefta-catalog.js').write_text('// Generated by tools/mishnah/build_tosefta.py.\nwindow.MISHNAH_TOSEFTA_CATALOG='+json.dumps(catalog,ensure_ascii=False)+';\n')
-    tot={k:sum(s[k] for s in stats.values()) for k in ['links','placed','mishnahWords','mishnahUnresolved']};print(json.dumps(tot))
+    tot={k:sum(s[k] for s in stats.values()) for k in ['links','placed','lieberman','mishnahWords','mishnahUnresolved']};print(json.dumps(tot))
     return stats
 if __name__=='__main__':main(sys.argv[1],'--links-only' in sys.argv)
