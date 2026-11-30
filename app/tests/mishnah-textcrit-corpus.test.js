@@ -41,6 +41,6 @@ test('Parma reference repairs retain original IDs and marginal commentary stays 
  for(const n of notes){assert.equal(n.attrs.type,'comm');for(const pair of n.reading)assert(!main.has(pair.join('|')));}
  vm.runInNewContext(fs.readFileSync(path.join(root,'library-mishnah-textcrit.js'),'utf8'),s);
  const ui=s.window.LibraryMishnahTextCrit.create({esc:String,load:async()=>d});await ui.load('Mishnah Megillah');
- const html=ui.render(3,['3:4'],['K','P','C']);assert(html.includes('class="mci-note"'));assert(html.includes('Randkommentar (Quelle)'));
+ const html=ui.render(3,['3:4'],['K','P','C']);assert(html.includes('class="mci-note-pop"'),'marginal comments open as a card at their word');assert(html.includes('Randkommentar (Quelle)'));
  assert(d.interlinear.counts.P.sourceNotes>0);
 });

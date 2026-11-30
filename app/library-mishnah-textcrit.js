@@ -102,6 +102,13 @@ function create(host){
    for(const sig of witnesses)for(const l of links[sig])for(let j=1;j<l.base.length;j++)parent[find(l.base[j][1])]=find(l.base[0][1]);
    // Render a shared group when any witness joins multiple base tokens.
    const groups=[];for(let i=0;i<u.words.length;i++){if(noteIndices.has(i))continue;const root=find(i),g=groups.find(g=>g.root===root);if(g)g.indices.push(i);else groups.push({root,indices:[i]});}
+   // Marginal comments (add type="comm") anchored to the base word next to them, so they open as a card there.
+   const noteRows=[['K',baseNotes],...witnesses.map(sig=>[sig,(data.interlinear.chapters[ch]?.[sig]?.notes||[]).filter(n=>n.ref===ref)])];
+   const anchorOf=(sig,n)=>{const[r,i0]=n.reading[0],i1=n.reading.at(-1)[1];if(sig==='K'){for(let j=i0-1;j>=0;j--)if(!noteIndices.has(j))return j;for(let j=i1+1;j<u.words.length;j++)if(!noteIndices.has(j))return j;return null;}
+    const at=j=>links[sig].find(l=>l.base.length&&l.reading.some(p=>p[0]===r&&p[1]===j));const b=at(i0-1)||at(i1+1);return b?b.base.at(-1)[1]:null;};
+   const anchored=noteRows.flatMap(([sig,rows])=>rows.map(n=>({sig,n,at:anchorOf(sig,n)})));
+   const noteCard=(sig,n)=>'<details class="mci-note-pop"><summary title="'+esc(name(sig)+' · '+'Randkommentar (Quelle)')+'">✎</summary><div class="mci-note-card"><small class="muted">'+esc(name(sig))+' · '+esc('Randkommentar (Quelle)')+'</small><div dir="rtl" lang="he">'+n.reading.map(pair=>token(sig,pair)).join(' ')+'</div></div></details>';
+   const notesAt=(sig,indices)=>anchored.filter(a=>a.sig===sig&&a.at!=null&&indices.includes(a.at)).map(a=>noteCard(sig,a.n)).join('');
    const columns=[];
    const insertion=boundary=>{
     const ls=Object.fromEntries(witnesses.map(sig=>[sig,links[sig].filter(l=>!l.base.length&&(l.after?.[0]===ref?l.after[1]:-1)===boundary)]));
@@ -112,16 +119,16 @@ function create(host){
    };
    insertion(-1);
    for(const g of groups){
-    columns.push('<div class="mci-column"><div class="mci-cell">'+g.indices.map(i=>token('K',[ref,i])).join(' ')+'</div>'+witnesses.map(sig=>{
+    columns.push('<div class="mci-column"><div class="mci-cell">'+g.indices.map(i=>token('K',[ref,i])).join(' ')+notesAt('K',g.indices)+'</div>'+witnesses.map(sig=>{
      const ls=links[sig].filter(l=>l.base.some(([r,i])=>g.indices.includes(i))),covered=new Set(ls.flatMap(l=>l.base.map(x=>x[1]))),pairs=ls.flatMap(l=>l.reading),diff=ls.some(l=>l.kind!=='exact'&&l.kind!=='joined');
-     return '<div class="mci-cell mci-witness">'+ls.flatMap(l=>l.reading.map(pair=>token(sig,pair,l.kind==='form'||l.kind==='reviewed'||words(sig,l.reading).replace(/[^א-ת]/g,'')!==words('K',l.base).replace(/[^א-ת]/g,''),damagedReading(sig,l)))).join(' ')+(covered.size<g.indices.length||ls.some(l=>!l.reading.length&&l.uncertain)?' <span class="muted" title="'+esc('Zuordnung offen')+'">…</span>':!pairs.length?'<span class="mt-diff" title="'+esc('Kein Gegenstück im maschinellen Vergleich')+'">—</span>':'')+'</div>';
+     return '<div class="mci-cell mci-witness">'+ls.flatMap(l=>l.reading.map(pair=>token(sig,pair,l.kind==='form'||l.kind==='reviewed'||words(sig,l.reading).replace(/[^א-ת]/g,'')!==words('K',l.base).replace(/[^א-ת]/g,''),damagedReading(sig,l)))).join(' ')+(covered.size<g.indices.length||ls.some(l=>!l.reading.length&&l.uncertain)?' <span class="muted" title="'+esc('Zuordnung offen')+'">…</span>':!pairs.length?'<span class="mt-diff" title="'+esc('Kein Gegenstück im maschinellen Vergleich')+'">—</span>':'')+notesAt(sig,g.indices)+'</div>';
     }).join('')+'</div>');for(const i of g.indices)insertion(i);
    }
    const open=witnesses.map(sig=>{
     const rows=(data.interlinear.chapters[ch]?.[sig]?.open||[]).filter(o=>o.nearRef===ref);if(!rows.length)return '';
     return '<div class="mci-open"><span class="tc-witness-label">'+esc(name(sig))+'</span> '+esc('Nicht sicher zugeordnet')+' <span dir="rtl">'+rows.map(o=>token(sig,o.reading)).join(' ')+'</span></div>';
    }).join('');
-   const notes=[['K',baseNotes],...witnesses.map(sig=>[sig,(data.interlinear.chapters[ch]?.[sig]?.notes||[]).filter(n=>n.ref===ref)])].flatMap(([sig,rows])=>rows.map(n=>'<details class="mci-note"><summary>'+esc(name(sig))+' · '+esc('Randkommentar (Quelle)')+'</summary><div dir="rtl" lang="he">'+n.reading.map(pair=>token(sig,pair)).join(' ')+'</div></details>')).join('');
+   const notes=anchored.filter(a=>a.at==null).map(({sig,n})=>[sig,[n]]).flatMap(([sig,rows])=>rows.map(n=>'<details class="mci-note"><summary>'+esc(name(sig))+' · '+esc('Randkommentar (Quelle)')+'</summary><div dir="rtl" lang="he">'+n.reading.map(pair=>token(sig,pair)).join(' ')+'</div></details>')).join('');
    return '<section class="tc-reader-verse" '+vocalizedAttributes()+'data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref)+'</div><div class="mci-grid"><div class="mci-labels">'+['K',...witnesses].map(sig=>'<div class="mci-cell">'+contextButton(sig,sig==='K'?[ref]:[...new Set(links[sig].flatMap(l=>l.reading.map(x=>x[0])))] )+'</div>').join('')+'</div><div class="mci-columns" dir="rtl">'+columns.join('')+'</div></div>'+notes+open+'</section>';
   }).join('')+'<p class="tc-credit">Digital Mishnah · CC BY 4.0 · '+esc(data.interlinear.version===2?'Wortgruppen nach Digital Mishnah; Lücken und Quellenzeichen bleiben erhalten. Automatisch zugeordnet, nicht vollständig philologisch geprüft.':'Gruppen statt erzwungener Einzelwortpaare; offene Wörter stehen getrennt. Nicht vollständig philologisch geprüft.')+'</p>';
  }

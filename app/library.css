@@ -3192,6 +3192,11 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 
 .mci-note{margin:.6em 0;padding:.4em .6em;border-inline-start:2px solid var(--border,#444);font-size:.8em}
 .mci-note>summary{cursor:pointer;color:var(--muted,#999);font:14px/1.6 system-ui,sans-serif}
+.mci-note-pop{display:inline-block;position:relative;vertical-align:super;margin-inline-start:.15em}
+.mci-note-pop>summary{list-style:none;cursor:pointer;font:12px/1 system-ui,sans-serif;color:var(--accent,#8ab4f8);padding:0 .15em}
+.mci-note-pop>summary::-webkit-details-marker{display:none}
+.mci-note-card{position:absolute;z-index:20;inset-inline-end:0;top:1.6em;min-width:12em;max-width:22em;padding:.5em .7em;background:var(--panel,#262626);border:1px solid var(--border,#444);border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.35);font-size:1rem;line-height:1.5;white-space:normal}
+.mci-note-card>small{display:block;font:12px/1.5 system-ui,sans-serif;margin-bottom:.2em}
 
 /* Preserve source spelling while marking unresolved editorial pointing. */
 .kpt-open { text-decoration: underline dotted; text-underline-offset: .16em; }
