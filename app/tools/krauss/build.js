@@ -3,6 +3,7 @@
 const fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 const P = path.resolve(process.argv[3]), DSL = require(path.join(P, 'dsl.js'));
 const NAME = 'Krauss, Griechische und lateinische Lehnwörter (Teil II)';
+const YER = require(path.join(__dirname, '..', 'yerushalmi', 'yer.js'));
 const ABK = JSON.parse(fs.readFileSync(path.join(__dirname, 'abk.json'), 'utf8')); delete ABK._quelle;
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const onText = (html, fn) => html.split(/(<a\b[^>]*>.*?<\/a>|<abbr\b[^>]*>.*?<\/abbr>|<[^>]+>)/s).map((s, i) => i % 2 ? s : fn(s)).join('');
@@ -48,7 +49,8 @@ function talmud(t) {
   // Jeruschalmi: jSabb 5ᵈ₈ (Seite der Krotoschiner Ausgabe -> Traktat)
   t = t.replace(new RegExp(NB + '(j(' + names + ')\\.?) (\\d{1,3})([ᵃᵇᶜᵈ])(' + SUBN + ')', 'gu'), (m, pre, n, p, s, sub) => {
     const X = T[n]; if (!X[3]) return m; stats.jeru++;
-    return AB('Jerusalemer Talmud (Jeruschalmi), Traktat ' + X[0], pre) + ' ' + `<a class="dsrc" data-sref="Jerusalem Talmud ${X[1]}">${p}${s}${sub}</a>`;
+    const exact = YER.lookup(X[1], p + s); // Krotoschin = Venedig -> Guggenheimer-Zählung (tools/yerushalmi)
+    return AB('Jerusalemer Talmud (Jeruschalmi), Traktat ' + X[0], pre) + ' ' + `<a class="dsrc" data-sref="${exact || 'Jerusalem Talmud ' + X[1]}">${p}${s}${sub}</a>`;
   });
   // Mischna: MKelim XVII, 16 (. 17 / u. 18)
   t = t.replace(new RegExp(NB + '(M(' + names + ')\\.?) ([IVXLC]{1,6}|\\d{1,2}), (\\d{1,2})((?:(?:\\. | u\\. )\\d{1,2}(?![\\d,]|\\s+[A-Za-zÄÖÜäöüß]{2}))*)', 'gu'), (m, pre, n, c, v, rest) => {
