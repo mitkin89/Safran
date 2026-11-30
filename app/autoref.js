@@ -387,6 +387,7 @@ function link(html, st) {
   }
   return out;
 }
-const api = { link, gem, titleOf };
+const tractate = s => { const t = TRK[nk(s)]; return t ? { title: t[0], bavli: !!t[1], yer: !!t[2] } : null; }; // Traktat-Kürzel (z. B. „Sabb“) -> Sefaria-Titel
+const api = { link, gem, titleOf, tractate, RN };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.AutoRef = api;
 })();
