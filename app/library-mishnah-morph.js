@@ -124,8 +124,8 @@ window.LibraryMishnahMorph=(()=>{
   function headLemma(a){return api().headLemma?api().headLemma(a):String(a.lemma||'').split('/').at(-1);}
   function meaning(a){
    const result=window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de');
-   if(!result||result.source!=='editorial')return `<p class="mhm-meaning muted">${esc(t('Noch keine Kurzbedeutung hinterlegt.'))}</p>`;
-   const source='Redaktionelle Kurzbedeutung';
+   if(!result||!['editorial','dictionary'].includes(result.source))return `<p class="mhm-meaning muted">${esc(t('Noch keine Kurzbedeutung hinterlegt.'))}</p>`;
+   const source=result.source==='dictionary'?'Kurzbedeutung nach Levy und Jastrow':'Redaktionelle Kurzbedeutung';
    return `<p class="mhm-meaning"><span class="muted">${esc(t('Bedeutung'))}</span> ${esc(result.text)} <small class="muted">${esc(t(source))}</small></p>`;
   }
   function loanword(a){
