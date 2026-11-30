@@ -1,5 +1,13 @@
 # Changelog
 
+### New in 2.8.8
+
+- Expand shared Hebrew, Aramaic and Greek word cards with lemma/root suggestions, corpus and grammar filters, aligned witness previews, source selection and interactive distribution charts. Add Hebrew equivalents, translator comparisons, attested word combinations and text copying.
+- Extend Digital Mishnah manuscript comparison across all tractates, retaining Kaufmann source positions, variant readings and gaps. Add provisional working editions and source-bound morphology evidence with explicit unresolved cases.
+- Add image-based Kaufmann pointing editions for Zeraim and Moed, with separate image observations, comparison-supported automatic readings and editorial rules. These remain working editions with incomplete manuscript verification.
+- Include Hoffmann’s word explanations from the Mishnah translation footnotes for Seder Zeraim as a bundled dictionary.
+- Preserve selected reader editions when changing search modes, improve witness occurrence previews and source-sheet interlinear groups, and harden Sefaria inline HTML sanitization.
+
 ### New in 2.8.7
 
 - Choose individual Sefaria editions or download all English editions for selected books. Keep downloaded English merged texts selectable beside named editions, and recognize the verified catalogue spelling variants.
