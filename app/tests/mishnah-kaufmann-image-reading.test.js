@@ -12,7 +12,7 @@ test('all 23 image-pointing Kaufmann tractates open as interlinear reading editi
   assert.equal(item.textHash,crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),title);
   assert(s.window.LibraryMishnahMorph.supports(title,item.versionTitle),title);
   const d=await ui.loadVocalized(title,item.versionTitle);assert.equal(d.source.pointingDonor,'manuscript-images');assert.equal(d.source.rel,item.rel);
-  const ref=Object.keys(d.units)[0],ch=Number(ref.split(':')[0]),html=ui.renderVocalized(ch,[ref],['D','P','C'],item.versionTitle);
+  assert.equal(d.base,d.units,title);const ref=Object.keys(d.units)[0],ch=Number(ref.split(':')[0]),html=ui.renderVocalized(ch,[ref],['D','P','C'],item.versionTitle);
   assert.match(html,/Punktierung nach den Handschriftenbildern|Bild-Punktierung/,title);assert(html.includes(d.units[ref].words[0].text),title);assert.doesNotMatch(html,/Be’eri|Be'eri/,title);
   const D=require(path.join(root,item.file));
   doc.text.forEach((chapter,c)=>chapter.forEach((seg,m)=>assert(M.match(D,title,c+1,m+1,M.tokens(plain(seg)).map(t=>t.word)),title+' '+(c+1)+':'+(m+1))));
