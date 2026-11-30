@@ -832,7 +832,7 @@
         `<div class="independent-columns" style="--n:${n}">${vis.map(i=>`<section>${shownRows.filter(r=>r.cells[i]!=null).map(r=>nativeRow(r,i)).join('')}</section>`).join('')}</div>`;
     }
     $('#rOut').innerHTML = vfBar + (!canonical && !passages && independent ? '<p class="muted numbering-note">Abweichende Vers-/Absatzaufteilung: Die Fassungen stehen in getrennten Spalten mit ihrer eigenen Zählung; gleiche Nummern sind keine gesicherte Zuordnung.</p>' : '') + head + body;
-    mishnahMorphUI.refresh();
+    mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh());
     if ($('#rOut .cell[data-gt]')) setTimeout(() => loadGM().catch(() => {}), 300); // Septuaginta-Morphologie schon laden, damit das Wort-Popup sofort da ist
     if (view.fnOpen && view.fnOpen.size) $$('#rOut .note[data-fn]').forEach(n => { if (view.fnOpen.has(fnKey(n))) n.classList.add('open'); }); // geöffnete Fußnoten bleiben offen (Tabwechsel, neu aufgebaut)
     navigationUI.recordNav(s, rowLabel);
@@ -987,7 +987,7 @@
   }
   const mishnahReaderUI=window.LibraryMishnahReader.create({
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
-    refreshMorph:()=>mishnahMorphUI.refresh(),
+    refreshMorph:()=>mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh()),
     remember:()=>rememberKinds(),reload:async expected=>{if(view===expected)await loadView();},
   });
   const interlinearUI = window.LibraryInterlinear.create({
@@ -1132,6 +1132,10 @@
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
     openDict:(...args)=>openDict(...args),closeOther:()=>wordPopupUI.close(),
     openExternal:url=>window.api.openExternal(url),
+  });
+
+  const mishnahNotesUI=window.LibraryMishnahAnnotations.create({
+    $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
   });
 
   const textcritUI = window.LibraryTextCrit.create({

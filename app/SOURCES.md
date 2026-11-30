@@ -61,6 +61,22 @@ A further 1,549 positions in Zeraim and Moed come from an image classifier train
 the reviewer's decisions. They are accepted only where the comparison edition has the
 same vowel on the same letter (decidedBy "model"; about 98–99% correct for patah and qamats in cross-validation; schwa, segol, hatef patah and hiriq were adopted after a reviewer sample of 44 positions with no error, tsere and “no vowel” were not).
 
+## Kaufmann A50: manuscript evidence on the word
+
+In the Digital-Mishnah-based Kaufmann editions (pointing read from the images,
+vocalized after Be’eri, diplomatic scaffold) words with an entry in the
+Digital Mishnah transcription carry a subtle colour; their card lists it:
+corrections and additions with place and hand (the second hand of Kaufmann is
+the pointer), letters implied by the pointer, deleted letters, abbreviations
+with their expansion, line fillers (not words), damage, gaps, uncertain
+readings, the editors’ notes (in English, as transcribed), ligatures and other
+letter forms, blank spaces and numerals. The reading text keeps the corrected
+version. Words that the TEI split at an overwritten letter (אד ם) are joined
+(Kaufmann 909, Parma 51, Cambridge 7); all vowel decisions moved with their
+letters. Colours: brown correction, grey damage, blue abbreviation, violet
+note, green script feature. The same labels appear in the Kaufmann, Parma and
+Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
+
 ## Vocalized Kaufmann-based Mishnah
 
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the

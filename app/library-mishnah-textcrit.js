@@ -40,7 +40,12 @@ function create(host){
  const vocalizedAttributes=()=>projected()?'data-mci-vocalized="1" '+(derived()?'data-mci-edition="'+esc(data.source.versionTitle)+'" ':''):'';
  const title=()=>data?.title||'Mishnah Berakhot';
  const labels={add:'Nachtrag / Ergänzung',del:'Streichung',choice:'Abkürzung und Auflösung',surplus:'Füllzeichen',damage:'Beschädigung',unclear:'Unsichere Lesung',gap:'Lücke'};
- const annotationLabel=a=>a.tag==='add'&&a.attrs.type==='comm'?'Randkommentar (Quelle)':a.tag==='add'&&a.attrs.place==='implied'?'Editorische Ergänzung':labels[a.tag]||a.tag;
+ const annotationLabel=a=>window.MishnahAnnotations?window.MishnahAnnotations.describe(a).label:a.tag==='add'&&a.attrs.type==='comm'?'Randkommentar (Quelle)':a.tag==='add'&&a.attrs.place==='implied'?'Editorische Ergänzung':labels[a.tag]||a.tag;
+ // Annotations per word (shared rule with the reading-text layer); cached per source unit.
+ const attached=new WeakMap();
+ const wordNotes=(sig,ref,i)=>{const u=data?.witnesses[sig]?.units[ref];if(!u||!window.MishnahAnnotations)return [];if(!attached.has(u))attached.set(u,window.MishnahAnnotations.attach(u));return attached.get(u)[i]||[];};
+ const noteDetails=(a,sig)=>{const A=window.MishnahAnnotations;if(!A)return Object.entries(a.attrs).map(([k,v])=>k+'='+v).join(' · ');return A.describe(a,sig).details.map(x=>typeof x==='object'?x.count+' '+(window.I18N?.textCrit?.('Zeichen')??'Zeichen'):x).join(' · ');};
+ const noteLine=(a,sig)=>{const d=window.MishnahAnnotations?.describe(a,sig),text=a.tag==='gap'||a.tag==='space'?'':a.text||'',details=noteDetails(a,sig);return '<p class="mka-row mka-c-'+esc(d?.category||'script')+'">'+esc(annotationLabel(a))+(a.expansion?': <bdi lang="he" dir="rtl">'+esc(a.text)+'</bdi> → <bdi lang="he" dir="rtl">'+esc(a.expansion)+'</bdi>':text?(a.tag==='note'?': <span lang="en">'+esc(text)+'</span>':': <bdi lang="he" dir="rtl">'+esc(text)+'</bdi>'):'')+(details?' <small>('+esc(details)+')</small>':'')+'</p>';};
  const words=(sig,pairs)=>pairs.map(([ref,i])=>data.witnesses[sig].units[ref].words[i].text).join(' ');
  const contextButton=(sig,refs)=>projected()&&sig==='K'?'<span class="tc-witness-label" title="'+esc(derived()?currentLabel():'Kaufmann · vokalisierte Lesefassung')+'">'+esc(derived()?(data.source.versionTitle===SCAFFOLD_VERSION?'Kaufmann · Digital Mishnah':data.source.versionTitle===ACCORDANCE_VERSION?'Kaufmann · Accordance (vorl.)':'Kaufmann · nach Be’eri'):'Kaufmann · vokalisiert')+'</span>':'<button type="button" class="tc-source tc-witness-label" data-tc-mishnah="'+esc(sig+'|'+refs.join(','))+'" aria-label="'+esc('Quellenbeleg und Kontext anzeigen')+'" title="'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'">'+esc(sig==='K'?'Kaufmann':sig==='D'?'Kaufmann · Digital Mishnah':sig==='P'?'Parma':'Cambridge')+'</button>';
  function apparatus(ch,refs,enabled){
@@ -55,7 +60,7 @@ function create(host){
     const short=r.uncertain?'Beschädigt / unsicher':r.operation==='delete'?'Auslassung':r.operation==='insert'?'Zusatz':'Form / Wortlaut';
     return '<section class="tc-locus"><h4 class="tc-locus-title"><bdi dir="rtl" lang="he">'+esc(title)+'</bdi></h4><div class="tc-locus-readings"><article class="tc-entry tc-mishnah-entry"><div class="tc-note-text">'+contextButton(r.witness,r.sourceRefs)+' <bdi dir="rtl" lang="he" class="'+(r.uncertain?'muted':'mt-diff')+'">'+esc(after||'—')+'</bdi> <abbr class="ab muted" title="'+esc(status)+'">'+esc(short)+'</abbr></div></article></div></section>';
    }).join('');
-   const annotations=base.annotations.filter(a=>a.tag!=='choice').map(a=>'<div class="tc-mishnah-annotation">'+contextButton('K',[ref])+' '+esc(annotationLabel(a))+': <bdi dir="rtl" lang="he">'+esc(a.text||'□')+'</bdi> <small>'+esc(Object.entries(a.attrs).map(([k,v])=>k+'='+v).join(' · '))+'</small></div>').join('');
+   const annotations=base.annotations.filter(a=>a.tag!=='choice').map(a=>'<div class="tc-mishnah-annotation">'+contextButton('K',[ref])+' '+noteLine(a,'K').replace(/^<p[^>]*>|<\/p>$/g,'')+'</div>').join('');
    return '<section class="tc-reader-verse" data-rows="'+ref.split(':')[1]+'"><div class="tc-verse-summary">'+esc(title()+' '+ref+' · Kaufmann')+' · '+rs.length+' '+esc('Vergleichshinweise')+'</div><div class="tc-mishnah-sources">'+sources+'</div>'+loci+annotations+'</section>';
   }).join('')+'<p class="tc-credit">Digital Mishnah · Hayim Lapin / Meyerhoff Center · CC BY 4.0. '+esc('Eigene Handschriftenzählungen und Original-TEI bleiben erhalten. Quellenkontext über den Zeugensiglen.')+'</p>';
  }
@@ -75,8 +80,8 @@ function create(host){
    const open=derived()&&w.pointingStatus==='open',status=open?'Punktierung offen; Schreibweise oder Wortzuordnung nicht gesichert.':'';
    return esc(prefix)+'<span class="mci-base-word'+(open?' muted kpt-open':'')+'" lang="he" '+(open?'data-pointing-status="open" title="'+esc(status)+'" ':'')+'data-vocalized-word="'+esc(ref+'|'+i)+'">'+esc(w.text)+'</span>'+esc(suffix||' ');
   }
-  const uncertain=sourceUncertain||w.text.includes('□')||w.flags.some(f=>['damage','unclear','gap'].includes(f));
-  return '<button type="button" class="mci-word '+(uncertain?'muted':diff?'mt-diff':'')+'" lang="he" data-tc-mishnah="'+esc(sig+'|'+ref)+'" data-tc-mishnah-word="'+esc(ref+'|'+i)+'" title="'+esc('Quellenbeleg und Kontext anzeigen')+'">'+esc(w.text)+(w.flags.length?'<sup class="mci-annotation" aria-label="'+esc('Quellenzeichen')+'">·</sup>':'')+'</button>';
+  const uncertain=sourceUncertain||w.text.includes('□')||w.flags.some(f=>['damage','unclear','gap'].includes(f)),marked=wordNotes(sig,ref,i),cat=marked.length?window.MishnahAnnotations.categoryOf(marked):null;
+  return '<button type="button" class="mci-word '+(uncertain?'muted':diff?'mt-diff':'')+(cat?' mka-marked mka-c-'+cat:'')+'" lang="he" data-tc-mishnah="'+esc(sig+'|'+ref)+'" data-tc-mishnah-word="'+esc(ref+'|'+i)+'" title="'+esc('Quellenbeleg und Kontext anzeigen')+'">'+esc(w.text)+'</button>';
  };
  function interlinear(ch,refs,enabled){
   return '<p class="tc-credit">'+esc(projected()?(derived()?currentLabel()+' · maschinelle Wort- und Gruppenzuordnung':'Bezugstext: vokalisierte Kaufmann-Lesefassung (Be’eri) · maschinelle Wort- und Gruppenzuordnung'):data.interlinear.version===2?'Bezugstext: Kaufmann A50 · automatische Wortzuordnung nach Digital Mishnah':'Bezugstext: Kaufmann A50 · maschinelle Wort- und Gruppenzuordnung')+' <abbr class="ab" title="'+esc('Rot: abweichende Lesart oder Zusatz. …: Zuordnung offen. —: kein Gegenstück im maschinellen Vergleich. Quellenzeichen bleiben im Kontext erhalten.')+'">ⓘ</abbr></p>'+refs.map(ref=>{
@@ -156,8 +161,8 @@ function create(host){
      const link=data.interlinear.chapters[ref.split(':')[0]]?.[other]?.links.find(l=>l.base.some(([r,n])=>r===ref&&n===i));
      h+='<p>'+esc(name(other))+': '+esc(status(link))+'</p>';
     }
-    const notes=u.annotations.filter(a=>a.start<w.end&&a.end>w.start||a.start===a.end&&a.start>=w.start&&a.start<w.end);
-    h+=notes.map(a=>'<p>'+esc(annotationLabel(a))+(a.expansion?': <bdi lang="he" dir="rtl">'+esc(a.expansion)+'</bdi>':'')+(a.tag==='del'&&a.text?': <bdi lang="he" dir="rtl">'+esc(a.text)+'</bdi>':'')+(Object.keys(a.attrs).length?' <small>'+esc(Object.entries(a.attrs).map(([k,v])=>k+'='+v).join(' · '))+'</small>':'')+'</p>').join('');
+    const notes=window.MishnahAnnotations?wordNotes(sig,ref,i):u.annotations.filter(a=>a.start<w.end&&a.end>w.start||a.start===a.end&&a.start>=w.start&&a.start<w.end);
+    if(notes.length)h+='<p><b>'+esc('Befund in der Handschrift')+'</b></p>'+notes.map(a=>noteLine(a,sig)).join('');
    }else{
     const counts=new Map();for(const a of u.annotations)counts.set(annotationLabel(a),(counts.get(annotationLabel(a))||0)+1);
     h+=[...counts].map(([label,n])=>'<p>'+esc(label)+' · '+n+'</p>').join('');
@@ -167,7 +172,7 @@ function create(host){
  }
  function preview(anchor){
   const [sig,refs]=anchor.dataset.tcMishnah.split('|'),w=data?.witnesses[sig];if(!w)return '';
-  return '<b>'+esc(w.name)+'</b>'+refs.split(',').map(ref=>{const u=w.units[ref];if(!u)return '';return '<p>'+esc(title()+' '+ref)+' · '+esc(u.id)+'</p><div class="tc-mishnah-context" lang="he" dir="rtl">'+contextText(u,ref,anchor)+'</div>'+u.annotations.map(a=>'<p>'+esc(annotationLabel(a))+': <bdi dir="rtl" lang="he">'+esc(a.text||'□')+'</bdi>'+ (a.expansion?' → <bdi dir="rtl" lang="he">'+esc(a.expansion)+'</bdi>':'')+' <small>'+esc(Object.entries(a.attrs).map(([k,v])=>k+'='+v).join(' · '))+'</small></p>').join('')+'<details><summary>'+esc('Original-TEI')+'</summary><pre class="tc-mishnah-xml">'+esc(u.raw)+'</pre></details>';}).join('')+'<small>Digital Mishnah · '+esc(w.license)+' · '+esc(w.url)+'</small>';
+  return '<b>'+esc(w.name)+'</b>'+refs.split(',').map(ref=>{const u=w.units[ref];if(!u)return '';return '<p>'+esc(title()+' '+ref)+' · '+esc(u.id)+'</p><div class="tc-mishnah-context" lang="he" dir="rtl">'+contextText(u,ref,anchor)+'</div>'+u.annotations.map(a=>noteLine(a,sig)).join('')+'<details><summary>'+esc('Original-TEI')+'</summary><pre class="tc-mishnah-xml">'+esc(u.raw)+'</pre></details>';}).join('')+'<small>Digital Mishnah · '+esc(w.license)+' · '+esc(w.url)+'</small>';
  }
  return {load,loadVocalized,renderVocalized,render,preview:anchor=>anchor.closest?.('[data-mci-vocalized]')?withVocalized(()=>preview(anchor),anchor.closest('[data-mci-vocalized]').dataset.mciEdition):preview(anchor),metadataPreview:anchor=>anchor.closest?.('[data-mci-vocalized]')?withVocalized(()=>metadataPreview(anchor),anchor.closest('[data-mci-vocalized]').dataset.mciEdition):metadataPreview(anchor),sourceUnit:(sig,ref)=>'<small class="mci-source-ref">'+esc(title()+' '+ref)+' · '+esc('Eigene Handschriftenzählung')+'</small><div dir="rtl">'+data.witnesses[sig].units[ref].words.map((_,i)=>token(sig,[ref,i])).join(' ')+'</div>',refs:ch=>Object.keys(data?.verses||{}).filter(r=>r.startsWith(ch+':'))};
 }

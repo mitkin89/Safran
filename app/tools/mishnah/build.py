@@ -30,6 +30,7 @@ def join_overwrites(ab):
                     if e.tail and not e.tail.strip():e.tail=''
             i=j+1
     return ab
+FLAG_TAGS={'del','surplus','add','unclear','damage','gap','choice'}
 def extract(ab):
     raw=ET.tostring(ab,encoding='unicode')
     if _os.environ.get('MISHNAH_NO_JOIN')!='1':ab=join_overwrites(ab)
@@ -40,25 +41,29 @@ def extract(ab):
     def walk(e):
         t=tag(e);start=offset
         if t in ['label','fw','note','surplus','del']:
-            if t in ['del','surplus']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start})
+            # Editorial notes stay out of the text but are kept for the word card.
+            if t in ['del','surplus','note']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start})
             return
         if t=='choice':
             chosen=next((e.find('t:'+n,NS) for n in ['abbr','orig','sic'] if e.find('t:'+n,NS) is not None),None)
             if chosen is None:raise ValueError('Unclassified choice')
-            walk(chosen);annotations.append({'tag':'choice','attrs':{},'text':plain(chosen),'expansion':plain(e.find('t:expan',NS)) if e.find('t:expan',NS) is not None else '', 'start':start,'end':offset});return
+            full=next((e.find('t:'+n,NS) for n in ['expan','reg','corr'] if e.find('t:'+n,NS) is not None),None)
+            walk(chosen);annotations.append({'tag':'choice','attrs':{'type':tag(full)} if full is not None and tag(full)!='expan' else {},'text':plain(chosen),'expansion':plain(full) if full is not None else '', 'start':start,'end':offset});return
         if t=='gap':
             emit('□');annotations.append({'tag':t,'attrs':dict(e.attrib),'text':'','start':start,'end':offset});return
         if t in ['lb','cb','pb']:
             if e.get('break')!='no':emit(' ')
             return
-        if t=='space':return
+        if t=='space':
+            annotations.append({'tag':t,'attrs':dict(e.attrib),'text':'','start':start,'end':start});return
         emit(e.text or '')
         for c in e:walk(c);emit(c.tail or '')
-        if t in ['add','unclear','damage']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':offset})
+        if t in ['add','unclear','damage','num','metamark'] or t=='c' and (e.get('rend') or 'null')!='null':annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':offset})
     walk(ab);text=''.join(chunks)
     words=[]
     for m in re.finditer(r"[א-ת□][א-ת\u0591-\u05c7□'’׳\"]*",text):
-        flags=[a['tag'] for a in annotations if a['start']<m.end() and a['end']>m.start()]
+        # Flags keep their established meaning; descriptive marks (note, c, num, space, metamark) are card-only.
+        flags=[a['tag'] for a in annotations if a['tag'] in FLAG_TAGS and a['start']<m.end() and a['end']>m.start()]
         w={'start':m.start(),'end':m.end(),'text':m.group(),'key':re.sub('[^א-ת]','',m.group()),'flags':sorted(set(flags))}
         for a in annotations:
             if a['tag']=='choice' and a['start']<=m.start() and a['end']>=m.end() and a.get('expansion'):w['key']=re.sub('[^א-ת]','',a['expansion'])

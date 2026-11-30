@@ -66,6 +66,23 @@ Entscheidungen des Prüfers trainiert wurde. Sie sind nur übernommen, wo die
 Vergleichsausgabe denselben Vokal auf demselben Buchstaben hat (decidedBy „model“;
 bei Patach und Qamats in der Kreuzvalidierung etwa 98–99 % richtig; Schwa, Segol, Chatef-Patach und Chiriq wurden nach einer Stichprobe des Prüfers von 44 Stellen ohne Fehler übernommen, Zere und „ohne Vokal“ nicht).
 
+## Kaufmann A50: Befund der Handschrift am Wort
+
+In den Kaufmann-Fassungen auf Grundlage der Digital Mishnah (Punktierung nach
+den Bildern, nach Be’eri, diplomatisches Gerüst) sind Wörter mit einem Eintrag
+in der Transkription dezent eingefärbt; die Wortkarte nennt ihn: Korrekturen
+und Nachträge mit Ort und Hand (die zweite Hand der Kaufmann-Handschrift ist der
+Punktator), vom Punktator vorausgesetzte Buchstaben, getilgte Buchstaben,
+Abkürzungen mit Auflösung, Zeilenfüller (keine Wörter), Beschädigungen, Lücken,
+unsichere Lesungen, Anmerkungen der Bearbeiter (englisch, wie transkribiert),
+Ligaturen und andere Buchstabenformen, Freiräume und Zahlzeichen. Im Lesetext
+steht die korrigierte Fassung. Wörter, die das TEI an einem überschriebenen
+Buchstaben trennte (אד ם), sind zusammengeführt (Kaufmann 909, Parma 51,
+Cambridge 7); alle Vokalentscheidungen sind mit ihren Buchstaben umgezogen.
+Farben: braun Korrektur, grau Beschädigung, blau Abkürzung, violett Anmerkung,
+grün Schriftbefund. Dieselben Bezeichnungen stehen in den Vergleichszeilen von
+Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.
+
 ## Vokalisierte Kaufmann-Mischna
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe
