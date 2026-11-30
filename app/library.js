@@ -2030,10 +2030,12 @@
   const WCH = /[\p{L}\p{N}]/u;
   const wholeAt = (n, pos, len) => !fWhole || (!(pos > 0 && WCH.test(n[pos - 1])) && !(pos + len < n.length && WCH.test(n[pos + len])));
   const hasQ = (txt, q) => { const n = normF(txt); if (!fWhole) return n.includes(q); for (let p = n.indexOf(q); p >= 0; p = n.indexOf(q, p + 1)) if (wholeAt(n, p, q.length)) return true; return false; };
-  // Hoch-/tiefgestellte Ziffern (Fußnotennummern wie ⁴⁵, Zeilenangaben wie ₂₄) wie normale Ziffern suchen
-  const SUPDIG = { '⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9' };
-  const stripF = ch => /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4-\u05C7]/.test(ch) ? '' : (SUPDIG[ch] || ch); // hebräische Zeichen ohne Vokale/Betonung vergleichen
-  const normF = str => { let o = ''; for (const ch of str.toLowerCase()) o += stripF(ch); return o.replace(/\u05BE/g, ' '); };
+  const stripF = ch => /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4-\u05C7]/.test(ch) ? '' : ch; // hebräische Zeichen ohne Vokale/Betonung vergleichen
+  // hoch-/tiefgestellte Zeichen wie normale suchen („45“ findet die Fußnotenzahl „⁴⁵“, „12a“ findet „12ᵃ“)
+  const SUPF = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', 'ᵃ': 'a', 'ᵇ': 'b', 'ᶜ': 'c', 'ᵈ': 'd', 'ª': 'a' };
+  const SUPD = /[⁰¹²³⁴-⁹₀-₉]/; // hoch-/tiefgestellte Ziffern: wie ein eigenes Wort behandeln (Fußnotenzahl direkt am Wort)
+  const supF = ch => SUPF[ch] || ch;
+  const normF = str => { let o = '', pd = false; for (const ch of str.toLowerCase()) { const d = SUPD.test(ch); if (d !== pd && o && !/\s$/.test(o)) o += ' '; pd = d; o += stripF(supF(ch)); } return o.replace(/\u05BE/g, ' '); };
   const hl = (name, ranges) => { try { if (!ranges.length) CSS.highlights.delete(name); else CSS.highlights.set(name, new Highlight(...ranges)); } catch { /* ältere Engine */ } };
   function clearFind(keepTerm) {
     fRanges = []; fIdx = -1;
@@ -2080,14 +2082,19 @@
       }
       for (const nodes of groups.values()) {
         let n = ''; const map = []; // map[i] = [Textknoten, Position] zu jedem Zeichen von n
-        let prevW = null, first = true;
+        let prevW = null, first = true, prevSup = false, prevSp = null;
         for (const node of nodes) {
           const w = node.parentElement.closest('.w');
           if (!first && w !== prevW && (w || prevW) && n && !/\s$/.test(n) && !/^\s/.test(node.nodeValue)) { n += ' '; map.push(null); } // Wörter ohne Leerzeichen dazwischen trennen
-          first = false; prevW = w;
+          const sp = node.parentElement.closest('sup');
+          if (!first && sp !== prevSp && n && !/\s$/.test(n)) { n += ' '; map.push(null); } // hochgestellte Fußnotenzahl (<sup>) als eigenes Wort
+          first = false; prevW = w; prevSp = sp;
           const txt = node.nodeValue;
           for (let i = 0; i < txt.length; i++) {
-            const c = stripF(txt[i].toLowerCase());
+            const d = SUPD.test(txt[i]);
+            if (d !== prevSup && n && !/\s$/.test(n)) { n += ' '; map.push(null); } // Grenze zwischen Text und hochgestellter Zahl
+            prevSup = d;
+            const c = stripF(supF(txt[i].toLowerCase()));
             if (!c) continue;
             n += c === '־' ? ' ' : c; map.push([node, i]);
           }
