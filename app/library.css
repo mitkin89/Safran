@@ -807,6 +807,10 @@ img.g, #rOut img.g, #cmtBody img.g, .sres img.g { display: inline; height: 1.35e
 #rOut .wg[data-f*="z"] { border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
 #rOut .wg[data-f*="d"], #rOut .wg[data-f*="i"], #rOut .wg[data-f*="t"], #rOut .wg[data-f*="v"], #rOut .wg[data-f*="s"] { text-decoration: underline dotted; text-underline-offset: 3px; }
 #rOut small { color: var(--muted, #8a8a8a); }
+#rOut table { border-collapse: collapse; margin: .5em 0; font-size: .95em; }
+#rOut th, #rOut td { border: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 2px 10px; text-align: right; font-variant-numeric: tabular-nums; }
+#rOut th { font-weight: 600; text-align: center; }
+#rOut th:first-child, #rOut td:first-child { text-align: left; }
 #wpop .gfl { margin: 4px 0 0; padding-left: 18px; font-size: .85em; }
 .grk { font-family: var(--gr-font); }
 .gstar { color: inherit; }
