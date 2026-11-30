@@ -26,6 +26,7 @@ function wordUnits(file,title){
   for(const[ref,ws]of Object.entries(units)){let t='',words=[];ws.forEach((w,i)=>{if(i)t+=' ';words.push({originalWord:w,originalStart:t.length,originalEnd:t.length+w.length});t+=w;});out[ref]={originalOffsetText:t,words};}
   return out;
 }
+const MARK={dagesh:'ּ',shin:'ׁ',sin:'ׂ',none:''};
 const SIGN={patah:'ַ',qamats:'ָ',tsere:'ֵ',segol:'ֶ',sheva:'ְ',hiriq:'ִ',holam:'ֹ',qubuts:'ֻ',hpatah:'ֲ',hsegol:'ֱ',hqamats:'ֳ',shureq:'ּ',none:''};
 const sha=(b,a='sha256')=>crypto.createHash(a).update(b).digest('hex');
 const isLetter=c=>c>='א'&&c<='ת';
@@ -44,6 +45,14 @@ function build({root=ROOT,tractate='berakhot'}={}){
     if(at.has(key))throw new Error('Duplicate decision '+key);
     at.set(key,d);
   }
+  // Dagesh and shin/sin dots (marks.json, optional): letter + dagesh + dot, then the vowel.
+  const MF=path.join(path.dirname(DEC),'marks.json'),marks=new Map(),markStats={dagesh:0,shin:0,sin:0,none:0};
+  if(fs.existsSync(MF))for(const d of JSON.parse(fs.readFileSync(MF,'utf8')).marks){
+    if(!(d.mark in MARK))throw new Error('Unknown mark '+d.mark);
+    const u=D.units[d.ref],w=u&&u.words[d.wordIndex];
+    if(!w||w.originalWord!==d.originalWord)throw new Error('Stale mark '+d.ref+' '+d.wordIndex);
+    marks.set(d.ref+'/'+d.wordIndex+'/'+d.letterIndex,d);
+  }
   const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
   const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,byRule:0,byModel:0,wordsWithDecision:0};
   for(const ref of refs){
@@ -56,7 +65,8 @@ function build({root=ROOT,tractate='berakhot'}={}){
         word+=ch;
         if(!isLetter(ch))continue;
         stats.letters++;
-        const d=at.get(ref+'/'+wi+'/'+li);li++;
+        const mk=marks.get(ref+'/'+wi+'/'+li),d=at.get(ref+'/'+wi+'/'+li);li++;
+        if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
         any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule',model:'byModel'}[d.decidedBy]]++;
@@ -75,10 +85,10 @@ function build({root=ROOT,tractate='berakhot'}={}){
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
     attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings accepted only where a comparison edition agrees; no reference edition supplied any vowel.',
     categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
-    pointingStatus:`Partial: ${stats.pointed} vowel signs on ${stats.letters} letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed`,
+    pointingStatus:`Partial: ${stats.pointed} vowel signs, ${markStats.dagesh} dagesh and ${markStats.shin+markStats.sin} shin/sin dots on ${stats.letters} letters; undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
-    derivedFrom:{digitalMishnahSha256:D.source&&D.source.diplomaticSha256||null,decisionsSha256:sha(fs.readFileSync(DEC)),imageSource:'https://archive.org/details/Mishnah_Kaufman_ms'},
-    pointingSummary:stats,text};
+    derivedFrom:{digitalMishnahSha256:D.source&&D.source.diplomaticSha256||null,decisionsSha256:sha(fs.readFileSync(DEC)),marksSha256:fs.existsSync(MF)?sha(fs.readFileSync(MF)):null,imageSource:'https://archive.org/details/Mishnah_Kaufman_ms'},
+    pointingSummary:{...stats,marks:markStats},text};
   const bytes=JSON.stringify(doc,null,2)+'\n',target=path.join(root,'bundled',REL);
   fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,bytes);
   const mf=path.join(root,'bundled/manifest.json'),manifest=JSON.parse(fs.readFileSync(mf,'utf8'));

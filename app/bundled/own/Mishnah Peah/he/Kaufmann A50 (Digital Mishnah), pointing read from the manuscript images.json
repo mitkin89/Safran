@@ -19,11 +19,12 @@
   "direction": "rtl",
   "isSource": true,
   "isPrimary": false,
-  "pointingStatus": "Partial: 2932 vowel signs on 9526 letters; only sub-linear vowels and a few holam/qubbuts were read; dagesh, shin/sin dots and all undecided letters stay unpointed",
+  "pointingStatus": "Partial: 2932 vowel signs, 0 dagesh and 0 shin/sin dots on 9526 letters; undecided letters stay unpointed",
   "sourcePreservation": "Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised",
   "derivedFrom": {
     "digitalMishnahSha256": null,
     "decisionsSha256": "b79c61645a0bdd63358849de65cff3fbc412459c7962137467e8d541709e3ff4",
+    "marksSha256": null,
     "imageSource": "https://archive.org/details/Mishnah_Kaufman_ms"
   },
   "pointingSummary": {
@@ -36,7 +37,13 @@
     "byAuto": 2417,
     "byRule": 137,
     "byModel": 0,
-    "wordsWithDecision": 1691
+    "wordsWithDecision": 1691,
+    "marks": {
+      "dagesh": 0,
+      "shin": 0,
+      "sin": 0,
+      "none": 0
+    }
   },
   "text": [
     [
