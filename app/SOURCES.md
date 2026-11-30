@@ -78,13 +78,14 @@ card only. All vowel decisions moved with their letters. Colours: brown correcti
 note, green script feature. The same labels appear in the Kaufmann, Parma and
 Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
 
-## Kaufmann A50: word cards in Zeraim and Moed
+## Kaufmann A50: interlinear reading and word cards in Zeraim and Moed
 
-The image-pointing Kaufmann editions of all 22 further Zeraim and Moed tractates now have word cards:
-Safran’s own candidate analyses of the Be’eri-based reading edition are carried to each Kaufmann word
-that aligns with the Be’eri word (same consonants, an abbreviation of it, or the same letters apart
-from ו/י); 29,343 of 48,721 words (60 %). The Be’eri reading edition of Moed shows its own word cards
-as well. Candidates only, not reviewed. Builder: `tools/mishnah/build_kaufmann_image_morph_all.cjs`.
+The image-pointing Kaufmann edition is the reading line of the interlinear view in all 23 Zeraim and Moed
+tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
+carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
+carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary
+engine (4,395 further forms). Candidates only, not reviewed. Builder:
+`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`.
 
 ## Vocalized Kaufmann-based Mishnah
 

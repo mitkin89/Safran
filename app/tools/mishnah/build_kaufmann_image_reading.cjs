@@ -1,0 +1,69 @@
+'use strict';
+// Reading-edition data for the image-pointing Kaufmann editions (Zeraim and Moed, 23 tractates):
+// the exact Digital Mishnah Kaufmann units with the vowel signs read from the manuscript images, the
+// Digital Mishnah witness alignment (Kaufmann, Parma, Cambridge) for the interlinear view, and word
+// cards with Safran's own candidate analyses carried to each aligned word position.
+// Output: mishnah-kaufmann-image/<slug>.js and mishnah-kaufmann-image-catalog.js. No Accordance data.
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),vm=require('vm');
+const ROOT=path.resolve(__dirname,'../..');
+const M=require(path.join(ROOT,'mishnah-morph.js'));
+const {VERSION,TRACTATES}=require('./build_kaufmann_image_pointing.cjs');
+const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),clone=x=>JSON.parse(JSON.stringify(x));
+const FIN={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
+const cons=s=>String(s).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]);
+const near=(x,y)=>{const a=cons(x),b=cons(y);if(a===b)return true;if(/['׳’]$/.test(x)&&a.length>=1&&b.startsWith(a))return true;const s=t=>t.replace(/[וי]/g,'');return s(a)===s(b)&&s(a).length>=2;};
+function lcs(a,b){const n=a.length,m=b.length,T=Array.from({length:n+1},()=>new Int32Array(m+1));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)T[i][j]=near(a[i],b[j])?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);const map=new Map();let i=0,j=0;while(i<n&&j<m){if(near(a[i],b[j])){map.set(i,j);i++;j++;}else if(T[i+1][j]>=T[i][j+1])i++;else j++;}return map;}
+const POINTS=/[֑-ׇ]/g;
+const DONOR='manuscript-images';
+const RULE={label:'Analysekandidat; nicht am Kontext geprüft',refs:['Safran: positionsgenaue Kandidatenanalyse (eigene Lexikon-, Präfix-, Paradigmen- und Kontextregeln)']};
+function loadBook(root,title){
+ const cat={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,'mishnah-textcrit-catalog.js'),'utf8'),cat);
+ const item=cat.window.MISHNAH_TEXTCRIT_CATALOG[title],c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,item.file),'utf8'),c);
+ return {item,data:title==='Mishnah Berakhot'?c.window.MISHNAH_TEXTCRIT:c.window.MISHNAH_TEXTCRIT_BOOKS[title]};
+}
+function donorFor(root,title){for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js']){const D=require(path.join(root,f));if(D.sources?.[title])return D;}throw new Error('No candidate analyses for '+title);}
+function buildOne(root,slug){
+ const T=TRACTATES[slug],title=T.title,rel=`own/${title}/he/${VERSION}.json`;
+ const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',rel),'utf8')),textHash=sha(JSON.stringify(doc.text));
+ const {item,data:book}=loadBook(root,title),K=book.witnesses.K,B=donorFor(root,title),bsrc=B.sources[title];
+ const units={},forms=[],chapters=[],index=new Map(),stats={words:0,tokens:0,carried:0,unaligned:0,noAnalysis:0,unitsWithoutPointing:0};
+ const add=f=>{const k=f.key+'\u0000'+(f.donor??'');if(!index.has(k)){index.set(k,forms.length);const{donor,...g}=f;forms.push(g);}return index.get(k);};
+ doc.text.forEach((chapter,ci)=>chapter.forEach((seg,mi)=>{
+  const ref=(ci+1)+':'+(mi+1),u=K.units[ref];if(!u)throw new Error('No Digital Mishnah unit '+title+' '+ref);
+  const pointed=[...String(seg).matchAll(/[א-ת□][א-ת\u0591-\u05c7□'’׳"]*/gu)].map(m=>m[0]);
+  if(pointed.length!==u.words.length||pointed.some((w,i)=>w.replace(POINTS,'')!==u.words[i].text.replace(POINTS,'')))throw new Error('Image text differs from Digital Mishnah words '+title+' '+ref);
+  // Pointed copy of the unit: same words, same gaps between them; offsets recomputed.
+  let off='',at=0;const words=u.words.map((w,i)=>{off+=u.offsetText.slice(at,w.start);const start=off.length;off+=pointed[i];at=w.end;stats.words++;
+   return {...clone(w),start,end:off.length,text:pointed[i],originalWord:w.text,originalStart:w.start,originalEnd:w.end,pointingStatus:pointed[i]!==w.text?'image':'unpointed'};});
+  off+=u.offsetText.slice(at);
+  const{raw,...rest}=u;units[ref]={...clone(rest),text:off.replace(/\s+/g,' ').trim(),offsetText:off,originalOffsetText:u.offsetText,words};
+  const ours=M.tokens(off),docTokens=M.tokens(String(seg));
+  if(ours.length!==docTokens.length||ours.some((t,i)=>t.key!==docTokens[i].key))throw new Error('Token drift '+title+' '+ref);
+  const bIds=bsrc.chapters[ci]?.[mi]||[],map=lcs(ours.map(t=>t.word),bIds.map(id=>B.forms[id].word));
+  (chapters[ci]=chapters[ci]||[])[mi]=ours.map((tk,i)=>{
+   stats.tokens++;const key=M.normalize(tk.word),id=map.has(i)?bIds[map.get(i)]:null,b=id==null?null:B.forms[id];
+   if(b?.analyses?.length){stats.carried++;return add({donor:id,word:tk.word,key,status:b.status,analyses:b.analyses.map(a=>{const{note,...rest}=a;if(note&&!/Be.?eri/i.test(note))rest.note=note;return {...rest,rules:[...new Set([...(a.rules||[]).filter(r=>r!=='kaufmann-pointing-transfer'),'position-candidate'])]};}),hints:b.hints||[],count:1});}
+   if(b)stats.noAnalysis++;else stats.unaligned++;
+   return add({donor:null,word:tk.word,key,status:'unresolved',analyses:[],hints:['Noch keine Bestimmung für dieses Wort.'],count:1});
+  });
+ }));
+ const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
+ const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
+ const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
+  // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
+  interlinearFrom:'mishnah-textcrit',
+  provenance:{pointing:'Vowel signs decided at the Kaufmann A50 page images (tools/mishnah/build_kaufmann_image_pointing.cjs); letters without a decision unpointed.',analysis:'Safran’s own candidate analyses carried to aligned word positions (consonants, abbreviation, or letters apart from ו/י); not reviewed. No Accordance data.',manuscript:'Digital Mishnah Kaufmann transcription, CC BY 4.0'}};
+ const file=`mishnah-kaufmann-image/${slug}.js`,global='MISHNAH_KAUFMANN_IMAGE_'+slug.toUpperCase().replace(/-/g,'_')+'_DATA';
+ fs.writeFileSync(path.join(root,file),'// Generated by tools/mishnah/build_kaufmann_image_reading.cjs; image pointing, witness alignment and candidate analyses, not reviewed.\n(function(D){if(typeof module!=="undefined"&&module.exports)module.exports=D;else window.'+global+'=D;})('+JSON.stringify(out)+');\n');
+ return {item:{file,global,versionTitle:VERSION,rel,textHash,chapters:doc.text.length},stats};
+}
+function build({root=ROOT}={}){
+ fs.mkdirSync(path.join(root,'mishnah-kaufmann-image'),{recursive:true});
+ const catalog={},summary={};
+ for(const slug of Object.keys(TRACTATES)){const{item,stats}=buildOne(root,slug);catalog[TRACTATES[slug].title]=item;summary[TRACTATES[slug].title]=stats;}
+ fs.writeFileSync(path.join(root,'mishnah-kaufmann-image-catalog.js'),'// Generated by tools/mishnah/build_kaufmann_image_reading.cjs.\nwindow.MISHNAH_KAUFMANN_IMAGE_CATALOG='+JSON.stringify(catalog)+';\n');
+ return summary;
+}
+if(require.main===module){const s=build(),t={};for(const v of Object.values(s))for(const[k,n]of Object.entries(v))t[k]=(t[k]||0)+n;console.log(JSON.stringify({total:t}));}
+module.exports={build,DONOR};

@@ -16,13 +16,14 @@ function create(host){
  const DERIVED_VERSION="Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",DERIVED_LABEL="Digital Mishnah · Punktierung nach Be’eri · teilweise/offen";
  const ACCORDANCE_VERSION='Kaufmann A50 (Digital Mishnah), provisional Accordance pointing',ACCORDANCE_LABEL='Digital Mishnah · vorläufige Accordance-Punktierung · nicht am Manuskript geprüft';
  const SCAFFOLD_VERSION='Kaufmann A50 (Digital Mishnah), diplomatic scaffold';
- const workingVersion=v=>v===ACCORDANCE_VERSION||v===SCAFFOLD_VERSION;
+ const IMAGE_VERSION='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images';
+ const workingVersion=v=>v===ACCORDANCE_VERSION||v===SCAFFOLD_VERSION||v===IMAGE_VERSION;
  const derivedVersion=v=>v===DERIVED_VERSION||workingVersion(v);
- const readingLabel=v=>v===SCAFFOLD_VERSION?'Digital Mishnah · Kaufmann · ohne ergänzte Punktierung':v===ACCORDANCE_VERSION?ACCORDANCE_LABEL:v===DERIVED_VERSION?DERIVED_LABEL:'Kaufmann · vokalisierte Lesefassung';
+ const readingLabel=v=>v===IMAGE_VERSION?'Kaufmann · Punktierung nach den Handschriftenbildern':v===SCAFFOLD_VERSION?'Digital Mishnah · Kaufmann · ohne ergänzte Punktierung':v===ACCORDANCE_VERSION?ACCORDANCE_LABEL:v===DERIVED_VERSION?DERIVED_LABEL:'Kaufmann · vokalisierte Lesefassung';
  const preferredViews=new WeakSet();
  const VERSION="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri";
- const accordanceItem=title=>window.MISHNAH_ACCORDANCE_CATALOG?.[title]||window.MISHNAH_KAUFMANN_KODASHIM_CATALOG?.[title];
- const isReadingEntry=e=>e?.versionTitle===VERSION||e?.title==='Mishnah Berakhot'&&derivedVersion(e?.versionTitle)||workingVersion(e?.versionTitle)&&!!accordanceItem(e?.title)&&accordanceItem(e.title).versionTitle===e.versionTitle&&e.rel===accordanceItem(e.title).rel;
+ const accordanceItem=(title,version)=>{const all=[window.MISHNAH_ACCORDANCE_CATALOG?.[title],window.MISHNAH_KAUFMANN_KODASHIM_CATALOG?.[title],window.MISHNAH_KAUFMANN_IMAGE_CATALOG?.[title]].filter(Boolean);return version?all.find(i=>(i.versionTitle||ACCORDANCE_VERSION)===version)||null:all[0]||null;};
+ const isReadingEntry=e=>e?.versionTitle===VERSION||e?.title==='Mishnah Berakhot'&&derivedVersion(e?.versionTitle)||workingVersion(e?.versionTitle)&&!!accordanceItem(e?.title,e?.versionTitle)&&e.rel===accordanceItem(e.title,e.versionTitle).rel;
  const readings=()=>getView()?.group?.versions.filter(isReadingEntry)||[];
  const reading=()=>readings().find(e=>workingVersion(e.versionTitle)&&getView()?.selected.has(e.rel))||readings().find(e=>getView()?.selected.has(e.rel))||readings().find(e=>workingVersion(e.versionTitle))||readings().find(e=>e.versionTitle===VERSION)||readings()[0];
  const hasReading=()=>readings().some(e=>getView()?.selected.has(e.rel));
