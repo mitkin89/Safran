@@ -123,7 +123,7 @@ function splitFootnotes(html) {
   return { main, notes };
 }
 
-const ALLOWED_TAGS = ['b', 'i', 'em', 'strong', 'small', 'big', 'sup', 'sub', 'br', 'u', 'span'];
+const ALLOWED_TAGS = ['b', 'i', 'em', 'strong', 'small', 'big', 'sup', 'sub', 'br', 'u', 'span', 'table', 'tr', 'th', 'td']; // Tabellen ohne Attribute (z. B. Löw, Flora der Juden)
 // Nur einfache Formatierungs-Tags durchlassen; alle anderen Tags und alle Attribute entfernen
 function cleanHtml(s) {
   let links = 0; // offene, erlaubte <a class="aref">

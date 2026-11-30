@@ -3436,11 +3436,11 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
-  const AP_ALL = { commentary: 1, parallels: 1, legends: 1, krauss: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
+  const AP_ALL = { commentary: 1, parallels: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
   let krOl, krIdx = null; // Gliederung von Krauss (wird beim ersten Bedarf geladen)
   function krLabel(ref) { // „Talmudische Archäologie 12:3“ -> { t: '12. Bett (S. 64)', head: 'I. Wohnung und Hausgerät', par: 3 }
     if (!krOl) return null;
@@ -3448,6 +3448,15 @@
     const m = String(ref).slice(window.Passage.KRAUSS.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
     const k = +m[1] * 100000 + +(m[2] || 1); let hit = null;
     for (const e of krIdx) { if (e[0] <= k) hit = e; else break; }
+    return hit ? { t: hit[1], head: hit[2], par: m[2] || '1' } : null;
+  }
+  let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
+  function loLabel(ref) { // „Flora der Juden 5:117“ -> { t: '5. Weinstock. (S. 67)', head: 'Ampelidaceae', par: 117 }
+    if (!loOl) return null;
+    if (!loIdx) { loIdx = []; for (const s of loOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) loIdx.push([+m[1] * 100000 + +m[2], it.text, s.head]); } loIdx.sort((a, b) => a[0] - b[0]); }
+    const m = String(ref).slice(window.Passage.LOEW.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
+    const k = +m[1] * 100000 + +(m[2] || 1); let hit = null;
+    for (const e of loIdx) { if (e[0] <= k) hit = e; else break; }
     return hit ? { t: hit[1], head: hit[2], par: m[2] || '1' } : null;
   }
   const AP_LKCATS = { parallels: ['tanakh', 'parallelstellen', 'second temple', 'targum'], rabbinic: ['talmud', 'midrash', 'mishnah', 'tosefta'], halakhah: ['halakhah', 'responsa'] };
@@ -3675,6 +3684,12 @@
       boxes.krauss = cl.krauss.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
         .map(x => { const k = krLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head].filter(Boolean).join(' · '), false); }); // das Porträt steht im Kopf des Fachs
     }
+    { // Löw, Flora der Juden: Pflanze bzw. Abschnitt (aus der Gliederung) und Absatz
+      if (cl.loew.length && loOl === undefined) { loOl = null; outlineUI.olOwn(P.LOEW).then(o => { loOl = o || null; loIdx = null; if (o) apSoon(); }).catch(() => {}); }
+      const pos = r => { const m = String(r).slice(P.LOEW.length + 1).match(/^(\d+):?(\d+)?/); return m ? [+m[1], +(m[2] || 1)] : [0, 0]; };
+      boxes.loew = cl.loew.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
+        .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
+    }
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();
@@ -3700,10 +3715,10 @@
     const wait = { stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
     nav.hidden = true; nav.replaceChildren();
     const overviewSections = P.BOXES.filter(b => b !== 'words' && b !== 'dicts');
-    overviewSections.splice(overviewSections.indexOf('krauss') + 1, 0, 'dicts');
+    overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
-      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items) : apList(items)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
+      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : b === 'loew' && apPic('Löw, Die Flora') ? apPic('Löw, Die Flora') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items) : apList(items)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
     }).join('') + (whole ? `<p class="muted apMode">${esc(I18N.t(page ? 'Ganze Seite – ein Klick auf eine Segmentnummer zeigt nur dieses Segment.' : 'Ganzes Kapitel – ein Klick auf eine Versnummer zeigt nur diesen Vers.'))}</p>` : '') + `<p id="apNone" class="muted" hidden>${esc(I18N.t('Zu dieser Stelle ist nichts verzeichnet.'))}</p>`
       + (linksUI.linksReady ? '' : `<p class="muted apHint">${esc(I18N.t('Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.'))}</p>`);
     $('#apNone').hidden = $$('#apBody .apBox').some(x => !x.hidden);
@@ -3757,7 +3772,9 @@
     if (b === 'topics') { $('#tpBtn').click(); return; }
     if (b === 'outline') { if ($('#outlinePanel').hidden) $('#olBtn').click(); return; }
     if (b === 'notes') { showTab('notes'); return; }
-    if (b === 'krauss') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.KRAUSS; linksUI.renderLinkPanel(); return; } // Krauss: Verknüpfungs-Fenster nach dem Titel gefiltert
+    if (b === 'krauss') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.KRAUSS; linksUI.renderLinkPanel(); return; }
+    if (b === 'loew') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.LOEW; linksUI.renderLinkPanel(); return; } // Löw: Verknüpfungs-Fenster nach dem Titel gefiltert
+    // Krauss: Verknüpfungs-Fenster nach dem Titel gefiltert
     linksUI.lkVerse = v; $('#lkFilter').value = ''; linksUI.renderLinkPanel(); // Verknüpfungs-Fenster zum Vers, an der passenden Gruppe
     const want = AP_LKCATS[b];
     const d = b === 'legends' ? $('#lkBody > details.lkLeg') : want ? $$('#lkBody > details[data-c]').find(x => want.includes(x.dataset.c)) : $$('#lkBody > details[data-c]').find(x => ![].concat(...Object.values(AP_LKCATS), 'commentary').includes(x.dataset.c));

@@ -42,6 +42,7 @@ window.PORTRAITS = [
   // Wörterbücher
   { match: 'Levy', img: 'levy.jpg', name: 'Jacob Levy (1819–1892)' },
   { match: 'Krauss', img: 'krauss.jpg', name: 'Samuel Krauss (1866–1948)' },
+  { match: 'Löw, Die Flora', img: 'loew.jpg', name: 'Immanuel Löw (1854–1944)' },
   { match: 'Hamburger', img: 'hamburger.jpg', name: 'Jacob Hamburger (1826–1911)' },
   { match: 'Gesenius', img: 'gesenius.jpg', name: 'Wilhelm Gesenius (1786–1842)' },
   { match: 'Jastrow', img: 'jastrow.jpg', name: 'Marcus Jastrow (1829–1903)' },
