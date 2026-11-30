@@ -40,16 +40,21 @@ function buildOne(root,slug){
   const ours=M.tokens(off),docTokens=M.tokens(String(seg));
   if(ours.length!==docTokens.length||ours.some((t,i)=>t.key!==docTokens[i].key))throw new Error('Token drift '+title+' '+ref);
   const bIds=bsrc.chapters[ci]?.[mi]||[],map=lcs(ours.map(t=>t.word),bIds.map(id=>B.forms[id].word));
+  // Context (Segal §§379–381; Pérez Fernández Unit 11.2–5): a masculine singular noun without article,
+  // directly followed by a noun (not adjective, not ו-joined), stands in the construct state.
+  const analysesAt=i=>{const id=map.has(i)?bIds[map.get(i)]:null;return id==null?[]:B.forms[id].analyses||[];};
+  const headOnlyNoun=aa=>aa.length&&aa.every(a=>{const p=a.morph.slice(1).split('/'),last=p.filter(x=>/^[NAVP]/.test(x)).at(-1)||'';return /^N[cp]/.test(last)&&!p.includes('Td')&&!/^C/.test(p[0]);});
+  const toConstruct=(a,next)=>{const p=a.morph.slice(1).split('/'),k=p.length-1;if(k<0||!/^Nc[mb]sa$/.test(p[k])||p.includes('Td')||/^S/.test(p[k]))return a;if(process.env.NO_CTX||!headOnlyNoun(next))return a;p[k]=p[k].slice(0,4)+'c';return {...a,morph:'H'+p.join('/'),rules:[...new Set([...(a.rules||[]),'context-construct'])]};};
   (chapters[ci]=chapters[ci]||[])[mi]=ours.map((tk,i)=>{
    stats.tokens++;const key=M.normalize(tk.word),id=map.has(i)?bIds[map.get(i)]:null,b=id==null?null:B.forms[id];
-   if(b?.analyses?.length){stats.carried++;return add({donor:id,word:tk.word,key,status:b.status,analyses:b.analyses.map(a=>{const{note,...rest}=a;if(note&&!/Be.?eri/i.test(note))rest.note=note;return {...rest,rules:[...new Set([...(a.rules||[]).filter(r=>r!=='kaufmann-pointing-transfer'),'position-candidate'])]};}),hints:b.hints||[],count:1});}
+   if(b?.analyses?.length){stats.carried++;const next=analysesAt(i+1),ctx=b.analyses.map(a=>toConstruct(a,next)),changed=ctx.some((a,k)=>a!==b.analyses[k]);if(changed)stats.contextConstruct=(stats.contextConstruct||0)+1;return add({donor:changed?id+'c':id,word:tk.word,key,status:b.status,analyses:ctx.map(a=>{const{note,...rest}=a;if(note&&!/Be.?eri/i.test(note))rest.note=note;return {...rest,rules:[...new Set([...(a.rules||[]).filter(r=>r!=='kaufmann-pointing-transfer'),'position-candidate'])]};}),hints:b.hints||[],count:1});}
    if(b)stats.noAnalysis++;else stats.unaligned++;
    return add({donor:null,word:tk.word,key,status:'unresolved',analyses:[],hints:['Noch keine Bestimmung für dieses Wort.'],count:1});
   });
  }));
  const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
  const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
- const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
  const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
   // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
   interlinearFrom:'mishnah-textcrit',

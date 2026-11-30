@@ -85,7 +85,7 @@ tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word be
 carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
 carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary
 engine (4,395 further forms). Candidates only, not reviewed. Builder:
-`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`.
+`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammar rules after Segal and Pérez Fernández: no singular in -י with a 3rd-plural suffix for words ending in -ים/-ין (Segal §§71–72; PF Unit 4.4–9); construct state for an article-less masculine noun before a noun (Segal §§379–381; PF Unit 11.2–5).
 
 ## Vocalized Kaufmann-based Mishnah
 

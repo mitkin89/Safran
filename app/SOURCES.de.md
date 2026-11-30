@@ -92,7 +92,7 @@ Seraim und Moed die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah
 stehen Wort für Wort darunter. Ihre Wörter haben Wortkarten mit Safrans eigenen Bestimmungsvorschlägen
 an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Safrans Regel- und
 Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:
-`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`.
+`tools/mishnah/build_kaufmann_image_reading.cjs`, `tools/mishnah-morph/supplement-moed.cjs`. Grammatikregeln nach Segal und Pérez Fernández: kein Singular auf -י mit Suffix der 3. Pl. bei Wörtern auf -ים/-ין (Segal §§71–72; PF Unit 4.4–9); Status constructus für ein artikelloses maskulines Nomen vor einem Nomen (Segal §§379–381; PF Unit 11.2–5).
 
 ## Vokalisierte Kaufmann-Mischna
 
