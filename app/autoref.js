@@ -54,6 +54,18 @@ Object.entries({ 'jesaia': 'Isaiah', 'jesaias': 'Isaiah', 'jesai': 'Isaiah', 'je
   'i chronik': 'I Chronicles', 'ii chronik': 'II Chronicles', 'i chr': 'I Chronicles', 'ii chr': 'II Chronicles', 'i könige': 'I Kings', 'ii könige': 'II Kings', 'i könig': 'I Kings', 'ii könig': 'II Kings', 'i samuel': 'I Samuel', 'ii samuel': 'II Samuel', 'i chronica': 'I Chronicles', 'ii chronica': 'II Chronicles',
   '1 m': 'Genesis', '2 m': 'Exodus', '3 m': 'Leviticus', '4 m': 'Numbers', '5 m': 'Deuteronomy',
   '1 sam': 'I Samuel', '2 sam': 'II Samuel', '1 kön': 'I Kings', '2 kön': 'II Kings', '1 könige': 'I Kings', '2 könige': 'II Kings', '1 chron': 'I Chronicles', '2 chron': 'II Chronicles', '1 chronik': 'I Chronicles', '2 chronik': 'II Chronicles' }).forEach(([k, v]) => { if (v && !ALIAS.has(k)) ALIAS.set(k, v); });
+// weitere Schreibweisen: Hirsch/ADRN („1. B. M. 15, 1“), Philippson („2 Mr.“, „Schel.“, „Jehosch.“), Wünsche („1 Reg.“, „Thren.“), Graetz („Numeri“, „I. Makkab.“)
+['1', '2', '3', '4', '5', 'i', 'ii', 'iii', 'iv', 'v'].forEach((n, k) => { const b = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'][k % 5]; for (const x of ['b. m', 'mr', 'mo']) if (!ALIAS.has(n + ' ' + x)) ALIAS.set(n + ' ' + x, b); });
+Object.entries({ 'schel': 'Proverbs', 'sprch': 'Proverbs', 'sprchw': 'Proverbs', 'sprichw': 'Proverbs', 'proverb': 'Proverbs', 'jehosch': 'Joshua', 'jecheskl': 'Ezekiel', 'jecheśk': 'Ezekiel', 'hesek': 'Ezekiel', 'jesek': 'Ezekiel', 'esek': 'Ezekiel', 'hesk': 'Ezekiel',
+  'secharj': 'Zechariah', 'sechari': 'Zechariah', 'sachar': 'Zechariah', 'chabak': 'Habakkuk', 'jerm': 'Jeremiah', 'jesaj': 'Isaiah', 'jeschaj': 'Isaiah', 'nechem': 'Nehemiah', 'nechemj': 'Nehemiah', 'zephan': 'Zephaniah',
+  'michah': 'Micah', 'nachum': 'Nahum', 'hagg': 'Haggai', 'male': 'Malachi', 'malea': 'Malachi', 'malach': 'Malachi', 'obad': 'Obadiah', 'danij': 'Daniel', 'cantic': 'Song of Songs', 'hohesl': 'Song of Songs', 'hoheslb': 'Song of Songs',
+  'levitic': 'Leviticus', 'deuteron': 'Deuteronomy', 'deuteronom': 'Deuteronomy', 'deuteronomium': 'Deuteronomy', 'deutron': 'Deuteronomy', 'numeri': 'Numbers', 'thren': 'Lamentations',
+  '1 reg': 'I Kings', '2 reg': 'II Kings', 'i reg': 'I Kings', 'ii reg': 'II Kings', '1 sch': 'I Samuel', '2 sch': 'II Samuel',
+  // Apokryphen und Pseudepigraphen (eigene Texte in Safran)
+  'weish': 'The Wisdom of Solomon', 'tob': 'Book of Tobit', 'sir': 'Ben Sira', 'bar': 'Das Buch Baruch', 'hen': 'Das Buch Henoch', 'henoch': 'Das Buch Henoch', 'judith': 'Book of Judith',
+  '1 makkab': 'The Book of Maccabees I', 'i makkab': 'The Book of Maccabees I', '1 makk': 'The Book of Maccabees I', 'i makk': 'The Book of Maccabees I', '1 macc': 'The Book of Maccabees I',
+  '2 makkab': 'The Book of Maccabees II', 'ii makkab': 'The Book of Maccabees II', '2 makk': 'The Book of Maccabees II', 'ii makk': 'The Book of Maccabees II', '2 macc': 'The Book of Maccabees II' }).forEach(([k, v]) => { if (!ALIAS.has(k)) ALIAS.set(k, v); });
+['2 hen', 'ii hen', '2 henoch', 'ii henoch', '3 hen', '3 henoch', 'slav hen', '3 reg', '4 reg', 'iii reg', 'iv reg'].forEach(k => ALIAS.set(k, '')); // anderes Werk / andere Zählung: nicht verlinken
 // hebräische Namen
 const HE = {
   'בראשית': 'Genesis', 'שמות': 'Exodus', 'ויקרא': 'Leviticus', 'במדבר': 'Numbers', 'דברים': 'Deuteronomy', 'יהושע': 'Joshua', 'שופטים': 'Judges',
@@ -169,8 +181,8 @@ function folios(text, matches) {
 const JNUM = '([IVXL]{1,5}|\\d{1,2})';
 const JSEP = '\\s*[,.]?\\s*';
 const JOS_ANT = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:Antt?|Antiqu?|Antiquit|Alterth|Altert|Jüd\\.?\\s*Altert)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
-const JOS_BJ = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:B\\.\\s?J|BJ|Bell\\.?\\s?Jud|Bellum|Jüd\\.?\\s*Krieg)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
-const JOS_AP = new RegExp('(?<![\\p{L}\\d])(?:(?:Jos(?:eph)?\\.?,?\\s*)?(?:c|cont|contra)\\.?\\s*Ap(?:ion)?|Jos(?:eph)?\\.?\\s*Ap(?:ion)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?![\\d\\p{L}])', 'gu');
+const JOS_BJ = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:B\\.\\s?J|BJ|Bell\\.?\\s?Jud|Bellum|[Jj]üd(?:\\.|ischer?)?\\s*Kr(?:ieg)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
+const JOS_AP = new RegExp('(?<![\\p{L}\\d])(?:(?:Jos(?:eph)?\\.?,?\\s*)?(?:c|cont|contra)\\.?\\s*Ap(?:ion(?:em)?)?|Jos(?:eph)?\\.?\\s*Ap(?:ion)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?![\\d\\p{L}])', 'gu');
 const jnum = x => (/^[IVXL]+$/.test(x) ? roman(x) : +x);
 function josephus(text, matches) {
   let m;
