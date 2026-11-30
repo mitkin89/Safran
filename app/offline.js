@@ -37,7 +37,10 @@ function relPathOf(e) {
 
 // Versionen, die Safran nie zeigt und nie lädt (bereits geladene werden beim Start gelöscht)
 const BLOCKED_VERSIONS = [/William Grayson/i];
-const isBlocked = e => !!e && !e.own && BLOCKED_VERSIONS.some(r => r.test(String(e.versionTitle || '')));
+// Talmud Bavli: die Sefaria-Fassung mit dem bloßen Titel „German [de]“ enthält keinen Text (leere Spalte neben Goldschmidt)
+const BLOCKED_BAVLI = /^German(?:\s*\[de\])?$/i;
+const isBlocked = e => !!e && !e.own && (BLOCKED_VERSIONS.some(r => r.test(String(e.versionTitle || ''))) ||
+  (BLOCKED_BAVLI.test(String(e.versionTitle || '').trim()) && (e.categories || []).includes('Bavli')));
 
 function buildGroups(catalog) {
   const map = new Map();
