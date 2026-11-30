@@ -76,9 +76,11 @@ Punktator), vom Punktator vorausgesetzte Buchstaben, getilgte Buchstaben,
 Abkürzungen mit Auflösung, Zeilenfüller (keine Wörter), Beschädigungen, Lücken,
 unsichere Lesungen, Anmerkungen der Bearbeiter (englisch, wie transkribiert),
 Ligaturen und andere Buchstabenformen, Freiräume und Zahlzeichen. Im Lesetext
-steht die korrigierte Fassung. Wörter, die das TEI an einem überschriebenen
-Buchstaben trennte (אד ם), sind zusammengeführt (Kaufmann 909, Parma 51,
-Cambridge 7); alle Vokalentscheidungen sind mit ihren Buchstaben umgezogen.
+steht die korrigierte Fassung. Wörter, die das TEI durch bloße Zeilenformatierung trennte (אד ם, ישרא ל),
+sind zusammengeführt (1.248 Stellen; jede gegen die Be’eri-Wortformen geprüft,
+53 bleiben Wortgrenze); Umstellungszeichen und alternative Buchstaben (ס/ם)
+stehen nur auf der Karte. Alle Vokalentscheidungen sind mit ihren Buchstaben
+umgezogen.
 Farben: braun Korrektur, grau Beschädigung, blau Abkürzung, violett Anmerkung,
 grün Schriftbefund. Dieselben Bezeichnungen stehen in den Vergleichszeilen von
 Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.

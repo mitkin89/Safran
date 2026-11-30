@@ -71,9 +71,10 @@ the pointer), letters implied by the pointer, deleted letters, abbreviations
 with their expansion, line fillers (not words), damage, gaps, uncertain
 readings, the editors’ notes (in English, as transcribed), ligatures and other
 letter forms, blank spaces and numerals. The reading text keeps the corrected
-version. Words that the TEI split at an overwritten letter (אד ם) are joined
-(Kaufmann 909, Parma 51, Cambridge 7); all vowel decisions moved with their
-letters. Colours: brown correction, grey damage, blue abbreviation, violet
+version. Words that the TEI split by mere line layout (אד ם, ישרא ל) are joined
+(1,248 places, each checked against the Be’eri word forms; 53 stay word
+boundaries); transposition marks and alternative letters (ס/ם) appear on the
+card only. All vowel decisions moved with their letters. Colours: brown correction, grey damage, blue abbreviation, violet
 note, green script feature. The same labels appear in the Kaufmann, Parma and
 Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
 

@@ -1,16 +1,16 @@
 {
   "source": "https://archive.org/details/Mishnah_Kaufman_ms",
   "diplomaticSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
-  "targetTextHash": "80a186e07675b0f853501c01bb627128ea63419ae0930d941b42f025a6f97fe1",
+  "targetTextHash": "c28c23e763e826ee799256566fc9ddfcbfe791d663f5978095fb6de3c3acf655",
   "locationMethod": "Original TEI pb/cb/lb markers; source location alone is not image verification",
   "reviewMethod": "AI visual readings with explicit uncertainty; no automatic textual, pointing or morphological changes",
   "summary": {
-    "sourceWords": 2163,
+    "sourceWords": 2162,
     "sourceUnits": 57,
     "imagePages": 8,
     "reviewPages": 8,
     "statuses": {
-      "uncertain": 1918,
+      "uncertain": 1917,
       "clear": 245
     }
   },
@@ -66,10 +66,10 @@
     },
     "003r": {
       "lines": 48,
-      "words": 277,
+      "words": 276,
       "statuses": {
         "clear": 51,
-        "uncertain": 226,
+        "uncertain": 225,
         "not-visible": 0
       },
       "limitations": [

@@ -18,8 +18,8 @@ test('rejects changed offsets, foreign scope, source mutations and broken card o
  f=fixture();let r=B.buildBook(f,binding);r.data.units['1:1'].words[0].flags.push('del');assert.throws(()=>B.validate(r.data,f),/source core changed/);
  r=B.buildBook(f,binding);r.data.sourceWordCards[0].formIds=[2];assert.throws(()=>B.validate(r.data,f),/word-card owner/);
 });
-test('full eleven-book build has 582 unchanged units and 30907 source cards, all morphology unresolved',()=>{
- const built=B.buildAll();assert.equal(built.audit.summary.books,11);assert.equal(built.audit.summary.units,582);assert.equal(built.audit.summary.sourceWords,30907);assert.equal(built.audit.summary.lexicalForms,30884);
+test('full eleven-book build has 582 unchanged units and 30870 source cards, all morphology unresolved',()=>{
+ const built=B.buildAll();assert.equal(built.audit.summary.books,11);assert.equal(built.audit.summary.units,582);assert.equal(built.audit.summary.sourceWords,30870);assert.equal(built.audit.summary.lexicalForms,30847);
  for(const r of built.results){assert.equal(r.audit.sourceUnitsSha256,r.audit.scaffoldUnitsSha256);assert.equal(r.data.forms.every(f=>f.status==='unresolved'&&!f.analyses.length),true);assert.equal(r.item.integrated,false);assert.equal(B.sourceCore(r.data),r.audit.sourceCoreSha256);}
 });
 test('writes only own scaffold modules/catalog/audit, leaving integration files untouched',t=>{

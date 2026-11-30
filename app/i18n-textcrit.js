@@ -344,5 +344,6 @@
   "Korrektur oder Nachtrag": "Correction or addition",
   "Beschädigung oder unsichere Lesung": "Damage or uncertain reading",
   "Anmerkung der Bearbeiter": "Editors’ note",
-  "Schriftbefund (Ligatur, Füller, Zahlzeichen …)": "Script feature (ligature, filler, numeral …)"
+  "Schriftbefund (Ligatur, Füller, Zahlzeichen …)": "Script feature (ligature, filler, numeral …)",
+  "Mehrere mögliche Buchstaben (der erste steht im Text)": "Several possible letters (the first is in the text)"
 });

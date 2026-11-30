@@ -27,9 +27,9 @@ Verwenden eines Vergleichs geprüft.
 
 | Zeuge | Quellenpositionen | an Basis gebunden | Zusätze | Lückenpositionen | Quellenkommentar | offen |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Digital-Mishnah-Kaufmann | 187.184 | 185.053 | 1.988 | 125 | 16 | 2 |
-| Parma | 190.781 | 183.638 | 3.268 | 54 | 3.773 | 48 |
-| Cambridge | 185.612 | 180.358 | 5.202 | 41 | 0 | 11 |
+| Digital-Mishnah-Kaufmann | 186.955 | 184.833 | 1.979 | 125 | 16 | 2 |
+| Parma | 190.639 | 183.504 | 3.261 | 54 | 3.773 | 47 |
+| Cambridge | 185.585 | 180.338 | 5.195 | 41 | 0 | 11 |
 
 Die Zahlen beschreiben automatische Platzierungen, keine philologische
 Gewissheit. Zusätze haben hier kein Gegenstück im automatischen Vergleich.

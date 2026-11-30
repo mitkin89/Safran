@@ -5,7 +5,7 @@ the diplomatic text, existing pointing, morphology or lexical glosses.
 """
 from pathlib import Path
 import copy,gzip,hashlib,json,os,re,subprocess,xml.etree.ElementTree as ET
-from build import join_overwrites
+from build import apply_joins,joins,_alternatives,XI as _XI
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
@@ -35,7 +35,7 @@ def locations(xml,units):
             else:state['unnumberedLine']=True
     def unit(ab,ref):
         # Same word segmentation as build.extract: overwrite corrections do not split a word.
-        if os.environ.get('MISHNAH_NO_JOIN')!='1':ab=join_overwrites(ab)
+        if os.environ.get('MISHNAH_NO_JOIN')!='1':ab=apply_joins(ab,joins().get(ab.get(_XI),[]))
         chars=[];positions=[]
         def emit(s):chars.extend(s);positions.extend([copy.copy(state) for _ in s])
         def walk(e):
@@ -45,6 +45,7 @@ def locations(xml,units):
                 chosen=next((c for name in ['abbr','orig','sic'] for c in e if tag(c)==name),None)
                 if chosen is None:raise ValueError('Unclassified choice')
                 walk(chosen);return
+            if _alternatives(e) and os.environ.get('MISHNAH_KEEP_ALT')!='1':emit(''.join(e[0].itertext()).strip());return
             if t=='gap':emit('□');return
             if t in ['lb','cb','pb']:
                 mark(e)

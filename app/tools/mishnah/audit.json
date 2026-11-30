@@ -7,9 +7,9 @@
   },
   "interlinear": {
     "P": {
-      "words": 2171,
-      "aligned": 2124,
-      "insertions": 47,
+      "words": 2160,
+      "aligned": 2116,
+      "insertions": 44,
       "positionedGaps": 0,
       "sourceNotes": 0,
       "open": 0,
@@ -25,7 +25,7 @@
       "reviewed": 0
     }
   },
-  "records": 620,
+  "records": 622,
   "uncertain": 52,
   "annotations": {
     "K": 128,

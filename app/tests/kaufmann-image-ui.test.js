@@ -1,9 +1,9 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),D=require('../mishnah-kaufmann-berakhot-data'),E=require('../mishnah-kaufmann-image-data'),M=require('../mishnah-morph');
 const sandbox={window:{},URL};vm.runInNewContext(fs.readFileSync(require.resolve('../library-mishnah-morph'),'utf8'),sandbox);const UI=sandbox.window.LibraryMishnahMorph;
-test('all 2164 lexical cards resolve exactly 2163 diplomatic image positions including split abbreviation',()=>{
+test('all 2163 lexical cards resolve exactly 2162 diplomatic image positions including split abbreviation',()=>{
  const ids=[];for(const u of Object.values(D.units))for(const token of M.tokens(u.offsetText)){const bound=UI.sourceWord(u,token);assert(bound);assert(E.words[bound.id]);ids.push(bound.id);}
- assert.equal(ids.length,2164);assert.equal(new Set(ids).size,2163);
+ assert.equal(ids.length,2163);assert.equal(new Set(ids).size,2162);
  const u=D.units['8:6'],ts=M.tokens(u.offsetText),a=UI.sourceWord(u,ts[9]),b=UI.sourceWord(u,ts[10]),next=UI.sourceWord(u,ts[11]);assert.equal(a.id,b.id);assert.equal(next.index,a.index+1);
 });
 test('image evidence requires the exact derived source and manuscript fingerprint',()=>{

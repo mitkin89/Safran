@@ -2,12 +2,12 @@
   "edition": "Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",
   "source": {
     "rel": "own/Mishnah Berakhot/he/Kaufmann A50 (Digital Mishnah), vocalized after Be'eri.json",
-    "textHash": "80a186e07675b0f853501c01bb627128ea63419ae0930d941b42f025a6f97fe1",
+    "textHash": "c28c23e763e826ee799256566fc9ddfcbfe791d663f5978095fb6de3c3acf655",
     "versionTitle": "Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",
     "donorTextHash": "eed07ea0084761b208e406d581924f88eca4379dbc6c720889a37a70ecb40337",
     "donorRel": "own/Mishnah Berakhot/he/Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri.json",
     "diplomaticSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
-    "alignmentSha256": "ada3ec9025e30f332c15d21ed8c967b5cffde3eb3eded1d74cc73896107f145d",
+    "alignmentSha256": "8456141f47f6fd5e78fd61a97a63f7e8d0dfe22c45ce0a87fb8961df24532e1f",
     "witnessSha256": {
       "D": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "P": "b0b2c7b8e76ae49579b909ef3587cf0ddc6c9429965e2ab3badb1a4b926256c0",
@@ -17,23 +17,23 @@
     "transferred": true
   },
   "sourceSummary": {
-    "totalWords": 2163,
+    "totalWords": 2162,
     "transferredWords": 1621,
-    "openWords": 542,
+    "openWords": 541,
     "chapters": 9,
     "mishnayot": 57,
     "meaning": "Technical candidate transfer; no philological validation and no Accordance vowel approval implied"
   },
   "originalFiles": {
-    "diplomatic": "e48c991552f20d83a1f6656d451f0ce9d745d196a4bc9807a5724ba1bb4f68c7",
-    "alignment": "ada3ec9025e30f332c15d21ed8c967b5cffde3eb3eded1d74cc73896107f145d",
+    "diplomatic": "e89a2ff64db3f37f8a2f5866fb20b14318866a4a0a349ebc08d8db9db8398aae",
+    "alignment": "8456141f47f6fd5e78fd61a97a63f7e8d0dfe22c45ce0a87fb8961df24532e1f",
     "donor": "8cc9a3b8692e0082a4ab1503aace1875da44d76406d63d4e1851b3436a4cf5d7"
   },
   "openReasons": {
     "Non-pointing characters differ": 361,
-    "diplomatic-annotation:add": 74,
-    "word-group-or-missing-counterpart": 72,
-    "diplomatic-annotation:add,del": 7,
+    "diplomatic-annotation:add": 73,
+    "word-group-or-missing-counterpart": 70,
+    "diplomatic-annotation:add,del": 8,
     "diplomatic-annotation:add,choice": 2,
     "unit-has-source-damage-or-uncertainty": 38,
     "diplomatic-annotation:del": 6
@@ -1865,27 +1865,16 @@
       "id": "S07326.1.1.4.4/word/27",
       "targetRef": "4:4",
       "targetWordIndex": 27,
-      "originalWord": "ה",
+      "originalWord": "העיבור",
       "donorWord": "הָעִבּוּר",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
       "id": "S07326.1.1.4.4/word/28",
       "targetRef": "4:4",
       "targetWordIndex": 28,
-      "originalWord": "עיבור",
-      "donorWord": "הָעִבּוּר",
-      "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
-      ]
-    },
-    {
-      "id": "S07326.1.1.4.4/word/29",
-      "targetRef": "4:4",
-      "targetWordIndex": 29,
       "originalWord": "צורכיהם",
       "donorWord": "צָרְכֵיהֶם",
       "reasons": [
@@ -1893,9 +1882,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.4.4/word/30",
+      "id": "S07326.1.1.4.4/word/29",
       "targetRef": "4:4",
-      "targetWordIndex": 30,
+      "targetWordIndex": 29,
       "originalWord": "מלפניך",
       "donorWord": "לְפָנֶיךָ",
       "reasons": [
@@ -1903,9 +1892,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.4.4/word/33",
+      "id": "S07326.1.1.4.4/word/32",
       "targetRef": "4:4",
-      "targetWordIndex": 33,
+      "targetWordIndex": 32,
       "originalWord": "ייי",
       "donorWord": "יי",
       "reasons": [
@@ -1913,9 +1902,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.4.4/word/35",
+      "id": "S07326.1.1.4.4/word/34",
       "targetRef": "4:4",
-      "targetWordIndex": 35,
+      "targetWordIndex": 34,
       "originalWord": "תפילה",
       "donorWord": "תְּפִלָּה",
       "reasons": [

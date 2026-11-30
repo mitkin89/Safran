@@ -15,7 +15,7 @@
  }
  function category(a){
   if(a.tag==='add'||a.tag==='del'||a.tag==='metamark'||a.tag==='choice'&&a.attrs?.type==='corr')return 'correction';
-  if(a.tag==='damage'||a.tag==='unclear'||a.tag==='gap')return 'damage';
+  if(a.tag==='damage'||a.tag==='unclear'||a.tag==='gap'||a.tag==='alt')return 'damage';
   if(a.tag==='choice')return 'abbreviation';
   if(a.tag==='note')return 'note';
   return 'script';
@@ -39,6 +39,7 @@
   else if(a.tag==='note')label='Anmerkung der Bearbeiter (Digital Mishnah)';
   else if(a.tag==='c')label=LETTER[at.rend]||'besondere Buchstabenform';
   else if(a.tag==='space')label='Freiraum in der Zeile';
+  else if(a.tag==='alt')label='Mehrere mögliche Buchstaben (der erste steht im Text)';
   else if(a.tag==='num')label='Zahlzeichen';
   else if(a.tag==='metamark')label=/transp/.test(at.function||'')?'Umstellungszeichen':'Randzeichen';
   if(a.tag==='metamark'&&PLACE[at.place])d.push(PLACE[at.place]);

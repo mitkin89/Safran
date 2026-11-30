@@ -14,10 +14,15 @@ def tag(e):return e.tag.rsplit('}',1)[-1]
 import copy as _copy,os as _os
 def _is_chain(e):return tag(e)=='del' or (tag(e)=='add' and e.get('place')=='overwritten')
 def _is_ow(e):return (tag(e)=='del' and e.get('rend')=='overwritten') or (tag(e)=='add' and e.get('place')=='overwritten')
-def join_overwrites(ab):
-    """An overwritten letter (del rend=overwritten + add place=overwritten) is encoded on its own line
-    in the TEI; that layout whitespace is not a word boundary. Return a copy without it."""
-    ab=_copy.deepcopy(ab)
+def _txt(e):return ''.join(e.itertext())
+def _letters(e):return len(re.findall('[א-ת]',_txt(e)))
+def join_candidates(ab):
+    """Element positions (ab.iter() order) whose tail is TEI layout whitespace that may split a word:
+    (1) inside an overwrite chain (del rend=overwritten / add place=overwritten);
+    (2) a newline between letter-level elements (c+c, a short c next to add/del/unclear, del→add of
+    at most two letters each) glued to letters on both sides. Candidates only: sources/word-joins.json
+    keeps those accepted by tools/mishnah/word_boundaries.py."""
+    order={e:i for i,e in enumerate(ab.iter())};out=[]
     for parent in ab.iter():
         kids=list(parent);i=0
         while i<len(kids):
@@ -26,14 +31,39 @@ def join_overwrites(ab):
             while j+1<len(kids) and _is_chain(kids[j+1]) and (kids[j].tail or '').strip()=='':j+=1
             chain=kids[i:j+1];before=(kids[i-1].tail if i>0 else parent.text) or ''
             if any(_is_ow(e) for e in chain) and re.search('[א-ת]$',before):
-                for e in chain[:-1]:
-                    if e.tail and not e.tail.strip():e.tail=''
+                out.extend(order[e] for e in chain[:-1] if e.tail and not e.tail.strip())
             i=j+1
+        for i,e in enumerate(kids[:-1]):
+            nxt=kids[i+1];ws=e.tail or ''
+            if not ws or ws.strip() or '\n' not in ws or order[e] in out:continue
+            a,b=tag(e),tag(nxt)
+            if not(a=='c' and b=='c' or a=='c' and _letters(e)<=2 and b in('add','unclear') or b=='c' and _letters(nxt)<=2 and a in('add','del','unclear') or a=='del' and b=='add' and _letters(e)<=2 and _letters(nxt)<=2):continue
+            before=(kids[i-1].tail if i else parent.text) or ''
+            left=(before if a=='del' else _txt(e)).rstrip()
+            if not re.search('[א-ת]$',left) or re.search('[םןךףץ]$',left):continue
+            if not re.match('[א-ת]',_txt(nxt).lstrip()):continue
+            out.append(order[e])
+    return sorted(set(out))
+def apply_joins(ab,indices):
+    ab=_copy.deepcopy(ab);want=set(indices)
+    for i,e in enumerate(ab.iter()):
+        if i in want and e.tail and not e.tail.strip():e.tail=''
     return ab
+_JOINS=None
+def joins():
+    global _JOINS
+    if _JOINS is None:
+        f=HERE/'sources'/'word-joins.json'
+        _JOINS={k:[x[0] for x in v] for k,v in json.loads(f.read_text())['joins'].items()} if f.exists() else {}
+    return _JOINS
+def _alternatives(e):
+    """unclear/seg holding two or more <c> alternatives (TEI: one letter, several possible readings)."""
+    kids=list(e)
+    return tag(e) in('unclear','seg') and len(kids)>=2 and all(tag(c)=='c' for c in kids) and not (e.text or '').strip() and all(not (c.tail or '').strip() for c in kids)
 FLAG_TAGS={'del','surplus','add','unclear','damage','gap','choice'}
 def extract(ab):
     raw=ET.tostring(ab,encoding='unicode')
-    if _os.environ.get('MISHNAH_NO_JOIN')!='1':ab=join_overwrites(ab)
+    if _os.environ.get('MISHNAH_NO_JOIN')!='1':ab=apply_joins(ab,joins().get(ab.get(XI),[]))
     chunks=[];annotations=[];offset=0
     def emit(s):
         nonlocal offset
@@ -54,6 +84,11 @@ def extract(ab):
             if chosen is None:raise ValueError('Unclassified choice')
             full=next((e.find('t:'+n,NS) for n in ['expan','reg','corr'] if e.find('t:'+n,NS) is not None),None)
             walk(chosen);annotations.append({'tag':'choice','attrs':{'type':tag(full)} if full is not None and tag(full)!='expan' else {},'text':plain(chosen),'expansion':plain(full) if full is not None else '', 'start':start,'end':offset});return
+        if _alternatives(e) and _os.environ.get('MISHNAH_KEEP_ALT')!='1':
+            # Alternative letters: the first stands in the text, all go to the word card.
+            alts=[_txt(c).strip() for c in e];emit(alts[0])
+            annotations.append({'tag':'alt','attrs':dict(e.attrib),'text':' / '.join(alts),'start':start,'end':offset})
+            return
         if t=='gap':
             emit('□');annotations.append({'tag':t,'attrs':dict(e.attrib),'text':'','start':start,'end':offset});return
         if t in ['lb','cb','pb']:

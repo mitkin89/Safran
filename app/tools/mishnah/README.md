@@ -137,11 +137,14 @@ source-context preview.
 
 ## Complete corpus and vocalized comparison
 
-An overwritten letter (`del rend="overwritten"` + `add place="overwritten"`) sits on its own
-line in the TEI; that line break is not a word boundary. `build.extract` joins such words
-(אד+ם → אדם): 909 fewer Kaufmann, 51 Parma and 7 Cambridge positions. Raw TEI is unchanged;
-`MISHNAH_NO_JOIN=1` restores the old split. Pointing decisions, word locations, image reviews
-and review files were remapped letter by letter to the new numbering.
+TEI line breaks between letter-level elements are often layout, not word boundaries
+(overwrites, single `<c>` letters such as Parma ישרא+ל, del→add letter corrections).
+`word_boundaries.py` judges each against the Be'eri word forms and writes
+`sources/word-joins.json` (1,248 joined, 53 kept as boundaries, with fragments for review);
+`build.extract` applies only that list. `MISHNAH_NO_JOIN=1` gives the raw segmentation.
+Alternative letters (`<c>` choices in unclear/seg, e.g. ס/ם) put the first in the word and
+all on the card. Pointing decisions, word locations, image reviews and review files were
+remapped letter by letter.
 Transposition and margin marks (`metamark`) are not line text: their content goes to the word
 card only (Parma באחדא → באחד); digits or * between letters still separate words.
 `MISHNAH_KEEP_METAMARK=1` restores the old stream. The transposition itself is not applied.

@@ -15,16 +15,16 @@
       "title": "Mishnah Zevachim",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-zevachim.js",
-        "sha256": "4dc5390091d835b2d3e546f3f30064e10becd416bc325ef7e8e545d306c7a564"
+        "sha256": "14fc5a8b4ae354d196096dfe91fb75a6b4607b80b1d3b50b681c45cccf07c687"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 101,
-      "diplomaticWordCount": 4985,
-      "lexicalFormCount": 4977,
-      "sourceUnitsSha256": "4ce64ab668e571ea01e7ab0b101f21fa3c552c48aa28158c0de015d69e5c883c",
-      "scaffoldUnitsSha256": "4ce64ab668e571ea01e7ab0b101f21fa3c552c48aa28158c0de015d69e5c883c",
-      "sourceCoreSha256": "172249d16430ec52f422392d385a90c2e1a1bf1e0076f692f35744ebc00723ff",
-      "wordCardMappingSha256": "a247d949accbabd439aaf3862c145b16d7f932358fc286ec7f5184e9d95b8395",
+      "diplomaticWordCount": 4983,
+      "lexicalFormCount": 4975,
+      "sourceUnitsSha256": "328d788b20df0acc6e979f6099869bc9e247f4d2f753c3b9a9b7c6714b190192",
+      "scaffoldUnitsSha256": "328d788b20df0acc6e979f6099869bc9e247f4d2f753c3b9a9b7c6714b190192",
+      "sourceCoreSha256": "54bc76e182cf288d90b42297c8549b289fd53288038cc7a8bed4698fb20120cf",
+      "wordCardMappingSha256": "e84358fcbeb353e787c3fb20c58810884207e6cd51b33324f66f4159af167b40",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -93,16 +93,16 @@
       "title": "Mishnah Menachot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-menachot.js",
-        "sha256": "222789a63dfe944fb13c9692b83fb5c416fff5f6d0e8f8051a5d59d080e8fbac"
+        "sha256": "49c87b89366f5ba61957dcc3745ff4076987363cd5789d44d2d29053dde846e7"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 93,
-      "diplomaticWordCount": 5190,
-      "lexicalFormCount": 5190,
-      "sourceUnitsSha256": "a6c74601e41371f20c6a283895764cea3ffd7a31e5ffe0f33798248f5a228e55",
-      "scaffoldUnitsSha256": "a6c74601e41371f20c6a283895764cea3ffd7a31e5ffe0f33798248f5a228e55",
-      "sourceCoreSha256": "5752076a0ae0598cb5fc32d3bb932269384b9a2c0ba2624cfe79dce0fe14c17d",
-      "wordCardMappingSha256": "371e8abf6d6e34256475b7e9fe6713dd7fae1884bcc75132d5bf208aea87f324",
+      "diplomaticWordCount": 5180,
+      "lexicalFormCount": 5180,
+      "sourceUnitsSha256": "9a0e286312668a3a71302f21cd86839852d437eb4a7e3d8a5e02aacc023e1ddf",
+      "scaffoldUnitsSha256": "9a0e286312668a3a71302f21cd86839852d437eb4a7e3d8a5e02aacc023e1ddf",
+      "sourceCoreSha256": "9e3a4556b2a838f5395c7db20ae4369c905fa0f088119645864dce75f90809b6",
+      "wordCardMappingSha256": "e62fd2cd62dfddd7e0d02ddaa0813b46d8a233f409e0e8ce57486c55eaf67231",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -114,16 +114,16 @@
       "title": "Mishnah Chullin",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-chullin.js",
-        "sha256": "08f0a2e0cda22434d70009861eda7e1092184db390e133a4d95a48fec1d2055f"
+        "sha256": "ca9a13f4ff42bff2b1767f1f4735f6cd70c7aff494d0d81b4976876c9eddd3b4"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 74,
-      "diplomaticWordCount": 3716,
-      "lexicalFormCount": 3714,
-      "sourceUnitsSha256": "75f9e3989da66472439f55af82d592812e2e9d6a25d82b88e769803c25b2eb8e",
-      "scaffoldUnitsSha256": "75f9e3989da66472439f55af82d592812e2e9d6a25d82b88e769803c25b2eb8e",
-      "sourceCoreSha256": "d7a12b9652a247fa57a259deb78ee5badbfbb36cd0f86f439706430dea25eef7",
-      "wordCardMappingSha256": "d9445e985b59a3e177d25adf8f1e8f809306a3aaffb2bfdbc215d7607ae75070",
+      "diplomaticWordCount": 3711,
+      "lexicalFormCount": 3709,
+      "sourceUnitsSha256": "25e49ee0c9ead65b13019f3688aedf357284e93ca588af5be586d7e9813802c3",
+      "scaffoldUnitsSha256": "25e49ee0c9ead65b13019f3688aedf357284e93ca588af5be586d7e9813802c3",
+      "sourceCoreSha256": "bd21867d0877b63b56ea871298a67bdc850d0d9cf6ce34434ec99bed86897e45",
+      "wordCardMappingSha256": "f634057706037e410639b4ec7b29cd2dc367017303480f8c05e4c4bc4e5bd65f",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -167,16 +167,16 @@
       "title": "Mishnah Bekhorot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-bekhorot.js",
-        "sha256": "bbd16554c21c751478eb741079101bf0d560651041e4af30eafac7190a9b8907"
+        "sha256": "52d6a10be360ddf7406ba2d6db1a70262a3b887e8aa1fa466c4a1be2e1bb158f"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 73,
-      "diplomaticWordCount": 3694,
-      "lexicalFormCount": 3688,
-      "sourceUnitsSha256": "fb395ad2ff3ea527e0958403cfca539014a6a94e68f9234e868d2d8c3db76a08",
-      "scaffoldUnitsSha256": "fb395ad2ff3ea527e0958403cfca539014a6a94e68f9234e868d2d8c3db76a08",
-      "sourceCoreSha256": "bf3fdcd02a8596d312a26b05edb32529e3ccadd9a5998d6ffa5e25962316d190",
-      "wordCardMappingSha256": "5fb38ce1364e9a1fb3bea2fd2f55cdce04e267183f4db492c44173a7f7714540",
+      "diplomaticWordCount": 3689,
+      "lexicalFormCount": 3683,
+      "sourceUnitsSha256": "d495298c03bf3fb256cb31d365d825348194f61daaf57c1ee0be58dfb2417f08",
+      "scaffoldUnitsSha256": "d495298c03bf3fb256cb31d365d825348194f61daaf57c1ee0be58dfb2417f08",
+      "sourceCoreSha256": "ac9688dec6120a7917eab0b042335c9bd022b72a530a48b29e71d7dd9e5e3500",
+      "wordCardMappingSha256": "e97134eed363e5e843a8e8e507db39ed71a5c2455f115be9aa1856c19f3cd0b4",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -231,16 +231,16 @@
       "title": "Mishnah Arakhin",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-arakhin.js",
-        "sha256": "15acaa8ee25ae749ec352ab3ff2c739c58b0bcaa50ecdfbe634a0499efc5c584"
+        "sha256": "9a5555c8ea985dd4bfeb1b9f993e8b006042d48b3d1f35ae6d5afce048ac5675"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 50,
-      "diplomaticWordCount": 2564,
-      "lexicalFormCount": 2561,
-      "sourceUnitsSha256": "51fe4919983b4a70d266f6ca9af99c0ee84b6d211b3b9edd21173d08370d975e",
-      "scaffoldUnitsSha256": "51fe4919983b4a70d266f6ca9af99c0ee84b6d211b3b9edd21173d08370d975e",
-      "sourceCoreSha256": "9cd7b9a8ab0edddd05bb68eb34bde39148bc36d1a54bb5998781513ed32aefcc",
-      "wordCardMappingSha256": "8cdcd53e3a4bab742d07be65fdc10cde68ea5958d8d069f7ad3043ba9e6a5af4",
+      "diplomaticWordCount": 2557,
+      "lexicalFormCount": 2554,
+      "sourceUnitsSha256": "fe5691ec13a7b4863ecdf233dc11d982f9025a3c5a1c192a9d89dc1c4afdadc6",
+      "scaffoldUnitsSha256": "fe5691ec13a7b4863ecdf233dc11d982f9025a3c5a1c192a9d89dc1c4afdadc6",
+      "sourceCoreSha256": "78efa9d7f6fcbec27c8ec0995a58d9d77d330c629e31ecfedfe0a70becb55fb2",
+      "wordCardMappingSha256": "9042267ff750e5d4ad1ae1ba06ec56c786e2b114fe90007fec45cf8d1558cf39",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -274,7 +274,7 @@
       "title": "Mishnah Temurah",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-temurah.js",
-        "sha256": "e8c7c6d37b0aecc702de6412e67521214aa457c6e45489b10682746438dd1172"
+        "sha256": "f24a6a109d7123990a0001fcd462e16303ad376c0b59e7342cd1739a70ce4121"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 34,
@@ -282,7 +282,7 @@
       "lexicalFormCount": 1785,
       "sourceUnitsSha256": "76191823dc9701b2fe60026a6b432383451679a5068c513de7ecfd5fa73b5db1",
       "scaffoldUnitsSha256": "76191823dc9701b2fe60026a6b432383451679a5068c513de7ecfd5fa73b5db1",
-      "sourceCoreSha256": "d51641ae6f8592cdfde41267da282b715cf728a59ef56fd759919adb55dbb1cb",
+      "sourceCoreSha256": "4efb6a61e38afab039a0f5b38dbf67e57dcc9737d1742ffffbe845e88abac405",
       "wordCardMappingSha256": "2af7ec15a87536e937f5905f6d9f4dcfbdfe4827641674959d048226e256d41c",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -295,7 +295,7 @@
       "title": "Mishnah Keritot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-keritot.js",
-        "sha256": "092c8d798e9ba9097fc5b12808eb5e49cb78b57a12cc38c94bafe0e0d7d08bea"
+        "sha256": "a65f2cdc3e236c982dfaf7a09332570634e79f3adc6882cc5b5f1366b7947cc8"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 36,
@@ -303,7 +303,7 @@
       "lexicalFormCount": 1988,
       "sourceUnitsSha256": "da679e318691c0da198ea22ba6779e012910404fc30c8d273b44dfaedc277834",
       "scaffoldUnitsSha256": "da679e318691c0da198ea22ba6779e012910404fc30c8d273b44dfaedc277834",
-      "sourceCoreSha256": "38ca018219500a5b677642d5d6bfcf1d9372851589827876e4538a27cd3a6b55",
+      "sourceCoreSha256": "ace88a0d209b5d9352e1ee038d2c15f7d0eb31eeebcd9299c56b8ab3563a025c",
       "wordCardMappingSha256": "3c8d90ff1dea12cec96afdfd233d376061bc7946a4512c2bd58c7303b0853ac9",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -337,16 +337,16 @@
       "title": "Mishnah Tamid",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-tamid.js",
-        "sha256": "60bb5e0abf2497d501ccd1902e5398526fc76266bdc2f2c3453d07faef719370"
+        "sha256": "e1deeacc08ec80f587bdcae4a7348feebb3567866aa69d418ef3626bf89aa8f5"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 34,
-      "diplomaticWordCount": 2096,
-      "lexicalFormCount": 2092,
-      "sourceUnitsSha256": "3e6e911cd08fbc6ad225b1085761622ded4a389ad536c63b1256d30c27b47fbf",
-      "scaffoldUnitsSha256": "3e6e911cd08fbc6ad225b1085761622ded4a389ad536c63b1256d30c27b47fbf",
-      "sourceCoreSha256": "c9a1fa435ba7d654e4863aab93691b8bfe5328c4e2331ab4d40e990ef4aba941",
-      "wordCardMappingSha256": "3b196192dc2da123495915eed86d9063fe59394d337c72a8d7346faf309866de",
+      "diplomaticWordCount": 2089,
+      "lexicalFormCount": 2085,
+      "sourceUnitsSha256": "ada0327bc5318cbed108538fd830d50fe218bd2bb32c6f2cbd21eb4a13f5e06d",
+      "scaffoldUnitsSha256": "ada0327bc5318cbed108538fd830d50fe218bd2bb32c6f2cbd21eb4a13f5e06d",
+      "sourceCoreSha256": "438a24722ded1cd44c670f2da18d247d7dac03c715e38112dd6b0f44a931631c",
+      "wordCardMappingSha256": "5672263a87728f39bdc19265d22fa8145409805ac267c4194b53d57a73fc5184",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -387,7 +387,7 @@
       "title": "Mishnah Middot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-middot.js",
-        "sha256": "b84bc4c2362e237d7acf84c8a527e5dd70d4d9a5bd48fee811617f43aeb0b8c7"
+        "sha256": "ce4455635fbc92a8caad436920b4393657b6efb7929c5a5f83ae438cd8644eca"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 34,
@@ -395,7 +395,7 @@
       "lexicalFormCount": 2249,
       "sourceUnitsSha256": "273130c3b2977c090c33828937aa357223f2f767f509202499b9e7e05d4f32ac",
       "scaffoldUnitsSha256": "273130c3b2977c090c33828937aa357223f2f767f509202499b9e7e05d4f32ac",
-      "sourceCoreSha256": "22c6538821cca073ab715db920dfcf47cb78850559db3137a0b7f0d7485a19dd",
+      "sourceCoreSha256": "fcbc8ae9b30f5e2c84e9732f5a06df600eb92090a9bb6f9224b710467e4345ee",
       "wordCardMappingSha256": "b1dc7934a9a54c0aee500e10bd521ab627803e85fb0f99bd1341b7b3facb8867",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -408,16 +408,16 @@
       "title": "Mishnah Kinnim",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-kinnim.js",
-        "sha256": "b1a6feb0ead9d8e10f2b86f60f92157e6c23252e7f92fc3425b7c53fb2e73fb1"
+        "sha256": "7748ba66b97c6c8c5816c68ced4fb487195af65dc316e262b8befa0c56681497"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 15,
-      "diplomaticWordCount": 897,
-      "lexicalFormCount": 897,
-      "sourceUnitsSha256": "f9e819a1437540712077892cbac9fdee50206aabffae1ed860f728236e7a4ed7",
-      "scaffoldUnitsSha256": "f9e819a1437540712077892cbac9fdee50206aabffae1ed860f728236e7a4ed7",
-      "sourceCoreSha256": "d308f6917a89c4533739f2115ace5eb514e3631e04de2ea84145d049d501d146",
-      "wordCardMappingSha256": "5da88e7ca7fb97325a6885cb28c8d0b3bdbe0c3b3efb2239c5673a3f880bf31e",
+      "diplomaticWordCount": 896,
+      "lexicalFormCount": 896,
+      "sourceUnitsSha256": "212c5841aa8e313638c21acc3ee4f7f4a6113a10f9323b1cd34efb7621c88555",
+      "scaffoldUnitsSha256": "212c5841aa8e313638c21acc3ee4f7f4a6113a10f9323b1cd34efb7621c88555",
+      "sourceCoreSha256": "aa50a03a45f4a17164ba6ce383b3da8a06619ec774d8b1c00b975a6b501c83cc",
+      "wordCardMappingSha256": "b29b3274a201da6548de337f1f4853331fec6c374f4ff6629a3f1263ca1e4f2f",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
       "allSourceCardsUnresolved": true,
@@ -429,8 +429,8 @@
   "summary": {
     "books": 11,
     "units": 582,
-    "sourceWords": 30907,
-    "lexicalForms": 30884
+    "sourceWords": 30870,
+    "lexicalForms": 30847
   },
   "policy": [
     "No Beeri pointing read or copied",

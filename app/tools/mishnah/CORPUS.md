@@ -13,11 +13,11 @@ Quellen nennen CC BY 4.0. Alle Originaldateien bleiben in `sources/*.xml.gz`.
 
 | Quelle | Datei | Wort-/Lückenpositionen |
 | --- | --- | ---: |
-| Kaufmann A50 | S07326.xml | 187.184 |
-| Parma, de Rossi 138 | S00483.xml | 190.781 |
-| Cambridge Add. 470.1 | S01520.xml | 185.612 |
+| Kaufmann A50 | S07326.xml | 186.955 |
+| Parma, de Rossi 138 | S00483.xml | 190.639 |
+| Cambridge Add. 470.1 | S01520.xml | 185.585 |
 
-Alle **563.577 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
+Alle **563.179 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
 einschließlich Text, Original-TEI, Annotationen und Zeichenpositionen. Die
 Darstellung zeigt sie als zugeordnete Wörter, Zusätze, positionierte Lücken,
 aufklappbare Quellenkommentare oder ausdrücklich offenes Material. Gegenüber dem
@@ -34,12 +34,16 @@ IDs und Inhalts-Fingerprints geprüft.
   folgt dort dem physischen Kapitel und den expliziten `MSMishnah`-Markierungen
   8–11. `id`, `raw` und `referenceCorrection.encodedRef` erhalten die ursprünglichen
   Angaben. Kein Handschriftentext wird verändert oder ausgelassen.
-- Eine Überschreibung (`del rend="overwritten"` mit `add place="overwritten"`) steht im TEI
-  auf eigener Zeile; dieser Zeilenumbruch ist keine Wortgrenze. `build.extract` fügt solche
-  Wörter zusammen (z. B. אד+ם → אדם, פו+חת+ין → פוחתין): Kaufmann 909, Parma 51,
-  Cambridge 7 Wortpositionen weniger. Das Original-TEI (`raw`) bleibt unverändert;
-  `MISHNAH_NO_JOIN=1` erzeugt die frühere Trennung. Alle wortbezogenen Daten
-  (Punktierungsentscheidungen, Bildorte, Prüfdateien) wurden auf die neue Zählung umgerechnet.
+- Zeilenumbrüche im TEI zwischen Buchstaben-Elementen sind oft nur Formatierung, keine
+  Wortgrenze: bei Überschreibungen (`del rend="overwritten"` + `add place="overwritten"`),
+  zwischen einzelnen `<c>`-Buchstaben (Parma ישרא+ל) und bei Buchstabenkorrekturen (del→add
+  mit höchstens zwei Buchstaben). `word_boundaries.py` prüft jede solche Stelle gegen die
+  Wortformen der Be’eri-Ausgabe und schreibt `sources/word-joins.json` (zusammengeführt bzw.
+  als Wortgrenze belassen, mit Fragmenten zur Kontrolle); `build.extract` wendet nur diese
+  Liste an. Zusammengeführt: 1.248 Stellen; als Wortgrenze belassen: 53 (z. B. שורה אחת,
+  טומאה נזיר, ייי אלהינו). `MISHNAH_NO_JOIN=1` erzeugt die ungeteilte Rohsegmentierung.
+- Alternative Buchstaben (`unclear`/`seg` mit mehreren `<c>`, z. B. ס/ם, ר/ד) stehen nicht mehr
+  als eigene Wörter im Text: Der erste steht im Wort, alle stehen auf der Wortkarte.
 - Umstellungs- und Randzeichen (`metamark`) sind kein Zeilentext: Ihr Inhalt (z. B. א/ב über
   dem Wort, ein Randvermerk wie המוצא מת) steht nur noch auf der Wortkarte, nicht mehr im Wort
   (Parma באחדא → באחד, Cambridge פשטב → פשט). Ziffern oder * zwischen Buchstaben bleiben

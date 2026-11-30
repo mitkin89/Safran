@@ -74,12 +74,16 @@ def bridge(units, tokens):
         matches = {}
         for block in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
             matches.update((j, block.a + j - block.b) for j in range(block.b, block.b + block.size))
-        good = {tid for tid, positions in b_positions.items() if positions and positions <= matches.keys()}
-        covered = {matches[j] for tid in good for j in b_positions[tid]}
+        # Letters dropped as further alternatives (TEI <c> choices in unclear/seg) may stay unmatched.
+        extras = {x for a in units[ref].get('annotations', []) if a['tag'] == 'alt' for x in HE.sub('', a['text'])[1:]}
+        good = {tid for tid, positions in b_positions.items() if positions and (positions <= matches.keys()
+                or len(positions - matches.keys()) <= 2 and all(b[j] in extras for j in positions - matches.keys())
+                and positions & matches.keys())}
+        covered = {matches[j] for tid in good for j in b_positions[tid] if j in matches}
         whole = {i for i, positions in a_positions.items() if positions and positions <= covered}
         local = {}
         for tid in good:
-            indices = {a_owner[matches[j]] for j in b_positions[tid]}
+            indices = {a_owner[matches[j]] for j in b_positions[tid] if j in matches}
             if not indices <= whole:
                 continue
             # Preserve internal gap-only display tokens between the word's letters.

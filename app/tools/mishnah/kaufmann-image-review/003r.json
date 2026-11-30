@@ -1802,10 +1802,10 @@
     {
       "ref": "4:4",
       "wordIndex": 27,
-      "originalWord": "ה",
+      "originalWord": "העיבור",
       "column": "right",
       "line": 16,
-      "reading": "ה",
+      "reading": "העיבור",
       "status": "uncertain",
       "notes": [
         "Konsonanten direkt gelesen; einzelne Vokal-/Dageschzeichen oder Abkürzungsmarken nicht sicher aufgelöst."
@@ -1814,18 +1814,6 @@
     {
       "ref": "4:4",
       "wordIndex": 28,
-      "originalWord": "עיבור",
-      "column": "right",
-      "line": 16,
-      "reading": "עיבור",
-      "status": "uncertain",
-      "notes": [
-        "Konsonanten direkt gelesen; einzelne Vokal-/Dageschzeichen oder Abkürzungsmarken nicht sicher aufgelöst."
-      ]
-    },
-    {
-      "ref": "4:4",
-      "wordIndex": 29,
       "originalWord": "צורכיהם",
       "column": "right",
       "line": 16,
@@ -1837,7 +1825,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 30,
+      "wordIndex": 29,
       "originalWord": "מלפניך",
       "column": "right",
       "line": 17,
@@ -1849,7 +1837,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 31,
+      "wordIndex": 30,
       "originalWord": "ברוך",
       "column": "right",
       "line": 17,
@@ -1861,7 +1849,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 32,
+      "wordIndex": 31,
       "originalWord": "אתה",
       "column": "right",
       "line": 17,
@@ -1871,7 +1859,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 33,
+      "wordIndex": 32,
       "originalWord": "ייי",
       "column": "right",
       "line": 17,
@@ -1883,7 +1871,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 34,
+      "wordIndex": 33,
       "originalWord": "שומע",
       "column": "right",
       "line": 17,
@@ -1895,7 +1883,7 @@
     },
     {
       "ref": "4:4",
-      "wordIndex": 35,
+      "wordIndex": 34,
       "originalWord": "תפילה",
       "column": "right",
       "line": 17,
