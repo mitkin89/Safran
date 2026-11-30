@@ -228,11 +228,11 @@
       "alignment": {
         "P": {
           "words": 3520,
-          "aligned": 3483,
+          "aligned": 3484,
           "insertions": 34,
           "positionedGaps": 1,
           "sourceNotes": 0,
-          "open": 2,
+          "open": 1,
           "reviewed": 0
         },
         "C": {
@@ -483,11 +483,11 @@
         },
         "C": {
           "words": 5280,
-          "aligned": 5166,
-          "insertions": 112,
+          "aligned": 5167,
+          "insertions": 113,
           "positionedGaps": 0,
           "sourceNotes": 0,
-          "open": 2,
+          "open": 0,
           "reviewed": 0
         }
       },
@@ -509,17 +509,17 @@
       },
       "words": {
         "K": 3789,
-        "P": 3830,
+        "P": 3828,
         "C": 3745
       },
       "alignment": {
         "P": {
-          "words": 3830,
+          "words": 3828,
           "aligned": 3721,
           "insertions": 56,
           "positionedGaps": 3,
           "sourceNotes": 45,
-          "open": 5,
+          "open": 3,
           "reviewed": 0
         },
         "C": {
@@ -1042,17 +1042,17 @@
       },
       "words": {
         "K": 4435,
-        "P": 4345,
+        "P": 4343,
         "C": 4373
       },
       "alignment": {
         "P": {
-          "words": 4345,
+          "words": 4343,
           "aligned": 4269,
           "insertions": 68,
           "positionedGaps": 0,
           "sourceNotes": 0,
-          "open": 8,
+          "open": 6,
           "reviewed": 0
         },
         "C": {
@@ -1082,7 +1082,7 @@
         "C": 60
       },
       "words": {
-        "K": 3131,
+        "K": 3127,
         "P": 3120,
         "C": 3153
       },
@@ -1336,10 +1336,10 @@
         "P": {
           "words": 4653,
           "aligned": 4554,
-          "insertions": 95,
+          "insertions": 97,
           "positionedGaps": 0,
           "sourceNotes": 0,
-          "open": 4,
+          "open": 2,
           "reviewed": 0
         },
         "C": {
@@ -1704,11 +1704,11 @@
       "alignment": {
         "P": {
           "words": 5194,
-          "aligned": 5082,
+          "aligned": 5084,
           "insertions": 98,
           "positionedGaps": 0,
           "sourceNotes": 8,
-          "open": 6,
+          "open": 4,
           "reviewed": 0
         },
         "C": {
@@ -1745,11 +1745,11 @@
       "alignment": {
         "P": {
           "words": 3708,
-          "aligned": 3617,
-          "insertions": 85,
+          "aligned": 3618,
+          "insertions": 86,
           "positionedGaps": 0,
           "sourceNotes": 4,
-          "open": 2,
+          "open": 0,
           "reviewed": 0
         },
         "C": {

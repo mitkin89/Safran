@@ -40,6 +40,11 @@ def extract(ab):
         chunks.append(s);offset+=len(s)
     def walk(e):
         t=tag(e);start=offset
+        if t=='metamark' and _os.environ.get('MISHNAH_KEEP_METAMARK')!='1':
+            # A transposition/margin mark is not text of the line; keep it for the word card only.
+            # A mark of digits or * stood between letters as a separator; keep that boundary.
+            if re.fullmatch(r'[0-9*+./]+',plain(e)):emit(' ')
+            annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start});return
         if t in ['label','fw','note','surplus','del']:
             # Editorial notes stay out of the text but are kept for the word card.
             if t in ['del','surplus','note']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start})
@@ -58,7 +63,7 @@ def extract(ab):
             annotations.append({'tag':t,'attrs':dict(e.attrib),'text':'','start':start,'end':start});return
         emit(e.text or '')
         for c in e:walk(c);emit(c.tail or '')
-        if t in ['add','unclear','damage','num','metamark'] or t=='c' and (e.get('rend') or 'null')!='null':annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':offset})
+        if t in ['add','unclear','damage','num'] or t=='metamark' and _os.environ.get('MISHNAH_KEEP_METAMARK')=='1' or t=='c' and (e.get('rend') or 'null')!='null':annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':offset})
     walk(ab);text=''.join(chunks)
     words=[]
     for m in re.finditer(r"[א-ת□][א-ת\u0591-\u05c7□'’׳\"]*",text):

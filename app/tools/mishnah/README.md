@@ -142,6 +142,9 @@ line in the TEI; that line break is not a word boundary. `build.extract` joins s
 (אד+ם → אדם): 909 fewer Kaufmann, 51 Parma and 7 Cambridge positions. Raw TEI is unchanged;
 `MISHNAH_NO_JOIN=1` restores the old split. Pointing decisions, word locations, image reviews
 and review files were remapped letter by letter to the new numbering.
+Transposition and margin marks (`metamark`) are not line text: their content goes to the word
+card only (Parma באחדא → באחד); digits or * between letters still separate words.
+`MISHNAH_KEEP_METAMARK=1` restores the old stream. The transposition itself is not applied.
 
 All 63 tractates use `project_align.py` with source-bound project caches.
 `collate_corpus.py` prepares the pinned source words and the existing vocalized

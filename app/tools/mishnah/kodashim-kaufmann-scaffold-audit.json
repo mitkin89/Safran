@@ -15,7 +15,7 @@
       "title": "Mishnah Zevachim",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-zevachim.js",
-        "sha256": "303fbb186dcd135d2b64f6780497b915dd3509e39cac6ba46894132c733f7d3f"
+        "sha256": "4dc5390091d835b2d3e546f3f30064e10becd416bc325ef7e8e545d306c7a564"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 101,
@@ -23,7 +23,7 @@
       "lexicalFormCount": 4977,
       "sourceUnitsSha256": "4ce64ab668e571ea01e7ab0b101f21fa3c552c48aa28158c0de015d69e5c883c",
       "scaffoldUnitsSha256": "4ce64ab668e571ea01e7ab0b101f21fa3c552c48aa28158c0de015d69e5c883c",
-      "sourceCoreSha256": "3d351b09461da7718009948043cd51d4f2cf7e226f83dd064ece00ca4d91d30f",
+      "sourceCoreSha256": "172249d16430ec52f422392d385a90c2e1a1bf1e0076f692f35744ebc00723ff",
       "wordCardMappingSha256": "a247d949accbabd439aaf3862c145b16d7f932358fc286ec7f5184e9d95b8395",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -93,7 +93,7 @@
       "title": "Mishnah Menachot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-menachot.js",
-        "sha256": "4615b7fdf3e58b3b2c3d176ab011d3b6076e8d6a412bff28da9c4cd5fe25bd43"
+        "sha256": "222789a63dfe944fb13c9692b83fb5c416fff5f6d0e8f8051a5d59d080e8fbac"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 93,
@@ -101,7 +101,7 @@
       "lexicalFormCount": 5190,
       "sourceUnitsSha256": "a6c74601e41371f20c6a283895764cea3ffd7a31e5ffe0f33798248f5a228e55",
       "scaffoldUnitsSha256": "a6c74601e41371f20c6a283895764cea3ffd7a31e5ffe0f33798248f5a228e55",
-      "sourceCoreSha256": "61989b9a677a22a5ee7f3eec18f351eac9496b1cdfd1493a79acfb6fd1b7ead8",
+      "sourceCoreSha256": "5752076a0ae0598cb5fc32d3bb932269384b9a2c0ba2624cfe79dce0fe14c17d",
       "wordCardMappingSha256": "371e8abf6d6e34256475b7e9fe6713dd7fae1884bcc75132d5bf208aea87f324",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -114,7 +114,7 @@
       "title": "Mishnah Chullin",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-chullin.js",
-        "sha256": "37012960cbe473406caf15bf454ad9dfb249d101ebf34f81eb22dd3f8f82cfa6"
+        "sha256": "08f0a2e0cda22434d70009861eda7e1092184db390e133a4d95a48fec1d2055f"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 74,
@@ -122,7 +122,7 @@
       "lexicalFormCount": 3714,
       "sourceUnitsSha256": "75f9e3989da66472439f55af82d592812e2e9d6a25d82b88e769803c25b2eb8e",
       "scaffoldUnitsSha256": "75f9e3989da66472439f55af82d592812e2e9d6a25d82b88e769803c25b2eb8e",
-      "sourceCoreSha256": "46968e7420f003b630cde56328d3d4e8318d64627b6a1038e13d57b92fa29079",
+      "sourceCoreSha256": "d7a12b9652a247fa57a259deb78ee5badbfbb36cd0f86f439706430dea25eef7",
       "wordCardMappingSha256": "d9445e985b59a3e177d25adf8f1e8f809306a3aaffb2bfdbc215d7607ae75070",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -316,7 +316,7 @@
       "title": "Mishnah Meilah",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-meilah.js",
-        "sha256": "1f6685a2b9db2a997d6827a5f3cdd43189881e9872a55c9b6612a8eced9acfe8"
+        "sha256": "749e3630cb5d89ec05d3cf191430b58b179d1ebdffd5a38c6747078f8908887a"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 38,
@@ -324,7 +324,7 @@
       "lexicalFormCount": 1743,
       "sourceUnitsSha256": "b1c5b1260c71a95428974a9d16c9b31a800f88bdcde23b7e23b2ba8c14d895f1",
       "scaffoldUnitsSha256": "b1c5b1260c71a95428974a9d16c9b31a800f88bdcde23b7e23b2ba8c14d895f1",
-      "sourceCoreSha256": "7d5405dbaf5b0e882ca989c051104594430a5c635c3833eb037eeab2625dfdd0",
+      "sourceCoreSha256": "738dc5d54b5358085246f22c949bd2ab00c3ca1fd3cff3a1d4ad202a8250c769",
       "wordCardMappingSha256": "c329ff9d6d335f581d744d09e08a3daa89adda7fbacbdd27a00e000c8d36b05b",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,
@@ -387,7 +387,7 @@
       "title": "Mishnah Middot",
       "diplomaticSourceModule": {
         "file": "mishnah-textcrit/mishnah-middot.js",
-        "sha256": "d75893faf475a60c71849e1df6a7cccd98f78ddc6719d2affd7c71889811f71c"
+        "sha256": "b84bc4c2362e237d7acf84c8a527e5dd70d4d9a5bd48fee811617f43aeb0b8c7"
       },
       "diplomaticWitnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "diplomaticUnitCount": 34,
@@ -395,7 +395,7 @@
       "lexicalFormCount": 2249,
       "sourceUnitsSha256": "273130c3b2977c090c33828937aa357223f2f767f509202499b9e7e05d4f32ac",
       "scaffoldUnitsSha256": "273130c3b2977c090c33828937aa357223f2f767f509202499b9e7e05d4f32ac",
-      "sourceCoreSha256": "55d7704f83d4f27db069bd4f1fdefb86f9d9de5909cbaf064348b58d1a307ef8",
+      "sourceCoreSha256": "22c6538821cca073ab715db920dfcf47cb78850559db3137a0b7f0d7485a19dd",
       "wordCardMappingSha256": "b1dc7934a9a54c0aee500e10bd521ab627803e85fb0f99bd1341b7b3facb8867",
       "allSourceWordsMapped": true,
       "allLexicalFormsUnresolved": true,

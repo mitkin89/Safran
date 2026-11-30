@@ -13,11 +13,11 @@ Quellen nennen CC BY 4.0. Alle Originaldateien bleiben in `sources/*.xml.gz`.
 
 | Quelle | Datei | Wort-/Lückenpositionen |
 | --- | --- | ---: |
-| Kaufmann A50 | S07326.xml | 187.188 |
-| Parma, de Rossi 138 | S00483.xml | 190.785 |
+| Kaufmann A50 | S07326.xml | 187.184 |
+| Parma, de Rossi 138 | S00483.xml | 190.781 |
 | Cambridge Add. 470.1 | S01520.xml | 185.612 |
 
-Alle **563.585 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
+Alle **563.577 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
 einschließlich Text, Original-TEI, Annotationen und Zeichenpositionen. Die
 Darstellung zeigt sie als zugeordnete Wörter, Zusätze, positionierte Lücken,
 aufklappbare Quellenkommentare oder ausdrücklich offenes Material. Gegenüber dem
@@ -40,6 +40,11 @@ IDs und Inhalts-Fingerprints geprüft.
   Cambridge 7 Wortpositionen weniger. Das Original-TEI (`raw`) bleibt unverändert;
   `MISHNAH_NO_JOIN=1` erzeugt die frühere Trennung. Alle wortbezogenen Daten
   (Punktierungsentscheidungen, Bildorte, Prüfdateien) wurden auf die neue Zählung umgerechnet.
+- Umstellungs- und Randzeichen (`metamark`) sind kein Zeilentext: Ihr Inhalt (z. B. א/ב über
+  dem Wort, ein Randvermerk wie המוצא מת) steht nur noch auf der Wortkarte, nicht mehr im Wort
+  (Parma באחדא → באחד, Cambridge פשטב → פשט). Ziffern oder * zwischen Buchstaben bleiben
+  Wortgrenze. `MISHNAH_KEEP_METAMARK=1` erzeugt den früheren Stand. Die Umstellung selbst wird
+  nicht ausgeführt.
 - `add type="comm"` bleibt als Quellenkommentar unter dem Abschnitt verfügbar.
   Solche Wörter werden nicht als lexikalische Varianten der Mischna ausgegeben.
 - Beschädigte Fragmente bleiben mit ihren Lücken erhalten. Eine automatische

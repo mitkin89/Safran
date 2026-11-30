@@ -222,11 +222,11 @@
       },
       "P": {
         "words": 3520,
-        "aligned": 3499,
+        "aligned": 3500,
         "insertions": 18,
         "positionedGaps": 1,
         "sourceNotes": 0,
-        "open": 2,
+        "open": 1,
         "reviewed": 0
       },
       "C": {
@@ -477,11 +477,11 @@
       },
       "C": {
         "words": 5280,
-        "aligned": 5165,
-        "insertions": 113,
+        "aligned": 5166,
+        "insertions": 114,
         "positionedGaps": 0,
         "sourceNotes": 0,
-        "open": 2,
+        "open": 0,
         "reviewed": 0
       }
     },
@@ -508,12 +508,12 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3830,
+        "words": 3828,
         "aligned": 3723,
         "insertions": 55,
         "positionedGaps": 3,
         "sourceNotes": 45,
-        "open": 4,
+        "open": 2,
         "reviewed": 0
       },
       "C": {
@@ -1041,12 +1041,12 @@
         "reviewed": 0
       },
       "P": {
-        "words": 4345,
+        "words": 4343,
         "aligned": 4282,
         "insertions": 55,
         "positionedGaps": 0,
         "sourceNotes": 0,
-        "open": 8,
+        "open": 6,
         "reviewed": 0
       },
       "C": {
@@ -1073,12 +1073,12 @@
     "words": 3191,
     "alignment": {
       "D": {
-        "words": 3131,
+        "words": 3127,
         "aligned": 3082,
         "insertions": 38,
         "positionedGaps": 7,
         "sourceNotes": 0,
-        "open": 4,
+        "open": 0,
         "reviewed": 0
       },
       "P": {
@@ -1329,11 +1329,11 @@
       },
       "P": {
         "words": 4653,
-        "aligned": 4595,
+        "aligned": 4597,
         "insertions": 54,
         "positionedGaps": 0,
         "sourceNotes": 0,
-        "open": 4,
+        "open": 2,
         "reviewed": 0
       },
       "C": {
@@ -1698,11 +1698,11 @@
       },
       "P": {
         "words": 5194,
-        "aligned": 5089,
+        "aligned": 5091,
         "insertions": 91,
         "positionedGaps": 0,
         "sourceNotes": 8,
-        "open": 6,
+        "open": 4,
         "reviewed": 0
       },
       "C": {
@@ -1739,11 +1739,11 @@
       },
       "P": {
         "words": 3708,
-        "aligned": 3649,
-        "insertions": 53,
+        "aligned": 3650,
+        "insertions": 54,
         "positionedGaps": 0,
         "sourceNotes": 4,
-        "open": 2,
+        "open": 0,
         "reviewed": 0
       },
       "C": {

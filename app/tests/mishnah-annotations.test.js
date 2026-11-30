@@ -51,3 +51,9 @@ test('overwrite corrections no longer split a word; the original TEI keeps the o
  const n=Object.values(load('mishnah-kaufmann-notes/mishnah-peah.js','MISHNAH_KAUFMANN_NOTES'))[0].units['1:2'].w[1];
  assert.equal(n[0],'פוחתין');assert.deepEqual(Array.from(n[1],a=>a.tag),['del','add']);
 });
+
+test('transposition marks go to the card, not into the word',()=>{
+ const B=load('mishnah-textcrit/mishnah-terumot.js','MISHNAH_TEXTCRIT_BOOKS')['Mishnah Terumot'],u=Object.values(B.witnesses.P.units).find(u=>u.id==='S00483.1.6.4.11');
+ assert.ok(u.words.some(w=>w.text==='באחד'));assert.ok(!u.words.some(w=>/באחדא|ומאהב/.test(w.text)));assert.ok(u.annotations.some(a=>a.tag==='metamark'&&a.text==='א'));
+ assert.equal(A.describe(u.annotations.find(a=>a.tag==='metamark'),'P').label,'Umstellungszeichen');
+});
