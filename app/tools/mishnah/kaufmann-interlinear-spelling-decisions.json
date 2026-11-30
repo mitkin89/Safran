@@ -228,7 +228,7 @@
           "query": "עמד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "039b2b0018c10beabcc773a40f71be843f044ce1f79dc85fe91527b255fcccb2"
+          "entrySha256": "cd4d59affa05a01e99245b28f0a87b6ed910831d78c502255102426b529e6a9b"
         },
         {
           "dictId": "e8d290b744f6",
@@ -1128,7 +1128,7 @@
           "query": "למד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "3b78759279d069a6ad8cbc34dc27f61ef41f82ee17be8b0f075be0b13beba6e6"
+          "entrySha256": "ed6216fd8b901461da65dd0f54056a22c6fc94bc4387da93bdb17f743cfb19ad"
         }
       ]
     },
@@ -1168,7 +1168,7 @@
           "query": "למד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "3b78759279d069a6ad8cbc34dc27f61ef41f82ee17be8b0f075be0b13beba6e6"
+          "entrySha256": "ed6216fd8b901461da65dd0f54056a22c6fc94bc4387da93bdb17f743cfb19ad"
         }
       ]
     },
@@ -1188,7 +1188,7 @@
           "query": "קבל",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "fb7fc0e69667e795b8ecfa5c50f8e290c14fddedebf289592ee2265f81e9810d"
+          "entrySha256": "dcb6a7ada287f0ccd978c743e7017f1484e9dedcd78af94936dec1b0ecdc252a"
         },
         {
           "dictId": "e8d290b744f6",
@@ -1258,7 +1258,7 @@
           "query": "למד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "3b78759279d069a6ad8cbc34dc27f61ef41f82ee17be8b0f075be0b13beba6e6"
+          "entrySha256": "ed6216fd8b901461da65dd0f54056a22c6fc94bc4387da93bdb17f743cfb19ad"
         }
       ]
     },
@@ -2381,7 +2381,7 @@
           "query": "כבד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "5179d72bf3068ef535cb25e35737703c62e55f116d2cdc21c619b3e436b11bad"
+          "entrySha256": "6cff16c17ce8fb2d991a135237520ac4f94250ff766d443c1d2a727fdaf0c6ef"
         },
         {
           "dictId": "e8d290b744f6",
@@ -2600,7 +2600,7 @@
           "query": "צפור",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "847ee889f3eb182fed4070e0af0603420e64652fa45f8015468b90cd74c35c64"
+          "entrySha256": "c9c9324fb0daf5b463361c7aca618c1b6fde8493545328824e92975bd3260edd"
         }
       ]
     },
@@ -2680,7 +2680,7 @@
           "query": "אין",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "c75f3aac8b97191d3ff084b9dd69d90058b1d55e8a987b28565c7a00e5c9193d"
+          "entrySha256": "2ac2ec2d157259c63a7b9eefe32b661fb7908f9ce52bcd112133d06fbc589521"
         },
         {
           "dictId": "e8d290b744f6",
@@ -2910,7 +2910,7 @@
           "query": "אין",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "c75f3aac8b97191d3ff084b9dd69d90058b1d55e8a987b28565c7a00e5c9193d"
+          "entrySha256": "2ac2ec2d157259c63a7b9eefe32b661fb7908f9ce52bcd112133d06fbc589521"
         },
         {
           "dictId": "e8d290b744f6",
@@ -2990,7 +2990,7 @@
           "query": "קבל",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "fb7fc0e69667e795b8ecfa5c50f8e290c14fddedebf289592ee2265f81e9810d"
+          "entrySha256": "dcb6a7ada287f0ccd978c743e7017f1484e9dedcd78af94936dec1b0ecdc252a"
         },
         {
           "dictId": "e8d290b744f6",
@@ -3040,7 +3040,7 @@
           "query": "טרף",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "29a1f8fde5427ea5f439d5e76c8f68680ba3b89337725603e065e20713af566b"
+          "entrySha256": "9a341ecd409ba57d79a964300632faa75aaf7d39853948c8a917caea457c2237"
         },
         {
           "dictId": "e8d290b744f6",
@@ -4874,7 +4874,7 @@
           "query": "אב",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "ddefbce899ff985e5961ba56f8bfc0c9329eb519ea59d25999c25ff7fe2fa069"
+          "entrySha256": "6a8153c2475ffc8150e5b94bae76bd6c06221aedcd92805ad86c5cdd6bfba800"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5189,7 +5189,7 @@
           "query": "מידה",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "5946186adb19dc0280ac618142f428982fed50eedb6421965c8ff0503863dcdb"
+          "entrySha256": "580ac09239266f18a152706f9823d960e039d6021c5e4f371c352bb558844a44"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5219,7 +5219,7 @@
           "query": "מידה",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "5946186adb19dc0280ac618142f428982fed50eedb6421965c8ff0503863dcdb"
+          "entrySha256": "580ac09239266f18a152706f9823d960e039d6021c5e4f371c352bb558844a44"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5349,7 +5349,7 @@
           "query": "תקן",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "9a05c34126e9a4dc3109ae3b65241866ce249bf80510cf9d4f6349d03d96f8cf"
+          "entrySha256": "a09946c3e3d9ce03d54f9f4b59dd46d712805b53116a995d4c43de34e07c0732"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5399,7 +5399,7 @@
           "query": "חבר",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "2fc858a373a59760c49b69d3065378b64d9fa10d5a505a732bc97314a38c622c"
+          "entrySha256": "dbfadb48f3cff0f5b7023014707656d64c00d595c93274c3d99cfc6080175b5e"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5437,7 +5437,7 @@
   "dictionary": {
     "dictId": "e8d290b744f6",
     "name": "Levy, Wörterbuch (Bd. 1–4)",
-    "sha256": "09517f599e119344d26078ca6a76160dc7143b0e1b67d322943541f1b12f5a76",
+    "sha256": "6a63f784cdaaf19e2519331fdfd9648794412de58ebdfaed245330a3df8a1d12",
     "policy": "Consonantal lemma lookup in the rabbinic Levy dictionary. Search evidence only; no automatic POS, homograph selection or gloss from a hit."
   }
 }
