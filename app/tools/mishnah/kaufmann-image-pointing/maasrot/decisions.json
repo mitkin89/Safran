@@ -27888,6 +27888,160 @@
    "letter": "ר",
    "vowel": "patah",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:4",
+   "folio": "029v",
+   "wordIndex": 3,
+   "originalWord": "והאבטיחים",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "1:6",
+   "folio": "030r",
+   "wordIndex": 1,
+   "originalWord": "והצימוקים",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "1:8",
+   "folio": "030r",
+   "wordIndex": 18,
+   "originalWord": "משידושוומגורה",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "hiriq",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "2:1",
+   "folio": "030r",
+   "wordIndex": 16,
+   "originalWord": "והכניסו",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "2:1",
+   "folio": "030r",
+   "wordIndex": 16,
+   "originalWord": "והכניסו",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "2:3",
+   "folio": "030r",
+   "wordIndex": 26,
+   "originalWord": "המחזרין",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "2:7",
+   "folio": "030v",
+   "wordIndex": 36,
+   "originalWord": "הקציעה",
+   "letterIndex": 4,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "3:5",
+   "folio": "031r",
+   "wordIndex": 57,
+   "originalWord": "פטורה",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "3:7",
+   "folio": "031r",
+   "wordIndex": 3,
+   "originalWord": "האלקטיות",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "3:9",
+   "folio": "031r",
+   "wordIndex": 10,
+   "originalWord": "באבטיח",
+   "letterIndex": 1,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "4:4",
+   "folio": "031v",
+   "wordIndex": 14,
+   "originalWord": "אלעזר",
+   "letterIndex": 2,
+   "letter": "ע",
+   "vowel": "qamats",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "4:6",
+   "folio": "031v",
+   "wordIndex": 16,
+   "originalWord": "אביונות",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "hiriq",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "5:2",
+   "folio": "031v",
+   "wordIndex": 25,
+   "originalWord": "כנט",
+   "letterIndex": 1,
+   "letter": "נ",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "5:6",
+   "folio": "032r",
+   "wordIndex": 1,
+   "originalWord": "ונתן",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
   }
  ]
 }

@@ -23460,6 +23460,50 @@
    "letter": "א",
    "vowel": "patah",
    "decidedBy": "model"
+  },
+  {
+   "ref": "1:7",
+   "folio": "080r",
+   "wordIndex": 28,
+   "originalWord": "ותגלחת",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "1:8",
+   "folio": "080r",
+   "wordIndex": 3,
+   "originalWord": "לתפילים",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "2:5",
+   "folio": "080v",
+   "wordIndex": 17,
+   "originalWord": "המעשר",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "rawComparison": true
+  },
+  {
+   "ref": "4:3",
+   "folio": "081v",
+   "wordIndex": 27,
+   "originalWord": "מזמנים",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "model",
+   "rawComparison": true
   }
  ]
 }
