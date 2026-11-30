@@ -764,10 +764,29 @@
   // Leere hebräische/englische Spalte eines Sefaria-Buchs: Knopf zum Nachladen (mit Rückfrage im Hauptprozess)
   function missingBtn(d, col) {
     const k = d.entry.kind;
-    if (col.length || d.entry.own || (k !== 'he' && k !== 'en') || !view || !view.group || !view.group.title) return '';
+    if (col.length || (k !== 'he' && k !== 'en') || !view || !view.group || !view.group.title) return '';
+    // Leere Spalte (z. B. eine eigene Teilfassung wie „Safran-Morphologie (Berakhot 2a–10b)“ außerhalb ihres Bereichs):
+    // zuerst eine schon vorhandene andere Fassung derselben Sprache anbieten, sonst das Nachladen von Sefaria
+    const alt = view.group.versions.filter(v => v.kind === k && v.rel !== d.entry.rel && !view.selected.has(v.rel));
+    if (alt.length) {
+      const lab = k === 'he' ? 'Andere hebräische Fassung anzeigen' : 'Andere englische Fassung anzeigen';
+      return ` <button type="button" class="dlmiss" data-altrels="${esc(JSON.stringify(alt.map(v => v.rel)))}" title="${esc(I18N.t('Diese Fassung enthält diesen Abschnitt nicht.'))}">${esc(I18N.t(lab))}</button>`;
+    }
+    if (d.entry.own && !view.group.versions.some(v => !v.own)) return ''; // reines eigenes Werk: nichts bei Sefaria zu holen
     const lab = k === 'he' ? 'Hebräisch von Sefaria laden' : 'Englisch von Sefaria laden';
     return ` <button type="button" class="dlmiss" data-dlkind="${k}" title="${esc(I18N.t('Diese Fassung enthält diesen Abschnitt nicht. Den vollständigen Text aus dem Sefaria-Export laden.'))}">${esc(I18N.t(lab))}</button>`;
   }
+  document.addEventListener('click', async e => {
+    const b = e.target.closest && e.target.closest('.dlmiss[data-altrels]');
+    if (!b || !view || !view.group) return;
+    let rels = [];
+    try { rels = JSON.parse(b.dataset.altrels); } catch { return; }
+    const have = new Set(view.group.versions.map(v => v.rel));
+    const pick = rels.filter(r => have.has(r)).slice(0, 1);
+    if (!pick.length) return;
+    pick.forEach(r => view.selected.add(r));
+    await loadView();
+  });
   document.addEventListener('click', async e => {
     const b = e.target.closest && e.target.closest('.dlmiss[data-dlkind]');
     if (!b || b.disabled || !view || !view.group) return;
@@ -814,8 +833,8 @@
     const n = byLang ? groupsL.length : vis.length;
     document.body.classList.toggle('multicol', n >= 2); // schmaler Rand: ab zwei Spalten volle Fensterbreite
     const head = byLang
-      ? `<div class="row head" style="--n:${n}"><div class="lab"></div>${groupsL.map(g => `<div data-ci="${g.idx[0]}"${g.idx.length > 1 ? ' data-multi="1"' : ''} data-hv="${esc(JSON.stringify(g.idx.map(i => view.loaded[i].versionTitle || '')))}" data-hk="${esc(KIND_LABEL[g.k])}">${esc(g.idx.length === 1 ? KIND_LABEL[g.k] + ' · ' + shortVer(view.loaded[g.idx[0]].versionTitle) : KIND_LABEL[g.k] + ' (' + g.idx.length + ')')}${g.idx.length === 1 ? versBadge(view.loaded[g.idx[0]]) : ''}</div>`).join('')}</div>`
-      : `<div class="row head" style="--n:${n}"><div class="lab"></div>${vis.map(i => view.loaded[i]).map((d,i) =>
+      ? `<div class="row head" style="--n:${n}"><div class="lab"></div>${groupsL.map(g => `<div data-ci="${g.idx[0]}"${g.idx.length > 1 ? ' data-multi="1"' : ''} data-hv="${esc(JSON.stringify(g.idx.map(i => view.loaded[i].versionTitle || '')))}" data-hk="${esc(KIND_LABEL[g.k])}">${esc(g.idx.length === 1 ? KIND_LABEL[g.k] + ' · ' + shortVer(view.loaded[g.idx[0]].versionTitle) : KIND_LABEL[g.k] + ' (' + g.idx.length + ')')}${g.idx.length === 1 ? versBadge(view.loaded[g.idx[0]]) : ''}${g.idx.every(i => !cols[i].length) ? missingBtn(view.loaded[g.idx[0]], []) : ''}</div>`).join('')}</div>`
+      : `<div class="row head" style="--n:${n}"><div class="lab"></div>${vis.map(i => [view.loaded[i], i]).map(([d,i]) =>
       `<div data-hv="${esc(JSON.stringify([d.versionTitle || '']))}" data-hk="${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])}">${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])} · ${esc(shortVer(d.versionTitle))}${versBadge(d)}${(canonical||passages)&&!cols[i].length?' <span class="macc-unavailable">· '+esc(I18N.t('Kein Text in dieser Fassung.'))+'</span>':''}${missingBtn(d,cols[i])}</div>`).join('')}</div>`;
     const langCells = r => groupsL.map(g => {
       const full = g.idx.filter(i => r.cells[i] != null);

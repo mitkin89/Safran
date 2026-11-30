@@ -12,3 +12,11 @@ test('leere he/en-Spalte bietet Nachladen von Sefaria an, nur nach Rückfrage im
   assert.match(lib, /data-dlkind/);
   assert.match(lib, /O\.downloadWork\(/);
 });
+
+test('leere Spalte einer eigenen Teilfassung (z. B. Safran-Morphologie Berakhot 2a–10b): Knopf auch dort und in der Anordnung „je Sprache“', () => {
+  const lib = read('library.js');
+  const f = lib.slice(lib.indexOf('function missingBtn'), lib.indexOf('function missingBtn') + 1500);
+  assert.doesNotMatch(f.split('\n')[2], /d\.entry\.own/, 'eigene Fassung schließt den Knopf nicht mehr grundsätzlich aus');
+  assert.match(f, /data-altrels/, 'vorhandene andere Fassung wird zuerst angeboten');
+  assert.match(lib, /g\.idx\.every\(i => !cols\[i\]\.length\) \? missingBtn/, 'auch im Kopf der Sprachgruppen');
+});
