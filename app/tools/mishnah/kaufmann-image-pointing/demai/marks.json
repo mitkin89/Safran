@@ -73,7 +73,8 @@
    "letter": "פ",
    "mark": "dagesh",
    "decidedBy": "reviewer",
-   "reviewId": "dagesch-xlsx-3"
+   "reviewId": "dagesch-xlsx-3",
+   "reviewRound": "dagesch-2"
   },
   {
    "ref": "1:1",
@@ -102,9 +103,10 @@
    "originalWord": "הדמי",
    "letterIndex": 1,
    "letter": "ד",
-   "mark": "dagesh",
+   "mark": "none",
    "decidedBy": "reviewer",
-   "reviewId": "dagesch-xlsx-4"
+   "reviewId": "dagesch-xlsx-4",
+   "reviewRound": "dagesch-2"
   },
   {
    "ref": "1:2",
@@ -133,9 +135,10 @@
    "originalWord": "ומאבדים",
    "letterIndex": 3,
    "letter": "ב",
-   "mark": "dagesh",
+   "mark": "none",
    "decidedBy": "reviewer",
-   "reviewId": "dagesch-xlsx-5"
+   "reviewId": "dagesch-xlsx-5",
+   "reviewRound": "dagesch-2"
   },
   {
    "ref": "1:2",
@@ -156,7 +159,8 @@
    "letter": "ד",
    "mark": "dagesh",
    "decidedBy": "reviewer",
-   "reviewId": "dagesch-xlsx-6"
+   "reviewId": "dagesch-xlsx-6",
+   "reviewRound": "dagesch-2"
   },
   {
    "ref": "1:2",
