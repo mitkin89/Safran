@@ -1,26 +1,26 @@
 {
   "source": "https://archive.org/details/Mishnah_Kaufman_ms",
   "diplomaticSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
-  "targetTextHash": "cbe965860a3b7692196eb163f659136a1d46677aa55bb2dd38e40bcf5f9dd17f",
+  "targetTextHash": "80a186e07675b0f853501c01bb627128ea63419ae0930d941b42f025a6f97fe1",
   "locationMethod": "Original TEI pb/cb/lb markers; source location alone is not image verification",
   "reviewMethod": "AI visual readings with explicit uncertainty; no automatic textual, pointing or morphological changes",
   "summary": {
-    "sourceWords": 2170,
+    "sourceWords": 2163,
     "sourceUnits": 57,
     "imagePages": 8,
     "reviewPages": 8,
     "statuses": {
-      "uncertain": 1925,
+      "uncertain": 1918,
       "clear": 245
     }
   },
   "pages": {
     "001v": {
       "lines": 46,
-      "words": 250,
+      "words": 249,
       "statuses": {
         "clear": 24,
-        "uncertain": 226,
+        "uncertain": 225,
         "not-visible": 0
       },
       "limitations": [
@@ -50,10 +50,10 @@
     },
     "002v": {
       "lines": 46,
-      "words": 254,
+      "words": 253,
       "statuses": {
         "clear": 2,
-        "uncertain": 252,
+        "uncertain": 251,
         "not-visible": 0
       },
       "limitations": [
@@ -83,10 +83,10 @@
     },
     "003v": {
       "lines": 48,
-      "words": 293,
+      "words": 291,
       "statuses": {
         "clear": 97,
-        "uncertain": 196,
+        "uncertain": 194,
         "not-visible": 0
       },
       "limitations": [
@@ -99,10 +99,10 @@
     },
     "004r": {
       "lines": 52,
-      "words": 291,
+      "words": 289,
       "statuses": {
         "clear": 28,
-        "uncertain": 263,
+        "uncertain": 261,
         "not-visible": 0
       },
       "limitations": [
@@ -132,10 +132,10 @@
     },
     "005r": {
       "lines": 44,
-      "words": 258,
+      "words": 257,
       "statuses": {
         "clear": 0,
-        "uncertain": 258,
+        "uncertain": 257,
         "not-visible": 0
       },
       "limitations": [

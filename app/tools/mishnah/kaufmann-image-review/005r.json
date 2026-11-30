@@ -1585,19 +1585,20 @@
     {
       "ref": "9:4",
       "wordIndex": 6,
-      "originalWord": "ואח",
+      "originalWord": "ואחת",
       "column": "right",
       "line": 15,
       "reading": "ואחת",
       "status": "uncertain",
       "notes": [
         "Konsonanten-Teilablesung; die sichtbaren feinen Punkte/Striche dieses Wortes sind nicht vollständig als Vokalzeichen aufgelöst.",
-        "Sichtbare Teilablesung/Schreibung oder Abkürzung weicht von originalWord ab; keine Normalisierung vorgenommen."
+        "Sichtbare Teilablesung/Schreibung oder Abkürzung weicht von originalWord ab; keine Normalisierung vorgenommen.",
+        "Letzter Buchstabe des zusammenhängend sichtbaren ואחת, kein eigenständiges Wort im Bild; Basis zerlegt ואח/ת."
       ]
     },
     {
       "ref": "9:4",
-      "wordIndex": 8,
+      "wordIndex": 7,
       "originalWord": "ביציאתו",
       "column": "right",
       "line": 15,
@@ -1609,19 +1610,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 7,
-      "originalWord": "ת",
-      "column": "right",
-      "line": 15,
-      "reading": "ת",
-      "status": "uncertain",
-      "notes": [
-        "Letzter Buchstabe des zusammenhängend sichtbaren ואחת, kein eigenständiges Wort im Bild; Basis zerlegt ואח/ת."
-      ]
-    },
-    {
-      "ref": "9:4",
-      "wordIndex": 9,
+      "wordIndex": 8,
       "originalWord": "בן",
       "column": "right",
       "line": 16,
@@ -1633,7 +1622,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 10,
+      "wordIndex": 9,
       "originalWord": "עזי",
       "column": "right",
       "line": 16,
@@ -1645,7 +1634,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 11,
+      "wordIndex": 10,
       "originalWord": "אומ'",
       "column": "right",
       "line": 16,
@@ -1657,7 +1646,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 12,
+      "wordIndex": 11,
       "originalWord": "ארבע",
       "column": "right",
       "line": 16,
@@ -1669,7 +1658,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 13,
+      "wordIndex": 12,
       "originalWord": "שתים",
       "column": "right",
       "line": 16,
@@ -1681,7 +1670,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 14,
+      "wordIndex": 13,
       "originalWord": "בכניסתו",
       "column": "right",
       "line": 16,
@@ -1693,7 +1682,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 15,
+      "wordIndex": 14,
       "originalWord": "ושתים",
       "column": "right",
       "line": 17,
@@ -1705,7 +1694,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 16,
+      "wordIndex": 15,
       "originalWord": "ביציאתו",
       "column": "right",
       "line": 17,
@@ -1717,7 +1706,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 17,
+      "wordIndex": 16,
       "originalWord": "ונותן",
       "column": "right",
       "line": 17,
@@ -1729,7 +1718,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 18,
+      "wordIndex": 17,
       "originalWord": "הודייה",
       "column": "right",
       "line": 17,
@@ -1741,7 +1730,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 19,
+      "wordIndex": 18,
       "originalWord": "לשעבר",
       "column": "right",
       "line": 18,
@@ -1753,7 +1742,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 20,
+      "wordIndex": 19,
       "originalWord": "וצועק",
       "column": "right",
       "line": 18,
@@ -1765,7 +1754,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 21,
+      "wordIndex": 20,
       "originalWord": "לעתיד",
       "column": "right",
       "line": 18,
@@ -1777,7 +1766,7 @@
     },
     {
       "ref": "9:4",
-      "wordIndex": 22,
+      "wordIndex": 21,
       "originalWord": "לבוא",
       "column": "right",
       "line": 18,

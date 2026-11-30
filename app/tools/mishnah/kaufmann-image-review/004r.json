@@ -1160,10 +1160,10 @@
     {
       "ref": "6:8",
       "wordIndex": 21,
-      "originalWord": "וה",
+      "originalWord": "והוא",
       "column": "right",
       "line": 8,
-      "reading": "וְה",
+      "reading": "וְהוּא",
       "status": "uncertain",
       "notes": [
         "Diplomatischer Quellindex teilt ein zusammenhängendes visuelles Wort וה/וא. Die hier notierte Teilfolge darf nicht als eigenständiges Wort oder vollständige Punktierung behandelt werden."
@@ -1172,18 +1172,6 @@
     {
       "ref": "6:8",
       "wordIndex": 22,
-      "originalWord": "וא",
-      "column": "right",
-      "line": 8,
-      "reading": "וּא",
-      "status": "uncertain",
-      "notes": [
-        "Diplomatischer Quellindex teilt ein zusammenhängendes visuelles Wort וה/וא. Die hier notierte Teilfolge darf nicht als eigenständiges Wort oder vollständige Punktierung behandelt werden."
-      ]
-    },
-    {
-      "ref": "6:8",
-      "wordIndex": 23,
       "originalWord": "מזונו",
       "column": "right",
       "line": 8,
@@ -1195,7 +1183,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 24,
+      "wordIndex": 23,
       "originalWord": "מברך",
       "column": "right",
       "line": 8,
@@ -1207,7 +1195,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 25,
+      "wordIndex": 24,
       "originalWord": "עליו",
       "column": "right",
       "line": 8,
@@ -1219,7 +1207,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 26,
+      "wordIndex": 25,
       "originalWord": "של",
       "column": "right",
       "line": 9,
@@ -1231,7 +1219,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 27,
+      "wordIndex": 26,
       "originalWord": "ש",
       "column": "right",
       "line": 9,
@@ -1243,7 +1231,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 28,
+      "wordIndex": 27,
       "originalWord": "ברכות",
       "column": "right",
       "line": 9,
@@ -1255,7 +1243,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 29,
+      "wordIndex": 28,
       "originalWord": "השותה",
       "column": "right",
       "line": 9,
@@ -1267,7 +1255,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 30,
+      "wordIndex": 29,
       "originalWord": "מים",
       "column": "right",
       "line": 9,
@@ -1277,7 +1265,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 31,
+      "wordIndex": 30,
       "originalWord": "לצימאו",
       "column": "right",
       "line": 9,
@@ -1289,7 +1277,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 32,
+      "wordIndex": 31,
       "originalWord": "או'",
       "column": "right",
       "line": 9,
@@ -1301,7 +1289,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 33,
+      "wordIndex": 32,
       "originalWord": "שהכל",
       "column": "right",
       "line": 10,
@@ -1313,7 +1301,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 34,
+      "wordIndex": 33,
       "originalWord": "נהיה",
       "column": "right",
       "line": 10,
@@ -1325,7 +1313,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 35,
+      "wordIndex": 34,
       "originalWord": "בדברו",
       "column": "right",
       "line": 10,
@@ -1337,7 +1325,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 36,
+      "wordIndex": 35,
       "originalWord": "ר'",
       "column": "right",
       "line": 10,
@@ -1349,7 +1337,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 37,
+      "wordIndex": 36,
       "originalWord": "טרפון",
       "column": "right",
       "line": 10,
@@ -1361,7 +1349,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 38,
+      "wordIndex": 37,
       "originalWord": "אומ'",
       "column": "right",
       "line": 10,
@@ -1373,7 +1361,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 39,
+      "wordIndex": 38,
       "originalWord": "בורא",
       "column": "right",
       "line": 10,
@@ -1385,7 +1373,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 40,
+      "wordIndex": 39,
       "originalWord": "נפשות",
       "column": "right",
       "line": 11,
@@ -1397,7 +1385,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 41,
+      "wordIndex": 40,
       "originalWord": "רבות",
       "column": "right",
       "line": 11,
@@ -1409,7 +1397,7 @@
     },
     {
       "ref": "6:8",
-      "wordIndex": 42,
+      "wordIndex": 41,
       "originalWord": "וחסרונן",
       "column": "right",
       "line": 11,
@@ -4035,10 +4023,10 @@
     {
       "ref": "7:5",
       "wordIndex": 24,
-      "originalWord": "אי",
+      "originalWord": "אין",
       "column": "left",
       "line": 25,
-      "reading": "אֵי",
+      "reading": "אֵין",
       "status": "uncertain",
       "notes": [
         "Eine sichtbare Form אין ist im Quellindex künstlich in אי/ן aufgeteilt; Punktierung des Gesamtwortes nicht sicher getrennt auf die Fragmente verteilbar."
@@ -4047,18 +4035,6 @@
     {
       "ref": "7:5",
       "wordIndex": 25,
-      "originalWord": "ן",
-      "column": "left",
-      "line": 25,
-      "reading": "ן",
-      "status": "uncertain",
-      "notes": [
-        "Eine sichtbare Form אין ist im Quellindex künstlich in אי/ן aufgeteilt; Punktierung des Gesamtwortes nicht sicher getrennt auf die Fragmente verteilbar."
-      ]
-    },
-    {
-      "ref": "7:5",
-      "wordIndex": 26,
       "originalWord": "מברכין",
       "column": "left",
       "line": 25,
@@ -4070,7 +4046,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 27,
+      "wordIndex": 26,
       "originalWord": "על",
       "column": "left",
       "line": 25,
@@ -4080,7 +4056,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 28,
+      "wordIndex": 27,
       "originalWord": "היין",
       "column": "left",
       "line": 26,
@@ -4092,7 +4068,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 29,
+      "wordIndex": 28,
       "originalWord": "עד",
       "column": "left",
       "line": 26,
@@ -4102,7 +4078,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 30,
+      "wordIndex": 29,
       "originalWord": "שיתן",
       "column": "left",
       "line": 26,
@@ -4114,7 +4090,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 31,
+      "wordIndex": 30,
       "originalWord": "לתוכו",
       "column": "left",
       "line": 26,
@@ -4126,7 +4102,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 32,
+      "wordIndex": 31,
       "originalWord": "מים",
       "column": "left",
       "line": 26,
@@ -4136,7 +4112,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 33,
+      "wordIndex": 32,
       "originalWord": "דברי",
       "column": "left",
       "line": 26,
@@ -4148,7 +4124,7 @@
     },
     {
       "ref": "7:5",
-      "wordIndex": 34,
+      "wordIndex": 33,
       "originalWord": "ר'",
       "column": "left",
       "line": 26,

@@ -742,30 +742,19 @@
     {
       "ref": "5:4",
       "wordIndex": 22,
-      "originalWord": "ה",
+      "originalWord": "היא",
       "column": "right",
       "line": 2,
-      "reading": "ה",
+      "reading": "היא",
       "status": "uncertain",
       "notes": [
-        "Teil desselben sichtbaren Wortes היא wie wordIndex 23; überarbeitete Mittelstelle, Vokalpunkt nicht sicher."
-      ]
-    },
-    {
-      "ref": "5:4",
-      "wordIndex": 23,
-      "originalWord": "יא",
-      "column": "right",
-      "line": 2,
-      "reading": "יא",
-      "status": "uncertain",
-      "notes": [
+        "Teil desselben sichtbaren Wortes היא wie wordIndex 23; überarbeitete Mittelstelle, Vokalpunkt nicht sicher.",
         "Teil desselben sichtbaren Wortes היא wie wordIndex 22; überarbeitete Mittelstelle, kein ursprünglicher/corrigierender Handbefund behauptet."
       ]
     },
     {
       "ref": "5:4",
-      "wordIndex": 24,
+      "wordIndex": 23,
       "originalWord": "שהוא",
       "column": "right",
       "line": 3,
@@ -777,7 +766,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 25,
+      "wordIndex": 24,
       "originalWord": "נושא",
       "column": "right",
       "line": 3,
@@ -789,7 +778,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 26,
+      "wordIndex": 25,
       "originalWord": "את",
       "column": "right",
       "line": 3,
@@ -799,7 +788,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 27,
+      "wordIndex": 26,
       "originalWord": "כפיו",
       "column": "right",
       "line": 3,
@@ -811,7 +800,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 28,
+      "wordIndex": 27,
       "originalWord": "וחוזר",
       "column": "right",
       "line": 3,
@@ -823,7 +812,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 29,
+      "wordIndex": 28,
       "originalWord": "לתפילתו",
       "column": "right",
       "line": 4,
@@ -835,7 +824,7 @@
     },
     {
       "ref": "5:4",
-      "wordIndex": 30,
+      "wordIndex": 29,
       "originalWord": "רשיי",
       "column": "right",
       "line": 4,
@@ -914,30 +903,19 @@
     {
       "ref": "5:5",
       "wordIndex": 6,
-      "originalWord": "של",
+      "originalWord": "שליח",
       "column": "right",
       "line": 5,
-      "reading": "שְׁלִ",
+      "reading": "שְׁלִיח",
       "status": "uncertain",
       "notes": [
-        "Anfang des zusammenhängenden Wortes שליח; Zeilenende schneidet keine tatsächliche Wortgrenze zwischen den diplomatischen Indices 6/7."
-      ]
-    },
-    {
-      "ref": "5:5",
-      "wordIndex": 7,
-      "originalWord": "יח",
-      "column": "right",
-      "line": 5,
-      "reading": "יח",
-      "status": "uncertain",
-      "notes": [
+        "Anfang des zusammenhängenden Wortes שליח; Zeilenende schneidet keine tatsächliche Wortgrenze zwischen den diplomatischen Indices 6/7.",
         "Ende desselben sichtbaren Wortes שליח; Einzelpunkte bei י/ח nicht sicher."
       ]
     },
     {
       "ref": "5:5",
-      "wordIndex": 8,
+      "wordIndex": 7,
       "originalWord": "ציבור",
       "column": "right",
       "line": 6,
@@ -949,7 +927,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 9,
+      "wordIndex": 8,
       "originalWord": "הוא",
       "column": "right",
       "line": 6,
@@ -959,7 +937,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 10,
+      "wordIndex": 9,
       "originalWord": "סימן",
       "column": "right",
       "line": 6,
@@ -971,7 +949,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 11,
+      "wordIndex": 10,
       "originalWord": "רע",
       "column": "right",
       "line": 6,
@@ -981,7 +959,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 12,
+      "wordIndex": 11,
       "originalWord": "לשולחיו",
       "column": "right",
       "line": 6,
@@ -993,7 +971,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 13,
+      "wordIndex": 12,
       "originalWord": "ששלוחו",
       "column": "right",
       "line": 7,
@@ -1005,7 +983,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 14,
+      "wordIndex": 13,
       "originalWord": "שלאדם",
       "column": "right",
       "line": 7,
@@ -1017,7 +995,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 15,
+      "wordIndex": 14,
       "originalWord": "כמותו",
       "column": "right",
       "line": 7,
@@ -1029,7 +1007,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 16,
+      "wordIndex": 15,
       "originalWord": "אמרו",
       "column": "right",
       "line": 7,
@@ -1041,7 +1019,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 17,
+      "wordIndex": 16,
       "originalWord": "עליו",
       "column": "right",
       "line": 8,
@@ -1053,7 +1031,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 18,
+      "wordIndex": 17,
       "originalWord": "על",
       "column": "right",
       "line": 8,
@@ -1063,7 +1041,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 19,
+      "wordIndex": 18,
       "originalWord": "ר'",
       "column": "right",
       "line": 8,
@@ -1073,7 +1051,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 20,
+      "wordIndex": 19,
       "originalWord": "חנינא",
       "column": "right",
       "line": 8,
@@ -1085,7 +1063,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 21,
+      "wordIndex": 20,
       "originalWord": "בן",
       "column": "right",
       "line": 8,
@@ -1095,7 +1073,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 22,
+      "wordIndex": 21,
       "originalWord": "דוסה",
       "column": "right",
       "line": 8,
@@ -1107,7 +1085,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 23,
+      "wordIndex": 22,
       "originalWord": "שהיה",
       "column": "right",
       "line": 8,
@@ -1119,7 +1097,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 24,
+      "wordIndex": 23,
       "originalWord": "מתפלל",
       "column": "right",
       "line": 9,
@@ -1131,7 +1109,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 25,
+      "wordIndex": 24,
       "originalWord": "על",
       "column": "right",
       "line": 9,
@@ -1141,7 +1119,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 26,
+      "wordIndex": 25,
       "originalWord": "החולין",
       "column": "right",
       "line": 9,
@@ -1153,7 +1131,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 27,
+      "wordIndex": 26,
       "originalWord": "ואומ'",
       "column": "right",
       "line": 9,
@@ -1163,7 +1141,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 28,
+      "wordIndex": 27,
       "originalWord": "זה",
       "column": "right",
       "line": 9,
@@ -1173,7 +1151,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 29,
+      "wordIndex": 28,
       "originalWord": "חיי",
       "column": "right",
       "line": 9,
@@ -1185,7 +1163,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 30,
+      "wordIndex": 29,
       "originalWord": "וזה",
       "column": "right",
       "line": 10,
@@ -1195,7 +1173,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 31,
+      "wordIndex": 30,
       "originalWord": "מת",
       "column": "right",
       "line": 10,
@@ -1205,7 +1183,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 32,
+      "wordIndex": 31,
       "originalWord": "אמרו",
       "column": "right",
       "line": 10,
@@ -1217,7 +1195,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 33,
+      "wordIndex": 32,
       "originalWord": "לו",
       "column": "right",
       "line": 10,
@@ -1227,7 +1205,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 34,
+      "wordIndex": 33,
       "originalWord": "מניין",
       "column": "right",
       "line": 10,
@@ -1239,7 +1217,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 35,
+      "wordIndex": 34,
       "originalWord": "אתה",
       "column": "right",
       "line": 10,
@@ -1251,7 +1229,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 36,
+      "wordIndex": 35,
       "originalWord": "יודע",
       "column": "right",
       "line": 10,
@@ -1263,7 +1241,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 37,
+      "wordIndex": 36,
       "originalWord": "אמ'",
       "column": "right",
       "line": 11,
@@ -1273,7 +1251,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 38,
+      "wordIndex": 37,
       "originalWord": "להם",
       "column": "right",
       "line": 11,
@@ -1285,7 +1263,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 39,
+      "wordIndex": 38,
       "originalWord": "אם",
       "column": "right",
       "line": 11,
@@ -1295,7 +1273,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 40,
+      "wordIndex": 39,
       "originalWord": "שגרה",
       "column": "right",
       "line": 11,
@@ -1307,7 +1285,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 41,
+      "wordIndex": 40,
       "originalWord": "תפילתי",
       "column": "right",
       "line": 11,
@@ -1319,7 +1297,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 42,
+      "wordIndex": 41,
       "originalWord": "בפי",
       "column": "right",
       "line": 11,
@@ -1331,7 +1309,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 43,
+      "wordIndex": 42,
       "originalWord": "יודע",
       "column": "right",
       "line": 12,
@@ -1343,7 +1321,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 44,
+      "wordIndex": 43,
       "originalWord": "אני",
       "column": "right",
       "line": 12,
@@ -1353,7 +1331,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 45,
+      "wordIndex": 44,
       "originalWord": "שהוא",
       "column": "right",
       "line": 12,
@@ -1365,7 +1343,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 46,
+      "wordIndex": 45,
       "originalWord": "מקובל",
       "column": "right",
       "line": 12,
@@ -1377,7 +1355,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 47,
+      "wordIndex": 46,
       "originalWord": "ואם",
       "column": "right",
       "line": 12,
@@ -1387,7 +1365,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 48,
+      "wordIndex": 47,
       "originalWord": "לאו",
       "column": "right",
       "line": 12,
@@ -1397,7 +1375,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 49,
+      "wordIndex": 48,
       "originalWord": "יודע",
       "column": "right",
       "line": 13,
@@ -1409,7 +1387,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 50,
+      "wordIndex": 49,
       "originalWord": "אני",
       "column": "right",
       "line": 13,
@@ -1419,7 +1397,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 51,
+      "wordIndex": 50,
       "originalWord": "שהוא",
       "column": "right",
       "line": 13,
@@ -1431,7 +1409,7 @@
     },
     {
       "ref": "5:5",
-      "wordIndex": 52,
+      "wordIndex": 51,
       "originalWord": "מטורף",
       "column": "right",
       "line": 13,

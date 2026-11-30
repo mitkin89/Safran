@@ -4,10 +4,10 @@ const D=require('../mishnah-kaufmann-berakhot-data'),I=require('../mishnah-kaufm
 const root=path.resolve(__dirname,'..'),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
 const HAVE_PRIVATE=require('node:fs').existsSync(path.join(root,'tools/mishnah-morph/kaufmann-berakhot-accordance-pointing.json'));
 test('all diplomatic source positions have source-bound image locations, separately from visual review',()=>{
- assert.equal(I.targetTextHash,D.source.textHash);assert.equal(I.diplomaticSha256,D.source.diplomaticSha256);assert.equal(Object.keys(I.images).length,8);assert.equal(Object.keys(I.words).length,2170);
+ assert.equal(I.targetTextHash,D.source.textHash);assert.equal(I.diplomaticSha256,D.source.diplomaticSha256);assert.equal(Object.keys(I.images).length,8);assert.equal(Object.keys(I.words).length,2163);
  for(const[ref,u]of Object.entries(D.units))u.words.forEach((w,i)=>{const a=I.words[u.id+'/word/'+i];assert.ok(a);assert.equal(a.ref,ref);assert.equal(a.wordIndex,i);assert.equal(a.originalWord,w.originalWord);assert.ok(a.locations.length);for(const p of a.locations){assert.ok(I.images[p.folio]);assert.ok(['right','left'].includes(p.column));assert.match(p.sourceLine,/^\d+$/);}assert.ok(['not-reviewed','clear','uncertain','not-visible','conflicting'].includes(a.reviewStatus));if(a.reviewStatus==='not-reviewed')assert.equal(a.reviews.length,0);});
  assert.match(I.locationMethod,/not image verification/);
- assert.equal(I.summary.reviewPages,8);assert.equal(Object.values(I.summary.statuses).reduce((a,b)=>a+b,0),2170);assert.ok(!I.summary.statuses['not-reviewed']);
+ assert.equal(I.summary.reviewPages,8);assert.equal(Object.values(I.summary.statuses).reduce((a,b)=>a+b,0),2163);assert.ok(!I.summary.statuses['not-reviewed']);
 });
 test('independent spotchecks retain initial readings and do not certify disputed or incomplete pointing',()=>{
  for(const[ref,index]of [['4:2',2],['4:2',14],['4:4',23],['6:3',26],['6:5',33],['7:3',17],['7:3',38],['7:3',96]]){

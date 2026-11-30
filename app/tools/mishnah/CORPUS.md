@@ -13,11 +13,11 @@ Quellen nennen CC BY 4.0. Alle Originaldateien bleiben in `sources/*.xml.gz`.
 
 | Quelle | Datei | Wort-/Lückenpositionen |
 | --- | --- | ---: |
-| Kaufmann A50 | S07326.xml | 188.096 |
-| Parma, de Rossi 138 | S00483.xml | 190.836 |
-| Cambridge Add. 470.1 | S01520.xml | 185.619 |
+| Kaufmann A50 | S07326.xml | 187.188 |
+| Parma, de Rossi 138 | S00483.xml | 190.785 |
+| Cambridge Add. 470.1 | S01520.xml | 185.612 |
 
-Alle **564.551 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
+Alle **563.585 Positionen** und alle **12.372 Originalabschnitte** bleiben erhalten,
 einschließlich Text, Original-TEI, Annotationen und Zeichenpositionen. Die
 Darstellung zeigt sie als zugeordnete Wörter, Zusätze, positionierte Lücken,
 aufklappbare Quellenkommentare oder ausdrücklich offenes Material. Gegenüber dem
@@ -34,6 +34,12 @@ IDs und Inhalts-Fingerprints geprüft.
   folgt dort dem physischen Kapitel und den expliziten `MSMishnah`-Markierungen
   8–11. `id`, `raw` und `referenceCorrection.encodedRef` erhalten die ursprünglichen
   Angaben. Kein Handschriftentext wird verändert oder ausgelassen.
+- Eine Überschreibung (`del rend="overwritten"` mit `add place="overwritten"`) steht im TEI
+  auf eigener Zeile; dieser Zeilenumbruch ist keine Wortgrenze. `build.extract` fügt solche
+  Wörter zusammen (z. B. אד+ם → אדם, פו+חת+ין → פוחתין): Kaufmann 909, Parma 51,
+  Cambridge 7 Wortpositionen weniger. Das Original-TEI (`raw`) bleibt unverändert;
+  `MISHNAH_NO_JOIN=1` erzeugt die frühere Trennung. Alle wortbezogenen Daten
+  (Punktierungsentscheidungen, Bildorte, Prüfdateien) wurden auf die neue Zählung umgerechnet.
 - `add type="comm"` bleibt als Quellenkommentar unter dem Abschnitt verfügbar.
   Solche Wörter werden nicht als lexikalische Varianten der Mischna ausgegeben.
 - Beschädigte Fragmente bleiben mit ihren Lücken erhalten. Eine automatische

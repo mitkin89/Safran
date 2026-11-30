@@ -11,7 +11,28 @@ COMMIT='39389be30e93032d722e8dd3b7bcdfe15e76a421'
 SOURCES=[('K','S07326','Kaufmann A50'),('P','S00483','Parma, de Rossi 138'),('C','S01520','Cambridge Add. 470.1')]
 def plain(e):return re.sub(r'\s+',' ',''.join(e.itertext())).strip()
 def tag(e):return e.tag.rsplit('}',1)[-1]
+import copy as _copy,os as _os
+def _is_chain(e):return tag(e)=='del' or (tag(e)=='add' and e.get('place')=='overwritten')
+def _is_ow(e):return (tag(e)=='del' and e.get('rend')=='overwritten') or (tag(e)=='add' and e.get('place')=='overwritten')
+def join_overwrites(ab):
+    """An overwritten letter (del rend=overwritten + add place=overwritten) is encoded on its own line
+    in the TEI; that layout whitespace is not a word boundary. Return a copy without it."""
+    ab=_copy.deepcopy(ab)
+    for parent in ab.iter():
+        kids=list(parent);i=0
+        while i<len(kids):
+            if not _is_chain(kids[i]):i+=1;continue
+            j=i
+            while j+1<len(kids) and _is_chain(kids[j+1]) and (kids[j].tail or '').strip()=='':j+=1
+            chain=kids[i:j+1];before=(kids[i-1].tail if i>0 else parent.text) or ''
+            if any(_is_ow(e) for e in chain) and re.search('[א-ת]$',before):
+                for e in chain[:-1]:
+                    if e.tail and not e.tail.strip():e.tail=''
+            i=j+1
+    return ab
 def extract(ab):
+    raw=ET.tostring(ab,encoding='unicode')
+    if _os.environ.get('MISHNAH_NO_JOIN')!='1':ab=join_overwrites(ab)
     chunks=[];annotations=[];offset=0
     def emit(s):
         nonlocal offset
@@ -43,7 +64,7 @@ def extract(ab):
             if a['tag']=='choice' and a['start']<=m.start() and a['end']>=m.end() and a.get('expansion'):w['key']=re.sub('[^א-ת]','',a['expansion'])
         words.append(w)
     # Character offsets refer to the uncollapsed extract, retained verbatim.
-    return {'text':re.sub(r'\s+',' ',text).strip(),'offsetText':text,'words':words,'annotations':annotations,'raw':ET.tostring(ab,encoding='unicode')}
+    return {'text':re.sub(r'\s+',' ',text).strip(),'offsetText':text,'words':words,'annotations':annotations,'raw':raw}
 def build(folder=None):
     out={'source':{'project':'Digital Mishnah','commit':COMMIT,'url':'https://github.com/umd-mith/mishnah-data','basis':'corrected diplomatic transcription; abbreviations retained; source expansions used only for comparison'},'witnesses':{},'verses':{},'records':[]}
     for sig,key,name in SOURCES:

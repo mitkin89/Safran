@@ -16,7 +16,7 @@
         "C": 59
       },
       "words": {
-        "K": 2170,
+        "K": 2163,
         "P": 2171,
         "C": 2201
       },
@@ -57,14 +57,14 @@
         "C": 69
       },
       "words": {
-        "K": 2432,
-        "P": 2392,
-        "C": 2438
+        "K": 2410,
+        "P": 2391,
+        "C": 2437
       },
       "alignment": {
         "P": {
-          "words": 2392,
-          "aligned": 2354,
+          "words": 2391,
+          "aligned": 2353,
           "insertions": 35,
           "positionedGaps": 1,
           "sourceNotes": 0,
@@ -72,8 +72,8 @@
           "reviewed": 0
         },
         "C": {
-          "words": 2438,
-          "aligned": 2345,
+          "words": 2437,
+          "aligned": 2344,
           "insertions": 91,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -98,7 +98,7 @@
         "C": 0
       },
       "words": {
-        "K": 1858,
+        "K": 1848,
         "P": 1878,
         "C": 0
       },
@@ -139,9 +139,9 @@
         "C": 70
       },
       "words": {
-        "K": 2924,
+        "K": 2902,
         "P": 2935,
-        "C": 2926
+        "C": 2925
       },
       "alignment": {
         "P": {
@@ -154,9 +154,9 @@
           "reviewed": 0
         },
         "C": {
-          "words": 2926,
+          "words": 2925,
           "aligned": 2847,
-          "insertions": 79,
+          "insertions": 78,
           "positionedGaps": 0,
           "sourceNotes": 0,
           "open": 0,
@@ -180,14 +180,14 @@
         "C": 89
       },
       "words": {
-        "K": 3209,
-        "P": 3228,
+        "K": 3193,
+        "P": 3227,
         "C": 3184
       },
       "alignment": {
         "P": {
-          "words": 3228,
-          "aligned": 3109,
+          "words": 3227,
+          "aligned": 3108,
           "insertions": 60,
           "positionedGaps": 0,
           "sourceNotes": 59,
@@ -221,9 +221,9 @@
         "C": 101
       },
       "words": {
-        "K": 3582,
+        "K": 3556,
         "P": 3520,
-        "C": 3545
+        "C": 3544
       },
       "alignment": {
         "P": {
@@ -236,8 +236,8 @@
           "reviewed": 0
         },
         "C": {
-          "words": 3545,
-          "aligned": 3451,
+          "words": 3544,
+          "aligned": 3450,
           "insertions": 94,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -262,14 +262,14 @@
         "C": 35
       },
       "words": {
-        "K": 1511,
-        "P": 1492,
+        "K": 1501,
+        "P": 1491,
         "C": 1521
       },
       "alignment": {
         "P": {
-          "words": 1492,
-          "aligned": 1470,
+          "words": 1491,
+          "aligned": 1469,
           "insertions": 19,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -303,7 +303,7 @@
         "C": 48
       },
       "words": {
-        "K": 2241,
+        "K": 2229,
         "P": 2245,
         "C": 2246
       },
@@ -344,7 +344,7 @@
         "C": 38
       },
       "words": {
-        "K": 1305,
+        "K": 1297,
         "P": 1300,
         "C": 1256
       },
@@ -385,7 +385,7 @@
         "C": 35
       },
       "words": {
-        "K": 987,
+        "K": 981,
         "P": 979,
         "C": 986
       },
@@ -426,7 +426,7 @@
         "C": 34
       },
       "words": {
-        "K": 1308,
+        "K": 1303,
         "P": 1306,
         "C": 1114
       },
@@ -467,14 +467,14 @@
         "C": 139
       },
       "words": {
-        "K": 5348,
-        "P": 5552,
+        "K": 5321,
+        "P": 5551,
         "C": 5280
       },
       "alignment": {
         "P": {
-          "words": 5552,
-          "aligned": 5219,
+          "words": 5551,
+          "aligned": 5218,
           "insertions": 90,
           "positionedGaps": 0,
           "sourceNotes": 242,
@@ -508,14 +508,14 @@
         "C": 96
       },
       "words": {
-        "K": 3806,
-        "P": 3831,
-        "C": 3746
+        "K": 3789,
+        "P": 3830,
+        "C": 3745
       },
       "alignment": {
         "P": {
-          "words": 3831,
-          "aligned": 3722,
+          "words": 3830,
+          "aligned": 3721,
           "insertions": 56,
           "positionedGaps": 3,
           "sourceNotes": 45,
@@ -523,8 +523,8 @@
           "reviewed": 0
         },
         "C": {
-          "words": 3746,
-          "aligned": 3687,
+          "words": 3745,
+          "aligned": 3686,
           "insertions": 57,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -549,14 +549,14 @@
         "C": 89
       },
       "words": {
-        "K": 3720,
-        "P": 4002,
+        "K": 3707,
+        "P": 4001,
         "C": 3630
       },
       "alignment": {
         "P": {
-          "words": 4002,
-          "aligned": 3543,
+          "words": 4001,
+          "aligned": 3542,
           "insertions": 97,
           "positionedGaps": 10,
           "sourceNotes": 347,
@@ -590,14 +590,14 @@
         "C": 52
       },
       "words": {
-        "K": 2396,
-        "P": 2359,
+        "K": 2380,
+        "P": 2358,
         "C": 2367
       },
       "alignment": {
         "P": {
-          "words": 2359,
-          "aligned": 2344,
+          "words": 2358,
+          "aligned": 2343,
           "insertions": 15,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -631,14 +631,14 @@
         "C": 61
       },
       "words": {
-        "K": 2707,
-        "P": 3092,
+        "K": 2689,
+        "P": 3090,
         "C": 2835
       },
       "alignment": {
         "P": {
-          "words": 3092,
-          "aligned": 2648,
+          "words": 3090,
+          "aligned": 2646,
           "insertions": 66,
           "positionedGaps": 0,
           "sourceNotes": 378,
@@ -672,9 +672,9 @@
         "C": 53
       },
       "words": {
-        "K": 2077,
+        "K": 2068,
         "P": 2689,
-        "C": 2079
+        "C": 2078
       },
       "alignment": {
         "P": {
@@ -687,8 +687,8 @@
           "reviewed": 0
         },
         "C": {
-          "words": 2079,
-          "aligned": 2021,
+          "words": 2078,
+          "aligned": 2020,
           "insertions": 58,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -713,14 +713,14 @@
         "C": 42
       },
       "words": {
-        "K": 1491,
-        "P": 1982,
+        "K": 1478,
+        "P": 1980,
         "C": 1503
       },
       "alignment": {
         "P": {
-          "words": 1982,
-          "aligned": 1446,
+          "words": 1980,
+          "aligned": 1444,
           "insertions": 40,
           "positionedGaps": 0,
           "sourceNotes": 496,
@@ -754,7 +754,7 @@
         "C": 35
       },
       "words": {
-        "K": 1555,
+        "K": 1549,
         "P": 1626,
         "C": 1566
       },
@@ -795,14 +795,14 @@
         "C": 34
       },
       "words": {
-        "K": 1736,
-        "P": 1707,
+        "K": 1729,
+        "P": 1702,
         "C": 1723
       },
       "alignment": {
         "P": {
-          "words": 1707,
-          "aligned": 1692,
+          "words": 1702,
+          "aligned": 1687,
           "insertions": 15,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -836,14 +836,14 @@
         "C": 33
       },
       "words": {
-        "K": 1281,
-        "P": 1942,
+        "K": 1270,
+        "P": 1941,
         "C": 1241
       },
       "alignment": {
         "P": {
-          "words": 1942,
-          "aligned": 1248,
+          "words": 1941,
+          "aligned": 1247,
           "insertions": 43,
           "positionedGaps": 0,
           "sourceNotes": 649,
@@ -877,14 +877,14 @@
         "C": 24
       },
       "words": {
-        "K": 764,
-        "P": 775,
+        "K": 761,
+        "P": 773,
         "C": 763
       },
       "alignment": {
         "P": {
-          "words": 775,
-          "aligned": 758,
+          "words": 773,
+          "aligned": 756,
           "insertions": 16,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -918,7 +918,7 @@
         "C": 23
       },
       "words": {
-        "K": 866,
+        "K": 860,
         "P": 847,
         "C": 837
       },
@@ -959,15 +959,15 @@
         "C": 124
       },
       "words": {
-        "K": 6625,
-        "P": 6565,
+        "K": 6575,
+        "P": 6564,
         "C": 6524
       },
       "alignment": {
         "P": {
-          "words": 6565,
+          "words": 6564,
           "aligned": 6470,
-          "insertions": 95,
+          "insertions": 94,
           "positionedGaps": 0,
           "sourceNotes": 0,
           "open": 0,
@@ -1000,14 +1000,14 @@
         "C": 111
       },
       "words": {
-        "K": 5081,
-        "P": 5009,
-        "C": 5054
+        "K": 5044,
+        "P": 5008,
+        "C": 5052
       },
       "alignment": {
         "P": {
-          "words": 5009,
-          "aligned": 4953,
+          "words": 5008,
+          "aligned": 4952,
           "insertions": 56,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -1015,8 +1015,8 @@
           "reviewed": 0
         },
         "C": {
-          "words": 5054,
-          "aligned": 4921,
+          "words": 5052,
+          "aligned": 4919,
           "insertions": 133,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -1041,18 +1041,18 @@
         "C": 91
       },
       "words": {
-        "K": 4459,
-        "P": 4350,
+        "K": 4435,
+        "P": 4345,
         "C": 4373
       },
       "alignment": {
         "P": {
-          "words": 4350,
-          "aligned": 4273,
+          "words": 4345,
+          "aligned": 4269,
           "insertions": 68,
           "positionedGaps": 0,
           "sourceNotes": 0,
-          "open": 9,
+          "open": 8,
           "reviewed": 0
         },
         "C": {
@@ -1082,7 +1082,7 @@
         "C": 60
       },
       "words": {
-        "K": 3139,
+        "K": 3131,
         "P": 3120,
         "C": 3153
       },
@@ -1123,14 +1123,14 @@
         "C": 67
       },
       "words": {
-        "K": 3865,
-        "P": 3954,
+        "K": 3844,
+        "P": 3953,
         "C": 3895
       },
       "alignment": {
         "P": {
-          "words": 3954,
-          "aligned": 3472,
+          "words": 3953,
+          "aligned": 3471,
           "insertions": 206,
           "positionedGaps": 0,
           "sourceNotes": 276,
@@ -1164,14 +1164,14 @@
         "C": 75
       },
       "words": {
-        "K": 3743,
-        "P": 3980,
+        "K": 3719,
+        "P": 3979,
         "C": 3679
       },
       "alignment": {
         "P": {
-          "words": 3980,
-          "aligned": 3628,
+          "words": 3979,
+          "aligned": 3627,
           "insertions": 51,
           "positionedGaps": 0,
           "sourceNotes": 300,
@@ -1205,14 +1205,14 @@
         "C": 34
       },
       "words": {
-        "K": 2246,
-        "P": 2254,
+        "K": 2236,
+        "P": 2253,
         "C": 1511
       },
       "alignment": {
         "P": {
-          "words": 2254,
-          "aligned": 2149,
+          "words": 2253,
+          "aligned": 2148,
           "insertions": 101,
           "positionedGaps": 0,
           "sourceNotes": 3,
@@ -1287,7 +1287,7 @@
         "C": 101
       },
       "words": {
-        "K": 4744,
+        "K": 4734,
         "P": 4617,
         "C": 4822
       },
@@ -1328,7 +1328,7 @@
         "C": 86
       },
       "words": {
-        "K": 4597,
+        "K": 4593,
         "P": 4653,
         "C": 4625
       },
@@ -1369,14 +1369,14 @@
         "C": 71
       },
       "words": {
-        "K": 4973,
-        "P": 5056,
+        "K": 4962,
+        "P": 5054,
         "C": 4994
       },
       "alignment": {
         "P": {
-          "words": 5056,
-          "aligned": 4892,
+          "words": 5054,
+          "aligned": 4890,
           "insertions": 150,
           "positionedGaps": 0,
           "sourceNotes": 11,
@@ -1410,7 +1410,7 @@
         "C": 34
       },
       "words": {
-        "K": 2034,
+        "K": 2026,
         "P": 2025,
         "C": 1989
       },
@@ -1451,14 +1451,14 @@
         "C": 62
       },
       "words": {
-        "K": 3333,
-        "P": 3360,
+        "K": 3325,
+        "P": 3359,
         "C": 3330
       },
       "alignment": {
         "P": {
-          "words": 3360,
-          "aligned": 3266,
+          "words": 3359,
+          "aligned": 3265,
           "insertions": 81,
           "positionedGaps": 11,
           "sourceNotes": 0,
@@ -1492,14 +1492,14 @@
         "C": 73
       },
       "words": {
-        "K": 3769,
-        "P": 3759,
+        "K": 3758,
+        "P": 3758,
         "C": 3732
       },
       "alignment": {
         "P": {
-          "words": 3759,
-          "aligned": 3718,
+          "words": 3758,
+          "aligned": 3717,
           "insertions": 39,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -1533,7 +1533,7 @@
         "C": 50
       },
       "words": {
-        "K": 2262,
+        "K": 2250,
         "P": 2240,
         "C": 2239
       },
@@ -1574,7 +1574,7 @@
         "C": 96
       },
       "words": {
-        "K": 3361,
+        "K": 3344,
         "P": 3424,
         "C": 3332
       },
@@ -1615,7 +1615,7 @@
         "C": 20
       },
       "words": {
-        "K": 990,
+        "K": 989,
         "P": 992,
         "C": 974
       },
@@ -1656,14 +1656,14 @@
         "C": 101
       },
       "words": {
-        "K": 5013,
-        "P": 4963,
+        "K": 4985,
+        "P": 4958,
         "C": 4886
       },
       "alignment": {
         "P": {
-          "words": 4963,
-          "aligned": 4870,
+          "words": 4958,
+          "aligned": 4865,
           "insertions": 86,
           "positionedGaps": 5,
           "sourceNotes": 0,
@@ -1697,14 +1697,14 @@
         "C": 93
       },
       "words": {
-        "K": 5216,
-        "P": 5197,
+        "K": 5190,
+        "P": 5194,
         "C": 5232
       },
       "alignment": {
         "P": {
-          "words": 5197,
-          "aligned": 5085,
+          "words": 5194,
+          "aligned": 5082,
           "insertions": 98,
           "positionedGaps": 0,
           "sourceNotes": 8,
@@ -1738,14 +1738,14 @@
         "C": 73
       },
       "words": {
-        "K": 3734,
-        "P": 3709,
+        "K": 3716,
+        "P": 3708,
         "C": 3700
       },
       "alignment": {
         "P": {
-          "words": 3709,
-          "aligned": 3618,
+          "words": 3708,
+          "aligned": 3617,
           "insertions": 85,
           "positionedGaps": 0,
           "sourceNotes": 4,
@@ -1779,14 +1779,14 @@
         "C": 73
       },
       "words": {
-        "K": 3708,
-        "P": 3323,
+        "K": 3694,
+        "P": 3322,
         "C": 3669
       },
       "alignment": {
         "P": {
-          "words": 3323,
-          "aligned": 3261,
+          "words": 3322,
+          "aligned": 3260,
           "insertions": 58,
           "positionedGaps": 4,
           "sourceNotes": 0,
@@ -1820,7 +1820,7 @@
         "C": 50
       },
       "words": {
-        "K": 2577,
+        "K": 2564,
         "P": 2542,
         "C": 2528
       },
@@ -1861,7 +1861,7 @@
         "C": 33
       },
       "words": {
-        "K": 1798,
+        "K": 1785,
         "P": 1820,
         "C": 1889
       },
@@ -1902,7 +1902,7 @@
         "C": 43
       },
       "words": {
-        "K": 1993,
+        "K": 1988,
         "P": 2732,
         "C": 2737
       },
@@ -1945,7 +1945,7 @@
         "C": 38
       },
       "words": {
-        "K": 1750,
+        "K": 1743,
         "P": 1761,
         "C": 1741
       },
@@ -1986,7 +1986,7 @@
         "C": 34
       },
       "words": {
-        "K": 2115,
+        "K": 2096,
         "P": 2072,
         "C": 2157
       },
@@ -2027,15 +2027,15 @@
         "C": 34
       },
       "words": {
-        "K": 2260,
-        "P": 2261,
+        "K": 2249,
+        "P": 2260,
         "C": 2249
       },
       "alignment": {
         "P": {
-          "words": 2261,
+          "words": 2260,
           "aligned": 2195,
-          "insertions": 66,
+          "insertions": 65,
           "positionedGaps": 0,
           "sourceNotes": 0,
           "open": 0,
@@ -2068,7 +2068,7 @@
         "C": 15
       },
       "words": {
-        "K": 901,
+        "K": 897,
         "P": 916,
         "C": 950
       },
@@ -2109,14 +2109,14 @@
         "C": 253
       },
       "words": {
-        "K": 9808,
-        "P": 9854,
+        "K": 9714,
+        "P": 9852,
         "C": 10038
       },
       "alignment": {
         "P": {
-          "words": 9854,
-          "aligned": 9544,
+          "words": 9852,
+          "aligned": 9542,
           "insertions": 260,
           "positionedGaps": 0,
           "sourceNotes": 46,
@@ -2150,14 +2150,14 @@
         "C": 129
       },
       "words": {
-        "K": 6019,
-        "P": 6055,
+        "K": 5981,
+        "P": 6054,
         "C": 6023
       },
       "alignment": {
         "P": {
-          "words": 6055,
-          "aligned": 5906,
+          "words": 6054,
+          "aligned": 5905,
           "insertions": 128,
           "positionedGaps": 1,
           "sourceNotes": 20,
@@ -2191,7 +2191,7 @@
         "C": 115
       },
       "words": {
-        "K": 5390,
+        "K": 5365,
         "P": 5382,
         "C": 5326
       },
@@ -2232,14 +2232,14 @@
         "C": 96
       },
       "words": {
-        "K": 3788,
-        "P": 3777,
+        "K": 3780,
+        "P": 3776,
         "C": 3820
       },
       "alignment": {
         "P": {
-          "words": 3777,
-          "aligned": 3715,
+          "words": 3776,
+          "aligned": 3714,
           "insertions": 62,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -2273,7 +2273,7 @@
         "C": 91
       },
       "words": {
-        "K": 3742,
+        "K": 3735,
         "P": 3711,
         "C": 3754
       },
@@ -2314,14 +2314,14 @@
         "C": 61
       },
       "words": {
-        "K": 3134,
-        "P": 3094,
+        "K": 3120,
+        "P": 3092,
         "C": 3156
       },
       "alignment": {
         "P": {
-          "words": 3094,
-          "aligned": 2989,
+          "words": 3092,
+          "aligned": 2987,
           "insertions": 103,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -2355,14 +2355,14 @@
         "C": 79
       },
       "words": {
-        "K": 3063,
-        "P": 3052,
+        "K": 3058,
+        "P": 3051,
         "C": 3046
       },
       "alignment": {
         "P": {
-          "words": 3052,
-          "aligned": 2995,
+          "words": 3051,
+          "aligned": 2994,
           "insertions": 57,
           "positionedGaps": 0,
           "sourceNotes": 0,
@@ -2396,7 +2396,7 @@
         "C": 46
       },
       "words": {
-        "K": 2205,
+        "K": 2198,
         "P": 2152,
         "C": 2143
       },
@@ -2437,7 +2437,7 @@
         "C": 29
       },
       "words": {
-        "K": 1563,
+        "K": 1562,
         "P": 1554,
         "C": 1541
       },
@@ -2478,7 +2478,7 @@
         "C": 22
       },
       "words": {
-        "K": 1081,
+        "K": 1080,
         "P": 1085,
         "C": 1090
       },
@@ -2560,7 +2560,7 @@
         "C": 27
       },
       "words": {
-        "K": 987,
+        "K": 983,
         "P": 993,
         "C": 973
       },

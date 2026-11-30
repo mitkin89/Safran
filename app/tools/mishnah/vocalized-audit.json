@@ -7,8 +7,8 @@
     "words": 2159,
     "alignment": {
       "D": {
-        "words": 2170,
-        "aligned": 2131,
+        "words": 2163,
+        "aligned": 2124,
         "insertions": 39,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -48,17 +48,17 @@
     "words": 2415,
     "alignment": {
       "D": {
-        "words": 2432,
-        "aligned": 2356,
-        "insertions": 76,
+        "words": 2410,
+        "aligned": 2335,
+        "insertions": 75,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 2392,
-        "aligned": 2311,
+        "words": 2391,
+        "aligned": 2310,
         "insertions": 80,
         "positionedGaps": 1,
         "sourceNotes": 0,
@@ -66,8 +66,8 @@
         "reviewed": 0
       },
       "C": {
-        "words": 2438,
-        "aligned": 2302,
+        "words": 2437,
+        "aligned": 2301,
         "insertions": 136,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -89,8 +89,8 @@
     "words": 1863,
     "alignment": {
       "D": {
-        "words": 1858,
-        "aligned": 1840,
+        "words": 1848,
+        "aligned": 1830,
         "insertions": 18,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -130,8 +130,8 @@
     "words": 2902,
     "alignment": {
       "D": {
-        "words": 2924,
-        "aligned": 2905,
+        "words": 2902,
+        "aligned": 2883,
         "insertions": 19,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -148,9 +148,9 @@
         "reviewed": 0
       },
       "C": {
-        "words": 2926,
+        "words": 2925,
         "aligned": 2851,
-        "insertions": 75,
+        "insertions": 74,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
@@ -171,17 +171,17 @@
     "words": 3154,
     "alignment": {
       "D": {
-        "words": 3209,
-        "aligned": 3160,
-        "insertions": 36,
+        "words": 3193,
+        "aligned": 3145,
+        "insertions": 35,
         "positionedGaps": 13,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 3228,
-        "aligned": 3112,
+        "words": 3227,
+        "aligned": 3111,
         "insertions": 57,
         "positionedGaps": 0,
         "sourceNotes": 59,
@@ -212,8 +212,8 @@
     "words": 3566,
     "alignment": {
       "D": {
-        "words": 3582,
-        "aligned": 3552,
+        "words": 3556,
+        "aligned": 3526,
         "insertions": 30,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -230,8 +230,8 @@
         "reviewed": 0
       },
       "C": {
-        "words": 3545,
-        "aligned": 3460,
+        "words": 3544,
+        "aligned": 3459,
         "insertions": 85,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -253,17 +253,17 @@
     "words": 1530,
     "alignment": {
       "D": {
-        "words": 1511,
-        "aligned": 1494,
-        "insertions": 17,
+        "words": 1501,
+        "aligned": 1486,
+        "insertions": 15,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 1492,
-        "aligned": 1480,
+        "words": 1491,
+        "aligned": 1479,
         "insertions": 12,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -294,8 +294,8 @@
     "words": 2244,
     "alignment": {
       "D": {
-        "words": 2241,
-        "aligned": 2224,
+        "words": 2229,
+        "aligned": 2212,
         "insertions": 17,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -335,8 +335,8 @@
     "words": 1302,
     "alignment": {
       "D": {
-        "words": 1305,
-        "aligned": 1297,
+        "words": 1297,
+        "aligned": 1289,
         "insertions": 8,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -376,8 +376,8 @@
     "words": 1002,
     "alignment": {
       "D": {
-        "words": 987,
-        "aligned": 982,
+        "words": 981,
+        "aligned": 976,
         "insertions": 5,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -417,8 +417,8 @@
     "words": 1310,
     "alignment": {
       "D": {
-        "words": 1308,
-        "aligned": 1294,
+        "words": 1303,
+        "aligned": 1289,
         "insertions": 14,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -458,8 +458,8 @@
     "words": 5342,
     "alignment": {
       "D": {
-        "words": 5348,
-        "aligned": 5284,
+        "words": 5321,
+        "aligned": 5257,
         "insertions": 64,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -467,8 +467,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 5552,
-        "aligned": 5224,
+        "words": 5551,
+        "aligned": 5223,
         "insertions": 85,
         "positionedGaps": 0,
         "sourceNotes": 242,
@@ -499,8 +499,8 @@
     "words": 3784,
     "alignment": {
       "D": {
-        "words": 3806,
-        "aligned": 3771,
+        "words": 3789,
+        "aligned": 3754,
         "insertions": 35,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -508,8 +508,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3831,
-        "aligned": 3724,
+        "words": 3830,
+        "aligned": 3723,
         "insertions": 55,
         "positionedGaps": 3,
         "sourceNotes": 45,
@@ -517,8 +517,8 @@
         "reviewed": 0
       },
       "C": {
-        "words": 3746,
-        "aligned": 3687,
+        "words": 3745,
+        "aligned": 3686,
         "insertions": 58,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -540,8 +540,8 @@
     "words": 3673,
     "alignment": {
       "D": {
-        "words": 3720,
-        "aligned": 3634,
+        "words": 3707,
+        "aligned": 3621,
         "insertions": 77,
         "positionedGaps": 0,
         "sourceNotes": 9,
@@ -549,8 +549,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 4002,
-        "aligned": 3538,
+        "words": 4001,
+        "aligned": 3537,
         "insertions": 103,
         "positionedGaps": 13,
         "sourceNotes": 347,
@@ -581,8 +581,8 @@
     "words": 2380,
     "alignment": {
       "D": {
-        "words": 2396,
-        "aligned": 2376,
+        "words": 2380,
+        "aligned": 2360,
         "insertions": 20,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -590,8 +590,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 2359,
-        "aligned": 2343,
+        "words": 2358,
+        "aligned": 2342,
         "insertions": 16,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -622,17 +622,17 @@
     "words": 2722,
     "alignment": {
       "D": {
-        "words": 2707,
-        "aligned": 2672,
-        "insertions": 28,
+        "words": 2689,
+        "aligned": 2655,
+        "insertions": 27,
         "positionedGaps": 7,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 3092,
-        "aligned": 2652,
+        "words": 3090,
+        "aligned": 2650,
         "insertions": 62,
         "positionedGaps": 0,
         "sourceNotes": 378,
@@ -663,8 +663,8 @@
     "words": 2092,
     "alignment": {
       "D": {
-        "words": 2077,
-        "aligned": 2060,
+        "words": 2068,
+        "aligned": 2051,
         "insertions": 17,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -681,8 +681,8 @@
         "reviewed": 0
       },
       "C": {
-        "words": 2079,
-        "aligned": 2020,
+        "words": 2078,
+        "aligned": 2019,
         "insertions": 59,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -704,8 +704,8 @@
     "words": 1467,
     "alignment": {
       "D": {
-        "words": 1491,
-        "aligned": 1469,
+        "words": 1478,
+        "aligned": 1456,
         "insertions": 22,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -713,8 +713,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 1982,
-        "aligned": 1441,
+        "words": 1980,
+        "aligned": 1439,
         "insertions": 45,
         "positionedGaps": 0,
         "sourceNotes": 496,
@@ -745,8 +745,8 @@
     "words": 1545,
     "alignment": {
       "D": {
-        "words": 1555,
-        "aligned": 1533,
+        "words": 1549,
+        "aligned": 1527,
         "insertions": 20,
         "positionedGaps": 2,
         "sourceNotes": 0,
@@ -786,8 +786,8 @@
     "words": 1782,
     "alignment": {
       "D": {
-        "words": 1736,
-        "aligned": 1721,
+        "words": 1729,
+        "aligned": 1714,
         "insertions": 13,
         "positionedGaps": 2,
         "sourceNotes": 0,
@@ -795,8 +795,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 1707,
-        "aligned": 1690,
+        "words": 1702,
+        "aligned": 1685,
         "insertions": 17,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -827,8 +827,8 @@
     "words": 1281,
     "alignment": {
       "D": {
-        "words": 1281,
-        "aligned": 1278,
+        "words": 1270,
+        "aligned": 1267,
         "insertions": 3,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -836,8 +836,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 1942,
-        "aligned": 1251,
+        "words": 1941,
+        "aligned": 1250,
         "insertions": 40,
         "positionedGaps": 0,
         "sourceNotes": 649,
@@ -868,8 +868,8 @@
     "words": 763,
     "alignment": {
       "D": {
-        "words": 764,
-        "aligned": 760,
+        "words": 761,
+        "aligned": 757,
         "insertions": 4,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -877,8 +877,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 775,
-        "aligned": 757,
+        "words": 773,
+        "aligned": 755,
         "insertions": 18,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -909,8 +909,8 @@
     "words": 869,
     "alignment": {
       "D": {
-        "words": 866,
-        "aligned": 856,
+        "words": 860,
+        "aligned": 850,
         "insertions": 10,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -950,8 +950,8 @@
     "words": 6596,
     "alignment": {
       "D": {
-        "words": 6625,
-        "aligned": 6568,
+        "words": 6575,
+        "aligned": 6518,
         "insertions": 57,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -959,9 +959,9 @@
         "reviewed": 0
       },
       "P": {
-        "words": 6565,
+        "words": 6564,
         "aligned": 6478,
-        "insertions": 87,
+        "insertions": 86,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
@@ -991,8 +991,8 @@
     "words": 5040,
     "alignment": {
       "D": {
-        "words": 5081,
-        "aligned": 5020,
+        "words": 5044,
+        "aligned": 4983,
         "insertions": 50,
         "positionedGaps": 11,
         "sourceNotes": 0,
@@ -1000,8 +1000,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 5009,
-        "aligned": 4959,
+        "words": 5008,
+        "aligned": 4958,
         "insertions": 50,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1009,8 +1009,8 @@
         "reviewed": 0
       },
       "C": {
-        "words": 5054,
-        "aligned": 4925,
+        "words": 5052,
+        "aligned": 4923,
         "insertions": 129,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1032,8 +1032,8 @@
     "words": 4439,
     "alignment": {
       "D": {
-        "words": 4459,
-        "aligned": 4353,
+        "words": 4435,
+        "aligned": 4329,
         "insertions": 106,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1041,12 +1041,12 @@
         "reviewed": 0
       },
       "P": {
-        "words": 4350,
-        "aligned": 4286,
+        "words": 4345,
+        "aligned": 4282,
         "insertions": 55,
         "positionedGaps": 0,
         "sourceNotes": 0,
-        "open": 9,
+        "open": 8,
         "reviewed": 0
       },
       "C": {
@@ -1073,8 +1073,8 @@
     "words": 3191,
     "alignment": {
       "D": {
-        "words": 3139,
-        "aligned": 3090,
+        "words": 3131,
+        "aligned": 3082,
         "insertions": 38,
         "positionedGaps": 7,
         "sourceNotes": 0,
@@ -1114,17 +1114,17 @@
     "words": 4056,
     "alignment": {
       "D": {
-        "words": 3865,
-        "aligned": 3814,
-        "insertions": 46,
+        "words": 3844,
+        "aligned": 3794,
+        "insertions": 45,
         "positionedGaps": 5,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 3954,
-        "aligned": 3509,
+        "words": 3953,
+        "aligned": 3508,
         "insertions": 169,
         "positionedGaps": 0,
         "sourceNotes": 276,
@@ -1155,8 +1155,8 @@
     "words": 3758,
     "alignment": {
       "D": {
-        "words": 3743,
-        "aligned": 3699,
+        "words": 3719,
+        "aligned": 3675,
         "insertions": 44,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1164,8 +1164,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3980,
-        "aligned": 3635,
+        "words": 3979,
+        "aligned": 3634,
         "insertions": 44,
         "positionedGaps": 0,
         "sourceNotes": 300,
@@ -1196,8 +1196,8 @@
     "words": 2417,
     "alignment": {
       "D": {
-        "words": 2246,
-        "aligned": 2224,
+        "words": 2236,
+        "aligned": 2214,
         "insertions": 22,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1205,8 +1205,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 2254,
-        "aligned": 2164,
+        "words": 2253,
+        "aligned": 2163,
         "insertions": 87,
         "positionedGaps": 0,
         "sourceNotes": 3,
@@ -1278,8 +1278,8 @@
     "words": 4800,
     "alignment": {
       "D": {
-        "words": 4744,
-        "aligned": 4716,
+        "words": 4734,
+        "aligned": 4706,
         "insertions": 27,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1319,8 +1319,8 @@
     "words": 4718,
     "alignment": {
       "D": {
-        "words": 4597,
-        "aligned": 4583,
+        "words": 4593,
+        "aligned": 4579,
         "insertions": 14,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1360,8 +1360,8 @@
     "words": 5073,
     "alignment": {
       "D": {
-        "words": 4973,
-        "aligned": 4928,
+        "words": 4962,
+        "aligned": 4917,
         "insertions": 45,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1369,8 +1369,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 5056,
-        "aligned": 4929,
+        "words": 5054,
+        "aligned": 4927,
         "insertions": 113,
         "positionedGaps": 0,
         "sourceNotes": 11,
@@ -1401,8 +1401,8 @@
     "words": 2108,
     "alignment": {
       "D": {
-        "words": 2034,
-        "aligned": 2020,
+        "words": 2026,
+        "aligned": 2012,
         "insertions": 14,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1442,8 +1442,8 @@
     "words": 3379,
     "alignment": {
       "D": {
-        "words": 3333,
-        "aligned": 3303,
+        "words": 3325,
+        "aligned": 3295,
         "insertions": 30,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1451,8 +1451,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3360,
-        "aligned": 3285,
+        "words": 3359,
+        "aligned": 3284,
         "insertions": 63,
         "positionedGaps": 11,
         "sourceNotes": 0,
@@ -1483,8 +1483,8 @@
     "words": 3826,
     "alignment": {
       "D": {
-        "words": 3769,
-        "aligned": 3750,
+        "words": 3758,
+        "aligned": 3739,
         "insertions": 17,
         "positionedGaps": 2,
         "sourceNotes": 0,
@@ -1492,8 +1492,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3759,
-        "aligned": 3721,
+        "words": 3758,
+        "aligned": 3720,
         "insertions": 36,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1524,9 +1524,9 @@
     "words": 2266,
     "alignment": {
       "D": {
-        "words": 2262,
-        "aligned": 2216,
-        "insertions": 46,
+        "words": 2250,
+        "aligned": 2205,
+        "insertions": 45,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
@@ -1565,8 +1565,8 @@
     "words": 4449,
     "alignment": {
       "D": {
-        "words": 3361,
-        "aligned": 3309,
+        "words": 3344,
+        "aligned": 3292,
         "insertions": 44,
         "positionedGaps": 8,
         "sourceNotes": 0,
@@ -1606,8 +1606,8 @@
     "words": 999,
     "alignment": {
       "D": {
-        "words": 990,
-        "aligned": 983,
+        "words": 989,
+        "aligned": 982,
         "insertions": 7,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1647,8 +1647,8 @@
     "words": 4961,
     "alignment": {
       "D": {
-        "words": 5013,
-        "aligned": 4932,
+        "words": 4985,
+        "aligned": 4904,
         "insertions": 73,
         "positionedGaps": 8,
         "sourceNotes": 0,
@@ -1656,8 +1656,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 4963,
-        "aligned": 4853,
+        "words": 4958,
+        "aligned": 4848,
         "insertions": 103,
         "positionedGaps": 5,
         "sourceNotes": 0,
@@ -1688,8 +1688,8 @@
     "words": 5230,
     "alignment": {
       "D": {
-        "words": 5216,
-        "aligned": 5182,
+        "words": 5190,
+        "aligned": 5156,
         "insertions": 34,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1697,8 +1697,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 5197,
-        "aligned": 5092,
+        "words": 5194,
+        "aligned": 5089,
         "insertions": 91,
         "positionedGaps": 0,
         "sourceNotes": 8,
@@ -1729,8 +1729,8 @@
     "words": 3749,
     "alignment": {
       "D": {
-        "words": 3734,
-        "aligned": 3704,
+        "words": 3716,
+        "aligned": 3686,
         "insertions": 27,
         "positionedGaps": 3,
         "sourceNotes": 0,
@@ -1738,8 +1738,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3709,
-        "aligned": 3650,
+        "words": 3708,
+        "aligned": 3649,
         "insertions": 53,
         "positionedGaps": 0,
         "sourceNotes": 4,
@@ -1770,17 +1770,17 @@
     "words": 3704,
     "alignment": {
       "D": {
-        "words": 3708,
-        "aligned": 3656,
-        "insertions": 46,
+        "words": 3694,
+        "aligned": 3643,
+        "insertions": 45,
         "positionedGaps": 6,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 3323,
-        "aligned": 3270,
+        "words": 3322,
+        "aligned": 3269,
         "insertions": 49,
         "positionedGaps": 4,
         "sourceNotes": 0,
@@ -1811,8 +1811,8 @@
     "words": 2576,
     "alignment": {
       "D": {
-        "words": 2577,
-        "aligned": 2561,
+        "words": 2564,
+        "aligned": 2548,
         "insertions": 13,
         "positionedGaps": 3,
         "sourceNotes": 0,
@@ -1852,8 +1852,8 @@
     "words": 1851,
     "alignment": {
       "D": {
-        "words": 1798,
-        "aligned": 1776,
+        "words": 1785,
+        "aligned": 1763,
         "insertions": 22,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1893,8 +1893,8 @@
     "words": 2782,
     "alignment": {
       "D": {
-        "words": 1993,
-        "aligned": 1982,
+        "words": 1988,
+        "aligned": 1977,
         "insertions": 11,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1934,8 +1934,8 @@
     "words": 1757,
     "alignment": {
       "D": {
-        "words": 1750,
-        "aligned": 1742,
+        "words": 1743,
+        "aligned": 1735,
         "insertions": 8,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -1975,8 +1975,8 @@
     "words": 2134,
     "alignment": {
       "D": {
-        "words": 2115,
-        "aligned": 2094,
+        "words": 2096,
+        "aligned": 2075,
         "insertions": 17,
         "positionedGaps": 4,
         "sourceNotes": 0,
@@ -2016,8 +2016,8 @@
     "words": 2270,
     "alignment": {
       "D": {
-        "words": 2260,
-        "aligned": 2227,
+        "words": 2249,
+        "aligned": 2216,
         "insertions": 33,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2025,9 +2025,9 @@
         "reviewed": 0
       },
       "P": {
-        "words": 2261,
+        "words": 2260,
         "aligned": 2211,
-        "insertions": 50,
+        "insertions": 49,
         "positionedGaps": 0,
         "sourceNotes": 0,
         "open": 0,
@@ -2057,8 +2057,8 @@
     "words": 912,
     "alignment": {
       "D": {
-        "words": 901,
-        "aligned": 895,
+        "words": 897,
+        "aligned": 891,
         "insertions": 6,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2098,17 +2098,17 @@
     "words": 9792,
     "alignment": {
       "D": {
-        "words": 9808,
-        "aligned": 9700,
-        "insertions": 99,
+        "words": 9714,
+        "aligned": 9609,
+        "insertions": 96,
         "positionedGaps": 9,
         "sourceNotes": 0,
         "open": 0,
         "reviewed": 0
       },
       "P": {
-        "words": 9854,
-        "aligned": 9602,
+        "words": 9852,
+        "aligned": 9600,
         "insertions": 203,
         "positionedGaps": 0,
         "sourceNotes": 46,
@@ -2139,8 +2139,8 @@
     "words": 6032,
     "alignment": {
       "D": {
-        "words": 6019,
-        "aligned": 5978,
+        "words": 5981,
+        "aligned": 5940,
         "insertions": 39,
         "positionedGaps": 2,
         "sourceNotes": 0,
@@ -2148,8 +2148,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 6055,
-        "aligned": 5938,
+        "words": 6054,
+        "aligned": 5937,
         "insertions": 96,
         "positionedGaps": 1,
         "sourceNotes": 20,
@@ -2180,9 +2180,9 @@
     "words": 5449,
     "alignment": {
       "D": {
-        "words": 5390,
-        "aligned": 5329,
-        "insertions": 53,
+        "words": 5365,
+        "aligned": 5306,
+        "insertions": 51,
         "positionedGaps": 8,
         "sourceNotes": 0,
         "open": 0,
@@ -2221,8 +2221,8 @@
     "words": 3815,
     "alignment": {
       "D": {
-        "words": 3788,
-        "aligned": 3751,
+        "words": 3780,
+        "aligned": 3743,
         "insertions": 33,
         "positionedGaps": 4,
         "sourceNotes": 0,
@@ -2230,8 +2230,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3777,
-        "aligned": 3747,
+        "words": 3776,
+        "aligned": 3746,
         "insertions": 30,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2262,8 +2262,8 @@
     "words": 3745,
     "alignment": {
       "D": {
-        "words": 3742,
-        "aligned": 3710,
+        "words": 3735,
+        "aligned": 3703,
         "insertions": 11,
         "positionedGaps": 21,
         "sourceNotes": 0,
@@ -2303,8 +2303,8 @@
     "words": 3132,
     "alignment": {
       "D": {
-        "words": 3134,
-        "aligned": 3056,
+        "words": 3120,
+        "aligned": 3042,
         "insertions": 78,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2312,8 +2312,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3094,
-        "aligned": 3044,
+        "words": 3092,
+        "aligned": 3042,
         "insertions": 48,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2344,8 +2344,8 @@
     "words": 3075,
     "alignment": {
       "D": {
-        "words": 3063,
-        "aligned": 3044,
+        "words": 3058,
+        "aligned": 3039,
         "insertions": 19,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2353,8 +2353,8 @@
         "reviewed": 0
       },
       "P": {
-        "words": 3052,
-        "aligned": 3012,
+        "words": 3051,
+        "aligned": 3011,
         "insertions": 40,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2385,8 +2385,8 @@
     "words": 2118,
     "alignment": {
       "D": {
-        "words": 2205,
-        "aligned": 2109,
+        "words": 2198,
+        "aligned": 2102,
         "insertions": 96,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2426,8 +2426,8 @@
     "words": 1558,
     "alignment": {
       "D": {
-        "words": 1563,
-        "aligned": 1542,
+        "words": 1562,
+        "aligned": 1541,
         "insertions": 21,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2467,8 +2467,8 @@
     "words": 1087,
     "alignment": {
       "D": {
-        "words": 1081,
-        "aligned": 1078,
+        "words": 1080,
+        "aligned": 1077,
         "insertions": 3,
         "positionedGaps": 0,
         "sourceNotes": 0,
@@ -2549,8 +2549,8 @@
     "words": 1009,
     "alignment": {
       "D": {
-        "words": 987,
-        "aligned": 975,
+        "words": 983,
+        "aligned": 971,
         "insertions": 12,
         "positionedGaps": 0,
         "sourceNotes": 0,

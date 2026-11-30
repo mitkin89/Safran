@@ -137,6 +137,12 @@ source-context preview.
 
 ## Complete corpus and vocalized comparison
 
+An overwritten letter (`del rend="overwritten"` + `add place="overwritten"`) sits on its own
+line in the TEI; that line break is not a word boundary. `build.extract` joins such words
+(אד+ם → אדם): 909 fewer Kaufmann, 51 Parma and 7 Cambridge positions. Raw TEI is unchanged;
+`MISHNAH_NO_JOIN=1` restores the old split. Pointing decisions, word locations, image reviews
+and review files were remapped letter by letter to the new numbering.
+
 All 63 tractates use `project_align.py` with source-bound project caches.
 `collate_corpus.py` prepares the pinned source words and the existing vocalized
 reading projection, then runs chapter CollateX jobs in a local JVM batch.

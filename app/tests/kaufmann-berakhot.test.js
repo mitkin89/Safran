@@ -22,7 +22,7 @@ test('applied pointing and candidate morphology have exact unique source anchors
   const[c,m]=t.targetRef.split(':').map(Number),f=D.forms[D.sources[D.title].chapters[c-1][m-1][t.lexicalToken-1]], [dc,dm]=t.sourceRef.split(':').map(Number),donor=old.forms[old.sources[D.title].chapters[dc-1][dm-1][t.sourceToken-1]];
   assert.equal(f.word,t.pointedWord);assert.notEqual(f.status,'reviewed');assert.deepEqual(f.analyses.map(a=>[a.lemma,a.morph]),donor.analyses.map(a=>[a.lemma,a.morph]));assert.ok(f.analyses.every(a=>a.method==='kaufmann-pointing-transfer-candidate'));
  }
- assert.equal(D.transfers.filter(t=>t.status==='transferred').length,1621);assert.equal(D.transfers.filter(t=>t.status==='open').length,549);
+ assert.equal(D.transfers.filter(t=>t.status==='transferred').length,1621);assert.equal(D.transfers.filter(t=>t.status==='open').length,542);
 });
 test('original inputs remain hash-bound and the separate bundled edition matches its manifest',()=>{
  assert.equal(sha(fs.readFileSync(path.join(root,'mishnah-textcrit-data.js'))),D.originalFiles.diplomatic);assert.equal(sha(fs.readFileSync(path.join(root,'mishnah-vocalized/berakhot.js'))),D.originalFiles.alignment);assert.equal(sha(fs.readFileSync(path.join(root,'bundled',D.source.donorRel))),D.originalFiles.donor);
@@ -30,7 +30,7 @@ test('original inputs remain hash-bound and the separate bundled edition matches
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'bundled/manifest.json')));assert.equal(manifest.items.find(e=>e.rel===D.source.rel).hash,sha(bytes,'sha1'));assert.ok(manifest.items.some(e=>e.rel===D.source.donorRel));
  doc.text.forEach((ch,c)=>ch.forEach((html,m)=>{const words=M.tokens(B.main(html)),ids=D.sources[D.title].chapters[c][m];assert.deepEqual(words.map(t=>t.word),ids.map(id=>D.forms[id].word));}));
  // One diplomatic abbreviation is intentionally two lexical-reader tokens.
- assert.equal(D.coverage.words,2171);assert.equal(D.units['8:6'].words[9].text,"ע'ע'ז'");assert.equal(M.tokens(D.units['8:6'].words[9].text).length,2);
+ assert.equal(D.coverage.words,2164);assert.equal(D.units['8:6'].words[9].text,"ע'ע'ז'");assert.equal(M.tokens(D.units['8:6'].words[9].text).length,2);
 });
 test('existing manuscript links retain their original indices and D links are identities',()=>{
  for(const[ch,v]of Object.entries(O.interlinear.chapters)){

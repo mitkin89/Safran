@@ -1093,7 +1093,7 @@
   {
    "ref": "1:4",
    "folio": "023v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -1733,7 +1733,7 @@
   {
    "ref": "1:5",
    "folio": "023v",
-   "wordIndex": 69,
+   "wordIndex": 68,
    "originalWord": "אין",
    "letterIndex": 0,
    "letter": "א",
@@ -1743,7 +1743,7 @@
   {
    "ref": "1:5",
    "folio": "023v",
-   "wordIndex": 72,
+   "wordIndex": 70,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -5133,7 +5133,7 @@
   {
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "ותורם",
    "letterIndex": 0,
    "letter": "ו",
@@ -5143,7 +5143,7 @@
   {
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "ותורם",
    "letterIndex": 3,
    "letter": "ר",
@@ -5153,7 +5153,7 @@
   {
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "מזה",
    "letterIndex": 0,
    "letter": "מ",
@@ -5163,7 +5163,7 @@
   {
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "מזה",
    "letterIndex": 1,
    "letter": "ז",
@@ -5173,7 +5173,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שיש",
    "letterIndex": 0,
    "letter": "ש",
@@ -5183,7 +5183,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שיש",
    "letterIndex": 1,
    "letter": "י",
@@ -5193,7 +5193,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "תורם",
    "letterIndex": 2,
    "letter": "ר",
@@ -5203,7 +5203,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "היפה",
    "letterIndex": 0,
    "letter": "ה",
@@ -5213,7 +5213,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "היפה",
    "letterIndex": 1,
    "letter": "י",
@@ -5223,7 +5223,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "היפה",
    "letterIndex": 2,
    "letter": "פ",
@@ -5233,7 +5233,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 42,
+   "wordIndex": 41,
    "originalWord": "מן",
    "letterIndex": 0,
    "letter": "מ",
@@ -6133,7 +6133,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "אם",
    "letterIndex": 0,
    "letter": "א",
@@ -6143,7 +6143,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "ספק",
    "letterIndex": 1,
    "letter": "פ",
@@ -6153,7 +6153,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 35,
+   "wordIndex": 34,
    "originalWord": "ויחזור",
    "letterIndex": 1,
    "letter": "י",
@@ -6163,7 +6163,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "ויתרום",
    "letterIndex": 0,
    "letter": "ו",
@@ -6173,7 +6173,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "ויתרום",
    "letterIndex": 1,
    "letter": "י",
@@ -6183,7 +6183,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "ויתרום",
    "letterIndex": 2,
    "letter": "ת",
@@ -6193,7 +6193,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "הראשונה",
    "letterIndex": 1,
    "letter": "ר",
@@ -6203,7 +6203,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "אינה",
    "letterIndex": 0,
    "letter": "א",
@@ -6213,7 +6213,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "אינה",
    "letterIndex": 2,
    "letter": "נ",
@@ -6223,7 +6223,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 40,
+   "wordIndex": 39,
    "originalWord": "בפני",
    "letterIndex": 0,
    "letter": "ב",
@@ -6233,7 +6233,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "עצמה",
    "letterIndex": 1,
    "letter": "צ",
@@ -6243,7 +6243,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "חומש",
    "letterIndex": 2,
    "letter": "מ",
@@ -6523,7 +6523,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "השני",
    "letterIndex": 1,
    "letter": "ש",
@@ -6533,7 +6533,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -6543,7 +6543,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -6553,7 +6553,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "ואם",
    "letterIndex": 0,
    "letter": "ו",
@@ -6563,7 +6563,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "ואם",
    "letterIndex": 1,
    "letter": "א",
@@ -6573,7 +6573,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "תרם",
    "letterIndex": 0,
    "letter": "ת",
@@ -6583,7 +6583,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "תרם",
    "letterIndex": 1,
    "letter": "ר",
@@ -6593,7 +6593,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "הראשון",
    "letterIndex": 0,
    "letter": "ה",
@@ -6603,7 +6603,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "הראשון",
    "letterIndex": 1,
    "letter": "ר",
@@ -6613,7 +6613,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "כשיעור",
    "letterIndex": 0,
    "letter": "כ",
@@ -6623,7 +6623,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "כשיעור",
    "letterIndex": 1,
    "letter": "ש",
@@ -6633,7 +6633,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -9183,7 +9183,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "יחזור",
    "letterIndex": 1,
    "letter": "ח",
@@ -9193,7 +9193,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "ויתרום",
    "letterIndex": 0,
    "letter": "ו",
@@ -9203,7 +9203,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "ויתרום",
    "letterIndex": 1,
    "letter": "י",
@@ -9213,7 +9213,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "לימוד",
    "letterIndex": 0,
    "letter": "ל",
@@ -9223,7 +9223,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "במידה",
    "letterIndex": 0,
    "letter": "ב",
@@ -9233,7 +9233,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "במידה",
    "letterIndex": 3,
    "letter": "ד",
@@ -9243,7 +9243,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 40,
+   "wordIndex": 39,
    "originalWord": "ובמיניין",
    "letterIndex": 1,
    "letter": "ב",
@@ -9253,7 +9253,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "המוקף",
    "letterIndex": 0,
    "letter": "ה",
@@ -9833,7 +9833,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 14,
+   "wordIndex": 13,
    "originalWord": "מעשר",
    "letterIndex": 2,
    "letter": "ש",
@@ -9843,7 +9843,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "אבל",
    "letterIndex": 1,
    "letter": "ב",
@@ -9853,7 +9853,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "ממקום",
    "letterIndex": 0,
    "letter": "מ",
@@ -9863,7 +9863,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "אחר",
    "letterIndex": 0,
    "letter": "א",
@@ -9873,7 +9873,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "אחר",
    "letterIndex": 1,
    "letter": "ח",
@@ -9883,7 +9883,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "מחצה",
    "letterIndex": 1,
    "letter": "ח",
@@ -9893,7 +9893,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "מחצה",
    "letterIndex": 2,
    "letter": "צ",
@@ -9903,7 +9903,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -9913,7 +9913,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "טרפון",
    "letterIndex": 0,
    "letter": "ט",
@@ -9923,7 +9923,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "עקיבה",
    "letterIndex": 1,
    "letter": "ק",
@@ -9933,7 +9933,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "עקיבה",
    "letterIndex": 3,
    "letter": "ב",
@@ -9943,7 +9943,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "עד",
    "letterIndex": 0,
    "letter": "ע",
@@ -9953,7 +9953,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שישיר",
    "letterIndex": 0,
    "letter": "ש",
@@ -9963,7 +9963,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שישיר",
    "letterIndex": 1,
    "letter": "י",
@@ -9973,7 +9973,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שישיר",
    "letterIndex": 2,
    "letter": "ש",
@@ -9983,7 +9983,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "שם",
    "letterIndex": 0,
    "letter": "ש",
@@ -10273,7 +10273,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 4,
+   "wordIndex": 3,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -10283,7 +10283,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 6,
+   "wordIndex": 5,
    "originalWord": "במאה",
    "letterIndex": 0,
    "letter": "ב",
@@ -10293,7 +10293,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 6,
+   "wordIndex": 5,
    "originalWord": "במאה",
    "letterIndex": 1,
    "letter": "מ",
@@ -10303,7 +10303,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 6,
+   "wordIndex": 5,
    "originalWord": "במאה",
    "letterIndex": 2,
    "letter": "א",
@@ -10313,7 +10313,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "יהושע",
    "letterIndex": 0,
    "letter": "י",
@@ -10323,7 +10323,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 11,
+   "wordIndex": 10,
    "originalWord": "במאה",
    "letterIndex": 0,
    "letter": "ב",
@@ -10333,7 +10333,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 11,
+   "wordIndex": 10,
    "originalWord": "במאה",
    "letterIndex": 1,
    "letter": "מ",
@@ -10343,7 +10343,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "ועוד",
    "letterIndex": 0,
    "letter": "ו",
@@ -10353,7 +10353,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "שיעור",
    "letterIndex": 0,
    "letter": "ש",
@@ -10363,7 +10363,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "בן",
    "letterIndex": 0,
    "letter": "ב",
@@ -10373,7 +10373,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "משולם",
    "letterIndex": 0,
    "letter": "מ",
@@ -10383,7 +10383,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "משולם",
    "letterIndex": 3,
    "letter": "ל",
@@ -10393,7 +10393,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "למאה",
    "letterIndex": 0,
    "letter": "ל",
@@ -10403,7 +10403,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "למאה",
    "letterIndex": 2,
    "letter": "א",
@@ -10413,7 +10413,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "סאה",
    "letterIndex": 1,
    "letter": "א",
@@ -10423,7 +10423,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "שתות",
    "letterIndex": 0,
    "letter": "ש",
@@ -10433,7 +10433,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למדמע",
    "letterIndex": 0,
    "letter": "ל",
@@ -10443,7 +10443,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למדמע",
    "letterIndex": 1,
    "letter": "מ",
@@ -10453,7 +10453,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למדמע",
    "letterIndex": 2,
    "letter": "ד",
@@ -10463,7 +10463,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למדמע",
    "letterIndex": 3,
    "letter": "מ",
@@ -12123,7 +12123,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "מהן",
    "letterIndex": 1,
    "letter": "ה",
@@ -12133,7 +12133,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "נפלה",
    "letterIndex": 0,
    "letter": "נ",
@@ -12143,7 +12143,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "נפלה",
    "letterIndex": 1,
    "letter": "פ",
@@ -12153,7 +12153,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "מעלות",
    "letterIndex": 0,
    "letter": "מ",
@@ -12163,7 +12163,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "מעלות",
    "letterIndex": 1,
    "letter": "ע",
@@ -12173,7 +12173,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -12183,7 +12183,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שמעון",
    "letterIndex": 0,
    "letter": "ש",
@@ -12193,7 +12193,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שמעון",
    "letterIndex": 1,
    "letter": "מ",
@@ -12203,7 +12203,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "אפילו",
    "letterIndex": 0,
    "letter": "א",
@@ -12213,7 +12213,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "אפילו",
    "letterIndex": 1,
    "letter": "פ",
@@ -12223,7 +12223,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "הן",
    "letterIndex": 0,
    "letter": "ה",
@@ -12233,7 +12233,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "בשתי",
    "letterIndex": 1,
    "letter": "ש",
@@ -12243,7 +12243,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "בשתי",
    "letterIndex": 2,
    "letter": "ת",
@@ -12253,7 +12253,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "מעלות",
    "letterIndex": 0,
    "letter": "מ",
@@ -12263,7 +12263,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "מעלות",
    "letterIndex": 1,
    "letter": "ע",
@@ -12273,7 +12273,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -12423,7 +12423,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -12433,7 +12433,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "ואמרתי",
    "letterIndex": 0,
    "letter": "ו",
@@ -12443,7 +12443,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "ואמרתי",
    "letterIndex": 1,
    "letter": "א",
@@ -12453,7 +12453,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "ואמרתי",
    "letterIndex": 3,
    "letter": "ר",
@@ -12463,7 +12463,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "לפניו",
    "letterIndex": 0,
    "letter": "ל",
@@ -12473,7 +12473,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "לפניו",
    "letterIndex": 1,
    "letter": "פ",
@@ -12483,7 +12483,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "תעלה",
    "letterIndex": 0,
    "letter": "ת",
@@ -12493,7 +12493,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "תעלה",
    "letterIndex": 2,
    "letter": "ל",
@@ -12503,7 +12503,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "שהתרומה",
    "letterIndex": 0,
    "letter": "ש",
@@ -12513,7 +12513,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "שהתרומה",
    "letterIndex": 1,
    "letter": "ה",
@@ -12523,7 +12523,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "שהתרומה",
    "letterIndex": 2,
    "letter": "ת",
@@ -12533,7 +12533,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "עולה",
    "letterIndex": 2,
    "letter": "ל",
@@ -12543,7 +12543,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "בחמשים",
    "letterIndex": 1,
    "letter": "ח",
@@ -12553,7 +12553,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "בחמשים",
    "letterIndex": 2,
    "letter": "מ",
@@ -12563,7 +12563,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ואחד",
    "letterIndex": 0,
    "letter": "ו",
@@ -12573,7 +12573,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ואחד",
    "letterIndex": 1,
    "letter": "א",
@@ -12583,7 +12583,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "אלא",
    "letterIndex": 0,
    "letter": "א",
@@ -12593,7 +12593,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "שהיו",
    "letterIndex": 0,
    "letter": "ש",
@@ -12603,7 +12603,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "מאה",
    "letterIndex": 0,
    "letter": "מ",
@@ -12613,7 +12613,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "ושני",
    "letterIndex": 2,
    "letter": "נ",
@@ -12623,7 +12623,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "חציים",
    "letterIndex": 0,
    "letter": "ח",
@@ -16703,7 +16703,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 7,
+   "wordIndex": 6,
    "originalWord": "כשם",
    "letterIndex": 0,
    "letter": "כ",
@@ -16713,7 +16713,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "שפחתו",
    "letterIndex": 0,
    "letter": "ש",
@@ -16723,7 +16723,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "שפחתו",
    "letterIndex": 1,
    "letter": "פ",
@@ -16733,7 +16733,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "כך",
    "letterIndex": 0,
    "letter": "כ",
@@ -16743,7 +16743,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "כך",
    "letterIndex": 1,
    "letter": "ך",
@@ -16753,7 +16753,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 11,
+   "wordIndex": 10,
    "originalWord": "פחתה",
    "letterIndex": 2,
    "letter": "ת",
@@ -16763,7 +16763,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -16773,7 +16773,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -16783,7 +16783,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 14,
+   "wordIndex": 13,
    "originalWord": "סאה",
    "letterIndex": 0,
    "letter": "ס",
@@ -16793,7 +16793,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 14,
+   "wordIndex": 13,
    "originalWord": "סאה",
    "letterIndex": 1,
    "letter": "א",
@@ -16803,7 +16803,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -16813,7 +16813,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -16823,7 +16823,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "שנפלה",
    "letterIndex": 0,
    "letter": "ש",
@@ -16833,7 +16833,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "וטחנן",
    "letterIndex": 2,
    "letter": "ח",
@@ -16843,7 +16843,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "וטחנן",
    "letterIndex": 3,
    "letter": "נ",
@@ -16853,7 +16853,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "והותירו",
    "letterIndex": 0,
    "letter": "ו",
@@ -16863,7 +16863,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "כשם",
    "letterIndex": 0,
    "letter": "כ",
@@ -16873,7 +16873,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "כשם",
    "letterIndex": 1,
    "letter": "ש",
@@ -16883,7 +16883,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שהותירו",
    "letterIndex": 0,
    "letter": "ש",
@@ -16893,7 +16893,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שהותירו",
    "letterIndex": 3,
    "letter": "ת",
@@ -16903,7 +16903,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "החולין",
    "letterIndex": 0,
    "letter": "ה",
@@ -16913,7 +16913,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "החולין",
    "letterIndex": 3,
    "letter": "ל",
@@ -16923,7 +16923,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 28,
+   "wordIndex": 26,
    "originalWord": "אסור",
    "letterIndex": 0,
    "letter": "א",
@@ -16933,7 +16933,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 29,
+   "wordIndex": 27,
    "originalWord": "אם",
    "letterIndex": 0,
    "letter": "א",
@@ -16943,7 +16943,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "שחיטים",
    "letterIndex": 1,
    "letter": "ח",
@@ -16953,7 +16953,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "שחיטים",
    "letterIndex": 3,
    "letter": "ט",
@@ -16963,7 +16963,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 33,
+   "wordIndex": 31,
    "originalWord": "יפות",
    "letterIndex": 0,
    "letter": "י",
@@ -16973,7 +16973,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "משלתרומה",
    "letterIndex": 0,
    "letter": "מ",
@@ -16983,7 +16983,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "משלתרומה",
    "letterIndex": 1,
    "letter": "ש",
@@ -16993,7 +16993,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "משלתרומה",
    "letterIndex": 2,
    "letter": "ל",
@@ -17003,7 +17003,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "משלתרומה",
    "letterIndex": 3,
    "letter": "ת",
@@ -17013,7 +17013,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 36,
+   "wordIndex": 34,
    "originalWord": "סאה",
    "letterIndex": 0,
    "letter": "ס",
@@ -17023,7 +17023,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 36,
+   "wordIndex": 34,
    "originalWord": "סאה",
    "letterIndex": 1,
    "letter": "א",
@@ -17033,7 +17033,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "תרומה",
    "letterIndex": 0,
    "letter": "ת",
@@ -17043,7 +17043,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -17053,7 +17053,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 38,
+   "wordIndex": 36,
    "originalWord": "שנפלה",
    "letterIndex": 0,
    "letter": "ש",
@@ -17063,7 +17063,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 38,
+   "wordIndex": 36,
    "originalWord": "שנפלה",
    "letterIndex": 2,
    "letter": "פ",
@@ -17073,7 +17073,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 39,
+   "wordIndex": 37,
    "originalWord": "לפחות",
    "letterIndex": 0,
    "letter": "ל",
@@ -17083,7 +17083,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 39,
+   "wordIndex": 37,
    "originalWord": "לפחות",
    "letterIndex": 1,
    "letter": "פ",
@@ -17093,7 +17093,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 40,
+   "wordIndex": 38,
    "originalWord": "ממאה",
    "letterIndex": 0,
    "letter": "מ",
@@ -17103,7 +17103,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 40,
+   "wordIndex": 38,
    "originalWord": "ממאה",
    "letterIndex": 1,
    "letter": "מ",
@@ -17113,7 +17113,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 40,
+   "wordIndex": 38,
    "originalWord": "ממאה",
    "letterIndex": 2,
    "letter": "א",
@@ -17123,7 +17123,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 41,
+   "wordIndex": 39,
    "originalWord": "ואחר",
    "letterIndex": 1,
    "letter": "א",
@@ -17133,7 +17133,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 42,
+   "wordIndex": 40,
    "originalWord": "כך",
    "letterIndex": 0,
    "letter": "כ",
@@ -17143,7 +17143,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 42,
+   "wordIndex": 40,
    "originalWord": "כך",
    "letterIndex": 1,
    "letter": "ך",
@@ -17153,7 +17153,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "נפלו",
    "letterIndex": 1,
    "letter": "פ",
@@ -17163,7 +17163,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 46,
+   "wordIndex": 44,
    "originalWord": "אם",
    "letterIndex": 0,
    "letter": "א",
@@ -17173,7 +17173,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 47,
+   "wordIndex": 45,
    "originalWord": "שוגג",
    "letterIndex": 2,
    "letter": "ג",
@@ -17183,7 +17183,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 49,
+   "wordIndex": 47,
    "originalWord": "ואם",
    "letterIndex": 0,
    "letter": "ו",
@@ -17193,7 +17193,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 50,
+   "wordIndex": 48,
    "originalWord": "מזיד",
    "letterIndex": 1,
    "letter": "ז",
@@ -17203,7 +17203,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 51,
+   "wordIndex": 49,
    "originalWord": "אסור",
    "letterIndex": 0,
    "letter": "א",
@@ -20013,7 +20013,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 19,
+   "wordIndex": 17,
    "originalWord": "מכזיית",
    "letterIndex": 0,
    "letter": "מ",
@@ -20023,7 +20023,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 19,
+   "wordIndex": 17,
    "originalWord": "מכזיית",
    "letterIndex": 1,
    "letter": "כ",
@@ -20033,7 +20033,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 19,
+   "wordIndex": 17,
    "originalWord": "מכזיית",
    "letterIndex": 2,
    "letter": "ז",
@@ -20043,7 +20043,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 21,
+   "wordIndex": 19,
    "originalWord": "משלם",
    "letterIndex": 1,
    "letter": "ש",
@@ -20053,7 +20053,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 21,
+   "wordIndex": 19,
    "originalWord": "משלם",
    "letterIndex": 2,
    "letter": "ל",
@@ -20063,7 +20063,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 22,
+   "wordIndex": 20,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -20073,7 +20073,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 23,
+   "wordIndex": 21,
    "originalWord": "הקרן",
    "letterIndex": 1,
    "letter": "ק",
@@ -20083,7 +20083,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 24,
+   "wordIndex": 22,
    "originalWord": "ואינו",
    "letterIndex": 1,
    "letter": "א",
@@ -20093,7 +20093,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 25,
+   "wordIndex": 23,
    "originalWord": "משלם",
    "letterIndex": 0,
    "letter": "מ",
@@ -20103,7 +20103,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 27,
+   "wordIndex": 25,
    "originalWord": "החומש",
    "letterIndex": 0,
    "letter": "ה",
@@ -20113,7 +20113,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 26,
    "originalWord": "והתשלומין",
    "letterIndex": 0,
    "letter": "ו",
@@ -20123,7 +20123,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 26,
    "originalWord": "והתשלומין",
    "letterIndex": 6,
    "letter": "מ",
@@ -20133,7 +20133,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 27,
    "originalWord": "חולין",
    "letterIndex": 2,
    "letter": "ל",
@@ -20143,7 +20143,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "אם",
    "letterIndex": 0,
    "letter": "א",
@@ -20153,7 +20153,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "רצה",
    "letterIndex": 1,
    "letter": "צ",
@@ -20163,7 +20163,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "הכהן",
    "letterIndex": 0,
    "letter": "ה",
@@ -20173,7 +20173,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "הכהן",
    "letterIndex": 2,
    "letter": "ה",
@@ -20183,7 +20183,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 33,
+   "wordIndex": 31,
    "originalWord": "למחול",
    "letterIndex": 0,
    "letter": "ל",
@@ -20773,7 +20773,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "היא",
    "letterIndex": 0,
    "letter": "ה",
@@ -20783,7 +20783,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "שלתרומה",
    "letterIndex": 0,
    "letter": "ש",
@@ -20793,7 +20793,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "שלתרומה",
    "letterIndex": 1,
    "letter": "ל",
@@ -20803,7 +20803,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "שלתרומה",
    "letterIndex": 2,
    "letter": "ת",
@@ -20813,7 +20813,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "ואיזו",
    "letterIndex": 0,
    "letter": "ו",
@@ -20823,7 +20823,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "ואיזו",
    "letterIndex": 1,
    "letter": "א",
@@ -20833,7 +20833,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "היא",
    "letterIndex": 0,
    "letter": "ה",
@@ -20843,7 +20843,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "שלחולין",
    "letterIndex": 0,
    "letter": "ש",
@@ -20853,7 +20853,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "אכל",
    "letterIndex": 0,
    "letter": "א",
@@ -20863,7 +20863,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "אכל",
    "letterIndex": 1,
    "letter": "כ",
@@ -20873,7 +20873,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "אחת",
    "letterIndex": 0,
    "letter": "א",
@@ -20883,7 +20883,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "אחת",
    "letterIndex": 1,
    "letter": "ח",
@@ -20893,7 +20893,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "מאיר",
    "letterIndex": 1,
    "letter": "א",
@@ -20903,7 +20903,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "יוסה",
    "letterIndex": 2,
    "letter": "ס",
@@ -20913,7 +20913,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 48,
+   "wordIndex": 47,
    "originalWord": "פוטר",
    "letterIndex": 2,
    "letter": "ט",
@@ -20923,7 +20923,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 49,
+   "wordIndex": 48,
    "originalWord": "אכל",
    "letterIndex": 0,
    "letter": "א",
@@ -20933,7 +20933,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 49,
+   "wordIndex": 48,
    "originalWord": "אכל",
    "letterIndex": 1,
    "letter": "כ",
@@ -20943,7 +20943,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 52,
+   "wordIndex": 50,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -20953,7 +20953,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 53,
+   "wordIndex": 51,
    "originalWord": "השנייה",
    "letterIndex": 0,
    "letter": "ה",
@@ -20963,7 +20963,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 53,
+   "wordIndex": 51,
    "originalWord": "השנייה",
    "letterIndex": 1,
    "letter": "ש",
@@ -20973,7 +20973,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 53,
+   "wordIndex": 51,
    "originalWord": "השנייה",
    "letterIndex": 2,
    "letter": "נ",
@@ -20983,7 +20983,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 55,
+   "wordIndex": 53,
    "originalWord": "אכל",
    "letterIndex": 1,
    "letter": "כ",
@@ -20993,7 +20993,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 56,
+   "wordIndex": 54,
    "originalWord": "אחד",
    "letterIndex": 0,
    "letter": "א",
@@ -21003,7 +21003,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 56,
+   "wordIndex": 54,
    "originalWord": "אחד",
    "letterIndex": 1,
    "letter": "ח",
@@ -21013,7 +21013,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 57,
+   "wordIndex": 55,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -21023,7 +21023,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 58,
+   "wordIndex": 56,
    "originalWord": "שתיהן",
    "letterIndex": 0,
    "letter": "ש",
@@ -21033,7 +21033,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 58,
+   "wordIndex": 56,
    "originalWord": "שתיהן",
    "letterIndex": 1,
    "letter": "ת",
@@ -21043,7 +21043,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 58,
+   "wordIndex": 56,
    "originalWord": "שתיהן",
    "letterIndex": 3,
    "letter": "ה",
@@ -21053,7 +21053,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 59,
+   "wordIndex": 57,
    "originalWord": "משלם",
    "letterIndex": 0,
    "letter": "מ",
@@ -21063,7 +21063,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 59,
+   "wordIndex": 57,
    "originalWord": "משלם",
    "letterIndex": 2,
    "letter": "ל",
@@ -21073,7 +21073,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 60,
+   "wordIndex": 58,
    "originalWord": "בקטנה",
    "letterIndex": 3,
    "letter": "נ",
@@ -21083,7 +21083,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 61,
+   "wordIndex": 59,
    "originalWord": "שבשתיהם",
    "letterIndex": 1,
    "letter": "ב",
@@ -21093,7 +21093,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 61,
+   "wordIndex": 59,
    "originalWord": "שבשתיהם",
    "letterIndex": 3,
    "letter": "ת",
@@ -21103,7 +21103,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 61,
+   "wordIndex": 59,
    "originalWord": "שבשתיהם",
    "letterIndex": 5,
    "letter": "ה",
@@ -21483,7 +21483,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "נפלו",
    "letterIndex": 0,
    "letter": "נ",
@@ -21493,7 +21493,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "נפלו",
    "letterIndex": 1,
    "letter": "פ",
@@ -21503,7 +21503,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "שתיהן",
    "letterIndex": 0,
    "letter": "ש",
@@ -21513,7 +21513,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "אחד",
    "letterIndex": 0,
    "letter": "א",
@@ -21523,7 +21523,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "אחד",
    "letterIndex": 1,
    "letter": "ח",
@@ -21533,7 +21533,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "מדמעות",
    "letterIndex": 0,
    "letter": "מ",
@@ -21543,7 +21543,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "מדמעות",
    "letterIndex": 1,
    "letter": "ד",
@@ -21563,7 +21563,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 4,
+   "wordIndex": 3,
    "originalWord": "מהן",
    "letterIndex": 0,
    "letter": "מ",
@@ -21573,7 +21573,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 4,
+   "wordIndex": 3,
    "originalWord": "מהן",
    "letterIndex": 1,
    "letter": "ה",
@@ -21583,7 +21583,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 6,
+   "wordIndex": 5,
    "originalWord": "והשנייה",
    "letterIndex": 3,
    "letter": "נ",
@@ -21593,7 +21593,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 7,
+   "wordIndex": 6,
    "originalWord": "נוהג",
    "letterIndex": 2,
    "letter": "ה",
@@ -21603,7 +21603,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "בה",
    "letterIndex": 0,
    "letter": "ב",
@@ -21613,7 +21613,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "כתרומה",
    "letterIndex": 0,
    "letter": "כ",
@@ -21623,7 +21623,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "וחייבת",
    "letterIndex": 1,
    "letter": "ח",
@@ -21633,7 +21633,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 11,
+   "wordIndex": 10,
    "originalWord": "בחלה",
    "letterIndex": 0,
    "letter": "ב",
@@ -21643,7 +21643,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "זרע",
    "letterIndex": 1,
    "letter": "ר",
@@ -21783,7 +21783,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "רבך",
    "letterIndex": 0,
    "letter": "ר",
@@ -21793,7 +21793,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "רבך",
    "letterIndex": 1,
    "letter": "ב",
@@ -21803,7 +21803,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "מכרך",
    "letterIndex": 0,
    "letter": "מ",
@@ -21813,7 +21813,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "מכרך",
    "letterIndex": 1,
    "letter": "כ",
@@ -21823,7 +21823,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "נתנך",
    "letterIndex": 0,
    "letter": "נ",
@@ -21833,7 +21833,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "נתנך",
    "letterIndex": 3,
    "letter": "ך",
@@ -21843,7 +21843,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "מתנה",
    "letterIndex": 0,
    "letter": "מ",
@@ -21853,7 +21853,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "עשאך",
    "letterIndex": 2,
    "letter": "א",
@@ -21863,7 +21863,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "בן",
    "letterIndex": 0,
    "letter": "ב",
@@ -21873,7 +21873,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "שהיה",
    "letterIndex": 2,
    "letter": "י",
@@ -21883,7 +21883,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "בתרומה",
    "letterIndex": 0,
    "letter": "ב",
@@ -21893,7 +21893,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "בתרומה",
    "letterIndex": 4,
    "letter": "מ",
@@ -21903,7 +21903,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 42,
+   "wordIndex": 41,
    "originalWord": "בן",
    "letterIndex": 0,
    "letter": "ב",
@@ -21913,7 +21913,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "קרן",
    "letterIndex": 0,
    "letter": "ק",
@@ -21923,7 +21923,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 50,
+   "wordIndex": 49,
    "originalWord": "יהושע",
    "letterIndex": 0,
    "letter": "י",
@@ -21933,7 +21933,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 50,
+   "wordIndex": 49,
    "originalWord": "יהושע",
    "letterIndex": 4,
    "letter": "ע",
@@ -21943,7 +21943,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 51,
+   "wordIndex": 50,
    "originalWord": "פוטר",
    "letterIndex": 2,
    "letter": "ט",
@@ -21953,7 +21953,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 65,
+   "wordIndex": 64,
    "originalWord": "כל",
    "letterIndex": 0,
    "letter": "כ",
@@ -21963,7 +21963,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 66,
+   "wordIndex": 65,
    "originalWord": "קרבנות",
    "letterIndex": 2,
    "letter": "ב",
@@ -21973,7 +21973,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 67,
+   "wordIndex": 66,
    "originalWord": "שהקריב",
    "letterIndex": 0,
    "letter": "ש",
@@ -21983,7 +21983,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 67,
+   "wordIndex": 66,
    "originalWord": "שהקריב",
    "letterIndex": 1,
    "letter": "ה",
@@ -21993,7 +21993,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 67,
+   "wordIndex": 66,
    "originalWord": "שהקריב",
    "letterIndex": 3,
    "letter": "ר",
@@ -22003,7 +22003,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 68,
+   "wordIndex": 67,
    "originalWord": "על",
    "letterIndex": 0,
    "letter": "ע",
@@ -22013,7 +22013,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 69,
+   "wordIndex": 68,
    "originalWord": "גבי",
    "letterIndex": 0,
    "letter": "ג",
@@ -22023,7 +22023,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 70,
+   "wordIndex": 69,
    "originalWord": "המזבח",
    "letterIndex": 1,
    "letter": "מ",
@@ -22033,7 +22033,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 70,
+   "wordIndex": 69,
    "originalWord": "המזבח",
    "letterIndex": 2,
    "letter": "ז",
@@ -22043,7 +22043,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 70,
+   "wordIndex": 69,
    "originalWord": "המזבח",
    "letterIndex": 3,
    "letter": "ב",
@@ -22053,7 +22053,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 70,
+   "wordIndex": 69,
    "originalWord": "המזבח",
    "letterIndex": 4,
    "letter": "ח",
@@ -22063,7 +22063,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 76,
+   "wordIndex": 75,
    "originalWord": "שהוא",
    "letterIndex": 0,
    "letter": "ש",
@@ -22073,7 +22073,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 80,
+   "wordIndex": 79,
    "originalWord": "עבודתו",
    "letterIndex": 0,
    "letter": "ע",
@@ -22083,7 +22083,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 80,
+   "wordIndex": 79,
    "originalWord": "עבודתו",
    "letterIndex": 3,
    "letter": "ד",
@@ -25483,7 +25483,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "מוכרין",
    "letterIndex": 2,
    "letter": "כ",
@@ -25493,7 +25493,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "מוכרין",
    "letterIndex": 3,
    "letter": "ר",
@@ -25503,7 +25503,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 14,
+   "wordIndex": 13,
    "originalWord": "שלהן",
    "letterIndex": 1,
    "letter": "ל",
@@ -25513,7 +25513,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 14,
+   "wordIndex": 13,
    "originalWord": "שלהן",
    "letterIndex": 2,
    "letter": "ה",
@@ -25523,7 +25523,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "לכהנים",
    "letterIndex": 2,
    "letter": "ה",
@@ -25533,7 +25533,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "לכהנים",
    "letterIndex": 3,
    "letter": "נ",
@@ -25543,7 +25543,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "בדמי",
    "letterIndex": 2,
    "letter": "מ",
@@ -25553,7 +25553,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -25563,7 +25563,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "והדמין",
    "letterIndex": 0,
    "letter": "ו",
@@ -25573,7 +25573,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "והדמין",
    "letterIndex": 1,
    "letter": "ה",
@@ -25583,7 +25583,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "שלהן",
    "letterIndex": 0,
    "letter": "ש",
@@ -25593,7 +25593,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ילקטו",
    "letterIndex": 0,
    "letter": "י",
@@ -25603,7 +25603,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "עניי",
    "letterIndex": 0,
    "letter": "ע",
@@ -25613,7 +25613,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "כהנים",
    "letterIndex": 1,
    "letter": "ה",
@@ -25623,7 +25623,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "כהנים",
    "letterIndex": 2,
    "letter": "נ",
@@ -25633,7 +25633,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "ישכחו",
    "letterIndex": 1,
    "letter": "ש",
@@ -25643,7 +25643,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "ישכחו",
    "letterIndex": 2,
    "letter": "כ",
@@ -25653,7 +25653,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "ויתנו",
    "letterIndex": 0,
    "letter": "ו",
@@ -25663,7 +25663,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "ויתנו",
    "letterIndex": 1,
    "letter": "י",
@@ -25673,7 +25673,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "ויתנו",
    "letterIndex": 2,
    "letter": "ת",
@@ -25683,7 +25683,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "לתוך",
    "letterIndex": 0,
    "letter": "ל",
@@ -25693,7 +25693,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "לתוך",
    "letterIndex": 3,
    "letter": "ך",
@@ -25703,7 +25703,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "עקיבה",
    "letterIndex": 0,
    "letter": "ע",
@@ -25713,7 +25713,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "עקיבה",
    "letterIndex": 1,
    "letter": "ק",
@@ -25723,7 +25723,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "עקיבה",
    "letterIndex": 3,
    "letter": "ב",
@@ -25733,7 +25733,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 39,
+   "wordIndex": 37,
    "originalWord": "כן",
    "letterIndex": 0,
    "letter": "כ",
@@ -25743,7 +25743,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 41,
+   "wordIndex": 39,
    "originalWord": "ילקטו",
    "letterIndex": 0,
    "letter": "י",
@@ -25753,7 +25753,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 41,
+   "wordIndex": 39,
    "originalWord": "ילקטו",
    "letterIndex": 1,
    "letter": "ל",
@@ -25763,7 +25763,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 41,
+   "wordIndex": 39,
    "originalWord": "ילקטו",
    "letterIndex": 2,
    "letter": "ק",
@@ -25773,7 +25773,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "טהורין",
    "letterIndex": 0,
    "letter": "ט",
@@ -25783,7 +25783,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "טהורין",
    "letterIndex": 3,
    "letter": "ר",
@@ -30293,7 +30293,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 4,
+   "wordIndex": 3,
    "originalWord": "עם",
    "letterIndex": 0,
    "letter": "ע",
@@ -30303,7 +30303,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 6,
+   "wordIndex": 5,
    "originalWord": "טהורין",
    "letterIndex": 0,
    "letter": "ט",
@@ -30313,7 +30313,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "פסלו",
    "letterIndex": 0,
    "letter": "פ",
@@ -30323,7 +30323,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "צירן",
    "letterIndex": 0,
    "letter": "צ",
@@ -30333,7 +30333,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "צר",
    "letterIndex": 0,
    "letter": "צ",
@@ -30343,7 +30343,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "טמאים",
    "letterIndex": 1,
    "letter": "מ",
@@ -30353,7 +30353,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "שהוא",
    "letterIndex": 0,
    "letter": "ש",
@@ -30363,7 +30363,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "טהור",
    "letterIndex": 0,
    "letter": "ט",
@@ -32113,7 +32113,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "אלא",
    "letterIndex": 0,
    "letter": "א",
@@ -32123,7 +32123,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "אלא",
    "letterIndex": 1,
    "letter": "ל",
@@ -32133,7 +32133,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "אמרו",
    "letterIndex": 0,
    "letter": "א",
@@ -32143,7 +32143,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "אמרו",
    "letterIndex": 1,
    "letter": "מ",
@@ -32153,7 +32153,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "שבעה",
    "letterIndex": 1,
    "letter": "ב",
@@ -32163,7 +32163,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "שבעה",
    "letterIndex": 2,
    "letter": "ע",
@@ -32173,7 +32173,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 39,
+   "wordIndex": 38,
    "originalWord": "משקין",
    "letterIndex": 1,
    "letter": "ש",
@@ -32183,7 +32183,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 39,
+   "wordIndex": 38,
    "originalWord": "משקין",
    "letterIndex": 2,
    "letter": "ק",
@@ -32193,7 +32193,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 40,
+   "wordIndex": 39,
    "originalWord": "טמאין",
    "letterIndex": 0,
    "letter": "ט",
@@ -32203,7 +32203,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "ושאר",
    "letterIndex": 2,
    "letter": "א",
@@ -32213,7 +32213,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "המשקין",
    "letterIndex": 0,
    "letter": "ה",
@@ -32223,7 +32223,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "המשקין",
    "letterIndex": 2,
    "letter": "ש",
@@ -32233,7 +32233,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "המשקין",
    "letterIndex": 3,
    "letter": "ק",
@@ -33803,7 +33803,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "יאבד",
    "letterIndex": 0,
    "letter": "י",
@@ -33813,7 +33813,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 42,
+   "wordIndex": 41,
    "originalWord": "את",
    "letterIndex": 0,
    "letter": "א",
@@ -33823,7 +33823,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "השאר",
    "letterIndex": 0,
    "letter": "ה",
@@ -33833,7 +33833,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "השאר",
    "letterIndex": 1,
    "letter": "ש",
@@ -33843,7 +33843,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "השאר",
    "letterIndex": 2,
    "letter": "א",
@@ -33853,7 +33853,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "אלא",
    "letterIndex": 0,
    "letter": "א",
@@ -33863,7 +33863,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "אלא",
    "letterIndex": 1,
    "letter": "ל",
@@ -33873,7 +33873,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "יניחנו",
    "letterIndex": 3,
    "letter": "ח",
@@ -33883,7 +33883,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 46,
+   "wordIndex": 45,
    "originalWord": "במקום",
    "letterIndex": 0,
    "letter": "ב",
@@ -33893,7 +33893,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 46,
+   "wordIndex": 45,
    "originalWord": "במקום",
    "letterIndex": 1,
    "letter": "מ",
@@ -33903,7 +33903,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "מוצנע",
    "letterIndex": 3,
    "letter": "נ",
@@ -35820,7 +35820,7 @@
   },
   {
    "ref": "2:4",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -35928,7 +35928,7 @@
   },
   {
    "ref": "4:3",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -35946,7 +35946,7 @@
   },
   {
    "ref": "4:5",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -35955,7 +35955,7 @@
   },
   {
    "ref": "4:5",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -35973,7 +35973,7 @@
   },
   {
    "ref": "4:7",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -35982,7 +35982,7 @@
   },
   {
    "ref": "4:7",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36056,7 +36056,7 @@
   },
   {
    "ref": "4:12",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36191,7 +36191,7 @@
   },
   {
    "ref": "7:5",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36200,7 +36200,7 @@
   },
   {
    "ref": "7:5",
-   "wordIndex": 46,
+   "wordIndex": 45,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36227,7 +36227,7 @@
   },
   {
    "ref": "7:7",
-   "wordIndex": 13,
+   "wordIndex": 12,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36236,7 +36236,7 @@
   },
   {
    "ref": "7:7",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36245,7 +36245,7 @@
   },
   {
    "ref": "8:1",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36254,7 +36254,7 @@
   },
   {
    "ref": "8:1",
-   "wordIndex": 49,
+   "wordIndex": 48,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36434,7 +36434,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36443,7 +36443,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 36,
+   "wordIndex": 34,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36515,7 +36515,7 @@
   },
   {
    "ref": "10:9",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "ר'",
    "letterIndex": 0,
    "letter": "ר",
@@ -36744,7 +36744,7 @@
    "reviewId": 156,
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "השני",
    "letterIndex": 0,
    "letter": "ה",
@@ -36821,7 +36821,7 @@
    "reviewId": 221,
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "יחזור",
    "letterIndex": 0,
    "letter": "י",
@@ -37041,7 +37041,7 @@
    "reviewId": 462,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 60,
+   "wordIndex": 58,
    "originalWord": "בקטנה",
    "letterIndex": 2,
    "letter": "ט",
@@ -37063,7 +37063,7 @@
    "reviewId": 483,
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "ונודע",
    "letterIndex": 3,
    "letter": "ד",
@@ -37151,7 +37151,7 @@
    "reviewId": 567,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "ועניי",
    "letterIndex": 0,
    "letter": "ו",
@@ -37162,7 +37162,7 @@
    "reviewId": 571,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ילקטו",
    "letterIndex": 1,
    "letter": "ל",
@@ -37316,7 +37316,7 @@
    "reviewId": 716,
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "יאבד",
    "letterIndex": 1,
    "letter": "א",
@@ -37327,7 +37327,7 @@
    "reviewId": 717,
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "יניחנו",
    "letterIndex": 0,
    "letter": "י",
@@ -37393,7 +37393,7 @@
    "reviewId": 17,
    "ref": "1:4",
    "folio": "023v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -37437,7 +37437,7 @@
    "reviewId": 33,
    "ref": "1:5",
    "folio": "023v",
-   "wordIndex": 72,
+   "wordIndex": 70,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -37745,7 +37745,7 @@
    "reviewId": 112,
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "מקום",
    "letterIndex": 0,
    "letter": "מ",
@@ -37888,7 +37888,7 @@
    "reviewId": 143,
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -37899,7 +37899,7 @@
    "reviewId": 144,
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -37910,7 +37910,7 @@
    "reviewId": 145,
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "עצמה",
    "letterIndex": 2,
    "letter": "מ",
@@ -37921,7 +37921,7 @@
    "reviewId": 146,
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 43,
+   "wordIndex": 42,
    "originalWord": "חייבין",
    "letterIndex": 1,
    "letter": "י",
@@ -38240,7 +38240,7 @@
    "reviewId": 249,
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 13,
+   "wordIndex": 12,
    "originalWord": "ועוד",
    "letterIndex": 0,
    "letter": "ו",
@@ -38251,7 +38251,7 @@
    "reviewId": 250,
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "ועוד",
    "letterIndex": 0,
    "letter": "ו",
@@ -38328,7 +38328,7 @@
    "reviewId": 315,
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "שם",
    "letterIndex": 0,
    "letter": "ש",
@@ -38339,7 +38339,7 @@
    "reviewId": 317,
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "מאה",
    "letterIndex": 1,
    "letter": "א",
@@ -38548,7 +38548,7 @@
    "reviewId": 386,
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 13,
+   "wordIndex": 12,
    "originalWord": "מותר",
    "letterIndex": 2,
    "letter": "ת",
@@ -38559,7 +38559,7 @@
    "reviewId": 387,
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "כך",
    "letterIndex": 0,
    "letter": "כ",
@@ -38570,7 +38570,7 @@
    "reviewId": 388,
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "ידוע",
    "letterIndex": 0,
    "letter": "י",
@@ -38581,7 +38581,7 @@
    "reviewId": 389,
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "נפלו",
    "letterIndex": 0,
    "letter": "נ",
@@ -38779,7 +38779,7 @@
    "reviewId": 450,
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 18,
+   "wordIndex": 16,
    "originalWord": "פחות",
    "letterIndex": 0,
    "letter": "פ",
@@ -38790,7 +38790,7 @@
    "reviewId": 451,
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 20,
+   "wordIndex": 18,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -38834,7 +38834,7 @@
    "reviewId": 457,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "פטור",
    "letterIndex": 0,
    "letter": "פ",
@@ -38845,7 +38845,7 @@
    "reviewId": 460,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 53,
+   "wordIndex": 51,
    "originalWord": "השנייה",
    "letterIndex": 4,
    "letter": "י",
@@ -38856,7 +38856,7 @@
    "reviewId": 461,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 54,
+   "wordIndex": 52,
    "originalWord": "פטור",
    "letterIndex": 0,
    "letter": "פ",
@@ -38867,7 +38867,7 @@
    "reviewId": 467,
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למקום",
    "letterIndex": 1,
    "letter": "מ",
@@ -38878,7 +38878,7 @@
    "reviewId": 472,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 5,
+   "wordIndex": 4,
    "originalWord": "פטור",
    "letterIndex": 0,
    "letter": "פ",
@@ -38889,7 +38889,7 @@
    "reviewId": 475,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 24,
+   "wordIndex": 22,
    "originalWord": "זרע",
    "letterIndex": 0,
    "letter": "ז",
@@ -38900,7 +38900,7 @@
    "reviewId": 476,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "כלה",
    "letterIndex": 0,
    "letter": "כ",
@@ -38911,7 +38911,7 @@
    "reviewId": 477,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 31,
+   "wordIndex": 29,
    "originalWord": "מותר",
    "letterIndex": 2,
    "letter": "ת",
@@ -38944,7 +38944,7 @@
    "reviewId": 481,
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "מכרך",
    "letterIndex": 2,
    "letter": "ר",
@@ -38955,7 +38955,7 @@
    "reviewId": 482,
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "נתנך",
    "letterIndex": 2,
    "letter": "נ",
@@ -39142,7 +39142,7 @@
    "reviewId": 568,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "והדמין",
    "letterIndex": 2,
    "letter": "ד",
@@ -39384,7 +39384,7 @@
    "reviewId": 661,
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 5,
+   "wordIndex": 4,
    "originalWord": "חגבים",
    "letterIndex": 1,
    "letter": "ג",
@@ -39395,7 +39395,7 @@
    "reviewId": 663,
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "צירן",
    "letterIndex": 2,
    "letter": "ר",
@@ -39472,7 +39472,7 @@
    "reviewId": 699,
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 42,
+   "wordIndex": 41,
    "originalWord": "כל",
    "letterIndex": 0,
    "letter": "כ",
@@ -39626,7 +39626,7 @@
    "reviewId": 662,
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 5,
+   "wordIndex": 4,
    "originalWord": "חגבים",
    "letterIndex": 4,
    "letter": "ם",
@@ -39791,7 +39791,7 @@
    "reviewId": 251,
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "סאה",
    "letterIndex": 0,
    "letter": "ס",
@@ -39934,7 +39934,7 @@
    "reviewId": 473,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "וחייבת",
    "letterIndex": 0,
    "letter": "ו",
@@ -40077,7 +40077,7 @@
    "reviewId": 664,
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "חגבים",
    "letterIndex": 0,
    "letter": "ח",
@@ -40396,7 +40396,7 @@
    "reviewId": 478,
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 33,
+   "wordIndex": 31,
    "originalWord": "שאין",
    "letterIndex": 0,
    "letter": "ש",
@@ -40550,7 +40550,7 @@
    "reviewId": 572,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "אלא",
    "letterIndex": 0,
    "letter": "א",
@@ -40649,7 +40649,7 @@
    "reviewId": 665,
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "טמאים",
    "letterIndex": 0,
    "letter": "ט",
@@ -40671,7 +40671,7 @@
    "reviewId": 698,
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "ושאר",
    "letterIndex": 1,
    "letter": "ש",
@@ -40792,7 +40792,7 @@
    "reviewId": 113,
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "יהודה",
    "letterIndex": 4,
    "letter": "ה",
@@ -40815,7 +40815,7 @@
    "ref": "4:5",
    "folio": "025r",
    "wordIndex": 12,
-   "originalWord": "תרומ",
+   "originalWord": "תרומת",
    "letterIndex": 3,
    "letter": "מ",
    "vowel": "patah",
@@ -40847,8 +40847,8 @@
    "reviewId": 458,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 50,
-   "originalWord": "אח",
+   "wordIndex": 49,
+   "originalWord": "אחר",
    "letterIndex": 0,
    "letter": "א",
    "vowel": "none",
@@ -40858,8 +40858,8 @@
    "reviewId": 458,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 50,
-   "originalWord": "אח",
+   "wordIndex": 49,
+   "originalWord": "אחר",
    "letterIndex": 1,
    "letter": "ח",
    "vowel": "patah",
@@ -40991,7 +40991,7 @@
    "reviewId": 241,
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ומחצה",
    "letterIndex": 4,
    "letter": "ה",
@@ -41068,7 +41068,7 @@
    "reviewId": 316,
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "שם",
    "letterIndex": 1,
    "letter": "ם",
@@ -41167,7 +41167,7 @@
    "reviewId": 463,
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 61,
+   "wordIndex": 59,
    "originalWord": "שבשתיהם",
    "letterIndex": 6,
    "letter": "ם",
@@ -41663,7 +41663,7 @@
   },
   {
    "ref": "4:3",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "אומ'",
    "letterIndex": 1,
    "letter": "ו",
@@ -41672,7 +41672,7 @@
   },
   {
    "ref": "4:3",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "אומ'",
    "letterIndex": 2,
    "letter": "מ",
@@ -41681,7 +41681,7 @@
   },
   {
    "ref": "4:5",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "אומ'",
    "letterIndex": 1,
    "letter": "ו",
@@ -41690,7 +41690,7 @@
   },
   {
    "ref": "4:5",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "אומ'",
    "letterIndex": 2,
    "letter": "מ",
@@ -41699,7 +41699,7 @@
   },
   {
    "ref": "4:7",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "אומ'",
    "letterIndex": 1,
    "letter": "ו",
@@ -41708,7 +41708,7 @@
   },
   {
    "ref": "4:7",
-   "wordIndex": 10,
+   "wordIndex": 9,
    "originalWord": "אומ'",
    "letterIndex": 2,
    "letter": "מ",
@@ -41771,7 +41771,7 @@
   },
   {
    "ref": "4:12",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "אומ'",
    "letterIndex": 1,
    "letter": "ו",
@@ -41780,7 +41780,7 @@
   },
   {
    "ref": "4:12",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "אומ'",
    "letterIndex": 2,
    "letter": "מ",
@@ -42059,7 +42059,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "אמ'",
    "letterIndex": 0,
    "letter": "א",
@@ -42068,7 +42068,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "אמ'",
    "letterIndex": 1,
    "letter": "מ",
@@ -42077,7 +42077,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "אמ'",
    "letterIndex": 0,
    "letter": "א",
@@ -42086,7 +42086,7 @@
   },
   {
    "ref": "9:2",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "אמ'",
    "letterIndex": 1,
    "letter": "מ",
@@ -42169,7 +42169,7 @@
    "reviewId": 110,
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "זה",
    "letterIndex": 0,
    "letter": "ז",
@@ -42213,7 +42213,7 @@
    "reviewId": 248,
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "יהושע",
    "letterIndex": 3,
    "letter": "ש",
@@ -42367,7 +42367,7 @@
    "reviewId": 484,
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 50,
+   "wordIndex": 49,
    "originalWord": "יהושע",
    "letterIndex": 3,
    "letter": "ש",
@@ -42532,7 +42532,7 @@
    "reviewId": 307,
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "את",
    "letterIndex": 1,
    "letter": "ת",
@@ -42543,7 +42543,7 @@
    "reviewId": 314,
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "אלא",
    "letterIndex": 2,
    "letter": "א",
@@ -42576,7 +42576,7 @@
    "reviewId": 573,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "אלא",
    "letterIndex": 2,
    "letter": "א",
@@ -42697,7 +42697,7 @@
    "ref": "1:4",
    "folio": "023v",
    "wordIndex": 21,
-   "originalWord": "תרומת",
+   "originalWord": "תרומתן",
    "letterIndex": 3,
    "letter": "מ",
    "vowel": "qamats",
@@ -42757,7 +42757,7 @@
    "ref": "1:5",
    "folio": "023v",
    "wordIndex": 67,
-   "originalWord": "תר",
+   "originalWord": "תרמו",
    "letterIndex": 0,
    "letter": "ת",
    "vowel": "qamats",
@@ -42769,7 +42769,7 @@
    "ref": "1:5",
    "folio": "023v",
    "wordIndex": 67,
-   "originalWord": "תר",
+   "originalWord": "תרמו",
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "qamats",
@@ -42780,8 +42780,8 @@
    "reviewId": 32,
    "ref": "1:5",
    "folio": "023v",
-   "wordIndex": 70,
-   "originalWord": "תרומת",
+   "wordIndex": 69,
+   "originalWord": "תרומתן",
    "letterIndex": 4,
    "letter": "ת",
    "vowel": "qamats",
@@ -42829,7 +42829,7 @@
    "ref": "2:4",
    "folio": "024r",
    "wordIndex": 24,
-   "originalWord": "אח",
+   "originalWord": "אחד",
    "letterIndex": 0,
    "letter": "א",
    "vowel": "segol",
@@ -42840,7 +42840,7 @@
    "reviewId": 111,
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "כל",
    "letterIndex": 0,
    "letter": "כ",
@@ -42949,7 +42949,7 @@
    "ref": "4:3",
    "folio": "025r",
    "wordIndex": 30,
-   "originalWord": "ואח",
+   "originalWord": "ואחד",
    "letterIndex": 2,
    "letter": "ח",
    "vowel": "qamats",
@@ -42960,7 +42960,7 @@
    "reviewId": 220,
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "תרומה",
    "letterIndex": 3,
    "letter": "מ",
@@ -42972,7 +42972,7 @@
    "reviewId": 238,
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "ישמעא'",
    "letterIndex": 2,
    "letter": "מ",
@@ -42984,9 +42984,9 @@
    "reviewId": 247,
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 2,
-   "originalWord": "ליעזר",
-   "letterIndex": 2,
+   "wordIndex": 1,
+   "originalWord": "אליעזר",
+   "letterIndex": 3,
    "letter": "ע",
    "vowel": "segol",
    "decidedBy": "auto",
@@ -43081,7 +43081,7 @@
    "ref": "7:3",
    "folio": "027r",
    "wordIndex": 11,
-   "originalWord": "תרומ",
+   "originalWord": "תרומת",
    "letterIndex": 3,
    "letter": "מ",
    "vowel": "patah",
@@ -43092,7 +43092,7 @@
    "reviewId": 468,
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "כקטנה",
    "letterIndex": 2,
    "letter": "ט",
@@ -43105,7 +43105,7 @@
    "ref": "7:7",
    "folio": "027r",
    "wordIndex": 2,
-   "originalWord": "אח",
+   "originalWord": "אחת",
    "letterIndex": 1,
    "letter": "ח",
    "vowel": "patah",
@@ -43152,8 +43152,8 @@
    "reviewId": 574,
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 28,
-   "originalWord": "ש",
+   "wordIndex": 27,
+   "originalWord": "שמא",
    "letterIndex": 0,
    "letter": "ש",
    "vowel": "segol",
@@ -43285,7 +43285,7 @@
    "ref": "10:9",
    "folio": "028v",
    "wordIndex": 2,
-   "originalWord": "ש",
+   "originalWord": "שנכבשו",
    "letterIndex": 0,
    "letter": "ש",
    "vowel": "segol",
@@ -43333,7 +43333,7 @@
    "ref": "11:5",
    "folio": "029r",
    "wordIndex": 38,
-   "originalWord": "ל",
+   "originalWord": "לסאה",
    "letterIndex": 0,
    "letter": "ל",
    "vowel": "patah",
@@ -44305,7 +44305,7 @@
   {
    "ref": "2:4",
    "folio": "024r",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "ותורם",
    "letterIndex": 2,
    "letter": "ו",
@@ -44316,7 +44316,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "מקום",
    "letterIndex": 2,
    "letter": "ו",
@@ -44327,7 +44327,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "תורם",
    "letterIndex": 1,
    "letter": "ו",
@@ -44338,7 +44338,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "מקום",
    "letterIndex": 2,
    "letter": "ו",
@@ -44349,7 +44349,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "תורם",
    "letterIndex": 1,
    "letter": "ו",
@@ -44360,7 +44360,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 46,
+   "wordIndex": 45,
    "originalWord": "או'",
    "letterIndex": 1,
    "letter": "ו",
@@ -44371,7 +44371,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "לעולם",
    "letterIndex": 2,
    "letter": "ו",
@@ -44382,7 +44382,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 49,
+   "wordIndex": 48,
    "originalWord": "תורם",
    "letterIndex": 1,
    "letter": "ו",
@@ -44624,7 +44624,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 35,
+   "wordIndex": 34,
    "originalWord": "ויחזור",
    "letterIndex": 4,
    "letter": "ו",
@@ -44635,7 +44635,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "ויתרום",
    "letterIndex": 4,
    "letter": "ו",
@@ -45262,7 +45262,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "יחזור",
    "letterIndex": 3,
    "letter": "ו",
@@ -45273,7 +45273,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "ויתרום",
    "letterIndex": 4,
    "letter": "ו",
@@ -45284,7 +45284,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 45,
+   "wordIndex": 44,
    "originalWord": "שלוא",
    "letterIndex": 2,
    "letter": "ו",
@@ -45438,7 +45438,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "לא",
    "letterIndex": 0,
    "letter": "ל",
@@ -45449,7 +45449,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "ממקום",
    "letterIndex": 3,
    "letter": "ו",
@@ -45460,7 +45460,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "או'",
    "letterIndex": 1,
    "letter": "ו",
@@ -45471,7 +45471,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "טרפון",
    "letterIndex": 3,
    "letter": "ו",
@@ -45526,7 +45526,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 3,
+   "wordIndex": 2,
    "originalWord": "או'",
    "letterIndex": 1,
    "letter": "ו",
@@ -45537,7 +45537,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 5,
+   "wordIndex": 4,
    "originalWord": "עולה",
    "letterIndex": 1,
    "letter": "ו",
@@ -45548,8 +45548,19 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "יהושע",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "4:7",
+   "folio": "025v",
+   "wordIndex": 11,
+   "originalWord": "ועוד",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "holam",
@@ -45570,18 +45581,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 13,
-   "originalWord": "ועוד",
-   "letterIndex": 2,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "4:7",
-   "folio": "025v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "יוסיה",
    "letterIndex": 1,
    "letter": "ו",
@@ -45592,7 +45592,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "או'",
    "letterIndex": 1,
    "letter": "ו",
@@ -45603,7 +45603,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "ועוד",
    "letterIndex": 2,
    "letter": "ו",
@@ -46120,29 +46120,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 14,
-   "originalWord": "ו",
-   "letterIndex": 0,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "4:12",
-   "folio": "025v",
-   "wordIndex": 17,
-   "originalWord": "מעלות",
-   "letterIndex": 3,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "4:12",
-   "folio": "025v",
-   "wordIndex": 18,
+   "wordIndex": 13,
    "originalWord": "זו",
    "letterIndex": 1,
    "letter": "ו",
@@ -46153,29 +46131,7 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 22,
-   "originalWord": "שמעון",
-   "letterIndex": 3,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "4:12",
-   "folio": "025v",
-   "wordIndex": 27,
-   "originalWord": "עיירות",
-   "letterIndex": 4,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "4:12",
-   "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 16,
    "originalWord": "מעלות",
    "letterIndex": 3,
    "letter": "ו",
@@ -46186,7 +46142,51 @@
   {
    "ref": "4:12",
    "folio": "025v",
-   "wordIndex": 29,
+   "wordIndex": 17,
+   "originalWord": "זו",
+   "letterIndex": 1,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "4:12",
+   "folio": "025v",
+   "wordIndex": 21,
+   "originalWord": "שמעון",
+   "letterIndex": 3,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "4:12",
+   "folio": "025v",
+   "wordIndex": 26,
+   "originalWord": "עיירות",
+   "letterIndex": 4,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "4:12",
+   "folio": "025v",
+   "wordIndex": 27,
+   "originalWord": "מעלות",
+   "letterIndex": 3,
+   "letter": "ו",
+   "vowel": "holam",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "4:12",
+   "folio": "025v",
+   "wordIndex": 28,
    "originalWord": "זו",
    "letterIndex": 1,
    "letter": "ו",
@@ -46220,7 +46220,7 @@
    "ref": "4:13",
    "folio": "025v",
    "wordIndex": 13,
-   "originalWord": "לתוכ",
+   "originalWord": "לתוכן",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "holam",
@@ -46230,7 +46230,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "לא",
    "letterIndex": 0,
    "letter": "ל",
@@ -46241,7 +46241,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "עולה",
    "letterIndex": 1,
    "letter": "ו",
@@ -46824,7 +46824,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "והותירו",
    "letterIndex": 2,
    "letter": "ו",
@@ -46835,7 +46835,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שהותירו",
    "letterIndex": 2,
    "letter": "ו",
@@ -46846,8 +46846,8 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 25,
-   "originalWord": "הותיר",
+   "wordIndex": 24,
+   "originalWord": "הותירה",
    "letterIndex": 1,
    "letter": "ו",
    "vowel": "holam",
@@ -46857,7 +46857,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 33,
+   "wordIndex": 31,
    "originalWord": "יפות",
    "letterIndex": 2,
    "letter": "ו",
@@ -47231,7 +47231,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 33,
+   "wordIndex": 31,
    "originalWord": "למחול",
    "letterIndex": 3,
    "letter": "ו",
@@ -47242,7 +47242,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "מוחל",
    "letterIndex": 1,
    "letter": "ו",
@@ -47341,7 +47341,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "ואיזו",
    "letterIndex": 4,
    "letter": "ו",
@@ -47352,7 +47352,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "יוסה",
    "letterIndex": 1,
    "letter": "ו",
@@ -47363,7 +47363,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 48,
+   "wordIndex": 47,
    "originalWord": "פוטר",
    "letterIndex": 1,
    "letter": "ו",
@@ -47418,7 +47418,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "למקום",
    "letterIndex": 3,
    "letter": "ו",
@@ -47429,7 +47429,7 @@
   {
    "ref": "7:6",
    "folio": "027r",
-   "wordIndex": 30,
+   "wordIndex": 29,
    "originalWord": "מדמעות",
    "letterIndex": 4,
    "letter": "ו",
@@ -47440,7 +47440,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 7,
+   "wordIndex": 6,
    "originalWord": "נוהג",
    "letterIndex": 1,
    "letter": "ו",
@@ -47451,9 +47451,9 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 19,
-   "originalWord": "ו",
-   "letterIndex": 0,
+   "wordIndex": 18,
+   "originalWord": "לו",
+   "letterIndex": 1,
    "letter": "ו",
    "vowel": "holam",
    "decidedBy": "auto",
@@ -47462,7 +47462,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "או",
    "letterIndex": 1,
    "letter": "ו",
@@ -47473,7 +47473,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "או",
    "letterIndex": 1,
    "letter": "ו",
@@ -47484,7 +47484,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 35,
+   "wordIndex": 34,
    "originalWord": "אוכל",
    "letterIndex": 1,
    "letter": "ו",
@@ -47495,7 +47495,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 41,
+   "wordIndex": 40,
    "originalWord": "או",
    "letterIndex": 1,
    "letter": "ו",
@@ -47506,7 +47506,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 51,
+   "wordIndex": 50,
    "originalWord": "פוטר",
    "letterIndex": 1,
    "letter": "ו",
@@ -47517,7 +47517,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 80,
+   "wordIndex": 79,
    "originalWord": "עבודתו",
    "letterIndex": 2,
    "letter": "ו",
@@ -47528,7 +47528,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 80,
+   "wordIndex": 79,
    "originalWord": "עבודתו",
    "letterIndex": 5,
    "letter": "ו",
@@ -48056,7 +48056,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 12,
+   "wordIndex": 11,
    "originalWord": "מוכרין",
    "letterIndex": 1,
    "letter": "ו",
@@ -48067,7 +48067,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "טרפון",
    "letterIndex": 3,
    "letter": "ו",
@@ -48078,7 +48078,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "לתוך",
    "letterIndex": 2,
    "letter": "ו",
@@ -48089,7 +48089,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 35,
+   "wordIndex": 33,
    "originalWord": "לו",
    "letterIndex": 1,
    "letter": "ו",
@@ -48100,7 +48100,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 40,
+   "wordIndex": 38,
    "originalWord": "לא",
    "letterIndex": 0,
    "letter": "ל",
@@ -48111,7 +48111,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "טהורין",
    "letterIndex": 2,
    "letter": "ו",
@@ -48804,7 +48804,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 7,
+   "wordIndex": 6,
    "originalWord": "לא",
    "letterIndex": 0,
    "letter": "ל",
@@ -48815,7 +48815,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 19,
+   "wordIndex": 18,
    "originalWord": "טהור",
    "letterIndex": 2,
    "letter": "ו",
@@ -49035,7 +49035,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 44,
+   "wordIndex": 43,
    "originalWord": "טהורין",
    "letterIndex": 2,
    "letter": "ו",
@@ -49696,7 +49696,7 @@
    "ref": "1:4",
    "folio": "023v",
    "wordIndex": 21,
-   "originalWord": "תרומת",
+   "originalWord": "תרומתן",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "shureq",
@@ -49706,7 +49706,7 @@
   {
    "ref": "1:4",
    "folio": "023v",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -49772,8 +49772,8 @@
   {
    "ref": "1:5",
    "folio": "023v",
-   "wordIndex": 70,
-   "originalWord": "תרומת",
+   "wordIndex": 69,
+   "originalWord": "תרומתן",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "shureq",
@@ -50047,7 +50047,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 39,
+   "wordIndex": 38,
    "originalWord": "שאינו",
    "letterIndex": 4,
    "letter": "ו",
@@ -50058,7 +50058,7 @@
   {
    "ref": "2:4",
    "folio": "024v",
-   "wordIndex": 48,
+   "wordIndex": 47,
    "originalWord": "הוא",
    "letterIndex": 1,
    "letter": "ו",
@@ -50179,7 +50179,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 31,
+   "wordIndex": 30,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50190,7 +50190,7 @@
   {
    "ref": "3:1",
    "folio": "024v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50256,7 +50256,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50267,7 +50267,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 33,
+   "wordIndex": 32,
    "originalWord": "כשיעור",
    "letterIndex": 4,
    "letter": "ו",
@@ -50278,7 +50278,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "תרומת",
    "letterIndex": 2,
    "letter": "ו",
@@ -50289,7 +50289,7 @@
   {
    "ref": "3:3",
    "folio": "024v",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50817,7 +50817,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 32,
+   "wordIndex": 31,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50828,7 +50828,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "שהוא",
    "letterIndex": 2,
    "letter": "ו",
@@ -50839,7 +50839,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "לימוד",
    "letterIndex": 3,
    "letter": "ו",
@@ -50850,7 +50850,7 @@
   {
    "ref": "4:3",
    "folio": "025r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "המוקף",
    "letterIndex": 2,
    "letter": "ו",
@@ -50928,7 +50928,7 @@
    "ref": "4:5",
    "folio": "025r",
    "wordIndex": 12,
-   "originalWord": "תרומ",
+   "originalWord": "תרומת",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "shureq",
@@ -50938,7 +50938,7 @@
   {
    "ref": "4:5",
    "folio": "025r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "חולין",
    "letterIndex": 1,
    "letter": "ו",
@@ -50949,7 +50949,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 25,
+   "wordIndex": 24,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -50960,7 +50960,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 28,
+   "wordIndex": 27,
    "originalWord": "ור'",
    "letterIndex": 0,
    "letter": "ו",
@@ -50971,7 +50971,7 @@
   {
    "ref": "4:5",
    "folio": "025v",
-   "wordIndex": 34,
+   "wordIndex": 33,
    "originalWord": "חולין",
    "letterIndex": 1,
    "letter": "ו",
@@ -51048,7 +51048,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 17,
+   "wordIndex": 16,
    "originalWord": "שיעור",
    "letterIndex": 3,
    "letter": "ו",
@@ -51059,7 +51059,7 @@
   {
    "ref": "4:7",
    "folio": "025v",
-   "wordIndex": 27,
+   "wordIndex": 26,
    "originalWord": "שתות",
    "letterIndex": 2,
    "letter": "ו",
@@ -51312,7 +51312,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 16,
+   "wordIndex": 15,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -51323,7 +51323,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 21,
+   "wordIndex": 20,
    "originalWord": "שהתרומה",
    "letterIndex": 4,
    "letter": "ו",
@@ -51334,7 +51334,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 26,
+   "wordIndex": 25,
    "originalWord": "שהיו",
    "letterIndex": 3,
    "letter": "ו",
@@ -51345,7 +51345,7 @@
   {
    "ref": "4:13",
    "folio": "025v",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "ושני",
    "letterIndex": 0,
    "letter": "ו",
@@ -51884,7 +51884,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 8,
+   "wordIndex": 7,
    "originalWord": "שפחתו",
    "letterIndex": 4,
    "letter": "ו",
@@ -51895,8 +51895,19 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "החולין",
+   "letterIndex": 2,
+   "letter": "ו",
+   "vowel": "shureq",
+   "decidedBy": "auto",
+   "dotDetector": true
+  },
+  {
+   "ref": "5:9",
+   "folio": "026r",
+   "wordIndex": 11,
+   "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "shureq",
@@ -51907,17 +51918,6 @@
    "ref": "5:9",
    "folio": "026r",
    "wordIndex": 12,
-   "originalWord": "תרומה",
-   "letterIndex": 2,
-   "letter": "ו",
-   "vowel": "shureq",
-   "decidedBy": "auto",
-   "dotDetector": true
-  },
-  {
-   "ref": "5:9",
-   "folio": "026r",
-   "wordIndex": 13,
    "originalWord": "מותר",
    "letterIndex": 1,
    "letter": "ו",
@@ -51928,7 +51928,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 15,
+   "wordIndex": 14,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -51939,7 +51939,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 20,
+   "wordIndex": 19,
    "originalWord": "והותירו",
    "letterIndex": 6,
    "letter": "ו",
@@ -51950,7 +51950,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 22,
+   "wordIndex": 21,
    "originalWord": "שהותירו",
    "letterIndex": 6,
    "letter": "ו",
@@ -51961,7 +51961,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 23,
+   "wordIndex": 22,
    "originalWord": "החולין",
    "letterIndex": 2,
    "letter": "ו",
@@ -51972,7 +51972,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 27,
+   "wordIndex": 25,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -51983,7 +51983,7 @@
   {
    "ref": "5:9",
    "folio": "026r",
-   "wordIndex": 32,
+   "wordIndex": 30,
    "originalWord": "שלחולין",
    "letterIndex": 3,
    "letter": "ו",
@@ -51994,7 +51994,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 34,
+   "wordIndex": 32,
    "originalWord": "משלתרומה",
    "letterIndex": 5,
    "letter": "ו",
@@ -52005,7 +52005,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 35,
+   "wordIndex": 33,
    "originalWord": "מותר",
    "letterIndex": 1,
    "letter": "ו",
@@ -52016,7 +52016,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 37,
+   "wordIndex": 35,
    "originalWord": "תרומה",
    "letterIndex": 2,
    "letter": "ו",
@@ -52027,7 +52027,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 43,
+   "wordIndex": 41,
    "originalWord": "נפלו",
    "letterIndex": 3,
    "letter": "ו",
@@ -52038,7 +52038,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 45,
+   "wordIndex": 43,
    "originalWord": "חולין",
    "letterIndex": 1,
    "letter": "ו",
@@ -52049,7 +52049,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 48,
+   "wordIndex": 46,
    "originalWord": "מותר",
    "letterIndex": 1,
    "letter": "ו",
@@ -52060,7 +52060,7 @@
   {
    "ref": "5:9",
    "folio": "026v",
-   "wordIndex": 51,
+   "wordIndex": 49,
    "originalWord": "אסור",
    "letterIndex": 2,
    "letter": "ו",
@@ -52412,7 +52412,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 18,
+   "wordIndex": 16,
    "originalWord": "פחות",
    "letterIndex": 2,
    "letter": "ו",
@@ -52423,7 +52423,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 24,
+   "wordIndex": 22,
    "originalWord": "ואינו",
    "letterIndex": 4,
    "letter": "ו",
@@ -52434,7 +52434,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 28,
+   "wordIndex": 26,
    "originalWord": "והתשלומין",
    "letterIndex": 5,
    "letter": "ו",
@@ -52445,7 +52445,7 @@
   {
    "ref": "7:3",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 27,
    "originalWord": "חולין",
    "letterIndex": 1,
    "letter": "ו",
@@ -52533,7 +52533,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 29,
+   "wordIndex": 28,
    "originalWord": "שלתרומה",
    "letterIndex": 4,
    "letter": "ו",
@@ -52544,7 +52544,7 @@
   {
    "ref": "7:5",
    "folio": "027r",
-   "wordIndex": 36,
+   "wordIndex": 35,
    "originalWord": "פטור",
    "letterIndex": 2,
    "letter": "ו",
@@ -52577,7 +52577,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 9,
+   "wordIndex": 8,
    "originalWord": "כתרומה",
    "letterIndex": 3,
    "letter": "ו",
@@ -52588,7 +52588,7 @@
   {
    "ref": "7:7",
    "folio": "027r",
-   "wordIndex": 36,
+   "wordIndex": 34,
    "originalWord": "אסור",
    "letterIndex": 2,
    "letter": "ו",
@@ -52621,7 +52621,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 38,
+   "wordIndex": 37,
    "originalWord": "שהוא",
    "letterIndex": 2,
    "letter": "ו",
@@ -52632,7 +52632,7 @@
   {
    "ref": "8:1",
    "folio": "027r",
-   "wordIndex": 40,
+   "wordIndex": 39,
    "originalWord": "גרושה",
    "letterIndex": 2,
    "letter": "ו",
@@ -52643,7 +52643,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 79,
+   "wordIndex": 78,
    "originalWord": "מום",
    "letterIndex": 1,
    "letter": "ו",
@@ -52654,7 +52654,7 @@
   {
    "ref": "8:1",
    "folio": "027v",
-   "wordIndex": 81,
+   "wordIndex": 80,
    "originalWord": "פסולה",
    "letterIndex": 2,
    "letter": "ו",
@@ -53083,7 +53083,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 24,
+   "wordIndex": 23,
    "originalWord": "ילקטו",
    "letterIndex": 4,
    "letter": "ו",
@@ -53094,7 +53094,7 @@
   {
    "ref": "9:2",
    "folio": "028r",
-   "wordIndex": 30,
+   "wordIndex": 28,
    "originalWord": "ישכחו",
    "letterIndex": 4,
    "letter": "ו",
@@ -53908,7 +53908,7 @@
   {
    "ref": "10:9",
    "folio": "028v",
-   "wordIndex": 18,
+   "wordIndex": 17,
    "originalWord": "שהוא",
    "letterIndex": 2,
    "letter": "ו",
@@ -54227,7 +54227,7 @@
   {
    "ref": "11:2",
    "folio": "029r",
-   "wordIndex": 37,
+   "wordIndex": 36,
    "originalWord": "אמרו",
    "letterIndex": 3,
    "letter": "ו",
@@ -54502,7 +54502,7 @@
   {
    "ref": "11:5",
    "folio": "029r",
-   "wordIndex": 47,
+   "wordIndex": 46,
    "originalWord": "מוצנע",
    "letterIndex": 1,
    "letter": "ו",

@@ -96,7 +96,7 @@ test('Reviewed cross-word damage keeps Cambridge ורין and הייתי under t
  for(const vocalized of [false,true]){
   let d=fixture();if(vocalized){const s={window:{}};vm.runInNewContext(fs.readFileSync(require.resolve('../mishnah-vocalized/berakhot.js'),'utf8'),s);d=s.window.MISHNAH_VOCALIZED['Mishnah Berakhot'];}
   const links=d.interlinear.chapters['1'].C.links;
-  for(const [reading,base,gap]of [[19,vocalized?18:19,18],[47,vocalized?44:45,46]]){
+  for(const [reading,base,gap]of [[19,18,18],[47,44,46]]){
    const l=links.find(l=>l.reading.some(([r,i])=>r==='1:3'&&i===reading));
    assert.deepEqual(Array.from(l.base,p=>Array.from(p)),[['1:3',base]]);assert.equal(l.boundaryChecked,true);assert.equal(l.checked,false);assert.equal(l.uncertain,true);
    const g=links.find(l=>l.reading.some(([r,i])=>r==='1:3'&&i===gap));assert.equal(g.kind,'source-gap');assert.equal(g.base.length,0);assert.deepEqual(Array.from(g.before),['1:3',base]);

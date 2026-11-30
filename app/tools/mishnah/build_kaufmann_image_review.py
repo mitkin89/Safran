@@ -4,7 +4,8 @@ The TEI location is not a visual verification. Review readings never replace
 the diplomatic text, existing pointing, morphology or lexical glosses.
 """
 from pathlib import Path
-import copy,gzip,hashlib,json,re,subprocess,xml.etree.ElementTree as ET
+import copy,gzip,hashlib,json,os,re,subprocess,xml.etree.ElementTree as ET
+from build import join_overwrites
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
@@ -33,6 +34,8 @@ def locations(xml,units):
                 state['sourceLine']=e.get('n');state.pop('unnumberedLine',None)
             else:state['unnumberedLine']=True
     def unit(ab,ref):
+        # Same word segmentation as build.extract: overwrite corrections do not split a word.
+        if os.environ.get('MISHNAH_NO_JOIN')!='1':ab=join_overwrites(ab)
         chars=[];positions=[]
         def emit(s):chars.extend(s);positions.extend([copy.copy(state) for _ in s])
         def walk(e):

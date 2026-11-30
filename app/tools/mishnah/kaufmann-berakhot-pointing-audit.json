@@ -2,12 +2,12 @@
   "edition": "Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",
   "source": {
     "rel": "own/Mishnah Berakhot/he/Kaufmann A50 (Digital Mishnah), vocalized after Be'eri.json",
-    "textHash": "cbe965860a3b7692196eb163f659136a1d46677aa55bb2dd38e40bcf5f9dd17f",
+    "textHash": "80a186e07675b0f853501c01bb627128ea63419ae0930d941b42f025a6f97fe1",
     "versionTitle": "Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",
     "donorTextHash": "eed07ea0084761b208e406d581924f88eca4379dbc6c720889a37a70ecb40337",
     "donorRel": "own/Mishnah Berakhot/he/Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri.json",
     "diplomaticSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
-    "alignmentSha256": "84b480fa4aeb3da5409063d253183308ad96bc552fa27a6d43f1605391fcedc6",
+    "alignmentSha256": "ada3ec9025e30f332c15d21ed8c967b5cffde3eb3eded1d74cc73896107f145d",
     "witnessSha256": {
       "D": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
       "P": "b0b2c7b8e76ae49579b909ef3587cf0ddc6c9429965e2ab3badb1a4b926256c0",
@@ -17,24 +17,25 @@
     "transferred": true
   },
   "sourceSummary": {
-    "totalWords": 2170,
+    "totalWords": 2163,
     "transferredWords": 1621,
-    "openWords": 549,
+    "openWords": 542,
     "chapters": 9,
     "mishnayot": 57,
     "meaning": "Technical candidate transfer; no philological validation and no Accordance vowel approval implied"
   },
   "originalFiles": {
-    "diplomatic": "6b149eebcf5bd128950809c2327d35a9c4eeb108296f5c95d2b0792e7b363690",
-    "alignment": "84b480fa4aeb3da5409063d253183308ad96bc552fa27a6d43f1605391fcedc6",
+    "diplomatic": "333de9678dda64ad97e518ff744ae5db8c6a75294db1229a19f2a639a9c97660",
+    "alignment": "ada3ec9025e30f332c15d21ed8c967b5cffde3eb3eded1d74cc73896107f145d",
     "donor": "8cc9a3b8692e0082a4ab1503aace1875da44d76406d63d4e1851b3436a4cf5d7"
   },
   "openReasons": {
     "Non-pointing characters differ": 361,
-    "diplomatic-annotation:add": 81,
-    "word-group-or-missing-counterpart": 86,
+    "diplomatic-annotation:add": 74,
+    "word-group-or-missing-counterpart": 72,
+    "diplomatic-annotation:add,del": 7,
     "diplomatic-annotation:add,choice": 2,
-    "unit-has-source-damage-or-uncertainty": 39,
+    "unit-has-source-damage-or-uncertainty": 38,
     "diplomatic-annotation:del": 6
   },
   "open": [
@@ -301,29 +302,28 @@
       "id": "S07326.1.1.1.3/word/17",
       "targetRef": "1:3",
       "targetWordIndex": 17,
-      "originalWord": "אד",
+      "originalWord": "אדם",
       "donorWord": "הָאָדָם",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/18",
+      "id": "S07326.1.1.1.3/word/20",
       "targetRef": "1:3",
-      "targetWordIndex": 18,
-      "originalWord": "ם",
-      "donorWord": "הָאָדָם",
-      "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
-      ]
-    },
-    {
-      "id": "S07326.1.1.1.3/word/21",
-      "targetRef": "1:3",
-      "targetWordIndex": 21,
+      "targetWordIndex": 20,
       "originalWord": "שנ'",
       "donorWord": "שֶׁנֶּאֱמַר",
+      "reasons": [
+        "Non-pointing characters differ"
+      ]
+    },
+    {
+      "id": "S07326.1.1.1.3/word/40",
+      "targetRef": "1:3",
+      "targetWordIndex": 40,
+      "originalWord": "אמ'",
+      "donorWord": "אָמַר",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -332,18 +332,18 @@
       "id": "S07326.1.1.1.3/word/41",
       "targetRef": "1:3",
       "targetWordIndex": 41,
-      "originalWord": "אמ'",
-      "donorWord": "אָמַר",
+      "originalWord": "ר'",
+      "donorWord": "רֶבִּי",
       "reasons": [
         "Non-pointing characters differ"
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/42",
+      "id": "S07326.1.1.1.3/word/52",
       "targetRef": "1:3",
-      "targetWordIndex": 42,
-      "originalWord": "ר'",
-      "donorWord": "רֶבִּי",
+      "targetWordIndex": 52,
+      "originalWord": "וס",
+      "donorWord": "וְסִכַּנְתִּי",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -352,16 +352,6 @@
       "id": "S07326.1.1.1.3/word/53",
       "targetRef": "1:3",
       "targetWordIndex": 53,
-      "originalWord": "וס",
-      "donorWord": "וְסִכַּנְתִּי",
-      "reasons": [
-        "Non-pointing characters differ"
-      ]
-    },
-    {
-      "id": "S07326.1.1.1.3/word/54",
-      "targetRef": "1:3",
-      "targetWordIndex": 54,
       "originalWord": "יכנתי",
       "reasons": [
         "word-group-or-missing-counterpart",
@@ -369,9 +359,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/60",
+      "id": "S07326.1.1.1.3/word/59",
       "targetRef": "1:3",
-      "targetWordIndex": 60,
+      "targetWordIndex": 59,
       "originalWord": "כדיי",
       "donorWord": "כְּדַי",
       "reasons": [
@@ -379,9 +369,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/61",
+      "id": "S07326.1.1.1.3/word/60",
       "targetRef": "1:3",
-      "targetWordIndex": 61,
+      "targetWordIndex": 60,
       "originalWord": "הייתה",
       "donorWord": "הָיִיתָ",
       "reasons": [
@@ -389,9 +379,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/64",
+      "id": "S07326.1.1.1.3/word/63",
       "targetRef": "1:3",
-      "targetWordIndex": 64,
+      "targetWordIndex": 63,
       "originalWord": "שעברתה",
       "donorWord": "שֶׁעָבַרְתָּ",
       "reasons": [
@@ -399,9 +389,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.1.3/word/68",
+      "id": "S07326.1.1.1.3/word/67",
       "targetRef": "1:3",
-      "targetWordIndex": 68,
+      "targetWordIndex": 67,
       "originalWord": "הילל",
       "donorWord": "הֶלֵּל",
       "reasons": [
@@ -1369,29 +1359,28 @@
       "id": "S07326.1.1.3.3/word/3",
       "targetRef": "3:3",
       "targetWordIndex": 3,
-      "originalWord": "פטורי",
+      "originalWord": "פטורים",
       "donorWord": "פְּטוּרִין",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
       "id": "S07326.1.1.3.3/word/4",
       "targetRef": "3:3",
       "targetWordIndex": 4,
-      "originalWord": "ם",
-      "donorWord": "פְּטוּרִין",
+      "originalWord": "מקריית",
+      "donorWord": "מִקִּרְיַת",
       "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
+        "Non-pointing characters differ"
       ]
     },
     {
-      "id": "S07326.1.1.3.3/word/5",
+      "id": "S07326.1.1.3.3/word/7",
       "targetRef": "3:3",
-      "targetWordIndex": 5,
-      "originalWord": "מקריית",
-      "donorWord": "מִקִּרְיַת",
+      "targetWordIndex": 7,
+      "originalWord": "התפילין",
+      "donorWord": "הַתְּפִלִּין",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -1400,8 +1389,8 @@
       "id": "S07326.1.1.3.3/word/8",
       "targetRef": "3:3",
       "targetWordIndex": 8,
-      "originalWord": "התפילין",
-      "donorWord": "הַתְּפִלִּין",
+      "originalWord": "וחייבין",
+      "donorWord": "וְחַיָּבִין",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -1410,16 +1399,6 @@
       "id": "S07326.1.1.3.3/word/9",
       "targetRef": "3:3",
       "targetWordIndex": 9,
-      "originalWord": "וחייבין",
-      "donorWord": "וְחַיָּבִין",
-      "reasons": [
-        "Non-pointing characters differ"
-      ]
-    },
-    {
-      "id": "S07326.1.1.3.3/word/10",
-      "targetRef": "3:3",
-      "targetWordIndex": 10,
       "originalWord": "בתפילה",
       "donorWord": "בַּתְּפִלָּה",
       "reasons": [
@@ -2327,27 +2306,16 @@
       "id": "S07326.1.1.5.4/word/22",
       "targetRef": "5:4",
       "targetWordIndex": 22,
-      "originalWord": "ה",
+      "originalWord": "היא",
       "donorWord": "הִיא",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
-      "id": "S07326.1.1.5.4/word/23",
+      "id": "S07326.1.1.5.4/word/28",
       "targetRef": "5:4",
-      "targetWordIndex": 23,
-      "originalWord": "יא",
-      "donorWord": "הִיא",
-      "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
-      ]
-    },
-    {
-      "id": "S07326.1.1.5.4/word/29",
-      "targetRef": "5:4",
-      "targetWordIndex": 29,
+      "targetWordIndex": 28,
       "originalWord": "לתפילתו",
       "donorWord": "לִתְפִלָּתוֹ",
       "reasons": [
@@ -2355,9 +2323,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.4/word/30",
+      "id": "S07326.1.1.5.4/word/29",
       "targetRef": "5:4",
-      "targetWordIndex": 30,
+      "targetWordIndex": 29,
       "originalWord": "רשיי",
       "donorWord": "רַשַּׁי",
       "reasons": [
@@ -2368,27 +2336,16 @@
       "id": "S07326.1.1.5.5/word/6",
       "targetRef": "5:5",
       "targetWordIndex": 6,
-      "originalWord": "של",
+      "originalWord": "שליח",
       "donorWord": "שְׁלִיחַ",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
       "id": "S07326.1.1.5.5/word/7",
       "targetRef": "5:5",
       "targetWordIndex": 7,
-      "originalWord": "יח",
-      "donorWord": "שְׁלִיחַ",
-      "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
-      ]
-    },
-    {
-      "id": "S07326.1.1.5.5/word/8",
-      "targetRef": "5:5",
-      "targetWordIndex": 8,
       "originalWord": "ציבור",
       "donorWord": "צִבּוּר",
       "reasons": [
@@ -2396,9 +2353,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/19",
+      "id": "S07326.1.1.5.5/word/18",
       "targetRef": "5:5",
-      "targetWordIndex": 19,
+      "targetWordIndex": 18,
       "originalWord": "ר'",
       "donorWord": "רֶבִּי",
       "reasons": [
@@ -2406,11 +2363,21 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/27",
+      "id": "S07326.1.1.5.5/word/26",
       "targetRef": "5:5",
-      "targetWordIndex": 27,
+      "targetWordIndex": 26,
       "originalWord": "ואומ'",
       "donorWord": "וְאוֹמֵר",
+      "reasons": [
+        "Non-pointing characters differ"
+      ]
+    },
+    {
+      "id": "S07326.1.1.5.5/word/28",
+      "targetRef": "5:5",
+      "targetWordIndex": 28,
+      "originalWord": "חיי",
+      "donorWord": "חַי",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -2419,16 +2386,6 @@
       "id": "S07326.1.1.5.5/word/29",
       "targetRef": "5:5",
       "targetWordIndex": 29,
-      "originalWord": "חיי",
-      "donorWord": "חַי",
-      "reasons": [
-        "Non-pointing characters differ"
-      ]
-    },
-    {
-      "id": "S07326.1.1.5.5/word/30",
-      "targetRef": "5:5",
-      "targetWordIndex": 30,
       "originalWord": "וזה",
       "donorWord": "זֶה",
       "reasons": [
@@ -2436,9 +2393,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/34",
+      "id": "S07326.1.1.5.5/word/33",
       "targetRef": "5:5",
-      "targetWordIndex": 34,
+      "targetWordIndex": 33,
       "originalWord": "מניין",
       "donorWord": "מְנַיִן",
       "reasons": [
@@ -2446,9 +2403,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/36",
+      "id": "S07326.1.1.5.5/word/35",
       "targetRef": "5:5",
-      "targetWordIndex": 36,
+      "targetWordIndex": 35,
       "originalWord": "יודע",
       "donorWord": "יוֹדֵעַ",
       "reasons": [
@@ -2456,9 +2413,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/37",
+      "id": "S07326.1.1.5.5/word/36",
       "targetRef": "5:5",
-      "targetWordIndex": 37,
+      "targetWordIndex": 36,
       "originalWord": "אמ'",
       "donorWord": "אָמַר",
       "reasons": [
@@ -2466,9 +2423,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/41",
+      "id": "S07326.1.1.5.5/word/40",
       "targetRef": "5:5",
-      "targetWordIndex": 41,
+      "targetWordIndex": 40,
       "originalWord": "תפילתי",
       "donorWord": "תְפִלָּתִי",
       "reasons": [
@@ -2476,9 +2433,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/46",
+      "id": "S07326.1.1.5.5/word/45",
       "targetRef": "5:5",
-      "targetWordIndex": 46,
+      "targetWordIndex": 45,
       "originalWord": "מקובל",
       "donorWord": "מְקֻבָּל",
       "reasons": [
@@ -2486,9 +2443,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.5.5/word/52",
+      "id": "S07326.1.1.5.5/word/51",
       "targetRef": "5:5",
-      "targetWordIndex": 52,
+      "targetWordIndex": 51,
       "originalWord": "מטורף",
       "donorWord": "מְטֹרָף",
       "reasons": [
@@ -3144,29 +3101,28 @@
       "id": "S07326.1.1.6.8/word/21",
       "targetRef": "6:8",
       "targetWordIndex": 21,
-      "originalWord": "וה",
+      "originalWord": "והוא",
       "donorWord": "וְהוּא",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/22",
+      "id": "S07326.1.1.6.8/word/24",
       "targetRef": "6:8",
-      "targetWordIndex": 22,
-      "originalWord": "וא",
-      "donorWord": "וְהוּא",
+      "targetWordIndex": 24,
+      "originalWord": "עליו",
+      "donorWord": "אַחֲרָיו",
       "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
+        "Non-pointing characters differ"
       ]
     },
     {
       "id": "S07326.1.1.6.8/word/25",
       "targetRef": "6:8",
       "targetWordIndex": 25,
-      "originalWord": "עליו",
-      "donorWord": "אַחֲרָיו",
+      "originalWord": "של",
+      "donorWord": "שָׁלֹשׁ",
       "reasons": [
         "Non-pointing characters differ"
       ]
@@ -3175,25 +3131,15 @@
       "id": "S07326.1.1.6.8/word/26",
       "targetRef": "6:8",
       "targetWordIndex": 26,
-      "originalWord": "של",
-      "donorWord": "שָׁלֹשׁ",
-      "reasons": [
-        "Non-pointing characters differ"
-      ]
-    },
-    {
-      "id": "S07326.1.1.6.8/word/27",
-      "targetRef": "6:8",
-      "targetWordIndex": 27,
       "originalWord": "ש",
       "reasons": [
         "word-group-or-missing-counterpart"
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/31",
+      "id": "S07326.1.1.6.8/word/30",
       "targetRef": "6:8",
-      "targetWordIndex": 31,
+      "targetWordIndex": 30,
       "originalWord": "לצימאו",
       "donorWord": "לְצִמְאוֹ",
       "reasons": [
@@ -3201,9 +3147,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/32",
+      "id": "S07326.1.1.6.8/word/31",
       "targetRef": "6:8",
-      "targetWordIndex": 32,
+      "targetWordIndex": 31,
       "originalWord": "או'",
       "donorWord": "אוֹמֵר",
       "reasons": [
@@ -3211,9 +3157,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/36",
+      "id": "S07326.1.1.6.8/word/35",
       "targetRef": "6:8",
-      "targetWordIndex": 36,
+      "targetWordIndex": 35,
       "originalWord": "ר'",
       "donorWord": "רֶבִּי",
       "reasons": [
@@ -3221,9 +3167,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/38",
+      "id": "S07326.1.1.6.8/word/37",
       "targetRef": "6:8",
-      "targetWordIndex": 38,
+      "targetWordIndex": 37,
       "originalWord": "אומ'",
       "donorWord": "אוֹמֵר",
       "reasons": [
@@ -3231,9 +3177,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.6.8/word/41",
+      "id": "S07326.1.1.6.8/word/40",
       "targetRef": "6:8",
-      "targetWordIndex": 41,
+      "targetWordIndex": 40,
       "originalWord": "רבות",
       "donorWord": "רַבּוֹת",
       "reasons": [
@@ -4117,10 +4063,10 @@
       "id": "S07326.1.1.7.5/word/24",
       "targetRef": "7:5",
       "targetWordIndex": 24,
-      "originalWord": "אי",
+      "originalWord": "אין",
       "donorWord": "אֵין",
       "reasons": [
-        "word-group-or-missing-counterpart",
+        "diplomatic-annotation:add,del",
         "unit-has-source-damage-or-uncertainty"
       ]
     },
@@ -4128,11 +4074,9 @@
       "id": "S07326.1.1.7.5/word/25",
       "targetRef": "7:5",
       "targetWordIndex": 25,
-      "originalWord": "ן",
-      "donorWord": "אֵין",
+      "originalWord": "מברכין",
+      "donorWord": "מְבָרְכִין",
       "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add",
         "unit-has-source-damage-or-uncertainty"
       ]
     },
@@ -4140,8 +4084,8 @@
       "id": "S07326.1.1.7.5/word/26",
       "targetRef": "7:5",
       "targetWordIndex": 26,
-      "originalWord": "מברכין",
-      "donorWord": "מְבָרְכִין",
+      "originalWord": "על",
+      "donorWord": "עַל",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4150,8 +4094,8 @@
       "id": "S07326.1.1.7.5/word/27",
       "targetRef": "7:5",
       "targetWordIndex": 27,
-      "originalWord": "על",
-      "donorWord": "עַל",
+      "originalWord": "היין",
+      "donorWord": "הַיַּיִן",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4160,8 +4104,8 @@
       "id": "S07326.1.1.7.5/word/28",
       "targetRef": "7:5",
       "targetWordIndex": 28,
-      "originalWord": "היין",
-      "donorWord": "הַיַּיִן",
+      "originalWord": "עד",
+      "donorWord": "עַד",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4170,8 +4114,8 @@
       "id": "S07326.1.1.7.5/word/29",
       "targetRef": "7:5",
       "targetWordIndex": 29,
-      "originalWord": "עד",
-      "donorWord": "עַד",
+      "originalWord": "שיתן",
+      "donorWord": "שֶׁיִּתֵּן",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4180,16 +4124,6 @@
       "id": "S07326.1.1.7.5/word/30",
       "targetRef": "7:5",
       "targetWordIndex": 30,
-      "originalWord": "שיתן",
-      "donorWord": "שֶׁיִּתֵּן",
-      "reasons": [
-        "unit-has-source-damage-or-uncertainty"
-      ]
-    },
-    {
-      "id": "S07326.1.1.7.5/word/31",
-      "targetRef": "7:5",
-      "targetWordIndex": 31,
       "originalWord": "לתוכו",
       "donorWord": "לְתוֹכוֹ",
       "reasons": [
@@ -4198,11 +4132,21 @@
       ]
     },
     {
+      "id": "S07326.1.1.7.5/word/31",
+      "targetRef": "7:5",
+      "targetWordIndex": 31,
+      "originalWord": "מים",
+      "donorWord": "מַיִם",
+      "reasons": [
+        "unit-has-source-damage-or-uncertainty"
+      ]
+    },
+    {
       "id": "S07326.1.1.7.5/word/32",
       "targetRef": "7:5",
       "targetWordIndex": 32,
-      "originalWord": "מים",
-      "donorWord": "מַיִם",
+      "originalWord": "דברי",
+      "donorWord": "דִּבְרֵי",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4211,8 +4155,8 @@
       "id": "S07326.1.1.7.5/word/33",
       "targetRef": "7:5",
       "targetWordIndex": 33,
-      "originalWord": "דברי",
-      "donorWord": "דִּבְרֵי",
+      "originalWord": "ר'",
+      "donorWord": "רֶבִּי",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4221,8 +4165,8 @@
       "id": "S07326.1.1.7.5/word/34",
       "targetRef": "7:5",
       "targetWordIndex": 34,
-      "originalWord": "ר'",
-      "donorWord": "רֶבִּי",
+      "originalWord": "אליעזר",
+      "donorWord": "אֱלִיעֶזֶר",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4231,8 +4175,8 @@
       "id": "S07326.1.1.7.5/word/35",
       "targetRef": "7:5",
       "targetWordIndex": 35,
-      "originalWord": "אליעזר",
-      "donorWord": "אֱלִיעֶזֶר",
+      "originalWord": "וחכמ'",
+      "donorWord": "וַחֲכָמִים",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4241,8 +4185,8 @@
       "id": "S07326.1.1.7.5/word/36",
       "targetRef": "7:5",
       "targetWordIndex": 36,
-      "originalWord": "וחכמ'",
-      "donorWord": "וַחֲכָמִים",
+      "originalWord": "אומרין",
+      "donorWord": "אוֹמְרִין",
       "reasons": [
         "unit-has-source-damage-or-uncertainty"
       ]
@@ -4251,16 +4195,6 @@
       "id": "S07326.1.1.7.5/word/37",
       "targetRef": "7:5",
       "targetWordIndex": 37,
-      "originalWord": "אומרין",
-      "donorWord": "אוֹמְרִין",
-      "reasons": [
-        "unit-has-source-damage-or-uncertainty"
-      ]
-    },
-    {
-      "id": "S07326.1.1.7.5/word/38",
-      "targetRef": "7:5",
-      "targetWordIndex": 38,
       "originalWord": "מברכין",
       "donorWord": "מְבָרְכִין",
       "reasons": [
@@ -5037,27 +4971,16 @@
       "id": "S07326.1.1.9.4/word/6",
       "targetRef": "9:4",
       "targetWordIndex": 6,
-      "originalWord": "ואח",
+      "originalWord": "ואחת",
       "donorWord": "וְאַחַת",
       "reasons": [
-        "word-group-or-missing-counterpart"
+        "diplomatic-annotation:add,del"
       ]
     },
     {
-      "id": "S07326.1.1.9.4/word/7",
+      "id": "S07326.1.1.9.4/word/10",
       "targetRef": "9:4",
-      "targetWordIndex": 7,
-      "originalWord": "ת",
-      "donorWord": "וְאַחַת",
-      "reasons": [
-        "word-group-or-missing-counterpart",
-        "diplomatic-annotation:add"
-      ]
-    },
-    {
-      "id": "S07326.1.1.9.4/word/11",
-      "targetRef": "9:4",
-      "targetWordIndex": 11,
+      "targetWordIndex": 10,
       "originalWord": "אומ'",
       "donorWord": "אוֹמֵר",
       "reasons": [
@@ -5065,9 +4988,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.9.4/word/18",
+      "id": "S07326.1.1.9.4/word/17",
       "targetRef": "9:4",
-      "targetWordIndex": 18,
+      "targetWordIndex": 17,
       "originalWord": "הודייה",
       "donorWord": "הוֹדָיָה",
       "reasons": [
@@ -5075,9 +4998,9 @@
       ]
     },
     {
-      "id": "S07326.1.1.9.4/word/22",
+      "id": "S07326.1.1.9.4/word/21",
       "targetRef": "9:4",
-      "targetWordIndex": 22,
+      "targetWordIndex": 21,
       "originalWord": "לבוא",
       "donorWord": "לָבֹא",
       "reasons": [

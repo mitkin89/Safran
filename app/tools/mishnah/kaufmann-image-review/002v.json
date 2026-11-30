@@ -2248,10 +2248,10 @@
     {
       "ref": "3:3",
       "wordIndex": 3,
-      "originalWord": "פטורי",
+      "originalWord": "פטורים",
       "column": "left",
       "line": 2,
-      "reading": "פטורי",
+      "reading": "פטורים",
       "status": "uncertain",
       "notes": [
         "Konsonanten visuell abgeglichen; feine Vokal-, Dagesch- und Schin/Sin-Punkte nicht vollständig sicher trennbar. Lesung ist partiell, keine Behauptung fehlender Punkte.",
@@ -2261,19 +2261,6 @@
     {
       "ref": "3:3",
       "wordIndex": 4,
-      "originalWord": "ם",
-      "column": "left",
-      "line": 2,
-      "reading": "ם",
-      "status": "uncertain",
-      "notes": [
-        "Konsonanten visuell abgeglichen; feine Vokal-, Dagesch- und Schin/Sin-Punkte nicht vollständig sicher trennbar. Lesung ist partiell, keine Behauptung fehlender Punkte.",
-        "פטורי/ם sind reine Basis-Segmentgrenzen, keine sichtbare Worttrennung behauptet."
-      ]
-    },
-    {
-      "ref": "3:3",
-      "wordIndex": 5,
       "originalWord": "מקריית",
       "column": "left",
       "line": 2,
@@ -2286,7 +2273,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 6,
+      "wordIndex": 5,
       "originalWord": "שמע",
       "column": "left",
       "line": 2,
@@ -2299,7 +2286,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 7,
+      "wordIndex": 6,
       "originalWord": "ומן",
       "column": "left",
       "line": 2,
@@ -2312,7 +2299,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 8,
+      "wordIndex": 7,
       "originalWord": "התפילין",
       "column": "left",
       "line": 3,
@@ -2324,7 +2311,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 9,
+      "wordIndex": 8,
       "originalWord": "וחייבין",
       "column": "left",
       "line": 3,
@@ -2336,7 +2323,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 10,
+      "wordIndex": 9,
       "originalWord": "בתפילה",
       "column": "left",
       "line": 3,
@@ -2348,7 +2335,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 11,
+      "wordIndex": 10,
       "originalWord": "ובמזוזה",
       "column": "left",
       "line": 3,
@@ -2360,7 +2347,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 12,
+      "wordIndex": 11,
       "originalWord": "ובברכת",
       "column": "left",
       "line": 4,
@@ -2372,7 +2359,7 @@
     },
     {
       "ref": "3:3",
-      "wordIndex": 13,
+      "wordIndex": 12,
       "originalWord": "המזון",
       "column": "left",
       "line": 4,
