@@ -47,3 +47,12 @@ test('downloaded English merged texts stay visible next to local named editions'
   assert(W.visibleVersion(merged,[merged,named]));
   assert(W.visibleVersion(named,[merged,named]));
 });
+
+test('eigene Teilfassung verdrängt den hebräischen Standardtext nicht (Berakhot: Safran-Morphologie 2a–10b)', () => {
+  const W = require('../library-works.js');
+  const merged = { title: 'Berakhot', kind: 'he', versionTitle: 'merged' };
+  const own = { title: 'Berakhot', kind: 'he', versionTitle: 'William Davidson Edition – Safran-Morphologie (Berakhot 2a–10b)', own: true };
+  const sef = { title: 'Berakhot', kind: 'he', versionTitle: 'William Davidson Edition - Vocalized Aramaic' };
+  assert.equal(W.visibleVersion(merged, [merged, own]), true);
+  assert.equal(W.visibleVersion(merged, [merged, own, sef]), false);
+});

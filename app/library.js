@@ -767,7 +767,7 @@
     if (col.length || (k !== 'he' && k !== 'en') || !view || !view.group || !view.group.title) return '';
     // Leere Spalte (z. B. eine eigene Teilfassung wie „Safran-Morphologie (Berakhot 2a–10b)“ außerhalb ihres Bereichs):
     // zuerst eine schon vorhandene andere Fassung derselben Sprache anbieten, sonst das Nachladen von Sefaria
-    const alt = view.group.versions.filter(v => v.kind === k && v.rel !== d.entry.rel && !view.selected.has(v.rel));
+    const alt = view.group.versions.filter(v => v.kind === k && v.rel !== d.entry.rel && !view.selected.has(v.rel) && window.LibraryWorks.visibleVersion(v, view.group.versions));
     if (alt.length) {
       const lab = k === 'he' ? 'Andere hebräische Fassung anzeigen' : 'Andere englische Fassung anzeigen';
       return ` <button type="button" class="dlmiss" data-altrels="${esc(JSON.stringify(alt.map(v => v.rel)))}" title="${esc(I18N.t('Diese Fassung enthält diesen Abschnitt nicht.'))}">${esc(I18N.t(lab))}</button>`;
