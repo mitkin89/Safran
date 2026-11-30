@@ -40,6 +40,7 @@ contextBridge.exposeInMainWorld('offline', {
   library: () => ipcRenderer.invoke('off:library'),
   read: rel => ipcRenderer.invoke('off:read', rel),
   removeEdition: rel => ipcRenderer.invoke('off:removeEdition', rel),
+  downloadWork: o => ipcRenderer.invoke('off:downloadWork', o),
   onEditionRemoved: cb => ipcRenderer.on('off:editionRemoved', () => cb()),
   bhsaStatus: () => ipcRenderer.invoke('off:bhsaStatus'),
   wordSyntax: (book, verse, position) => ipcRenderer.invoke('off:wordSyntax', book, verse, position),

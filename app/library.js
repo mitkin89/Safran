@@ -761,6 +761,54 @@
   const langKind = d => (['he', 'en', 'de'].includes(d.entry.kind) ? d.entry.kind : 'other');
   function layBtnRefresh() { const s = $('#layMode'); if (s) s.value = layoutMode; }
   layBtnRefresh();
+  // Leere hebräische/englische Spalte eines Sefaria-Buchs: Knopf zum Nachladen (mit Rückfrage im Hauptprozess)
+  function missingBtn(d, col) {
+    const k = d.entry.kind;
+    if (col.length || (k !== 'he' && k !== 'en') || !view || !view.group || !view.group.title) return '';
+    // Leere Spalte (z. B. eine eigene Teilfassung wie „Safran-Morphologie (Berakhot 2a–10b)“ außerhalb ihres Bereichs):
+    // zuerst eine schon vorhandene andere Fassung derselben Sprache anbieten, sonst das Nachladen von Sefaria
+    const alt = view.group.versions.filter(v => v.kind === k && v.rel !== d.entry.rel && !view.selected.has(v.rel) && window.LibraryWorks.visibleVersion(v, view.group.versions));
+    if (alt.length) {
+      const lab = k === 'he' ? 'Andere hebräische Fassung anzeigen' : 'Andere englische Fassung anzeigen';
+      return ` <button type="button" class="dlmiss" data-altrels="${esc(JSON.stringify(alt.map(v => v.rel)))}" title="${esc(I18N.t('Diese Fassung enthält diesen Abschnitt nicht.'))}">${esc(I18N.t(lab))}</button>`;
+    }
+    if (d.entry.own && !view.group.versions.some(v => !v.own)) return ''; // reines eigenes Werk: nichts bei Sefaria zu holen
+    const lab = k === 'he' ? 'Hebräisch von Sefaria laden' : 'Englisch von Sefaria laden';
+    return ` <button type="button" class="dlmiss" data-dlkind="${k}" title="${esc(I18N.t('Diese Fassung enthält diesen Abschnitt nicht. Den vollständigen Text aus dem Sefaria-Export laden.'))}">${esc(I18N.t(lab))}</button>`;
+  }
+  document.addEventListener('click', async e => {
+    const b = e.target.closest && e.target.closest('.dlmiss[data-altrels]');
+    if (!b || !view || !view.group) return;
+    let rels = [];
+    try { rels = JSON.parse(b.dataset.altrels); } catch { return; }
+    const have = new Set(view.group.versions.map(v => v.rel));
+    const pick = rels.filter(r => have.has(r)).slice(0, 1);
+    if (!pick.length) return;
+    pick.forEach(r => view.selected.add(r));
+    await loadView();
+  });
+  document.addEventListener('click', async e => {
+    const b = e.target.closest && e.target.closest('.dlmiss[data-dlkind]');
+    if (!b || b.disabled || !view || !view.group) return;
+    b.disabled = true;
+    const label = b.textContent;
+    try {
+      b.textContent = I18N.t('Lade …');
+      const r = await O.downloadWork({ title: view.group.title, kind: b.dataset.dlkind });
+      if (r.error) throw new Error(r.error);
+      if (r.cancelled) return;
+      if (r.failed && !r.done) throw new Error(I18N.t('Der Text konnte nicht geladen werden.'));
+      const keep = view.group.key, before = new Set(view.group.versions.map(v => v.rel));
+      await loadLibrary();
+      const ng = groupsByKey.get(keep);
+      if (ng && view) for (const v of ng.versions) if (v.kind === b.dataset.dlkind && !v.own && !before.has(v.rel)) view.selected.add(v.rel); // frisch geladene Fassungen gleich anzeigen
+      if (view?.group) await loadView();
+    } catch (err) {
+      alert(err.message);
+    } finally {
+      if (b.isConnected) { b.disabled = false; b.textContent = label; }
+    }
+  });
   function renderSection(rowLabel, quiet) {
     $('#rOut').classList.remove('syntax-jump');
     if (!IS_PANE2 && canSend() && view && p2Frame && !p2Frame.hidden && p2Frame.contentWindow) p2Frame.contentWindow.postMessage({ type: 'sync', idx: view.idx, title: view.group ? view.group.title : '' }, '*');
@@ -785,9 +833,9 @@
     const n = byLang ? groupsL.length : vis.length;
     document.body.classList.toggle('multicol', n >= 2); // schmaler Rand: ab zwei Spalten volle Fensterbreite
     const head = byLang
-      ? `<div class="row head" style="--n:${n}"><div class="lab"></div>${groupsL.map(g => `<div data-ci="${g.idx[0]}"${g.idx.length > 1 ? ' data-multi="1"' : ''} data-hv="${esc(JSON.stringify(g.idx.map(i => view.loaded[i].versionTitle || '')))}" data-hk="${esc(KIND_LABEL[g.k])}">${esc(g.idx.length === 1 ? KIND_LABEL[g.k] + ' · ' + shortVer(view.loaded[g.idx[0]].versionTitle) : KIND_LABEL[g.k] + ' (' + g.idx.length + ')')}${g.idx.length === 1 ? versBadge(view.loaded[g.idx[0]]) : ''}</div>`).join('')}</div>`
-      : `<div class="row head" style="--n:${n}"><div class="lab"></div>${vis.map(i => view.loaded[i]).map((d,i) =>
-      `<div data-hv="${esc(JSON.stringify([d.versionTitle || '']))}" data-hk="${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])}">${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])} · ${esc(shortVer(d.versionTitle))}${versBadge(d)}${(canonical||passages)&&!cols[i].length?' <span class="macc-unavailable">· '+esc(I18N.t('Kein Text in dieser Fassung.'))+'</span>':''}</div>`).join('')}</div>`;
+      ? `<div class="row head" style="--n:${n}"><div class="lab"></div>${groupsL.map(g => `<div data-ci="${g.idx[0]}"${g.idx.length > 1 ? ' data-multi="1"' : ''} data-hv="${esc(JSON.stringify(g.idx.map(i => view.loaded[i].versionTitle || '')))}" data-hk="${esc(KIND_LABEL[g.k])}">${esc(g.idx.length === 1 ? KIND_LABEL[g.k] + ' · ' + shortVer(view.loaded[g.idx[0]].versionTitle) : KIND_LABEL[g.k] + ' (' + g.idx.length + ')')}${g.idx.length === 1 ? versBadge(view.loaded[g.idx[0]]) : ''}${g.idx.every(i => !cols[i].length) ? missingBtn(view.loaded[g.idx[0]], []) : ''}</div>`).join('')}</div>`
+      : `<div class="row head" style="--n:${n}"><div class="lab"></div>${vis.map(i => [view.loaded[i], i]).map(([d,i]) =>
+      `<div data-hv="${esc(JSON.stringify([d.versionTitle || '']))}" data-hk="${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])}">${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])} · ${esc(shortVer(d.versionTitle))}${versBadge(d)}${(canonical||passages)&&!cols[i].length?' <span class="macc-unavailable">· '+esc(I18N.t('Kein Text in dieser Fassung.'))+'</span>':''}${missingBtn(d,cols[i])}</div>`).join('')}</div>`;
     const langCells = r => groupsL.map(g => {
       const full = g.idx.filter(i => r.cells[i] != null);
       if (!full.length) return '<div class="cell empty"></div>';
@@ -3466,7 +3514,7 @@
   let loOl, loIdx = null; // Gliederung von Löw, Flora der Juden (wird beim ersten Bedarf geladen)
   function loLabel(ref) { // „Flora der Juden 5:117“ -> { t: '5. Weinstock. (S. 67)', head: 'Ampelidaceae', par: 117 }
     if (!loOl) return null;
-    if (!loIdx) { loIdx = []; for (const s of loOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) loIdx.push([+m[1] * 100000 + +m[2], it.text, s.head]); } loIdx.sort((a, b) => a[0] - b[0]); }
+    if (!loIdx) { loIdx = []; for (const s of loOl.sections || []) for (const it of s.items || []) { const m = String(it.ref).match(/^(\d+):(\d+)/); if (m) loIdx.push([+m[1] * 100000 + +m[2], String(it.text).replace(/[\ue000-\uf8ff]/g, ''), String(s.head).replace(/[\ue000-\uf8ff]/g, '')]); } loIdx.sort((a, b) => a[0] - b[0]); }
     const m = String(ref).slice(window.Passage.LOEW.length + 1).match(/^(\d+):?(\d+)?/); if (!m) return null;
     const k = +m[1] * 100000 + +(m[2] || 1); let hit = null;
     for (const e of loIdx) { if (e[0] <= k) hit = e; else break; }
@@ -3757,7 +3805,7 @@
         const list = (res && res.list) || [], by = new Map();
         for (const x of list) { if (!by.has(x.dictId)) by.set(x.dictId, { name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
         const CAP = 24;
-        const html = [...by.values()].map(d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`);
+        const html = [...by.values()].map(d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`);
         apSet('dicts', list.length, html.join(''));
       }).catch(() => { if (token === AP.token) apSet('dicts', 0, ''); });
     }
@@ -3835,7 +3883,7 @@
       const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);apMarkRefresh();if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }
     const w = e.target.closest('.apW'); if (w) { apRemember();wordCardsUI.openForms(w.dataset.lemma, { lemma: w.dataset.lemma, word: w.dataset.word, m: w.dataset.m, l: w.dataset.l }, 'card'); return; }
-    const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q); return; }
+    const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did || null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
     const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }
     const tp = e.target.closest('[data-slug]'); if (tp) { outlineUI.openTopic(tp.dataset.slug, false); return; }
     const nt = e.target.closest('.apNote'); if (nt) { const n = notesUI.notesAll.find(x => x.id === nt.dataset.id); if (n) notesUI.openNoteDlg(n, { canDelete: true }); return; }

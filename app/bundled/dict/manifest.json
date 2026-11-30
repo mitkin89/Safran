@@ -11,7 +11,7 @@
    "id": "d895bc1c727b",
    "name": "Jastrow",
    "count": 32466,
-   "hash": "06fd6adc74f8c7c61ff851f9bffba0779fa3afd8"
+   "hash": "8268edbfb84e2e1ccfb379878b06c1f794dd3781"
   },
   {
    "id": "e8d290b744f6",
@@ -35,7 +35,7 @@
    "id": "d701423861c6",
    "name": "Krauss, Griechische und lateinische Lehnwörter (Teil II)",
    "count": 6329,
-   "hash": "010290007d149079a8266421afe0c66cc3db09b8"
+   "hash": "7be346fe8cfca3c755b3d94bb71e68c956bd1a01"
   },
   {
    "id": "400f4b85d271",
@@ -84,6 +84,18 @@
    "name": "Hoffmann, Wortklärungen aus den Mischna-Fußnoten (Seder Zeraim)",
    "count": 64,
    "hash": "3a9d7b67db562c76228c97e30d27cdaaa460780e"
+  },
+  {
+   "id": "3223077d1128",
+   "name": "Löw, Flora der Juden – Pflanzennamen (Register Bd. IV)",
+   "count": 8172,
+   "hash": "f055d257c8df6211b7e1517a645df57da6d20503"
+  },
+  {
+   "id": "1642ad43f5b7",
+   "name": "Löw, Flora der Juden – Pflanzen-Steckbriefe",
+   "count": 399,
+   "hash": "e67548a6a5023f66b8f4a040c3baf58e6a25fdb6"
   }
  ]
 }

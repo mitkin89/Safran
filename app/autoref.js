@@ -88,6 +88,7 @@ function titleOf(name) {
   return '';
 }
 // Rabbinische Stellen in der Schreibweise von S. Krauss (Talmudische Archäologie): bSabb 109ᵇ, jBerakh 1,2, MKel 2,3, TSabb 2,4, Gen R 14,6
+const romanNum = r => { const V = { I: 1, V: 5, X: 10 }; let n = 0; for (let i = 0; i < r.length; i++) { const v = V[r[i]], w = V[r[i + 1]] || 0; n += v < w ? -v : v; } return n; };
 const nk = s => String(s).normalize('NFD').replace(/[̀-ͯʾʿ'’`]/g, '').toLowerCase();
 const TRK = {}; // normalisiertes Kürzel -> [Sefaria-Titel, Bavli?, Jeruschalmi?]
 const tr = (t, keys, b, j) => keys.split(' ').forEach(k => { TRK[k] = [t, b, j]; });
@@ -106,12 +107,15 @@ tr('Chullin', 'chull chullin', 1, 0); tr('Bekhorot', 'bekhor', 1, 0); tr('Arakhi
 tr('Meilah', 'meila', 1, 0); tr('Tamid', 'tamid', 1, 0); tr('Niddah', 'nidda niddah', 1, 1); tr('Middot', 'midd', 0, 0);
 tr('Kelim', 'kel kelim', 0, 0); tr('Oholot', 'ohal ohaloth', 0, 0); tr('Negaim', 'neg negaim', 0, 0); tr('Parah', 'para', 0, 0); tr('Tahorot', 'tohar toh toharoth', 0, 0);
 tr('Eduyot', 'eduj eduyot', 0, 0); tr('Oktzin', 'ukz uk ukzin', 0, 0); tr('Avot', 'aboth abot', 0, 0); tr('Kinnim', 'kinnim', 0, 0); tr('Mikvaot', 'mikw mkw', 0, 0); tr('Makhshirin', 'makhs', 0, 0); tr('Zavim', 'zab zabim', 0, 0); tr('Tevul Yom', 'tj', 0, 0); tr('Yadayim', 'jad', 0, 0);
+tr('Chagigah', 'hagigah hagiga haggigah', 1, 1); tr('Sanhedrin', 'sanhedr sanhedrin snh', 1, 1); tr('Sheviit', 'svi sebi', 0, 1); tr('Sotah', 'sot', 1, 1); tr('Berakhot', 'ber berachoth berachot', 1, 1); tr('Ketubot', 'ketub', 1, 1); tr('Nedarim', 'nedarim', 1, 1); // weitere Schreibungen (Ginzberg, Graetz, Levy, Löw)
 const RABBA = { 'gen': 'Bereshit', 'ex': 'Shemot', 'lev': 'Vayikra', 'num': 'Bamidbar', 'dt': 'Devarim', 'deut': 'Devarim', 'koh': 'Kohelet', 'thr': 'Eikhah', 'cant': 'Shir HaShirim', 'esth': 'Esther' };
 const RN = '([ʾʿ]?[A-ZŠḤṢḲ][A-Za-zʾʿ’šṣḳḥŠḤṢḲ]{1,11})';
 const FOLIO = '[abᵃᵇª]';
 const BAV_RE = new RegExp('(?<![\\p{L}\\d])b' + RN + '\\.?\\s*(\\d{1,3})\\s*(' + FOLIO + ')(?![\\p{L}])', 'gu');
 const YER_RE = new RegExp('(?<![\\p{L}\\d])j' + RN + '\\.?\\s*(\\d{1,2})\\s*,\\s*(\\d{1,3})\\s*([ᵃᵇᶜᵈª])?(?:\\s*,\\s*(\\d{1,3})\\s*([ᵃᵇᶜᵈ]))?', 'gu');
 const MIS_RE = new RegExp('(?<![\\p{L}\\d])([MT])' + RN + '\\.?\\s*(?:(bḳ|bk|bm|bb)\\.?\\s*)?(\\d{1,2})\\s*,\\s*(\\d{1,2})(?![\\d])', 'gu');
+// Tosefta mit Wort oder Kürzel vor dem Traktat und römischem oder arabischem Kapitel: „Tosefta Hagigah II, 5“, „Tosef. Sot. VI, 4“, „Tos. Nedar. 7, 1“, „T Bm XI, 10“
+const TOSL_RE = new RegExp('(?<![\\p{L}\\d])(?:Tosefta|Tosef\\.|Tos\\.|T)\\s?' + RN + '\\.?\\s*(?:(bḳ|bk|bm|bb)\\.?\\s*)?([IVX]{1,5}|\\d{1,2})\\s*,\\s*(\\d{1,2})(?![\\d])', 'gu');
 const RAB_RE = new RegExp('(?<![\\p{L}\\d])(Gen|Ex|Lev|Num|Dt|Deut|Ḳoh|Koh|Thr|Cant|Esth)\\.? R\\.?\\s*(\\d{1,3})\\s*,\\s*(\\d{1,3})(?![\\d])', 'gu');
 // Bavli-Blattangaben in deutscher/älterer Schreibweise („Sanh. 98a“, „Bab. mez. 96 a“, „Baba bathra 133 b“, „Rosch Hasch. 17a“) und Folgeblätter („bKidd 13ᵃ. 22ᵇ. 25ᵇ. 28ᵃᵇ“)
 const TRF = {};
@@ -218,6 +222,15 @@ function rabbinic(text, matches) {
     let name = t[0];
     if (m[1] === 'T') { if (name === 'Kelim' && m[3]) name += ' ' + { bk: 'Bava Kamma', 'bḳ': 'Bava Kamma', bm: 'Bava Metzia', bb: 'Bava Batra' }[m[3]]; name = 'Tosefta ' + name; } else name = 'Mishnah ' + name;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${name} ${ch}:${v}`, book: name, nolast: true });
+  }
+  TOSL_RE.lastIndex = 0;
+  while ((m = TOSL_RE.exec(text))) {
+    const t = TRK[nk(m[1])]; if (!t || t[0] === 'Avot') continue;
+    const ch = /^[IVX]+$/.test(m[3]) ? romanNum(m[3]) : +m[3], v = +m[4]; if (!ch || !v || ch > 30) continue;
+    if (matches.some(x => x.s < m.index + m[0].length && x.e > m.index)) continue; // schon als Mischna/Tosefta erkannt
+    let name = t[0];
+    if (name === 'Kelim' && m[2]) name += ' ' + { bk: 'Bava Kamma', 'bḳ': 'Bava Kamma', bm: 'Bava Metzia', bb: 'Bava Batra' }[m[2]];
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Tosefta ${name} ${ch}:${v}`, book: 'Tosefta ' + name, nolast: true });
   }
   folios(text, matches);
   josephus(text, matches);
