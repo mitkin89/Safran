@@ -16,7 +16,7 @@
  function category(a){
   if(a.tag==='add'||a.tag==='del'||a.tag==='metamark'||a.tag==='choice'&&a.attrs?.type==='corr')return 'correction';
   if(a.tag==='damage'||a.tag==='unclear'||a.tag==='gap'||a.tag==='alt')return 'damage';
-  if(a.tag==='choice')return 'abbreviation';
+  if(a.tag==='choice'||a.tag==='am')return 'abbreviation';
   if(a.tag==='note')return 'note';
   return 'script';
  }
@@ -39,6 +39,8 @@
   else if(a.tag==='note')label='Anmerkung der Bearbeiter (Digital Mishnah)';
   else if(a.tag==='c')label=LETTER[at.rend]||'besondere Buchstabenform';
   else if(a.tag==='space')label='Freiraum in der Zeile';
+  else if(a.tag==='am')label='Abkürzung (ohne Auflösung in der Transkription)';
+  else if(a.tag==='fw')label=a.attrs?.type==='catchw'?'Kustode (Wort am Seitenende)':a.attrs?.type==='quireNo'?'Lagenzählung':'Seitenvermerk';
   else if(a.tag==='alt')label='Mehrere mögliche Buchstaben (der erste steht im Text)';
   else if(a.tag==='num')label='Zahlzeichen';
   else if(a.tag==='metamark')label=/transp/.test(at.function||'')?'Umstellungszeichen':'Randzeichen';
@@ -61,7 +63,8 @@
   }
   return out;
  }
- function categoryOf(list){const c=list.map(category);return CATS.find(x=>c.includes(x))||null;}
+ // A bare apostrophe abbreviation is visible in the text itself; it alone does not colour a word.
+ function categoryOf(list){const c=list.filter(a=>a.tag!=='am').map(category);return CATS.find(x=>c.includes(x))||null;}
  const api={attach,describe,category,categoryOf,CATS};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MishnahAnnotations=api;
 })(typeof window!=='undefined'?window:globalThis);

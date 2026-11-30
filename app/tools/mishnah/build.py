@@ -64,7 +64,7 @@ FLAG_TAGS={'del','surplus','add','unclear','damage','gap','choice'}
 def extract(ab):
     raw=ET.tostring(ab,encoding='unicode')
     if _os.environ.get('MISHNAH_NO_JOIN')!='1':ab=apply_joins(ab,joins().get(ab.get(XI),[]))
-    chunks=[];annotations=[];offset=0
+    chunks=[];annotations=[];offset=0;inchoice=[0]
     def emit(s):
         nonlocal offset
         chunks.append(s);offset+=len(s)
@@ -77,13 +77,13 @@ def extract(ab):
             annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start});return
         if t in ['label','fw','note','surplus','del']:
             # Editorial notes stay out of the text but are kept for the word card.
-            if t in ['del','surplus','note']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start})
+            if t in ['del','surplus','note','fw']:annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':start})
             return
         if t=='choice':
             chosen=next((e.find('t:'+n,NS) for n in ['abbr','orig','sic'] if e.find('t:'+n,NS) is not None),None)
             if chosen is None:raise ValueError('Unclassified choice')
             full=next((e.find('t:'+n,NS) for n in ['expan','reg','corr'] if e.find('t:'+n,NS) is not None),None)
-            walk(chosen);annotations.append({'tag':'choice','attrs':{'type':tag(full)} if full is not None and tag(full)!='expan' else {},'text':plain(chosen),'expansion':plain(full) if full is not None else '', 'start':start,'end':offset});return
+            inchoice[0]+=1;walk(chosen);inchoice[0]-=1;annotations.append({'tag':'choice','attrs':{'type':tag(full)} if full is not None and tag(full)!='expan' else {},'text':plain(chosen),'expansion':plain(full) if full is not None else '', 'start':start,'end':offset});return
         if _alternatives(e) and _os.environ.get('MISHNAH_KEEP_ALT')!='1':
             # Alternative letters: the first stands in the text, all go to the word card.
             alts=[_txt(c).strip() for c in e];emit(alts[0])
@@ -98,8 +98,15 @@ def extract(ab):
             annotations.append({'tag':t,'attrs':dict(e.attrib),'text':'','start':start,'end':start});return
         emit(e.text or '')
         for c in e:walk(c);emit(c.tail or '')
+        # An abbreviation mark outside <choice>: the TEI gives no expansion (Kaufmann ר׳, אומ׳ …).
+        if t=='am' and not inchoice[0] and re.search('[׳\'’]',plain(e) or ''):annotations.append({'tag':'am','attrs':dict(e.attrib),'text':'','start':start,'end':offset})
         if t in ['add','unclear','damage','num'] or t=='metamark' and _os.environ.get('MISHNAH_KEEP_METAMARK')=='1' or t=='c' and (e.get('rend') or 'null')!='null':annotations.append({'tag':t,'attrs':dict(e.attrib),'text':plain(e),'start':start,'end':offset})
     walk(ab);text=''.join(chunks)
+    # Abbreviations written with an apostrophe/geresh but not encoded as <choice> (Kaufmann ר', אומ'):
+    # recorded for the word card; text, flags and keys stay unchanged.
+    for m in re.finditer(r"[א-ת□][א-ת\u0591-\u05c7□'’׳\"]*",text):
+        if re.search("['’׳]",m.group()) and not any(a['tag'] in('choice','am') and a['start']<m.end() and a['end']>m.start() for a in annotations):
+            annotations.append({'tag':'am','attrs':{},'text':m.group(),'start':m.start(),'end':m.end()})
     words=[]
     for m in re.finditer(r"[א-ת□][א-ת\u0591-\u05c7□'’׳\"]*",text):
         # Flags keep their established meaning; descriptive marks (note, c, num, space, metamark) are card-only.

@@ -345,5 +345,9 @@
   "Beschädigung oder unsichere Lesung": "Damage or uncertain reading",
   "Anmerkung der Bearbeiter": "Editors’ note",
   "Schriftbefund (Ligatur, Füller, Zahlzeichen …)": "Script feature (ligature, filler, numeral …)",
-  "Mehrere mögliche Buchstaben (der erste steht im Text)": "Several possible letters (the first is in the text)"
+  "Mehrere mögliche Buchstaben (der erste steht im Text)": "Several possible letters (the first is in the text)",
+  "Abkürzung (ohne Auflösung in der Transkription)": "Abbreviation (not expanded in the transcription)",
+  "Kustode (Wort am Seitenende)": "Catchword (word at the foot of the page)",
+  "Lagenzählung": "Quire number",
+  "Seitenvermerk": "Page note"
 });

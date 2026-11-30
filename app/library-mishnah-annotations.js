@@ -40,12 +40,15 @@ window.LibraryMishnahAnnotations=(()=>{
    for(const [i,[word,notes]]of Object.entries(unit.w)){
     const m=words[i],first=locate(p.nodes,m.index),last=locate(p.nodes,m.index+m[0].length-1);if(!first||!last)continue;
     const r=document.createRange();r.setStart(first.node,m.index-first.start);r.setEnd(last.node,m.index+m[0].length-last.start);
-    jobs.push({r,entry:{ref:unit.ref,index:Number(i),word,notes},cat:A.categoryOf(notes)});
+    const cat=A.categoryOf(notes);
+    // Unmarked words (only a bare abbreviation) still show the evidence on an existing word card.
+    jobs.push({r,entry:{ref:unit.ref,index:Number(i),word,notes},cat});
    }
    // Reverse order keeps earlier text-node offsets valid while wrapping.
    for(const j of jobs.reverse()){
     const a=j.r.startContainer.parentElement?.closest('.mhw'),b=j.r.endContainer.parentElement?.closest('.mhw');
     const cards=a||b?[...txt.querySelectorAll('.mhw')].filter(w=>j.r.intersectsNode(w)):[];
+    if(!j.cat){for(const el of cards)entries.set(el,j.entry);continue;}
     const targets=cards.length?cards:[(()=>{const s=document.createElement('span');s.className='mka-word';s.tabIndex=0;s.setAttribute('role','button');s.append(j.r.extractContents());j.r.insertNode(s);return s;})()];
     for(const el of targets){el.classList.add('mka','mka-c-'+j.cat);el.dataset.kaufmannNotes=j.entry.ref+'|'+j.entry.index;entries.set(el,j.entry);if(!el.title)el.title=tr('Befund in der Handschrift')+': '+tr(CAT_LABEL[j.cat]||'');}
    }
