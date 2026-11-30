@@ -228,7 +228,7 @@
           "query": "עמד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "4a47e8edb2af7f5532c171d848811eb0f21a7baba26c9e3ffc78314ac68b7b51"
+          "entrySha256": "039b2b0018c10beabcc773a40f71be843f044ce1f79dc85fe91527b255fcccb2"
         },
         {
           "dictId": "e8d290b744f6",
@@ -1008,7 +1008,7 @@
           "query": "אות",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "f2233a82d94914b81a9687a88c4111f97c8d59020b12c1dc0307728f9715b1ce"
+          "entrySha256": "f50fc861c8b6cb5e192c8606fd848323e9f48c40f7e239122cf688eb27e2c44d"
         }
       ]
     },
@@ -2221,7 +2221,7 @@
           "query": "קדש",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "feb66297588c9c1164951c8b2046f38d29d9854591e97f44fbb95e1bec64e732"
+          "entrySha256": "f0b21dbda73b0d77d0789094861d2a3ffbd84353d4c8c16a791f301ff8ee1c0e"
         },
         {
           "dictId": "e8d290b744f6",
@@ -2640,7 +2640,7 @@
           "query": "סרבן",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "48026fecc80e8185bf93f7a8267cc6b4f61a8a77e8b3d85ff5fcde44f2b36951"
+          "entrySha256": "cabc659abe68d58a9d899900b1416e472a4c599359b340948a7fc6379105cee5"
         },
         {
           "dictId": "e8d290b744f6",
@@ -3938,7 +3938,7 @@
           "query": "צמא",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "9531414c7825dedf73d317d4dafa677e5fca28854177f73d0ad31518ab37ece8"
+          "entrySha256": "16c8bee0e09f77857e5e0d8afa33aa2d2dcf71d18b4653ce6c4192558ecc9fd7"
         }
       ]
     },
@@ -5160,7 +5160,7 @@
           "query": "בוא",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "6aca4a04f304a7b259ced99f0eae7aa2eae2fea658ded075c4de0be5e72d55a3"
+          "entrySha256": "7eaa57e6c245391d7fffb4bfb866d4168435572362e0e514c790849d64491513"
         }
       ]
     },
@@ -5437,7 +5437,7 @@
   "dictionary": {
     "dictId": "e8d290b744f6",
     "name": "Levy, Wörterbuch (Bd. 1–4)",
-    "sha256": "bda58f033da58b8c270f5b6ec668c80610981775fc24e40541345280db7934ba",
+    "sha256": "09517f599e119344d26078ca6a76160dc7143b0e1b67d322943541f1b12f5a76",
     "policy": "Consonantal lemma lookup in the rabbinic Levy dictionary. Search evidence only; no automatic POS, homograph selection or gloss from a hit."
   }
 }

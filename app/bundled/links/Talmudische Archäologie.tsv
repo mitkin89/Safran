@@ -17825,11 +17825,15 @@
 1:9	Jerusalem Talmud Sanhedrin 6:9	reference	Andere
 1:9	Jerusalem Talmud Chagigah 2:2:6	reference	Andere
 1:9	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+1:9	Jerusalem Talmud Eruvin 5:1:2	reference	Andere
 1:10	Jerusalem Talmud Sheviit 9:1:8	reference	Andere
 1:10	Jerusalem Talmud Chagigah 2:2:6	reference	Andere
 1:10	Jerusalem Talmud Demai 2:1:3	reference	Andere
+2:1	Jerusalem Talmud Beitzah 1:3	reference	Andere
 2:1	Jerusalem Talmud Eruvin 11	reference	Andere
 2:1	Jerusalem Talmud Shabbat 2:3	reference	Andere
+2:1	Jerusalem Talmud Sukkah 1:5	reference	Andere
+2:1	Sifrei Devarim 317	reference	Andere
 2:1	Jerusalem Talmud Sukkah 3:1:2	reference	Andere
 2:1	Jerusalem Talmud Sukkah 1:1:2	reference	Andere
 2:2	Jerusalem Talmud Eruvin 1:1:2	reference	Andere
@@ -17840,11 +17844,16 @@
 3:1	Jerusalem Talmud Shekalim 5:1:6	reference	Andere
 3:1	Jerusalem Talmud Kiddushin 4:2:3	reference	Andere
 4:2	Jerusalem Talmud Shabbat 4:2:5	reference	Andere
+4:2	Sifrei Bamidbar 123	reference	Andere
 6:6	Jerusalem Talmud Sheviit 3:5	reference	Andere
 6:6	Jerusalem Talmud Shekalim 5:1:19	reference	Andere
 6:6	Jerusalem Talmud Megillah 3:1:2	reference	Andere
 6:6	Jerusalem Talmud Bava Kamma 9:1:2	reference	Andere
+6:7	Jerusalem Talmud Sotah 9:14	reference	Andere
+6:7	Jerusalem Talmud Sanhedrin 1:1:14	reference	Andere
+6:7	Sifrei Devarim 207	reference	Andere
 6:7	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
+6:7	Jerusalem Talmud Shabbat 17:1:2	reference	Andere
 6:9	Jerusalem Talmud Moed Katan 1:6	reference	Andere
 6:9	Jerusalem Talmud Shabbat 9:1	reference	Andere
 6:9	Jerusalem Talmud Avodah Zarah 3:9	reference	Andere
@@ -17858,19 +17867,23 @@
 6:11	Jerusalem Talmud Bava Kamma 5:7	reference	Andere
 6:11	Jerusalem Talmud Bikkurim 1:1:5	reference	Andere
 7:1	Jerusalem Talmud Shabbat 4:2:5	reference	Andere
+7:1	Jerusalem Talmud Sotah 9:14	reference	Andere
 7:2	Jerusalem Talmud Sotah 7:5	reference	Andere
+7:2	Sifrei Bamidbar 92	reference	Andere
 7:2	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
 7:3	Jerusalem Talmud Yoma 4:1:1	reference	Andere
 7:3	Jerusalem Talmud Eruvin 5:1:8	reference	Andere
 7:3	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 7:3	Jerusalem Talmud Peah 7:4	reference	Andere
 7:3	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
+7:3	Jerusalem Talmud Shabbat 8:6:3	reference	Andere
 8:2	Jerusalem Talmud Terumot 8:5	reference	Andere
 9:2	Jerusalem Talmud Berakhot 9:1:2	reference	Andere
 9:2	Jerusalem Talmud Kilayim 2:3	reference	Andere
 9:3	Jerusalem Talmud Bava Metzia 10:7	reference	Andere
 9:3	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
 9:3	Jerusalem Talmud Sukkah 4:3:3	reference	Andere
+9:4	Jerusalem Talmud Sotah 7:13	reference	Andere
 9:4	Jerusalem Talmud Peah 1:1:20	reference	Andere
 9:4	Jerusalem Talmud Kiddushin 1:7:5	reference	Andere
 9:5	Jerusalem Talmud Taanit 1:3:3	reference	Andere
@@ -17880,12 +17893,17 @@
 11:2	Jerusalem Talmud Shabbat 7:4	reference	Andere
 11:2	Jerusalem Talmud Sukkah 4:3:3	reference	Andere
 11:2	Jerusalem Talmud Yoma 5:3	reference	Andere
+11:4	Jerusalem Talmud Sheviit 9:3:2	reference	Andere
 11:5	Jerusalem Talmud Shabbat 2:1	reference	Andere
+11:5	Jerusalem Talmud Bava Kamma 6:5	reference	Andere
 11:5	Jerusalem Talmud Bava Metzia 2:7	reference	Andere
 11:6	Jerusalem Talmud Sheviit 3:2	reference	Andere
 11:6	Jerusalem Talmud Moed Katan 1:2	reference	Andere
 11:6	Jerusalem Talmud Bava Kamma 1:1:11	reference	Andere
 11:7	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
+12:2	Jerusalem Talmud Niddah 1:1:7	reference	Andere
+12:2	Jerusalem Talmud Niddah 1:4	reference	Andere
+12:2	Jerusalem Talmud Bava Batra 2:1:2	reference	Andere
 12:2	Jerusalem Talmud Bava Kamma 9:1	reference	Andere
 13:1	Jerusalem Talmud Berakhot 9:1	reference	Andere
 13:1	Jerusalem Talmud Chagigah 2:1	reference	Andere
@@ -17906,6 +17924,7 @@
 18:3	Jerusalem Talmud Maaser Sheni 5:5	reference	Andere
 18:3	Jerusalem Talmud Beitzah 2:4	reference	Andere
 18:3	Jerusalem Talmud Chagigah 2:2	reference	Andere
+18:3	Sifrei Bamidbar 160	reference	Andere
 18:3	Jerusalem Talmud Berakhot 2:8	reference	Andere
 18:3	Jerusalem Talmud Maaser Sheni 4:9	reference	Andere
 18:3	Jerusalem Talmud Eruvin 7:1	reference	Andere
@@ -17916,34 +17935,46 @@
 19:2	Jerusalem Talmud Moed Katan 3:7	reference	Andere
 20:5	Jerusalem Talmud Bava Metzia 10:2	reference	Andere
 20:7	Jerusalem Talmud Bava Metzia 10:2	reference	Andere
+20:7	Jerusalem Talmud Sanhedrin 9:2	reference	Andere
 21:1	Jerusalem Talmud Shabbat 3:1:8	reference	Andere
 21:1	Jerusalem Talmud Sotah 8:4	reference	Andere
+22:1	Sifrei Devarim 42	reference	Andere
 22:1	Jerusalem Talmud Makkot 2:1:2	reference	Andere
+22:1	Jerusalem Talmud Shabbat 3:3:3	reference	Andere
+22:3	Jerusalem Talmud Sheviit 4:4	reference	Andere
+23:1	Jerusalem Talmud Eruvin 9:1:2	reference	Andere
 23:1	Jerusalem Talmud Shabbat 2:3	reference	Andere
 23:1	Jerusalem Talmud Maasrot 3:6	reference	Andere
 23:2	Jerusalem Talmud Maasrot 3:2	reference	Andere
+23:2	Jerusalem Talmud Pesachim 7:10	reference	Andere
+23:2	Jerusalem Talmud Eruvin 9:1:2	reference	Andere
 23:2	Jerusalem Talmud Sanhedrin 6:6	reference	Andere
 23:2	Jerusalem Talmud Sanhedrin 3:5:7	reference	Andere
 23:2	Jerusalem Talmud Pesachim 3:3:10	reference	Andere
 23:2	Jerusalem Talmud Bava Metzia 10:2	reference	Andere
 23:2	Jerusalem Talmud Bava Metzia 4:1	reference	Andere
+23:2	Sifrei Devarim 229	reference	Andere
 23:2	Jerusalem Talmud Sotah 8:4	reference	Andere
 23:3	Jerusalem Talmud Eruvin 9:1:2	reference	Andere
 23:3	Jerusalem Talmud Shabbat 16:1:3	reference	Andere
 23:3	Jerusalem Talmud Eruvin 7:1:2	reference	Andere
+23:3	Jerusalem Talmud Taanit 4:7	reference	Andere
 23:3	Jerusalem Talmud Eruvin 7:1	reference	Andere
 23:3	Jerusalem Talmud Maaser Sheni 4:2	reference	Andere
 23:4	Jerusalem Talmud Bava Metzia 10:2	reference	Andere
 23:4	Jerusalem Talmud Eruvin 7:1:2	reference	Andere
 23:4	Jerusalem Talmud Beitzah 1:4	reference	Andere
 23:4	Jerusalem Talmud Eruvin 8:9	reference	Andere
+24:2	Sifrei Devarim 169	reference	Andere
 24:2	Jerusalem Talmud Shekalim 5:2	reference	Andere
 24:2	Jerusalem Talmud Shekalim 8:1	reference	Andere
 24:2	Jerusalem Talmud Orlah 3:4:3	reference	Andere
 24:3	Jerusalem Talmud Terumot 8:3:13	reference	Andere
 24:3	Jerusalem Talmud Nedarim 5:1:2	reference	Andere
+25:2	Sifrei Bamidbar 131	reference	Andere
 25:2	Jerusalem Talmud Sanhedrin 10:2:14	reference	Andere
 25:2	Jerusalem Talmud Avodah Zarah 3:9	reference	Andere
+25:2	Jerusalem Talmud Sukkah 1:1:2	reference	Andere
 25:7	Jerusalem Talmud Nazir 7:3	reference	Andere
 25:7	Jerusalem Talmud Megillah 1:14	reference	Andere
 25:7	Jerusalem Talmud Yoma 1:1:13	reference	Andere
@@ -17951,17 +17982,23 @@
 25:7	Jerusalem Talmud Beitzah 1:6	reference	Andere
 25:7	Jerusalem Talmud Pesachim 9:4	reference	Andere
 25:7	Jerusalem Talmud Pesachim 6:3:3	reference	Andere
+25:7	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
 25:7	Jerusalem Talmud Sanhedrin 6	reference	Andere
+25:10	Jerusalem Talmud Pesachim 7:10	reference	Andere
 25:10	Jerusalem Talmud Nazir 8:1:2	reference	Andere
+25:10	Jerusalem Talmud Eruvin 10:1	reference	Andere
 25:10	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
+25:11	Sifrei Bamidbar 131	reference	Andere
 25:11	Jerusalem Talmud Sanhedrin 10:2:14	reference	Andere
 25:11	Jerusalem Talmud Chagigah 3:1:2	reference	Andere
 26:1	Jerusalem Talmud Bava Batra 3:1:2	reference	Andere
 26:1	Jerusalem Talmud Megillah 4:11	reference	Andere
+26:1	Jerusalem Talmud Eruvin 10:3:2	reference	Andere
 26:1	Jerusalem Talmud Eruvin 10:26	reference	Andere
 26:1	Jerusalem Talmud Shekalim 2:7	reference	Andere
 26:1	Jerusalem Talmud Eruvin 10:9:2	reference	Andere
 26:2	Jerusalem Talmud Shabbat 8:6	reference	Andere
+26:4	Jerusalem Talmud Eruvin 10:3:2	reference	Andere
 26:4	Jerusalem Talmud Shabbat 6:1	reference	Andere
 26:5	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 26:5	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
@@ -17971,19 +18008,32 @@
 27:1	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 27:1	Jerusalem Talmud Eruvin 1:1:16	reference	Andere
 27:1	Jerusalem Talmud Yevamot 4:12	reference	Andere
+27:1	Jerusalem Talmud Bava Batra 2:4:2	reference	Andere
+27:3	Jerusalem Talmud Sukkah 2:2	reference	Andere
 27:3	Jerusalem Talmud Eruvin 7:1:2	reference	Andere
 27:3	Jerusalem Talmud Avodah Zarah 2:8:11	reference	Andere
+27:3	Jerusalem Talmud Shabbat 17:1	reference	Andere
 27:3	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
 27:3	Jerusalem Talmud Megillah 4:8:2	reference	Andere
 27:3	Jerusalem Talmud Yoma 1:1:13	reference	Andere
+28:1	Sifrei Devarim 229	reference	Andere
 28:1	Jerusalem Talmud Bava Batra 4:5	reference	Andere
 28:1	Jerusalem Talmud Eruvin 6:6	reference	Andere
+28:2	Jerusalem Talmud Berakhot 3:1	reference	Andere
 28:3	Jerusalem Talmud Sotah 9:2	reference	Andere
+28:3	Sifrei Devarim 36	reference	Andere
+28:3	Sifrei Devarim 29	reference	Andere
 28:4	Jerusalem Talmud Berakhot 7:6	reference	Andere
+28:4	Sifrei Devarim 40	reference	Andere
 29:1	Jerusalem Talmud Eruvin 6:8	reference	Andere
 29:2	Jerusalem Talmud Maasrot 3:1:4	reference	Andere
+29:3	Sifrei Devarim 39	reference	Andere
 29:3	Jerusalem Talmud Eruvin 6:9	reference	Andere
+29:3	Sifrei Devarim 194	reference	Andere
+29:3	Jerusalem Talmud Sotah 8:4	reference	Andere
 29:3	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
+29:3	Sifrei Devarim 36	reference	Andere
+29:3	Jerusalem Talmud Eruvin 7:2:5	reference	Andere
 29:5	Jerusalem Talmud Maasrot 3:9	reference	Andere
 29:5	Jerusalem Talmud Demai 1:1:2	reference	Andere
 29:5	Jerusalem Talmud Shabbat 6:1	reference	Andere
@@ -17993,29 +18043,47 @@
 29:5	Jerusalem Talmud Eruvin 6:9	reference	Andere
 29:5	Jerusalem Talmud Bava Batra 2:7	reference	Andere
 30:4	Jerusalem Talmud Kilayim 9:1	reference	Andere
+31:1	Midrash Tehillim 22:14	reference	Andere
 31:2	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
+31:2	Sifrei Devarim 258	reference	Andere
 31:2	Jerusalem Talmud Megillah 4:1	reference	Andere
 32:2	Jerusalem Talmud Eruvin 6:1:2	reference	Andere
+32:2	Jerusalem Talmud Eruvin 6:9	reference	Andere
+32:2	Jerusalem Talmud Eruvin 7:1:2	reference	Andere
 32:3	Jerusalem Talmud Niddah 2:2	reference	Andere
+32:3	Jerusalem Talmud Niddah 2:4	reference	Andere
 32:3	Jerusalem Talmud Ketubot 4:7	reference	Andere
+32:3	Sifrei Bamidbar 134	reference	Andere
 32:5	Jerusalem Talmud Bava Batra 6:3	reference	Andere
+33:2	Sifrei Devarim 269	reference	Andere
+33:2	Jerusalem Talmud Eruvin 9:1:2	reference	Andere
 33:2	Jerusalem Talmud Bava Metzia 2:3:3	reference	Andere
 33:2	Jerusalem Talmud Kiddushin 2:1	reference	Andere
+33:2	Jerusalem Talmud Beitzah 4:1:5	reference	Andere
 34:1	Jerusalem Talmud Maasrot 3:9	reference	Andere
 35:2	Jerusalem Talmud Maasrot 3:6	reference	Andere
 35:2	Jerusalem Talmud Eruvin 8:1	reference	Andere
+35:2	Sifrei Devarim 194	reference	Andere
 35:3	Jerusalem Talmud Eruvin 1:1:6	reference	Andere
 35:3	Jerusalem Talmud Bava Batra 1:7	reference	Andere
+35:3	Sifrei Devarim 145	reference	Andere
 35:4	Jerusalem Talmud Eruvin 7:1:2	reference	Andere
+35:4	Sifrei Devarim 229	reference	Andere
 35:4	Jerusalem Talmud Shekalim 4:1	reference	Andere
 35:4	Jerusalem Talmud Shekalim 4:3	reference	Andere
+35:4	Sifrei Bamidbar 59	reference	Andere
+35:4	Jerusalem Talmud Sukkah 5:1:4	reference	Andere
 35:5	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
 35:5	Jerusalem Talmud Sukkah 1:1:2	reference	Andere
 35:8	Jerusalem Talmud Nazir 7:3	reference	Andere
 35:8	Jerusalem Talmud Avodah Zarah 3:11	reference	Andere
 35:8	Jerusalem Talmud Sheviit 3:5	reference	Andere
+35:8	Jerusalem Talmud Eruvin 8:8:3	reference	Andere
+35:8	Jerusalem Talmud Bava Batra 3:10	reference	Andere
 35:15	Jerusalem Talmud Pesachim 7:7	reference	Andere
 35:17	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
+36:1	Jerusalem Talmud Sotah 7:4:4	reference	Andere
+36:1	Jerusalem Talmud Bava Kamma 1:2	reference	Andere
 36:1	Jerusalem Talmud Avodah Zarah 3:3	reference	Andere
 36:1	Jerusalem Talmud Maaser Sheni 5:1:2	reference	Andere
 37:1	Jerusalem Talmud Eruvin 6:6:3	reference	Andere
@@ -18023,6 +18091,8 @@
 37:1	Jerusalem Talmud Shabbat 2:3	reference	Andere
 37:1	Jerusalem Talmud Megillah 1:4:4	reference	Andere
 37:1	Jerusalem Talmud Bava Batra 1:1	reference	Andere
+38:2	Jerusalem Talmud Bava Batra 4:2	reference	Andere
+38:3	Jerusalem Talmud Bava Metzia 8:1:2	reference	Andere
 38:3	Jerusalem Talmud Bava Metzia 8:10	reference	Andere
 39:3	Jerusalem Talmud Berakhot 8:3	reference	Andere
 39:5	Jerusalem Talmud Berakhot 8:1	reference	Andere
@@ -18035,28 +18105,37 @@
 40:1	Jerusalem Talmud Peah 1:1:20	reference	Andere
 40:1	Jerusalem Talmud Kiddushin 1:7:5	reference	Andere
 40:1	Jerusalem Talmud Beitzah 1:6	reference	Andere
+40:1	Jerusalem Talmud Yevamot 1:1	reference	Andere
 40:3	Jerusalem Talmud Shabbat 3:3	reference	Andere
 40:3	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
+40:4	Sifrei Bamidbar 110	reference	Andere
 40:4	Jerusalem Talmud Berakhot 4:1:33	reference	Andere
 40:4	Jerusalem Talmud Taanit 4:1:14	reference	Andere
 40:4	Jerusalem Talmud Megillah 3:1:2	reference	Andere
 40:4	Jerusalem Talmud Sukkah 2:3	reference	Andere
 40:4	Jerusalem Talmud Sanhedrin 2:6	reference	Andere
 40:5	Jerusalem Talmud Yoma 4:1:4	reference	Andere
+40:5	Jerusalem Talmud Sukkah 5:1	reference	Andere
 40:6	Jerusalem Talmud Chagigah 2:1:10	reference	Andere
+40:7	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 41:2	Jerusalem Talmud Peah 1:1:20	reference	Andere
 41:2	Jerusalem Talmud Kiddushin 1:1	reference	Andere
 41:2	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
 41:2	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 41:6	Jerusalem Talmud Terumot 8:3:13	reference	Andere
 41:6	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
+41:6	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
 41:6	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
+41:6	Jerusalem Talmud Moed Katan 1:8	reference	Andere
 41:6	Jerusalem Talmud Berakhot 3:1:1	reference	Andere
+41:6	Jerusalem Talmud Shabbat 20:4:2	reference	Andere
 41:6	Jerusalem Talmud Sukkah 2:10	reference	Andere
 41:6	Jerusalem Talmud Maaser Sheni 4:9	reference	Andere
 41:6	Jerusalem Talmud Kilayim 9:1:5	reference	Andere
 41:6	Jerusalem Talmud Ketubot 10:4	reference	Andere
+41:6	Sifrei Bamidbar 116	reference	Andere
 41:8	Jerusalem Talmud Maaser Sheni 4:9	reference	Andere
+41:10	Jerusalem Talmud Sukkah 1:1:15	reference	Andere
 41:12	Jerusalem Talmud Makkot 2:4	reference	Andere
 41:12	Jerusalem Talmud Berakhot 3:1:1	reference	Andere
 41:12	Jerusalem Talmud Nedarim 6:8:6	reference	Andere
@@ -18067,7 +18146,9 @@
 42:2	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 42:3	Jerusalem Talmud Niddah 2:1:2	reference	Andere
 43:2	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
+43:2	Jerusalem Talmud Avodah Zarah 2:2	reference	Andere
 44:2	Jerusalem Talmud Pesachim 1:1	reference	Andere
+44:2	Jerusalem Talmud Sukkah 5:4:2	reference	Andere
 44:2	Jerusalem Talmud Pesachim 1:4:6	reference	Andere
 44:3	Jerusalem Talmud Ketubot 5:12	reference	Andere
 44:3	Jerusalem Talmud Shabbat 2:1	reference	Andere
@@ -18078,60 +18159,88 @@
 44:3	Jerusalem Talmud Beitzah 4:3	reference	Andere
 44:3	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
 44:5	Jerusalem Talmud Yoma 1:1:13	reference	Andere
+44:5	Sifrei Bamidbar 131	reference	Andere
 44:5	Jerusalem Talmud Terumot 11:5:4	reference	Andere
 44:5	Jerusalem Talmud Shabbat 2:1:17	reference	Andere
 44:5	Jerusalem Talmud Shabbat 3:4	reference	Andere
+44:6	Jerusalem Talmud Shabbat 1:1:18	reference	Andere
 44:6	Jerusalem Talmud Beitzah 2:4:3	reference	Andere
 44:6	Jerusalem Talmud Shevuot 6:7	reference	Andere
 44:6	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
+44:6	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 44:6	Jerusalem Talmud Moed Katan 3:1:7	reference	Andere
+44:6	Jerusalem Talmud Shabbat 3:7:7	reference	Andere
 44:7	Jerusalem Talmud Megillah 3:1:10	reference	Andere
+44:7	Jerusalem Talmud Shabbat 1:1:18	reference	Andere
+44:10	Jerusalem Talmud Shabbat 3:7:7	reference	Andere
+44:11	Jerusalem Talmud Shabbat 3:7:7	reference	Andere
 44:11	Jerusalem Talmud Berakhot 8:3:5	reference	Andere
+44:11	Sifrei Bamidbar 83	reference	Andere
+45:2	Jerusalem Talmud Beitzah 1:3:5	reference	Andere
 45:2	Jerusalem Talmud Megillah 3:3	reference	Andere
+47:2	Jerusalem Talmud Peah 8:8	reference	Andere
 47:2	Jerusalem Talmud Sukkah 4:7	reference	Andere
 47:2	Jerusalem Talmud Shabbat 8:7	reference	Andere
 47:3	Jerusalem Talmud Shabbat 8:7	reference	Andere
 47:3	Jerusalem Talmud Shabbat 7:4	reference	Andere
 47:3	Jerusalem Talmud Avodah Zarah 3:1:2	reference	Andere
 47:3	Jerusalem Talmud Megillah 3:3	reference	Andere
+48:2	Sifrei Devarim 224	reference	Andere
 48:2	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
+48:2	Jerusalem Talmud Bava Metzia 2:10	reference	Andere
 48:2	Jerusalem Talmud Nedarim 7:5	reference	Andere
 48:2	Jerusalem Talmud Terumot 11:4:4	reference	Andere
 48:2	Jerusalem Talmud Yevamot 8:3:9	reference	Andere
 48:2	Jerusalem Talmud Shabbat 15:3	reference	Andere
 48:2	Jerusalem Talmud Shabbat 8	reference	Andere
+48:2	Jerusalem Talmud Beitzah 4:2	reference	Andere
 49:2	Jerusalem Talmud Terumot 2:1:14	reference	Andere
+49:2	Jerusalem Talmud Terumot 8:3:13	reference	Andere
 49:2	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
 49:3	Jerusalem Talmud Sheviit 2:1:4	reference	Andere
 49:3	Jerusalem Talmud Peah 4:1	reference	Andere
+49:3	Jerusalem Talmud Beitzah 2:4:3	reference	Andere
 49:3	Jerusalem Talmud Shabbat 3:3:3	reference	Andere
 49:3	Jerusalem Talmud Megillah 2:1:2	reference	Andere
 50:5	Jerusalem Talmud Nedarim 11:1:2	reference	Andere
+50:5	Jerusalem Talmud Berakhot 6:8	reference	Andere
 50:5	Jerusalem Talmud Moed Katan 1:1:4	reference	Andere
+50:6	Jerusalem Talmud Eruvin 2:1	reference	Andere
 50:6	Jerusalem Talmud Eruvin 2:4:2	reference	Andere
+50:6	Jerusalem Talmud Bava Metzia 9:1	reference	Andere
 50:6	Jerusalem Talmud Bava Batra 1:7	reference	Andere
+50:6	Sifrei Devarim 229	reference	Andere
 50:6	Jerusalem Talmud Eruvin 2:1:1	reference	Andere
+50:7	Jerusalem Talmud Pesachim 9:1	reference	Andere
 50:7	Jerusalem Talmud Kiddushin 2:4	reference	Andere
 50:7	Jerusalem Talmud Bava Batra 3:1:2	reference	Andere
 50:7	Jerusalem Talmud Kiddushin 1:4:2	reference	Andere
+50:7	Jerusalem Talmud Shabbat 15:2	reference	Andere
 50:7	Jerusalem Talmud Eruvin 2:1	reference	Andere
 50:8	Jerusalem Talmud Berakhot 2:5	reference	Andere
 50:9	Jerusalem Talmud Terumot 3	reference	Andere
+50:9	Sifrei Devarim 229	reference	Andere
 50:9	Jerusalem Talmud Demai 1:3	reference	Andere
 50:9	Jerusalem Talmud Shekalim 5:2	reference	Andere
 50:10	Jerusalem Talmud Ketubot 9:11	reference	Andere
 51:2	Jerusalem Talmud Berakhot 8:1:7	reference	Andere
 51:2	Jerusalem Talmud Sotah 8:3:9	reference	Andere
 51:2	Jerusalem Talmud Shekalim 6:1:9	reference	Andere
+51:3	Jerusalem Talmud Yoma 2:1:3	reference	Andere
 51:4	Jerusalem Talmud Taanit 4:5	reference	Andere
 51:4	Jerusalem Talmud Demai 3:2	reference	Andere
 51:4	Jerusalem Talmud Taanit 4:11	reference	Andere
+51:4	Sifrei Bamidbar 126	reference	Andere
 51:4	Jerusalem Talmud Shabbat 3:1:1	reference	Andere
+51:4	Jerusalem Talmud Shabbat 2:7:4	reference	Andere
 51:4	Jerusalem Talmud Yevamot 8:1:4	reference	Andere
+51:4	Sifrei Bamidbar 124	reference	Andere
 51:4	Jerusalem Talmud Shabbat 3:1	reference	Andere
 51:4	Jerusalem Talmud Eruvin 8:2	reference	Andere
 51:4	Jerusalem Talmud Sukkah 1:9	reference	Andere
 51:4	Jerusalem Talmud Shabbat 3:4	reference	Andere
+51:4	Jerusalem Talmud Shabbat 1:7	reference	Andere
+51:4	Jerusalem Talmud Shabbat 1:8:6	reference	Andere
 51:6	Jerusalem Talmud Bava Kamma 3:8	reference	Andere
 51:6	Jerusalem Talmud Bava Metzia 2:10	reference	Andere
 51:6	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
@@ -18141,14 +18250,20 @@
 51:6	Jerusalem Talmud Berakhot 8:6	reference	Andere
 51:6	Jerusalem Talmud Beitzah 5:4	reference	Andere
 51:6	Jerusalem Talmud Sanhedrin 8:1:2	reference	Andere
+51:6	Jerusalem Talmud Shabbat 2:2	reference	Andere
+51:8	Sifrei Devarim 343	reference	Andere
 52:5	Jerusalem Talmud Shabbat 3:2	reference	Andere
 52:6	Jerusalem Talmud Beitzah 4:1:5	reference	Andere
+52:6	Jerusalem Talmud Sheviit 8:8	reference	Andere
+52:6	Jerusalem Talmud Shabbat 3:1:1	reference	Andere
+52:6	Jerusalem Talmud Shabbat 1:5	reference	Andere
 52:6	Jerusalem Talmud Maaser Sheni 4:1:2	reference	Andere
 52:9	Jerusalem Talmud Taanit 4:5:17	reference	Andere
 52:9	Jerusalem Talmud Shabbat 3:1:1	reference	Andere
 52:9	Jerusalem Talmud Beitzah 4:2	reference	Andere
 52:10	Jerusalem Talmud Sotah 9:12	reference	Andere
 52:11	Jerusalem Talmud Beitzah 2:4:3	reference	Andere
+53:2	Sifrei Bamidbar 110	reference	Andere
 53:2	Jerusalem Talmud Eruvin 8:1	reference	Andere
 53:2	Jerusalem Talmud Bava Batra 2:3	reference	Andere
 53:2	Jerusalem Talmud Sanhedrin 2:5:3	reference	Andere
@@ -18160,19 +18275,22 @@
 53:2	Jerusalem Talmud Sanhedrin 1:1:14	reference	Andere
 53:2	Jerusalem Talmud Maaser Sheni 3:1:2	reference	Andere
 53:2	Jerusalem Talmud Demai 5:3:3	reference	Andere
+54:2	Jerusalem Talmud Berakhot 6:1:14	reference	Andere
 54:2	Jerusalem Talmud Maasrot 4:1	reference	Andere
+54:2	Jerusalem Talmud Beitzah 1:7:4	reference	Andere
 54:2	Jerusalem Talmud Megillah 2:5:7	reference	Andere
 54:2	Jerusalem Talmud Avodah Zarah 4:8:4	reference	Andere
 54:2	Jerusalem Talmud Sheviit 5:2:8	reference	Andere
 54:2	Jerusalem Talmud Gittin 1:2:2	reference	Andere
 54:2	Jerusalem Talmud Pesachim 3:4	reference	Andere
+54:3	Jerusalem Talmud Shabbat 8:1:9	reference	Andere
 54:3	Jerusalem Talmud Beitzah 1:9	reference	Andere
 54:3	Jerusalem Talmud Shabbat 17:2:2	reference	Andere
 54:3	Jerusalem Talmud Beitzah 1:5	reference	Andere
 54:3	Jerusalem Talmud Peah 1:3	reference	Andere
+54:4	Jerusalem Talmud Moed Katan 2:2:2	reference	Andere
 54:4	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
 54:4	Jerusalem Talmud Maaser Sheni 4:1:2	reference	Andere
-54:4	Jerusalem Talmud Moed Katan 2:2:2	reference	Andere
 54:4	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
 54:5	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
 54:5	Jerusalem Talmud Sotah 2:1:2	reference	Andere
@@ -18186,12 +18304,14 @@
 55:2	Jerusalem Talmud Maaser Sheni 4:1:2	reference	Andere
 55:2	Jerusalem Talmud Demai 3:4	reference	Andere
 55:2	Jerusalem Talmud Pesachim 3:1:12	reference	Andere
+55:7	Jerusalem Talmud Shabbat 1:1	reference	Andere
 56:2	Jerusalem Talmud Shabbat 7:2	reference	Andere
 56:2	Jerusalem Talmud Sheviit 7	reference	Andere
 56:4	Jerusalem Talmud Megillah 1:7:2	reference	Andere
 56:4	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
 56:5	Jerusalem Talmud Peah 7:3	reference	Andere
 56:5	Jerusalem Talmud Sotah 1:8:4	reference	Andere
+56:5	Sifrei Devarim 315	reference	Andere
 57:2	Jerusalem Talmud Terumot 10:2	reference	Andere
 57:2	Jerusalem Talmud Orlah 2:7	reference	Andere
 57:2	Jerusalem Talmud Avodah Zarah 5:1	reference	Andere
@@ -18199,6 +18319,8 @@
 57:2	Jerusalem Talmud Maaser Sheni 5:2	reference	Andere
 57:2	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
 57:2	Jerusalem Talmud Challah 1:1	reference	Andere
+57:2	Sifrei Bamidbar 110	reference	Andere
+57:3	Sifrei Bamidbar 110	reference	Andere
 57:3	Jerusalem Talmud Shabbat 2:4	reference	Andere
 57:3	Jerusalem Talmud Pesachim 3:3	reference	Andere
 57:3	Jerusalem Talmud Challah 1:1:6	reference	Andere
@@ -18210,22 +18332,28 @@
 57:3	Jerusalem Talmud Eruvin 3:1:4	reference	Andere
 57:4	Jerusalem Talmud Shabbat 7:2	reference	Andere
 57:4	Jerusalem Talmud Shabbat 10:1	reference	Andere
+57:4	Jerusalem Talmud Pesachim 2:4:11	reference	Andere
 57:4	Jerusalem Talmud Bava Metzia 7:4	reference	Andere
 57:4	Jerusalem Talmud Berakhot 9:1:19	reference	Andere
 57:5	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
+57:5	Jerusalem Talmud Demai 5:4	reference	Andere
 57:5	Jerusalem Talmud Shevuot 6:6	reference	Andere
 58:1	Jerusalem Talmud Terumot 10:2:6	reference	Andere
 58:1	Jerusalem Talmud Taanit 3:5	reference	Andere
+58:2	Sifrei Bamidbar 110	reference	Andere
+58:2	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
 59:1	Jerusalem Talmud Berakhot 6:1	reference	Andere
 59:1	Jerusalem Talmud Bikkurim 3:3:16	reference	Andere
 59:1	Jerusalem Talmud Eruvin 8:1	reference	Andere
 59:1	Jerusalem Talmud Challah 2:5	reference	Andere
 59:1	Jerusalem Talmud Terumot 8:5	reference	Andere
 59:1	Jerusalem Talmud Berakhot 6:1:14	reference	Andere
+59:1	Sifrei Bamidbar 35	reference	Andere
 59:1	Jerusalem Talmud Challah 1:1	reference	Andere
 59:2	Jerusalem Talmud Demai 1:3	reference	Andere
 59:2	Jerusalem Talmud Avodah Zarah 2:2:11	reference	Andere
 59:2	Jerusalem Talmud Challah 2:5	reference	Andere
+59:2	Sifrei Bamidbar 89	reference	Andere
 59:2	Jerusalem Talmud Berakhot 6:1:14	reference	Andere
 59:2	Jerusalem Talmud Gittin 1:2:2	reference	Andere
 59:2	Jerusalem Talmud Sheviit 6:1:2	reference	Andere
@@ -18235,14 +18363,19 @@
 59:2	Jerusalem Talmud Challah 1:1:20	reference	Andere
 59:2	Jerusalem Talmud Challah 1:1:2	reference	Andere
 59:2	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
+59:3	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
+59:3	Sifrei Bamidbar 131	reference	Andere
 59:3	Jerusalem Talmud Sanhedrin 10:2:14	reference	Andere
 59:3	Jerusalem Talmud Pesachim 10:1:2	reference	Andere
 59:4	Jerusalem Talmud Shabbat 1:6	reference	Andere
 59:4	Jerusalem Talmud Sanhedrin 3:5:7	reference	Andere
 59:4	Jerusalem Talmud Sheviit 4:2	reference	Andere
+59:4	Sifrei Devarim 3	reference	Andere
 59:4	Jerusalem Talmud Berakhot 6:1	reference	Andere
 59:4	Jerusalem Talmud Taanit 4:7	reference	Andere
+60:1	Jerusalem Talmud Berakhot 6:1	reference	Andere
 60:1	Jerusalem Talmud Avodah Zarah 1:9	reference	Andere
+60:1	Sifrei Devarim 315	reference	Andere
 60:1	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
 60:2	Jerusalem Talmud Berakhot 6:1:14	reference	Andere
 60:2	Jerusalem Talmud Pesachim 3:3	reference	Andere
@@ -18258,10 +18391,14 @@
 61:1	Jerusalem Talmud Sanhedrin 11:7	reference	Andere
 61:2	Jerusalem Talmud Challah 1:3:5	reference	Andere
 61:2	Jerusalem Talmud Beitzah 1:9	reference	Andere
-61:2	Jerusalem Talmud Challah 1:4:3	reference	Andere
 61:2	Jerusalem Talmud Nedarim 6:1:2	reference	Andere
+61:2	Jerusalem Talmud Challah 1:4:3	reference	Andere
+61:2	Jerusalem Talmud Pesachim 2:3:6	reference	Andere
 61:2	Jerusalem Talmud Pesachim 2:4	reference	Andere
+61:2	Sifrei Bamidbar 89	reference	Andere
 61:2	Jerusalem Talmud Challah 1:8	reference	Andere
+61:2	Jerusalem Talmud Pesachim 2:4:11	reference	Andere
+62:1	Sifrei Devarim 107	reference	Andere
 62:2	Jerusalem Talmud Peah 1:1:20	reference	Andere
 62:2	Jerusalem Talmud Megillah 4:1:2	reference	Andere
 62:2	Jerusalem Talmud Maaser Sheni 2:7	reference	Andere
@@ -18270,14 +18407,19 @@
 62:2	Jerusalem Talmud Terumot 11:4	reference	Andere
 62:5	Jerusalem Talmud Peah 8:5	reference	Andere
 62:5	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
+63:2	Sifrei Devarim 37	reference	Andere
+63:2	Jerusalem Talmud Kiddushin 2:1:5	reference	Andere
 63:2	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 63:2	Jerusalem Talmud Gittin 6:2	reference	Andere
 63:3	Jerusalem Talmud Terumot 8:1:2	reference	Andere
+63:3	Jerusalem Talmud Nedarim 6:3:3	reference	Andere
 63:3	Jerusalem Talmud Nedarim 6:7	reference	Andere
 64:1	Jerusalem Talmud Taanit 4:5:17	reference	Andere
 65:3	Jerusalem Talmud Terumot 1:4	reference	Andere
+65:3	Jerusalem Talmud Shabbat 17:1	reference	Andere
 65:4	Jerusalem Talmud Maasrot 4:1:4	reference	Andere
 66:1	Jerusalem Talmud Nedarim 5:14	reference	Andere
+66:2	Jerusalem Talmud Berakhot 6:1	reference	Andere
 66:2	Jerusalem Talmud Avodah Zarah 3:9	reference	Andere
 66:2	Jerusalem Talmud Shabbat 3:1:8	reference	Andere
 66:2	Jerusalem Talmud Terumot 2:3	reference	Andere
@@ -18293,12 +18435,17 @@
 67:4	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
 67:4	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
 68:1	Jerusalem Talmud Orlah 1:4	reference	Andere
+68:2	Sifrei Devarim 107	reference	Andere
 68:2	Jerusalem Talmud Eruvin 9:4:2	reference	Andere
 68:2	Jerusalem Talmud Horayot 3:5:8	reference	Andere
+68:2	Jerusalem Talmud Pesachim 10:3:2	reference	Andere
 68:3	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
+68:3	Jerusalem Talmud Beitzah 2:10	reference	Andere
 68:3	Jerusalem Talmud Shabbat 3:3	reference	Andere
+68:3	Jerusalem Talmud Terumot 10:6:11	reference	Andere
 69:1	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
 69:1	Jerusalem Talmud Demai 2:2	reference	Andere
+69:1	Jerusalem Talmud Avodah Zarah 2:8:11	reference	Andere
 69:1	Jerusalem Talmud Bava Metzia 4:9	reference	Andere
 69:2	Jerusalem Talmud Bava Kamma 9:4	reference	Andere
 69:3	Jerusalem Talmud Taanit 4:5:17	reference	Andere
@@ -18319,73 +18466,115 @@
 72:1	Jerusalem Talmud Nazir 6:7:2	reference	Andere
 72:1	Jerusalem Talmud Eruvin 3:1:4	reference	Andere
 72:1	Jerusalem Talmud Shabbat 1:5	reference	Andere
+72:1	Jerusalem Talmud Berakhot 6:1:2	reference	Andere
 72:1	Jerusalem Talmud Pesachim 2:5	reference	Andere
 72:1	Jerusalem Talmud Terumot 10:2:6	reference	Andere
 72:1	Jerusalem Talmud Berakhot 6:1:14	reference	Andere
+72:1	Jerusalem Talmud Terumot 8:3:13	reference	Andere
 72:1	Jerusalem Talmud Sotah 8:2	reference	Andere
 73:1	Jerusalem Talmud Shabbat 1:5	reference	Andere
 73:1	Jerusalem Talmud Bava Kamma 6:2	reference	Andere
 73:1	Jerusalem Talmud Pesachim 4:4	reference	Andere
 74:1	Jerusalem Talmud Shabbat 1:5	reference	Andere
 74:3	Jerusalem Talmud Terumot 10:10	reference	Andere
+74:4	Jerusalem Talmud Sotah 1:2	reference	Andere
+74:5	Jerusalem Talmud Sotah 1:2	reference	Andere
+74:5	Jerusalem Talmud Nedarim 6:1:2	reference	Andere
 74:5	Jerusalem Talmud Shabbat 3:1:8	reference	Andere
 74:5	Jerusalem Talmud Terumot 2:2	reference	Andere
 74:5	Jerusalem Talmud Shabbat 8:1:9	reference	Andere
+75:4	Sifrei Devarim 320	reference	Andere
+75:4	Sifrei Devarim 36	reference	Andere
 75:4	Jerusalem Talmud Sanhedrin 4:4	reference	Andere
 75:5	Jerusalem Talmud Berakhot 9:3	reference	Andere
 75:5	Jerusalem Talmud Berakhot 8:2	reference	Andere
+75:5	Sifrei Devarim 305	reference	Andere
+75:5	Jerusalem Talmud Ketubot 5:13	reference	Andere
+75:5	Sifrei Bamidbar 115	reference	Andere
 75:5	Jerusalem Talmud Yevamot 1:1:4	reference	Andere
+75:5	Jerusalem Talmud Horayot 3:3:3	reference	Andere
+75:5	Sifrei Devarim 221	reference	Andere
 75:5	Jerusalem Talmud Peah 8:6	reference	Andere
 75:5	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 75:6	Jerusalem Talmud Kilayim 9:4	reference	Andere
 75:6	Jerusalem Talmud Ketubot 12:3:3	reference	Andere
 75:6	Jerusalem Talmud Avodah Zarah 1:9	reference	Andere
 75:6	Jerusalem Talmud Bikkurim 3:3:16	reference	Andere
+75:6	Sifrei Devarim 13	reference	Andere
 75:6	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
 75:6	Jerusalem Talmud Ketubot 6:5	reference	Andere
 75:6	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 75:8	Jerusalem Talmud Shekalim 5:2	reference	Andere
 75:8	Jerusalem Talmud Kilayim 9:2	reference	Andere
+75:8	Sifrei Bamidbar 123	reference	Andere
 75:9	Jerusalem Talmud Sanhedrin 2:6	reference	Andere
 75:10	Jerusalem Talmud Kilayim 9:1:5	reference	Andere
 75:10	Jerusalem Talmud Shabbat 1:5	reference	Andere
+75:11	Jerusalem Talmud Shabbat 14:4:12	reference	Andere
 75:12	Jerusalem Talmud Rosh Hashanah 1:3:5	reference	Andere
+75:12	Sifrei Bamidbar 147	reference	Andere
 75:12	Jerusalem Talmud Peah 8:7:8	reference	Andere
 75:12	Jerusalem Talmud Moed Katan 3:8	reference	Andere
 75:12	Jerusalem Talmud Sanhedrin 2:1:3	reference	Andere
 75:13	Jerusalem Talmud Chagigah 2:1	reference	Andere
 76:1	Jerusalem Talmud Nedarim 7:3	reference	Andere
+76:2	Sifrei Devarim 166	reference	Andere
 76:2	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
+76:2	Jerusalem Talmud Demai 1:3:24	reference	Andere
 76:2	Jerusalem Talmud Bava Kamma 9:1:2	reference	Andere
-76:4	Jerusalem Talmud Kilayim 9:2	reference	Andere
+76:2	Jerusalem Talmud Kilayim 9:3:17	reference	Andere
+76:2	Sifrei Devarim 232	reference	Andere
+76:3	Jerusalem Talmud Nedarim 7:2:2	reference	Andere
+76:3	Sifrei Devarim 234	reference	Andere
 76:4	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
+76:4	Jerusalem Talmud Kilayim 9:2	reference	Andere
 76:5	Jerusalem Talmud Kilayim 9:5	reference	Andere
 76:5	Jerusalem Talmud Maaser Sheni 5:8	reference	Andere
 76:5	Jerusalem Talmud Taanit 3:5	reference	Andere
 76:5	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+76:5	Jerusalem Talmud Sukkah 1:4	reference	Andere
 76:5	Jerusalem Talmud Bava Metzia 2:5	reference	Andere
 76:5	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
+76:5	Jerusalem Talmud Ketubot 5:5:2	reference	Andere
+76:5	Jerusalem Talmud Bava Batra 2:4:2	reference	Andere
+76:5	Sifrei Devarim 207	reference	Andere
 76:5	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
 76:5	Jerusalem Talmud Shabbat 4:1:2	reference	Andere
+76:5	Sifrei Devarim 232	reference	Andere
+76:5	Jerusalem Talmud Sheviit 5:2:8	reference	Andere
+76:5	Jerusalem Talmud Gittin 5:9:6	reference	Andere
+76:6	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 76:8	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 76:8	Jerusalem Talmud Chagigah 2:2	reference	Andere
 76:9	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 76:9	Jerusalem Talmud Yevamot 12:2:3	reference	Andere
+76:9	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
+77:1	Sifrei Devarim 232	reference	Andere
 77:1	Jerusalem Talmud Kilayim 9:6	reference	Andere
 77:1	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
+77:2	Sifrei Devarim 234	reference	Andere
 77:2	Jerusalem Talmud Shabbat 7:5	reference	Andere
 77:3	Jerusalem Talmud Taanit 4:8	reference	Andere
 77:3	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
 77:4	Jerusalem Talmud Shabbat 1:6	reference	Andere
+77:5	Sifrei Bamidbar 11	reference	Andere
 77:5	Jerusalem Talmud Sotah 1:6	reference	Andere
+77:5	Sifrei Devarim 226	reference	Andere
 77:5	Jerusalem Talmud Rosh Hashanah 1:3:5	reference	Andere
+77:5	Jerusalem Talmud Ketubot 7:9	reference	Andere
 77:5	Jerusalem Talmud Sheviit 8:1:2	reference	Andere
 77:5	Jerusalem Talmud Bava Kamma 1:5	reference	Andere
+77:5	Sifrei Bamidbar 115	reference	Andere
+77:6	Sifrei Devarim 105	reference	Andere
+77:6	Jerusalem Talmud Sheviit 5:2:8	reference	Andere
 77:6	Jerusalem Talmud Sheviit 7:4	reference	Andere
 77:6	Jerusalem Talmud Sukkah 3:6	reference	Andere
+77:6	Sifrei Devarim 354	reference	Andere
 77:6	Jerusalem Talmud Shabbat 1:6	reference	Andere
 77:6	Jerusalem Talmud Berakhot 1:5	reference	Andere
+77:6	Jerusalem Talmud Shabbat 7:3	reference	Andere
 77:6	Jerusalem Talmud Shabbat 2:3	reference	Andere
+77:6	Jerusalem Talmud Kilayim 9:2	reference	Andere
 77:7	Jerusalem Talmud Orlah 2:3	reference	Andere
 77:7	Jerusalem Talmud Shabbat 1:6	reference	Andere
 77:7	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
@@ -18394,33 +18583,47 @@
 77:8	Jerusalem Talmud Taanit 4	reference	Andere
 77:8	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
 77:8	Jerusalem Talmud Sotah 6:1:1	reference	Andere
+77:9	Jerusalem Talmud Moed Katan 3:1:14	reference	Andere
+77:10	Jerusalem Talmud Sukkah 5:1:4	reference	Andere
+77:13	Sifrei Bamidbar 115	reference	Andere
 77:13	Jerusalem Talmud Bava Batra 2:3	reference	Andere
 77:13	Jerusalem Talmud Moed Katan 3:8	reference	Andere
 77:13	Jerusalem Talmud Sotah 1:2	reference	Andere
+77:13	Sifrei Devarim 278	reference	Andere
 77:13	Jerusalem Talmud Shabbat 17:1	reference	Andere
+77:13	Jerusalem Talmud Chagigah 3:2	reference	Andere
 77:13	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
 77:13	Jerusalem Talmud Shabbat 10:5	reference	Andere
-77:16	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 77:16	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
+77:16	Jerusalem Talmud Sotah 1:2	reference	Andere
+77:16	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 77:16	Jerusalem Talmud Shabbat 13:1:2	reference	Andere
+77:16	Jerusalem Talmud Shabbat 11:1	reference	Andere
 77:16	Jerusalem Talmud Bava Batra 2:3	reference	Andere
+77:16	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
 77:16	Jerusalem Talmud Pesachim 6:1:11	reference	Andere
 77:20	Jerusalem Talmud Yoma 1:1:5	reference	Andere
+77:20	Jerusalem Talmud Shekalim 8:4	reference	Andere
 77:20	Jerusalem Talmud Taanit 4:5	reference	Andere
+77:20	Jerusalem Talmud Sukkah 3:1:2	reference	Andere
 77:21	Jerusalem Talmud Bava Kamma 10:11	reference	Andere
 77:21	Jerusalem Talmud Berakhot 4:1:33	reference	Andere
 77:21	Jerusalem Talmud Taanit 4:1:14	reference	Andere
+77:21	Jerusalem Talmud Ketubot 12:3	reference	Andere
 77:22	Jerusalem Talmud Moed Katan 1:6	reference	Andere
+77:22	Sifrei Devarim 258	reference	Andere
 77:22	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
+77:22	Jerusalem Talmud Bava Batra 2:1:2	reference	Andere
+77:22	Jerusalem Talmud Shabbat 17:2:2	reference	Andere
 77:22	Jerusalem Talmud Beitzah 1:5	reference	Andere
 77:22	Jerusalem Talmud Shabbat 1:8	reference	Andere
 77:22	Jerusalem Talmud Taanit 1:9	reference	Andere
 77:22	Jerusalem Talmud Shabbat 17:1	reference	Andere
-77:22	Jerusalem Talmud Shabbat 17:2:2	reference	Andere
 77:23	Jerusalem Talmud Sheviit 7:2	reference	Andere
 77:23	Jerusalem Talmud Moed Katan 3:2	reference	Andere
 77:23	Jerusalem Talmud Ketubot 7:7:5	reference	Andere
 77:23	Jerusalem Talmud Shabbat 9:5	reference	Andere
+77:23	Jerusalem Talmud Niddah 7:2	reference	Andere
 77:24	Jerusalem Talmud Taanit 1:4:7	reference	Andere
 77:24	Jerusalem Talmud Nedarim 11:1:2	reference	Andere
 77:24	Jerusalem Talmud Sheviit 8:5:3	reference	Andere
@@ -18444,6 +18647,8 @@
 78:2	Jerusalem Talmud Kilayim 9:5	reference	Andere
 78:3	Jerusalem Talmud Kiddushin 1:1:11	reference	Andere
 78:3	Jerusalem Talmud Sanhedrin 10:1:17	reference	Andere
+78:3	Jerusalem Talmud Shabbat 11:1	reference	Andere
+78:3	Jerusalem Talmud Shabbat 17:2:2	reference	Andere
 78:3	Jerusalem Talmud Avodah Zarah 2	reference	Andere
 78:3	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
 78:3	Jerusalem Talmud Bava Kamma 10:12	reference	Andere
@@ -18456,10 +18661,17 @@
 78:4	Jerusalem Talmud Sanhedrin 4:3:2	reference	Andere
 78:4	Jerusalem Talmud Moed Katan 3:8	reference	Andere
 78:4	Jerusalem Talmud Moed Katan 3:82	reference	Andere
+78:4	Jerusalem Talmud Moed Katan 3:7:14	reference	Andere
+78:4	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
 78:4	Jerusalem Talmud Shabbat 15:1	reference	Andere
 78:4	Jerusalem Talmud Horayot 3:6	reference	Andere
 78:4	Jerusalem Talmud Sanhedrin 2:1	reference	Andere
 79:1	Jerusalem Talmud Moed Katan 3:7:14	reference	Andere
+79:1	Jerusalem Talmud Bava Metzia 9:15	reference	Andere
+79:1	Sifrei Devarim 277	reference	Andere
+79:1	Sifrei Devarim 226	reference	Andere
+79:1	Sifrei Devarim 343	reference	Andere
+79:2	Jerusalem Talmud Berakhot 9:2	reference	Andere
 79:2	Jerusalem Talmud Rosh Hashanah 1:3:5	reference	Andere
 79:3	Jerusalem Talmud Kiddushin 1:3	reference	Andere
 79:4	Jerusalem Talmud Moed Katan 3:5:16	reference	Andere
@@ -18467,15 +18679,17 @@
 80:4	Jerusalem Talmud Taanit 4:6	reference	Andere
 80:4	Jerusalem Talmud Shekalim 4:1:2	reference	Andere
 80:4	Jerusalem Talmud Yevamot 1:1	reference	Andere
+80:4	Sifrei Devarim 115	reference	Andere
 80:4	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 80:4	Jerusalem Talmud Beitzah 1:6	reference	Andere
 80:4	Jerusalem Talmud Taanit 2:4:2	reference	Andere
 80:4	Jerusalem Talmud Berakhot 9:2	reference	Andere
+80:4	Jerusalem Talmud Moed Katan 3:2	reference	Andere
+80:4	Sifrei Devarim 232	reference	Andere
 80:4	Jerusalem Talmud Shabbat 16:5	reference	Andere
 80:4	Jerusalem Talmud Sanhedrin 2:6	reference	Andere
 80:4	Jerusalem Talmud Sanhedrin 2:5:3	reference	Andere
 80:4	Jerusalem Talmud Yoma 1:1	reference	Andere
-80:4	Jerusalem Talmud Moed Katan 3:2	reference	Andere
 80:5	Jerusalem Talmud Megillah 1:9:17	reference	Andere
 80:5	Jerusalem Talmud Horayot 3:2:27	reference	Andere
 80:5	Jerusalem Talmud Yoma 1:1:22	reference	Andere
@@ -18483,24 +18697,37 @@
 80:5	Jerusalem Talmud Shabbat 15:2	reference	Andere
 80:5	Jerusalem Talmud Moed Katan 1:8	reference	Andere
 80:5	Jerusalem Talmud Kilayim 9:2	reference	Andere
+80:5	Jerusalem Talmud Shabbat 13:1	reference	Andere
 80:6	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 80:6	Jerusalem Talmud Moed Katan 3:7:19	reference	Andere
 80:6	Jerusalem Talmud Bava Kamma 10:11	reference	Andere
 80:6	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 80:6	Jerusalem Talmud Kilayim 9:5	reference	Andere
 80:6	Jerusalem Talmud Shabbat 16:4	reference	Andere
+81:1	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 81:1	Jerusalem Talmud Bava Metzia 2:2	reference	Andere
 81:1	Jerusalem Talmud Sanhedrin 3:4	reference	Andere
 81:1	Jerusalem Talmud Yoma 6:3:7	reference	Andere
+81:2	Sifrei Bamidbar 11	reference	Andere
+81:2	Sifrei Devarim 234	reference	Andere
 81:2	Jerusalem Talmud Terumot 7:3	reference	Andere
+81:2	Jerusalem Talmud Bava Kamma 10:1:2	reference	Andere
 81:2	Jerusalem Talmud Avodah Zarah 1:9	reference	Andere
 81:2	Jerusalem Talmud Chagigah 2:1	reference	Andere
 81:2	Jerusalem Talmud Shabbat 6:1	reference	Andere
 81:2	Jerusalem Talmud Kilayim 9:4	reference	Andere
 81:2	Jerusalem Talmud Bikkurim 3:3:16	reference	Andere
+81:2	Jerusalem Talmud Yevamot 12:11	reference	Andere
 81:2	Jerusalem Talmud Yoma 8:1:2	reference	Andere
 81:2	Jerusalem Talmud Taanit 1:4:7	reference	Andere
+81:2	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
+81:2	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+81:2	Jerusalem Talmud Sukkah 5:1:4	reference	Andere
 81:2	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
+82:2	Sifrei Devarim 16	reference	Andere
+82:2	Sifrei Bamidbar 115	reference	Andere
+82:2	Sifrei Devarim 234	reference	Andere
+82:2	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 82:2	Jerusalem Talmud Nedarim 3:12	reference	Andere
 82:2	Jerusalem Talmud Nedarim 4:4:4	reference	Andere
 82:2	Jerusalem Talmud Yoma 8:4:3	reference	Andere
@@ -18511,34 +18738,51 @@
 82:2	Jerusalem Talmud Taanit 1:1	reference	Andere
 82:2	Jerusalem Talmud Taanit 1:4	reference	Andere
 82:2	Jerusalem Talmud Kilayim 9:3:17	reference	Andere
+82:3	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 82:3	Jerusalem Talmud Taanit 4:8	reference	Andere
 82:3	Jerusalem Talmud Chagigah 1:8:5	reference	Andere
 82:3	Jerusalem Talmud Nedarim 10:8:6	reference	Andere
 82:3	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
+82:3	Sifrei Devarim 277	reference	Andere
+82:3	Sifrei Devarim 234	reference	Andere
+82:3	Sifrei Devarim 81	reference	Andere
 82:3	Jerusalem Talmud Ketubot 12:3:3	reference	Andere
 82:3	Jerusalem Talmud Kilayim 9:3:3	reference	Andere
+82:3	Jerusalem Talmud Kilayim 9:3:17	reference	Andere
 82:3	Jerusalem Talmud Shekalim 3:2:5	reference	Andere
 82:3	Jerusalem Talmud Sanhedrin 10:2:21	reference	Andere
+82:4	Jerusalem Talmud Nedarim 7:2:2	reference	Andere
 82:4	Jerusalem Talmud Maaser Sheni 4:6:9	reference	Andere
 83:2	Jerusalem Talmud Kilayim 9:5	reference	Andere
 83:2	Jerusalem Talmud Peah 7:3	reference	Andere
 83:2	Jerusalem Talmud Sotah 1:6	reference	Andere
 83:2	Jerusalem Talmud Sanhedrin 10:2:17	reference	Andere
+83:2	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 83:2	Jerusalem Talmud Shabbat 6:1	reference	Andere
+83:2	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+83:2	Sifrei Bamidbar 131	reference	Andere
 83:2	Jerusalem Talmud Megillah 4:1	reference	Andere
 83:2	Jerusalem Talmud Ketubot 7:7	reference	Andere
 83:2	Jerusalem Talmud Sotah 1:1:9	reference	Andere
 83:3	Jerusalem Talmud Kilayim 9:5	reference	Andere
+83:3	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 83:3	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+83:4	Jerusalem Talmud Berakhot 9:5:12	reference	Andere
 83:4	Jerusalem Talmud Sanhedrin 10:2:14	reference	Andere
+84:2	Jerusalem Talmud Pesachim 4:7:2	reference	Andere
 84:2	Jerusalem Talmud Moed Katan 1:8	reference	Andere
 84:5	Jerusalem Talmud Shabbat 6:2	reference	Andere
 84:5	Jerusalem Talmud Moed Katan 1:8	reference	Andere
 84:5	Jerusalem Talmud Kilayim 9:5	reference	Andere
+84:5	Sifrei Devarim 122	reference	Andere
 84:5	Jerusalem Talmud Kiddushin 1:2:28	reference	Andere
 84:5	Jerusalem Talmud Shabbat 6:1	reference	Andere
+84:6	Jerusalem Talmud Yevamot 12:1:5	reference	Andere
+84:6	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 84:6	Jerusalem Talmud Sheviit 8:3	reference	Andere
 84:6	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
+84:6	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
+84:6	Sifrei Devarim 192	reference	Andere
 84:6	Jerusalem Talmud Shabbat 1:1	reference	Andere
 84:6	Jerusalem Talmud Yoma 8:1:2	reference	Andere
 84:6	Jerusalem Talmud Taanit 1:6	reference	Andere
@@ -18550,23 +18794,30 @@
 84:10	Jerusalem Talmud Shabbat 6:1	reference	Andere
 84:10	Jerusalem Talmud Yevamot 12:1	reference	Andere
 84:11	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
+84:11	Jerusalem Talmud Shabbat 6:2	reference	Andere
 84:12	Jerusalem Talmud Shabbat 6:2	reference	Andere
 84:12	Jerusalem Talmud Eruvin 8:1:2	reference	Andere
 84:12	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 84:12	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 84:12	Jerusalem Talmud Yevamot 12:2:3	reference	Andere
+84:13	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 84:13	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 84:13	Jerusalem Talmud Peah 1:1:20	reference	Andere
 84:13	Jerusalem Talmud Kiddushin 1:7:5	reference	Andere
+84:13	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
+84:14	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
 84:15	Jerusalem Talmud Bava Metzia 2:9	reference	Andere
+84:15	Jerusalem Talmud Taanit 1:4:7	reference	Andere
 84:16	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 85:2	Jerusalem Talmud Sotah 9:16	reference	Andere
 85:2	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+85:2	Jerusalem Talmud Sotah 9:11:8	reference	Andere
 85:2	Jerusalem Talmud Maaser Sheni 4:9	reference	Andere
 85:2	Jerusalem Talmud Taanit 4:5:13	reference	Andere
 85:2	Jerusalem Talmud Kiddushin 3:3:3	reference	Andere
 85:3	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 85:4	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
+85:4	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 85:4	Jerusalem Talmud Beitzah 5:2	reference	Andere
 85:4	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 85:4	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
@@ -18576,19 +18827,33 @@
 86:3	Jerusalem Talmud Berakhot 4:1:33	reference	Andere
 86:3	Jerusalem Talmud Ketubot 7:9	reference	Andere
 86:3	Jerusalem Talmud Shekalim 3:2:5	reference	Andere
+86:3	Sifrei Devarim 343	reference	Andere
 86:4	Jerusalem Talmud Kiddushin 1:8	reference	Andere
 86:5	Jerusalem Talmud Moed Katan 3:1:2	reference	Andere
 86:5	Jerusalem Talmud Moed Katan 3:1	reference	Andere
 86:5	Jerusalem Talmud Rosh Hashanah 1:3:5	reference	Andere
+86:6	Jerusalem Talmud Avodah Zarah 2:1	reference	Andere
+86:6	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
 86:6	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 86:6	Jerusalem Talmud Shabbat 5:1	reference	Andere
 86:6	Jerusalem Talmud Avodah Zarah 2:2	reference	Andere
+86:7	Jerusalem Talmud Berakhot 1:6	reference	Andere
+86:7	Sifrei Devarim 34	reference	Andere
+86:7	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 86:7	Jerusalem Talmud Taanit 4:1:2	reference	Andere
 86:7	Jerusalem Talmud Megillah 4:8:2	reference	Andere
 86:8	Jerusalem Talmud Ketubot 7:9	reference	Andere
+86:9	Sifrei Devarim 305	reference	Andere
 86:9	Jerusalem Talmud Shabbat 10:7	reference	Andere
+86:9	Jerusalem Talmud Sotah 1:1:2	reference	Andere
+86:9	Sifrei Bamidbar 11	reference	Andere
 86:9	Jerusalem Talmud Sanhedrin 2:3	reference	Andere
 86:9	Jerusalem Talmud Megillah 1:12:4	reference	Andere
+86:9	Sifrei Bamidbar 25	reference	Andere
+86:9	Sifrei Devarim 343	reference	Andere
+86:9	Jerusalem Talmud Nazir 4:4:9	reference	Andere
+86:9	Sifrei Devarim 212	reference	Andere
+86:10	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 86:10	Jerusalem Talmud Sanhedrin 10:8	reference	Andere
 86:10	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 86:10	Jerusalem Talmud Sotah 9:15:2	reference	Andere
@@ -18596,11 +18861,15 @@
 86:11	Jerusalem Talmud Ketubot 12:3:3	reference	Andere
 86:12	Jerusalem Talmud Bava Batra 9:4	reference	Andere
 86:12	Jerusalem Talmud Avodah Zarah 1:9:5	reference	Andere
+86:13	Jerusalem Talmud Shabbat 1:1	reference	Andere
 86:13	Jerusalem Talmud Shabbat 2:3	reference	Andere
 86:13	Jerusalem Talmud Moed Katan 3:1	reference	Andere
+86:13	Jerusalem Talmud Bava Metzia 9:10:2	reference	Andere
+86:13	Sifrei Bamidbar 25	reference	Andere
 86:14	Jerusalem Talmud Kiddushin 2:3	reference	Andere
 86:14	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 86:14	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+87:2	Sifrei Bamidbar 89	reference	Andere
 87:2	Jerusalem Talmud Kiddushin 2:5	reference	Andere
 87:2	Jerusalem Talmud Nedarim 9:11	reference	Andere
 87:3	Jerusalem Talmud Taanit 2:6	reference	Andere
@@ -18615,7 +18884,9 @@
 87:5	Jerusalem Talmud Bava Metzia 2:3:3	reference	Andere
 87:6	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
 87:6	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+87:6	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 87:6	Jerusalem Talmud Sheviit 10:9	reference	Andere
+87:6	Sifrei Bamidbar 11	reference	Andere
 87:6	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 89:7	Jerusalem Talmud Yoma 8:1:2	reference	Andere
 89:7	Jerusalem Talmud Taanit 1:6	reference	Andere
@@ -18634,13 +18905,16 @@
 90:2	Jerusalem Talmud Megillah 4:1	reference	Andere
 90:3	Jerusalem Talmud Berakhot 3:4:3	reference	Andere
 90:5	Jerusalem Talmud Taanit 2:1	reference	Andere
+90:5	Jerusalem Talmud Ketubot 1:8:3	reference	Andere
 90:7	Jerusalem Talmud Berakhot 3:4:3	reference	Andere
 90:7	Jerusalem Talmud Shabbat 3:2	reference	Andere
 90:9	Jerusalem Talmud Berakhot 1:1	reference	Andere
 90:9	Jerusalem Talmud Berakhot 3:4:3	reference	Andere
 91:2	Jerusalem Talmud Shabbat 8:6	reference	Andere
 91:2	Jerusalem Talmud Shabbat 7:3	reference	Andere
+91:3	Jerusalem Talmud Eruvin 5:5	reference	Andere
 91:3	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
+91:3	Sifrei Bamidbar 89	reference	Andere
 91:3	Jerusalem Talmud Eruvin 6:4	reference	Andere
 91:3	Jerusalem Talmud Kiddushin 3:14	reference	Andere
 91:3	Jerusalem Talmud Shabbat 18:1:2	reference	Andere
@@ -18648,27 +18922,41 @@
 91:5	Jerusalem Talmud Berakhot 2:7	reference	Andere
 91:5	Jerusalem Talmud Niddah 2:7:3	reference	Andere
 91:5	Jerusalem Talmud Berakhot 4:1:8	reference	Andere
+92:2	Jerusalem Talmud Berakhot 2:7	reference	Andere
 92:3	Jerusalem Talmud Sanhedrin 7:19	reference	Andere
 92:3	Jerusalem Talmud Avodah Zarah 4:4	reference	Andere
 92:3	Jerusalem Talmud Peah 8:8	reference	Andere
 92:3	Jerusalem Talmud Sheviit 8:11	reference	Andere
 92:4	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
+92:4	Jerusalem Talmud Bava Batra 4:6	reference	Andere
+92:4	Jerusalem Talmud Sanhedrin 7:16	reference	Andere
+92:4	Sifrei Devarim 36	reference	Andere
 92:4	Jerusalem Talmud Sanhedrin 7:9	reference	Andere
 92:5	Jerusalem Talmud Shabbat 13:5	reference	Andere
+92:5	Jerusalem Talmud Shabbat 4:6	reference	Andere
 92:5	Jerusalem Talmud Terumot 8:2	reference	Andere
+92:5	Jerusalem Talmud Sukkah 4:6:4	reference	Andere
+92:5	Jerusalem Talmud Bava Batra 4:1:2	reference	Andere
 92:5	Jerusalem Talmud Shabbat 3:4	reference	Andere
 92:5	Jerusalem Talmud Moed Katan 1:2	reference	Andere
+92:5	Jerusalem Talmud Berakhot 9:6	reference	Andere
 92:5	Jerusalem Talmud Berakhot 4:4:4	reference	Andere
 92:8	Jerusalem Talmud Shabbat 3:4	reference	Andere
 92:8	Jerusalem Talmud Shabbat 8:6:3	reference	Andere
+92:9	Jerusalem Talmud Bava Batra 4:1:2	reference	Andere
 92:9	Jerusalem Talmud Pesachim 4:5	reference	Andere
 93:1	Jerusalem Talmud Ketubot 7:4	reference	Andere
 93:2	Jerusalem Talmud Maaser Sheni 1:2	reference	Andere
 93:2	Jerusalem Talmud Bava Batra 4:1:2	reference	Andere
 93:3	Jerusalem Talmud Maaser Sheni 1:2	reference	Andere
 93:3	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
+93:3	Jerusalem Talmud Bava Batra 4:1:2	reference	Andere
 93:4	Jerusalem Talmud Maaser Sheni 1:1:17	reference	Andere
+93:4	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 93:4	Jerusalem Talmud Berakhot 2:8:4	reference	Andere
+93:5	Jerusalem Talmud Ketubot 7:7	reference	Andere
+93:5	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
+93:5	Sifrei Devarim 36	reference	Andere
 93:6	Jerusalem Talmud Kilayim 9:4	reference	Andere
 94:1	Jerusalem Talmud Maaser Sheni 4:1:2	reference	Andere
 94:2	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
@@ -18677,6 +18965,7 @@
 94:2	Jerusalem Talmud Sanhedrin 7:2	reference	Andere
 94:3	Jerusalem Talmud Avodah Zarah 3:6	reference	Andere
 94:4	Jerusalem Talmud Berakhot 2:7	reference	Andere
+94:4	Sifrei Devarim 45	reference	Andere
 94:5	Jerusalem Talmud Shabbat 3:4	reference	Andere
 94:5	Jerusalem Talmud Beitzah 1:6	reference	Andere
 94:6	Jerusalem Talmud Maaser Sheni 2:3	reference	Andere
@@ -18689,25 +18978,39 @@
 94:11	Jerusalem Talmud Moed Katan 3:2	reference	Andere
 94:11	Jerusalem Talmud Kilayim 9:3	reference	Andere
 94:11	Jerusalem Talmud Eruvin 9:1:2	reference	Andere
+94:11	Sifrei Bamidbar 115	reference	Andere
+94:11	Sifrei Devarim 37	reference	Andere
+94:12	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
+94:12	Jerusalem Talmud Kiddushin 1:6:4	reference	Andere
 94:13	Jerusalem Talmud Pesachim 10:1:7	reference	Andere
+94:13	Jerusalem Talmud Berakhot 6:2:4	reference	Andere
 95:1	Jerusalem Talmud Berakhot 1	reference	Andere
+95:3	Sifrei Devarim 258	reference	Andere
 95:3	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 95:3	Jerusalem Talmud Shabbat 3:1	reference	Andere
+95:3	Jerusalem Talmud Bava Kamma 3:4:5	reference	Andere
 95:3	Jerusalem Talmud Avodah Zarah 3:6	reference	Andere
 96:2	Jerusalem Talmud Shabbat 9:4	reference	Andere
+96:3	Sifrei Devarim 355	reference	Andere
 96:4	Jerusalem Talmud Maaser Sheni 2:1:2	reference	Andere
+96:4	Sifrei Devarim 355	reference	Andere
 96:4	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
+96:4	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
 96:4	Jerusalem Talmud Berakhot 1:2	reference	Andere
 96:5	Jerusalem Talmud Maaser Sheni 5:1:2	reference	Andere
 96:5	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
 96:5	Jerusalem Talmud Shekalim 6:1:2	reference	Andere
 96:5	Jerusalem Talmud Sotah 8:3:3	reference	Andere
 97:1	Jerusalem Talmud Yoma 4:5	reference	Andere
+97:1	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
+97:1	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
 97:1	Jerusalem Talmud Yoma 3:1:2	reference	Andere
 98:1	Jerusalem Talmud Taanit 1:6:9	reference	Andere
+98:1	Jerusalem Talmud Maaser Sheni 5:1:2	reference	Andere
 98:1	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
 99:1	Jerusalem Talmud Berakhot 8:3:5	reference	Andere
 99:1	Jerusalem Talmud Shabbat 7:3	reference	Andere
+99:1	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
 99:1	Jerusalem Talmud Moed Katan 1:7	reference	Andere
 100:2	Jerusalem Talmud Yoma 4:5	reference	Andere
 100:2	Jerusalem Talmud Shabbat 8:6:3	reference	Andere
@@ -18727,12 +19030,20 @@
 101:8	Jerusalem Talmud Ketubot 7:10	reference	Andere
 101:8	Jerusalem Talmud Bava Kamma 8:5	reference	Andere
 101:8	Jerusalem Talmud Berakhot 9:2	reference	Andere
+101:8	Jerusalem Talmud Sanhedrin 8:5	reference	Andere
+101:8	Sifrei Devarim 126	reference	Andere
+101:9	Jerusalem Talmud Terumot 1:1:5	reference	Andere
+101:9	Jerusalem Talmud Yevamot 8:3:9	reference	Andere
 101:9	Jerusalem Talmud Yevamot 1:1:13	reference	Andere
 101:9	Jerusalem Talmud Ketubot 1:4:3	reference	Andere
+101:9	Sifrei Devarim 247	reference	Andere
 101:9	Jerusalem Talmud Yevamot 8:1:13	reference	Andere
 101:10	Jerusalem Talmud Gittin 1	reference	Andere
 101:10	Jerusalem Talmud Kiddushin 3:3:3	reference	Andere
 101:10	Jerusalem Talmud Sheviit 8:11	reference	Andere
+102:2	Sifrei Devarim 343	reference	Andere
+102:3	Jerusalem Talmud Niddah 3:2	reference	Andere
+102:4	Sifrei Bamidbar 19	reference	Andere
 102:4	Jerusalem Talmud Beitzah 1:6	reference	Andere
 103:2	Jerusalem Talmud Sanhedrin 1:1	reference	Andere
 103:2	Jerusalem Talmud Shekalim 3:4	reference	Andere
@@ -18746,34 +19057,45 @@
 104:4	Jerusalem Talmud Bava Batra 9:6	reference	Andere
 104:4	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
 104:4	Jerusalem Talmud Shabbat 6:1	reference	Andere
+104:4	Jerusalem Talmud Taanit 3:4:6	reference	Andere
+104:4	Jerusalem Talmud Taanit 4:3:2	reference	Andere
 104:4	Jerusalem Talmud Berakhot 3:5	reference	Andere
 104:4	Jerusalem Talmud Berakhot 9:3	reference	Andere
 104:4	Jerusalem Talmud Avodah Zarah 2:1	reference	Andere
 104:4	Jerusalem Talmud Berakhot 2:5	reference	Andere
 104:4	Jerusalem Talmud Pesachim 10:1:2	reference	Andere
 104:4	Jerusalem Talmud Sheviit 3:4	reference	Andere
+104:4	Sifrei Devarim 1	reference	Andere
 104:4	Jerusalem Talmud Yevamot 12:1:5	reference	Andere
 104:4	Jerusalem Talmud Shabbat 14:3	reference	Andere
 104:4	Jerusalem Talmud Maaser Sheni 2:1:2	reference	Andere
+105:2	Sifrei Devarim 45	reference	Andere
 105:2	Jerusalem Talmud Berakhot 9:1:2	reference	Andere
+105:2	Jerusalem Talmud Shabbat 8:1:9	reference	Andere
 105:2	Jerusalem Talmud Beitzah 4:3	reference	Andere
+105:2	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
 105:2	Jerusalem Talmud Sheviit 7:6	reference	Andere
 105:4	Jerusalem Talmud Nedarim 6:13	reference	Andere
 105:5	Jerusalem Talmud Shabbat 14:3	reference	Andere
-105:5	Jerusalem Talmud Shabbat 6:1	reference	Andere
 105:5	Jerusalem Talmud Shabbat 14:4:3	reference	Andere
+105:5	Jerusalem Talmud Shabbat 14:2	reference	Andere
+105:5	Jerusalem Talmud Shabbat 6:1	reference	Andere
 105:5	Jerusalem Talmud Shekalim 7:6	reference	Andere
 105:5	Jerusalem Talmud Avodah Zarah 2:2:2	reference	Andere
+105:5	Jerusalem Talmud Sanhedrin 10:1:25	reference	Andere
+105:6	Jerusalem Talmud Shabbat 14:1:3	reference	Andere
 105:6	Jerusalem Talmud Shabbat 7:1	reference	Andere
 105:6	Jerusalem Talmud Shabbat 1:1	reference	Andere
 105:6	Jerusalem Talmud Avodah Zarah 2:2:2	reference	Andere
 106:4	Jerusalem Talmud Shabbat 6:1	reference	Andere
+106:4	Sifrei Bamidbar 12	reference	Andere
 106:4	Jerusalem Talmud Shabbat 9:3	reference	Andere
 106:4	Jerusalem Talmud Avodah Zarah 2:8	reference	Andere
 106:4	Jerusalem Talmud Shabbat 16:1:3	reference	Andere
 106:4	Jerusalem Talmud Berakhot 9:3	reference	Andere
 106:5	Jerusalem Talmud Bava Kamma 8:2	reference	Andere
 107:2	Jerusalem Talmud Berakhot 1:2	reference	Andere
+107:3	Jerusalem Talmud Shekalim 5:1:6	reference	Andere
 107:3	Jerusalem Talmud Taanit 1:1:14	reference	Andere
 107:3	Jerusalem Talmud Beitzah 1:6	reference	Andere
 107:5	Jerusalem Talmud Berakhot 5:2:3	reference	Andere
@@ -18781,27 +19103,41 @@
 107:5	Jerusalem Talmud Shabbat 19:1:2	reference	Andere
 107:5	Jerusalem Talmud Eruvin 10:13:2	reference	Andere
 108:2	Jerusalem Talmud Shabbat 6:5:3	reference	Andere
+108:2	Jerusalem Talmud Shabbat 9:4:3	reference	Andere
 108:2	Jerusalem Talmud Shabbat 14:4:3	reference	Andere
 108:2	Jerusalem Talmud Shabbat 6:1	reference	Andere
 108:2	Jerusalem Talmud Eruvin 10:9:2	reference	Andere
+108:2	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 109:8	Jerusalem Talmud Taanit 1:5	reference	Andere
 109:10	Jerusalem Talmud Yevamot 4:11	reference	Andere
 109:10	Jerusalem Talmud Niddah 1:4	reference	Andere
 109:10	Jerusalem Talmud Yevamot 4:2:4	reference	Andere
+110:1	Jerusalem Talmud Shabbat 2:5:9	reference	Andere
 110:1	Jerusalem Talmud Shabbat 2:6	reference	Andere
 110:1	Jerusalem Talmud Taanit 4:4	reference	Andere
+110:1	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 110:2	Jerusalem Talmud Ketubot 5:6	reference	Andere
 110:2	Jerusalem Talmud Kilayim 9:4	reference	Andere
 110:3	Jerusalem Talmud Shabbat 9:3	reference	Andere
+110:4	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 110:4	Jerusalem Talmud Ketubot 5:6	reference	Andere
 111:1	Jerusalem Talmud Makkot 2:4	reference	Andere
 111:1	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
+111:1	Jerusalem Talmud Berakhot 2:4:10	reference	Andere
 111:2	Jerusalem Talmud Yoma 1:1:22	reference	Andere
+111:2	Sifrei Bamidbar 75	reference	Andere
+111:3	Jerusalem Talmud Kiddushin 4:2:3	reference	Andere
+111:3	Jerusalem Talmud Kiddushin 1:7:14	reference	Andere
+111:3	Jerusalem Talmud Pesachim 5:3	reference	Andere
 111:3	Jerusalem Talmud Taanit 4:2:6	reference	Andere
+111:4	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 112:1	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 112:1	Jerusalem Talmud Sanhedrin 10:1:25	reference	Andere
+112:1	Sifrei Bamidbar 89	reference	Andere
 112:1	Jerusalem Talmud Peah 4:2:4	reference	Andere
 112:1	Jerusalem Talmud Yevamot 4:12	reference	Andere
+112:2	Jerusalem Talmud Ketubot 5:7:3	reference	Andere
+112:2	Sifrei Bamidbar 89	reference	Andere
 113:2	Jerusalem Talmud Ketubot 1:5	reference	Andere
 113:2	Jerusalem Talmud Berakhot 6:6	reference	Andere
 113:2	Jerusalem Talmud Chagigah 2:1:8	reference	Andere
@@ -18811,6 +19147,7 @@
 114:1	Jerusalem Talmud Kiddushin 1:6	reference	Andere
 114:2	Jerusalem Talmud Kilayim 4:9	reference	Andere
 114:3	Jerusalem Talmud Megillah 4:5	reference	Andere
+114:3	Jerusalem Talmud Gittin 1:1:3	reference	Andere
 114:6	Jerusalem Talmud Berakhot 9:1:11	reference	Andere
 114:6	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
 114:6	Jerusalem Talmud Sanhedrin 3:12	reference	Andere
@@ -18824,8 +19161,11 @@
 114:14	Jerusalem Talmud Horayot 3:7	reference	Andere
 114:14	Jerusalem Talmud Sheviit 3:1:2	reference	Andere
 114:14	Jerusalem Talmud Megillah 4:12	reference	Andere
+114:14	Sifrei Devarim 308	reference	Andere
 115:1	Jerusalem Talmud Demai 2:3:4	reference	Andere
 115:1	Jerusalem Talmud Bava Metzia 1:5	reference	Andere
+115:1	Sifrei Devarim 235	reference	Andere
+115:5	Jerusalem Talmud Makkot 2:4:3	reference	Andere
 115:5	Jerusalem Talmud Gittin 1:6	reference	Andere
 115:5	Jerusalem Talmud Kiddushin 3:4	reference	Andere
 115:5	Jerusalem Talmud Pesachim 4:9	reference	Andere
@@ -18834,6 +19174,7 @@
 115:7	Jerusalem Talmud Peah 1:1:20	reference	Andere
 115:7	Jerusalem Talmud Kiddushin 1:7	reference	Andere
 115:8	Jerusalem Talmud Kiddushin 1:7	reference	Andere
+115:8	Sifrei Devarim 46	reference	Andere
 115:8	Jerusalem Talmud Gittin 5:6:5	reference	Andere
 115:8	Jerusalem Talmud Peah 1:1:20	reference	Andere
 116:1	Jerusalem Talmud Megillah 2:2	reference	Andere
@@ -18841,25 +19182,36 @@
 116:1	Jerusalem Talmud Shevuot 7:2	reference	Andere
 116:1	Jerusalem Talmud Bava Kamma 6:7	reference	Andere
 116:1	Jerusalem Talmud Chagigah 2:2	reference	Andere
+116:1	Jerusalem Talmud Peah 4:2:4	reference	Andere
 116:1	Jerusalem Talmud Bikkurim 2:1:2	reference	Andere
 116:1	Jerusalem Talmud Beitzah 1:6	reference	Andere
 116:2	Jerusalem Talmud Bikkurim 3:1:2	reference	Andere
 116:2	Jerusalem Talmud Moed Katan 3:1:7	reference	Andere
 117:3	Jerusalem Talmud Yevamot 1:2:9	reference	Andere
+117:4	Jerusalem Talmud Ketubot 1:4:3	reference	Andere
+118:4	Jerusalem Talmud Kiddushin 3:10	reference	Andere
 118:4	Jerusalem Talmud Kiddushin 3:6	reference	Andere
 118:4	Jerusalem Talmud Bava Metzia 7:1:2	reference	Andere
+118:4	Jerusalem Talmud Ketubot 5:1:6	reference	Andere
+119:1	Jerusalem Talmud Yevamot 1:3	reference	Andere
 119:1	Jerusalem Talmud Yevamot 4:12	reference	Andere
+119:2	Jerusalem Talmud Niddah 1:3:5	reference	Andere
+119:2	Sifrei Devarim 357	reference	Andere
+119:4	Jerusalem Talmud Sanhedrin 3:5:7	reference	Andere
 119:4	Jerusalem Talmud Taanit 1:1:14	reference	Andere
 119:4	Jerusalem Talmud Megillah 3:4:3	reference	Andere
 119:4	Jerusalem Talmud Berakhot 9:1:11	reference	Andere
 119:4	Jerusalem Talmud Sanhedrin 4:3:2	reference	Andere
 119:5	Jerusalem Talmud Kiddushin 1:5	reference	Andere
 119:5	Jerusalem Talmud Gittin 1:2:2	reference	Andere
+119:5	Sifrei Devarim 38	reference	Andere
 119:5	Jerusalem Talmud Sanhedrin 4:3:2	reference	Andere
 119:5	Jerusalem Talmud Kiddushin 3:14	reference	Andere
 119:5	Jerusalem Talmud Yevamot 1:4	reference	Andere
 119:5	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
 119:5	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
+119:5	Jerusalem Talmud Ketubot 2:10	reference	Andere
+119:7	Jerusalem Talmud Sotah 8:6	reference	Andere
 119:7	Jerusalem Talmud Ketubot 5:1:6	reference	Andere
 119:8	Jerusalem Talmud Yevamot 4:11:6	reference	Andere
 120:2	Jerusalem Talmud Taanit 4:9	reference	Andere
@@ -18868,24 +19220,34 @@
 120:4	Jerusalem Talmud Shekalim 5:1:6	reference	Andere
 120:5	Jerusalem Talmud Demai 4:3	reference	Andere
 120:5	Jerusalem Talmud Sheviit 4:10	reference	Andere
+120:5	Jerusalem Talmud Ketubot 1:1:2	reference	Andere
 120:6	Jerusalem Talmud Bikkurim 3:3:16	reference	Andere
 121:1	Jerusalem Talmud Ketubot 1:1:9	reference	Andere
 121:1	Jerusalem Talmud Sukkah 2:3	reference	Andere
 121:1	Jerusalem Talmud Peah 1:1:30	reference	Andere
 121:1	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
 121:1	Jerusalem Talmud Chagigah 1:7	reference	Andere
+121:3	Jerusalem Talmud Ketubot 2:1:4	reference	Andere
+121:4	Sifrei Devarim 38	reference	Andere
+121:5	Jerusalem Talmud Bava Batra 9:1:2	reference	Andere
+121:5	Sifrei Devarim 107	reference	Andere
 121:6	Jerusalem Talmud Ketubot 1:1:9	reference	Andere
 121:6	Jerusalem Talmud Sotah 9:12	reference	Andere
 121:6	Jerusalem Talmud Sukkah 2:5	reference	Andere
+121:6	Jerusalem Talmud Bava Batra 9:1:2	reference	Andere
+121:6	Sifrei Devarim 38	reference	Andere
 121:6	Jerusalem Talmud Demai 4:6	reference	Andere
 121:6	Jerusalem Talmud Gittin 5:1	reference	Andere
 121:6	Jerusalem Talmud Berakhot 3:1:1	reference	Andere
 121:6	Jerusalem Talmud Moed Katan 3:5:3	reference	Andere
+122:2	Jerusalem Talmud Ketubot 3:9:4	reference	Andere
 122:3	Jerusalem Talmud Sotah 9:16	reference	Andere
 122:3	Jerusalem Talmud Megillah 1:14	reference	Andere
 122:3	Jerusalem Talmud Berakhot 9:4	reference	Andere
 122:4	Jerusalem Talmud Berakhot 2:6:2	reference	Andere
+122:4	Jerusalem Talmud Ketubot 1:1:9	reference	Andere
 122:4	Jerusalem Talmud Ketubot 3:5	reference	Andere
+123:2	Jerusalem Talmud Yevamot 7:1:2	reference	Andere
 123:3	Jerusalem Talmud Gittin 5:7	reference	Andere
 123:3	Jerusalem Talmud Ketubot 1:2:2	reference	Andere
 123:3	Jerusalem Talmud Ketubot 7:7	reference	Andere
@@ -18895,16 +19257,21 @@
 123:4	Jerusalem Talmud Terumot 9:1:1	reference	Andere
 123:5	Jerusalem Talmud Ketubot 2:10	reference	Andere
 123:5	Jerusalem Talmud Ketubot 5:13	reference	Andere
+123:5	Jerusalem Talmud Ketubot 13:6:2	reference	Andere
 123:5	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 123:5	Jerusalem Talmud Sanhedrin 5:1:7	reference	Andere
 123:5	Jerusalem Talmud Pesachim 1:3	reference	Andere
+123:5	Sifrei Devarim 235	reference	Andere
 123:7	Jerusalem Talmud Demai 2:2	reference	Andere
+123:7	Sifrei Bamidbar 110	reference	Andere
 123:7	Jerusalem Talmud Shabbat 4:1:2	reference	Andere
 123:8	Jerusalem Talmud Shabbat 3:1	reference	Andere
 123:9	Jerusalem Talmud Sanhedrin 8:4	reference	Andere
 123:11	Jerusalem Talmud Chagigah 2:2	reference	Andere
 123:11	Jerusalem Talmud Horayot 3:7	reference	Andere
+124:3	Jerusalem Talmud Ketubot 5:7:3	reference	Andere
 124:6	Jerusalem Talmud Taanit 4:5:13	reference	Andere
+124:6	Sifrei Bamidbar 131	reference	Andere
 124:6	Jerusalem Talmud Moed Katan 3:1:2	reference	Andere
 124:6	Jerusalem Talmud Maaser Sheni 4	reference	Andere
 125:2	Jerusalem Talmud Kilayim 9:4	reference	Andere
@@ -18921,7 +19288,10 @@
 127:5	Jerusalem Talmud Kilayim 9:4	reference	Andere
 127:5	Jerusalem Talmud Terumot 8:10	reference	Andere
 127:5	Jerusalem Talmud Maaser Sheni 1:1:17	reference	Andere
+127:6	Jerusalem Talmud Nazir 9:2:6	reference	Andere
+128:2	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
 128:2	Jerusalem Talmud Sanhedrin 6:12	reference	Andere
+128:2	Jerusalem Talmud Kilayim 9:3:3	reference	Andere
 128:3	Jerusalem Talmud Kiddushin 4:10	reference	Andere
 128:4	Jerusalem Talmud Berakhot 3:1:23	reference	Andere
 128:4	Jerusalem Talmud Nazir 7:1:4	reference	Andere
@@ -18930,16 +19300,22 @@
 128:5	Jerusalem Talmud Ketubot 12:3:10	reference	Andere
 128:5	Jerusalem Talmud Shekalim 2:7	reference	Andere
 129:2	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
+129:3	Jerusalem Talmud Sanhedrin 6:7:3	reference	Andere
+129:3	Jerusalem Talmud Gittin 5:9:6	reference	Andere
 129:3	Jerusalem Talmud Avodah Zarah 1:3	reference	Andere
 129:3	Jerusalem Talmud Demai 4:4	reference	Andere
 129:4	Jerusalem Talmud Moed Katan 1:2	reference	Andere
 130:3	Jerusalem Talmud Sotah 1:8:4	reference	Andere
 130:3	Jerusalem Talmud Berakhot 9:1:11	reference	Andere
+130:4	Jerusalem Talmud Kilayim 9:1:5	reference	Andere
 130:4	Jerusalem Talmud Moed Katan 2:3	reference	Andere
+130:5	Jerusalem Talmud Berakhot 3:1:8	reference	Andere
 130:5	Jerusalem Talmud Nazir 7:1:4	reference	Andere
+130:5	Jerusalem Talmud Kilayim 9:1:5	reference	Andere
 130:6	Jerusalem Talmud Bikkurim 3:3	reference	Andere
 130:6	Jerusalem Talmud Maasrot 2:3	reference	Andere
 130:6	Jerusalem Talmud Sotah 1:10	reference	Andere
+130:6	Jerusalem Talmud Berakhot 3:1:23	reference	Andere
 130:6	Jerusalem Talmud Sanhedrin 2:4	reference	Andere
 130:7	Jerusalem Talmud Berakhot 3:1:1	reference	Andere
 130:8	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
@@ -18948,10 +19324,15 @@
 130:9	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
 130:9	Jerusalem Talmud Chagigah 1:4:2	reference	Andere
 130:16	Jerusalem Talmud Sanhedrin 2:1:1	reference	Andere
+130:17	Jerusalem Talmud Moed Katan 1:5:3	reference	Andere
 130:17	Jerusalem Talmud Berakhot 2:8:4	reference	Andere
 130:17	Jerusalem Talmud Avodah Zarah 3:1	reference	Andere
+130:17	Jerusalem Talmud Berakhot 3:1:23	reference	Andere
+130:18	Jerusalem Talmud Berakhot 3:2	reference	Andere
 130:18	Jerusalem Talmud Moed Katan 3:5:10	reference	Andere
 130:18	Jerusalem Talmud Sanhedrin 6:7:3	reference	Andere
+130:18	Jerusalem Talmud Berakhot 3:1:8	reference	Andere
+130:19	Jerusalem Talmud Berakhot 3:1:8	reference	Andere
 130:19	Jerusalem Talmud Demai 4:3	reference	Andere
 131:1	Jerusalem Talmud Berakhot 3:1:8	reference	Andere
 131:1	Jerusalem Talmud Moed Katan 3:5:10	reference	Andere
@@ -18973,12 +19354,15 @@
 134:5	Jerusalem Talmud Yevamot 8:3	reference	Andere
 134:5	Jerusalem Talmud Yevamot 8:1	reference	Andere
 134:6	Jerusalem Talmud Avodah Zarah 1:1	reference	Andere
+134:6	Sifrei Devarim 259	reference	Andere
 134:8	Jerusalem Talmud Ketubot 8:6	reference	Andere
 134:10	Jerusalem Talmud Pesachim 10:1	reference	Andere
 135:1	Jerusalem Talmud Bava Kamma 8:5	reference	Andere
 135:1	Jerusalem Talmud Ketubot 5:5	reference	Andere
+135:1	Sifrei Devarim 259	reference	Andere
 135:2	Jerusalem Talmud Kiddushin 1:3	reference	Andere
 135:3	Jerusalem Talmud Horayot 3:7	reference	Andere
+135:5	Sifrei Devarim 260	reference	Andere
 135:5	Jerusalem Talmud Berakhot 3:4	reference	Andere
 135:6	Jerusalem Talmud Berakhot 3:4	reference	Andere
 135:6	Jerusalem Talmud Yevamot 11:1	reference	Andere
@@ -19005,201 +19389,325 @@
 140:2	Jerusalem Talmud Moed Katan 3:82	reference	Andere
 141:4	Jerusalem Talmud Sanhedrin 2:20	reference	Andere
 144:2	Jerusalem Talmud Yevamot 4:6	reference	Andere
+144:2	Sifrei Devarim 43	reference	Andere
+144:6	Sifrei Devarim 16	reference	Andere
 144:6	Jerusalem Talmud Horayot 3:7	reference	Andere
 144:6	Jerusalem Talmud Peah 6:2	reference	Andere
+144:6	Jerusalem Talmud Berakhot 2:4:10	reference	Andere
 144:6	Jerusalem Talmud Moed Katan 3:5:3	reference	Andere
+144:6	Sifrei Devarim 318	reference	Andere
+144:6	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
 144:7	Jerusalem Talmud Sheviit 5:2:8	reference	Andere
 145:3	Jerusalem Talmud Taanit 3:6	reference	Andere
 146:2	Jerusalem Talmud Bava Batra 8:3:2	reference	Andere
+146:2	Jerusalem Talmud Sanhedrin 2:5:3	reference	Andere
 146:2	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
 146:2	Jerusalem Talmud Pesachim 4:3:5	reference	Andere
+146:2	Jerusalem Talmud Avodah Zarah 1:6:5	reference	Andere
 147:2	Jerusalem Talmud Kilayim 8:1:11	reference	Andere
+147:2	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
+147:2	Jerusalem Talmud Berakhot 8:3:5	reference	Andere
 147:2	Jerusalem Talmud Taanit 3:1:3	reference	Andere
 148:2	Jerusalem Talmud Eruvin 2:1:3	reference	Andere
+148:2	Sifrei Bamidbar 135	reference	Andere
 149:2	Jerusalem Talmud Terumot 8:3:29	reference	Andere
 149:2	Jerusalem Talmud Bava Kamma 7:3:2	reference	Andere
 149:2	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
 149:2	Jerusalem Talmud Beitzah 2:8:2	reference	Andere
+149:3	Sifrei Devarim 343	reference	Andere
+150:3	Sifrei Devarim 318	reference	Andere
 150:3	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
+150:3	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
+150:3	Jerusalem Talmud Bava Kamma 8:4:2	reference	Andere
+150:3	Jerusalem Talmud Eruvin 1:6:2	reference	Andere
+150:4	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
+150:4	Jerusalem Talmud Beitzah 2:4:3	reference	Andere
 150:4	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
 150:4	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
 150:4	Jerusalem Talmud Shabbat 10:6:2	reference	Andere
 150:5	Jerusalem Talmud Shevuot 3:1:1	reference	Andere
+150:5	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
 150:6	Jerusalem Talmud Bikkurim 3:3:16	reference	Andere
+150:6	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
+150:6	Jerusalem Talmud Shabbat 5:4:5	reference	Andere
+150:7	Jerusalem Talmud Bava Metzia 2:3:3	reference	Andere
 151:1	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
 151:1	Jerusalem Talmud Maasrot 2:3:8	reference	Andere
+151:3	Sifrei Devarim 318	reference	Andere
+151:4	Sifrei Devarim 43	reference	Andere
+151:4	Jerusalem Talmud Shabbat 5:1:2	reference	Andere
 151:5	Jerusalem Talmud Rosh Hashanah 1:2	reference	Andere
+151:6	Jerusalem Talmud Bava Kamma 1:1:2	reference	Andere
 151:6	Jerusalem Talmud Sheviit 7:1:2	reference	Andere
 151:6	Jerusalem Talmud Kilayim 2:1:6	reference	Andere
 151:6	Jerusalem Talmud Terumot 9:1:1	reference	Andere
 151:6	Jerusalem Talmud Challah 4:4:13	reference	Andere
+151:6	Sifrei Devarim 318	reference	Andere
 151:6	Jerusalem Talmud Demai 1:1	reference	Andere
+151:6	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 151:6	Jerusalem Talmud Kilayim 1:1:2	reference	Andere
 151:6	Jerusalem Talmud Peah 7:1:2	reference	Andere
 151:6	Jerusalem Talmud Sheviit 2:10	reference	Andere
 151:6	Jerusalem Talmud Shekalim 8:1:2	reference	Andere
 151:7	Jerusalem Talmud Shevuot 7:1:5	reference	Andere
+151:7	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 151:7	Jerusalem Talmud Eruvin 10:3:2	reference	Andere
+152:2	Sifrei Devarim 36	reference	Andere
 152:2	Jerusalem Talmud Pesachim 4:3:5	reference	Andere
 152:3	Jerusalem Talmud Rosh Hashanah 1:3:5	reference	Andere
 152:4	Jerusalem Talmud Sanhedrin 2:3:5	reference	Andere
 152:5	Jerusalem Talmud Niddah 1:3:5	reference	Andere
 152:5	Jerusalem Talmud Demai 1:3	reference	Andere
+152:5	Sifrei Bamidbar 42	reference	Andere
 152:10	Jerusalem Talmud Demai 3:1:2	reference	Andere
 153:1	Jerusalem Talmud Peah 7:3:12	reference	Andere
+153:1	Sifrei Devarim 301	reference	Andere
 153:2	Jerusalem Talmud Terumot 8:3:13	reference	Andere
 153:3	Jerusalem Talmud Maasrot 2:3:8	reference	Andere
 153:3	Jerusalem Talmud Bava Metzia 7:1:2	reference	Andere
 153:3	Jerusalem Talmud Shabbat 7:2:41	reference	Andere
 153:3	Jerusalem Talmud Pesachim 6:5	reference	Andere
 153:3	Jerusalem Talmud Peah 1:1:39	reference	Andere
+153:4	Jerusalem Talmud Avodah Zarah 2:8:11	reference	Andere
 153:4	Jerusalem Talmud Shekalim 7:1:2	reference	Andere
 153:4	Jerusalem Talmud Peah 1:1:39	reference	Andere
 153:6	Jerusalem Talmud Beitzah 5:1:1	reference	Andere
 153:6	Jerusalem Talmud Shabbat 4:2:5	reference	Andere
+153:6	Jerusalem Talmud Shabbat 13:6:2	reference	Andere
+153:6	Jerusalem Talmud Bava Kamma 10:2:3	reference	Andere
 154:1	Jerusalem Talmud Orlah 1:2:4	reference	Andere
+154:1	Jerusalem Talmud Sukkah 5:4:2	reference	Andere
 154:1	Jerusalem Talmud Eruvin 10:1:2	reference	Andere
 154:1	Jerusalem Talmud Eruvin 8:1:2	reference	Andere
 154:2	Jerusalem Talmud Eruvin 8:1:2	reference	Andere
+154:2	Sifrei Devarim 227	reference	Andere
+154:5	Sifrei Devarim 103	reference	Andere
 154:5	Jerusalem Talmud Bava Metzia 1:4:3	reference	Andere
+154:6	Sifrei Devarim 96	reference	Andere
+154:6	Jerusalem Talmud Beitzah 1:3:5	reference	Andere
 154:7	Jerusalem Talmud Kilayim 1:1	reference	Andere
+154:7	Jerusalem Talmud Shevuot 7:1:5	reference	Andere
+154:7	Jerusalem Talmud Rosh Hashanah 1:7:2	reference	Andere
+155:1	Jerusalem Talmud Sanhedrin 1:2:5	reference	Andere
 155:1	Jerusalem Talmud Rosh Hashanah 2:5:2	reference	Andere
+155:1	Jerusalem Talmud Sanhedrin 1:1:14	reference	Andere
 155:1	Jerusalem Talmud Bava Batra 5:1:2	reference	Andere
 155:2	Jerusalem Talmud Berakhot 4:5:4	reference	Andere
 155:2	Jerusalem Talmud Shevuot 8:1:7	reference	Andere
 155:2	Jerusalem Talmud Bava Batra 3:1:2	reference	Andere
 155:2	Jerusalem Talmud Kiddushin 1:4:2	reference	Andere
+155:2	Jerusalem Talmud Nazir 1:2:10	reference	Andere
+155:2	Jerusalem Talmud Shabbat 14:1:3	reference	Andere
+155:3	Jerusalem Talmud Peah 6:1:2	reference	Andere
 156:1	Jerusalem Talmud Chagigah 2:1:8	reference	Andere
+156:1	Sifrei Devarim 102	reference	Andere
 156:2	Jerusalem Talmud Taanit 4	reference	Andere
 156:2	Jerusalem Talmud Kilayim 1:6	reference	Andere
 156:2	Jerusalem Talmud Shabbat 5:1:1	reference	Andere
 156:2	Jerusalem Talmud Shabbat 13:1:2	reference	Andere
 156:2	Jerusalem Talmud Megillah 4:1:2	reference	Andere
+156:2	Jerusalem Talmud Shabbat 8:1:9	reference	Andere
+156:2	Jerusalem Talmud Moed Katan 2:2:2	reference	Andere
+156:2	Jerusalem Talmud Beitzah 3:1:2	reference	Andere
 156:3	Jerusalem Talmud Shabbat 13:1:2	reference	Andere
 156:3	Jerusalem Talmud Sanhedrin 7:8:7	reference	Andere
+156:4	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
 156:4	Jerusalem Talmud Rosh Hashanah 1:7:2	reference	Andere
 156:4	Jerusalem Talmud Shevuot 7:1:5	reference	Andere
 157:1	Jerusalem Talmud Bava Batra 5:1:2	reference	Andere
+157:1	Sifrei Devarim 355	reference	Andere
+157:1	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
+157:1	Jerusalem Talmud Shabbat 13:1:2	reference	Andere
+157:2	Jerusalem Talmud Shabbat 13:6:2	reference	Andere
 158:6	Jerusalem Talmud Shabbat 14:1:1	reference	Andere
 158:6	Jerusalem Talmud Sanhedrin 10:6	reference	Andere
 158:6	Jerusalem Talmud Berakhot 4:1:8	reference	Andere
 158:7	Jerusalem Talmud Shabbat 14:3	reference	Andere
+158:7	Jerusalem Talmud Sanhedrin 1:2:16	reference	Andere
 158:7	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 158:8	Jerusalem Talmud Sanhedrin 10:2:17	reference	Andere
 158:9	Jerusalem Talmud Rosh Hashanah 1:2	reference	Andere
+158:10	Sifrei Devarim 306	reference	Andere
 159:2	Jerusalem Talmud Shekalim 1:1:7	reference	Andere
 159:2	Jerusalem Talmud Taanit 1:3:3	reference	Andere
 159:2	Jerusalem Talmud Berakhot 9:5	reference	Andere
+159:2	Sifrei Devarim 42	reference	Andere
+159:2	Jerusalem Talmud Sheviit 2:7	reference	Andere
+159:2	Jerusalem Talmud Taanit 1:3	reference	Andere
+159:2	Jerusalem Talmud Sheviit 9:7	reference	Andere
 159:2	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 159:2	Jerusalem Talmud Berakhot 9:3	reference	Andere
 159:3	Jerusalem Talmud Taanit 1:1:5	reference	Andere
 159:3	Jerusalem Talmud Taanit 3:4	reference	Andere
+159:4	Jerusalem Talmud Taanit 3:4:6	reference	Andere
 159:4	Jerusalem Talmud Berakhot 4:3:2	reference	Andere
+159:4	Sifrei Devarim 42	reference	Andere
+159:5	Sifrei Devarim 42	reference	Andere
 159:5	Jerusalem Talmud Moed Katan 1:2	reference	Andere
 159:6	Jerusalem Talmud Berakhot 9:3	reference	Andere
 159:6	Jerusalem Talmud Taanit 1:3:3	reference	Andere
 159:6	Jerusalem Talmud Avodah Zarah 3:6	reference	Andere
 159:6	Jerusalem Talmud Chagigah 2:1:2	reference	Andere
+159:6	Jerusalem Talmud Berakhot 9:1:31	reference	Andere
 159:7	Jerusalem Talmud Taanit 2:1:8	reference	Andere
 159:7	Jerusalem Talmud Sanhedrin 10:2:17	reference	Andere
+159:7	Sifrei Devarim 42	reference	Andere
 159:8	Jerusalem Talmud Chagigah 2:1:2	reference	Andere
 159:8	Jerusalem Talmud Bava Kamma 8:1:2	reference	Andere
+159:8	Sifrei Devarim 39	reference	Andere
+159:10	Jerusalem Talmud Taanit 1:1:5	reference	Andere
 159:10	Jerusalem Talmud Taanit 3:3	reference	Andere
 159:10	Jerusalem Talmud Berakhot 4:3:2	reference	Andere
+159:10	Sifrei Devarim 39	reference	Andere
+159:10	Jerusalem Talmud Sotah 9:15	reference	Andere
 159:10	Jerusalem Talmud Taanit 1:2	reference	Andere
+160:1	Jerusalem Talmud Chagigah 1:1	reference	Andere
 160:1	Jerusalem Talmud Megillah 1:11	reference	Andere
 160:1	Jerusalem Talmud Chagigah 2:2	reference	Andere
 160:1	Jerusalem Talmud Sanhedrin 6:9	reference	Andere
+160:2	Sifrei Devarim 306	reference	Andere
 160:2	Jerusalem Talmud Berakhot 9:3	reference	Andere
 160:3	Jerusalem Talmud Berakhot 2:4:10	reference	Andere
+160:3	Jerusalem Talmud Berakhot 9:1:31	reference	Andere
+160:3	Sifrei Devarim 40	reference	Andere
 161:1	Jerusalem Talmud Sheviit 9:1:8	reference	Andere
 161:1	Jerusalem Talmud Bikkurim 1:1:5	reference	Andere
 161:1	Jerusalem Talmud Sheviit 3:1:2	reference	Andere
+161:1	Sifrei Devarim 39	reference	Andere
 161:1	Jerusalem Talmud Horayot 3:3:3	reference	Andere
+161:1	Jerusalem Talmud Demai 2:1:15	reference	Andere
+161:1	Jerusalem Talmud Sukkah 3:3	reference	Andere
+161:2	Sifrei Devarim 39	reference	Andere
 161:2	Jerusalem Talmud Nazir 7:2:7	reference	Andere
+161:3	Sifrei Devarim 39	reference	Andere
+161:3	Jerusalem Talmud Kilayim 5:8	reference	Andere
 161:3	Jerusalem Talmud Sheviit 6:1:18	reference	Andere
 161:3	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+161:3	Jerusalem Talmud Kilayim 2:1:6	reference	Andere
 161:3	Jerusalem Talmud Challah 1:1:20	reference	Andere
 161:3	Jerusalem Talmud Kilayim 1:9	reference	Andere
 161:3	Jerusalem Talmud Bava Batra 4:7	reference	Andere
 161:3	Jerusalem Talmud Shabbat 8:4	reference	Andere
+161:4	Jerusalem Talmud Ketubot 5:7:3	reference	Andere
 161:5	Jerusalem Talmud Orlah 2:1:15	reference	Andere
 161:5	Jerusalem Talmud Bikkurim 3:1:2	reference	Andere
+161:5	Sifrei Devarim 355	reference	Andere
+161:5	Jerusalem Talmud Demai 1:1:11	reference	Andere
 161:5	Jerusalem Talmud Bikkurim 3	reference	Andere
 161:5	Jerusalem Talmud Demai 2:1:3	reference	Andere
 161:5	Jerusalem Talmud Orlah 1:2:4	reference	Andere
+161:5	Jerusalem Talmud Orlah 3:4:3	reference	Andere
+161:5	Jerusalem Talmud Pesachim 1:1:17	reference	Andere
 162:2	Jerusalem Talmud Shekalim 5:1:1	reference	Andere
 162:2	Jerusalem Talmud Moed Katan 3:1:7	reference	Andere
+162:2	Jerusalem Talmud Sheviit 4:2:7	reference	Andere
+162:2	Jerusalem Talmud Sheviit 1:1:2	reference	Andere
 162:2	Jerusalem Talmud Peah 5:1:2	reference	Andere
 162:2	Jerusalem Talmud Sheviit 6:4	reference	Andere
 162:2	Jerusalem Talmud Nedarim 6:13	reference	Andere
 162:2	Jerusalem Talmud Sanhedrin 1:1	reference	Andere
 162:2	Jerusalem Talmud Kilayim 2:5	reference	Andere
+163:1	Jerusalem Talmud Sheviit 3:4:4	reference	Andere
+163:1	Sifrei Devarim 8	reference	Andere
 163:1	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
 163:1	Jerusalem Talmud Kilayim 7:6	reference	Andere
 163:2	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
 163:2	Jerusalem Talmud Kilayim 8:1:2	reference	Andere
 163:2	Jerusalem Talmud Niddah 1:4	reference	Andere
 163:2	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+163:2	Jerusalem Talmud Peah 5:3	reference	Andere
 163:2	Jerusalem Talmud Moed Katan 1:3	reference	Andere
 163:2	Jerusalem Talmud Peah 7:4	reference	Andere
 163:3	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+163:3	Jerusalem Talmud Bava Kamma 3:3	reference	Andere
+164:1	Sifrei Devarim 38	reference	Andere
+164:1	Sifrei Devarim 6	reference	Andere
+164:2	Jerusalem Talmud Bava Kamma 6:4:2	reference	Andere
 164:2	Jerusalem Talmud Demai 1:3	reference	Andere
 164:2	Jerusalem Talmud Sheviit 2:4:6	reference	Andere
+164:3	Sifrei Devarim 39	reference	Andere
 164:3	Jerusalem Talmud Sheviit 6:1:18	reference	Andere
+164:3	Sifrei Bamidbar 81	reference	Andere
 164:3	Jerusalem Talmud Moed Katan 1:1:2	reference	Andere
+164:4	Jerusalem Talmud Sheviit 2:1:4	reference	Andere
+164:4	Sifrei Devarim 6	reference	Andere
 164:4	Jerusalem Talmud Moed Katan 1:1:4	reference	Andere
 164:4	Jerusalem Talmud Sheviit 3:2	reference	Andere
+164:5	Jerusalem Talmud Peah 5:2:8	reference	Andere
+165:1	Jerusalem Talmud Sheviit 2:1:4	reference	Andere
 165:1	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
 165:1	Jerusalem Talmud Taanit 4:8	reference	Andere
+165:2	Jerusalem Talmud Bava Metzia 10:1:2	reference	Andere
+165:2	Jerusalem Talmud Sheviit 3:4:4	reference	Andere
+165:2	Jerusalem Talmud Bava Kamma 2:1:2	reference	Andere
 165:3	Jerusalem Talmud Sheviit 3:2	reference	Andere
 165:3	Jerusalem Talmud Megillah 1:2	reference	Andere
 165:3	Jerusalem Talmud Sheviit 3:1:2	reference	Andere
+166:15	Sifrei Devarim 207	reference	Andere
 166:20	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 166:20	Jerusalem Talmud Berakhot 2:4:10	reference	Andere
 166:22	Jerusalem Talmud Kilayim 3:3	reference	Andere
 166:23	Jerusalem Talmud Taanit 4:8	reference	Andere
 166:23	Jerusalem Talmud Sheviit 4:2	reference	Andere
 166:23	Jerusalem Talmud Sanhedrin 3:6	reference	Andere
+166:23	Jerusalem Talmud Kilayim 2:3	reference	Andere
 166:24	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
 166:24	Jerusalem Talmud Peah 2:2	reference	Andere
 166:25	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
 166:26	Jerusalem Talmud Sanhedrin 3:5:7	reference	Andere
 166:26	Jerusalem Talmud Sheviit 4:1:2	reference	Andere
 167:1	Jerusalem Talmud Shabbat 7:2:13	reference	Andere
+167:2	Jerusalem Talmud Sheviit 2:1:4	reference	Andere
+167:3	Sifrei Devarim 315	reference	Andere
+167:3	Sifrei Devarim 283	reference	Andere
 167:3	Jerusalem Talmud Challah 1:1:6	reference	Andere
 167:3	Jerusalem Talmud Kilayim 2:8	reference	Andere
 167:3	Jerusalem Talmud Peah 3:3	reference	Andere
 167:4	Jerusalem Talmud Sotah 5:3	reference	Andere
+167:4	Sifrei Devarim 357	reference	Andere
+167:4	Jerusalem Talmud Shabbat 9:1:2	reference	Andere
 167:4	Jerusalem Talmud Maasrot 1:1:2	reference	Andere
 167:5	Jerusalem Talmud Kilayim 3:6	reference	Andere
 167:5	Jerusalem Talmud Kilayim 2:4	reference	Andere
 167:5	Jerusalem Talmud Shabbat 3:2	reference	Andere
 167:5	Jerusalem Talmud Sheviit 2:4:6	reference	Andere
 167:5	Jerusalem Talmud Peah 2:1:1	reference	Andere
+167:5	Jerusalem Talmud Kilayim 3:1:2	reference	Andere
 167:5	Jerusalem Talmud Kilayim 1:9	reference	Andere
+167:5	Jerusalem Talmud Bava Batra 4:7	reference	Andere
 168:1	Jerusalem Talmud Peah 2:5	reference	Andere
 168:1	Jerusalem Talmud Terumot 2:2:2	reference	Andere
 168:1	Jerusalem Talmud Maaser Sheni 5:1	reference	Andere
 168:1	Jerusalem Talmud Nazir 5:1:9	reference	Andere
 168:1	Jerusalem Talmud Taanit 4:9	reference	Andere
+168:3	Jerusalem Talmud Sheviit 1:1:6	reference	Andere
 168:3	Jerusalem Talmud Sanhedrin 2:5:3	reference	Andere
 168:3	Jerusalem Talmud Kilayim 2:8:3	reference	Andere
 168:5	Jerusalem Talmud Kilayim 1:9	reference	Andere
+169:1	Jerusalem Talmud Kilayim 2:3	reference	Andere
 169:1	Jerusalem Talmud Berakhot 9:3	reference	Andere
 169:1	Jerusalem Talmud Taanit 1:3	reference	Andere
 169:1	Jerusalem Talmud Avodah Zarah 3:6	reference	Andere
+169:1	Jerusalem Talmud Maasrot 5:4	reference	Andere
+169:1	Jerusalem Talmud Peah 3:6:2	reference	Andere
 169:1	Jerusalem Talmud Demai 6:6	reference	Andere
 169:1	Jerusalem Talmud Sanhedrin 2:5	reference	Andere
 169:1	Jerusalem Talmud Peah 4:1:1	reference	Andere
 169:1	Jerusalem Talmud Sanhedrin 2:3:5	reference	Andere
+169:2	Jerusalem Talmud Horayot 3:7	reference	Andere
 169:2	Jerusalem Talmud Demai 1:3:6	reference	Andere
+169:2	Sifrei Devarim 282	reference	Andere
 169:2	Jerusalem Talmud Maasrot 5:3:2	reference	Andere
 169:2	Jerusalem Talmud Terumot 8:7	reference	Andere
+169:3	Jerusalem Talmud Eruvin 1:8:4	reference	Andere
 169:3	Jerusalem Talmud Avodah Zarah 5:5	reference	Andere
+169:3	Jerusalem Talmud Orlah 1:1:2	reference	Andere
 169:3	Jerusalem Talmud Demai 3:2	reference	Andere
+169:3	Jerusalem Talmud Peah 1:5:8	reference	Andere
 169:3	Jerusalem Talmud Peah 2:1:1	reference	Andere
+169:4	Sifrei Devarim 43	reference	Andere
 169:4	Jerusalem Talmud Peah 3:7	reference	Andere
+169:4	Sifrei Bamidbar 113	reference	Andere
 169:5	Jerusalem Talmud Maasrot 3:8	reference	Andere
 169:5	Jerusalem Talmud Shekalim 5:1:1	reference	Andere
 170:1	Jerusalem Talmud Peah 1:1:2	reference	Andere
@@ -19209,15 +19717,23 @@
 170:3	Jerusalem Talmud Peah 3:3	reference	Andere
 170:3	Jerusalem Talmud Peah 1:3:4	reference	Andere
 170:3	Jerusalem Talmud Peah 3:6:2	reference	Andere
+170:3	Jerusalem Talmud Peah 6:6:2	reference	Andere
+170:4	Jerusalem Talmud Peah 3:3	reference	Andere
+170:4	Jerusalem Talmud Peah 3:1:4	reference	Andere
 170:5	Jerusalem Talmud Peah 4:1:1	reference	Andere
 170:5	Jerusalem Talmud Bava Batra 5:1:2	reference	Andere
 170:5	Jerusalem Talmud Terumot 10:5	reference	Andere
 170:5	Jerusalem Talmud Orlah 3:1:12	reference	Andere
+170:5	Jerusalem Talmud Peah 5:2:8	reference	Andere
+170:5	Sifrei Devarim 17	reference	Andere
 170:5	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
+170:5	Sifrei Devarim 282	reference	Andere
 170:5	Jerusalem Talmud Shekalim 5:1	reference	Andere
 170:5	Jerusalem Talmud Avodah Zarah 1:5	reference	Andere
+171:2	Sifrei Devarim 43	reference	Andere
 171:2	Jerusalem Talmud Peah 1:2	reference	Andere
 171:2	Jerusalem Talmud Demai 1:3:6	reference	Andere
+171:2	Sifrei Devarim 343	reference	Andere
 171:6	Jerusalem Talmud Terumot 9:4	reference	Andere
 171:8	Jerusalem Talmud Maasrot 1:8	reference	Andere
 171:8	Jerusalem Talmud Peah 1:1:2	reference	Andere
@@ -19226,13 +19742,16 @@
 172:2	Jerusalem Talmud Kilayim 2:1:2	reference	Andere
 172:2	Jerusalem Talmud Maaser Sheni 4:6:9	reference	Andere
 172:2	Jerusalem Talmud Peah 1:4	reference	Andere
+172:2	Jerusalem Talmud Peah 3:2	reference	Andere
 172:3	Jerusalem Talmud Maasrot 3:3	reference	Andere
+172:3	Jerusalem Talmud Demai 6:1:5	reference	Andere
 172:6	Jerusalem Talmud Demai 3:2:4	reference	Andere
 172:6	Jerusalem Talmud Maaser Sheni 4:6:9	reference	Andere
 172:7	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
 172:7	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 172:7	Jerusalem Talmud Bava Batra 4:5	reference	Andere
 172:10	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
+172:10	Sifrei Devarim 316	reference	Andere
 172:10	Jerusalem Talmud Bava Batra 10:2	reference	Andere
 172:10	Jerusalem Talmud Bava Batra 3:1:2	reference	Andere
 172:13	Jerusalem Talmud Pesachim 1:1:7	reference	Andere
@@ -19250,18 +19769,26 @@
 173:3	Jerusalem Talmud Taanit 4:5:13	reference	Andere
 173:3	Jerusalem Talmud Sheviit 3:1:2	reference	Andere
 173:3	Jerusalem Talmud Sheviit 5:2	reference	Andere
+173:3	Jerusalem Talmud Maasrot 1:2:13	reference	Andere
 173:4	Jerusalem Talmud Sheviit 7:1:2	reference	Andere
+173:4	Jerusalem Talmud Maasrot 5:1:4	reference	Andere
 173:4	Jerusalem Talmud Maasrot 3:1:4	reference	Andere
 173:4	Jerusalem Talmud Demai 2:1:3	reference	Andere
 173:4	Jerusalem Talmud Terumot 2:1:2	reference	Andere
 173:4	Jerusalem Talmud Demai 2:1:15	reference	Andere
 173:4	Jerusalem Talmud Kilayim 1:7:3	reference	Andere
 173:4	Jerusalem Talmud Peah 7:3:12	reference	Andere
+173:4	Jerusalem Talmud Maasrot 1:2:13	reference	Andere
+174:4	Jerusalem Talmud Kilayim 5:3:3	reference	Andere
 174:4	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
+174:4	Jerusalem Talmud Shabbat 8:6:3	reference	Andere
 174:5	Jerusalem Talmud Shabbat 7:2:19	reference	Andere
 174:5	Jerusalem Talmud Sheviit 4:2:7	reference	Andere
+174:5	Jerusalem Talmud Bava Batra 2:4:2	reference	Andere
+174:5	Sifrei Devarim 204	reference	Andere
 174:5	Jerusalem Talmud Berakhot 2:8:4	reference	Andere
 174:5	Jerusalem Talmud Sheviit 1:5	reference	Andere
+174:5	Jerusalem Talmud Sheviit 1:1:6	reference	Andere
 175:2	Jerusalem Talmud Nazir 7:1:20	reference	Andere
 175:2	Jerusalem Talmud Sanhedrin 10:1:17	reference	Andere
 175:2	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
@@ -19271,10 +19798,14 @@
 175:4	Jerusalem Talmud Peah 7:3	reference	Andere
 175:4	Jerusalem Talmud Berakhot 2:5	reference	Andere
 175:4	Jerusalem Talmud Orlah 1:61	reference	Andere
+175:5	Sifrei Devarim 96	reference	Andere
+175:5	Sifrei Devarim 39	reference	Andere
 175:6	Jerusalem Talmud Chagigah 2:2	reference	Andere
 175:7	Jerusalem Talmud Maasrot 2:49	reference	Andere
 175:8	Jerusalem Talmud Chagigah 2:77	reference	Andere
 175:8	Jerusalem Talmud Berakhot 2:8	reference	Andere
+175:8	Sifrei Devarim 17	reference	Andere
+175:8	Sifrei Devarim 203	reference	Andere
 176:2	Jerusalem Talmud Bikkurim 1:1	reference	Andere
 176:2	Jerusalem Talmud Sheviit 2:1	reference	Andere
 176:2	Jerusalem Talmud Sheviit 1:1	reference	Andere
@@ -19282,26 +19813,35 @@
 176:2	Jerusalem Talmud Shabbat 7:10	reference	Andere
 176:3	Jerusalem Talmud Orlah 1:61	reference	Andere
 176:3	Jerusalem Talmud Orlah 1:1	reference	Andere
+176:3	Sifrei Devarim 195	reference	Andere
 176:3	Jerusalem Talmud Sheviit 1:5	reference	Andere
 176:3	Jerusalem Talmud Megillah 1:7	reference	Andere
+176:3	Sifrei Devarim 60	reference	Andere
 176:4	Jerusalem Talmud Orlah 1:61	reference	Andere
+176:4	Sifrei Devarim 317	reference	Andere
 176:5	Jerusalem Talmud Yevamot 15:15	reference	Andere
 176:7	Jerusalem Talmud Sheviit 2:33	reference	Andere
 176:7	Jerusalem Talmud Shabbat 7:10	reference	Andere
 176:7	Jerusalem Talmud Maaser Sheni 5:55	reference	Andere
+176:8	Sifrei Devarim 301	reference	Andere
 176:8	Jerusalem Talmud Sheviit 5:1	reference	Andere
 176:8	Jerusalem Talmud Peah 7:3	reference	Andere
 176:8	Jerusalem Talmud Maasrot 1:1	reference	Andere
+176:8	Sifrei Devarim 306	reference	Andere
 176:9	Jerusalem Talmud Maasrot 1:1	reference	Andere
 176:9	Jerusalem Talmud Demai 1:1	reference	Andere
 176:9	Jerusalem Talmud Sheviit 5:1	reference	Andere
 176:9	Jerusalem Talmud Peah 3:2	reference	Andere
 176:10	Jerusalem Talmud Sheviit 1:33	reference	Andere
+177:3	Sifrei Devarim 345	reference	Andere
+177:3	Sifrei Devarim 316	reference	Andere
 177:3	Jerusalem Talmud Peah 7:20	reference	Andere
 177:4	Jerusalem Talmud Peah 7:20	reference	Andere
+178:1	Sifrei Devarim 284	reference	Andere
 178:2	Jerusalem Talmud Maaser Sheni 4:55	reference	Andere
 178:3	Jerusalem Talmud Maasrot 5:51	reference	Andere
 178:3	Jerusalem Talmud Maaser Sheni 4:55	reference	Andere
+178:3	Sifrei Devarim 284	reference	Andere
 179:1	Jerusalem Talmud Peah 5:2	reference	Andere
 179:2	Jerusalem Talmud Sheviit 8:5	reference	Andere
 179:10	Jerusalem Talmud Berakhot 2:1	reference	Andere
@@ -19310,7 +19850,9 @@
 179:11	Jerusalem Talmud Sheviit 8:5	reference	Andere
 179:15	Jerusalem Talmud Sheviit 4:1	reference	Andere
 180:1	Jerusalem Talmud Maasrot 2:50	reference	Andere
+180:1	Sifrei Bamidbar 121	reference	Andere
 181:1	Jerusalem Talmud Sheviit 7:37	reference	Andere
+182:2	Sifrei Devarim 230	reference	Andere
 182:2	Jerusalem Talmud Bava Batra 9:17	reference	Andere
 182:2	Jerusalem Talmud Berakhot 3:6	reference	Andere
 182:2	Jerusalem Talmud Shabbat 15:3	reference	Andere
@@ -19318,11 +19860,14 @@
 182:3	Jerusalem Talmud Maasrot 2:49	reference	Andere
 182:3	Jerusalem Talmud Berakhot 2:5	reference	Andere
 182:3	Jerusalem Talmud Shabbat 15:3	reference	Andere
+182:4	Sifrei Devarim 180	reference	Andere
 182:4	Jerusalem Talmud Makkot 2:7	reference	Andere
 182:4	Jerusalem Talmud Eruvin 1:19	reference	Andere
 182:4	Jerusalem Talmud Kilayim 7:30	reference	Andere
+182:4	Sifrei Devarim 284	reference	Andere
 182:4	Jerusalem Talmud Peah 4:1	reference	Andere
 183:1	Jerusalem Talmud Bikkurim 1:63	reference	Andere
+183:1	Sifrei Devarim 230	reference	Andere
 183:1	Jerusalem Talmud Demai 1:1	reference	Andere
 183:2	Jerusalem Talmud Yevamot 15:14	reference	Andere
 183:2	Jerusalem Talmud Shabbat 7:10	reference	Andere
@@ -19334,6 +19879,7 @@
 184:2	Jerusalem Talmud Avodah Zarah 4:44	reference	Andere
 184:4	Jerusalem Talmud Terumot 2:41	reference	Andere
 184:4	Jerusalem Talmud Avodah Zarah 4:44	reference	Andere
+184:4	Sifrei Bamidbar 121	reference	Andere
 184:4	Jerusalem Talmud Demai 5:5	reference	Andere
 185:1	Jerusalem Talmud Avodah Zarah 2:4	reference	Andere
 185:1	Jerusalem Talmud Moed Katan 2:2	reference	Andere
@@ -19350,6 +19896,7 @@
 186:3	Jerusalem Talmud Yoma 4:5	reference	Andere
 186:4	Jerusalem Talmud Shabbat 8:1	reference	Andere
 186:4	Jerusalem Talmud Terumot 8:5	reference	Andere
+186:4	Sifrei Bamidbar 23	reference	Andere
 186:4	Jerusalem Talmud Maasrot 3:8	reference	Andere
 186:4	Jerusalem Talmud Terumot 8:45	reference	Andere
 186:4	Jerusalem Talmud Bikkurim 1:3	reference	Andere
@@ -19363,7 +19910,9 @@
 188:2	Jerusalem Talmud Nazir 2:1	reference	Andere
 188:2	Jerusalem Talmud Terumot 2:41	reference	Andere
 188:2	Jerusalem Talmud Sheviit 7:37	reference	Andere
+188:3	Sifrei Devarim 316	reference	Andere
 188:3	Jerusalem Talmud Maasrot 2:49	reference	Andere
+188:3	Sifrei Devarim 197	reference	Andere
 188:3	Jerusalem Talmud Peah 7:3	reference	Andere
 188:3	Jerusalem Talmud Sotah 1:8	reference	Andere
 189:1	Jerusalem Talmud Maasrot 2:50	reference	Andere
@@ -19382,10 +19931,13 @@
 191:3	Jerusalem Talmud Rosh Hashanah 1:57	reference	Andere
 191:4	Jerusalem Talmud Nedarim 11:42	reference	Andere
 191:4	Jerusalem Talmud Gittin 4:46	reference	Andere
+191:4	Sifrei Devarim 278	reference	Andere
+192:4	Sifrei Devarim 258	reference	Andere
 192:4	Jerusalem Talmud Peah 7:4	reference	Andere
 192:4	Jerusalem Talmud Shabbat 7:2	reference	Andere
 192:7	Jerusalem Talmud Shabbat 12:13	reference	Andere
 192:8	Jerusalem Talmud Shabbat 7:10	reference	Andere
+193:1	Sifrei Bamidbar 16	reference	Andere
 193:1	Jerusalem Talmud Megillah 1:71	reference	Andere
 193:1	Jerusalem Talmud Shabbat 8:11	reference	Andere
 193:2	Jerusalem Talmud Megillah 1:71	reference	Andere
@@ -19415,18 +19967,21 @@
 196:2	Jerusalem Talmud Sukkah 1:52	reference	Andere
 196:2	Jerusalem Talmud Shabbat 3:6	reference	Andere
 196:2	Jerusalem Talmud Avodah Zarah 2:1	reference	Andere
+196:2	Sifrei Bamidbar 158	reference	Andere
 197:2	Jerusalem Talmud Shabbat 7:10	reference	Andere
 197:2	Jerusalem Talmud Berakhot 3:6	reference	Andere
 197:2	Jerusalem Talmud Shabbat 2:5	reference	Andere
 197:3	Jerusalem Talmud Pesachim 1:1	reference	Andere
 197:3	Jerusalem Talmud Terumot 8:45	reference	Andere
 198:9	Jerusalem Talmud Avodah Zarah 3:1	reference	Andere
+198:10	Sifrei Bamidbar 49	reference	Andere
 199:3	Jerusalem Talmud Niddah 2:50	reference	Andere
 199:5	Jerusalem Talmud Sukkah 4:54	reference	Andere
 200:2	Jerusalem Talmud Bava Kamma 3:2	reference	Andere
 200:2	Jerusalem Talmud Nedarim 1:37	reference	Andere
 200:2	Jerusalem Talmud Terumot 11:48	reference	Andere
 200:3	Jerusalem Talmud Shabbat 7:10	reference	Andere
+200:6	Sifrei Bamidbar 126	reference	Andere
 201:2	Jerusalem Talmud Shabbat 7:4	reference	Andere
 201:3	Jerusalem Talmud Niddah 2:50	reference	Andere
 202:2	Jerusalem Talmud Terumot 8:45	reference	Andere
@@ -19437,7 +19992,9 @@
 203:2	Jerusalem Talmud Terumot 8:45	reference	Andere
 203:2	Jerusalem Talmud Shabbat 1:4	reference	Andere
 203:2	Jerusalem Talmud Bava Kamma 3:3	reference	Andere
+203:3	Sifrei Bamidbar 60	reference	Andere
 203:3	Jerusalem Talmud Kiddushin 1:4	reference	Andere
+203:3	Sifrei Bamidbar 158	reference	Andere
 203:3	Jerusalem Talmud Peah 7:3	reference	Andere
 203:3	Jerusalem Talmud Nedarim 6:39	reference	Andere
 203:3	Jerusalem Talmud Sheviit 9:39	reference	Andere
@@ -19446,12 +20003,16 @@
 203:3	Jerusalem Talmud Demai 6:1	reference	Andere
 203:3	Jerusalem Talmud Megillah 4:1	reference	Andere
 204:5	Jerusalem Talmud Avodah Zarah 3:42	reference	Andere
+205:2	Sifrei Bamidbar 61	reference	Andere
 205:3	Jerusalem Talmud Shabbat 2:2	reference	Andere
 205:3	Jerusalem Talmud Terumot 8:45	reference	Andere
 205:4	Jerusalem Talmud Pesachim 6:1	reference	Andere
 205:4	Jerusalem Talmud Sotah 2:1	reference	Andere
 205:4	Jerusalem Talmud Bava Batra 2:13	reference	Andere
+205:5	Sifrei Bamidbar 160	reference	Andere
 205:5	Jerusalem Talmud Eruvin 8:28	reference	Andere
+205:5	Sifrei Bamidbar 158	reference	Andere
+205:5	Sifrei Bamidbar 61	reference	Andere
 205:5	Jerusalem Talmud Shabbat 6:8	reference	Andere
 205:6	Jerusalem Talmud Shabbat 7:10	reference	Andere
 205:6	Jerusalem Talmud Avodah Zarah 3:43	reference	Andere
@@ -19461,12 +20022,19 @@
 206:3	Jerusalem Talmud Chagigah 2:1	reference	Andere
 207:1	Jerusalem Talmud Berakhot 1:2	reference	Andere
 207:1	Jerusalem Talmud Sotah 9:24	reference	Andere
+208:1	Sifrei Bamidbar 44	reference	Andere
 208:1	Jerusalem Talmud Sotah 1:17	reference	Andere
 208:1	Jerusalem Talmud Shabbat 6:8	reference	Andere
+208:1	Sifrei Devarim 337	reference	Andere
 208:1	Jerusalem Talmud Nedarim 4:1	reference	Andere
 208:1	Jerusalem Talmud Chagigah 3:78	reference	Andere
+208:1	Sifrei Devarim 308	reference	Andere
 208:1	Jerusalem Talmud Megillah 4:75	reference	Andere
+208:1	Sifrei Devarim 192	reference	Andere
+208:1	Sifrei Bamidbar 158	reference	Andere
+208:1	Sifrei Devarim 122	reference	Andere
 208:1	Jerusalem Talmud Taanit 4:69	reference	Andere
+208:1	Sifrei Bamidbar 72	reference	Andere
 208:1	Jerusalem Talmud Megillah 1:71	reference	Andere
 208:1	Jerusalem Talmud Bava Metzia 2:2	reference	Andere
 209:6	Jerusalem Talmud Megillah 3:6	reference	Andere
@@ -19480,13 +20048,22 @@
 209:9	Jerusalem Talmud Sotah 1:10:3	reference	Andere
 209:10	Jerusalem Talmud Yoma 5:3	reference	Andere
 209:10	Jerusalem Talmud Berakhot 1:1:15	reference	Andere
+209:11	Sifrei Devarim 171	reference	Andere
 209:11	Jerusalem Talmud Berakhot 1:1:15	reference	Andere
 209:14	Jerusalem Talmud Berakhot 2:7	reference	Andere
+209:14	Sifrei Bamidbar 84	reference	Andere
 210:1	Jerusalem Talmud Demai 1:3	reference	Andere
 210:1	Jerusalem Talmud Shabbat 7:1:2	reference	Andere
 210:1	Jerusalem Talmud Yevamot 8:3	reference	Andere
+210:1	Sifrei Devarim 53	reference	Andere
+210:2	Sifrei Devarim 53	reference	Andere
+210:2	Sifrei Devarim 161	reference	Andere
+210:2	Sifrei Devarim 26	reference	Andere
+210:2	Sifrei Devarim 20	reference	Andere
 210:2	Jerusalem Talmud Terumot 8	reference	Andere
 210:2	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
+210:2	Jerusalem Talmud Eruvin 4:4:2	reference	Andere
+210:2	Sifrei Devarim 229	reference	Andere
 210:2	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
 210:2	Jerusalem Talmud Bikkurim 1:1:5	reference	Andere
 210:2	Jerusalem Talmud Berakhot 2:9:2	reference	Andere
@@ -19499,30 +20076,44 @@
 210:4	Jerusalem Talmud Demai 2:1:3	reference	Andere
 210:4	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
 210:5	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
+210:5	Sifrei Bamidbar 131	reference	Andere
 210:5	Jerusalem Talmud Demai 2:1:3	reference	Andere
 210:5	Jerusalem Talmud Terumot 8:3:29	reference	Andere
+210:5	Jerusalem Talmud Maasrot 2:1:8	reference	Andere
 211:6	Jerusalem Talmud Eruvin 2:4:2	reference	Andere
 212:6	Jerusalem Talmud Taanit 3:4:6	reference	Andere
 212:6	Jerusalem Talmud Beitzah 5:2	reference	Andere
+214:2	Sifrei Devarim 355	reference	Andere
 214:2	Jerusalem Talmud Berakhot 4:1:22	reference	Andere
 214:3	Jerusalem Talmud Bava Metzia 6:3	reference	Andere
+214:3	Sifrei Devarim 94	reference	Andere
+214:3	Jerusalem Talmud Demai 1:3:6	reference	Andere
 214:3	Jerusalem Talmud Berakhot 4:1:22	reference	Andere
 214:3	Jerusalem Talmud Berakhot 9:2:9	reference	Andere
 215:2	Jerusalem Talmud Taanit 4:5:13	reference	Andere
+215:5	Jerusalem Talmud Bava Metzia 6:1:4	reference	Andere
 215:6	Jerusalem Talmud Kilayim 8:1:11	reference	Andere
 215:6	Jerusalem Talmud Taanit 4:5:13	reference	Andere
+215:6	Jerusalem Talmud Bava Kamma 1:1:2	reference	Andere
 215:6	Jerusalem Talmud Shabbat 3:3:3	reference	Andere
+215:6	Sifrei Devarim 230	reference	Andere
+215:7	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
+215:7	Sifrei Devarim 231	reference	Andere
 216:2	Jerusalem Talmud Kiddushin 4	reference	Andere
 216:4	Jerusalem Talmud Shabbat 4:2:5	reference	Andere
+216:4	Jerusalem Talmud Bava Batra 5:1:2	reference	Andere
 216:6	Jerusalem Talmud Bava Batra 5:1:2	reference	Andere
 216:6	Jerusalem Talmud Shabbat 9:2	reference	Andere
 216:6	Jerusalem Talmud Berakhot 9:1:19	reference	Andere
+216:6	Sifrei Devarim 346	reference	Andere
 216:6	Jerusalem Talmud Eruvin 1:6:2	reference	Andere
 216:11	Jerusalem Talmud Shabbat 2:5:9	reference	Andere
+216:13	Jerusalem Talmud Bava Kamma 3:4:5	reference	Andere
 216:14	Jerusalem Talmud Challah 4:4:13	reference	Andere
 216:16	Jerusalem Talmud Bava Metzia 4:9	reference	Andere
 216:16	Jerusalem Talmud Sukkah 2:5	reference	Andere
 216:16	Jerusalem Talmud Taanit 4:5:17	reference	Andere
+216:17	Sifrei Devarim 6	reference	Andere
 216:18	Jerusalem Talmud Shabbat 2:5:9	reference	Andere
 216:19	Jerusalem Talmud Moed Katan 2:3	reference	Andere
 216:19	Jerusalem Talmud Shabbat 2:1:2	reference	Andere
@@ -19531,13 +20122,17 @@
 216:19	Jerusalem Talmud Berakhot 9:1:19	reference	Andere
 216:19	Jerusalem Talmud Bava Metzia 6:4	reference	Andere
 216:19	Jerusalem Talmud Yoma 3:7:8	reference	Andere
+216:19	Sifrei Devarim 354	reference	Andere
 216:19	Jerusalem Talmud Shabbat 2:5:9	reference	Andere
 216:20	Jerusalem Talmud Shabbat 13:5	reference	Andere
 216:20	Jerusalem Talmud Beitzah 3:1:2	reference	Andere
+216:22	Jerusalem Talmud Challah 2:1:7	reference	Andere
 216:23	Jerusalem Talmud Orlah 3:1:12	reference	Andere
 216:23	Jerusalem Talmud Avodah Zarah 3:15	reference	Andere
 216:23	Jerusalem Talmud Bava Metzia 6:1:4	reference	Andere
+217:4	Jerusalem Talmud Berakhot 9:2	reference	Andere
 217:4	Jerusalem Talmud Yoma 5:3	reference	Andere
+217:5	Sifrei Devarim 315	reference	Andere
 218:3	Jerusalem Talmud Megillah 4:1:11	reference	Andere
 218:3	Jerusalem Talmud Bava Batra 9:2	reference	Andere
 218:3	Jerusalem Talmud Sheviit 5	reference	Andere
@@ -19549,52 +20144,67 @@
 218:6	Jerusalem Talmud Bava Kamma 4:1:2	reference	Andere
 218:6	Jerusalem Talmud Challah 3:4:3	reference	Andere
 219:2	Jerusalem Talmud Avodah Zarah 1:1:3	reference	Andere
+219:2	Sifrei Devarim 306	reference	Andere
 219:2	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
 219:3	Jerusalem Talmud Shabbat 1	reference	Andere
 219:3	Jerusalem Talmud Avodah Zarah 5	reference	Andere
+219:3	Sifrei Bamidbar 159	reference	Andere
 219:3	Jerusalem Talmud Nedarim 4:9	reference	Andere
 219:3	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 219:3	Jerusalem Talmud Sanhedrin 6:7:3	reference	Andere
 219:3	Jerusalem Talmud Yevamot 12:2:3	reference	Andere
 219:3	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
+220:2	Sifrei Devarim 177	reference	Andere
+220:2	Jerusalem Talmud Taanit 3:4:6	reference	Andere
+220:2	Sifrei Devarim 26	reference	Andere
 220:3	Jerusalem Talmud Bava Batra 2:1:2	reference	Andere
 220:3	Jerusalem Talmud Yevamot 12:2:3	reference	Andere
 220:3	Jerusalem Talmud Sheviit 7:4	reference	Andere
 220:3	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
 220:3	Jerusalem Talmud Bava Batra 2:3	reference	Andere
 220:3	Jerusalem Talmud Berakhot 8:3:5	reference	Andere
+220:3	Jerusalem Talmud Bava Kamma 6:4:2	reference	Andere
+220:3	Jerusalem Talmud Terumot 11:5:4	reference	Andere
+220:3	Jerusalem Talmud Demai 2:4	reference	Andere
 220:3	Jerusalem Talmud Berakhot 6:1:2	reference	Andere
 220:3	Jerusalem Talmud Bava Metzia 5:5	reference	Andere
 220:3	Jerusalem Talmud Demai 2:2	reference	Andere
 220:3	Jerusalem Talmud Peah 1:1	reference	Andere
 220:3	Jerusalem Talmud Berakhot 9:1:31	reference	Andere
 220:3	Jerusalem Talmud Taanit 4:5:13	reference	Andere
+220:3	Sifrei Devarim 105	reference	Andere
 220:3	Jerusalem Talmud Peah 1:3:4	reference	Andere
 220:3	Jerusalem Talmud Peah 1:5	reference	Andere
 220:3	Jerusalem Talmud Taanit 1:2	reference	Andere
 220:3	Jerusalem Talmud Megillah 3:4:3	reference	Andere
 220:3	Jerusalem Talmud Shabbat 6:1:11	reference	Andere
 220:3	Jerusalem Talmud Sukkah 2:4:4	reference	Andere
+220:3	Sifrei Bamidbar 131	reference	Andere
 220:3	Jerusalem Talmud Demai 4:1:6	reference	Andere
 220:6	Jerusalem Talmud Sheviit 7:4	reference	Andere
 220:10	Jerusalem Talmud Kilayim 2:1:2	reference	Andere
 220:10	Jerusalem Talmud Demai 2:1	reference	Andere
+220:10	Sifrei Devarim 36	reference	Andere
 220:10	Jerusalem Talmud Sheviit 6:1:6	reference	Andere
 220:10	Jerusalem Talmud Yevamot 7:2	reference	Andere
 220:10	Jerusalem Talmud Bava Metzia 5:8	reference	Andere
+220:11	Sifrei Bamidbar 131	reference	Andere
 221:1	Jerusalem Talmud Pesachim 4:1:7	reference	Andere
 221:2	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
 221:2	Jerusalem Talmud Kiddushin 3:1:2	reference	Andere
 221:2	Jerusalem Talmud Bava Metzia 5:8	reference	Andere
+221:2	Sifrei Devarim 295	reference	Andere
 221:2	Jerusalem Talmud Peah 8:9	reference	Andere
 221:3	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
 221:3	Jerusalem Talmud Berakhot 9:1:2	reference	Andere
 221:3	Jerusalem Talmud Bava Metzia 5:8	reference	Andere
+221:4	Sifrei Devarim 13	reference	Andere
 221:5	Jerusalem Talmud Moed Katan 2:2:2	reference	Andere
 221:5	Jerusalem Talmud Demai 2:1:3	reference	Andere
 221:5	Jerusalem Talmud Kiddushin 3:3:3	reference	Andere
 221:6	Jerusalem Talmud Maaser Sheni 4:4:6	reference	Andere
 222:1	Jerusalem Talmud Bava Batra 5:11	reference	Andere
+222:1	Sifrei Devarim 294	reference	Andere
 222:1	Jerusalem Talmud Demai 2:1:3	reference	Andere
 222:3	Jerusalem Talmud Avodah Zarah 1:4	reference	Andere
 222:3	Jerusalem Talmud Bava Metzia 6:6	reference	Andere
@@ -19604,48 +20214,78 @@
 222:3	Jerusalem Talmud Bava Batra 8:8	reference	Andere
 222:3	Jerusalem Talmud Kiddushin 4:7	reference	Andere
 223:1	Jerusalem Talmud Bava Metzia 5:8	reference	Andere
+223:1	Jerusalem Talmud Sanhedrin 10:2:14	reference	Andere
+223:5	Sifrei Devarim 295	reference	Andere
 223:5	Jerusalem Talmud Ketubot 8:5:2	reference	Andere
 223:5	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
+223:6	Sifrei Devarim 232	reference	Andere
+223:7	Jerusalem Talmud Avodah Zarah 3:1:1	reference	Andere
 223:7	Jerusalem Talmud Bava Metzia 2:1:2	reference	Andere
 223:10	Jerusalem Talmud Ketubot 4:14	reference	Andere
 223:12	Jerusalem Talmud Kilayim 9:3:10	reference	Andere
 223:12	Jerusalem Talmud Maaser Sheni 4:1:2	reference	Andere
+224:3	Jerusalem Talmud Sheviit 8:1:4	reference	Andere
+224:3	Jerusalem Talmud Terumot 1:7	reference	Andere
+224:3	Sifrei Devarim 294	reference	Andere
 224:3	Jerusalem Talmud Chagigah 1:2	reference	Andere
 224:4	Jerusalem Talmud Sukkah 1:1:2	reference	Andere
+224:5	Jerusalem Talmud Eruvin 5:2:3	reference	Andere
 224:5	Jerusalem Talmud Bava Batra 7:1:2	reference	Andere
+224:5	Sifrei Devarim 6	reference	Andere
 224:5	Jerusalem Talmud Bava Metzia 9:1:2	reference	Andere
 225:9	Jerusalem Talmud Shekalim 6:6	reference	Andere
+225:13	Sifrei Devarim 222	reference	Andere
+225:13	Jerusalem Talmud Yoma 3:1:2	reference	Andere
 226:1	Jerusalem Talmud Sotah 5:5	reference	Andere
+227:1	Sifrei Bamidbar 44	reference	Andere
+227:1	Sifrei Bamidbar 42	reference	Andere
+227:1	Jerusalem Talmud Eruvin 1:5	reference	Andere
 227:1	Jerusalem Talmud Yoma 1:1:5	reference	Andere
 227:5	Jerusalem Talmud Terumot 5:5	reference	Andere
+227:6	Sifrei Devarim 294	reference	Andere
 227:6	Jerusalem Talmud Challah 2:5	reference	Andere
+227:6	Jerusalem Talmud Sotah 1:8:4	reference	Andere
 227:6	Jerusalem Talmud Shabbat 8:1:2	reference	Andere
+227:8	Jerusalem Talmud Terumot 10:2:6	reference	Andere
 227:13	Jerusalem Talmud Sanhedrin 10:1:8	reference	Andere
 227:13	Jerusalem Talmud Peah 7:4	reference	Andere
 227:13	Jerusalem Talmud Sotah 9:13	reference	Andere
 227:14	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
+227:15	Jerusalem Talmud Sotah 1:7	reference	Andere
+227:18	Jerusalem Talmud Bava Metzia 6:1:4	reference	Andere
 227:22	Jerusalem Talmud Sotah 5:5	reference	Andere
 227:24	Jerusalem Talmud Pesachim 10:1:7	reference	Andere
 227:24	Jerusalem Talmud Shabbat 8:1:2	reference	Andere
 227:24	Jerusalem Talmud Shekalim 3:1:2	reference	Andere
 227:25	Jerusalem Talmud Shekalim 6:1:2	reference	Andere
+228:2	Sifrei Devarim 294	reference	Andere
 228:5	Jerusalem Talmud Megillah 3:8	reference	Andere
+228:5	Sifrei Devarim 294	reference	Andere
+228:9	Sifrei Devarim 317	reference	Andere
 228:9	Jerusalem Talmud Bava Kamma 8:8	reference	Andere
 228:9	Jerusalem Talmud Berakhot 2:8:4	reference	Andere
 228:9	Jerusalem Talmud Ketubot 5:8	reference	Andere
 228:9	Jerusalem Talmud Terumot 10:7	reference	Andere
 228:10	Jerusalem Talmud Sanhedrin 1:4:9	reference	Andere
 228:12	Jerusalem Talmud Taanit 4:5:2	reference	Andere
+228:15	Jerusalem Talmud Sanhedrin 8:2	reference	Andere
 229:2	Jerusalem Talmud Maaser Sheni 1:2	reference	Andere
+229:3	Sifrei Devarim 238	reference	Andere
 229:3	Jerusalem Talmud Kiddushin 1:3	reference	Andere
 229:4	Jerusalem Talmud Shekalim 6:1:2	reference	Andere
 229:5	Jerusalem Talmud Kiddushin 1:1:20	reference	Andere
+229:5	Sifrei Devarim 166	reference	Andere
 229:5	Jerusalem Talmud Ketubot 1:2:2	reference	Andere
 229:6	Jerusalem Talmud Kiddushin 1:1:20	reference	Andere
+229:7	Jerusalem Talmud Gittin 5:6:5	reference	Andere
 229:7	Jerusalem Talmud Kiddushin 2:5	reference	Andere
 229:7	Jerusalem Talmud Shekalim 2:4	reference	Andere
 229:8	Jerusalem Talmud Kiddushin 1:1:11	reference	Andere
 229:9	Jerusalem Talmud Kiddushin 1:1:20	reference	Andere
+229:9	Sifrei Devarim 295	reference	Andere
+229:13	Jerusalem Talmud Kiddushin 1:1:20	reference	Andere
+230:1	Jerusalem Talmud Sanhedrin 4:3:2	reference	Andere
+230:1	Sifrei Devarim 107	reference	Andere
 230:1	Jerusalem Talmud Megillah 1:13	reference	Andere
 230:1	Jerusalem Talmud Maaser Sheni 1:2	reference	Andere
 230:1	Jerusalem Talmud Berakhot 2:5	reference	Andere
@@ -19653,14 +20293,20 @@
 231:1	Jerusalem Talmud Megillah 1:6	reference	Andere
 231:1	Jerusalem Talmud Bava Metzia 4:1:2	reference	Andere
 231:1	Jerusalem Talmud Kilayim 7:4	reference	Andere
+231:1	Sifrei Devarim 13	reference	Andere
 231:1	Jerusalem Talmud Sanhedrin 3:13	reference	Andere
+231:1	Jerusalem Talmud Shabbat 1:2:11	reference	Andere
 231:2	Jerusalem Talmud Horayot 3:5:8	reference	Andere
 231:2	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
+231:2	Sifrei Devarim 306	reference	Andere
+232:1	Sifrei Devarim 107	reference	Andere
 232:1	Jerusalem Talmud Bava Metzia 3:12	reference	Andere
 232:1	Jerusalem Talmud Sanhedrin 5:1:7	reference	Andere
 232:1	Jerusalem Talmud Avodah Zarah 3:6	reference	Andere
 232:1	Jerusalem Talmud Kiddushin 1:5:9	reference	Andere
+232:1	Jerusalem Talmud Berakhot 2:3:2	reference	Andere
 232:1	Jerusalem Talmud Bava Metzia 2	reference	Andere
+232:1	Sifrei Bamidbar 1	reference	Andere
 232:1	Jerusalem Talmud Peah 1:1:20	reference	Andere
 232:1	Jerusalem Talmud Shabbat 16:1:3	reference	Andere
 232:2	Jerusalem Talmud Taanit 2:6	reference	Andere
@@ -19676,18 +20322,27 @@
 234:1	Jerusalem Talmud Terumot 8:4:5	reference	Andere
 234:1	Jerusalem Talmud Berakhot 8:6	reference	Andere
 234:1	Jerusalem Talmud Avodah Zarah 1:1:2	reference	Andere
+234:2	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
 234:3	Jerusalem Talmud Berakhot 1:1:15	reference	Andere
 234:3	Jerusalem Talmud Yoma 3:1:2	reference	Andere
 234:3	Jerusalem Talmud Berakhot 1:5	reference	Andere
+234:3	Jerusalem Talmud Berakhot 1:1:31	reference	Andere
+234:3	Jerusalem Talmud Berakhot 1:2:7	reference	Andere
 234:5	Jerusalem Talmud Moed Katan 3:5:21	reference	Andere
+234:6	Jerusalem Talmud Yoma 3:9:6	reference	Andere
 235:7	Jerusalem Talmud Maasrot 3:2:3	reference	Andere
+235:8	Jerusalem Talmud Pesachim 9:7	reference	Andere
 235:8	Jerusalem Talmud Sanhedrin 2:3:5	reference	Andere
 235:9	Jerusalem Talmud Shabbat 12:3	reference	Andere
 235:9	Jerusalem Talmud Peah 1:1:39	reference	Andere
+235:9	Jerusalem Talmud Shevuot 1:1:3	reference	Andere
 235:9	Jerusalem Talmud Berakhot 2:5	reference	Andere
 236:2	Jerusalem Talmud Taanit 1:1:5	reference	Andere
+236:2	Jerusalem Talmud Ketubot 7:1:2	reference	Andere
+236:3	Jerusalem Talmud Gittin 7:1:2	reference	Andere
 236:3	Jerusalem Talmud Nedarim 1:1:7	reference	Andere
 236:3	Jerusalem Talmud Terumot 1:1:5	reference	Andere
+236:3	Sifrei Bamidbar 22	reference	Andere
 236:3	Jerusalem Talmud Nedarim 1:1	reference	Andere
 236:3	Jerusalem Talmud Ketubot 12:1	reference	Andere
 236:4	Jerusalem Talmud Shabbat 2:6	reference	Andere
@@ -19701,16 +20356,21 @@
 236:6	Jerusalem Talmud Berakhot 1:8	reference	Andere
 236:6	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
 236:7	Jerusalem Talmud Sanhedrin 7:1:2	reference	Andere
+236:8	Sifrei Bamidbar 131	reference	Andere
+236:9	Sifrei Devarim 308	reference	Andere
 236:9	Jerusalem Talmud Avodah Zarah 1:4:2	reference	Andere
 237:1	Jerusalem Talmud Berakhot 2:1	reference	Andere
 237:1	Jerusalem Talmud Moed Katan 3:4	reference	Andere
 237:1	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
+237:2	Jerusalem Talmud Sheviit 4:2:7	reference	Andere
 237:2	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
 237:2	Jerusalem Talmud Berakhot 2:1:8	reference	Andere
 237:2	Jerusalem Talmud Shekalim 2:7	reference	Andere
 237:4	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
 238:2	Jerusalem Talmud Demai 4:6	reference	Andere
 238:2	Jerusalem Talmud Avodah Zarah 1:3	reference	Andere
+238:3	Jerusalem Talmud Maasrot 4:1:4	reference	Andere
+238:3	Jerusalem Talmud Maaser Sheni 5:2	reference	Andere
 238:4	Jerusalem Talmud Maasrot 5:1:1	reference	Andere
 238:4	Jerusalem Talmud Demai 3:1:2	reference	Andere
 238:4	Jerusalem Talmud Demai 1:3	reference	Andere
@@ -19729,71 +20389,120 @@
 239:3	Jerusalem Talmud Sotah 9:11	reference	Andere
 239:3	Jerusalem Talmud Gittin 3:7	reference	Andere
 239:3	Jerusalem Talmud Berakhot 9:1:19	reference	Andere
+240:1	Sifrei Devarim 32	reference	Andere
 240:1	Jerusalem Talmud Terumot 11:4:4	reference	Andere
 240:1	Jerusalem Talmud Terumot 10:2:6	reference	Andere
 240:1	Jerusalem Talmud Demai 4:3	reference	Andere
+240:2	Midrash Tehillim 23:3	reference	Andere
+241:3	Jerusalem Talmud Demai 2:2	reference	Andere
+241:3	Jerusalem Talmud Peah 8:1:2	reference	Andere
+241:3	Jerusalem Talmud Eruvin 8:1:2	reference	Andere
+241:3	Jerusalem Talmud Shabbat 15:3:3	reference	Andere
+241:4	Jerusalem Talmud Shabbat 15:3:3	reference	Andere
 241:4	Jerusalem Talmud Pesachim 10:1:2	reference	Andere
 241:5	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
 241:6	Jerusalem Talmud Berakhot 4:1:8	reference	Andere
 241:6	Jerusalem Talmud Sanhedrin 3:9	reference	Andere
 241:7	Jerusalem Talmud Shabbat 1:1:2	reference	Andere
+241:7	Jerusalem Talmud Taanit 4:10	reference	Andere
+241:7	Jerusalem Talmud Taanit 4:6:4	reference	Andere
+241:7	Sifrei Devarim 354	reference	Andere
 241:8	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 241:8	Jerusalem Talmud Maasrot 3:2:3	reference	Andere
 241:8	Jerusalem Talmud Taanit 4:10	reference	Andere
+241:9	Jerusalem Talmud Bava Kamma 8:1:2	reference	Andere
+242:2	Jerusalem Talmud Berakhot 7:1:2	reference	Andere
 242:2	Jerusalem Talmud Berakhot 7:6	reference	Andere
 242:5	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
+242:5	Jerusalem Talmud Pesachim 9:1:6	reference	Andere
+242:6	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
+242:7	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
+243:2	Jerusalem Talmud Demai 2:1:15	reference	Andere
 243:2	Jerusalem Talmud Terumot 8:7	reference	Andere
+243:4	Jerusalem Talmud Berakhot 6:6:2	reference	Andere
+243:5	Jerusalem Talmud Demai 4:1:6	reference	Andere
+243:5	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+243:6	Jerusalem Talmud Berakhot 8:4	reference	Andere
 243:6	Jerusalem Talmud Maasrot 4:1:4	reference	Andere
 243:6	Jerusalem Talmud Pesachim 10:1:2	reference	Andere
 243:6	Jerusalem Talmud Taanit 4:2:6	reference	Andere
+243:6	Jerusalem Talmud Berakhot 3:1:8	reference	Andere
 243:9	Jerusalem Talmud Taanit 4:2:6	reference	Andere
+243:10	Jerusalem Talmud Chagigah 2:1:2	reference	Andere
+243:11	Jerusalem Talmud Berakhot 8:1:7	reference	Andere
 243:11	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
 243:12	Jerusalem Talmud Shabbat 4:1:2	reference	Andere
 243:12	Jerusalem Talmud Shabbat 17:1	reference	Andere
 243:12	Jerusalem Talmud Sanhedrin 3:9	reference	Andere
 243:12	Jerusalem Talmud Demai 3:1:2	reference	Andere
+243:12	Jerusalem Talmud Demai 2:2	reference	Andere
 243:13	Jerusalem Talmud Challah 1:1:6	reference	Andere
 243:14	Jerusalem Talmud Berakhot 6:1:2	reference	Andere
 243:14	Jerusalem Talmud Demai 7:1:1	reference	Andere
 243:14	Jerusalem Talmud Demai 3:3	reference	Andere
+243:15	Jerusalem Talmud Shabbat 17:1:2	reference	Andere
 243:16	Jerusalem Talmud Demai 3:2	reference	Andere
 243:17	Jerusalem Talmud Peah 8:7	reference	Andere
 243:21	Jerusalem Talmud Terumot 8:1:15	reference	Andere
 243:26	Jerusalem Talmud Berakhot 9:2	reference	Andere
 243:26	Jerusalem Talmud Peah 8:7	reference	Andere
 243:27	Jerusalem Talmud Shabbat 1:1:26	reference	Andere
+243:30	Jerusalem Talmud Shabbat 1:5:2	reference	Andere
+243:30	Jerusalem Talmud Beitzah 2:4:3	reference	Andere
+244:2	Jerusalem Talmud Peah 8:7	reference	Andere
 244:2	Jerusalem Talmud Ketubot 13:3:2	reference	Andere
 244:2	Jerusalem Talmud Megillah 1:6	reference	Andere
 244:2	Jerusalem Talmud Peah 8:8	reference	Andere
 244:3	Jerusalem Talmud Peah 8:8	reference	Andere
+244:3	Jerusalem Talmud Peah 4:3	reference	Andere
+244:4	Sifrei Devarim 116	reference	Andere
 244:4	Jerusalem Talmud Gittin 3:7	reference	Andere
 244:4	Jerusalem Talmud Demai 4:3	reference	Andere
 244:4	Jerusalem Talmud Megillah 1:6	reference	Andere
 244:4	Jerusalem Talmud Peah 8:6	reference	Andere
+244:5	Sifrei Bamidbar 137	reference	Andere
+245:1	Jerusalem Talmud Sotah 9:4:2	reference	Andere
+245:1	Sifrei Devarim 47	reference	Andere
 245:1	Jerusalem Talmud Peah 8:6	reference	Andere
 245:1	Jerusalem Talmud Shekalim 5:6	reference	Andere
 245:1	Jerusalem Talmud Demai 3:1:2	reference	Andere
+245:1	Jerusalem Talmud Eruvin 4:4:2	reference	Andere
 245:2	Jerusalem Talmud Peah 8:7	reference	Andere
 245:3	Jerusalem Talmud Peah 8:7	reference	Andere
 245:3	Jerusalem Talmud Megillah 4:1:11	reference	Andere
+245:3	Jerusalem Talmud Peah 8:4:4	reference	Andere
 245:4	Jerusalem Talmud Megillah 1:6	reference	Andere
 245:5	Jerusalem Talmud Horayot 3:7	reference	Andere
 245:5	Jerusalem Talmud Pesachim 4:9	reference	Andere
 245:5	Jerusalem Talmud Ketubot 13:3:2	reference	Andere
 245:5	Jerusalem Talmud Taanit 2:6	reference	Andere
+245:5	Sifrei Devarim 117	reference	Andere
+246:2	Jerusalem Talmud Peah 8:1:2	reference	Andere
+246:3	Sifrei Devarim 116	reference	Andere
+246:3	Sifrei Devarim 118	reference	Andere
+246:3	Jerusalem Talmud Peah 8:4:4	reference	Andere
 246:4	Jerusalem Talmud Peah 8:8	reference	Andere
 246:4	Jerusalem Talmud Shekalim 5:5	reference	Andere
 246:4	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
 246:5	Jerusalem Talmud Peah 1:1:8	reference	Andere
+246:5	Sifrei Bamidbar 115	reference	Andere
+247:8	Sifrei Bamidbar 116	reference	Andere
 247:8	Jerusalem Talmud Sotah 7:2	reference	Andere
+247:9	Jerusalem Talmud Sotah 5:6	reference	Andere
 247:10	Jerusalem Talmud Pesachim 7:11:2	reference	Andere
 247:11	Jerusalem Talmud Shekalim 5:2	reference	Andere
 247:11	Jerusalem Talmud Sotah 7:2	reference	Andere
 247:12	Jerusalem Talmud Sotah 7:2	reference	Andere
 247:12	Jerusalem Talmud Megillah 3:7	reference	Andere
+247:14	Jerusalem Talmud Sanhedrin 4:13	reference	Andere
 247:14	Jerusalem Talmud Yoma 1:7	reference	Andere
 248:2	Jerusalem Talmud Beitzah 5:2	reference	Andere
+248:2	Jerusalem Talmud Yoma 1:5:7	reference	Andere
+248:2	Jerusalem Talmud Shabbat 6:1:2	reference	Andere
 248:3	Jerusalem Talmud Shekalim 5:2	reference	Andere
+249:3	Jerusalem Talmud Shekalim 5:1:6	reference	Andere
+249:4	Jerusalem Talmud Eruvin 10:9:2	reference	Andere
+249:4	Jerusalem Talmud Berakhot 1:1:24	reference	Andere
 249:5	Jerusalem Talmud Sukkah 5:6	reference	Andere
 249:11	Jerusalem Talmud Sukkah 5:1:2	reference	Andere
 249:14	Jerusalem Talmud Kiddushin 1:4	reference	Andere
@@ -19801,9 +20510,11 @@
 249:16	Jerusalem Talmud Sukkah 5:6:4	reference	Andere
 249:16	Jerusalem Talmud Sukkah 5:3	reference	Andere
 249:17	Jerusalem Talmud Sukkah 5:6	reference	Andere
+249:22	Jerusalem Talmud Sotah 9:15:2	reference	Andere
 249:25	Jerusalem Talmud Sukkah 5:6	reference	Andere
 249:25	Jerusalem Talmud Terumot 8:10	reference	Andere
 249:25	Jerusalem Talmud Sukkah 5:1:4	reference	Andere
+249:26	Sifrei Bamidbar 24	reference	Andere
 249:26	Jerusalem Talmud Sotah 1:8:4	reference	Andere
 249:26	Jerusalem Talmud Gittin 3:4	reference	Andere
 249:26	Jerusalem Talmud Ketubot 2:10	reference	Andere
@@ -19811,6 +20522,7 @@
 249:27	Jerusalem Talmud Shabbat 6:2:10	reference	Andere
 249:28	Jerusalem Talmud Rosh Hashanah 3:2	reference	Andere
 249:30	Jerusalem Talmud Sotah 8:3	reference	Andere
+249:30	Sifrei Devarim 192	reference	Andere
 249:30	Jerusalem Talmud Taanit 4:5:7	reference	Andere
 250:1	Jerusalem Talmud Peah 1:1:30	reference	Andere
 250:1	Jerusalem Talmud Sukkah 5:4:2	reference	Andere
@@ -19820,6 +20532,7 @@
 250:3	Jerusalem Talmud Moed Katan 3:7:2	reference	Andere
 250:4	Jerusalem Talmud Beitzah 5:2	reference	Andere
 251:3	Jerusalem Talmud Peah 1:1:39	reference	Andere
+252:1	Sifrei Devarim 171	reference	Andere
 252:1	Jerusalem Talmud Avodah Zarah 1:7	reference	Andere
 252:2	Jerusalem Talmud Avodah Zarah 3:2	reference	Andere
 252:2	Jerusalem Talmud Taanit 1:4	reference	Andere
@@ -19827,48 +20540,81 @@
 253:2	Jerusalem Talmud Taanit 4:5:13	reference	Andere
 253:2	Jerusalem Talmud Sanhedrin 10:1	reference	Andere
 253:2	Jerusalem Talmud Sanhedrin 10:1:17	reference	Andere
+254:1	Jerusalem Talmud Rosh Hashanah 1:7:2	reference	Andere
 254:1	Jerusalem Talmud Sanhedrin 3:6	reference	Andere
 254:1	Jerusalem Talmud Shevuot 7:4	reference	Andere
+255:2	Sifrei Devarim 309	reference	Andere
+256:2	Jerusalem Talmud Avodah Zarah 1:7	reference	Andere
 256:2	Jerusalem Talmud Bava Metzia 5:10	reference	Andere
 256:3	Jerusalem Talmud Avodah Zarah 1:7	reference	Andere
+256:4	Jerusalem Talmud Avodah Zarah 1:6:5	reference	Andere
 256:4	Jerusalem Talmud Taanit 1:4	reference	Andere
 256:5	Jerusalem Talmud Avodah Zarah 1:7	reference	Andere
 256:6	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
+258:1	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+258:3	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+258:4	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+258:5	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+258:6	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
 258:6	Jerusalem Talmud Rosh Hashanah 3:8	reference	Andere
+258:7	Jerusalem Talmud Avodah Zarah 1:1:11	reference	Andere
+258:10	Jerusalem Talmud Avodah Zarah 1:7	reference	Andere
+258:12	Sifrei Bamidbar 102	reference	Andere
 259:1	Jerusalem Talmud Avodah Zarah 1:2	reference	Andere
 259:3	Jerusalem Talmud Avodah Zarah 3:3	reference	Andere
 260:3	Jerusalem Talmud Avodah Zarah 3:1:2	reference	Andere
+260:4	Sifrei Devarim 36	reference	Andere
+260:4	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 260:4	Jerusalem Talmud Megillah 1:12:4	reference	Andere
 260:4	Jerusalem Talmud Sanhedrin 1:1:2	reference	Andere
 260:4	Jerusalem Talmud Sanhedrin 2:6	reference	Andere
+260:5	Sifrei Devarim 36	reference	Andere
+260:5	Sifrei Bamidbar 115	reference	Andere
+260:5	Jerusalem Talmud Yoma 3:9:6	reference	Andere
 260:5	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 261:1	Jerusalem Talmud Megillah 1:11	reference	Andere
 261:1	Jerusalem Talmud Sotah 7:2	reference	Andere
 261:2	Jerusalem Talmud Megillah 1:11	reference	Andere
 261:3	Jerusalem Talmud Megillah 1:11	reference	Andere
+261:4	Jerusalem Talmud Megillah 4:1:2	reference	Andere
 261:4	Jerusalem Talmud Sotah 7:1:2	reference	Andere
 261:7	Jerusalem Talmud Megillah 2:1:2	reference	Andere
+262:2	Jerusalem Talmud Sotah 7:5	reference	Andere
+262:2	Sifrei Devarim 36	reference	Andere
 262:3	Jerusalem Talmud Gittin 2:1	reference	Andere
+262:4	Sifrei Bamidbar 16	reference	Andere
+262:4	Jerusalem Talmud Yoma 3:8	reference	Andere
+262:5	Jerusalem Talmud Nedarim 1:1:7	reference	Andere
+262:5	Jerusalem Talmud Sotah 9:14	reference	Andere
 262:5	Jerusalem Talmud Shabbat 12:4	reference	Andere
 262:5	Jerusalem Talmud Chagigah 2:1:2	reference	Andere
 262:5	Jerusalem Talmud Maasrot 2:4	reference	Andere
 262:5	Jerusalem Talmud Rosh Hashanah 1:3	reference	Andere
-262:5	Jerusalem Talmud Nedarim 1:1:7	reference	Andere
+262:6	Jerusalem Talmud Bava Metzia 2:10	reference	Andere
 262:6	Jerusalem Talmud Peah 2:6	reference	Andere
 262:6	Jerusalem Talmud Chagigah 1:8	reference	Andere
 262:7	Jerusalem Talmud Eruvin 1:3	reference	Andere
 262:7	Jerusalem Talmud Chagigah 2:2	reference	Andere
+262:8	Sifrei Devarim 269	reference	Andere
 262:9	Jerusalem Talmud Megillah 1:11	reference	Andere
 262:9	Jerusalem Talmud Pesachim 3:1:2	reference	Andere
+262:10	Jerusalem Talmud Kiddushin 1:1:11	reference	Andere
 263:2	Jerusalem Talmud Megillah 1:11	reference	Andere
 263:4	Jerusalem Talmud Shabbat 12:4	reference	Andere
 263:4	Jerusalem Talmud Gittin 2:3	reference	Andere
+263:6	Sifrei Devarim 269	reference	Andere
+263:6	Sifrei Bamidbar 16	reference	Andere
 263:6	Jerusalem Talmud Sotah 2:3	reference	Andere
+263:9	Sifrei Devarim 36	reference	Andere
 264:4	Jerusalem Talmud Shabbat 8:5	reference	Andere
 264:4	Jerusalem Talmud Taanit 4:5:13	reference	Andere
 264:5	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
+264:5	Sifrei Bamidbar 16	reference	Andere
 264:5	Jerusalem Talmud Shabbat 12:3	reference	Andere
+264:5	Jerusalem Talmud Shabbat 8:5	reference	Andere
 264:5	Jerusalem Talmud Nazir 7:1:20	reference	Andere
+264:5	Jerusalem Talmud Shabbat 1:2:11	reference	Andere
+264:5	Jerusalem Talmud Shabbat 8:1:9	reference	Andere
 264:8	Jerusalem Talmud Avodah Zarah 3:1:4	reference	Andere
 265:2	Jerusalem Talmud Megillah 1:1	reference	Andere
 266:2	Jerusalem Talmud Gittin 2:3	reference	Andere
@@ -19881,6 +20627,9 @@
 266:6	Jerusalem Talmud Bava Batra 1:1	reference	Andere
 266:7	Jerusalem Talmud Shabbat 7:2:30	reference	Andere
 266:7	Jerusalem Talmud Megillah 4:1:2	reference	Andere
+266:7	Sifrei Devarim 269	reference	Andere
+266:8	Sifrei Devarim 56	reference	Andere
+266:8	Jerusalem Talmud Gittin 8:12	reference	Andere
 266:8	Jerusalem Talmud Gittin 2:2	reference	Andere
 266:9	Jerusalem Talmud Shabbat 7:3	reference	Andere
 266:9	Jerusalem Talmud Megillah 1:9:10	reference	Andere
@@ -19895,29 +20644,42 @@
 267:6	Jerusalem Talmud Maaser Sheni 5:6	reference	Andere
 267:7	Jerusalem Talmud Megillah 4:5	reference	Andere
 267:7	Jerusalem Talmud Yevamot 1:6	reference	Andere
+267:7	Sifrei Devarim 269	reference	Andere
 267:9	Jerusalem Talmud Kilayim 9:4	reference	Andere
 267:9	Jerusalem Talmud Ketubot 12:1	reference	Andere
+267:10	Jerusalem Talmud Pesachim 1:5	reference	Andere
 267:10	Jerusalem Talmud Sheviit 9:1:1	reference	Andere
 267:10	Jerusalem Talmud Bava Metzia 3:7	reference	Andere
 267:10	Jerusalem Talmud Sanhedrin 3:10	reference	Andere
 267:11	Jerusalem Talmud Shekalim 4:3	reference	Andere
+267:11	Jerusalem Talmud Sanhedrin 2:5:3	reference	Andere
 268:1	Jerusalem Talmud Bava Metzia 1:4	reference	Andere
+269:1	Jerusalem Talmud Sotah 7:4:4	reference	Andere
+269:3	Sifrei Bamidbar 89	reference	Andere
+269:4	Jerusalem Talmud Shabbat 12:1:2	reference	Andere
+269:4	Jerusalem Talmud Shabbat 12:3	reference	Andere
 270:1	Jerusalem Talmud Gittin 2:3	reference	Andere
 270:1	Jerusalem Talmud Taanit 3:10	reference	Andere
 270:1	Jerusalem Talmud Megillah 3:2	reference	Andere
+271:2	Sifrei Devarim 160	reference	Andere
 271:2	Jerusalem Talmud Shabbat 16:3:3	reference	Andere
 271:2	Jerusalem Talmud Taanit 4:5:13	reference	Andere
 271:2	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 271:3	Jerusalem Talmud Megillah 1:9:10	reference	Andere
 271:4	Jerusalem Talmud Megillah 1:9:10	reference	Andere
+271:5	Jerusalem Talmud Bava Metzia 2:8:2	reference	Andere
 271:6	Jerusalem Talmud Taanit 4:5:13	reference	Andere
+271:6	Jerusalem Talmud Avodah Zarah 2:2:11	reference	Andere
 271:6	Jerusalem Talmud Sanhedrin 3:10	reference	Andere
+271:6	Jerusalem Talmud Bava Metzia 4:2:4	reference	Andere
 271:7	Jerusalem Talmud Rosh Hashanah 1:3	reference	Andere
+272:1	Jerusalem Talmud Eruvin 10:3:2	reference	Andere
 272:1	Jerusalem Talmud Megillah 3:1:2	reference	Andere
 272:1	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 272:1	Jerusalem Talmud Eruvin 10:1	reference	Andere
 273:1	Jerusalem Talmud Berakhot 4:3:2	reference	Andere
 273:1	Jerusalem Talmud Ketubot 2:3	reference	Andere
+273:1	Jerusalem Talmud Moed Katan 3:1:14	reference	Andere
 273:1	Jerusalem Talmud Megillah 3:2	reference	Andere
 273:2	Jerusalem Talmud Chagigah 1:8:5	reference	Andere
 273:2	Jerusalem Talmud Moed Katan 3:1:2	reference	Andere
@@ -19930,6 +20692,7 @@
 275:5	Jerusalem Talmud Ketubot 2:3	reference	Andere
 275:7	Jerusalem Talmud Kiddushin 1:5	reference	Andere
 275:7	Jerusalem Talmud Ketubot 11:1:4	reference	Andere
+275:10	Jerusalem Talmud Bava Batra 8:3:2	reference	Andere
 275:11	Jerusalem Talmud Megillah 4:4:4	reference	Andere
 275:11	Jerusalem Talmud Sanhedrin 1:2:44	reference	Andere
 275:11	Jerusalem Talmud Kiddushin 1:2	reference	Andere
@@ -19941,17 +20704,23 @@
 275:12	Jerusalem Talmud Gittin 7:6	reference	Andere
 275:12	Jerusalem Talmud Bava Batra 10:1:2	reference	Andere
 276:2	Jerusalem Talmud Bava Batra 10:1:2	reference	Andere
+276:2	Jerusalem Talmud Gittin 2:1:2	reference	Andere
 276:3	Jerusalem Talmud Gittin 5:6:5	reference	Andere
 276:7	Jerusalem Talmud Gittin 9:8	reference	Andere
 278:1	Jerusalem Talmud Megillah 1:9:10	reference	Andere
+278:1	Jerusalem Talmud Shabbat 16:1:3	reference	Andere
+278:2	Jerusalem Talmud Bava Batra 10:1:2	reference	Andere
 279:1	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 279:2	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 279:2	Jerusalem Talmud Eruvin 10:3:2	reference	Andere
 279:5	Jerusalem Talmud Berakhot 3:5:4	reference	Andere
 280:2	Jerusalem Talmud Moed Katan 2:4	reference	Andere
+280:2	Jerusalem Talmud Bava Metzia 5:13	reference	Andere
+280:2	Sifrei Bamidbar 117	reference	Andere
 281:1	Jerusalem Talmud Shekalim 2:7	reference	Andere
 281:2	Jerusalem Talmud Megillah 3:1:10	reference	Andere
 281:3	Jerusalem Talmud Sanhedrin 1:1	reference	Andere
+282:5	Jerusalem Talmud Kiddushin 1:7	reference	Andere
 282:5	Jerusalem Talmud Shabbat 1:1	reference	Andere
 282:8	Jerusalem Talmud Ketubot 8:11:4	reference	Andere
 283:1	Jerusalem Talmud Ketubot 13:1:1	reference	Andere
@@ -19965,7 +20734,9 @@
 286:1	Jerusalem Talmud Berakhot 4:1:33	reference	Andere
 286:1	Jerusalem Talmud Taanit 4:1:14	reference	Andere
 287:2	Jerusalem Talmud Megillah 4:5	reference	Andere
+288:1	Jerusalem Talmud Shabbat 1:2:11	reference	Andere
 289:1	Jerusalem Talmud Challah 1:1:6	reference	Andere
+289:2	Sifrei Devarim 16	reference	Andere
 289:2	Jerusalem Talmud Chagigah 2:1:8	reference	Andere
 290:1	Jerusalem Talmud Nedarim 4:3	reference	Andere
 290:1	Jerusalem Talmud Demai 7:4	reference	Andere
@@ -19975,14 +20746,18 @@
 293:2	Jerusalem Talmud Avodah Zarah 2:1:2	reference	Andere
 293:3	Jerusalem Talmud Berakhot 3:3	reference	Andere
 295:3	Jerusalem Talmud Avodah Zarah 2:8	reference	Andere
+295:3	Sifrei Devarim 306	reference	Andere
 295:3	Jerusalem Talmud Challah 1:1:6	reference	Andere
 295:4	Jerusalem Talmud Moed Katan 3:1:7	reference	Andere
 296:3	Jerusalem Talmud Horayot 3:8	reference	Andere
 296:4	Jerusalem Talmud Horayot 3:8	reference	Andere
+297:2	Sifrei Devarim 46	reference	Andere
+297:2	Sifrei Devarim 333	reference	Andere
 297:2	Jerusalem Talmud Gittin 5:9	reference	Andere
 297:2	Jerusalem Talmud Berakhot 5:2:3	reference	Andere
 297:2	Jerusalem Talmud Challah 1:1:6	reference	Andere
 298:3	Jerusalem Talmud Moed Katan 3:1:7	reference	Andere
+299:4	Sifrei Bamidbar 8	reference	Andere
 299:4	Jerusalem Talmud Megillah 3:6	reference	Andere
 299:4	Jerusalem Talmud Pesachim 10:4	reference	Andere
 300:5	Jerusalem Talmud Eruvin 10:1:2	reference	Andere
@@ -19990,10 +20765,14 @@
 301:8	Jerusalem Talmud Nedarim 1:1:7	reference	Andere
 301:12	Jerusalem Talmud Bava Batra 10:1:2	reference	Andere
 301:15	Jerusalem Talmud Berakhot 5:1:12	reference	Andere
+301:33	Sifrei Bamidbar 148	reference	Andere
 301:108	Jerusalem Talmud Pesachim 4:9	reference	Andere
 301:119	Jerusalem Talmud Bava Batra 2:12	reference	Andere
 301:131	Jerusalem Talmud Peah 8:1:2	reference	Andere
 301:172	Jerusalem Talmud Pesachim 9:1:6	reference	Andere
 301:178	Jerusalem Talmud Yoma 4:1:1	reference	Andere
 301:180	Jerusalem Talmud Pesachim 4:9	reference	Andere
+301:185	Jerusalem Talmud Peah 4:2:4	reference	Andere
+301:196	Sifrei Bamidbar 137	reference	Andere
+301:221	Sifrei Bamidbar 158	reference	Andere
 301:230	Jerusalem Talmud Peah 8:5	reference	Andere
