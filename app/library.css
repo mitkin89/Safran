@@ -3408,3 +3408,5 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .wcHebRow .t { flex:1; text-align:end; color:var(--muted); font-size:.85em; }
 .wcHebOccurrence [lang="arc"] { font-family:var(--he-font); font-size:1.3em; }
 .wcHebCenter[lang="arc"] { font-family:var(--he-font); font-size:30px; }
+
+.row.head .dlmiss{margin-inline-start:.5em;font:inherit;font-size:.85em;padding:.1em .6em;cursor:pointer}

@@ -552,6 +552,47 @@ ipcMain.handle('off:download', async (e, sel, opts) => {
   });
 });
 ipcMain.on('off:cancel', () => { dlCancel = true; });
+// Fehlenden Text eines Buchs (nur Hebräisch oder Englisch) auf Wunsch aus dem Sefaria-Export nachladen – immer erst nach Rückfrage
+ipcMain.handle('off:downloadWork', async (e, o) => {
+  try {
+    const title = o && typeof o.title === 'string' ? o.title : '';
+    const kind = o && o.kind === 'en' ? 'en' : 'he';
+    if (!title) return { error: M('Kein Buch angegeben.', 'No book given.') };
+    let c = await loadCatalog();
+    const parent = winOf(e);
+    const names = { he: M('hebräischen Text', 'Hebrew text'), en: M('englischen Text', 'English text') };
+    const options = {
+      type: 'question',
+      title: M('Von Sefaria laden?', 'Download from Sefaria?'),
+      message: M(`Den ${names[kind]} von „${title}“ aus dem Sefaria-Export laden?`, `Download the ${names[kind]} of “${title}” from the Sefaria export?`),
+      detail: c ? M('Es werden die Fassungen dieses Buchs geladen, die im Katalog liegen.', 'The versions of this book listed in the catalog will be downloaded.')
+        : M('Dazu wird zuerst der Sefaria-Katalog geladen (ca. 22 MB).', 'The Sefaria catalog (about 22 MB) will be downloaded first.'),
+      buttons: [M('Abbrechen', 'Cancel'), M('Laden', 'Download')], defaultId: 1, cancelId: 0, noLink: true,
+    };
+    const { response } = await (parent ? dialog.showMessageBox(parent, options) : dialog.showMessageBox(options));
+    if (response !== 1) return { cancelled: true };
+    if (!c) {
+      const buf = await fetchBuffer(CATALOG_URL);
+      const parsed = JSON.parse(buf.toString('utf8'));
+      if (!parsed || !Array.isArray(parsed.books)) throw new Error('Unerwartetes Katalogformat');
+      await fs.mkdir(path.dirname(catalogFile()), { recursive: true });
+      await fs.writeFile(catalogFile(), buf);
+      catCache = null;
+      c = await loadCatalog();
+    }
+    const ids = c.groups.filter(g => g.title === title).map(g => g.id);
+    if (!ids.length) return { error: M(`„${title}“ steht nicht im Sefaria-Katalog.`, `“${title}” is not in the Sefaria catalog.`) };
+    const lib = await getLibrary();
+    const plan = OFF.planEntries(c.groups, { ids }, { he: kind === 'he', en: kind === 'en', de: false, allVersions: false });
+    if (!plan.entries.length) return { error: M('Im Katalog gibt es dafür keinen Text.', 'The catalog has no such text.') };
+    dlCancel = false;
+    const res = await lib.downloadEntries(plan.entries, { concurrency: 4, isCancelled: () => dlCancel, onProgress: () => {} });
+    return { done: res.done, total: res.total, failed: (res.failed || []).length };
+  } catch (err) {
+    return { error: String(err.message || err) };
+  }
+});
+
 
 ipcMain.handle('off:library', async () => {
   const lib = await getLibrary();
