@@ -2369,7 +2369,7 @@
           "dictId": "d895bc1c727b",
           "entry": 20021,
           "head": "נֶפֶשׁ",
-          "entrySha256": "41d7309a80f1a533b4bb07d284e84d8527a9163fe5286067369a1b5cebc39391"
+          "entrySha256": "de5c96775f6e6dac575239b30111e0309d526928c6630b0b6bd36d1193da456e"
         }
       ]
     },
@@ -2396,7 +2396,7 @@
           "dictId": "d895bc1c727b",
           "entry": 20021,
           "head": "נֶפֶשׁ",
-          "entrySha256": "41d7309a80f1a533b4bb07d284e84d8527a9163fe5286067369a1b5cebc39391"
+          "entrySha256": "de5c96775f6e6dac575239b30111e0309d526928c6630b0b6bd36d1193da456e"
         }
       ]
     },
@@ -2747,7 +2747,7 @@
           "dictId": "d895bc1c727b",
           "entry": 9116,
           "head": "חוֹבָה",
-          "entrySha256": "c51717ac632309bc42dfff868d8ce0ad1e8c373163245df4471c6635e9b7cabf"
+          "entrySha256": "c2ebf71780374fd8df11868ed7355a2c9ad16b22380b032082329c6d1533219a"
         }
       ]
     },
@@ -2774,7 +2774,7 @@
           "dictId": "d895bc1c727b",
           "entry": 9116,
           "head": "חוֹבָה",
-          "entrySha256": "c51717ac632309bc42dfff868d8ce0ad1e8c373163245df4471c6635e9b7cabf"
+          "entrySha256": "c2ebf71780374fd8df11868ed7355a2c9ad16b22380b032082329c6d1533219a"
         }
       ]
     },
@@ -2801,7 +2801,7 @@
           "dictId": "d895bc1c727b",
           "entry": 9116,
           "head": "חוֹבָה",
-          "entrySha256": "c51717ac632309bc42dfff868d8ce0ad1e8c373163245df4471c6635e9b7cabf"
+          "entrySha256": "c2ebf71780374fd8df11868ed7355a2c9ad16b22380b032082329c6d1533219a"
         }
       ]
     },
@@ -2828,7 +2828,7 @@
           "dictId": "d895bc1c727b",
           "entry": 9116,
           "head": "חוֹבָה",
-          "entrySha256": "c51717ac632309bc42dfff868d8ce0ad1e8c373163245df4471c6635e9b7cabf"
+          "entrySha256": "c2ebf71780374fd8df11868ed7355a2c9ad16b22380b032082329c6d1533219a"
         }
       ]
     },
@@ -11107,7 +11107,7 @@
           "dictId": "d895bc1c727b",
           "entry": 9116,
           "head": "חוֹבָה",
-          "entrySha256": "c51717ac632309bc42dfff868d8ce0ad1e8c373163245df4471c6635e9b7cabf"
+          "entrySha256": "c2ebf71780374fd8df11868ed7355a2c9ad16b22380b032082329c6d1533219a"
         }
       ],
       "note": "Nur gleiche Buchstabenfolge und vereinbare vorhandene Vokalzeichen; fehlende Zeichen begründen keine Vokalbestätigung."

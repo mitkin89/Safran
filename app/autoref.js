@@ -207,6 +207,45 @@ function mekhilta(text, matches) {
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `Mekhilta DeRabbi Yishmael, Tractate ${t} ${c}` + (p ? ':' + p : ''), book: 'Mekhilta DeRabbi Yishmael', nolast: true });
   }
 }
+// Mischna ohne vorangestelltes „M“: „Aboth 1, 13“, „Ber. I, 4“, „Ohol. III, 5“, „Joma VII. 1“, „B. kam. 3, 2“ (Kapitel: Halacha). Nur gültige Stellen
+// (Kapitel/Halacha-Zahl nach der Kaufmann-Mischna); nicht nach „jer.“, „Tos.“, „b.“, „r.“ usw. (dann ist es Jeruschalmi, Tosefta, Talmud oder Midrasch)
+const MSHAPE = {"Arakhin":[4,6,5,4,6,5,5,7,8],"Avodah Zarah":[9,7,10,12,12],"Bava Batra":[6,14,8,9,11,8,4,8,10,8],"Bava Kamma":[4,6,11,9,7,6,7,7,12,10],"Bava Metzia":[8,11,12,12,11,8,11,9,13,6],"Beitzah":[10,10,8,7,7],"Bekhorot":[7,9,4,10,6,12,7,10,8],"Berakhot":[5,8,6,7,5,8,5,8,5],"Bikkurim":[11,11,12,5],"Chagigah":[8,7,8],"Challah":[9,8,10,11],"Chullin":[7,10,7,7,5,7,6,6,8,4,2,5],"Demai":[4,5,6,7,11,12,8],"Eduyot":[14,10,12,12,7,3,9,7],"Eruvin":[10,6,9,11,9,10,11,11,4,15],"Gittin":[6,7,8,9,9,7,9,10,10],"Horayot":[5,7,8],"Kelim":[9,8,8,4,11,4,6,11,8,8,9,8,8,8,6,8,17,9,10,7,3,10,5,17,9,9,12,10,8,4],"Keritot":[7,6,10,3,8,9],"Ketubot":[10,10,9,12,9,7,10,8,9,6,6,4,11],"Kiddushin":[10,10,13,14],"Kilayim":[9,11,7,9,8,9,8,6,10],"Kinnim":[4,5,6],"Maaser Sheni":[7,10,13,12,15],"Maasrot":[8,8,10,6,8],"Makhshirin":[6,11,8,10,11,8],"Makkot":[10,8,16],"Megillah":[11,6,6,10],"Meilah":[4,9,8,6,5,6],"Menachot":[4,5,7,5,9,7,6,7,9,9,9,5,11],"Middot":[9,6,8,7,4],"Mikvaot":[8,10,4,5,6,11,7,5,7,8],"Moed Katan":[10,5,9],"Nazir":[7,10,7,7,7,11,4,2,5],"Nedarim":[4,5,11,8,6,10,9,7,10,8,12],"Negaim":[6,5,8,11,5,8,5,10,3,10,12,7,12,13],"Niddah":[7,7,7,7,9,14,5,4,11,8],"Oholot":[8,7,7,3,7,7,6,6,16,7,9,8,6,7,10,5,5,10],"Oktzin":[6,10,12],"Orlah":[9,17,9],"Parah":[4,5,11,4,9,5,12,11,9,6,9,11],"Peah":[6,8,8,11,8,11,8,9],"Pesachim":[7,8,8,9,10,6,13,8,11,9],"Rosh Hashanah":[9,9,8,9],"Sanhedrin":[6,5,8,5,5,6,11,7,6,6,6],"Shabbat":[11,7,6,2,4,10,4,7,7,6,6,6,7,4,3,8,8,3,6,5,3,6,5,5],"Shekalim":[7,5,4,9,6,6,7,8],"Sheviit":[8,10,10,10,9,6,7,11,9,9],"Shevuot":[7,5,11,13,5,7,8,6],"Sotah":[9,6,8,5,5,4,8,7,15],"Sukkah":[11,9,15,10,8],"Tahorot":[9,8,8,13,9,10,9,9,9,8],"Tamid":[4,5,9,3,6,3,4],"Temurah":[6,3,5,4,6,5,6],"Terumot":[10,6,9,13,9,6,7,12,7,12,10],"Tevul Yom":[5,8,6,7],"Yadayim":[5,4,5,8],"Yevamot":[4,10,10,13,6,6,6,6,6,9,7,6,13,9,10,7],"Yoma":[8,7,11,6,7,8,5,9],"Zavim":[6,4,3,7,12],"Zevachim":[4,5,6,6,8,7,6,12,7,8,8,6,8,10],"Avot":[18,16,16,22,23,11],"Taanit":[7,10,9,8]};
+const MKEY = {};
+Object.entries({ 'Berakhot': 'ber|berach|berachoth|berachot|berakhot|brachoth|berakh', 'Peah': 'pea|peah', 'Demai': 'demai|dem', 'Kilayim': 'kil|kilaj|kilajim|kilaim|kilaïm', 'Sheviit': 'schebi|schebiith|schebiit|sebiith|schebiʿith|sebiʿith', 'Terumot': 'ter|terum|terumoth', 'Maasrot': 'maas|maasr|maaseroth', 'Challah': 'chal|challa|challah', 'Orlah': 'orl|orla', 'Bikkurim': 'bikk|bikkurim|bik', 'Shabbat': 'sabb|sab|schabb|schab|sabbath|schabbat', 'Eruvin': 'erub|erubin|erubh', 'Pesachim': 'pes|pesach|pesachim', 'Shekalim': 'schek|schekal|sekal|schekalim', 'Yoma': 'joma|jom', 'Sukkah': 'succa|sukka|suk|sukkah', 'Beitzah': 'bez|beza', 'Rosh Hashanah': 'rosch haschana|rosch hasch|roschhasch', 'Taanit': 'taan|taanit|taanith|thaan', 'Megillah': 'meg|megilla|megill', 'Moed Katan': 'moed katan|moed kat', 'Chagigah': 'chag|chagiga|chagig', 'Yevamot': 'jeb|jebam|jebamoth', 'Ketubot': 'keth|ket|kethub|ketub|kethuboth', 'Nedarim': 'ned|nedar|nedarim', 'Nazir': 'nasir|naz|nazir', 'Sotah': 'sota|sotah', 'Gittin': 'git|gitt|gittin', 'Kiddushin': 'kid|kidd|kidduschin|kiddusch|kiduschin', 'Bava Kamma': 'baba kamma|baba kama|b kamma|bab kam|b kam|b k', 'Bava Metzia': 'baba mezia|bab mez|b mez|b m', 'Bava Batra': 'baba bathra|bab bath|b bath|b b', 'Sanhedrin': 'sanh|sanhedr|sanhedrin|sanhed', 'Makkot': 'makk|makkoth', 'Shevuot': 'schebu|schebuoth', 'Eduyot': 'edij|eduj|edujoth', 'Avot': 'aboth|abot|awot', 'Avodah Zarah': 'aboda sara|abod sar|abod zar|ab zar|ab sar', 'Horayot': 'horaj|horajoth', 'Zevachim': 'sebach|zebach|sebachim', 'Menachot': 'menach|menachoth', 'Chullin': 'chul|chull|chullin', 'Bekhorot': 'bech|bechor|bechoroth', 'Arakhin': 'arach|arachin|erachin', 'Temurah': 'tem|temura', 'Keritot': 'ker|kerith|kerithoth', 'Meilah': 'meil|meila', 'Tamid': 'tamid', 'Middot': 'midd|middoth|midoth', 'Kinnim': 'kinnim', 'Kelim': 'kel|kelim', 'Oholot': 'ohol|ohal|oholoth|ahil|ahiloth', 'Negaim': 'neg|negaim', 'Parah': 'para|parah', 'Tahorot': 'toh|tohar|toharoth', 'Mikvaot': 'mikw|mikwaoth|mikwaot', 'Niddah': 'nid|nidda|niddah', 'Makhshirin': 'machsch|machschirin|makhs|makhsch', 'Zavim': 'zab|zabim', 'Yadayim': 'jad|jadaim|jadajim', 'Oktzin': 'ukz|ukzin' }).forEach(([t, ks]) => ks.split('|').forEach(k => { MKEY[k.replace(/[\s.]/g, '')] = t; }));
+const misTitle = t => (t === 'Avot' ? 'Pirkei Avot' : t === 'Taanit' ? "Mishnah Ta'anit" : 'Mishnah ' + t);
+const MNUM_RE = /(?<![\p{L}\d.,])([IVX]{1,5}|\d{1,2})(\s?,\s?|\.\s)(\d{1,2})(?![\d\p{L}₀-₉]|\s?[a-d]\b|\s?[ᵃᵇᶜᵈ])/gu;
+const MPRE = /(?:^|[^\p{L}])(?:jer|jerus|jerusch|jeruschalmi|j|pal|tos|tosef|tosefta|tosifta|t|b|bab|babli|talm|gem|gemara|r|rab|rabba|midr|mech|sifre|sifra|pesikta|tanch|jalk|maim|hil|y|yer)\.?\s*$/iu;
+let CTX = ''; // Text unmittelbar vor dem aktuellen Textstück (über Tags hinweg, z. B. „<abbr>Jerus.</abbr> Sota I, 17“)
+const YPRE = /(?:^|[^\p{L}])(?:jer|jerus|jerusch|jeruschalmi|j|y|yer|pal|jerusalmi)\.?\s*$/iu;
+function mishnaPlain(text, matches, opt) {
+  let m; MNUM_RE.lastIndex = 0;
+  while ((m = MNUM_RE.exec(text))) {
+    const rom = /^[IVX]+$/.test(m[1]); if (m[2] === '. ' && !rom && !(opt && opt.dot)) continue; // „Sanh. 56. 2“ = Blatt 56b (Philippson), nicht Mischna
+    const ch = rom ? romanNum(m[1]) : +m[1], h = +m[3];
+    const from = Math.max(0, m.index - 30); let pre = text.slice(from, m.index);
+    const toks = [...pre.matchAll(/[\p{L}ʾʿ'’]+\.?/gu)].map(x => ({ t: x[0], i: from + x.index }));
+    if (!toks.length) continue;
+    const last = toks[toks.length - 1]; if (!/^\s*$/.test(text.slice(last.i + last.t.length, m.index))) continue; // Name direkt vor der Zahl
+    let tract = '', st = 0, used = 0;
+    for (let k = Math.min(3, toks.length); k >= 1; k--) {
+      const part = toks.slice(-k);
+      if (k > 1 && part.some((x, j) => j && !/^\s+$/.test(text.slice(part[j - 1].i + part[j - 1].t.length, x.i)))) continue;
+      const key = nk(part.map(x => x.t).join('')).replace(/[\s.]/g, '');
+      if (MKEY[key]) { tract = MKEY[key]; st = part[0].i; used = k; break; }
+    }
+    if (!tract || !/^\p{Lu}/u.test(text[st] === 'ʾ' || text[st] === 'ʿ' ? text[st + 1] : text[st])) continue; // Traktat groß geschrieben
+    const before = (st < 16 ? CTX.slice(-16) : '') + text.slice(Math.max(0, st - 16), st);
+    const shape = MSHAPE[tract]; if (!shape || !ch || !h || ch > shape.length || h > shape[ch - 1]) continue;
+    if (YPRE.test(before)) { // „Jeruschalmi Pea 8. 9“, „Jer. Ber. I, 4“: Jeruschalmi nach Kapitel und Halacha
+      const name = 'Jerusalem Talmud ' + tract, s0 = st - before.length + before.search(YPRE) + (before.match(YPRE)[0].match(/^[^\p{L}]*/u) || [''])[0].length;
+      if (!Object.values(TRK).some(x => x[0] === tract && x[2])) continue; // Traktat ohne Jeruschalmi
+      matches.push({ s: s0 < 0 ? st : s0, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true }); continue;
+    }
+    if (MPRE.test(before) || /\d\.?\s*$/.test(before)) continue; // Tosefta/Talmud/Midrasch oder „1 Makk.“
+    const name = misTitle(tract);
+    matches.push({ s: st, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true });
+  }
+}
 function rabbinic(text, matches) {
   let m;
   BAV_RE.lastIndex = 0;
@@ -232,7 +271,7 @@ function rabbinic(text, matches) {
     const t = TRK[nk(m[2])]; if (!t) continue;
     const ch = +m[4], v = +m[5]; if (!ch || !v) continue;
     let name = t[0];
-    if (m[1] === 'T') { if (name === 'Kelim' && m[3]) name += ' ' + { bk: 'Bava Kamma', 'bḳ': 'Bava Kamma', bm: 'Bava Metzia', bb: 'Bava Batra' }[m[3]]; name = 'Tosefta ' + name; } else name = 'Mishnah ' + name;
+    if (m[1] === 'T') { if (name === 'Kelim' && m[3]) name += ' ' + { bk: 'Bava Kamma', 'bḳ': 'Bava Kamma', bm: 'Bava Metzia', bb: 'Bava Batra' }[m[3]]; name = 'Tosefta ' + name; } else name = misTitle(name);
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${name} ${ch}:${v}`, book: name, nolast: true });
   }
   TOSL_RE.lastIndex = 0;
@@ -245,6 +284,7 @@ function rabbinic(text, matches) {
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `Tosefta ${name} ${ch}:${v}`, book: 'Tosefta ' + name, nolast: true });
   }
   folios(text, matches);
+  mishnaPlain(text, matches);
   josephus(text, matches);
   mekhilta(text, matches);
   RAB_RE.lastIndex = 0;
@@ -403,16 +443,30 @@ function link(html, st) {
   if (!html || !/[\d׳״א-ת]/.test(html)) return html;
   html = graetz(String(html));
   const parts = String(html).split(/(<[^>]*>)/);
-  let inA = 0, out = '';
+  let inA = 0, out = '', tail = '';
   for (const p of parts) {
     if (p.startsWith('<')) {
       if (/^<a[\s>]/i.test(p)) inA++; else if (/^<\/a>/i.test(p)) inA = Math.max(0, inA - 1);
       out += p;
-    } else out += inA ? p : linkText(p, st);
+    } else { CTX = tail; out += inA ? p : linkText(p, st); tail = (tail + p).slice(-40); }
   }
+  CTX = '';
   return out;
 }
 const tractate = s => { const t = TRK[nk(s)]; return t ? { title: t[0], bavli: !!t[1], yer: !!t[2] } : null; }; // Traktat-Kürzel (z. B. „Sabb“) -> Sefaria-Titel
-const api = { link, gem, titleOf, tractate, RN };
+// nur die Mischna-Angaben ohne „M“ verlinken (für Wörterbücher, deren Stellen beim Bauen fest eingetragen werden): Klasse und Attribut wie dort üblich
+function linkMishna(html, cls = 'dsrc', opt) {
+  let inA = 0, tail = '';
+  return String(html).split(/(<[^>]*>)/).map(p => {
+    if (p.startsWith('<')) { if (/^<a[\s>]/i.test(p)) inA++; else if (/^<\/a>/i.test(p)) inA = Math.max(0, inA - 1); return p; }
+    const ctx = tail; tail = (tail + p).slice(-40);
+    if (inA || !/\d/.test(p)) return p;
+    const ms = []; CTX = ctx; mishnaPlain(p, ms, opt); CTX = ''; if (!ms.length) return p;
+    ms.sort((a, b) => a.s - b.s); let out = '', i = 0;
+    for (const x of ms) { if (x.s < i) continue; out += p.slice(i, x.s) + `<a class="${cls}" data-sref="${esc(x.ref)}">` + p.slice(x.s, x.e) + '</a>'; i = x.e; }
+    return out + p.slice(i);
+  }).join('');
+}
+const api = { link, gem, titleOf, tractate, RN, linkMishna };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.AutoRef = api;
 })();
