@@ -95,6 +95,8 @@ Wortkarten. Nur Vorschläge, nicht geprüft. Aufbau: `tools/mishnah/build_kaufma
 
 ## Vokalisierte Kaufmann-Mischna
 
+**Seit 30.11.2026 nicht mehr in der Bibliothek:** Die Be’eri-Ausgabe (63 Traktate) und die Berakhot-Fassung „nach Be’eri punktiert“ werden nicht mehr angezeigt und nicht mehr mit der App ausgeliefert; bereits eingebundene Exemplare werden beim nächsten Start entfernt. Be’eri dient nur noch intern als Grundlage der Wortbestimmungen und der Wortgrenzenprüfung. Die Kaufmann-Fassungen (Bild-Punktierung, diplomatisches Gerüst) bleiben.
+
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe
 *Mishnah based on the Kaufmann manuscript, edited by Dan Be’eri* sind als eigene
 hebräische Offline-Fassung enthalten. Digitaltext: [Sefaria](https://www.sefaria.org/digitized-by-sefaria);

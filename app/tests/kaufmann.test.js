@@ -35,9 +35,15 @@ test('the Kaufmann edition is imported offline and updated without duplicate ent
  const selected=items.filter(e=>['Mishnah Berakhot',"Mishnah Ta'anit",'Pirkei Avot','Mishnah Oktzin'].includes(e.title));
  assert.equal(selected.length,4);
  for(const e of selected){const dest=path.join(bundle,e.rel);await fsp.mkdir(path.dirname(dest),{recursive:true});await fsp.copyFile(path.join(root,'bundled',e.rel),dest);}
+ // Hidden in the shipped manifest (basis for own work only): not imported, and removed if present.
  await fsp.writeFile(path.join(bundle,'manifest.json'),JSON.stringify({version:1,items:selected}));
+ assert.ok(selected.every(e=>e.hidden));
+ const hiddenLib=await new Library(path.join(tmp,'hidden')).load();await hiddenLib.importBundled(bundle);assert.equal(hiddenLib.list().length,0);
+ await fsp.writeFile(path.join(bundle,'manifest.json'),JSON.stringify({version:1,items:selected.map(({hidden,...e})=>e)}));
  const lib=await new Library(path.join(tmp,'library')).load();await lib.importBundled(bundle);
  assert.equal(lib.list().length,4);
  for(const e of selected){const d=await lib.read(e.rel);assert.equal(d.versionTitle,edition);assert(/[\u05b0-\u05bb]/u.test(d.text[0][0]));}
  await lib.importBundled(bundle);assert.equal(lib.list().length,4);
+ await fsp.writeFile(path.join(bundle,'manifest.json'),JSON.stringify({version:1,items:selected}));
+ await lib.importBundled(bundle);assert.equal(lib.list().length,0);
 });

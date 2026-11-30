@@ -84,7 +84,7 @@ def main():
     manifest['items']=[it for it in manifest['items'] if it['rel'] not in own_rels]
     for raw,item,_ in results:
         dest=ROOT/'bundled'/item['rel']; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(raw)
-        manifest['items'].append(item)
+        manifest['items'].append({**item,'hidden':True})  # basis for own work only; not shown in the library
     manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=1)+'\n')
     report={'edition':VERSION,'versionSource':SOURCE,'catalogueSource':'https://www.sefaria.org/api/index',
             'license':'CC BY-SA 3.0 (original edition)','tractates':len(results),

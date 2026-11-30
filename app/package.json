@@ -72,6 +72,8 @@
       "!bundled/own/*/de/Elberfelder Bibel (2006).json",
       "!bundled/own/*/de/Die Schrift, verdeutscht von Martin Buber*.json",
       "!bundled/own/*/de/Die Heilige Schrift, übersetzt von Naftali Herz Tur-Sinai*.json",
+      "!bundled/own/*/he/Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri.json",
+      "!bundled/own/*/he/Kaufmann A50 (Digital Mishnah), vocalized after Be'eri.json",
       {
         "from": "..",
         "to": ".",

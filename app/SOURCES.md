@@ -88,6 +88,8 @@ as well. Candidates only, not reviewed. Builder: `tools/mishnah/build_kaufmann_i
 
 ## Vocalized Kaufmann-based Mishnah
 
+**No longer in the library since 30 Nov 2026:** the Be’eri edition (63 tractates) and the Berakhot edition “vocalized after Be’eri” are no longer shown or shipped with the app; copies already imported are removed at the next start. Be’eri remains only an internal basis for the word analyses and the word-boundary check. The Kaufmann editions (image pointing, diplomatic scaffold) stay.
+
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the
 Kaufmann manuscript, edited by Dan Be’eri* are bundled as a separate Hebrew
 edition. Digital text: [Sefaria](https://www.sefaria.org/digitized-by-sefaria).
