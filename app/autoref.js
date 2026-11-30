@@ -144,6 +144,9 @@ tf('Makkot', 'mak|makk|makkoth|makkot'); tf('Shevuot', 'schebu|schebuoth|sebuoth
 tf('Horayot', 'hor|horajoth|horayot'); tf('Zevachim', 'seb|sebach|sebachim|zebach|zebachim|zeb|sebah'); tf('Menachot', 'men|menach|menachoth|menachot');
 tf('Chullin', 'chul|chull|chulin|chullin|hul'); tf('Bekhorot', 'bech|bechor|bechoroth|bekhorot'); tf('Arakhin', 'erech|erach|arach|arachin|erachin');
 tf('Temurah', 'tem|temura|temurah'); tf('Keritot', 'ker|kerith|kerithoth|keritot'); tf('Meilah', 'meil|meila|meilah'); tf('Tamid', 'tamid'); tf('Niddah', 'nid|nidda|niddah');
+// Raschi (Bamberger), Kizzur u. a.: „Bab. batr. 15a“, „Peß. 96a“, „Naß. 34b“, „Krit. 5b“, „Abod. zar. 55a“
+tf('Bava Batra', 'bab batr|bab b|b batr'); tf('Bava Kamma', 'bab k|bab kam'); tf('Bava Metzia', 'bab m|bab mez'); tf('Pesachim', 'peß|pess|pesſ'); tf('Nazir', 'naß|nass');
+tf('Keritot', 'krit|kerit'); tf('Sukkah', 'succ|sukk'); tf('Ketubot', 'ket'); tf('Avodah Zarah', 'abod zar|abod z|ab z|aboda zar');
 const FOL_RE = /(?<![\p{L}\d])(\d{1,3})\s?([abᵃᵇª]{1,2})(?![\p{L}\d])/gu;
 const CONT_RE = /^\s*[.;,]?\s*(\d{1,3})\s?([abᵃᵇª]{1,2})(?![\p{L}\d])/u; // Folgeblätter einer Aufzählung
 const sideOf = f => (/^[aᵃª]/.test(f) ? 'a' : 'b');
@@ -220,8 +223,9 @@ const YPRE = /(?:^|[^\p{L}])(?:jer|jerus|jerusch|jeruschalmi|j|y|yer|pal|jerusal
 function mishnaPlain(text, matches, opt) {
   let m; MNUM_RE.lastIndex = 0;
   while ((m = MNUM_RE.exec(text))) {
-    const rom = /^[IVX]+$/.test(m[1]); if (m[2] === '. ' && !rom && !(opt && opt.dot)) continue; // „Sanh. 56. 2“ = Blatt 56b (Philippson), nicht Mischna
+    const rom = /^[IVX]+$/.test(m[1]);
     const ch = rom ? romanNum(m[1]) : +m[1], h = +m[3];
+    const dotFolio = m[2] === '. ' && !rom && !(opt && opt.dot); // „Sanh. 56. 2“ = Blatt 56b (Philippson), nicht Mischna
     const from = Math.max(0, m.index - 30); let pre = text.slice(from, m.index);
     const toks = [...pre.matchAll(/[\p{L}ʾʿ'’]+\.?/gu)].map(x => ({ t: x[0], i: from + x.index }));
     if (!toks.length) continue;
@@ -235,7 +239,13 @@ function mishnaPlain(text, matches, opt) {
     }
     if (!tract || !/^\p{Lu}/u.test(text[st] === 'ʾ' || text[st] === 'ʿ' ? text[st + 1] : text[st])) continue; // Traktat groß geschrieben
     const before = (st < 16 ? CTX.slice(-16) : '') + text.slice(Math.max(0, st - 16), st);
-    const shape = MSHAPE[tract]; if (!shape || !ch || !h || ch > shape.length || h > shape[ch - 1]) continue;
+    const shape = MSHAPE[tract];
+    const bad = !shape || !ch || !h || ch > shape.length || h > shape[ch - 1];
+    if (dotFolio || bad) { // Blatt und Seite (1 = a, 2 = b), nur Bavli-Traktate und nicht nach „jer.“/„Tos.“/Midrasch
+      if (rom || (h !== 1 && h !== 2) || ch < 2 || ch > 176 || YPRE.test(before) || MPRE.test(before) || /\d\.?\s*$/.test(before)) continue;
+      if (!Object.values(TRK).some(x => x[0] === tract && x[1])) continue;
+      matches.push({ s: st, e: m.index + m[0].length, ref: `${tract} ${ch}${h === 1 ? 'a' : 'b'}`, book: tract, nolast: true }); continue;
+    }
     if (YPRE.test(before)) { // „Jeruschalmi Pea 8. 9“, „Jer. Ber. I, 4“: Jeruschalmi nach Kapitel und Halacha
       const name = 'Jerusalem Talmud ' + tract, s0 = st - before.length + before.search(YPRE) + (before.match(YPRE)[0].match(/^[^\p{L}]*/u) || [''])[0].length;
       if (!Object.values(TRK).some(x => x[0] === tract && x[2])) continue; // Traktat ohne Jeruschalmi
@@ -244,6 +254,45 @@ function mishnaPlain(text, matches, opt) {
     if (MPRE.test(before) || /\d\.?\s*$/.test(before)) continue; // Tosefta/Talmud/Midrasch oder „1 Makk.“
     const name = misTitle(tract);
     matches.push({ s: st, e: m.index + m[0].length, ref: `${name} ${ch}:${h}`, book: name, nolast: true });
+  }
+}
+
+// Tosefta ohne Traktatnamen in einer Talmud-Übersetzung („Tos. 5, 1“, „Tosifta 1,4“ in Ketubot): Traktat = das Werk selbst (st.work)
+let WORK = '';
+const TOSB_RE = /(?<![\p{L}\d])(?:Tos|Tosef|Tosefta|Tosifta|Tosephta)\.?\s*(?:ibid\.?\s*|das\.?\s*)?([IVX]{1,5}|\d{1,2})\s*[,.]\s*(\d{1,2})(?![\d\p{L}])/gu;
+function toseftaBare(text, matches) {
+  if (!WORK || !MSHAPE[WORK === "Ta'anit" ? 'Taanit' : WORK]) return;
+  let m; TOSB_RE.lastIndex = 0;
+  while ((m = TOSB_RE.exec(text))) {
+    const ch = /^[IVX]+$/.test(m[1]) ? romanNum(m[1]) : +m[1], h = +m[2]; if (!ch || !h || ch > 30 || h > 40) continue;
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Tosefta ${WORK} ${ch}:${h}`, book: 'Tosefta ' + WORK, nolast: true });
+  }
+}
+// Midrasch rabba in älterer Schreibweise: „Gen. rabb. 98, 8“, „Beresch. r. Par. 49“, „Ber. rab. 44, 51“, „Echa rab. 4, 11“, „Num. r. 4, 12“, „Schem. rab. 5“
+const MRB = { gen: 'Bereshit', genes: 'Bereshit', beresch: 'Bereshit', bereschith: 'Bereshit', ber: 'Bereshit', b: 'Bereshit', ex: 'Shemot', exod: 'Shemot', schem: 'Shemot', schemoth: 'Shemot', schemot: 'Shemot',
+  lev: 'Vayikra', levit: 'Vayikra', wajikra: 'Vayikra', wajj: 'Vayikra', vajikra: 'Vayikra', num: 'Bamidbar', bem: 'Bamidbar', bemidb: 'Bamidbar', bamidbar: 'Bamidbar', bemidbar: 'Bamidbar',
+  deut: 'Devarim', debar: 'Devarim', dewarim: 'Devarim', debarim: 'Devarim', koh: 'Kohelet', kohel: 'Kohelet', echa: 'Eikhah', thr: 'Eikhah', threni: 'Eikhah', klgl: 'Eikhah',
+  cant: 'Shir HaShirim', schir: 'Shir HaShirim', schirhasch: 'Shir HaShirim', schirhaschirim: 'Shir HaShirim', hl: 'Shir HaShirim', esth: 'Esther', ruth: 'Ruth' };
+const MRB_RE = new RegExp('(?<![\\p{L}\\d])(' + Object.keys(MRB).sort((a, b) => b.length - a.length).map(k => k === 'schirhasch' ? 'Schir\\s?hasch' : k === 'schirhaschirim' ? 'Schir\\s?haschirim' : k[0].toUpperCase() + k.slice(1)).join('|') + ')\\.?\\s*(?:r|rab|rabb|rabba|rabbah|R)\\.?\\s*(?:(?:Par|Parascha|Par\\.\\s*|P|sct|c|cap)\\.?\\s*)?(\\d{1,3})(?:\\s*[,:]\\s*(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
+function midrash(text, matches) {
+  let m; MRB_RE.lastIndex = 0;
+  while ((m = MRB_RE.exec(text))) {
+    const b = MRB[nk(m[1]).replace(/\s/g, '')]; if (!b) continue;
+    const a = +m[2], c = m[3] ? +m[3] : 0; if (!a || a > 120) continue;
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `${b} Rabbah ${a}` + (c ? ':' + c : ''), book: b + ' Rabbah', nolast: true });
+  }
+}
+// Jalkut Schimoni: „Jalk. I, 195“ (Tora, Remes 195), „Jalk. II, 34“ (Propheten und Schriften), „Jalk. Esth. § 1049“
+const JALK_RE = /(?<![\p{L}\d])(?:Jalk|Jalkut|Jalq|Yalk)\.?\s*(?:Schim\.?\s*)?(?:(I{1,2})\s*[,.]?\s*|[A-ZÄÖÜ][\p{L}]{1,10}\.?\s*)?(?:§\s*|Nr\.\s*|n\.\s*)?(\d{1,4})(?![\d\p{L}])/gu;
+function jalkut(text, matches) {
+  let m; JALK_RE.lastIndex = 0;
+  while ((m = JALK_RE.exec(text))) {
+    const n = +m[2]; if (!n) continue;
+    if (m[1] && !/§|Nr\.|n\./.test(m[0])) continue; // „Jalk. I, 195ᵃ“ (Levy) ist Blatt und Spalte, nicht Remes
+    let part = m[1] === 'II' ? 'Nach' : m[1] === 'I' ? 'Torah' : '';
+    if (!part) { const w = (m[0].match(/^\S+\s*(?:Schim\.?\s*)?([A-ZÄÖÜ][\p{L}]{1,10})/u) || [])[1]; const t = w && titleOf(w); if (!t) continue; part = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'].includes(t) ? 'Torah' : 'Nach'; }
+    if (n > (part === 'Torah' ? 963 : 1085)) continue;
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Yalkut Shimoni on ${part} ${n}`, book: 'Yalkut Shimoni on ' + part, nolast: true });
   }
 }
 function rabbinic(text, matches) {
@@ -285,6 +334,9 @@ function rabbinic(text, matches) {
   }
   folios(text, matches);
   mishnaPlain(text, matches);
+  toseftaBare(text, matches);
+  midrash(text, matches);
+  jalkut(text, matches);
   josephus(text, matches);
   mekhilta(text, matches);
   RAB_RE.lastIndex = 0;
@@ -440,6 +492,7 @@ function graetz(html) {
 // html: Zellen-HTML. Tags bleiben unverändert; in Textstücken außerhalb von <a> werden Stellenangaben verlinkt.
 function link(html, st) {
   st = st || { last: '' };
+  WORK = st.work || '';
   if (!html || !/[\d׳״א-ת]/.test(html)) return html;
   html = graetz(String(html));
   const parts = String(html).split(/(<[^>]*>)/);
@@ -461,7 +514,7 @@ function linkMishna(html, cls = 'dsrc', opt) {
     if (p.startsWith('<')) { if (/^<a[\s>]/i.test(p)) inA++; else if (/^<\/a>/i.test(p)) inA = Math.max(0, inA - 1); return p; }
     const ctx = tail; tail = (tail + p).slice(-40);
     if (inA || !/\d/.test(p)) return p;
-    const ms = []; CTX = ctx; mishnaPlain(p, ms, opt); CTX = ''; if (!ms.length) return p;
+    const ms = []; CTX = ctx; mishnaPlain(p, ms, opt); midrash(p, ms); jalkut(p, ms); CTX = ''; if (!ms.length) return p;
     ms.sort((a, b) => a.s - b.s); let out = '', i = 0;
     for (const x of ms) { if (x.s < i) continue; out += p.slice(i, x.s) + `<a class="${cls}" data-sref="${esc(x.ref)}">` + p.slice(x.s, x.e) + '</a>'; i = x.e; }
     return out + p.slice(i);

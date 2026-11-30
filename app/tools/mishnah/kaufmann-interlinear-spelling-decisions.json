@@ -248,7 +248,7 @@
           "query": "עמד",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "9dbdbbe740372355e9f5931c63fb89d8fc0631758c72654760403103d7784976"
+          "entrySha256": "5d25fec353957ee4be5e3232165d422ed9de0a1f9d13c39caa633d5a18e5d0e7"
         }
       ]
     },
@@ -5437,7 +5437,7 @@
   "dictionary": {
     "dictId": "e8d290b744f6",
     "name": "Levy, Wörterbuch (Bd. 1–4)",
-    "sha256": "6a63f784cdaaf19e2519331fdfd9648794412de58ebdfaed245330a3df8a1d12",
+    "sha256": "3a4ccca7260132907224406123672424d90dfa825b04ce87771c8a0824662021",
     "policy": "Consonantal lemma lookup in the rabbinic Levy dictionary. Search evidence only; no automatic POS, homograph selection or gloss from a hit."
   }
 }
