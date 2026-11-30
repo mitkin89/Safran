@@ -8,6 +8,17 @@ try { VM = typeof module !== 'undefined' && module.exports ? require('./versemap
 // Seitenregister zu Graetz, Geschichte der Juden (graetz-pages.js, erzeugt von tools/graetz/pages.py)
 let GP = null;
 try { GP = typeof module !== 'undefined' && module.exports ? require('./graetz-pages.js') : window.GraetzPages; } catch { GP = null; }
+// Jeruschalmi: Blatt/Spalte Venedig = Krotoschin -> Guggenheimer-Zählung (yerushalmi-pages.js, erzeugt von tools/yerushalmi/pages.js)
+let YP = null;
+try { YP = typeof module !== 'undefined' && module.exports ? require('./yerushalmi-pages.js') : window.YerushalmiPages; } catch { YP = null; }
+const YCOL = { 'ᵃ': 'a', 'ᵇ': 'b', 'ᶜ': 'c', 'ᵈ': 'd', 'ª': 'a', a: 'a', b: 'b', c: 'c', d: 'd' };
+// Anfang der Spalte (K:H:S) im Kapitel ch; null, wenn die Spalte nicht in diesem Kapitel liegt
+function yerPage(tr, folio, col, ch) {
+  const v = YP && YP[tr] && YP[tr][folio + YCOL[col]]; if (!v) return null;
+  const starts = v.split(' ');
+  for (const st of starts) if (+st.split(':')[0] === ch) return st;
+  return null;
+}
 // Schreibweisen -> Sefaria-Titel (Kleinbuchstaben, ohne Punkt)
 const EN = {
   'Genesis': 'gen genesis gn', 'Exodus': 'ex exod exodus', 'Leviticus': 'lev leviticus lv', 'Numbers': 'num numbers nu', 'Deuteronomy': 'deut deuteronomy dt dtn',
@@ -99,7 +110,7 @@ const RABBA = { 'gen': 'Bereshit', 'ex': 'Shemot', 'lev': 'Vayikra', 'num': 'Bam
 const RN = '([ʾʿ]?[A-ZŠḤṢḲ][A-Za-zʾʿ’šṣḳḥŠḤṢḲ]{1,11})';
 const FOLIO = '[abᵃᵇª]';
 const BAV_RE = new RegExp('(?<![\\p{L}\\d])b' + RN + '\\.?\\s*(\\d{1,3})\\s*(' + FOLIO + ')(?![\\p{L}])', 'gu');
-const YER_RE = new RegExp('(?<![\\p{L}\\d])j' + RN + '\\.?\\s*(\\d{1,2})\\s*,\\s*(\\d{1,3})\\s*([ᵃᵇᶜᵈª])?', 'gu');
+const YER_RE = new RegExp('(?<![\\p{L}\\d])j' + RN + '\\.?\\s*(\\d{1,2})\\s*,\\s*(\\d{1,3})\\s*([ᵃᵇᶜᵈª])?(?:\\s*,\\s*(\\d{1,3})\\s*([ᵃᵇᶜᵈ]))?', 'gu');
 const MIS_RE = new RegExp('(?<![\\p{L}\\d])([MT])' + RN + '\\.?\\s*(?:(bḳ|bk|bm|bb)\\.?\\s*)?(\\d{1,2})\\s*,\\s*(\\d{1,2})(?![\\d])', 'gu');
 const RAB_RE = new RegExp('(?<![\\p{L}\\d])(Gen|Ex|Lev|Num|Dt|Deut|Ḳoh|Koh|Thr|Cant|Esth)\\.? R\\.?\\s*(\\d{1,3})\\s*,\\s*(\\d{1,3})(?![\\d])', 'gu');
 // Bavli-Blattangaben in deutscher/älterer Schreibweise („Sanh. 98a“, „Bab. mez. 96 a“, „Baba bathra 133 b“, „Rosch Hasch. 17a“) und Folgeblätter („bKidd 13ᵃ. 22ᵇ. 25ᵇ. 28ᵃᵇ“)
@@ -195,7 +206,10 @@ function rabbinic(text, matches) {
     const t = TRK[nk(m[1])]; if (!t || !t[2]) continue;
     const ch = +m[2], h = +m[3]; if (!ch || !h) continue;
     const page = !!m[4]; // „jSabb 6,8ᵇ“: Kapitel und Blatt (Halacha fehlt)
-    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Jerusalem Talmud ${t[0]} ${page ? ch : ch + ':' + h}`, book: 'Jerusalem Talmud ' + t[0], nolast: true });
+    let tail = page ? String(ch) : ch + ':' + h;
+    if (page) { const x = yerPage(t[0], h, m[4], ch); if (x) tail = x; } // Blatt -> genaue Stelle
+    else if (m[5]) { const x = yerPage(t[0], +m[5], m[6], ch); if (x && +x.split(':')[1] === h) tail = x; } // „jSabb 2,3, 4ᵈ“
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Jerusalem Talmud ${t[0]} ${tail}`, book: 'Jerusalem Talmud ' + t[0], nolast: true });
   }
   MIS_RE.lastIndex = 0;
   while ((m = MIS_RE.exec(text))) {

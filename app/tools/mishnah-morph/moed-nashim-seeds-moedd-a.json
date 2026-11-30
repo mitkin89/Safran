@@ -5892,8 +5892,8 @@
           "dict": "Levy",
           "entry": 17633,
           "head": "רצה",
-          "entrySha256": "a448f0b0081dfdcd3b210009778c39241bf7447a89537a2928bf3c52e0ac32a5",
-          "dictionarySha256": "caac370b0f8f95463fee20c86158393a3a56af9f3eba5f8cf2fb4a31b36c113c",
+          "entrySha256": "e2f146bcdd3afdc082d9f8d638e4b9bb2d28e00be1766b99f347f595a1ab2dd3",
+          "dictionarySha256": "bda58f033da58b8c270f5b6ec668c80610981775fc24e40541345280db7934ba",
           "match": "reviewed-entry",
           "queryKind": "form-level-rabbinic-lexical-review"
         }
@@ -6134,8 +6134,8 @@
           "dict": "Levy",
           "entry": 13845,
           "head": "עמד",
-          "entrySha256": "3bce66a9afbfd1c911f04aa114766c3a2d019a644dad39cb1eb04e5f5040f328",
-          "dictionarySha256": "caac370b0f8f95463fee20c86158393a3a56af9f3eba5f8cf2fb4a31b36c113c",
+          "entrySha256": "4a47e8edb2af7f5532c171d848811eb0f21a7baba26c9e3ffc78314ac68b7b51",
+          "dictionarySha256": "bda58f033da58b8c270f5b6ec668c80610981775fc24e40541345280db7934ba",
           "match": "reviewed-entry",
           "queryKind": "form-level-rabbinic-lexical-review"
         }
@@ -6859,7 +6859,7 @@
           "entry": 18820,
           "head": "שריפה",
           "entrySha256": "96783b9917095e947664041c23c0678173bd59fc24daa6f34e82cd5c27a80b13",
-          "dictionarySha256": "caac370b0f8f95463fee20c86158393a3a56af9f3eba5f8cf2fb4a31b36c113c",
+          "dictionarySha256": "bda58f033da58b8c270f5b6ec668c80610981775fc24e40541345280db7934ba",
           "match": "reviewed-entry",
           "queryKind": "form-level-rabbinic-lexical-review"
         }
