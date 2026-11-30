@@ -2030,7 +2030,9 @@
   const WCH = /[\p{L}\p{N}]/u;
   const wholeAt = (n, pos, len) => !fWhole || (!(pos > 0 && WCH.test(n[pos - 1])) && !(pos + len < n.length && WCH.test(n[pos + len])));
   const hasQ = (txt, q) => { const n = normF(txt); if (!fWhole) return n.includes(q); for (let p = n.indexOf(q); p >= 0; p = n.indexOf(q, p + 1)) if (wholeAt(n, p, q.length)) return true; return false; };
-  const stripF = ch => /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4-\u05C7]/.test(ch) ? '' : ch; // hebräische Zeichen ohne Vokale/Betonung vergleichen
+  // Hoch-/tiefgestellte Ziffern (Fußnotennummern wie ⁴⁵, Zeilenangaben wie ₂₄) wie normale Ziffern suchen
+  const SUPDIG = { '⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9' };
+  const stripF = ch => /[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4-\u05C7]/.test(ch) ? '' : (SUPDIG[ch] || ch); // hebräische Zeichen ohne Vokale/Betonung vergleichen
   const normF = str => { let o = ''; for (const ch of str.toLowerCase()) o += stripF(ch); return o.replace(/\u05BE/g, ' '); };
   const hl = (name, ranges) => { try { if (!ranges.length) CSS.highlights.delete(name); else CSS.highlights.set(name, new Highlight(...ranges)); } catch { /* ältere Engine */ } };
   function clearFind(keepTerm) {
