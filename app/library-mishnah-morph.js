@@ -135,7 +135,7 @@ window.LibraryMishnahMorph=(()=>{
   function maagarim(analyses){
    const m=(analyses||[]).find(a=>a.maagarim)?.maagarim;if(!m)return '';
    const links=(m.links||[]).filter(l=>/^https:\/\/maagarim\.hebrew-academy\.org\.il\//.test(l.url||''));
-   return `<p class="mhm-maagarim"><small class="muted">${esc(t('Ma’agarim an dieser Stelle'))}</small><br><bdi dir="rtl" lang="he">${esc((m.analyses||[]).join(' | '))}</bdi>${links.length?' · '+links.map((l,i)=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t('Beleg'))}${links.length>1?' '+(i+1):''}</a>`).join(' '):''}</p>`;
+   return `<p class="mhm-maagarim"><small class="muted">${esc(t(m.scope==='form'?'Ma’agarim: dieselbe Wortform an anderer Stelle':'Ma’agarim an dieser Stelle'))}${m.scope&&m.scope!=='passage'?' · '+(m.links||[]).map(l=>esc((l.title||'').replace(/^Mishnah /,'')+' '+(l.ref||''))).join(', '):''}</small><br><bdi dir="rtl" lang="he">${esc((m.analyses||[]).join(' | '))}</bdi>${links.length?' · '+links.map((l,i)=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(t('Beleg'))}${links.length>1?' '+(i+1):''}</a>`).join(' '):''}</p>`;
   }
   function comparison(a){
    const c=a.comparison;if(c?.status!=='visually-checked'||c.module!=='Mishna-Tagged (Kaufmann)')return '';

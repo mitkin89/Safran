@@ -1605,6 +1605,7 @@
     'Suffixmerkmale redaktionell ergänzt; im Bild nicht gesondert ausgewiesen.': 'Suffix features added editorially; not separately shown in the image.',
     'Herkunftsangabe bei Krauss': 'Etymology as given by Krauss',
     'Ma’agarim an dieser Stelle': 'Ma’agarim at this passage',
+    'Ma’agarim: dieselbe Wortform an anderer Stelle': 'Ma’agarim: the same word form at another passage',
     'Beleg': 'Attestation',
     'Lateinisch / Griechisch': 'Latin / Greek',
     // ----- OSHB-Popup -----

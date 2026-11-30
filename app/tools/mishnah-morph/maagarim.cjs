@@ -16,7 +16,17 @@ const uniq=a=>[...new Map(a.map(x=>[JSON.stringify([x.lemma,x.morph]),x])).value
 function loadEvidence(file=path.join(__dirname,'maagarim-moed-evidence.json')){
  const doc=JSON.parse(fs.readFileSync(file,'utf8')),by=new Map();
  for(const e of doc.entries){const k=e.title+'|'+e.ref+'|'+fin(cons(e.word));if(!by.has(k))by.set(k,{analyses:e.analyses,links:[]});by.get(k).links.push({wordId:e.wordId,url:e.url});}
- return {doc,by,get:(title,ref,word)=>by.get(title+'|'+ref+'|'+fin(cons(word)))||null};
+ // Beyond the passage: the same written form at other passages, only where at least two looked-up
+ // passages of that form give the same analysis and none differs. Other spellings are not pooled:
+ // ו/י often mark a different form (פוטר/פטור, הקרובים/הקרבים).
+ const sig=aa=>JSON.stringify(aa.filter(m=>m.lemmaConsonants).map(m=>[m.lemmaConsonants,m.homonym||0,m.stem||'',m.tense||'']).sort());
+ const pool=(keyOf)=>{const g=new Map();for(const e of doc.entries){const k=keyOf(e.word);if(!g.has(k))g.set(k,{sigs:new Set(),analyses:e.analyses,links:[],words:new Set()});const x=g.get(k);x.sigs.add(sig(e.analyses));x.n=(x.n||0)+1;x.words.add(fin(cons(e.word)));if(x.links.length<3)x.links.push({wordId:e.wordId,url:e.url,title:e.title,ref:e.ref});}
+  for(const[k,x]of g)if(x.sigs.size!==1||sig(x.analyses)==='[]'||x.n<2)g.delete(k);return g;};
+ const form=pool(w=>fin(cons(w)));
+ const get=(title,ref,word)=>{const w=fin(cons(word)),e=by.get(title+'|'+ref+'|'+w);if(e)return {...e,scope:'passage'};
+  const f=form.get(w);if(f)return {analyses:f.analyses,links:f.links,scope:'form'};
+  return null;};
+ return {doc,by,get};
 }
 
 // Part of speech and gender of a lemma as Safran's Mishnah lexica already record it (main segment only).
@@ -124,13 +134,18 @@ function describeEvidence(m){return [m.lemma,m.homonym?String(m.homonym):'',m.gl
 
 // Apply the evidence to one word position. Returns null when nothing changes.
 function apply(word,analyses,ev,lex){
- if(!ev||/[׳'’]/.test(word))return null;const ms=ev.analyses.filter(m=>m.lemmaConsonants),links=ev.links.slice(0,3),evidence={source:'Ma’agarim',analyses:ms.map(describeEvidence),links};
+ if(!ev||/[׳'’]/.test(word))return null;const ms=ev.analyses.filter(m=>m.lemmaConsonants),links=ev.links.slice(0,3),scope=ev.scope||'passage',evidence={source:'Ma’agarim',analyses:ms.map(describeEvidence),links,scope};
  if(!ms.length)return null;
  const tag=a=>({...a,rules:[...new Set([...(a.rules||[]),RULE])],maagarim:evidence});
  const agreeing=analyses.filter(a=>ms.some(m=>agrees(a,m)));
- if(agreeing.length)return {analyses:agreeing.map(tag),change:agreeing.length===analyses.length?'confirmed':'narrowed'};
- const built=uniq(ms.flatMap(m=>synthesize(word,m,lex).map(a=>({...a,rules:[RULE],method:'maagarim-lemma-form-candidate',note:'Grundform'+(m.stem?', Stamm und Zeitform':'')+' nach Ma’agarim an dieser Stelle; '+(m.stem?'Person, Genus und Numerus':'Genus, Numerus, Status und Vorsilben')+' aus der Wortform bestimmt.'+(/x/.test(a.morph.split('/').at(-1).slice(2,3))?' Genus im Safran-Lexikon noch nicht belegt.':''),maagarim:evidence}))));
- if(built.length)return {analyses:built,change:analyses.length?'replaced':'filled'};
- return {analyses,hint:'Ma’agarim: '+evidence.analyses.join(' | '),change:'hint'};
+ if(scope!=='passage'&&agreeing.length&&agreeing.length<analyses.length)return null;
+ if(agreeing.length)return {analyses:agreeing.map(tag),change:agreeing.length===analyses.length?'confirmed':'narrowed',scope};
+ // Transferred evidence (another passage or spelling) never overrides Safran's own candidates.
+ if(scope!=='passage'&&analyses.length)return null;
+ const where=scope==='passage'?'an dieser Stelle':'für dieselbe Wortform an anderer Stelle';
+ const built=uniq(ms.flatMap(m=>synthesize(word,m,lex).map(a=>({...a,rules:[RULE],method:'maagarim-lemma-form-candidate',note:'Grundform'+(m.stem?', Stamm und Zeitform':'')+' nach Ma’agarim '+where+'; '+(m.stem?'Person, Genus und Numerus':'Genus, Numerus, Status und Vorsilben')+' aus der Wortform bestimmt.'+(/x/.test(a.morph.split('/').at(-1).slice(2,3))?' Genus im Safran-Lexikon noch nicht belegt.':''),maagarim:evidence}))));
+ if(built.length)return {analyses:built,change:analyses.length?'replaced':'filled',scope};
+ if(scope!=='passage')return null;
+ return {analyses,hint:'Ma’agarim: '+evidence.analyses.join(' | '),change:'hint',scope};
 }
 module.exports={RULE,RULE_INFO,loadEvidence,corpusLexicon,apply,synthesize,agrees,head};

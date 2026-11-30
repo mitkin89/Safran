@@ -9,6 +9,7 @@ const ROOT=path.resolve(__dirname,'../..');
 const M=require(path.join(ROOT,'mishnah-morph.js'));
 const {VERSION,TRACTATES}=require('./build_kaufmann_image_pointing.cjs');
 const MG=require('../mishnah-morph/maagarim.cjs'),EVIDENCE=MG.loadEvidence(),LEX=MG.corpusLexicon(ROOT);
+const KR=require('../mishnah-morph/krauss-loanwords.cjs'),KRAUSS=KR.load(ROOT);
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),clone=x=>JSON.parse(JSON.stringify(x));
 const FIN={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const cons=s=>String(s).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]);
@@ -28,7 +29,7 @@ function buildOne(root,slug){
  const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',rel),'utf8')),textHash=sha(JSON.stringify(doc.text));
  const {item,data:book}=loadBook(root,title),K=book.witnesses.K,B=donorFor(root,title),bsrc=B.sources[title];
  const units={},forms=[],chapters=[],index=new Map(),stats={words:0,tokens:0,carried:0,unaligned:0,noAnalysis:0,unitsWithoutPointing:0};
- const add=f=>{const k=f.key+'\u0000'+(f.donor??'');if(!index.has(k)){index.set(k,forms.length);const{donor,...g}=f;forms.push(g);}return index.get(k);};
+ const addForm=f=>{const k=f.key+'\u0000'+(f.donor??'');if(!index.has(k)){index.set(k,forms.length);const{donor,...g}=f;forms.push(g);}return index.get(k);};
  doc.text.forEach((chapter,ci)=>chapter.forEach((seg,mi)=>{
   const ref=(ci+1)+':'+(mi+1),u=K.units[ref];if(!u)throw new Error('No Digital Mishnah unit '+title+' '+ref);
   const pointed=[...String(seg).matchAll(/[א-ת□][א-ת\u0591-\u05c7□'’׳"]*/gu)].map(m=>m[0]);
@@ -53,9 +54,18 @@ function buildOne(root,slug){
    return {donor:null,word:tk.word,key,status:'unresolved',analyses:[],hints:['Noch keine Bestimmung für dieses Wort.'],count:1};
   };
   (chapters[ci]=chapters[ci]||[])[mi]=ours.map((tk,i)=>{
+   const kk=KRAUSS.find(title.replace(/^Mishnah /,'')+' '+ref,tk.word);
+   // Krauss origin note on Safran's own analyses whose head lemma is the cited headword.
+   const add=g=>{if(kk&&kk.greek&&g.analyses.some(a=>!a.loanword&&KR.sameLemma(a,kk))){g={...g,donor:(g.donor??'')+'|kr'+kk.entry,analyses:g.analyses.map(a=>!a.loanword&&KR.sameLemma(a,kk)?{...a,loanword:{language:'Griechisch',form:kk.greek,source:'Krauss'}}:a)};stats['krauss-origin']=(stats['krauss-origin']||0)+1;}return addForm(g);};
    const f=formAt(tk,i),r=MG.apply(tk.word,f.analyses,EVIDENCE.get(title,ref,tk.word),LEX);
-   if(!r)return add(f);
-   stats['maagarim-'+r.change]=(stats['maagarim-'+r.change]||0)+1;
+   if(!r){
+    // Krauss loanword whose article cites this passage, for words still without analysis.
+    const k=!f.analyses.length&&kk,ka=k?KR.analyses(tk.word,k,LEX):[];
+    if(!ka.length)return add(f);
+    stats['krauss-filled']=(stats['krauss-filled']||0)+1;
+    return add({...f,donor:'krauss:'+sha(JSON.stringify(ka)),status:ka.length===1?'candidate':'ambiguous',analyses:ka,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});
+   }
+   const sk='maagarim-'+r.change+(r.scope&&r.scope!=='passage'?'-'+r.scope:'');stats[sk]=(stats[sk]||0)+1;
    const next=analysesAt(i+1),analyses=r.change==='filled'||r.change==='replaced'?r.analyses.map(a=>toConstruct(a,next)):r.analyses;
    const hints=r.change==='hint'?[...f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h)),r.hint]:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h));
    const status=!analyses.length?'unresolved':analyses.length===1?'candidate':'ambiguous';
@@ -64,11 +74,11 @@ function buildOne(root,slug){
  }));
  const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
  const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
- const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,[KR.RULE]:KR.RULE_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
  const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
   // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
   interlinearFrom:'mishnah-textcrit',
-  provenance:{pointing:'Vowel signs decided at the Kaufmann A50 page images (tools/mishnah/build_kaufmann_image_pointing.cjs); letters without a decision unpointed.',analysis:'Safran’s own candidate analyses carried to aligned word positions (consonants, abbreviation, or letters apart from ו/י); not reviewed. Where the reviewer looked a word up in Ma’agarim (tools/mishnah-morph/maagarim-moed-evidence.json), its lemma and, for verbs, stem and tense select or replace the candidates. No Accordance data.',manuscript:'Digital Mishnah Kaufmann transcription, CC BY 4.0'}};
+  provenance:{pointing:'Vowel signs decided at the Kaufmann A50 page images (tools/mishnah/build_kaufmann_image_pointing.cjs); letters without a decision unpointed.',analysis:'Safran’s own candidate analyses carried to aligned word positions (consonants, abbreviation, or letters apart from ו/י); not reviewed. Where the reviewer looked a word up in Ma’agarim (tools/mishnah-morph/maagarim-moed-evidence.json), its lemma and, for verbs, stem and tense select or replace the candidates; a word form looked up at two or more passages with one and the same result is also filled at its other passages where Safran has no candidate. Words still without analysis are taken from Krauss, Lehnwörter II, where the article for that headword cites this passage. No Accordance data.',manuscript:'Digital Mishnah Kaufmann transcription, CC BY 4.0'}};
  const file=`mishnah-kaufmann-image/${slug}.js`,global='MISHNAH_KAUFMANN_IMAGE_'+slug.toUpperCase().replace(/-/g,'_')+'_DATA';
  fs.writeFileSync(path.join(root,file),'// Generated by tools/mishnah/build_kaufmann_image_reading.cjs; image pointing, witness alignment and candidate analyses, not reviewed.\n(function(D){if(typeof module!=="undefined"&&module.exports)module.exports=D;else window.'+global+'=D;})('+JSON.stringify(out)+');\n');
  return {item:{file,global,versionTitle:VERSION,rel,textHash,chapters:doc.text.length},stats};
