@@ -23823,6 +23823,846 @@
    "letter": "ש",
    "vowel": "qubuts",
    "decidedBy": "reviewer"
+  },
+  {
+   "ref": "1:1",
+   "folio": "073r",
+   "wordIndex": 12,
+   "originalWord": "תיאכל",
+   "letterIndex": 2,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:10",
+   "folio": "073r",
+   "wordIndex": 19,
+   "originalWord": "מסומר",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:2",
+   "folio": "073r",
+   "wordIndex": 18,
+   "originalWord": "כן",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "tsere",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:2",
+   "folio": "073r",
+   "wordIndex": 29,
+   "originalWord": "שאפר",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:2",
+   "folio": "073r",
+   "wordIndex": 31,
+   "originalWord": "מוכן",
+   "letterIndex": 2,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:3",
+   "folio": "073r",
+   "wordIndex": 7,
+   "originalWord": "משובך",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:3",
+   "folio": "073r",
+   "wordIndex": 11,
+   "originalWord": "מחלון",
+   "letterIndex": 1,
+   "letter": "ח",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 24,
+   "originalWord": "בשר",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 27,
+   "originalWord": "מתירין",
+   "letterIndex": 1,
+   "letter": "ת",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 46,
+   "originalWord": "בשר",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 57,
+   "originalWord": "הקטן",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:5",
+   "folio": "073r",
+   "wordIndex": 64,
+   "originalWord": "תורה",
+   "letterIndex": 2,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:6",
+   "folio": "073r",
+   "wordIndex": 58,
+   "originalWord": "בהרמתם",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:7",
+   "folio": "073r",
+   "wordIndex": 4,
+   "originalWord": "נידוכים",
+   "letterIndex": 4,
+   "letter": "כ",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:8",
+   "folio": "073r",
+   "wordIndex": 23,
+   "originalWord": "בכברה",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:9",
+   "folio": "073r",
+   "wordIndex": 7,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "1:9",
+   "folio": "073r",
+   "wordIndex": 18,
+   "originalWord": "משלחין",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 28,
+   "originalWord": "לשבת",
+   "letterIndex": 1,
+   "letter": "ש",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 30,
+   "originalWord": "שמי",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 52,
+   "originalWord": "כתחילה",
+   "letterIndex": 4,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 54,
+   "originalWord": "ממנו",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:1",
+   "folio": "073v",
+   "wordIndex": 59,
+   "originalWord": "בשבת",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:10",
+   "folio": "073v",
+   "wordIndex": 18,
+   "originalWord": "ניגררים",
+   "letterIndex": 3,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:2",
+   "folio": "073v",
+   "wordIndex": 3,
+   "originalWord": "שבת",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:3",
+   "folio": "073v",
+   "wordIndex": 15,
+   "originalWord": "לחבורה",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:5",
+   "folio": "073v",
+   "wordIndex": 11,
+   "originalWord": "היו",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:5",
+   "folio": "073v",
+   "wordIndex": 16,
+   "originalWord": "מתירין",
+   "letterIndex": 0,
+   "letter": "מ",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 25,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 31,
+   "originalWord": "שלבית",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 32,
+   "originalWord": "אבא",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 52,
+   "originalWord": "ומקלים",
+   "letterIndex": 3,
+   "letter": "ל",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:6",
+   "folio": "073v",
+   "wordIndex": 59,
+   "originalWord": "פיתן",
+   "letterIndex": 2,
+   "letter": "ת",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:7",
+   "folio": "073v",
+   "wordIndex": 15,
+   "originalWord": "גדי",
+   "letterIndex": 0,
+   "letter": "ג",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:8",
+   "folio": "073v",
+   "wordIndex": 0,
+   "originalWord": "שלושה",
+   "letterIndex": 3,
+   "letter": "ש",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "2:8",
+   "folio": "073v",
+   "wordIndex": 34,
+   "originalWord": "שהוא",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:1",
+   "folio": "073v",
+   "wordIndex": 9,
+   "originalWord": "אבל",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:1",
+   "folio": "073v",
+   "wordIndex": 14,
+   "originalWord": "הביברים",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:1",
+   "folio": "073v",
+   "wordIndex": 25,
+   "originalWord": "הביברים",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "hiriq",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:2",
+   "folio": "074r",
+   "wordIndex": 25,
+   "originalWord": "לרבן",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "074r",
+   "wordIndex": 2,
+   "originalWord": "על",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "074r",
+   "wordIndex": 20,
+   "originalWord": "אדם",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "074r",
+   "wordIndex": 23,
+   "originalWord": "הכלי",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:6",
+   "folio": "074r",
+   "wordIndex": 31,
+   "originalWord": "בכף",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:7",
+   "folio": "074r",
+   "wordIndex": 3,
+   "originalWord": "הסכין",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:7",
+   "folio": "074r",
+   "wordIndex": 15,
+   "originalWord": "בדינר",
+   "letterIndex": 3,
+   "letter": "נ",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "074r",
+   "wordIndex": 11,
+   "originalWord": "יהודה",
+   "letterIndex": 3,
+   "letter": "ד",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "074r",
+   "wordIndex": 17,
+   "originalWord": "מדה",
+   "letterIndex": 1,
+   "letter": "ד",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "074r",
+   "wordIndex": 23,
+   "originalWord": "בטנית",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "3:8",
+   "folio": "074r",
+   "wordIndex": 64,
+   "originalWord": "בתוך",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:1",
+   "folio": "074r",
+   "wordIndex": 19,
+   "originalWord": "יפשיל",
+   "letterIndex": 1,
+   "letter": "פ",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:1",
+   "folio": "074r",
+   "wordIndex": 31,
+   "originalWord": "בעצים",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "074r",
+   "wordIndex": 5,
+   "originalWord": "אלא",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "074r",
+   "wordIndex": 12,
+   "originalWord": "השדה",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:2",
+   "folio": "074r",
+   "wordIndex": 14,
+   "originalWord": "המכונס",
+   "letterIndex": 4,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:3",
+   "folio": "074r",
+   "wordIndex": 34,
+   "originalWord": "כתחילה",
+   "letterIndex": 4,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:4",
+   "folio": "074v",
+   "wordIndex": 3,
+   "originalWord": "הנר",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:5",
+   "folio": "074v",
+   "wordIndex": 4,
+   "originalWord": "ואין",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:5",
+   "folio": "074v",
+   "wordIndex": 24,
+   "originalWord": "הקדירה",
+   "letterIndex": 4,
+   "letter": "ר",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:6",
+   "folio": "074v",
+   "wordIndex": 8,
+   "originalWord": "שיניו",
+   "letterIndex": 2,
+   "letter": "נ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:6",
+   "folio": "074v",
+   "wordIndex": 21,
+   "originalWord": "מלפניו",
+   "letterIndex": 2,
+   "letter": "פ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 17,
+   "originalWord": "מלבנים",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 27,
+   "originalWord": "אדם",
+   "letterIndex": 0,
+   "letter": "א",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 30,
+   "originalWord": "ערב",
+   "letterIndex": 0,
+   "letter": "ע",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 37,
+   "originalWord": "למחר",
+   "letterIndex": 1,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "4:7",
+   "folio": "074v",
+   "wordIndex": 45,
+   "originalWord": "כאן",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:1",
+   "folio": "074v",
+   "wordIndex": 12,
+   "originalWord": "בכלים",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "074v",
+   "wordIndex": 14,
+   "originalWord": "ואלו",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "074v",
+   "wordIndex": 45,
+   "originalWord": "ולא",
+   "letterIndex": 0,
+   "letter": "ו",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "074v",
+   "wordIndex": 58,
+   "originalWord": "מעריכים",
+   "letterIndex": 1,
+   "letter": "ע",
+   "vowel": "hpatah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "074v",
+   "wordIndex": 61,
+   "originalWord": "תרומה",
+   "letterIndex": 0,
+   "letter": "ת",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:2",
+   "folio": "074v",
+   "wordIndex": 79,
+   "originalWord": "בלבד",
+   "letterIndex": 2,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "074v",
+   "wordIndex": 0,
+   "originalWord": "הבהמה",
+   "letterIndex": 3,
+   "letter": "מ",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "074v",
+   "wordIndex": 1,
+   "originalWord": "והכילים",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:3",
+   "folio": "074v",
+   "wordIndex": 2,
+   "originalWord": "כרגלי",
+   "letterIndex": 1,
+   "letter": "ר",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:4",
+   "folio": "074v",
+   "wordIndex": 13,
+   "originalWord": "ששאלה",
+   "letterIndex": 0,
+   "letter": "ש",
+   "vowel": "segol",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:4",
+   "folio": "074v",
+   "wordIndex": 31,
+   "originalWord": "בהם",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:5",
+   "folio": "074v",
+   "wordIndex": 15,
+   "originalWord": "באר",
+   "letterIndex": 0,
+   "letter": "ב",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:5",
+   "folio": "074v",
+   "wordIndex": 17,
+   "originalWord": "כרגלי",
+   "letterIndex": 0,
+   "letter": "כ",
+   "vowel": "sheva",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "074v",
+   "wordIndex": 1,
+   "originalWord": "שהיו",
+   "letterIndex": 1,
+   "letter": "ה",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:6",
+   "folio": "074v",
+   "wordIndex": 7,
+   "originalWord": "אותה",
+   "letterIndex": 2,
+   "letter": "ת",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "075r",
+   "wordIndex": 8,
+   "originalWord": "אלא",
+   "letterIndex": 1,
+   "letter": "ל",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "075r",
+   "wordIndex": 22,
+   "originalWord": "המדבריות",
+   "letterIndex": 3,
+   "letter": "ב",
+   "vowel": "qamats",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "075r",
+   "wordIndex": 30,
+   "originalWord": "הבייתות",
+   "letterIndex": 1,
+   "letter": "ב",
+   "vowel": "patah",
+   "decidedBy": "model"
+  },
+  {
+   "ref": "5:7",
+   "folio": "075r",
+   "wordIndex": 31,
+   "originalWord": "הלנות",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "patah",
+   "decidedBy": "model"
   }
  ]
 }
