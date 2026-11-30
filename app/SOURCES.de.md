@@ -85,6 +85,14 @@ Farben: braun Korrektur, grau Beschädigung, blau Abkürzung, violett Anmerkung,
 grün Schriftbefund. Dieselben Bezeichnungen stehen in den Vergleichszeilen von
 Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.
 
+## Kaufmann A50: Wortkarten in Seraim und Moed
+
+Die Bild-Punktierungsfassungen der 22 weiteren Traktate von Seraim und Moed haben jetzt Wortkarten:
+Safrans eigene Bestimmungsvorschläge zur Be’eri-Lesefassung werden auf jedes Kaufmann-Wort übertragen,
+das sich dem Be’eri-Wort zuordnen lässt (gleiche Konsonanten, Abkürzung davon oder gleiche Buchstaben
+bis auf ו/י); 29.343 von 48.721 Wörtern (60 %). Auch die Be’eri-Lesefassung von Moed zeigt nun ihre
+Wortkarten. Nur Vorschläge, nicht geprüft. Aufbau: `tools/mishnah/build_kaufmann_image_morph_all.cjs`.
+
 ## Vokalisierte Kaufmann-Mischna
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe

@@ -78,6 +78,14 @@ card only. All vowel decisions moved with their letters. Colours: brown correcti
 note, green script feature. The same labels appear in the Kaufmann, Parma and
 Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
 
+## Kaufmann A50: word cards in Zeraim and Moed
+
+The image-pointing Kaufmann editions of all 22 further Zeraim and Moed tractates now have word cards:
+Safran’s own candidate analyses of the Be’eri-based reading edition are carried to each Kaufmann word
+that aligns with the Be’eri word (same consonants, an abbreviation of it, or the same letters apart
+from ו/י); 29,343 of 48,721 words (60 %). The Be’eri reading edition of Moed shows its own word cards
+as well. Candidates only, not reviewed. Builder: `tools/mishnah/build_kaufmann_image_morph_all.cjs`.
+
 ## Vocalized Kaufmann-based Mishnah
 
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the

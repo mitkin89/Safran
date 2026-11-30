@@ -6,7 +6,10 @@ window.LibraryMishnahMorph=(()=>{
  const ACCORDANCE_VERSION='Kaufmann A50 (Digital Mishnah), provisional Accordance pointing';
  const SCAFFOLD_VERSION='Kaufmann A50 (Digital Mishnah), diplomatic scaffold';
  const IMAGE_VERSION='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images';
- const imageEdition=(title,version)=>title==='Mishnah Berakhot'&&version===IMAGE_VERSION;
+ const MOED=['Mishnah Shabbat','Mishnah Eruvin','Mishnah Pesachim','Mishnah Shekalim','Mishnah Yoma','Mishnah Sukkah','Mishnah Beitzah','Mishnah Rosh Hashanah',"Mishnah Ta'anit",'Mishnah Megillah','Mishnah Moed Katan','Mishnah Chagigah'];
+ const beeriTitle=title=>TITLES.includes(title)||MOED.includes(title);
+ const imageMorphFile=title=>window.MISHNAH_KAUFMANN_IMAGE_MORPH_CATALOG?.[title]||null;
+ const imageEdition=(title,version)=>version===IMAGE_VERSION&&(title==='Mishnah Berakhot'||!!imageMorphFile(title));
  const workingVersion=v=>v===ACCORDANCE_VERSION||v===SCAFFOLD_VERSION;
  const derivedVersion=v=>v===DERIVED_VERSION||workingVersion(v);
  const accordanceItem=title=>window.MISHNAH_ACCORDANCE_CATALOG?.[title]||window.MISHNAH_KAUFMANN_KODASHIM_CATALOG?.[title]||(title==='Mishnah Berakhot'?{file:'mishnah-kaufmann-accordance-data.js',global:'MISHNAH_KAUFMANN_ACCORDANCE_DATA'}:null);
@@ -49,12 +52,12 @@ window.LibraryMishnahMorph=(()=>{
   function closeForms(){if(formsDialog){if(formsDialog.open)formsDialog.close();formsDialog.remove();}formsDialog=null;formsAnchor=null;}
   function close(){closePopup();closeForms();}
   function ready(title,version){
-   const berakhot=title==='Mishnah Berakhot',work=accordanceItem(title),derived=supportedDerived(title,version),accordance=derived&&workingVersion(version),img=imageEdition(title,version),key=img?'berakhot-image':accordance?title+'/'+version:derived?'berakhot-derived':berakhot?'berakhot':'zeraim';
+   const berakhot=title==='Mishnah Berakhot',work=accordanceItem(title),derived=supportedDerived(title,version),accordance=derived&&workingVersion(version),img=imageEdition(title,version),moed=MOED.includes(title),key=img?(berakhot?'berakhot-image':'image/'+title):accordance?title+'/'+version:derived?'berakhot-derived':berakhot?'berakhot':moed?'moed':'zeraim';
    if(pending.has(key))return pending.get(key);
    const image=derived&&(accordance&&work?.imageFile&&work?.imageGlobal?{file:work.imageFile,global:work.imageGlobal}:berakhot?{file:accordance?'mishnah-kaufmann-accordance-image-data.js':'mishnah-kaufmann-image-data.js',global:accordance?'MISHNAH_KAUFMANN_ACCORDANCE_IMAGE_DATA':'MISHNAH_KAUFMANN_IMAGE_DATA'}:null);
    const promise=Promise.all([
     load('mishnah-morph.js',()=>window.MishnahMorph),
-    img?load('mishnah-kaufmann-image-morph-data.js',()=>window.MISHNAH_KAUFMANN_IMAGE_MORPH_DATA):derived?load(accordance?work.file:'mishnah-kaufmann-berakhot-data.js',()=>accordance?window[work.global]:window.MISHNAH_KAUFMANN_BERAKHOT_DATA):berakhot?load('mishnah-morph-data.js',()=>window.MISHNAH_MORPH_DATA):load('mishnah-zeraim-data.js',()=>window.MISHNAH_ZERAIM_DATA),
+    img?(berakhot?load('mishnah-kaufmann-image-morph-data.js',()=>window.MISHNAH_KAUFMANN_IMAGE_MORPH_DATA):load(imageMorphFile(title),()=>window.MISHNAH_KAUFMANN_IMAGE_MORPH?.[title])):derived?load(accordance?work.file:'mishnah-kaufmann-berakhot-data.js',()=>accordance?window[work.global]:window.MISHNAH_KAUFMANN_BERAKHOT_DATA):berakhot?load('mishnah-morph-data.js',()=>window.MISHNAH_MORPH_DATA):moed?load('mishnah-moed-data.js',()=>window.MISHNAH_MOED_DATA):load('mishnah-zeraim-data.js',()=>window.MISHNAH_ZERAIM_DATA),
     load('mishnah-meanings.js',()=>window.MishnahMeanings),
     load('mishnah-dictionary-data.js',()=>window.MISHNAH_DICTIONARY_DATA),
     image?load(image.file,()=>window[image.global]).catch(()=>null):null
@@ -98,7 +101,7 @@ window.LibraryMishnahMorph=(()=>{
   async function refresh(){
    const token=++generation;close();
    const view=getView(),path=view?.sections?.[view.idx]?.path;
-   if((!TITLES.includes(view?.group?.title)&&!accordanceItem(view?.group?.title))||!Array.isArray(path)||path.length!==1||!Number.isInteger(path[0]))return;
+   if((!beeriTitle(view?.group?.title)&&!accordanceItem(view?.group?.title))||!Array.isArray(path)||path.length!==1||!Number.isInteger(path[0]))return;
    const cells=[...$('#rOut').querySelectorAll('.cell[data-mishnah-morph]')];if(!cells.length)return;
    for(const cell of cells){
     if(!cell.isConnected)continue;
@@ -199,5 +202,5 @@ window.LibraryMishnahMorph=(()=>{
   new MutationObserver(()=>{if(document.documentElement.dataset.tab!=='read')close();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
   return {refresh,close};
  }
- return {create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,supports:(title,version)=>TITLES.includes(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
+ return {create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
 })();

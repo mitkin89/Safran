@@ -25,7 +25,7 @@ test('Maagarim checks retain pointed lexical distinctions and genuine alternativ
  assert(forms('מְבִיאִין').some(a=>M.headLemma(a)==='בוא'&&a.morph==='HVhrmpa'));
  const id=D.sources['Mishnah Challah'].chapters[0][2][18],f=D.forms[id];assert.equal(f.key,M.normalize('מוֹתַר'));assert(f.analyses.some(a=>a.lemma==='מותר'&&a.morph==='HNcmsc'));assert(!f.analyses.some(a=>a.lemma==='נתר'));
  const ctx={window:{}};require('node:vm').runInNewContext(fs.readFileSync(path.join(__dirname,'../library-mishnah-morph.js'),'utf8'),ctx);
- for(const title of M.titles)assert(ctx.window.LibraryMishnahMorph.supports(title,D.edition));assert(!ctx.window.LibraryMishnahMorph.supports('Mishnah Shabbat',D.edition));assert(!ctx.window.LibraryMishnahMorph.supports('Mishnah Peah','another edition'));
+ for(const title of M.titles)assert(ctx.window.LibraryMishnahMorph.supports(title,D.edition));assert(ctx.window.LibraryMishnahMorph.supports('Mishnah Shabbat',D.edition));assert(!ctx.window.LibraryMishnahMorph.supports('Mishnah Peah','another edition'));
 });
 test('context review binds all 262 checked positions and preserves per-occurrence meanings',()=>{
  const rows=require('../tools/mishnah-morph/zeraim-context-review-1.json'),meanings=require('../mishnah-meanings');assert.equal(rows.length,262);assert.equal(new Set(rows.map(r=>r.word)).size,40);
