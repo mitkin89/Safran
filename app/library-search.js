@@ -29,6 +29,7 @@ window.LibrarySearch = (() => {
       searchPending = false;
       searchMode = mode;
       $('#sCatPanel').hidden = !['text', 'links'].includes(mode);
+      if (['text', 'links'].includes(mode)) setTimeout(() => renderSCats(true), 0); // Wörterbücher nur bei „Verlinkungen“
       if ($('#sTools')) $('#sTools').hidden = mode === 'links'; // „Treffer sammeln“ & Co. gehören zur Textsuche
       { const hint = $('#sCatHint'); if (hint) hint.textContent = I18N.t(mode === 'links' ? 'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.' : 'Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.'); }
       for (const tab of $$('#sModes [role="tab"]')) {
@@ -115,7 +116,11 @@ window.LibrarySearch = (() => {
     });
 
     // Kategorien und einzelne Bücher für die Suche: ohne Häkchen wird überall gesucht
-    const sCats = new Set(), sTitles = new Set();
+    const sCats = new Set(), sTitles = new Set(), sDicts = new Set();
+    // Wörterbücher als Quellen der Verlinkungssuche (nur im Reiter „Verlinkungen“)
+    let dictNamesP = null;
+    const dictNames = () => (dictNamesP ??= Promise.resolve(O.dictList ? O.dictList() : []).then(d => ((d && d.list) || (Array.isArray(d) ? d : [])).map(x => x.name).filter(Boolean)).catch(() => []));
+    let dictNamesV = []; dictNames().then(v => { dictNamesV = v; if (searchMode === 'links') renderSCats(true); });
     function renderSCats(filterOnly) {
       if (!filterOnly) renderSyntaxBooks();
       const f = $('#sCatFilter').value.trim().toLowerCase();
@@ -148,9 +153,14 @@ window.LibrarySearch = (() => {
         const cb = `<input type="checkbox" data-sc="${esc(n.path)}" ${cov || sCats.has(n.path) ? 'checked' : ''} ${part ? 'data-part="1"' : ''}> `;
         return `<details data-p="${esc(n.path)}" ${f || sOpen.has(n.path) ? 'open' : ''}><summary>${cb}<span class="catname">${esc(I18N.t(n.name))}</span> <small>(${n.count})</small></summary>${kids}${books}</details>`;
       };
-      $('#sCatTree').innerHTML = SefOrder.sortCats([...root.children.keys()], '').map(k => node(root.children.get(k), false)).join('') || '<p class="muted">Nichts gefunden.</p>';
+      let dictNode = '';
+      if (searchMode === 'links' && dictNamesV.length) {
+        const dn = dictNamesV.filter(n => !f || n.toLowerCase().includes(f) || I18N.t('Wörterbücher').toLowerCase().includes(f));
+        if (dn.length) dictNode = `<details data-p="__dicts" ${f || sOpen.has('__dicts') ? 'open' : ''}><summary><span class="catname">${esc(I18N.t('Wörterbücher'))}</span> <small>(${dn.length})</small></summary>${dn.map(n => `<label class="t book"><input type="checkbox" data-sd="${esc(n)}" ${sDicts.has(n) ? 'checked' : ''}> ${esc(n)}</label>`).join('')}</details>`;
+      }
+      $('#sCatTree').innerHTML = (SefOrder.sortCats([...root.children.keys()], '').map(k => node(root.children.get(k), false)).join('') + dictNode) || '<p class="muted">Nichts gefunden.</p>';
       $$('#sCatTree input[data-part]').forEach(i => { i.indeterminate = true; });
-      const parts = [sCats.size ? `${sCats.size} Kategorie${sCats.size === 1 ? '' : 'n'}` : '', sTitles.size ? (sTitles.size === 1 ? '1 Buch' : `${sTitles.size} Bücher`) : ''].filter(Boolean);
+      const parts = [sCats.size ? `${sCats.size} Kategorie${sCats.size === 1 ? '' : 'n'}` : '', sTitles.size ? (sTitles.size === 1 ? '1 Buch' : `${sTitles.size} Bücher`) : '', searchMode === 'links' && sDicts.size ? (sDicts.size === 1 ? '1 Wörterbuch' : `${sDicts.size} Wörterbücher`) : ''].filter(Boolean);
       $('#sCatBtn').textContent = parts.length ? `Auswahl: ${parts.join(', ')}` : 'Kategorien: alle';
     }
     const sOpen = new Set(); // vom Nutzer aufgeklappte Kategorien in der Suchliste
@@ -169,6 +179,8 @@ window.LibrarySearch = (() => {
         if (e.target.checked) { sCats.add(p); for (const c of [...sCats]) if (c !== p && c.startsWith(p + '/')) sCats.delete(c); } else sCats.delete(p);
       } else if (d.st !== undefined) {
         if (e.target.checked) sTitles.add(d.st); else sTitles.delete(d.st);
+      } else if (d.sd !== undefined) {
+        if (e.target.checked) sDicts.add(d.sd); else sDicts.delete(d.sd);
       } else return;
       renderSCats();
     });
@@ -589,6 +601,7 @@ window.LibrarySearch = (() => {
       getLastSearch: () => lastSearch,
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,
+      selectedDicts: () => [...sDicts],
       // angekreuzte Bücher (ausdrücklich oder über eine Kategorie), als Titelliste
       selectedTitles() {
         const out = new Set(sTitles);

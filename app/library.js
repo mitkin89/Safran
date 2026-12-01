@@ -2884,7 +2884,7 @@
     $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml,
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
-  window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups, attachSuggest, selectedTitles: () => searchUI.selectedTitles() });
+  window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups, attachSuggest, selectedTitles: () => searchUI.selectedTitles(), selectedDicts: () => searchUI.selectedDicts() });
   attachSuggest($('#sCatFilter')); // Vorschau beim Tippen auch im Filter der Bücherspalte
   window.ConcordancePreview.attach($('#sOut'),{
     getHit:(i,peer)=>searchUI.resultAt(i,peer),getHover:()=>linksUI.hovApi,
