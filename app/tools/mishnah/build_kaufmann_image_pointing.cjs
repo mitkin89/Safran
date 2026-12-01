@@ -83,7 +83,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     language:'he',actualLanguage:'he',title:TITLE,heTitle:T.heTitle,versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
-    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings accepted only where a comparison edition agrees; no reference edition supplied any vowel.',
+    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; no reference edition supplied a vowel on its own.',
     categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs, ${markStats.dagesh} dagesh and ${markStats.shin+markStats.sin} shin/sin dots on ${stats.letters} letters; undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
