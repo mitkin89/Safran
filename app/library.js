@@ -3379,7 +3379,7 @@
     const tools = [['#mapBtn', 'Karte']]; // nur die Karte: Themen, Verknüpfungen und Apparatus gibt es fast überall
     const refresh = () => {
       const have = tools.map(([sel, name]) => { const b = $(sel); if (!b || b.hidden || b.disabled) return null; const m = b.textContent.trim().match(/(\d+)$/); return name + (m ? ' (' + m[1] + ')' : ''); }).filter(Boolean);
-      dot.hidden = !have.length; dot.textContent = have.length ? (have[0].match(/\((\d+)\)/) || [, '•'])[1] : '';
+      dot.hidden = !have.length; // nur ein Punkt, die Zahl steht im Tooltip
       sb.title = have.length ? baseTitle + ' · ' + I18N.t('Für dieses Kapitel') + ': ' + have.map(x => x.replace(/^[^ (]+/, w => I18N.t(w))).join(', ') : baseTitle;
     };
     for (const [sel] of tools) new MutationObserver(refresh).observe($(sel), { attributes: true, attributeFilter: ['hidden', 'disabled'], childList: true, characterData: true, subtree: true });
