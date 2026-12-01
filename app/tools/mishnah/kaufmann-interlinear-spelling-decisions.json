@@ -5437,7 +5437,7 @@
   "dictionary": {
     "dictId": "e8d290b744f6",
     "name": "Levy, Wörterbuch (Bd. 1–4)",
-    "sha256": "3a4ccca7260132907224406123672424d90dfa825b04ce87771c8a0824662021",
+    "sha256": "8dc59469637c44f73070599531ade83517e2c4179e6bfee90073824a9778754a",
     "policy": "Consonantal lemma lookup in the rabbinic Levy dictionary. Search evidence only; no automatic POS, homograph selection or gloss from a hit."
   }
 }
