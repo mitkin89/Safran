@@ -1710,7 +1710,7 @@
     'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.': 'Ticked books are searched as the source (in addition to the “Source” field). Without ticks only the field applies.',
     'Bitte eine Quelle oder ein Ziel angeben.': 'Please enter a source or a target.',
     'die ersten 500 pro Quelle werden angezeigt': 'the first 500 per source are shown',
-    'Keine Verlinkungen gefunden.': 'No links found.', 'Wörterbuchartikel': 'Dictionary entries',
+    'Keine Verlinkungen gefunden.': 'No links found.', 'Wörterbuchartikel': 'Dictionary entries', 'Stellen': 'passages',
     'Hebräisch von Sefaria laden': 'Download Hebrew from Sefaria',
     'Andere hebräische Fassung anzeigen': 'Show another Hebrew version',
     'Andere englische Fassung anzeigen': 'Show another English version',

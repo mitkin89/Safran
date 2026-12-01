@@ -3433,3 +3433,5 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .lkTxt{margin:.2em 0 0;line-height:1.5}
 .lkTgtTxt{font-size:.9em;padding-inline-start:1em;border-inline-start:2px solid color-mix(in srgb,currentColor 18%,transparent)}
 .lkTgtTxt:empty,.lkSrcTxt:empty{display:none}
+.lkSrcTxt mark{background:color-mix(in srgb,var(--accent,#e8b400) 35%,transparent);color:inherit;border-radius:3px;padding:0 .1em}
+.lkTgtLine+.lkTgtLine{margin-top:.25em}
