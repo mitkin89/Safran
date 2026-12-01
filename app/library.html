@@ -122,11 +122,12 @@
       <div id="sLinks" role="tabpanel" aria-labelledby="sLinksTab" hidden>
         <form id="lkForm">
           <div class="bar">
-            <label>Quelle (Buch oder Wörterbuch) <input id="lkSrc" autocomplete="off" placeholder="z. B. Graetz, Geschichte der Juden · Flora der Juden · Krauss"></label>
-            <label>verlinkt auf <input id="lkTgt" autocomplete="off" placeholder="z. B. Mishnah Peah 6 · Berakhot 57a · Genesis"></label>
+            <label>Quelle (Buch oder Wörterbuch) <input id="lkSrc" autocomplete="off" placeholder="z. B. Krauss, Flora, Graetz"></label>
+            <label>verlinkt auf <input id="lkTgt" autocomplete="off" placeholder="z. B. Mishnah Peah 6, Berakhot 57a"></label>
             <button id="lkGo" class="primary" type="submit">Suchen</button>
           </div>
-          <p class="muted" id="lkInfo">Eines von beiden genügt: Quelle allein zeigt alle Ziele des Buchs, Ziel allein alle Stellen, die darauf verweisen.</p>
+          <p class="muted small" id="lkTicked" hidden></p>
+          <p class="muted" id="lkSInfo">Eines von beiden genügt: Quelle allein zeigt alle Ziele des Buchs, Ziel allein alle Stellen, die darauf verweisen.</p>
         </form>
       </div>
       <div id="sText" role="tabpanel" aria-labelledby="sTextTab">

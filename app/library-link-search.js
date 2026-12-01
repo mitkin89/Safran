@@ -10,7 +10,9 @@ window.LibraryLinkSearch = (() => {
     const clip = (t, n = 700) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + ' …' : t;
     // Eine Karte je Quellstelle; mehrere Ziele derselben Stelle stehen zusammen
     const tail = (ref, base) => { const a = String(ref), b = String(base || ''); const m = b && a.match(/^(.*?)\s(\S+)$/), n = b.match(/^(.*?)\s(\S+)$/); return m && n && m[1] === n[1] ? m[2] : a; };
-    const row = (g, i) => `<div class="lkCard" data-i="${i}"><div class="lkHead"><a class="lkRef" data-ref="${esc(g.ref)}">${esc(g.ref)}</a> <span class="lkArrow">→</span> ${g.to.map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}">${esc(k ? tail(x.other, g.to[0].other) : x.other)}</a>`).join(' · ')}${g.to[0].cat ? ` <span class="muted">${esc(g.to[0].cat)}</span>` : ''}</div><div class="lkTxt lkSrcTxt" dir="auto"></div><div class="lkTxt lkTgtTxt muted" dir="auto"></div></div>`;
+    const label = (x, g, k) => { const fb = $('#sOut').dataset.lkShort || ''; if (k) return tail(x.other, g.to[0].other); return fb && x.other.startsWith(fb + ' ') ? x.other.slice(fb.length + 1) : x.other; };
+    const head = g => { if (!g.head || g.head === lastHead) return ''; lastHead = g.head; return `<h4 class="lkH lkSec">${esc(g.head)}</h4>`; };
+    const row = (g, i) => head(g) + `<div class="lkCard" data-i="${i}"><div class="lkHead"><a class="lkRef" data-ref="${esc(g.ref)}">${esc(g.ref)}</a> <span class="lkArrow">→</span> ${g.to.map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}">${esc(label(x, g, k))}</a>`).join(' · ')}${g.to[0].cat && !$('#sOut').dataset.lkShort ? ` <span class="muted">${esc(g.to[0].cat)}</span>` : ''}</div><div class="lkTxt lkSrcTxt" dir="auto"></div><div class="lkTxt lkTgtTxt muted" dir="auto"></div></div>`;
     // Ausschnitt um die Verweisstelle(n): Verweise auf das Ziel markieren, rundherum etwa 160 Zeichen
     const norm = r => String(r || '').replace(/-.*$/, '').trim();
     const hitsTarget = (sref, targets) => { const a = norm(sref); return targets.some(t0 => { const b = norm(t0); return a === b || b.startsWith(a + ':') || a.startsWith(b + ':'); }); };
@@ -39,17 +41,41 @@ window.LibraryLinkSearch = (() => {
     if (attachSuggest) { attachSuggest($('#lkSrc'), { extra: dictExtra }); attachSuggest($('#lkTgt')); }
     async function run() {
       const source = $('#lkSrc').value.trim(), target = $('#lkTgt').value.trim(), sources = selectedTitles ? selectedTitles() : [], id = ++busy;
-      if (!source && !target && !sources.length) { $('#lkInfo').textContent = t('Bitte eine Quelle oder ein Ziel angeben.'); return; }
-      $('#lkInfo').textContent = t('Suche …'); $('#sOut').replaceChildren();
+      if (!source && !target && !sources.length) { $('#lkSInfo').textContent = t('Bitte eine Quelle oder ein Ziel angeben.'); return; }
+      $('#lkSInfo').textContent = t('Suche …'); $('#sOut').replaceChildren();
       const r = await LK.search({ source, target, sources });
       if (id !== busy) return;
-      if (r.error) { $('#lkInfo').textContent = r.error; return; }
+      if (r.error) { $('#lkSInfo').textContent = r.error; return; }
       const n = r.links.total + r.dict.total;
-      $('#lkInfo').textContent = n ? `${n} ${t('Verlinkungen')}${n > 500 ? ' · ' + t('die ersten 500 pro Quelle werden angezeigt') : ''}` : t('Keine Verlinkungen gefunden.');
-      const by = r.links.byBook.map(([b, c]) => `${esc(b)} (${c})`).join(' · ');
-      rowsAll = []; { const at = new Map(); for (const x of r.links.rows) { let g = at.get(x.ref); if (!g) { g = { ref: x.ref, to: [] }; at.set(x.ref, g); rowsAll.push(g); } if (!g.to.some(y => y.other === x.other)) g.to.push(x); } } shown = 0;
-      if (rowsAll.length && rowsAll.length < r.links.rows.length) $('#lkInfo').textContent += ` · ${rowsAll.length} ${t('Stellen')}`;
-      $('#sOut').innerHTML = (by ? `<p class="muted lkBy">${by}</p>` : '') + '<div id="lkList"></div><div id="lkMore" class="muted" hidden></div>' + (r.dict.rows.length ? `<h4 class="lkH">${esc(t('Wörterbuchartikel'))}</h4>` + r.dict.rows.map(drow).join('') : '');
+      $('#lkSInfo').textContent = n ? `${n} ${t('Verlinkungen')}${n > 500 ? ' · ' + t('die ersten 500 pro Quelle werden angezeigt') : ''}` : t('Keine Verlinkungen gefunden.');
+      rawRows = r.links.rows; dictRows = r.dict.rows; fixedBook = target ? bookOf(target) : ''; order = order || 'src'; facet = ''; lastHead = '';
+      build(id);
+    }
+    // Ansicht aus den Treffern bauen: Reihenfolge (nach Quelle / nach Ziel), Filter-Chips (Zielbuch bzw. Kapitel), Karten
+    const bookOf = ref => { const m = String(ref).match(/^(.*?)\s+\d[\w:.-]*$/); return m ? m[1] : String(ref); };
+    const chapOf = ref => String(ref).replace(/-.*$/, '').replace(/:[^:\s]*$/, '');
+    let rawRows = [], dictRows = [], fixedBook = '', order = 'src', facet = '', lastHead = '';
+    const tKey = ref => { const m = String(ref).replace(/-.*$/, '').match(/^(.*?)\s+(\d+)([ab]?)(?::(\d+))?(?::(\d+))?/); return m ? [m[1], +m[2], m[3] || '', +(m[4] || 0), +(m[5] || 0)] : [String(ref), 0, '', 0, 0]; };
+    const cmp = (x, y) => { for (let i = 0; i < x.length; i++) { if (x[i] < y[i]) return -1; if (x[i] > y[i]) return 1; } return 0; };
+    function facets() {
+      const books = new Map(); for (const r of rawRows) { const b = bookOf(r.other); books.set(b, (books.get(b) || 0) + 1); }
+      if (books.size > 1) return { kind: 'book', list: [...books].sort((a, b) => b[1] - a[1]).slice(0, 40) };
+      const ch = new Map(); for (const r of rawRows) { const c = chapOf(r.other); ch.set(c, (ch.get(c) || 0) + 1); }
+      return { kind: 'chap', list: [...ch].sort((a, b) => cmp(tKey(a[0]), tKey(b[0]))) };
+    }
+    function build(id) {
+      const fc = facets(), pass = r => !facet || (fc.kind === 'book' ? bookOf(r.other) === facet : chapOf(r.other) === facet);
+      const rows = rawRows.filter(pass);
+      rowsAll = [];
+      if (order === 'tgt') {
+        for (const x of [...rows].sort((a, b) => cmp(tKey(a.other), tKey(b.other)) || cmp(tKey(a.ref), tKey(b.ref)))) rowsAll.push({ ref: x.ref, to: [x], head: chapOf(x.other) });
+      } else { const multiSrc = new Set(rows.map(x => bookOf(x.ref))).size > 1, at = new Map(); for (const x of rows) { let g = at.get(x.ref); if (!g) { g = { ref: x.ref, to: [], head: multiSrc ? bookOf(x.ref) : '' }; at.set(x.ref, g); rowsAll.push(g); } if (!g.to.some(y => y.other === x.other)) g.to.push(x); } }
+      shown = 0; lastHead = '';
+      const short = c => fixedBook && c.startsWith(fixedBook + ' ') ? c.slice(fixedBook.length + 1) : c;
+      const chips = fc.list.length > 1 ? `<div class="lkChips">${fc.list.map(([k, c]) => `<button type="button" class="lkChip${facet === k ? ' on' : ''}" data-facet="${esc(k)}">${esc(fc.kind === 'chap' ? short(k) : k)} <small>${c}</small></button>`).join('')}${facet ? `<button type="button" class="lkChip" data-facet="">✕ ${esc(t('alle'))}</button>` : ''}</div>` : '';
+      const tools = rawRows.length > 1 ? `<div class="lkTools"><span class="muted">${esc(t('Ordnen'))}:</span> <button type="button" class="lkOrd${order === 'src' ? ' on' : ''}" data-ord="src">${esc(t('nach Quelle'))}</button><button type="button" class="lkOrd${order === 'tgt' ? ' on' : ''}" data-ord="tgt">${esc(t('nach Ziel'))}</button>${order === 'src' && rowsAll.length < rows.length ? ` <span class="muted">· ${rowsAll.length} ${esc(t('Stellen'))}</span>` : ''}</div>` : '';
+      $('#sOut').innerHTML = chips + tools + '<div id="lkList"></div><div id="lkMore" class="muted" hidden></div>' + (dictRows.length && !facet ? `<h4 class="lkH">${esc(t('Wörterbuchartikel'))}</h4>` + dictRows.map(drow).join('') : '');
+      $('#sOut').dataset.lkShort = fixedBook;
       more(id);
     }
     // Textstellen in Päckchen nachladen: Quelle (bevorzugt deutsch) und Ziel (bevorzugt hebräisch)
@@ -77,6 +103,18 @@ window.LibraryLinkSearch = (() => {
       if (shown < rowsAll.length && mo && 'IntersectionObserver' in window) { io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); more(id); } }, { rootMargin: '600px' }); io.observe(mo); }
     }
     $('#lkForm').addEventListener('submit', e => { e.preventDefault(); run(); });
+    $('#sOut').addEventListener('click', e => {
+      if (!$('#sLinks') || $('#sLinks').hidden) return;
+      const c = e.target.closest('.lkChip, .lkOrd'); if (!c) return;
+      e.preventDefault();
+      if (c.dataset.ord) order = c.dataset.ord; else facet = c.dataset.facet || '';
+      build(busy);
+    });
+    // Angekreuzte Bücher der rechten Spalte beim Feld „Quelle“ anzeigen
+    const showTicked = () => { const el = $('#lkTicked'); if (!el) return; const s = selectedTitles ? selectedTitles() : []; el.hidden = !s.length; el.innerHTML = s.length ? `${esc(t('Dazu angekreuzt'))}: ${s.slice(0, 8).map(x => `<b>${esc(x)}</b>`).join(', ')}${s.length > 8 ? ' …' : ''}` : ''; };
+    document.addEventListener('change', e => { if (e.target.closest && e.target.closest('#sCatTree')) setTimeout(showTicked, 0); });
+    document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#sCatAll, #sLinksTab, #sCatTree')) setTimeout(showTicked, 0); });
+    showTicked();
         $('#sOut').addEventListener('click', e => {
       const a = e.target.closest('a.lkRef, a.lkDict'); if (!a || !$('#sLinks') || $('#sLinks').hidden) return;
       e.preventDefault();

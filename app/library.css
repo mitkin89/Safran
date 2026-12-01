@@ -3435,3 +3435,10 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .lkTgtTxt:empty,.lkSrcTxt:empty{display:none}
 .lkSrcTxt mark{background:color-mix(in srgb,var(--accent,#e8b400) 35%,transparent);color:inherit;border-radius:3px;padding:0 .1em}
 .lkTgtLine+.lkTgtLine{margin-top:.25em}
+.lkChips{display:flex;flex-wrap:wrap;gap:.3em;margin:.2em 0 .6em}
+.lkChip,.lkOrd{font-size:.85em;padding:.15em .6em;border-radius:999px}
+.lkChip small{opacity:.65}
+.lkChip.on,.lkOrd.on{background:var(--accent,#5b8def);color:#fff;border-color:transparent}
+.lkTools{display:flex;align-items:center;gap:.3em;margin:0 0 .4em}
+.lkSec{margin:1em 0 .2em}
+#sCatPanel .bar #sCatFilter{flex:1 1 100%;min-width:0}
