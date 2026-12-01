@@ -88,7 +88,7 @@ for (const e of man) {
         }
       }
     }
-    const html = A.link(node, { last: '', trad });
+    const html = A.link(node, { last: '', trad, work: e.title });
     const clean = x => x.replace(/&amp;/g, '&').replace(/–/g, '-').trim();
     const refs = new Set(), orig = new Map(); // umgerechnete Stelle -> Angabe im Text
     for (const m of html.matchAll(/<a class="aref" data-sref="([^"]+)"(?: data-oref="([^"]+)" data-vt="([a-z]+)")?/g)) {

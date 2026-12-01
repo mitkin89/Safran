@@ -1637,7 +1637,7 @@
           "dictId": "d895bc1c727b",
           "entry": 16680,
           "head": "רצי",
-          "entrySha256": "b77e0f3c033ad9cef521d142cd8c165637d8cffca0cb8fc9f4fe710f302b395c"
+          "entrySha256": "004de62b6c513266ce80c8d361c5677f1a1f90f0ce375d4ffb7805b43edcb41e"
         }
       ],
       "note": "Form-level candidate only, confined to the stated tractates. Existing source spelling and pointing are not edited.",
@@ -2543,7 +2543,7 @@
           "dictId": "d895bc1c727b",
           "entry": 13000,
           "head": "גּוֹזָל",
-          "entrySha256": "67e749ba337981e283eb61fd112fc1d66bfac74135b0e7d2320ed9c14cc1f75f"
+          "entrySha256": "f60216fab2e96814d6f8c9f0a4717f9aeb2d755b03afb302fc5b77d26e32dcaf"
         }
       ],
       "note": "Form-level candidate only, confined to the stated tractates. Existing source spelling and pointing are not edited.",
@@ -3491,7 +3491,7 @@
           "dictId": "d895bc1c727b",
           "entry": 13000,
           "head": "גּוֹזָל",
-          "entrySha256": "67e749ba337981e283eb61fd112fc1d66bfac74135b0e7d2320ed9c14cc1f75f"
+          "entrySha256": "f60216fab2e96814d6f8c9f0a4717f9aeb2d755b03afb302fc5b77d26e32dcaf"
         }
       ],
       "note": "Form-level candidate only, confined to the stated tractates. Existing source spelling and pointing are not edited.",
@@ -4129,7 +4129,7 @@
           "dictId": "d895bc1c727b",
           "entry": 16680,
           "head": "רצי",
-          "entrySha256": "b77e0f3c033ad9cef521d142cd8c165637d8cffca0cb8fc9f4fe710f302b395c"
+          "entrySha256": "004de62b6c513266ce80c8d361c5677f1a1f90f0ce375d4ffb7805b43edcb41e"
         }
       ],
       "note": "Form-level candidate only, confined to the stated tractates. Existing source spelling and pointing are not edited.",
@@ -14278,7 +14278,7 @@
           "dictId": "d895bc1c727b",
           "entry": 13000,
           "head": "גּוֹזָל",
-          "entrySha256": "67e749ba337981e283eb61fd112fc1d66bfac74135b0e7d2320ed9c14cc1f75f"
+          "entrySha256": "f60216fab2e96814d6f8c9f0a4717f9aeb2d755b03afb302fc5b77d26e32dcaf"
         }
       ],
       "note": "Dictionary head base; inflected corpus forms still require grammar/source guards.",

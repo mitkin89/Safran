@@ -18,9 +18,21 @@ test('Mischna ohne „M“, Jeruschalmi nach Kapitel und Halacha, keine Blattang
   assert.deepEqual(refs('Ohol. III, 5'), ['Mishnah Oholot 3:5']);
   assert.deepEqual(refs('Joma VII. 1'), ['Mishnah Yoma 7:1']);
   assert.deepEqual(refs('Jerusch. Ber. I, 4'), ['Jerusalem Talmud Berakhot 1:4']);
-  assert.deepEqual(refs('Sanhedr. 56. 2'), []);           // Blatt 56b (Philippson)
-  assert.deepEqual(refs('Pesach. 96, 1'), []);            // kein Mischna-Kapitel 96
+  assert.deepEqual(refs('Sanhedr. 56. 2'), ['Sanhedrin 56b']); // Blatt 56b (Philippson)
   assert.deepEqual(refs('Tanch. Ber. 1, 2'), []);         // Midrasch
   assert.deepEqual(refs('MS 70, 209'), []);
   assert.equal(A.linkMishna('<abbr>Jerus.</abbr> Taanith IV. 8', 'dsrc', { dot: true }), '<abbr>Jerus.</abbr> <a class="dsrc" data-sref="Jerusalem Talmud Taanit 4:8">Taanith IV. 8</a>');
+});
+
+test('Blattangaben (Philippson, Raschi), Tosefta im eigenen Traktat, Midrasch rabba, Jalkut', () => {
+  assert.deepEqual(refs('Sanhedr. 56. 2'), ['Sanhedrin 56b']);
+  assert.deepEqual(refs('Pesach. 96, 1'), ['Pesachim 96a']);
+  assert.deepEqual(refs('Bab. batr. 15a'), ['Bava Batra 15a']);
+  assert.deepEqual(refs('Peß. 96a'), ['Pesachim 96a']);
+  assert.deepEqual((A.link('(Vgl. Tos. 5, 1)', { last: '', work: 'Ketubot' }).match(/data-sref="([^"]*)"/) || [])[1], 'Tosefta Ketubot 5:1');
+  assert.deepEqual(refs('Tos. 5, 1'), []);
+  assert.deepEqual(refs('Gen. rabb. 98, 8'), ['Bereshit Rabbah 98:8']);
+  assert.deepEqual(refs('Beresch. r. Par. 49'), ['Bereshit Rabbah 49']);
+  assert.deepEqual(refs('Jalk. II § 302'), ['Yalkut Shimoni on Nach 302']);
+  assert.deepEqual(refs('Jalk. I, 195'), []);                 // Levy: Blatt, nicht Remes
 });
