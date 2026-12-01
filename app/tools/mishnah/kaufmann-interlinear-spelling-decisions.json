@@ -3040,7 +3040,7 @@
           "query": "טרף",
           "queryKind": "interlinear-lemma",
           "match": "consonantal-head",
-          "entrySha256": "9a341ecd409ba57d79a964300632faa75aaf7d39853948c8a917caea457c2237"
+          "entrySha256": "c1a9495ab0ddfb30dd44c707c0db3a3dbeec632935641de426bd7d5b93409ba3"
         },
         {
           "dictId": "e8d290b744f6",
@@ -5437,7 +5437,7 @@
   "dictionary": {
     "dictId": "e8d290b744f6",
     "name": "Levy, Wörterbuch (Bd. 1–4)",
-    "sha256": "8dc59469637c44f73070599531ade83517e2c4179e6bfee90073824a9778754a",
+    "sha256": "abd8284536d7b9559a3ecee6e92e86657018799917e03961d13d682bfcc3f195",
     "policy": "Consonantal lemma lookup in the rabbinic Levy dictionary. Search evidence only; no automatic POS, homograph selection or gloss from a hit."
   }
 }
