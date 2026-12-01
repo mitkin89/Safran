@@ -3416,3 +3416,20 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .wcHebCenter[lang="arc"] { font-family:var(--he-font); font-size:30px; }
 
 .row.head .dlmiss{margin-inline-start:.5em;font:inherit;font-size:.85em;padding:.1em .6em;cursor:pointer}
+
+#lkForm .bar{flex-wrap:wrap;gap:.5em}
+#lkForm label{display:flex;flex-direction:column;font-size:.85em}
+#lkForm input{min-width:18em}
+.lkRow{padding:.15em 0}
+.lkRow a{cursor:pointer}
+.lkH{margin:1em 0 .3em}
+
+#studyBtn{position:relative}
+#studyBtn .studyDot{position:absolute;top:-.2em;inset-inline-end:-.2em;width:.6em;height:.6em;border-radius:50%;background:var(--accent,#2f6fd1);pointer-events:none}
+#studyBtn .studyDot[hidden],#studyBtn.active .studyDot{display:none}
+
+.lkCard{padding:.5em 0;border-bottom:1px solid color-mix(in srgb,currentColor 12%,transparent)}
+.lkHead{font-weight:600}
+.lkTxt{margin:.2em 0 0;line-height:1.5}
+.lkTgtTxt{font-size:.9em;padding-inline-start:1em;border-inline-start:2px solid color-mix(in srgb,currentColor 18%,transparent)}
+.lkTgtTxt:empty,.lkSrcTxt:empty{display:none}

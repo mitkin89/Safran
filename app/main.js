@@ -909,6 +909,29 @@ async function getLinks() {
   if (!linkStore || linkStore.dir !== path.join(lib.dir, 'links')) linkStore = new LK.LinkStore(lib.dir, fetchBuffer);
   return linkStore;
 }
+ipcMain.handle('links:search', async (_e, o) => {
+  try {
+    const q = { source: String(o && o.source || '').slice(0, 200), target: String(o && o.target || '').slice(0, 200) };
+    const ticked = Array.isArray(o && o.sources) ? o.sources.slice(0, 300).map(x => String(x).slice(0, 200)).filter(Boolean) : []; // in der Bücherspalte angekreuzte Quellen
+    const srcList = [...new Set([q.source.trim(), ...ticked].filter(Boolean))];
+    if (!srcList.length) srcList.push('');
+    const store = await getLinks(), links = { rows: [], total: 0, byBook: [] }, by = new Map();
+    for (const source of srcList) {
+      const r = await store.search({ source, target: q.target, limit: 500 });
+      links.total += r.total;
+      for (const row of r.rows) if (links.rows.length < 500) links.rows.push(row);
+      for (const [b, c] of r.byBook) by.set(b, (by.get(b) || 0) + c);
+    }
+    links.byBook = [...by].sort((a, b) => b[1] - a[1]).slice(0, 40);
+    const out = { links, dict: { rows: [], total: 0 } };
+    // Wörterbücher: Quelle nur als Wörterbuchname, Ziel als Buch/Kapitel/Vers; angekreuzte Bücher schließen Wörterbuchartikel aus
+    if (q.source.trim() || !ticked.length) {
+      const sp = LK.splitRef(q.target), tp = q.target ? LK.parseTail(sp.tail) : null;
+      try { out.dict = await (await getDicts()).citesList({ book: q.target ? sp.book : '', chap: tp ? tp.chap : '', verse: tp ? tp.v1 : 0, dict: q.source, limit: 500 }); } catch { /* keine Wörterbücher */ }
+    }
+    return out;
+  } catch (err) { return { error: String(err.message || err) }; }
+});
 ipcMain.handle('links:status', async () => (await getLinks()).status());
 ipcMain.handle('links:build', async e => {
   linkCancel = false;

@@ -330,6 +330,7 @@ class Dictionaries {
   // Zitat-Index (rückwärts): alle Stellenangaben (a.dsrc[data-sref]) der Wörterbuchartikel, nach Buch und Kapitel/Blatt geordnet.
   // Wird beim ersten Aufruf aus allen geladenen Wörterbüchern gebaut (ca. 0,5 Mio. Angaben) und danach im Speicher gehalten.
   async buildCites() {
+    const TG_BASE = /^(?:Onkelos|Targum Jonathan on|Targum Jerusalem,|Aramaic Targum to|Targum Sheni on|Targum of) (.+)$/;
     if (this._cites) return this._cites;
     const idx = new Map(), dicts = [];
     const rx = /data-sref="([^"]{1,120})"/g, pr = /^(.*?)\s+(\d+[ab]?)(?::(\d+)(?:-(\d+))?)?(?:-.*)?$/i;
@@ -344,6 +345,8 @@ class Dictionaries {
           if (seen.has(uk)) continue; seen.add(uk);
           let a = idx.get(key); if (!a) idx.set(key, a = []);
           a.push(di, k, v1, v2);
+          const tb = TG_BASE.exec(p[1]); // Targum-Stelle (Levy, Targum-Wörterbuch): auch beim hebräischen Vers anzeigen
+          if (tb) { const bk = tb[1] + '|' + p[2].toLowerCase(), buk = bk + '|' + v1 + '|' + v2; if (!seen.has(buk)) { seen.add(buk); let b = idx.get(bk); if (!b) idx.set(bk, b = []); b.push(di, k, v1, v2); } }
         }
       });
     }
@@ -363,6 +366,26 @@ class Dictionaries {
       }
     }
     return out;
+  }
+  // Zitat-Suche über alle Wörterbücher: Zielbuch (und Kapitel/Blatt, Vers) und/oder Wörterbuchname (Teilwort)
+  async citesList({ book = '', chap = '', verse = 0, dict = '', limit = 500 } = {}) {
+    const C = await this.buildCites(), bk = String(book).trim().toLowerCase(), ch = String(chap).trim().toLowerCase(), dq = String(dict).trim().toLowerCase(), out = [], seen = new Set();
+    let total = 0;
+    for (const [key, a] of C.idx) {
+      const cut = key.lastIndexOf('|'), b = key.slice(0, cut), c = key.slice(cut + 1);
+      if (bk && b.toLowerCase() !== bk) continue;
+      if (ch && c !== ch) continue;
+      for (let i = 0; i < a.length; i += 4) {
+        const v1 = a[i + 2], v2 = a[i + 3];
+        if (verse > 0 && v1 > 0 && !(verse >= v1 && verse <= v2)) continue;
+        const dc = C.dicts[a[i]];
+        if (dq && !String(dc.name).toLowerCase().includes(dq)) continue;
+        const uk = a[i] + ':' + a[i + 1] + '|' + key + '|' + v1; if (seen.has(uk)) continue; seen.add(uk);
+        total++;
+        if (out.length < limit) { const data = this.cache.get(dc.id); out.push({ dictId: dc.id, dict: dc.name, k: a[i + 1], head: cleanHead(data.heads[a[i + 1]][0]), ref: b + ' ' + c + (v1 ? ':' + v1 + (v2 > v1 ? '-' + v2 : '') : '') }); }
+      }
+    }
+    return { rows: out, total };
   }
   // Exact Syriac tokens inside articles, independent of the Hebrew/Aramaic headword.
   async syriacMentions(queries, {only='', limit=30}={}) {

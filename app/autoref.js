@@ -283,16 +283,51 @@ function midrash(text, matches) {
   }
 }
 // Jalkut Schimoni: „Jalk. I, 195“ (Tora, Remes 195), „Jalk. II, 34“ (Propheten und Schriften), „Jalk. Esth. § 1049“
-const JALK_RE = /(?<![\p{L}\d])(?:Jalk|Jalkut|Jalq|Yalk)\.?\s*(?:Schim\.?\s*)?(?:(I{1,2})\s*[,.]?\s*|[A-ZÄÖÜ][\p{L}]{1,10}\.?\s*)?(?:§\s*|Nr\.\s*|n\.\s*)?(\d{1,4})(?![\d\p{L}])/gu;
+// Jalkut Schimoni nach Remes: „Jalk. II § 302“, „Yalk. Num. 744“, „Jalk Esth § 1049“, „Jalkut I. § 165“, „Jalkut zu 1 M. §. 61“, „Jalkut zu Lev. Nr. 469“,
+// „Jalk. Lev. 571 f. 164“, „Jalkut Samuel § 141“, „Jalkut Abschn. Emor Nr. 631“. Angaben nach Blatt und Spalte der Ausgabe Venedig 1566 („Jalk. I, 195ᵃ“, Levy)
+// sind keine Remes-Nummern und bleiben hier unverlinkt. Jede Nummer wird gegen den Remes-Bereich des genannten Buches geprüft (Sefaria-Zählung).
+const YR = {"Torah":{"Genesis":[1,162],"Exodus":[162,427],"Leviticus":[427,682],"Numbers":[683,788],"Deuteronomy":[788,966]},"Nach":{"Joshua":[1,37],"Judges":[37,76],"I Samuel":[76,141],"II Samuel":[141,165],"I Kings":[166,223],"II Kings":[224,252],"Isaiah":[385,514],"Jeremiah":[253,335],"Ezekiel":[336,384],"Hosea":[515,533],"Joel":[533,538],"Amos":[538,549],"Obadiah":[549,549],"Jonah":[549,551],"Micah":[551,560],"Nahum":[560,561],"Habakkuk":[561,566],"Zephaniah":[566,567],"Haggai":[567,568],"Zechariah":[569,586],"Malachi":[586,595],"Psalms":[610,890],"Proverbs":[929,964],"Job":[891,928],"Song of Songs":[980,994],"Ruth":[596,609],"Lamentations":[995,1043],"Ecclesiastes":[965,979],"Esther":[1044,1059],"Daniel":[1059,1066],"Ezra":[1067,1069],"Nehemiah":[1069,1071],"I Chronicles":[1072,1083],"II Chronicles":[1083,1085]},"Parasha":{"Bereishit":[1,47],"Noach":[48,62],"Lech Lecha":[62,82],"Vayera":[83,102],"Chayei Sara":[102,110],"Toldot":[110,116],"Vayetzei":[117,130],"Vayishlach":[130,140],"Vayeshev":[140,147],"Miketz":[147,150],"Vayigash":[150,154],"Vayechi":[154,162],"Shemot":[162,176],"Vaera":[176,186],"Bo":[186,225],"Beshalach":[225,268],"Yitro":[268,306],"Mishpatim":[306,363],"Terumah":[363,375],"Tetzaveh":[375,386],"Ki Tisa":[386,408],"Vayakhel":[408,414],"Pekudei":[414,427],"Vayikra":[427,479],"Tzav":[479,519],"Shmini":[519,547],"Tazria":[547,552],"Metzora":[552,571],"Achrei Mot":[571,601],"Kedoshim":[601,626],"Emor":[626,658],"Behar":[658,669],"Bechukotai":[670,682],"Bamidbar":[683,695],"Nasso":[696,719],"Beha'alotcha":[719,742],"Sh'lach":[742,750],"Korach":[750,759],"Chukat":[759,765],"Balak":[765,771],"Pinchas":[771,783],"Matot":[783,786],"Masei":[786,788],"Devarim":[788,810],"Vaetchanan":[810,846],"Eikev":[846,875],"Re'eh":[875,907],"Shoftim":[907,924],"Ki Teitzei":[924,938],"Ki Tavo":[938,940],"Nitzavim":[940,940],"Vayeilech":[940,941],"Ha'Azinu":[941,949],"V'Zot HaBerachah":[949,966]}};
+const YALT = { Isaiah: [253, 382, 132], Jeremiah: [383, 465, -130], Ezekiel: [466, 514, -130] }; // ältere Drucke: Jesaja vor Jeremia und Ezechiel
+const ysk = s => nk(s).replace(/sch/g, 's').replace(/w/g, 'v').replace(/tz|ts|z/g, 'z').replace(/ck|c/g, 'k').replace(/[aeiouyh'’\s.-]/g, '').replace(/(.)\1+/g, '$1');
+const YPAR = Object.entries(YR.Parasha).map(([k, v]) => [ysk(k), v]);
+const JALK_RE = /(?<![\p{L}\d])(?:Jalk|Jalkut|Jalq|Yalk|Yalkut)\.?(?:\s*(?:Schim|Schimeoni|Shim)\.?)?\s*(?:(II|I)\.?\s*,?\s*)?((?:zu|z\.)\s*)?((?:[1-5]\.?\s*(?:B\.\s*)?(?:M|Mos|Mose)\.?|ψ|[A-ZÄÖÜ][\p{L}’']{1,13}\.?)(?:\s+(?:[A-Z][\p{L}’']{1,12}|[a-zäöü]{1,8}\.)(?=\s*(?:§|Nr|n\.|\d)))?)?\s*(?:Abschn(?:itt)?\.?\s*[A-ZÄÖÜ][\p{L}’' ]{1,14}?\.?\s*)?,?\s*(§\s*\.?\s*|§§\s*|Nr\.\s*|n\.\s*|No\.\s*|Abschn(?:itt)?\.?\s*|Remes\s*)?(\d{1,4})(?![\d\p{L}ᵃᵇᶜᵈ₀-₉]|\s?[a-d]\b|\s?[,.]\s?\d)/gu;
+function yBook(w) {
+  if (!w) return null;
+  if (/^ψ$/.test(w)) return 'Psalms';
+  const m5 = w.match(/^([1-5])\.?\s*(?:B\.\s*)?M(?:os|ose)?\.?$/); if (m5) return ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'][+m5[1] - 1];
+  const t = titleOf(w.replace(/\s+[a-zäöü]{1,8}\.$/, '')) || titleOf(w.split(/\s+/)[0]); if (t) return t;
+  const k = ysk(w.split(/\s+/)[0]);
+  for (const [b, x] of Object.entries({ beres: 'Genesis', beresit: 'Genesis', bresit: 'Genesis', semot: 'Exodus', vajikra: 'Leviticus', vaikra: 'Leviticus', bemidbar: 'Numbers', bamidbar: 'Numbers', debarim: 'Deuteronomy', devarim: 'Deuteronomy', dbarim: 'Deuteronomy',
+    tehilim: 'Psalms', tilim: 'Psalms', misle: 'Proverbs', ijob: 'Job', samuel: 'Samuel', semuel: 'Samuel', sam: 'Samuel', kon: 'Kings', konige: 'Kings', melakim: 'Kings', khr: 'Chronicles', jirmeja: 'Jeremiah', jesaja: 'Isaiah', jekezkel: 'Ezekiel' })) if (k === ysk(b)) return x;
+  const kk = ysk(w); for (const [pk, r] of YPAR) if ((kk.length >= 2 && pk === kk) || (k.length >= 3 && pk === k)) return { parasha: r };
+  return null;
+}
 function jalkut(text, matches) {
-  let m; JALK_RE.lastIndex = 0;
-  while ((m = JALK_RE.exec(text))) {
-    const n = +m[2]; if (!n) continue;
-    if (m[1] && !/§|Nr\.|n\./.test(m[0])) continue; // „Jalk. I, 195ᵃ“ (Levy) ist Blatt und Spalte, nicht Remes
-    let part = m[1] === 'II' ? 'Nach' : m[1] === 'I' ? 'Torah' : '';
-    if (!part) { const w = (m[0].match(/^\S+\s*(?:Schim\.?\s*)?([A-ZÄÖÜ][\p{L}]{1,10})/u) || [])[1]; const t = w && titleOf(w); if (!t) continue; part = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'].includes(t) ? 'Torah' : 'Nach'; }
-    if (n > (part === 'Torah' ? 963 : 1085)) continue;
-    matches.push({ s: m.index, e: m.index + m[0].length, ref: `Yalkut Shimoni on ${part} ${n}`, book: 'Yalkut Shimoni on ' + part, nolast: true });
+  const pre = /(?:Jalk|Jalkut|Jalq|Yalk|Yalkut)\.?\s*$/.test(CTX) && !/^\s*[,.;)]/.test(text) ? 'Jalk. ' : ''; // Kürzel als eigenes Element davor (<abbr>Jalk</abbr> Esth § 1049)
+  const T = pre + text; let m; JALK_RE.lastIndex = 0;
+  while ((m = JALK_RE.exec(T))) {
+    if (pre && m.index > 0 && m.index < pre.length) continue;
+    const part0 = m[1], zu = !!m[2], mark = !!m[4], n = +m[5]; if (!n) continue;
+    const word = (m[3] && m[3].trim()) || ((m[0].match(/Abschn(?:itt)?\.?\s*([A-ZÄÖÜ][\p{L}’']{1,14}(?:\s+[a-z][\p{L}’']{1,10})?)/u) || [])[1]);
+    if (zu && !mark) continue; // „Jalkut zu Ps. 90“: Kapitel, nicht Remes
+    if (!word && !part0) continue;
+    if (part0 && !word && !mark && /^\s*,/.test(T.slice(m.index).replace(/^\S+\s*(?:Schim\S*\s*)?I{1,2}\.?/, ''))) continue; // „Jalk. I, 195“ (Blatt)
+    let part = part0 === 'II' ? 'Nach' : part0 === 'I' ? 'Torah' : '', num = n, ok = !word;
+    const b = yBook(word);
+    if (b && b.parasha) { part = 'Torah'; ok = n >= b.parasha[0] - 2 && n <= b.parasha[1] + 2; }
+    else if (b) {
+      const cands = b === 'Samuel' ? ['I Samuel', 'II Samuel'] : b === 'Kings' ? ['I Kings', 'II Kings'] : b === 'Chronicles' ? ['I Chronicles', 'II Chronicles'] : [b];
+      for (const c of cands) {
+        const tr = YR.Torah[c], na = YR.Nach[c];
+        if (tr && n >= tr[0] - 2 && n <= tr[1] + 2) { part = 'Torah'; ok = true; break; }
+        if (na && n >= na[0] - 2 && n <= na[1] + 2) { part = 'Nach'; ok = true; break; }
+        const al = YALT[c]; if (al && n >= al[0] && n <= al[1]) { part = 'Nach'; num = n + al[2]; ok = true; break; }
+      }
+    } else if (word) ok = false;
+    if (!ok || !part || num > (part === 'Torah' ? 966 : 1085)) continue;
+    let s0 = pre && m.index === 0 ? 0 : m.index - pre.length; const e0 = m.index + m[0].length - pre.length;
+    while (s0 < e0 && /\s/.test(text[s0])) s0++;
+    matches.push({ s: s0, e: e0, ref: `Yalkut Shimoni on ${part} ${num}`, book: 'Yalkut Shimoni on ' + part, nolast: true });
   }
 }
 function rabbinic(text, matches) {

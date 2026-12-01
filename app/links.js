@@ -145,6 +145,69 @@ class LinkStore {
     }
   }
 
+  // Mitgelieferte Verknüpfungen aller eigenen Bücher, nach Zielbuch geordnet: zielbuch(klein) -> [[Quellbuch, Stelle im Quellbuch, Zielstelle, Art]]
+  async bundledByTarget() {
+    if (this._byTarget) return this._byTarget;
+    const idx = new Map(), dir = path.join(__dirname, 'bundled', 'links');
+    let files = [];
+    try { files = await fs.readdir(dir); } catch { /* keine */ }
+    for (const f of files) {
+      if (!f.endsWith('.tsv')) continue;
+      let raw = ''; try { raw = await fs.readFile(path.join(dir, f), 'utf8'); } catch { continue; }
+      const srcBook = f.slice(0, -4);
+      for (const l of raw.split('\n')) {
+        if (!l) continue;
+        const [tail, other, , cat] = l.split('\t');
+        if (!other) continue;
+        const k = splitRef(other).book.toLowerCase();
+        let a = idx.get(k); if (!a) idx.set(k, a = []);
+        a.push([srcBook, tail, other, cat || '']);
+      }
+    }
+    return (this._byTarget = idx);
+  }
+
+  // Link-Suche: Quelle (Buchtitel) und/oder Ziel (Buch, Kapitel/Blatt oder Vers). Mindestens eines von beiden.
+  async search({ source = '', target = '', limit = 500 } = {}) {
+    const src = String(source || '').trim(), tgRaw = String(target || '').trim();
+    if (!src && !tgRaw) return { rows: [], total: 0, byBook: [] };
+    const tg = tgRaw ? splitRef(tgRaw) : null, tgBook = tg ? tg.book.toLowerCase() : '', tgP = tg && tg.tail ? parseTail(tg.tail) : null;
+    const overlap = (p, q) => !q || !p || (p.chap === q.chap && (!q.v1 || !p.v1 || (p.v1 <= q.v2 && p.v2 >= q.v1)));
+    const hit = other => {
+      if (!tg) return true;
+      const o = splitRef(other); if (o.book.toLowerCase() !== tgBook) return false;
+      return !tgP || overlap(o.tail ? parseTail(o.tail) : null, tgP);
+    };
+    const rows = [], seen = new Set();
+    const add = (ref, other, cat) => { const k = ref + '\t' + other.replace(/-.*$/, ''); if (seen.has(k)) return; seen.add(k); rows.push({ ref, other, cat: cat || '' }); };
+    if (src) {
+      const map = await this.load(src);
+      for (const [chap, arr] of map) for (const [v1, v2, other, , cat] of arr) {
+        if (!hit(other)) continue;
+        if (/^\d+:\d+$/.test(chap)) continue; // Hilfsschlüssel dreistufiger Zählung
+        add(src + ' ' + chap + (v1 ? ':' + v1 : ''), other, cat);
+      }
+    } else {
+      const map = await this.load(tg.book);
+      for (const [chap, arr] of map) for (const [v1, v2, other, , cat] of arr) {
+        const p = { chap, v1, v2 };
+        if (!overlap(p, tgP)) continue;
+        if (/^\d+:\d+$/.test(chap)) continue;
+        add(other, tg.book + ' ' + chap + (v1 ? ':' + v1 : ''), cat);
+      }
+      for (const [b, tail, other, cat] of (await this.bundledByTarget()).get(tgBook) || []) {
+        if (!hit(other)) continue;
+        add(b + ' ' + tail, other, cat);
+      }
+    }
+    const count = new Map();
+    for (const r of rows) { const b = splitRef(src ? r.other : r.ref).book; count.set(b, (count.get(b) || 0) + 1); } // mit Quelle: nach Zielbuch gruppiert, sonst nach Quellbuch
+    const byBook = [...count].sort((a, b) => b[1] - a[1]);
+    const key = r => { const m = splitRef(r.ref); const p = m.tail ? parseTail(m.tail) : null; return [m.book, p ? (parseInt(p.chap, 10) || 0) : 0, p ? p.v1 : 0]; };
+    rows.sort((a, b) => { const x = key(a), y = key(b); return x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : (x[1] - y[1]) || (x[2] - y[2]); });
+    return { rows: rows.slice(0, limit), total: rows.length, byBook: byBook.slice(0, 40) };
+  }
+
   // alle Links eines Abschnitts (Kapitel/Daf) als [{v1,v2,other,type,cat}]
   async forSection(book, chap) {
     const map = await this.load(book);

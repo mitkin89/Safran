@@ -92,6 +92,7 @@ contextBridge.exposeInMainWorld('links', {
   build: () => ipcRenderer.invoke('links:build'),
   cancel: () => ipcRenderer.send('links:cancel'),
   section: (book, chap) => ipcRenderer.invoke('links:section', book, chap),
+  search: o => ipcRenderer.invoke('links:search', o),
   texts: (refs, prefer, strict) => ipcRenderer.invoke('links:texts', refs, prefer, !!strict),
   preview: (ref, langs, pick, pref) => ipcRenderer.invoke('links:preview', ref, langs, pick, pref),
   mishnahTalmud: () => ipcRenderer.invoke('links:mishnahTalmud'),

@@ -1,0 +1,4592 @@
+{
+ "ausgabe": "Jalkut Schimoni, Venedig 1566 (BSB bsb10140271 / bsb10140272)",
+ "remes": "Zählung nach Sefaria (Yalkut Shimoni on Torah / on Nach)",
+ "spaltenanfaenge": [
+  {
+   "teil": "I",
+   "blatt": 1,
+   "spalte": "a",
+   "remes": 1
+  },
+  {
+   "teil": "I",
+   "blatt": 4,
+   "spalte": "a",
+   "remes": 15
+  },
+  {
+   "teil": "I",
+   "blatt": 5,
+   "spalte": "b",
+   "remes": 16
+  },
+  {
+   "teil": "I",
+   "blatt": 5,
+   "spalte": "c",
+   "remes": 16
+  },
+  {
+   "teil": "I",
+   "blatt": 7,
+   "spalte": "b",
+   "remes": 21
+  },
+  {
+   "teil": "I",
+   "blatt": 9,
+   "spalte": "d",
+   "remes": 31
+  },
+  {
+   "teil": "I",
+   "blatt": 10,
+   "spalte": "a",
+   "remes": 32
+  },
+  {
+   "teil": "I",
+   "blatt": 13,
+   "spalte": "a",
+   "remes": 47
+  },
+  {
+   "teil": "I",
+   "blatt": 13,
+   "spalte": "d",
+   "remes": 52
+  },
+  {
+   "teil": "I",
+   "blatt": 14,
+   "spalte": "b",
+   "remes": 55
+  },
+  {
+   "teil": "I",
+   "blatt": 15,
+   "spalte": "b",
+   "remes": 59
+  },
+  {
+   "teil": "I",
+   "blatt": 17,
+   "spalte": "a",
+   "remes": 62
+  },
+  {
+   "teil": "I",
+   "blatt": 18,
+   "spalte": "c",
+   "remes": 69
+  },
+  {
+   "teil": "I",
+   "blatt": 19,
+   "spalte": "b",
+   "remes": 72
+  },
+  {
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "b",
+   "remes": 77
+  },
+  {
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "d",
+   "remes": 79
+  },
+  {
+   "teil": "I",
+   "blatt": 24,
+   "spalte": "d",
+   "remes": 83
+  },
+  {
+   "teil": "I",
+   "blatt": 26,
+   "spalte": "b",
+   "remes": 89
+  },
+  {
+   "teil": "I",
+   "blatt": 26,
+   "spalte": "c",
+   "remes": 91
+  },
+  {
+   "teil": "I",
+   "blatt": 27,
+   "spalte": "c",
+   "remes": 95
+  },
+  {
+   "teil": "I",
+   "blatt": 28,
+   "spalte": "c",
+   "remes": 99
+  },
+  {
+   "teil": "I",
+   "blatt": 28,
+   "spalte": "d",
+   "remes": 101
+  },
+  {
+   "teil": "I",
+   "blatt": 30,
+   "spalte": "d",
+   "remes": 109
+  },
+  {
+   "teil": "I",
+   "blatt": 32,
+   "spalte": "b",
+   "remes": 110
+  },
+  {
+   "teil": "I",
+   "blatt": 32,
+   "spalte": "c",
+   "remes": 110
+  },
+  {
+   "teil": "I",
+   "blatt": 33,
+   "spalte": "a",
+   "remes": 111
+  },
+  {
+   "teil": "I",
+   "blatt": 34,
+   "spalte": "c",
+   "remes": 115
+  },
+  {
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "a",
+   "remes": 117
+  },
+  {
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "d",
+   "remes": 119
+  },
+  {
+   "teil": "I",
+   "blatt": 37,
+   "spalte": "a",
+   "remes": 126
+  },
+  {
+   "teil": "I",
+   "blatt": 38,
+   "spalte": "c",
+   "remes": 130
+  },
+  {
+   "teil": "I",
+   "blatt": 40,
+   "spalte": "a",
+   "remes": 133
+  },
+  {
+   "teil": "I",
+   "blatt": 40,
+   "spalte": "d",
+   "remes": 133
+  },
+  {
+   "teil": "I",
+   "blatt": 45,
+   "spalte": "a",
+   "remes": 146
+  },
+  {
+   "teil": "I",
+   "blatt": 49,
+   "spalte": "d",
+   "remes": 161
+  },
+  {
+   "teil": "I",
+   "blatt": 51,
+   "spalte": "b",
+   "remes": 164
+  },
+  {
+   "teil": "I",
+   "blatt": 51,
+   "spalte": "c",
+   "remes": 165
+  },
+  {
+   "teil": "I",
+   "blatt": 52,
+   "spalte": "b",
+   "remes": 167
+  },
+  {
+   "teil": "I",
+   "blatt": 54,
+   "spalte": "d",
+   "remes": 175
+  },
+  {
+   "teil": "I",
+   "blatt": 57,
+   "spalte": "a",
+   "remes": 186
+  },
+  {
+   "teil": "I",
+   "blatt": 58,
+   "spalte": "c",
+   "remes": 190
+  },
+  {
+   "teil": "I",
+   "blatt": 66,
+   "spalte": "a",
+   "remes": 225
+  },
+  {
+   "teil": "I",
+   "blatt": 66,
+   "spalte": "d",
+   "remes": 227
+  },
+  {
+   "teil": "I",
+   "blatt": 70,
+   "spalte": "d",
+   "remes": 243
+  },
+  {
+   "teil": "I",
+   "blatt": 78,
+   "spalte": "c",
+   "remes": 271
+  },
+  {
+   "teil": "I",
+   "blatt": 84,
+   "spalte": "c",
+   "remes": 308
+  },
+  {
+   "teil": "I",
+   "blatt": 91,
+   "spalte": "d",
+   "remes": 343
+  },
+  {
+   "teil": "I",
+   "blatt": 98,
+   "spalte": "a",
+   "remes": 359
+  },
+  {
+   "teil": "I",
+   "blatt": 98,
+   "spalte": "c",
+   "remes": 361
+  },
+  {
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "c",
+   "remes": 415
+  },
+  {
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "d",
+   "remes": 417
+  },
+  {
+   "teil": "I",
+   "blatt": 120,
+   "spalte": "a",
+   "remes": 449
+  },
+  {
+   "teil": "I",
+   "blatt": 132,
+   "spalte": "b",
+   "remes": 478
+  },
+  {
+   "teil": "I",
+   "blatt": 142,
+   "spalte": "d",
+   "remes": 524
+  },
+  {
+   "teil": "I",
+   "blatt": 147,
+   "spalte": "b",
+   "remes": 537
+  },
+  {
+   "teil": "I",
+   "blatt": 150,
+   "spalte": "a",
+   "remes": 537
+  },
+  {
+   "teil": "I",
+   "blatt": 150,
+   "spalte": "c",
+   "remes": 547
+  },
+  {
+   "teil": "I",
+   "blatt": 156,
+   "spalte": "b",
+   "remes": 552
+  },
+  {
+   "teil": "I",
+   "blatt": 172,
+   "spalte": "b",
+   "remes": 604
+  },
+  {
+   "teil": "I",
+   "blatt": 174,
+   "spalte": "d",
+   "remes": 615
+  },
+  {
+   "teil": "I",
+   "blatt": 179,
+   "spalte": "c",
+   "remes": 630
+  },
+  {
+   "teil": "I",
+   "blatt": 187,
+   "spalte": "d",
+   "remes": 651
+  },
+  {
+   "teil": "I",
+   "blatt": 190,
+   "spalte": "c",
+   "remes": 658
+  },
+  {
+   "teil": "I",
+   "blatt": 195,
+   "spalte": "a",
+   "remes": 666
+  },
+  {
+   "teil": "I",
+   "blatt": 197,
+   "spalte": "a",
+   "remes": 674
+  },
+  {
+   "teil": "I",
+   "blatt": 199,
+   "spalte": "b",
+   "remes": 677
+  },
+  {
+   "teil": "I",
+   "blatt": 200,
+   "spalte": "b",
+   "remes": 678
+  },
+  {
+   "teil": "I",
+   "blatt": 209,
+   "spalte": "c",
+   "remes": 709
+  },
+  {
+   "teil": "I",
+   "blatt": 213,
+   "spalte": "c",
+   "remes": 711
+  },
+  {
+   "teil": "I",
+   "blatt": 214,
+   "spalte": "c",
+   "remes": 713
+  },
+  {
+   "teil": "I",
+   "blatt": 223,
+   "spalte": "a",
+   "remes": 742
+  },
+  {
+   "teil": "I",
+   "blatt": 229,
+   "spalte": "c",
+   "remes": 750
+  },
+  {
+   "teil": "I",
+   "blatt": 239,
+   "spalte": "b",
+   "remes": 763
+  },
+  {
+   "teil": "I",
+   "blatt": 240,
+   "spalte": "c",
+   "remes": 764
+  },
+  {
+   "teil": "I",
+   "blatt": 243,
+   "spalte": "b",
+   "remes": 766
+  },
+  {
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "d",
+   "remes": 771
+  },
+  {
+   "teil": "I",
+   "blatt": 245,
+   "spalte": "b",
+   "remes": 771
+  },
+  {
+   "teil": "I",
+   "blatt": 248,
+   "spalte": "c",
+   "remes": 776
+  },
+  {
+   "teil": "I",
+   "blatt": 254,
+   "spalte": "b",
+   "remes": 785
+  },
+  {
+   "teil": "I",
+   "blatt": 256,
+   "spalte": "a",
+   "remes": 787
+  },
+  {
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "c",
+   "remes": 810
+  },
+  {
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "d",
+   "remes": 811
+  },
+  {
+   "teil": "I",
+   "blatt": 262,
+   "spalte": "a",
+   "remes": 813
+  },
+  {
+   "teil": "I",
+   "blatt": 267,
+   "spalte": "a",
+   "remes": 837
+  },
+  {
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "a",
+   "remes": 850
+  },
+  {
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "b",
+   "remes": 850
+  },
+  {
+   "teil": "I",
+   "blatt": 283,
+   "spalte": "b",
+   "remes": 907
+  },
+  {
+   "teil": "I",
+   "blatt": 289,
+   "spalte": "a",
+   "remes": 923
+  },
+  {
+   "teil": "I",
+   "blatt": 293,
+   "spalte": "b",
+   "remes": 933
+  },
+  {
+   "teil": "I",
+   "blatt": 300,
+   "spalte": "b",
+   "remes": 938
+  },
+  {
+   "teil": "I",
+   "blatt": 303,
+   "spalte": "a",
+   "remes": 940
+  },
+  {
+   "teil": "I",
+   "blatt": 306,
+   "spalte": "c",
+   "remes": 942
+  },
+  {
+   "teil": "I",
+   "blatt": 307,
+   "spalte": "b",
+   "remes": 944
+  },
+  {
+   "teil": "I",
+   "blatt": 307,
+   "spalte": "d",
+   "remes": 945
+  },
+  {
+   "teil": "I",
+   "blatt": 308,
+   "spalte": "a",
+   "remes": 945
+  },
+  {
+   "teil": "I",
+   "blatt": 310,
+   "spalte": "b",
+   "remes": 951
+  },
+  {
+   "teil": "I",
+   "blatt": 311,
+   "spalte": "c",
+   "remes": 955
+  },
+  {
+   "teil": "I",
+   "blatt": 312,
+   "spalte": "b",
+   "remes": 960
+  },
+  {
+   "teil": "I",
+   "blatt": 312,
+   "spalte": "d",
+   "remes": 963
+  },
+  {
+   "teil": "II",
+   "blatt": 5,
+   "spalte": "b",
+   "remes": 18
+  },
+  {
+   "teil": "II",
+   "blatt": 7,
+   "spalte": "d",
+   "remes": 31
+  },
+  {
+   "teil": "II",
+   "blatt": 9,
+   "spalte": "b",
+   "remes": 42
+  },
+  {
+   "teil": "II",
+   "blatt": 15,
+   "spalte": "b",
+   "remes": 101
+  },
+  {
+   "teil": "II",
+   "blatt": 15,
+   "spalte": "c",
+   "remes": 103
+  },
+  {
+   "teil": "II",
+   "blatt": 17,
+   "spalte": "b",
+   "remes": 121
+  },
+  {
+   "teil": "II",
+   "blatt": 18,
+   "spalte": "a",
+   "remes": 125
+  },
+  {
+   "teil": "II",
+   "blatt": 20,
+   "spalte": "a",
+   "remes": 136
+  },
+  {
+   "teil": "II",
+   "blatt": 20,
+   "spalte": "b",
+   "remes": 139
+  },
+  {
+   "teil": "II",
+   "blatt": 23,
+   "spalte": "d",
+   "remes": 151
+  },
+  {
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "b",
+   "remes": 154
+  },
+  {
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "c",
+   "remes": 155
+  },
+  {
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "d",
+   "remes": 157
+  },
+  {
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "a",
+   "remes": 160
+  },
+  {
+   "teil": "II",
+   "blatt": 28,
+   "spalte": "c",
+   "remes": 178
+  },
+  {
+   "teil": "II",
+   "blatt": 28,
+   "spalte": "d",
+   "remes": 181
+  },
+  {
+   "teil": "II",
+   "blatt": 33,
+   "spalte": "d",
+   "remes": 218
+  },
+  {
+   "teil": "II",
+   "blatt": 38,
+   "spalte": "d",
+   "remes": 247
+  },
+  {
+   "teil": "II",
+   "blatt": 39,
+   "spalte": "a",
+   "remes": 248
+  },
+  {
+   "teil": "II",
+   "blatt": 39,
+   "spalte": "b",
+   "remes": 249
+  },
+  {
+   "teil": "II",
+   "blatt": 41,
+   "spalte": "a",
+   "remes": 390
+  },
+  {
+   "teil": "II",
+   "blatt": 44,
+   "spalte": "b",
+   "remes": 415
+  },
+  {
+   "teil": "II",
+   "blatt": 44,
+   "spalte": "d",
+   "remes": 418
+  },
+  {
+   "teil": "II",
+   "blatt": 50,
+   "spalte": "a",
+   "remes": 450
+  },
+  {
+   "teil": "II",
+   "blatt": 50,
+   "spalte": "c",
+   "remes": 452
+  },
+  {
+   "teil": "II",
+   "blatt": 51,
+   "spalte": "d",
+   "remes": 463
+  },
+  {
+   "teil": "II",
+   "blatt": 52,
+   "spalte": "a",
+   "remes": 465
+  },
+  {
+   "teil": "II",
+   "blatt": 54,
+   "spalte": "c",
+   "remes": 480
+  },
+  {
+   "teil": "II",
+   "blatt": 56,
+   "spalte": "c",
+   "remes": 497
+  },
+  {
+   "teil": "II",
+   "blatt": 60,
+   "spalte": "c",
+   "remes": 265
+  },
+  {
+   "teil": "II",
+   "blatt": 60,
+   "spalte": "d",
+   "remes": 266
+  },
+  {
+   "teil": "II",
+   "blatt": 61,
+   "spalte": "d",
+   "remes": 276
+  },
+  {
+   "teil": "II",
+   "blatt": 65,
+   "spalte": "b",
+   "remes": 303
+  },
+  {
+   "teil": "II",
+   "blatt": 66,
+   "spalte": "d",
+   "remes": 315
+  },
+  {
+   "teil": "II",
+   "blatt": 68,
+   "spalte": "b",
+   "remes": 331
+  },
+  {
+   "teil": "II",
+   "blatt": 70,
+   "spalte": "a",
+   "remes": 349
+  },
+  {
+   "teil": "II",
+   "blatt": 70,
+   "spalte": "b",
+   "remes": 350
+  },
+  {
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "a",
+   "remes": 356
+  },
+  {
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "c",
+   "remes": 359
+  },
+  {
+   "teil": "II",
+   "blatt": 72,
+   "spalte": "c",
+   "remes": 367
+  },
+  {
+   "teil": "II",
+   "blatt": 80,
+   "spalte": "d",
+   "remes": 550
+  },
+  {
+   "teil": "II",
+   "blatt": 82,
+   "spalte": "b",
+   "remes": 555
+  },
+  {
+   "teil": "II",
+   "blatt": 84,
+   "spalte": "b",
+   "remes": 566
+  },
+  {
+   "teil": "II",
+   "blatt": 85,
+   "spalte": "a",
+   "remes": 569
+  },
+  {
+   "teil": "II",
+   "blatt": 86,
+   "spalte": "b",
+   "remes": 577
+  },
+  {
+   "teil": "II",
+   "blatt": 90,
+   "spalte": "b",
+   "remes": 620
+  },
+  {
+   "teil": "II",
+   "blatt": 92,
+   "spalte": "d",
+   "remes": 643
+  },
+  {
+   "teil": "II",
+   "blatt": 94,
+   "spalte": "b",
+   "remes": 659
+  },
+  {
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "b",
+   "remes": 667
+  },
+  {
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "c",
+   "remes": 670
+  },
+  {
+   "teil": "II",
+   "blatt": 96,
+   "spalte": "c",
+   "remes": 674
+  },
+  {
+   "teil": "II",
+   "blatt": 97,
+   "spalte": "c",
+   "remes": 685
+  },
+  {
+   "teil": "II",
+   "blatt": 101,
+   "spalte": "c",
+   "remes": 720
+  },
+  {
+   "teil": "II",
+   "blatt": 105,
+   "spalte": "d",
+   "remes": 752
+  },
+  {
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "a",
+   "remes": 755
+  },
+  {
+   "teil": "II",
+   "blatt": 107,
+   "spalte": "d",
+   "remes": 767
+  },
+  {
+   "teil": "II",
+   "blatt": 108,
+   "spalte": "b",
+   "remes": 771
+  },
+  {
+   "teil": "II",
+   "blatt": 111,
+   "spalte": "a",
+   "remes": 795
+  },
+  {
+   "teil": "II",
+   "blatt": 112,
+   "spalte": "d",
+   "remes": 808
+  },
+  {
+   "teil": "II",
+   "blatt": 118,
+   "spalte": "d",
+   "remes": 842
+  },
+  {
+   "teil": "II",
+   "blatt": 120,
+   "spalte": "b",
+   "remes": 848
+  },
+  {
+   "teil": "II",
+   "blatt": 121,
+   "spalte": "a",
+   "remes": 852
+  },
+  {
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "a",
+   "remes": 862
+  },
+  {
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "b",
+   "remes": 863
+  },
+  {
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "c",
+   "remes": 863
+  },
+  {
+   "teil": "II",
+   "blatt": 129,
+   "spalte": "a",
+   "remes": 883
+  },
+  {
+   "teil": "II",
+   "blatt": 129,
+   "spalte": "d",
+   "remes": 888
+  },
+  {
+   "teil": "II",
+   "blatt": 131,
+   "spalte": "c",
+   "remes": 929
+  },
+  {
+   "teil": "II",
+   "blatt": 133,
+   "spalte": "a",
+   "remes": 935
+  },
+  {
+   "teil": "II",
+   "blatt": 133,
+   "spalte": "b",
+   "remes": 935
+  },
+  {
+   "teil": "II",
+   "blatt": 134,
+   "spalte": "d",
+   "remes": 939
+  },
+  {
+   "teil": "II",
+   "blatt": 138,
+   "spalte": "b",
+   "remes": 950
+  },
+  {
+   "teil": "II",
+   "blatt": 139,
+   "spalte": "a",
+   "remes": 952
+  },
+  {
+   "teil": "II",
+   "blatt": 141,
+   "spalte": "c",
+   "remes": 959
+  },
+  {
+   "teil": "II",
+   "blatt": 142,
+   "spalte": "a",
+   "remes": 960
+  },
+  {
+   "teil": "II",
+   "blatt": 142,
+   "spalte": "d",
+   "remes": 960
+  },
+  {
+   "teil": "II",
+   "blatt": 144,
+   "spalte": "c",
+   "remes": 961
+  },
+  {
+   "teil": "II",
+   "blatt": 144,
+   "spalte": "d",
+   "remes": 962
+  },
+  {
+   "teil": "II",
+   "blatt": 145,
+   "spalte": "c",
+   "remes": 964
+  },
+  {
+   "teil": "II",
+   "blatt": 146,
+   "spalte": "c",
+   "remes": 891
+  },
+  {
+   "teil": "II",
+   "blatt": 147,
+   "spalte": "c",
+   "remes": 897
+  },
+  {
+   "teil": "II",
+   "blatt": 149,
+   "spalte": "c",
+   "remes": 906
+  },
+  {
+   "teil": "II",
+   "blatt": 151,
+   "spalte": "a",
+   "remes": 909
+  },
+  {
+   "teil": "II",
+   "blatt": 152,
+   "spalte": "a",
+   "remes": 916
+  },
+  {
+   "teil": "II",
+   "blatt": 164,
+   "spalte": "b",
+   "remes": 601
+  },
+  {
+   "teil": "II",
+   "blatt": 165,
+   "spalte": "c",
+   "remes": 996
+  },
+  {
+   "teil": "II",
+   "blatt": 166,
+   "spalte": "c",
+   "remes": 1004
+  },
+  {
+   "teil": "II",
+   "blatt": 168,
+   "spalte": "c",
+   "remes": 1035
+  },
+  {
+   "teil": "II",
+   "blatt": 170,
+   "spalte": "a",
+   "remes": 1046
+  },
+  {
+   "teil": "II",
+   "blatt": 171,
+   "spalte": "d",
+   "remes": 1054
+  },
+  {
+   "teil": "II",
+   "blatt": 172,
+   "spalte": "d",
+   "remes": 1056
+  },
+  {
+   "teil": "II",
+   "blatt": 176,
+   "spalte": "b",
+   "remes": 982
+  },
+  {
+   "teil": "II",
+   "blatt": 178,
+   "spalte": "a",
+   "remes": 986
+  },
+  {
+   "teil": "II",
+   "blatt": 181,
+   "spalte": "a",
+   "remes": 992
+  },
+  {
+   "teil": "II",
+   "blatt": 181,
+   "spalte": "b",
+   "remes": 992
+  },
+  {
+   "teil": "II",
+   "blatt": 184,
+   "spalte": "a",
+   "remes": 968
+  },
+  {
+   "teil": "II",
+   "blatt": 186,
+   "spalte": "d",
+   "remes": 975
+  },
+  {
+   "teil": "II",
+   "blatt": 187,
+   "spalte": "a",
+   "remes": 976
+  },
+  {
+   "teil": "II",
+   "blatt": 187,
+   "spalte": "b",
+   "remes": 977
+  },
+  {
+   "teil": "II",
+   "blatt": 189,
+   "spalte": "a",
+   "remes": 979
+  },
+  {
+   "teil": "II",
+   "blatt": 189,
+   "spalte": "c",
+   "remes": 979
+  }
+ ],
+ "levy": [
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 104,
+   "teil": "I",
+   "blatt": 195,
+   "spalte": "ᵃ",
+   "remes": 666,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 153,
+   "teil": "II",
+   "blatt": 171,
+   "spalte": "ᵈ",
+   "remes": 1054,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 236,
+   "teil": "II",
+   "blatt": 145,
+   "spalte": "ᵃ",
+   "remes": 962,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 249,
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "ᵇ",
+   "remes": 850,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 359,
+   "teil": "II",
+   "blatt": 120,
+   "spalte": "ᵇ",
+   "remes": 848,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 375,
+   "teil": "I",
+   "blatt": 156,
+   "spalte": "ᵇ",
+   "remes": 552,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 378,
+   "teil": "I",
+   "blatt": 267,
+   "spalte": "ᵃ",
+   "remes": 837,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 378,
+   "teil": "II",
+   "blatt": 175,
+   "spalte": "ᵇ",
+   "remes": 981,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 393,
+   "teil": "II",
+   "blatt": 90,
+   "spalte": "ᵇ",
+   "remes": 620,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 449,
+   "teil": "II",
+   "blatt": 133,
+   "spalte": "ᵇ",
+   "remes": 935,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 487,
+   "teil": "I",
+   "blatt": 13,
+   "spalte": "ᵃ",
+   "remes": 47,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 655,
+   "teil": "I",
+   "blatt": 17,
+   "spalte": "ᵃ",
+   "remes": 62,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 744,
+   "teil": "II",
+   "blatt": 70,
+   "spalte": "ᵇ",
+   "remes": 350,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 802,
+   "teil": "I",
+   "blatt": 52,
+   "spalte": "ᵇ",
+   "remes": 167,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 817,
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "ᶜ",
+   "remes": 670,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 924,
+   "teil": "I",
+   "blatt": 303,
+   "spalte": "ᵃ",
+   "remes": 940,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1001,
+   "teil": "II",
+   "blatt": 129,
+   "spalte": "ᵃ",
+   "remes": 883,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1054,
+   "teil": "I",
+   "blatt": 27,
+   "spalte": "ᶜ",
+   "remes": 95,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1135,
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "ᵃ",
+   "remes": 850,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1164,
+   "teil": "II",
+   "blatt": 90,
+   "spalte": "ᵇ",
+   "remes": 620,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1187,
+   "teil": "I",
+   "blatt": 70,
+   "spalte": "ᵈ",
+   "remes": 243,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1233,
+   "teil": "I",
+   "blatt": 33,
+   "spalte": "ᵃ",
+   "remes": 111,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1234,
+   "teil": "II",
+   "blatt": 170,
+   "spalte": "ᶜ",
+   "remes": 1046,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1234,
+   "teil": "II",
+   "blatt": 101,
+   "spalte": "ᶜ",
+   "remes": 720,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1316,
+   "teil": "I",
+   "blatt": 80,
+   "spalte": "ᵈ",
+   "remes": 286,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1466,
+   "teil": "I",
+   "blatt": 51,
+   "spalte": "ᵇ",
+   "remes": 164,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1487,
+   "teil": "I",
+   "blatt": 220,
+   "spalte": "ᶜ",
+   "remes": 736,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1579,
+   "teil": "II",
+   "blatt": 97,
+   "spalte": "ᵈ",
+   "remes": 685,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1638,
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "ᵈ",
+   "remes": 157,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1658,
+   "teil": "II",
+   "blatt": 23,
+   "spalte": "ᵈ",
+   "remes": 151,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1669,
+   "teil": "I",
+   "blatt": 174,
+   "spalte": "ᵈ",
+   "remes": 615,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1678,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᶜ",
+   "remes": 810,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1687,
+   "teil": "I",
+   "blatt": 4,
+   "spalte": "ᵃ",
+   "remes": 15,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1720,
+   "teil": "I",
+   "blatt": 240,
+   "spalte": "ᶜ",
+   "remes": 764,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1765,
+   "teil": "I",
+   "blatt": 132,
+   "spalte": "ᵇ",
+   "remes": 478,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1835,
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "ᵇ",
+   "remes": 667,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1911,
+   "teil": "II",
+   "blatt": 122,
+   "spalte": "ᵈ",
+   "remes": 862,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1964,
+   "teil": "I",
+   "blatt": 32,
+   "spalte": "ᶜ",
+   "remes": 110,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 1965,
+   "teil": "I",
+   "blatt": 78,
+   "spalte": "ᵃ",
+   "remes": 265,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2022,
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "ᵈ",
+   "remes": 417,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2058,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᵈ",
+   "remes": 813,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2064,
+   "teil": "I",
+   "blatt": 73,
+   "spalte": "ᵃ",
+   "remes": 255,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2131,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᵈ",
+   "remes": 811,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2231,
+   "teil": "I",
+   "blatt": 57,
+   "spalte": "ᵃ",
+   "remes": 186,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2342,
+   "teil": "II",
+   "blatt": 5,
+   "spalte": "ᵇ",
+   "remes": 18,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2384,
+   "teil": "II",
+   "blatt": 86,
+   "spalte": "ᵇ",
+   "remes": 577,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2431,
+   "teil": "I",
+   "blatt": 147,
+   "spalte": "ᵇ",
+   "remes": 537,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2458,
+   "teil": "II",
+   "blatt": 84,
+   "spalte": "ᵇ",
+   "remes": 566,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2523,
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "ᵇ",
+   "remes": 154,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2573,
+   "teil": "I",
+   "blatt": 8,
+   "spalte": "ᵃ",
+   "remes": 21,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2618,
+   "teil": "II",
+   "blatt": 110,
+   "spalte": "ᵈ",
+   "remes": 794,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2631,
+   "teil": "II",
+   "blatt": 28,
+   "spalte": "ᵈ",
+   "remes": 181,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2631,
+   "teil": "I",
+   "blatt": 248,
+   "spalte": "ᶜ",
+   "remes": 776,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2646,
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "ᵇ",
+   "remes": 670,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2708,
+   "teil": "II",
+   "blatt": 166,
+   "spalte": "ᶜ",
+   "remes": 1004,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 2717,
+   "teil": "I",
+   "blatt": 49,
+   "spalte": "ᵈ",
+   "remes": 161,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3104,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᵃ",
+   "remes": 356,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3129,
+   "teil": "II",
+   "blatt": 18,
+   "spalte": "ᵈ",
+   "remes": 129,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3179,
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "ᵈ",
+   "remes": 417,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3411,
+   "teil": "II",
+   "blatt": 156,
+   "spalte": "ᵇ",
+   "remes": 1059,
+   "grundlage": "Buch"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3424,
+   "teil": "II",
+   "blatt": 18,
+   "spalte": "ᵃ",
+   "remes": 125,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3457,
+   "teil": "I",
+   "blatt": 209,
+   "spalte": "ᵈ",
+   "remes": 709,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3648,
+   "teil": "I",
+   "blatt": 150,
+   "spalte": "ᵃ",
+   "remes": 537,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3699,
+   "teil": "I",
+   "blatt": 254,
+   "spalte": "ᵈ",
+   "remes": 785,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3705,
+   "teil": "II",
+   "blatt": 44,
+   "spalte": "ᵇ",
+   "remes": 415,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3835,
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "ᵃ",
+   "remes": 755,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3877,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᶜ",
+   "remes": 863,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3884,
+   "teil": "I",
+   "blatt": 229,
+   "spalte": "ᶜ",
+   "remes": 750,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3968,
+   "teil": "I",
+   "blatt": 40,
+   "spalte": "ᵃ",
+   "remes": 133,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3986,
+   "teil": "I",
+   "blatt": 36,
+   "spalte": "ᶜ",
+   "remes": 124,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 3991,
+   "teil": "II",
+   "blatt": 129,
+   "spalte": "ᵈ",
+   "remes": 888,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4094,
+   "teil": "I",
+   "blatt": 213,
+   "spalte": "ᶜ",
+   "remes": 711,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4130,
+   "teil": "II",
+   "blatt": 9,
+   "spalte": "ᵇ",
+   "remes": 42,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4133,
+   "teil": "I",
+   "blatt": 7,
+   "spalte": "ᵇ",
+   "remes": 21,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4216,
+   "teil": "II",
+   "blatt": 120,
+   "spalte": "ᵇ",
+   "remes": 848,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4236,
+   "teil": "I",
+   "blatt": 5,
+   "spalte": "ᶜ",
+   "remes": 16,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4266,
+   "teil": "II",
+   "blatt": 181,
+   "spalte": "ᵇ",
+   "remes": 992,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4327,
+   "teil": "I",
+   "blatt": 38,
+   "spalte": "ᶜ",
+   "remes": 130,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4354,
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "ᵃ",
+   "remes": 117,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4391,
+   "teil": "I",
+   "blatt": 5,
+   "spalte": "ᵇ",
+   "remes": 16,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4401,
+   "teil": "II",
+   "blatt": 141,
+   "spalte": "ᶜ",
+   "remes": 959,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4412,
+   "teil": "I",
+   "blatt": 221,
+   "spalte": "ᶜ",
+   "remes": 737,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4417,
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "ᵈ",
+   "remes": 850,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4418,
+   "teil": "I",
+   "blatt": 8,
+   "spalte": "ᶜ",
+   "remes": 25,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4572,
+   "teil": "I",
+   "blatt": 200,
+   "spalte": "ᵇ",
+   "remes": 678,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4624,
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "ᵈ",
+   "remes": 79,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4624,
+   "teil": "I",
+   "blatt": 5,
+   "spalte": "ᵇ",
+   "remes": 16,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4654,
+   "teil": "I",
+   "blatt": 262,
+   "spalte": "ᵃ",
+   "remes": 813,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4755,
+   "teil": "II",
+   "blatt": 39,
+   "spalte": "ᵇ",
+   "remes": 249,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 4890,
+   "teil": "I",
+   "blatt": 188,
+   "spalte": "ᵇ",
+   "remes": 651,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5042,
+   "teil": "I",
+   "blatt": 303,
+   "spalte": "ᵃ",
+   "remes": 940,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5047,
+   "teil": "II",
+   "blatt": 111,
+   "spalte": "ᵃ",
+   "remes": 795,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5126,
+   "teil": "II",
+   "blatt": 155,
+   "spalte": "ᵈ",
+   "remes": 1059,
+   "grundlage": "Buch"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5141,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᶜ",
+   "remes": 863,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5163,
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "ᵇ",
+   "remes": 667,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5220,
+   "teil": "I",
+   "blatt": 308,
+   "spalte": "ᵈ",
+   "remes": 945,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5247,
+   "teil": "II",
+   "blatt": 95,
+   "spalte": "ᵇ",
+   "remes": 667,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5281,
+   "teil": "II",
+   "blatt": 112,
+   "spalte": "ᵈ",
+   "remes": 808,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5477,
+   "teil": "I",
+   "blatt": 2,
+   "spalte": "ᵇ",
+   "remes": 20,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5477,
+   "teil": "I",
+   "blatt": 312,
+   "spalte": "ᵈ",
+   "remes": 963,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5508,
+   "teil": "II",
+   "blatt": 38,
+   "spalte": "ᵈ",
+   "remes": 247,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5534,
+   "teil": "II",
+   "blatt": 52,
+   "spalte": "ᵃ",
+   "remes": 465,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5538,
+   "teil": "II",
+   "blatt": 113,
+   "spalte": "ᵇ",
+   "remes": 808,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5589,
+   "teil": "II",
+   "blatt": 44,
+   "spalte": "ᵈ",
+   "remes": 418,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5601,
+   "teil": "I",
+   "blatt": 98,
+   "spalte": "ᶜ",
+   "remes": 361,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5631,
+   "teil": "II",
+   "blatt": 187,
+   "spalte": "ᵇ",
+   "remes": 977,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5694,
+   "teil": "I",
+   "blatt": 48,
+   "spalte": "ᵃ",
+   "remes": 151,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5730,
+   "teil": "II",
+   "blatt": 147,
+   "spalte": "ᶜ",
+   "remes": 897,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5759,
+   "teil": "I",
+   "blatt": 214,
+   "spalte": "ᶜ",
+   "remes": 713,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5780,
+   "teil": "II",
+   "blatt": 182,
+   "spalte": "ᵇ",
+   "remes": 992,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5780,
+   "teil": "II",
+   "blatt": 28,
+   "spalte": "ᶜ",
+   "remes": 178,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5785,
+   "teil": "II",
+   "blatt": 112,
+   "spalte": "ᵈ",
+   "remes": 808,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5809,
+   "teil": "I",
+   "blatt": 312,
+   "spalte": "ᶜ",
+   "remes": 962,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5922,
+   "teil": "I",
+   "blatt": 300,
+   "spalte": "ᵇ",
+   "remes": 938,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5922,
+   "teil": "I",
+   "blatt": 32,
+   "spalte": "ᵇ",
+   "remes": 110,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 5973,
+   "teil": "I",
+   "blatt": 73,
+   "spalte": "ᶜ",
+   "remes": 257,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6028,
+   "teil": "II",
+   "blatt": 145,
+   "spalte": "ᵃ",
+   "remes": 962,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6312,
+   "teil": "I",
+   "blatt": 49,
+   "spalte": "ᶜ",
+   "remes": 160,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6316,
+   "teil": "I",
+   "blatt": 34,
+   "spalte": "ᶜ",
+   "remes": 115,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6369,
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "ᵇ",
+   "remes": 755,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6379,
+   "teil": "I",
+   "blatt": 98,
+   "spalte": "ᵃ",
+   "remes": 359,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6409,
+   "teil": "I",
+   "blatt": 24,
+   "spalte": "ᵈ",
+   "remes": 83,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6448,
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "ᵈ",
+   "remes": 79,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6531,
+   "teil": "II",
+   "blatt": 164,
+   "spalte": "ᵇ",
+   "remes": 601,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6715,
+   "teil": "I",
+   "blatt": 256,
+   "spalte": "ᵃ",
+   "remes": 787,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6778,
+   "teil": "II",
+   "blatt": 165,
+   "spalte": "ᶜ",
+   "remes": 996,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6881,
+   "teil": "I",
+   "blatt": 27,
+   "spalte": "ᵇ",
+   "remes": 95,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 6992,
+   "teil": "II",
+   "blatt": 9,
+   "spalte": "ᵇ",
+   "remes": 42,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7100,
+   "teil": "I",
+   "blatt": 30,
+   "spalte": "ᵈ",
+   "remes": 109,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7114,
+   "teil": "II",
+   "blatt": 105,
+   "spalte": "ᵈ",
+   "remes": 752,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7125,
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "ᶜ",
+   "remes": 755,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7165,
+   "teil": "I",
+   "blatt": 190,
+   "spalte": "ᶜ",
+   "remes": 658,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7191,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵃ",
+   "remes": 160,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7191,
+   "teil": "I",
+   "blatt": 67,
+   "spalte": "ᵈ",
+   "remes": 230,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7251,
+   "teil": "I",
+   "blatt": 32,
+   "spalte": "ᶜ",
+   "remes": 110,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7283,
+   "teil": "I",
+   "blatt": 254,
+   "spalte": "ᵇ",
+   "remes": 785,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7308,
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "ᵈ",
+   "remes": 417,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7310,
+   "teil": "II",
+   "blatt": 145,
+   "spalte": "ᶜ",
+   "remes": 964,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7319,
+   "teil": "II",
+   "blatt": 184,
+   "spalte": "ᵈ",
+   "remes": 971,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7344,
+   "teil": "II",
+   "blatt": 187,
+   "spalte": "ᵃ",
+   "remes": 976,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7348,
+   "teil": "II",
+   "blatt": 7,
+   "spalte": "ᵈ",
+   "remes": 31,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7360,
+   "teil": "II",
+   "blatt": 139,
+   "spalte": "ᵃ",
+   "remes": 952,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7364,
+   "teil": "II",
+   "blatt": 144,
+   "spalte": "ᵈ",
+   "remes": 962,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7415,
+   "teil": "II",
+   "blatt": 134,
+   "spalte": "ᵈ",
+   "remes": 939,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7441,
+   "teil": "II",
+   "blatt": 145,
+   "spalte": "ᶜ",
+   "remes": 964,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7460,
+   "teil": "I",
+   "blatt": 187,
+   "spalte": "ᵈ",
+   "remes": 651,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7479,
+   "teil": "II",
+   "blatt": 85,
+   "spalte": "ᵃ",
+   "remes": 569,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7503,
+   "teil": "II",
+   "blatt": 17,
+   "spalte": "ᵇ",
+   "remes": 121,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7505,
+   "teil": "I",
+   "blatt": 54,
+   "spalte": "ᵈ",
+   "remes": 176,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7569,
+   "teil": "I",
+   "blatt": 40,
+   "spalte": "ᵈ",
+   "remes": 133,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7593,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵃ",
+   "remes": 160,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7595,
+   "teil": "II",
+   "blatt": 94,
+   "spalte": "ᵇ",
+   "remes": 659,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7609,
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "ᵈ",
+   "remes": 119,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7622,
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "ᵇ",
+   "remes": 119,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7638,
+   "teil": "I",
+   "blatt": 209,
+   "spalte": "ᶜ",
+   "remes": 709,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7655,
+   "teil": "I",
+   "blatt": 199,
+   "spalte": "ᵇ",
+   "remes": 677,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7670,
+   "teil": "I",
+   "blatt": 51,
+   "spalte": "ᶜ",
+   "remes": 165,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7895,
+   "teil": "II",
+   "blatt": 140,
+   "spalte": "ᵃ",
+   "remes": 955,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 7938,
+   "teil": "II",
+   "blatt": 134,
+   "spalte": "ᵈ",
+   "remes": 939,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8027,
+   "teil": "I",
+   "blatt": 14,
+   "spalte": "ᵇ",
+   "remes": 55,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8051,
+   "teil": "I",
+   "blatt": 34,
+   "spalte": "ᶜ",
+   "remes": 115,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8129,
+   "teil": "II",
+   "blatt": 141,
+   "spalte": "ᶜ",
+   "remes": 959,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8140,
+   "teil": "I",
+   "blatt": 27,
+   "spalte": "ᶜ",
+   "remes": 95,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8157,
+   "teil": "I",
+   "blatt": 201,
+   "spalte": "ᵃ",
+   "remes": 678,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8168,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᶜ",
+   "remes": 359,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8175,
+   "teil": "II",
+   "blatt": 138,
+   "spalte": "ᵇ",
+   "remes": 950,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8236,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᶜ",
+   "remes": 359,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8239,
+   "teil": "II",
+   "blatt": 33,
+   "spalte": "ᵈ",
+   "remes": 218,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8268,
+   "teil": "I",
+   "blatt": 289,
+   "spalte": "ᵃ",
+   "remes": 923,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8297,
+   "teil": "II",
+   "blatt": 61,
+   "spalte": "ᵈ",
+   "remes": 276,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8297,
+   "teil": "I",
+   "blatt": 75,
+   "spalte": "ᶜ",
+   "remes": 261,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8317,
+   "teil": "II",
+   "blatt": 61,
+   "spalte": "ᵈ",
+   "remes": 276,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8339,
+   "teil": "I",
+   "blatt": 150,
+   "spalte": "ᶜ",
+   "remes": 547,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8413,
+   "teil": "II",
+   "blatt": 186,
+   "spalte": "ᵇ",
+   "remes": 974,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8418,
+   "teil": "I",
+   "blatt": 307,
+   "spalte": "ᵈ",
+   "remes": 945,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8429,
+   "teil": "II",
+   "blatt": 172,
+   "spalte": "ᵈ",
+   "remes": 1056,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8506,
+   "teil": "II",
+   "blatt": 101,
+   "spalte": "ᵈ",
+   "remes": 721,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8624,
+   "teil": "I",
+   "blatt": 214,
+   "spalte": "ᵇ",
+   "remes": 713,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8683,
+   "teil": "II",
+   "blatt": 187,
+   "spalte": "ᵃ",
+   "remes": 976,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8705,
+   "teil": "I",
+   "blatt": 26,
+   "spalte": "ᵇ",
+   "remes": 89,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8707,
+   "teil": "I",
+   "blatt": 26,
+   "spalte": "ᶜ",
+   "remes": 91,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8720,
+   "teil": "I",
+   "blatt": 223,
+   "spalte": "ᵃ",
+   "remes": 742,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8723,
+   "teil": "II",
+   "blatt": 118,
+   "spalte": "ᵈ",
+   "remes": 842,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8831,
+   "teil": "II",
+   "blatt": 152,
+   "spalte": "ᵃ",
+   "remes": 917,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8837,
+   "teil": "I",
+   "blatt": 28,
+   "spalte": "ᵈ",
+   "remes": 101,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8844,
+   "teil": "II",
+   "blatt": 90,
+   "spalte": "ᵇ",
+   "remes": 620,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8909,
+   "teil": "I",
+   "blatt": 235,
+   "spalte": "ᵃ",
+   "remes": 759,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 8916,
+   "teil": "I",
+   "blatt": 156,
+   "spalte": "ᵇ",
+   "remes": 552,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9119,
+   "teil": "I",
+   "blatt": 310,
+   "spalte": "ᵇ",
+   "remes": 951,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9141,
+   "teil": "II",
+   "blatt": 136,
+   "spalte": "ᶜ",
+   "remes": 946,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9165,
+   "teil": "I",
+   "blatt": 150,
+   "spalte": "ᶜ",
+   "remes": 547,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9172,
+   "teil": "I",
+   "blatt": 309,
+   "spalte": "ᵈ",
+   "remes": 950,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9175,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᵃ",
+   "remes": 356,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9179,
+   "teil": "II",
+   "blatt": 20,
+   "spalte": "ᶜ",
+   "remes": 139,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9188,
+   "teil": "I",
+   "blatt": 31,
+   "spalte": "ᶜ",
+   "remes": 109,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9192,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵃ",
+   "remes": 160,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9194,
+   "teil": "I",
+   "blatt": 283,
+   "spalte": "ᵇ",
+   "remes": 907,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9203,
+   "teil": "I",
+   "blatt": 142,
+   "spalte": "ᵈ",
+   "remes": 524,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9207,
+   "teil": "I",
+   "blatt": 132,
+   "spalte": "ᵇ",
+   "remes": 478,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9262,
+   "teil": "I",
+   "blatt": 66,
+   "spalte": "ᵇ",
+   "remes": 225,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9284,
+   "teil": "II",
+   "blatt": 176,
+   "spalte": "ᵇ",
+   "remes": 982,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9326,
+   "teil": "II",
+   "blatt": 54,
+   "spalte": "ᶜ",
+   "remes": 480,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9341,
+   "teil": "II",
+   "blatt": 66,
+   "spalte": "ᵈ",
+   "remes": 315,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9349,
+   "teil": "II",
+   "blatt": 50,
+   "spalte": "ᶜ",
+   "remes": 452,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9361,
+   "teil": "I",
+   "blatt": 293,
+   "spalte": "ᵇ",
+   "remes": 933,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9371,
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "ᵈ",
+   "remes": 771,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9396,
+   "teil": "I",
+   "blatt": 112,
+   "spalte": "ᶜ",
+   "remes": 415,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9405,
+   "teil": "I",
+   "blatt": 120,
+   "spalte": "ᵃ",
+   "remes": 449,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9423,
+   "teil": "II",
+   "blatt": 137,
+   "spalte": "ᵇ",
+   "remes": 947,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9446,
+   "teil": "I",
+   "blatt": 54,
+   "spalte": "ᵈ",
+   "remes": 175,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9540,
+   "teil": "I",
+   "blatt": 84,
+   "spalte": "ᶜ",
+   "remes": 308,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9553,
+   "teil": "II",
+   "blatt": 60,
+   "spalte": "ᵈ",
+   "remes": 266,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9553,
+   "teil": "II",
+   "blatt": 121,
+   "spalte": "ᵇ",
+   "remes": 855,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9605,
+   "teil": "I",
+   "blatt": 197,
+   "spalte": "ᶜ",
+   "remes": 675,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9671,
+   "teil": "I",
+   "blatt": 255,
+   "spalte": "ᵃ",
+   "remes": 785,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9807,
+   "teil": "II",
+   "blatt": 149,
+   "spalte": "ᶜ",
+   "remes": 906,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9820,
+   "teil": "II",
+   "blatt": 41,
+   "spalte": "ᵃ",
+   "remes": 390,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9883,
+   "teil": "II",
+   "blatt": 63,
+   "spalte": "ᵃ",
+   "remes": 285,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9910,
+   "teil": "I",
+   "blatt": 16,
+   "spalte": "ᶜ",
+   "remes": 62,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9938,
+   "teil": "I",
+   "blatt": 15,
+   "spalte": "ᵈ",
+   "remes": 59,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 9954,
+   "teil": "II",
+   "blatt": 84,
+   "spalte": "ᵇ",
+   "remes": 566,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10022,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᵃ",
+   "remes": 862,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10125,
+   "teil": "II",
+   "blatt": 189,
+   "spalte": "ᵃ",
+   "remes": 979,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10177,
+   "teil": "II",
+   "blatt": 133,
+   "spalte": "ᵇ",
+   "remes": 935,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10268,
+   "teil": "I",
+   "blatt": 1,
+   "spalte": "ᵃ",
+   "remes": 1,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10270,
+   "teil": "II",
+   "blatt": 184,
+   "spalte": "ᵃ",
+   "remes": 968,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10346,
+   "teil": "I",
+   "blatt": 91,
+   "spalte": "ᵈ",
+   "remes": 343,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10419,
+   "teil": "II",
+   "blatt": 96,
+   "spalte": "ᶜ",
+   "remes": 674,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10426,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᵃ",
+   "remes": 862,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10490,
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "ᵇ",
+   "remes": 77,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10560,
+   "teil": "I",
+   "blatt": 66,
+   "spalte": "ᵃ",
+   "remes": 225,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10590,
+   "teil": "I",
+   "blatt": 9,
+   "spalte": "ᵈ",
+   "remes": 31,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10639,
+   "teil": "II",
+   "blatt": 45,
+   "spalte": "ᵃ",
+   "remes": 418,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10701,
+   "teil": "I",
+   "blatt": 113,
+   "spalte": "ᵇ",
+   "remes": 422,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10708,
+   "teil": "II",
+   "blatt": 188,
+   "spalte": "ᵇ",
+   "remes": 979,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10756,
+   "teil": "II",
+   "blatt": 189,
+   "spalte": "ᶜ",
+   "remes": 979,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10783,
+   "teil": "II",
+   "blatt": 68,
+   "spalte": "ᵇ",
+   "remes": 331,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10931,
+   "teil": "I",
+   "blatt": 18,
+   "spalte": "ᶜ",
+   "remes": 70,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 10956,
+   "teil": "II",
+   "blatt": 107,
+   "spalte": "ᵈ",
+   "remes": 767,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11072,
+   "teil": "II",
+   "blatt": 146,
+   "spalte": "ᶜ",
+   "remes": 891,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11089,
+   "teil": "II",
+   "blatt": 131,
+   "spalte": "ᶜ",
+   "remes": 929,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11197,
+   "teil": "II",
+   "blatt": 149,
+   "spalte": "ᶜ",
+   "remes": 906,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11232,
+   "teil": "II",
+   "blatt": 20,
+   "spalte": "ᵃ",
+   "remes": 136,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11288,
+   "teil": "II",
+   "blatt": 72,
+   "spalte": "ᵃ",
+   "remes": 359,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11298,
+   "teil": "II",
+   "blatt": 178,
+   "spalte": "ᵃ",
+   "remes": 986,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11460,
+   "teil": "I",
+   "blatt": 10,
+   "spalte": "ᵃ",
+   "remes": 32,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11526,
+   "teil": "II",
+   "blatt": 151,
+   "spalte": "ᵃ",
+   "remes": 909,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11530,
+   "teil": "I",
+   "blatt": 57,
+   "spalte": "ᵃ",
+   "remes": 186,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11631,
+   "teil": "I",
+   "blatt": 199,
+   "spalte": "ᵇ",
+   "remes": 677,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11747,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᶜ",
+   "remes": 864,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11806,
+   "teil": "I",
+   "blatt": 67,
+   "spalte": "ᵈ",
+   "remes": 227,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11813,
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "ᵃ",
+   "remes": 755,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11815,
+   "teil": "II",
+   "blatt": 106,
+   "spalte": "ᵃ",
+   "remes": 755,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11855,
+   "teil": "I",
+   "blatt": 181,
+   "spalte": "ᵃ",
+   "remes": 632,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11887,
+   "teil": "II",
+   "blatt": 41,
+   "spalte": "ᵃ",
+   "remes": 390,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11898,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᵃ",
+   "remes": 808,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 11928,
+   "teil": "II",
+   "blatt": 188,
+   "spalte": "ᵃ",
+   "remes": 979,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12023,
+   "teil": "II",
+   "blatt": 61,
+   "spalte": "ᵈ",
+   "remes": 276,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12037,
+   "teil": "II",
+   "blatt": 186,
+   "spalte": "ᵃ",
+   "remes": 973,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12038,
+   "teil": "II",
+   "blatt": 134,
+   "spalte": "ᵇ",
+   "remes": 938,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12065,
+   "teil": "II",
+   "blatt": 156,
+   "spalte": "ᵃ",
+   "remes": 1062,
+   "grundlage": "Buch"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12127,
+   "teil": "II",
+   "blatt": 17,
+   "spalte": "ᵇ",
+   "remes": 121,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12140,
+   "teil": "II",
+   "blatt": 85,
+   "spalte": "ᵃ",
+   "remes": 569,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12282,
+   "teil": "I",
+   "blatt": 239,
+   "spalte": "ᵇ",
+   "remes": 763,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12330,
+   "teil": "II",
+   "blatt": 18,
+   "spalte": "ᵈ",
+   "remes": 129,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12403,
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "ᶜ",
+   "remes": 155,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12486,
+   "teil": "I",
+   "blatt": 245,
+   "spalte": "ᵇ",
+   "remes": 771,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12557,
+   "teil": "I",
+   "blatt": 109,
+   "spalte": "ᶜ",
+   "remes": 394,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12557,
+   "teil": "I",
+   "blatt": 68,
+   "spalte": "ᵃ",
+   "remes": 232,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12557,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵃ",
+   "remes": 160,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12644,
+   "teil": "II",
+   "blatt": 142,
+   "spalte": "ᵃ",
+   "remes": 960,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12768,
+   "teil": "II",
+   "blatt": 133,
+   "spalte": "ᵃ",
+   "remes": 935,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12803,
+   "teil": "II",
+   "blatt": 92,
+   "spalte": "ᵇ",
+   "remes": 639,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12874,
+   "teil": "II",
+   "blatt": 186,
+   "spalte": "ᵈ",
+   "remes": 975,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12879,
+   "teil": "II",
+   "blatt": 82,
+   "spalte": "ᵇ",
+   "remes": 555,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12911,
+   "teil": "I",
+   "blatt": 37,
+   "spalte": "ᵈ",
+   "remes": 130,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12925,
+   "teil": "II",
+   "blatt": 50,
+   "spalte": "ᵃ",
+   "remes": 450,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 12991,
+   "teil": "I",
+   "blatt": 58,
+   "spalte": "ᶜ",
+   "remes": 191,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13021,
+   "teil": "I",
+   "blatt": 197,
+   "spalte": "ᵃ",
+   "remes": 674,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13021,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᵃ",
+   "remes": 357,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13038,
+   "teil": "I",
+   "blatt": 313,
+   "spalte": "ᵇ",
+   "remes": 962,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13042,
+   "teil": "I",
+   "blatt": 312,
+   "spalte": "ᵇ",
+   "remes": 960,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13088,
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "ᵈ",
+   "remes": 771,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13093,
+   "teil": "I",
+   "blatt": 21,
+   "spalte": "ᵈ",
+   "remes": 79,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13096,
+   "teil": "II",
+   "blatt": 102,
+   "spalte": "ᵃ",
+   "remes": 723,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13234,
+   "teil": "II",
+   "blatt": 170,
+   "spalte": "ᵃ",
+   "remes": 1048,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13304,
+   "teil": "I",
+   "blatt": 58,
+   "spalte": "ᶜ",
+   "remes": 190,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13376,
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "ᶜ",
+   "remes": 771,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13423,
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "ᶜ",
+   "remes": 771,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13448,
+   "teil": "I",
+   "blatt": 37,
+   "spalte": "ᵃ",
+   "remes": 126,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13543,
+   "teil": "II",
+   "blatt": 72,
+   "spalte": "ᶜ",
+   "remes": 367,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13721,
+   "teil": "II",
+   "blatt": 109,
+   "spalte": "ᵈ",
+   "remes": 784,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13728,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᵃ",
+   "remes": 808,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13767,
+   "teil": "I",
+   "blatt": 308,
+   "spalte": "ᵃ",
+   "remes": 945,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13770,
+   "teil": "II",
+   "blatt": 60,
+   "spalte": "ᶜ",
+   "remes": 265,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13819,
+   "teil": "II",
+   "blatt": 20,
+   "spalte": "ᵇ",
+   "remes": 139,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13832,
+   "teil": "II",
+   "blatt": 15,
+   "spalte": "ᶜ",
+   "remes": 103,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 13993,
+   "teil": "II",
+   "blatt": 24,
+   "spalte": "ᵈ",
+   "remes": 157,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14081,
+   "teil": "I",
+   "blatt": 261,
+   "spalte": "ᶜ",
+   "remes": 810,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14115,
+   "teil": "II",
+   "blatt": 38,
+   "spalte": "ᵈ",
+   "remes": 247,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14170,
+   "teil": "I",
+   "blatt": 45,
+   "spalte": "ᵃ",
+   "remes": 146,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14345,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵇ",
+   "remes": 160,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14376,
+   "teil": "II",
+   "blatt": 80,
+   "spalte": "ᵈ",
+   "remes": 550,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14386,
+   "teil": "II",
+   "blatt": 92,
+   "spalte": "ᵈ",
+   "remes": 643,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14455,
+   "teil": "II",
+   "blatt": 97,
+   "spalte": "ᶜ",
+   "remes": 685,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14457,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵈ",
+   "remes": 160,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14462,
+   "teil": "II",
+   "blatt": 41,
+   "spalte": "ᵃ",
+   "remes": 390,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14521,
+   "teil": "I",
+   "blatt": 308,
+   "spalte": "ᵇ",
+   "remes": 945,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14539,
+   "teil": "I",
+   "blatt": 243,
+   "spalte": "ᵇ",
+   "remes": 766,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14543,
+   "teil": "I",
+   "blatt": 187,
+   "spalte": "ᵈ",
+   "remes": 651,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14605,
+   "teil": "I",
+   "blatt": 40,
+   "spalte": "ᶜ",
+   "remes": 133,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14706,
+   "teil": "I",
+   "blatt": 262,
+   "spalte": "ᵃ",
+   "remes": 813,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14727,
+   "teil": "I",
+   "blatt": 179,
+   "spalte": "ᶜ",
+   "remes": 630,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14738,
+   "teil": "II",
+   "blatt": 67,
+   "spalte": "ᵃ",
+   "remes": 321,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14743,
+   "teil": "II",
+   "blatt": 23,
+   "spalte": "ᵇ",
+   "remes": 151,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14767,
+   "teil": "II",
+   "blatt": 51,
+   "spalte": "ᵈ",
+   "remes": 463,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14834,
+   "teil": "II",
+   "blatt": 15,
+   "spalte": "ᵇ",
+   "remes": 103,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14850,
+   "teil": "I",
+   "blatt": 172,
+   "spalte": "ᵇ",
+   "remes": 604,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14865,
+   "teil": "II",
+   "blatt": 93,
+   "spalte": "ᵇ",
+   "remes": 650,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14881,
+   "teil": "II",
+   "blatt": 15,
+   "spalte": "ᵇ",
+   "remes": 101,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 14881,
+   "teil": "II",
+   "blatt": 70,
+   "spalte": "ᵃ",
+   "remes": 349,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15020,
+   "teil": "I",
+   "blatt": 78,
+   "spalte": "ᶜ",
+   "remes": 271,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15034,
+   "teil": "I",
+   "blatt": 33,
+   "spalte": "ᵃ",
+   "remes": 111,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15047,
+   "teil": "I",
+   "blatt": 28,
+   "spalte": "ᶜ",
+   "remes": 99,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15050,
+   "teil": "II",
+   "blatt": 86,
+   "spalte": "ᵈ",
+   "remes": 581,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15068,
+   "teil": "II",
+   "blatt": 39,
+   "spalte": "ᵃ",
+   "remes": 249,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15143,
+   "teil": "I",
+   "blatt": 311,
+   "spalte": "ᶜ",
+   "remes": 955,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15190,
+   "teil": "II",
+   "blatt": 108,
+   "spalte": "ᵇ",
+   "remes": 771,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15197,
+   "teil": "II",
+   "blatt": 156,
+   "spalte": "ᵃ",
+   "remes": 1059,
+   "grundlage": "Buch"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15216,
+   "teil": "I",
+   "blatt": 35,
+   "spalte": "ᵇ",
+   "remes": 117,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15314,
+   "teil": "II",
+   "blatt": 178,
+   "spalte": "ᵃ",
+   "remes": 986,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15322,
+   "teil": "II",
+   "blatt": 144,
+   "spalte": "ᶜ",
+   "remes": 961,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15322,
+   "teil": "II",
+   "blatt": 121,
+   "spalte": "ᵃ",
+   "remes": 852,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15395,
+   "teil": "II",
+   "blatt": 156,
+   "spalte": "ᵃ",
+   "remes": 1059,
+   "grundlage": "Buch"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15447,
+   "teil": "I",
+   "blatt": 306,
+   "spalte": "ᶜ",
+   "remes": 942,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15555,
+   "teil": "I",
+   "blatt": 87,
+   "spalte": "ᵇ",
+   "remes": 331,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15643,
+   "teil": "II",
+   "blatt": 44,
+   "spalte": "ᵇ",
+   "remes": 415,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15795,
+   "teil": "I",
+   "blatt": 19,
+   "spalte": "ᵇ",
+   "remes": 72,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15832,
+   "teil": "II",
+   "blatt": 28,
+   "spalte": "ᵃ",
+   "remes": 175,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15856,
+   "teil": "II",
+   "blatt": 90,
+   "spalte": "ᵇ",
+   "remes": 620,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15987,
+   "teil": "II",
+   "blatt": 171,
+   "spalte": "ᵈ",
+   "remes": 1054,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15989,
+   "teil": "II",
+   "blatt": 142,
+   "spalte": "ᵈ",
+   "remes": 960,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 15990,
+   "teil": "I",
+   "blatt": 66,
+   "spalte": "ᵈ",
+   "remes": 227,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16042,
+   "teil": "I",
+   "blatt": 57,
+   "spalte": "ᵃ",
+   "remes": 186,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16057,
+   "teil": "I",
+   "blatt": 219,
+   "spalte": "ᶜ",
+   "remes": 732,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16057,
+   "teil": "I",
+   "blatt": 269,
+   "spalte": "ᵈ",
+   "remes": 850,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16065,
+   "teil": "I",
+   "blatt": 69,
+   "spalte": "ᵈ",
+   "remes": 241,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16160,
+   "teil": "I",
+   "blatt": 293,
+   "spalte": "ᵇ",
+   "remes": 933,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16160,
+   "teil": "II",
+   "blatt": 93,
+   "spalte": "ᵈ",
+   "remes": 643,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16169,
+   "teil": "I",
+   "blatt": 56,
+   "spalte": "ᶜ",
+   "remes": 182,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16189,
+   "teil": "II",
+   "blatt": 168,
+   "spalte": "ᶜ",
+   "remes": 1035,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16227,
+   "teil": "II",
+   "blatt": 65,
+   "spalte": "ᵇ",
+   "remes": 303,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16231,
+   "teil": "II",
+   "blatt": 61,
+   "spalte": "ᵈ",
+   "remes": 276,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16263,
+   "teil": "II",
+   "blatt": 71,
+   "spalte": "ᵈ",
+   "remes": 359,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16298,
+   "teil": "I",
+   "blatt": 179,
+   "spalte": "ᶜ",
+   "remes": 630,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16298,
+   "teil": "II",
+   "blatt": 181,
+   "spalte": "ᵃ",
+   "remes": 992,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16299,
+   "teil": "I",
+   "blatt": 13,
+   "spalte": "ᵈ",
+   "remes": 52,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16353,
+   "teil": "II",
+   "blatt": 186,
+   "spalte": "ᵇ",
+   "remes": 973,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16540,
+   "teil": "I",
+   "blatt": 48,
+   "spalte": "ᵃ",
+   "remes": 151,
+   "grundlage": "Schätzung"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16594,
+   "teil": "I",
+   "blatt": 132,
+   "spalte": "ᶜ",
+   "remes": 479,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16623,
+   "teil": "I",
+   "blatt": 307,
+   "spalte": "ᵇ",
+   "remes": 944,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16685,
+   "teil": "II",
+   "blatt": 56,
+   "spalte": "ᶜ",
+   "remes": 497,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16747,
+   "teil": "II",
+   "blatt": 142,
+   "spalte": "ᵈ",
+   "remes": 960,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16912,
+   "teil": "II",
+   "blatt": 67,
+   "spalte": "ᵃ",
+   "remes": 321,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16912,
+   "teil": "I",
+   "blatt": 306,
+   "spalte": "ᶜ",
+   "remes": 942,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16914,
+   "teil": "I",
+   "blatt": 78,
+   "spalte": "ᶜ",
+   "remes": 271,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 16981,
+   "teil": "II",
+   "blatt": 70,
+   "spalte": "ᵃ",
+   "remes": 349,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 17561,
+   "teil": "II",
+   "blatt": 143,
+   "spalte": "ᶜ",
+   "remes": 961,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 17667,
+   "teil": "I",
+   "blatt": 15,
+   "spalte": "ᵇ",
+   "remes": 59,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18001,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᶜ",
+   "remes": 863,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18100,
+   "teil": "I",
+   "blatt": 244,
+   "spalte": "ᵈ",
+   "remes": 771,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18564,
+   "teil": "I",
+   "blatt": 20,
+   "spalte": "ᵃ",
+   "remes": 76,
+   "grundlage": "Zitat"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18822,
+   "teil": "II",
+   "blatt": 25,
+   "spalte": "ᵃ",
+   "remes": 160,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18855,
+   "teil": "II",
+   "blatt": 123,
+   "spalte": "ᵇ",
+   "remes": 863,
+   "grundlage": "Spalte"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18869,
+   "teil": "II",
+   "blatt": 93,
+   "spalte": "ᶜ",
+   "remes": 643,
+   "grundlage": "Nachbar"
+  },
+  {
+   "dict": "e8d290b744f6",
+   "eintrag": 18934,
+   "teil": "I",
+   "blatt": 6,
+   "spalte": "ᶜ",
+   "remes": 20,
+   "grundlage": "Zitat"
+  }
+ ]
+}
