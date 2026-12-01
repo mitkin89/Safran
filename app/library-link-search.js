@@ -12,7 +12,7 @@ window.LibraryLinkSearch = (() => {
     const tail = (ref, base) => { const a = String(ref), b = String(base || ''); const m = b && a.match(/^(.*?)\s(\S+)$/), n = b.match(/^(.*?)\s(\S+)$/); return m && n && m[1] === n[1] ? m[2] : a; };
     const label = (x, g, k) => { const fb = $('#sOut').dataset.lkShort || ''; if (k) return tail(x.other, g.to[0].other); return fb && x.other.startsWith(fb + ' ') ? x.other.slice(fb.length + 1) : x.other; };
     const head = g => { if (!g.head || g.head === lastHead) return ''; lastHead = g.head; return `<h4 class="lkH lkSec">${esc(g.head)}</h4>`; };
-    const row = (g, i) => head(g) + `<div class="lkCard" data-i="${i}"><div class="lkHead"><a class="lkRef" data-ref="${esc(g.ref)}">${esc(g.ref)}</a> <span class="lkArrow">→</span> ${g.to.map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}">${esc(label(x, g, k))}</a>`).join(' · ')}${g.to[0].cat && !$('#sOut').dataset.lkShort ? ` <span class="muted">${esc(g.to[0].cat)}</span>` : ''}</div><div class="lkTxt lkSrcTxt" dir="auto"></div><div class="lkTxt lkTgtTxt muted" dir="auto"></div></div>`;
+    const row = (g, i) => head(g) + `<div class="lkCard" data-i="${i}"><div class="lkHead"><a class="lkRef lkSrcRef" data-ref="${esc(g.ref)}" data-to="${esc(g.to.map(y => y.other).join('|'))}">${esc(g.ref)}</a> <span class="lkArrow">→</span> ${g.to.map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}">${esc(label(x, g, k))}</a>`).join(' · ')}${g.to[0].cat && !$('#sOut').dataset.lkShort ? ` <span class="muted">${esc(g.to[0].cat)}</span>` : ''}</div><div class="lkTxt lkSrcTxt" dir="auto"></div><div class="lkTxt lkTgtTxt muted" dir="auto"></div></div>`;
     // Ausschnitt um die Verweisstelle(n): Verweise auf das Ziel markieren, rundherum etwa 160 Zeichen
     const norm = r => String(r || '').replace(/-.*$/, '').trim();
     const hitsTarget = (sref, targets) => { const a = norm(sref); return targets.some(t0 => { const b = norm(t0); return a === b || b.startsWith(a + ':') || a.startsWith(b + ':'); }); };
@@ -47,14 +47,14 @@ window.LibraryLinkSearch = (() => {
       if (id !== busy) return;
       if (r.error) { $('#lkSInfo').textContent = r.error; return; }
       const n = r.links.total + r.dict.total;
-      $('#lkSInfo').textContent = n ? `${n} ${t('Verlinkungen')}${n > 500 ? ' · ' + t('die ersten 500 pro Quelle werden angezeigt') : ''}` : t('Keine Verlinkungen gefunden.');
+      $('#lkSInfo').textContent = n ? (r.dict.total ? `${r.links.total} ${t('Verlinkungen in Büchern')} · ${r.dict.total} ${t('in Wörterbuchartikeln')}` : `${n} ${t('Verlinkungen')}`) + (r.links.total > 500 || r.dict.total > 500 ? ' · ' + t('die ersten 500 pro Quelle werden angezeigt') : '') : t('Keine Verlinkungen gefunden.');
       rawRows = r.links.rows; dictRows = r.dict.rows; fixedBook = target ? bookOf(target) : ''; order = order || 'src'; facet = ''; lastHead = '';
       build(id);
     }
     // Ansicht aus den Treffern bauen: Reihenfolge (nach Quelle / nach Ziel), Filter-Chips (Zielbuch bzw. Kapitel), Karten
     const bookOf = ref => { const m = String(ref).match(/^(.*?)\s+\d[\w:.-]*$/); return m ? m[1] : String(ref); };
     const chapOf = ref => String(ref).replace(/-.*$/, '').replace(/:[^:\s]*$/, '');
-    let rawRows = [], dictRows = [], fixedBook = '', order = 'src', facet = '', lastHead = '';
+    let tgtLang = 'he', rawRows = [], dictRows = [], fixedBook = '', order = 'src', facet = '', lastHead = '';
     const tKey = ref => { const m = String(ref).replace(/-.*$/, '').match(/^(.*?)\s+(\d+)([ab]?)(?::(\d+))?(?::(\d+))?/); return m ? [m[1], +m[2], m[3] || '', +(m[4] || 0), +(m[5] || 0)] : [String(ref), 0, '', 0, 0]; };
     const cmp = (x, y) => { for (let i = 0; i < x.length; i++) { if (x[i] < y[i]) return -1; if (x[i] > y[i]) return 1; } return 0; };
     function facets() {
@@ -73,7 +73,7 @@ window.LibraryLinkSearch = (() => {
       shown = 0; lastHead = '';
       const short = c => fixedBook && c.startsWith(fixedBook + ' ') ? c.slice(fixedBook.length + 1) : c;
       const chips = fc.list.length > 1 ? `<div class="lkChips">${fc.list.map(([k, c]) => `<button type="button" class="lkChip${facet === k ? ' on' : ''}" data-facet="${esc(k)}">${esc(fc.kind === 'chap' ? short(k) : k)} <small>${c}</small></button>`).join('')}${facet ? `<button type="button" class="lkChip" data-facet="">✕ ${esc(t('alle'))}</button>` : ''}</div>` : '';
-      const tools = rawRows.length > 1 ? `<div class="lkTools"><span class="muted">${esc(t('Ordnen'))}:</span> <button type="button" class="lkOrd${order === 'src' ? ' on' : ''}" data-ord="src">${esc(t('nach Quelle'))}</button><button type="button" class="lkOrd${order === 'tgt' ? ' on' : ''}" data-ord="tgt">${esc(t('nach Ziel'))}</button>${order === 'src' && rowsAll.length < rows.length ? ` <span class="muted">· ${rowsAll.length} ${esc(t('Stellen'))}</span>` : ''}</div>` : '';
+      const tools = rawRows.length > 1 ? `<div class="lkTools"><span class="muted">${esc(t('Ordnen'))}:</span> <button type="button" class="lkOrd${order === 'src' ? ' on' : ''}" data-ord="src">${esc(t('nach Quelle'))}</button><button type="button" class="lkOrd${order === 'tgt' ? ' on' : ''}" data-ord="tgt">${esc(t('nach Ziel'))}</button>${order === 'src' && rowsAll.length < rows.length ? ` <span class="muted">· ${rowsAll.length} ${esc(t('Stellen'))}</span>` : ''}<span class="lkGap"></span><span class="muted">${esc(t('Zieltext'))}:</span> ${[['he', 'hebr.'], ['de', 'dt.'], ['off', 'aus']].map(([k, l]) => `<button type="button" class="lkOrd${tgtLang === k ? ' on' : ''}" data-lang="${k}">${esc(t(l))}</button>`).join('')} <button type="button" class="lkOrd" data-copy="1" title="${esc(t('Quelle, Ziel und Kategorie als Tabelle (TSV) in die Zwischenablage'))}">${esc(t('Liste kopieren'))}</button></div>` : '';
       $('#sOut').innerHTML = chips + tools + '<div id="lkList"></div><div id="lkMore" class="muted" hidden></div>' + (dictRows.length && !facet ? `<h4 class="lkH">${esc(t('Wörterbuchartikel'))}</h4>` + dictRows.map(drow).join('') : '');
       $('#sOut').dataset.lkShort = fixedBook;
       more(id);
@@ -91,7 +91,7 @@ window.LibraryLinkSearch = (() => {
         part.forEach((g, k) => { const el = card(k)?.querySelector('.lkSrcTxt'); const x = tx[g.ref]; if (el && x && x.items) el.innerHTML = snippet(x.items.join(' '), g.to.map(y => y.other), book(g.ref)); });
       };
       const tgt = async () => {
-        let tx = {}; try { tx = await LK.texts([...new Set(part.flatMap(g => g.to.map(y => y.other)))], 'he', false) || {}; } catch { /* ohne Text */ }
+        let tx = {}; try { tx = await (tgtLang === 'off' ? {} : LK.texts([...new Set(part.flatMap(g => g.to.map(y => y.other)))], tgtLang, false)) || {}; } catch { /* ohne Text */ }
         if (id !== busy) return;
         part.forEach((g, k) => { const el = card(k)?.querySelector('.lkTgtTxt'); if (!el) return;
           el.innerHTML = g.to.map(y => { const x = tx[y.other], txt = x && x.items ? plain(x.items.join(' ')) : ''; return txt ? `<div class="lkTgtLine" dir="auto">${g.to.length > 1 ? `<b>${esc(String(y.other).split(' ').pop())}</b> ` : ''}${esc(clip(txt, 400))}</div>` : ''; }).join(''); });
@@ -102,12 +102,21 @@ window.LibraryLinkSearch = (() => {
       if (io) io.disconnect();
       if (shown < rowsAll.length && mo && 'IntersectionObserver' in window) { io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); more(id); } }, { rootMargin: '600px' }); io.observe(mo); }
     }
+    // Nach dem Sprung im Lesefenster den Verweis auf das Ziel kurz hervorheben
+    function flash(ref, targets) {
+      const out = document.querySelector('#rOut'); if (!out) return;
+      const lab = (String(ref).match(/:(\d+)$/) || [])[1];
+      const rowEl = lab ? [...out.querySelectorAll('.row[data-l]')].find(r => r.dataset.l === lab) : null;
+      const a = [...(rowEl || out).querySelectorAll('a[data-sref]')].find(x => hitsTarget(x.dataset.sref, targets)); if (!a) return;
+      a.scrollIntoView({ block: 'center', behavior: 'smooth' }); a.classList.add('lkFlash'); setTimeout(() => a.classList.remove('lkFlash'), 2400);
+    }
     $('#lkForm').addEventListener('submit', e => { e.preventDefault(); run(); });
     $('#sOut').addEventListener('click', e => {
       if (!$('#sLinks') || $('#sLinks').hidden) return;
       const c = e.target.closest('.lkChip, .lkOrd'); if (!c) return;
       e.preventDefault();
-      if (c.dataset.ord) order = c.dataset.ord; else facet = c.dataset.facet || '';
+      if (c.dataset.copy) { const tsv = [t('Quelle') + '\t' + t('Ziel') + '\t' + t('Kategorie'), ...rawRows.map(r => [r.ref, r.other, r.cat || ''].join('\t')), ...dictRows.map(r => [r.dict + ': ' + r.head, r.ref, t('Wörterbuch')].join('\t'))].join('\n'); navigator.clipboard.writeText(tsv).then(() => { c.textContent = '✓ ' + t('kopiert'); setTimeout(() => { c.textContent = t('Liste kopieren'); }, 1500); }, () => {}); return; }
+      if (c.dataset.lang) tgtLang = c.dataset.lang; else if (c.dataset.ord) order = c.dataset.ord; else facet = c.dataset.facet || '';
       build(busy);
     });
     // Angekreuzte Bücher der rechten Spalte beim Feld „Quelle“ anzeigen
@@ -118,7 +127,9 @@ window.LibraryLinkSearch = (() => {
         $('#sOut').addEventListener('click', e => {
       const a = e.target.closest('a.lkRef, a.lkDict'); if (!a || !$('#sLinks') || $('#sLinks').hidden) return;
       e.preventDefault();
-      if (a.classList.contains('lkDict')) openDict(a.dataset.q, a.dataset.did); else jumpTo(a.dataset.ref.replace(/-.*$/, ''), e.metaKey || e.ctrlKey);
+      if (a.classList.contains('lkDict')) { openDict(a.dataset.q, a.dataset.did); return; }
+      const nt = e.metaKey || e.ctrlKey, to = a.dataset.to ? a.dataset.to.split('|') : null;
+      Promise.resolve(jumpTo(a.dataset.ref.replace(/-.*$/, ''), nt)).then(() => { if (to) setTimeout(() => flash(a.dataset.ref, to), 250); });
     });
   }
   return { init };

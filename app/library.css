@@ -3442,3 +3442,6 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .lkTools{display:flex;align-items:center;gap:.3em;margin:0 0 .4em}
 .lkSec{margin:1em 0 .2em}
 #sCatPanel .bar #sCatFilter{flex:1 1 100%;min-width:0}
+.lkGap{flex:1}
+.lkTools{flex-wrap:wrap}
+a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:color-mix(in srgb,var(--accent,#e8b400) 30%,transparent);transition:background .6s}
