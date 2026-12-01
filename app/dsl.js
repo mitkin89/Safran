@@ -330,6 +330,7 @@ class Dictionaries {
   // Zitat-Index (rückwärts): alle Stellenangaben (a.dsrc[data-sref]) der Wörterbuchartikel, nach Buch und Kapitel/Blatt geordnet.
   // Wird beim ersten Aufruf aus allen geladenen Wörterbüchern gebaut (ca. 0,5 Mio. Angaben) und danach im Speicher gehalten.
   async buildCites() {
+    const TG_BASE = /^(?:Onkelos|Targum Jonathan on|Targum Jerusalem,|Aramaic Targum to|Targum Sheni on|Targum of) (.+)$/;
     if (this._cites) return this._cites;
     const idx = new Map(), dicts = [];
     const rx = /data-sref="([^"]{1,120})"/g, pr = /^(.*?)\s+(\d+[ab]?)(?::(\d+)(?:-(\d+))?)?(?:-.*)?$/i;
@@ -344,6 +345,8 @@ class Dictionaries {
           if (seen.has(uk)) continue; seen.add(uk);
           let a = idx.get(key); if (!a) idx.set(key, a = []);
           a.push(di, k, v1, v2);
+          const tb = TG_BASE.exec(p[1]); // Targum-Stelle (Levy, Targum-Wörterbuch): auch beim hebräischen Vers anzeigen
+          if (tb) { const bk = tb[1] + '|' + p[2].toLowerCase(), buk = bk + '|' + v1 + '|' + v2; if (!seen.has(buk)) { seen.add(buk); let b = idx.get(bk); if (!b) idx.set(bk, b = []); b.push(di, k, v1, v2); } }
         }
       });
     }
