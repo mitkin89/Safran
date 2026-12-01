@@ -29,6 +29,7 @@ window.LibrarySearch = (() => {
       searchPending = false;
       searchMode = mode;
       $('#sCatPanel').hidden = !['text', 'links'].includes(mode);
+      if ($('#sTools')) $('#sTools').hidden = mode === 'links'; // „Treffer sammeln“ & Co. gehören zur Textsuche
       { const hint = $('#sCatHint'); if (hint) hint.textContent = I18N.t(mode === 'links' ? 'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.' : 'Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.'); }
       for (const tab of $$('#sModes [role="tab"]')) {
         const active = tab.dataset.mode === mode;

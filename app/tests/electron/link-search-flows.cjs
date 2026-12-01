@@ -4,13 +4,15 @@ const assert=require('node:assert/strict');
 module.exports=async({js,waitFor})=>{
  await js("document.querySelector('header nav [data-tab=search]').click();document.querySelector('#sLinksTab').click()");
  assert.equal(await js("document.querySelector('#sLinks').hidden"),false);
+ assert.equal(await js("document.querySelector('#sTools').hidden"),true,'Treffer sammeln gehört nur zur Textsuche');
  assert.equal(await js("document.querySelector('#sText').hidden"),true);
  await js("document.querySelector('#lkSrc').value='Graetz, Geschichte der Juden';document.querySelector('#lkTgt').value='Berakhot';document.querySelector('#lkGo').click()");
- await waitFor("document.querySelector('#sOut .lkRow')",'Treffer Quelle→Ziel');
- assert(await js("[...document.querySelectorAll('#sOut .lkRow')].every(r=>r.textContent.includes('Graetz')&&r.textContent.includes('Berakhot'))"));
+ await waitFor("document.querySelector('#sOut .lkCard')",'Treffer Quelle→Ziel');
+ assert(await js("[...document.querySelectorAll('#sOut .lkCard')].every(r=>r.textContent.includes('Graetz')&&r.textContent.includes('Berakhot'))"));
  await js("document.querySelector('#lkSrc').value='';document.querySelector('#lkTgt').value='Mishnah Peah 6';document.querySelector('#lkGo').click()");
- await waitFor("[...document.querySelectorAll('#sOut .lkRow')].some(r=>r.textContent.includes('Flora der Juden'))",'Treffer nur Ziel');
- assert(await js("[...document.querySelectorAll('#sOut .lkRow')].every(r=>/Mishnah Peah 6/.test(r.querySelectorAll('a')[1].dataset.ref))"));
+ await waitFor("[...document.querySelectorAll('#sOut .lkCard .lkSrcTxt')].some(e=>/^Text zu /.test(e.textContent))&&[...document.querySelectorAll('#sOut .lkCard .lkTgtTxt')].some(e=>/^Text zu Mishnah Peah 6/.test(e.textContent))",'Textstellen von Quelle und Ziel');
+ await waitFor("[...document.querySelectorAll('#sOut .lkCard')].some(r=>r.textContent.includes('Flora der Juden'))",'Treffer nur Ziel');
+ assert(await js("[...document.querySelectorAll('#sOut .lkCard')].every(r=>/Mishnah Peah 6/.test(r.querySelectorAll('a')[1].dataset.ref))"));
  await js("document.querySelector('#lkSrc').value='';document.querySelector('#lkTgt').value='';document.querySelector('#lkGo').click()");
  await waitFor("document.querySelector('#lkInfo').textContent.includes('Quelle oder ein Ziel')",'Leere Eingabe');
  // Bücherspalte erscheint auch hier; angekreuzte Bücher zählen als Quelle
@@ -34,6 +36,7 @@ module.exports=async({js,waitFor})=>{
  await waitFor("!document.querySelector('#suggest').hidden&&/Westminster/.test(document.querySelector('#suggest').textContent)",'Autor in der Vorschau');
  await js("document.querySelector('#suggest').hidden=true");
  await js("document.querySelector('#sTextTab').click()");
+ assert.equal(await js("document.querySelector('#sTools').hidden"),false);
  assert.equal(await js("document.querySelector('#sLinks').hidden"),true);
  // Hinweis am Werkzeuge-Knopf: Punkt für Orte (Karte), nur bei geschlossener Leiste
  await js("for(const id of ['mapBtn','tpBtn','lkBtn','tcBtn'])document.getElementById(id).hidden=true;document.getElementById('studyBtn').classList.remove('active')");
