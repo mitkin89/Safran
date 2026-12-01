@@ -28,7 +28,8 @@ window.LibrarySearch = (() => {
       searchId++;
       searchPending = false;
       searchMode = mode;
-      $('#sCatPanel').hidden = mode !== 'text';
+      $('#sCatPanel').hidden = !['text', 'links'].includes(mode);
+      { const hint = $('#sCatHint'); if (hint) hint.textContent = I18N.t(mode === 'links' ? 'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.' : 'Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.'); }
       for (const tab of $$('#sModes [role="tab"]')) {
         const active = tab.dataset.mode === mode;
         tab.setAttribute('aria-selected', String(active));
@@ -586,12 +587,20 @@ window.LibrarySearch = (() => {
       resultAt: (i, cp) => cp == null ? sResults[i] : sResults[i]?.parallels?.[+cp],
       getLastSearch: () => lastSearch,
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
+      mode: () => searchMode,
+      // angekreuzte Bücher (ausdrücklich oder über eine Kategorie), als Titelliste
+      selectedTitles() {
+        const out = new Set(sTitles);
+        if (sCats.size) for (const g of getGroups()) { const p = window.SearchCategories.path(g.cats).slice(0, 3).join('/'); if ([...sCats].some(c => p === c || p.startsWith(c + '/'))) out.add(g.title); }
+        return [...out];
+      },
       selectBook(g) {
-        setSearchMode('text');
+        if (searchMode !== 'links') setSearchMode('text'); // im Reiter „Verlinkungen“ bleiben und das Buch dort ankreuzen
         sCats.clear(); sTitles.clear(); sTitles.add(g.title);
         let p = ''; for (const c of window.SearchCategories.path(g.cats).slice(0, 3)) { p = p ? p + '/' + c : c; sOpen.add(p); }
         renderSCats();
         const b = $('#sCatTree input[data-st]:checked'); if (b) b.scrollIntoView({ block: 'center' });
+        if (searchMode === 'links') { $('#lkTgt').focus(); return; }
         $('#sq').focus(); $('#sq').select();
         if ($('#sq').value.trim()) runSearch();
       },

@@ -122,11 +122,10 @@
       <div id="sLinks" role="tabpanel" aria-labelledby="sLinksTab" hidden>
         <form id="lkForm">
           <div class="bar">
-            <label>Quelle (Buch oder Wörterbuch) <input id="lkSrc" list="lkBooks" autocomplete="off" placeholder="z. B. Graetz, Geschichte der Juden · Flora der Juden · Krauss"></label>
+            <label>Quelle (Buch oder Wörterbuch) <input id="lkSrc" autocomplete="off" placeholder="z. B. Graetz, Geschichte der Juden · Flora der Juden · Krauss"></label>
             <label>verlinkt auf <input id="lkTgt" autocomplete="off" placeholder="z. B. Mishnah Peah 6 · Berakhot 57a · Genesis"></label>
             <button id="lkGo" class="primary" type="submit">Suchen</button>
           </div>
-          <datalist id="lkBooks"></datalist>
           <p class="muted" id="lkInfo">Eines von beiden genügt: Quelle allein zeigt alle Ziele des Buchs, Ziel allein alle Stellen, die darauf verweisen.</p>
         </form>
       </div>
@@ -283,8 +282,8 @@
       <section id="sxExamples" class="catpanel" aria-label="Suchbeispiele" hidden></section>
       <div id="sCatPanel" class="catpanel">
         <h3 id="sCatBtn">Kategorien: alle</h3>
-        <div class="bar"><input id="sCatFilter" placeholder="Kategorien durchsuchen …"><button id="sCatAll" type="button" title="Alle Hauptkategorien anhaken (es wird überall gesucht); danach ein Unterpunkt anklicken = nur dieser">Alle Kategorien auswählen</button></div>
-        <p class="muted">Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.</p>
+        <div class="bar"><input id="sCatFilter" placeholder="Kategorien, Bücher oder Autoren durchsuchen …"><button id="sCatAll" type="button" title="Alle Hauptkategorien anhaken (es wird überall gesucht); danach ein Unterpunkt anklicken = nur dieser">Alle Kategorien auswählen</button></div>
+        <p class="muted" id="sCatHint">Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.</p>
         <div id="sCatTree"></div>
       </div>
       <div id="sSumPanel" class="catpanel" hidden><h3>Treffer nach Buch</h3><div id="sSum"></div></div>

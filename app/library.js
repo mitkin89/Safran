@@ -1597,7 +1597,11 @@
   });
   // Vorschläge beim Tippen (Springen-Feld und „Neuer Tab“): Buchname eintippen, z. B. „ge“ → Genesis
   let suggEl = null;
-  function attachSuggest(input) {
+  // Autoren: Namen aus den Versionsnamen der Ausgaben („Immanuel Löw, Die Flora …“, „Heinrich Graetz, …“); gefunden wird am Wortanfang
+  const authorKeys = new WeakMap();
+  const authorKey = g => { let k = authorKeys.get(g); if (k === undefined) { k = [...new Set(g.versions.map(v => String(v.versionTitle || '').split(/[,(–—:]/)[0].trim()).filter(a => a && a !== 'merged' && a.length <= 60))].map(a => [a, normT(a)]); authorKeys.set(g, k); } return k; };
+  const authorHit = (g, q) => q.length >= 3 ? authorKey(g).find(([, n]) => n.split(' ').some(w => w.startsWith(q))) : null;
+  function attachSuggest(input, opts = {}) {
     if (!suggEl) { suggEl = document.createElement('div'); suggEl.id = 'suggest'; suggEl.hidden = true; document.body.appendChild(suggEl); document.addEventListener('mousedown', e => { if (!e.target.closest('#suggest')) suggEl.hidden = true; }); }
     let list = [], sel = -1;
     const hide = () => { suggEl.hidden = true; sel = -1; };
@@ -1609,13 +1613,15 @@
       if (!q || rest.trim()) { hide(); return; } // Vorschläge nur, solange noch kein Kapitel eingegeben ist
       const pars = input.id === 'jump' && window.Parashot ? window.Parashot.suggest(input.value, 4).map(p => ({ parasha: p })) : [];
       const hits = groups.filter(g => titleHit(g.title, q) || (g.heTitle && g.heTitle.includes(book)));
+      const byAuthor = groups.filter(g => !hits.includes(g)).map(g => { const a = authorHit(g, q); return a ? { title: g.title, heTitle: g.heTitle, cats: g.cats, by: a[0] } : null; }).filter(Boolean).slice(0, 6);
+      const extra = opts.extra ? opts.extra(q).slice(0, 6) : [];
       hits.sort((a, b) => (normT(a.title).startsWith(q) ? 0 : 1) - (normT(b.title).startsWith(q) ? 0 : 1));
       const first = hits.filter(g => normT(g.title).startsWith(q)), other = hits.filter(g => !normT(g.title).startsWith(q));
-      list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length);
+      list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra, byAuthor);
       if (input.id === 'jump' && /\p{L}/u.test(book)) list.push({ search: book }); // immer wählbar: das Wort im Tanach suchen
       if (!list.length) { hide(); return; }
       sel = -1;
-      suggEl.innerHTML = list.map((g, i) => g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
+      suggEl.innerHTML = list.map((g, i) => g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
       const r = input.getBoundingClientRect();
       suggEl.style.left = r.left + 'px'; suggEl.style.top = (r.bottom + 2) + 'px'; suggEl.style.minWidth = Math.max(240, r.width) + 'px';
       suggEl.hidden = false;
@@ -1624,7 +1630,7 @@
       const g = list[i]; if (!g) return;
       if (g.search) { hide(); const ok = jumpSearch(g.search); input.classList.toggle('bad', !ok); if (ok && input.id === 'jump') input.dispatchEvent(new Event('blur')); return; }
       if (g.parasha) { input.value = g.parasha.name; hide(); input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); return; }
-      input.value = g.title + ' '; hide(); input.focus();
+      input.value = (g.x || g.title) + ' '; hide(); input.focus();
       input.dispatchEvent(new Event('input', { bubbles: true }));
       hide();
     };
@@ -2878,7 +2884,8 @@
     $, $$, esc, KIND_LABEL, shortVer, plainSnip, lsGet, lsSet, outlineSearch, concordanceCoverageHtml,
     getGroups: () => groups, getPreferredVersions: () => biblePreferredVersions(), loadRootFamilies:()=>loadPassageStats(),
   });
-  window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups });
+  window.LibraryLinkSearch.init({ $, esc, jumpTo, openDict, getGroups: () => groups, attachSuggest, selectedTitles: () => searchUI.selectedTitles() });
+  attachSuggest($('#sCatFilter')); // Vorschau beim Tippen auch im Filter der Bücherspalte
   window.ConcordancePreview.attach($('#sOut'),{
     getHit:(i,peer)=>searchUI.resultAt(i,peer),getHover:()=>linksUI.hovApi,
   });

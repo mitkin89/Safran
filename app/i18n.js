@@ -1707,6 +1707,7 @@
     'Ausgabe entfernen: {}': 'Remove edition: {}',
     'Entfernen …': 'Remove…',
     'Für dieses Kapitel': 'For this chapter',
+    'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.': 'Ticked books are searched as the source (in addition to the “Source” field). Without ticks only the field applies.',
     'Bitte eine Quelle oder ein Ziel angeben.': 'Please enter a source or a target.',
     'die ersten 500 pro Quelle werden angezeigt': 'the first 500 per source are shown',
     'Keine Verlinkungen gefunden.': 'No links found.', 'Wörterbuchartikel': 'Dictionary entries',

@@ -13,6 +13,26 @@ module.exports=async({js,waitFor})=>{
  assert(await js("[...document.querySelectorAll('#sOut .lkRow')].every(r=>/Mishnah Peah 6/.test(r.querySelectorAll('a')[1].dataset.ref))"));
  await js("document.querySelector('#lkSrc').value='';document.querySelector('#lkTgt').value='';document.querySelector('#lkGo').click()");
  await waitFor("document.querySelector('#lkInfo').textContent.includes('Quelle oder ein Ziel')",'Leere Eingabe');
+ // Bücherspalte erscheint auch hier; angekreuzte Bücher zählen als Quelle
+ assert.equal(await js("document.querySelector('#sCatPanel').hidden"),false);
+ assert((await js("document.querySelector('#sCatHint').textContent")).includes('Quelle'));
+ // Vorschau beim Tippen im Quelle-Feld und im Filter der Bücherspalte
+ for(const sel of ['#lkSrc','#sCatFilter']){
+  await js(`{const i=document.querySelector('${sel}');i.focus();i.value='gen';i.dispatchEvent(new Event('input',{bubbles:true}))}`);
+  await waitFor("!document.querySelector('#suggest').hidden&&document.querySelector('#suggest').textContent.includes('Genesis')",'Vorschau '+sel);
+  await js("document.querySelector('#suggest').hidden=true;document.querySelector('"+'${sel}'.replace('${sel}',sel)+"').value=''");
+  await js(`document.querySelector('${sel}').dispatchEvent(new Event('input',{bubbles:true}))`);
+ }
+ await js("document.querySelector('#lkSrc').value='';document.querySelector('#lkTgt').value='';const c=document.querySelector('#sCatTree input[data-st=\"Genesis\"]');c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}))");
+ await js("document.querySelector('#lkGo').click()");
+ await waitFor("!document.querySelector('#lkInfo').textContent.includes('Quelle oder ein Ziel')&&!document.querySelector('#lkInfo').textContent.includes('Suche')",'Suche mit angekreuztem Buch');
+ // „Im Buch“ im Reiter Verlinkungen: bleibt dort und kreuzt das offene Buch an
+ await js("document.querySelector('#sCatTree').querySelectorAll('input:checked').forEach(c=>{c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}))});document.querySelector('#bookSearch').click()");
+ await waitFor("document.querySelector('#tab-search')&&!document.querySelector('#tab-search').hidden&&!document.querySelector('#sLinks').hidden&&document.querySelector('#sCatTree input[data-st]:checked')",'Im Buch bleibt bei Verlinkungen');
+ // Autor im Vorschlag (aus dem Versionsnamen)
+ await js("{const i=document.querySelector('#lkSrc');i.focus();i.value='westm';i.dispatchEvent(new Event('input',{bubbles:true}))}");
+ await waitFor("!document.querySelector('#suggest').hidden&&/Westminster/.test(document.querySelector('#suggest').textContent)",'Autor in der Vorschau');
+ await js("document.querySelector('#suggest').hidden=true");
  await js("document.querySelector('#sTextTab').click()");
  assert.equal(await js("document.querySelector('#sLinks').hidden"),true);
  // Hinweis am Werkzeuge-Knopf: Punkt für Orte (Karte), nur bei geschlossener Leiste
