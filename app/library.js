@@ -3373,13 +3373,13 @@
   dockController={sync:syncDocks};
   const panelVisible={};
   for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
-  { // Hinweis am Werkzeuge-Knopf: welche Werkzeuge für dieses Kapitel etwas bereithalten, solange die Leiste geschlossen ist
+  { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
-    const tools = [['#mapBtn', 'Karte'], ['#tpBtn', 'Themen'], ['#lkBtn', 'Verknüpfungen'], ['#tcBtn', 'Apparatus']];
+    const tools = [['#mapBtn', 'Karte']]; // nur die Karte: Themen, Verknüpfungen und Apparatus gibt es fast überall
     const refresh = () => {
       const have = tools.map(([sel, name]) => { const b = $(sel); if (!b || b.hidden || b.disabled) return null; const m = b.textContent.trim().match(/(\d+)$/); return name + (m ? ' (' + m[1] + ')' : ''); }).filter(Boolean);
-      dot.hidden = !have.length; dot.textContent = have.length || '';
+      dot.hidden = !have.length; dot.textContent = have.length ? (have[0].match(/\((\d+)\)/) || [, '•'])[1] : '';
       sb.title = have.length ? baseTitle + ' · ' + I18N.t('Für dieses Kapitel') + ': ' + have.map(x => x.replace(/^[^ (]+/, w => I18N.t(w))).join(', ') : baseTitle;
     };
     for (const [sel] of tools) new MutationObserver(refresh).observe($(sel), { attributes: true, attributeFilter: ['hidden', 'disabled'], childList: true, characterData: true, subtree: true });
