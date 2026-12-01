@@ -33,6 +33,7 @@ if(process.env.SAFRAN_SMOKE_KAUFMANN_ACCORDANCE==='1'){add('Mishnah Berakhot','h
 if(process.env.SAFRAN_SMOKE_KAUFMANN_ZERAIM_ACCORDANCE==='1'){const ctx={window:{}};require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'mishnah-accordance-catalog.js'),'utf8'),ctx);for(const title of Object.keys(ctx.window.MISHNAH_ACCORDANCE_CATALOG).filter(t=>t!=='Mishnah Berakhot')){add(title,'he',/^Kaufmann A50 \(Digital Mishnah\), provisional Accordance pointing$/);if(manifest.items.some(e=>e.title===title&&/^Mishnah based on/.test(e.versionTitle)))add(title,'he',/^Mishnah based on/);}}
 if(process.env.SAFRAN_SMOKE_ACCORDANCE_CARDS==='1'){for(const b of require('../../tools/mishnah-morph/accordance-card-transfer-audit.json').books)add(b.title,'he',b.seder==='kodashim'?/diplomatic scaffold$/:/provisional Accordance pointing$/);}
 if(process.env.SAFRAN_SMOKE_KODASHIM==='1'){for(const title of Object.keys(require('../../mishnah-kaufmann-kodashim-catalog')))add(title,'he',/diplomatic scaffold$/);}
+if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){add('Mishnah Shabbat','he',/^Mishnah based on the Kaufmann manuscript/);add('Tosefta Shabbat (Lieberman)','he',/^Codex Vienna/);}
 if(process.env.SAFRAN_SMOKE_MISHNAH_MORPH==='1'){add('Mishnah Berakhot','he',/Kaufmann/);add('Mishnah Berakhot','de',/Goldschmidt/);}
 if(process.env.SAFRAN_SMOKE_KAUFMANN==='1'){
  for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);
@@ -83,7 +84,7 @@ const handlers={
    for(const ref of refs){const {book,tail}=links.splitRef(ref),doc=[...docs.values()].find(d=>d.entry.title===book&&d.entry.kind==='he'&&/^Westminster/.test(d.versionTitle));if(doc)result[ref]={versionTitle:doc.versionTitle,items:links.resolveText(doc,tail)};}
    return result;
  }, 'links:preview':async(_e,ref,langs,pick,pref)=>{
-   if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'||process.env.SAFRAN_SMOKE_DICT_CARDS==='1'||process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1')return require('../production-preview-handler.cjs')({getLibrary:async()=>({list:()=>[...docs.values()].map(d=>d.entry),read:async rel=>docs.get(rel)})})(_e,ref,langs,pick,pref);
+   if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'||process.env.SAFRAN_SMOKE_DICT_CARDS==='1'||process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1'||process.env.SAFRAN_SMOKE_TOSEFTA==='1')return require('../production-preview-handler.cjs')({getLibrary:async()=>({list:()=>[...docs.values()].map(d=>d.entry),read:async rel=>docs.get(rel)})})(_e,ref,langs,pick,pref);
    if(process.env.SAFRAN_SMOKE_MASORA!=='1')return {missing:true};const links=require(path.join(root,'links')),parsed=links.splitRef(ref),doc=[...docs.values()].find(d=>d.entry.title===parsed.book&&d.entry.kind==='he');return doc?{parts:[{he:true,versionTitle:doc.entry.versionTitle,items:links.resolveText(doc,parsed.tail)}]}:{missing:true};}, 'topics:section':()=>[],
  'links:versification':()=>require(path.join(root,'bundled/versification.json')),
  'links:mishnahTalmud':()=>require(path.join(root,'bundled/mishnah_talmud.json')),
@@ -122,6 +123,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   }});
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
+ if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){await require('./tosefta-jump-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1'){await require('./corpus-word-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1'){await require('./dictionary-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'){await require('./witness-renderings-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}

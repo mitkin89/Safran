@@ -1821,6 +1821,7 @@ body.il .cell[data-k="he"] .ilt.ilq { font-family: var(--he-font, inherit); font
 
 /* Vers-Vorschau aus der Wortkarte: das Wort der Karte im Hebräischen und in der zugeordneten Übersetzung markieren */
 #lkHover .pvhl { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent); }
+#rOut .tfmk { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent); } /* Mischna ↔ Tosefta: verknüpfte Wörter nach dem Sprung */
 
 
 /* Lokal importierte Buber/Rosenzweig-Zuordnung: bestehende Farben bleiben stabil. */

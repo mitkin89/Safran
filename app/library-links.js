@@ -68,6 +68,107 @@ window.LibraryLinks = (() => {
       lab.insertAdjacentHTML('beforeend', `<span class="mtj" dir="auto" data-ref="${host.esc(ok[0])}" title="${host.esc(tip)}">${host.esc(text)}</span>`);
     });
   }
+  // ---------- Mischna ↔ Tosefta: „→ Tosefta 4:4“ an jeder Mischna, „→ Mischna 5:1“ an jeder Halacha ----------
+  // Quelle: Digital-Mishnah-Verknüpfungen (mishnah-tosefta-index.js, erst bei Bedarf geladen). Ziel ist Safrans eigene Fassung
+  // der Wiener Handschrift; hervorgehoben werden die vom Projekt verknüpften Wörter (in anderen Fassungen per Wortabgleich).
+  let TF = null; const tfLoad = () => TF || (TF = new Promise(res => {
+    if (window.MISHNAH_TOSEFTA_INDEX) return res(window.MISHNAH_TOSEFTA_INDEX);
+    const sc = document.createElement('script'); sc.src = 'mishnah-tosefta-index.js';
+    sc.onload = () => res(window.MISHNAH_TOSEFTA_INDEX || { links: [] }); sc.onerror = () => res({ links: [] }); document.head.appendChild(sc);
+  }));
+  const tfSkel = w => { const c = String(w).replace(/[^א-ת]/g, '').replace(/[ךםןףץ]/g, x => 'כמנפצ'['ךםןףץ'.indexOf(x)]); return c ? c[0] + c.slice(1).replace(/[וי]/g, '') : ''; };
+  const tfViennaCache = new Map();
+  async function tfVienna(title, refs) { // Wörter der Wiener Fassung für diese Halachot
+    const vt = TF && (await TF).version, rel = `own/${title}/he/${vt}.json`;
+    let d = tfViennaCache.get(rel); if (!d) { try { d = await host.O.read(rel); } catch { d = null; } tfViennaCache.set(rel, d); }
+    const text = d && (Array.isArray(d.text) ? d.text : d.text?.['']);
+    return refs.flatMap(ref => { const [c, h] = ref.split(':').map(Number); return String(text?.[c - 1]?.[h - 1] || '').split(/\s+/).filter(Boolean); });
+  }
+  // Längste gemeinsame Teilfolge (Konsonanten ohne ו/י): welche Tokens eines Textes den verknüpften Wörtern entsprechen
+  function tfMatch(tokens, needle) {
+    const a = tokens.map(tfSkel), b = needle.map(tfSkel), n = a.length, m = b.length; if (!n || !m || n * m > 4e6) return new Set();
+    const T = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) T[i][j] = a[i] && a[i] === b[j] ? T[i + 1][j + 1] + 1 : Math.max(T[i + 1][j], T[i][j + 1]);
+    const hit = []; let i = 0, j = 0;
+    while (i < n && j < m) { if (a[i] && a[i] === b[j]) { hit.push(i); i++; j++; } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++; }
+    if (hit.length < Math.min(2, m)) return new Set();
+    // nur der dichte Bereich: Ausreißer weit vor oder hinter den übrigen Treffern weglassen
+    const lo = hit[Math.floor(hit.length * .1)], hi = hit[Math.ceil(hit.length * .9) - 1], pad = m;
+    return new Set(hit.filter(k => k >= lo - pad && k <= hi + pad));
+  }
+  function tfMarkNode(root, pick) { // pick(tokens) -> Set der zu markierenden Token-Nummern
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), toks = []; let node;
+    while ((node = walker.nextNode())) { if (node.parentElement.closest('.lab, .note, sup, .tfmk')) continue; for (const m of node.textContent.matchAll(/\S+/g)) if (/[א-ת]/.test(m[0])) toks.push({ node, start: m.index, end: m.index + m[0].length, text: m[0] }); }
+    const sel = pick(toks.map(t => t.text)); if (!sel.size) return 0;
+    const by = new Map(); [...sel].forEach(k => { const t = toks[k]; if (!by.has(t.node)) by.set(t.node, []); by.get(t.node).push(t); });
+    for (const [tn, ts] of by) { const f = document.createDocumentFragment(), x = tn.textContent; let at = 0; for (const t of ts.sort((p, q) => p.start - q.start)) { f.append(x.slice(at, t.start)); const sp = document.createElement('span'); sp.className = 'pvhl tfmk'; sp.textContent = x.slice(t.start, t.end); f.append(sp); at = t.end; } f.append(x.slice(at)); tn.replaceWith(f); }
+    return sel.size;
+  }
+  const tfHtml = (words, sel) => words.map((w, i) => sel.has(i) ? `<span class="pvhl">${host.esc(w)}</span>` : host.esc(w)).join(' ');
+  async function markTosefta(chap) {
+    if (!host.view || !host.view.group || host.view.sres || !/^\d+$/.test(String(chap))) return;
+    const title = host.view.group.title, isM = /^Mishnah |^Pirkei Avot$/.test(title), isT = /^Tosefta /.test(title);
+    if (!isM && !isT) return;
+    const ix = await tfLoad(), token = host.view && host.view.idx + ':' + host.view.group.key; if (!ix.links.length) return;
+    const have = localTitles();
+    host.$$('#rOut .row[data-l]').forEach(r => {
+      const lab = r.querySelector('.lab'); if (!lab) return;
+      lab.querySelectorAll('.mtt').forEach(x => x.remove());
+      const v = verseOf(r.dataset.l); if (v == null) return;
+      const ref = chap + ':' + v, seen = new Set();
+      ix.links.forEach((e, k) => {
+        let target;
+        if (isM) { if (e[0] !== title || !e[1].includes(ref) || !have.has(e[2])) return; target = e[2] + ' ' + e[3][0]; }
+        else { const own = e[2] === title && e[3].includes(ref), alt = e[6].some(([t, rs]) => t === title && rs.includes(ref)); if (!own && !alt) return; target = e[0] + ' ' + e[1][0]; }
+        if (seen.has(target)) return; seen.add(target);
+        const tail = target.replace(/^.* (\d+:\d+)$/, '$1');
+        const text = isM ? I18N.t('→ Tosefta {}', tail) : I18N.t('→ Mischna {}', tail);
+        lab.insertAdjacentHTML('beforeend', `<span class="mtj mtt" dir="auto" data-ref="${host.esc(target)}" data-tf="${k}" data-tfdir="${isM ? 't' : 'm'}" title="${host.esc(I18N.t('Parallelstelle öffnen: {}', target))}">${host.esc(text)}</span>`);
+      });
+    });
+    if (!host.view || token !== host.view.idx + ':' + host.view.group.key) return;
+  }
+  // Vorschau beim Überfahren: Wiener Halacha bzw. Mischna mit den verknüpften Wörtern hervorgehoben
+  async function tfPreview(j) {
+    const e = (await tfLoad()).links[+j.dataset.tf]; if (!e) return '';
+    const vw = await tfVienna(e[2], e[3]), span = vw.slice(e[4], e[5] + 1);
+    if (j.dataset.tfdir === 't') return host.pvVer((await TF).version) + `<div class="pvp" dir="rtl" lang="he" data-he="1"><div class="phe">${tfHtml(vw, new Set(vw.map((_, i) => i).filter(i => i >= e[4] && i <= e[5])))}</div></div>`;
+    let r; try { r = await LK.preview(e[0] + ' ' + e[1][0], ['he']); } catch { r = {}; }
+    const part = (r.parts || []).find(p => p.he); if (!part) return '';
+    const words = host.stripHe(part.items.join(' ')).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean);
+    return host.pvVer(part.versionTitle) + `<div class="pvp" dir="rtl" lang="he" data-he="1"><div class="phe">${tfHtml(words, tfMatch(words, e[7] ? e[7].split(' ') : span))}</div></div>`;
+  }
+  async function tfJump(j, bg) {
+    const e = (await tfLoad()).links[+j.dataset.tf]; if (!e) return;
+    const toT = j.dataset.tfdir === 't', vw = await tfVienna(e[2], e[3]), span = vw.slice(e[4], e[5] + 1);
+    await host.jumpTo(j.dataset.ref, bg); if (bg) return;
+    const refs = toT ? e[3] : e[1].filter(r => r.split(':')[0] === e[1][0].split(':')[0]);
+    for (let tries = 0; tries < 20; tries++) { if (host.$$('#rOut .row[data-l]').length) break; await new Promise(r => setTimeout(r, 100)); }
+    // Die Ansicht kann nach dem Sprung noch nachrendern (Handschriften-Ansicht, Wortkarten): Markierung so lange erneuern, bis sie steht.
+    const counts = {}; for (const ref of refs) counts[ref] = toT ? (await tfVienna(e[2], [ref])).length : 0;
+    const want = j.dataset.ref.split(' ').slice(0, -1).join(' ');
+    for (let round = 0, done = 0; round < 25 && done < 3; round++) {
+      if (!host.view || host.view.group.title !== want) return;
+      if (!host.$$('#rOut .tfmk').length) tfMarkRows(e, refs, counts, toT, span, round === 0); else done++;
+      await new Promise(r => setTimeout(r, 200));
+    }
+  }
+  function tfMarkRows(e, refs, counts, toT, span, scroll) {
+    let first = null, offset = 0;
+    for (const ref of refs) {
+      const row = host.$$('#rOut .row[data-l]').find(r => r.dataset.l === ref.split(':')[1]); if (!row) continue;
+      first = first || row;
+      const needle = toT ? span : (e[7] ? e[7].split(' ') : span);
+      const base = [...row.querySelectorAll('.mci-base-word')]; // Mischna in der Handschriften-Ansicht: einzelne Wortknoten
+      if (base.length) { const sel = tfMatch(base.map(b => b.textContent), needle); base.forEach((b, i) => { if (sel.has(i)) b.classList.add('pvhl', 'tfmk'); }); }
+      else for (const cell of row.querySelectorAll('.cell[dir="rtl"]')) {
+        const vienna = toT && /\/he\/Codex Vienna/.test(cell.dataset.rel || '');
+        tfMarkNode(cell, toks => vienna ? new Set(toks.map((_, i) => i + offset).filter(i => i >= e[4] && i <= e[5]).map(i => i - offset)) : tfMatch(toks, needle));
+      }
+      if (toT) offset += counts[ref];
+    }
+    if (first && scroll) first.scrollIntoView({ block: 'center' });
+  }
   async function loadLinks(s) {
     host.loadTopics(s).catch(() => {}); try { host.mapRefresh(); } catch { /* Karte noch nicht bereit */ }
     secLinks = [];
@@ -82,6 +183,7 @@ window.LibraryLinks = (() => {
     let rows;
     if (!MT) { try { await mtLoad; } catch { /* ohne Tabelle */ } if (!host.view || token !== host.view.idx + ':' + host.view.group.key) return; }
     markMishTal(m[1], []); // sofort aus der mitgelieferten Tabelle; Sefarias Verknüpfungen kommen unten dazu
+    markTosefta(m[1]).catch(() => {});
     try { rows = await LK.section(secBook(host.view.group, s), m[1]); } catch { rows = []; } // auch ohne heruntergeladene Sefaria-Links: mitgelieferte Verknüpfungen
     rows = (Array.isArray(rows) ? rows : []).concat(parRows(secBook(host.view.group, s), m[1]));
     if (!host.view || token !== host.view.idx + ':' + host.view.group.key) return; // inzwischen woanders
@@ -90,11 +192,13 @@ window.LibraryLinks = (() => {
     host.$('#lkBtn').hidden = false;
     host.btnLbl('#lkBtn', '🔗', 'Verknüpfungen', rows.length);
     markMishTal(m[1], rows); // Quellenhinweise „mishnah in talmud“ am Versrand ergänzen
+    markTosefta(m[1]).catch(() => {});
     if (!host.$('#linkPanel').hidden) renderLinkPanel();
     if (host.cmtOpen) host.renderCmt();
   }
   host.$('#rOut').addEventListener('click', e => {
     const j = e.target.closest('.mtj');
+    if (j && j.classList.contains('mtt')) { tfJump(j, host.BG(e)); return; }
     if (j) host.jumpTo(j.dataset.ref.replace(/-.*$/, ''), host.BG(e));
   });
   host.$('#lkBtn').onclick = () => { lkVerse = null; renderLinkPanel(); };
@@ -418,7 +522,8 @@ window.LibraryLinks = (() => {
         const pref = { he: pick?.mt ? 'Westminster Leningrad Codex (OSHB, mit Morphologie)' : host.disp.pvHe || '', de: host.disp.pvDe || '', x: host.disp.pvX || '' };
         const ck = (pick && pick.vt ? ref + '\u0001' + pick.vt : ref) + '\u0002' + JSON.stringify(pref) + (pick && (pick.greek || pick.targum) ? (pick.mt ? '\u0003mt-original' : '\u0003original') : '');
         let r;
-        if(pick?.concordance){const html=window.ConcordancePreview.render(pick.concordance,host.esc);if(!html)return;r={previewHtml:host.pvVer(pick.concordance.versionTitle)+html};}
+        if(pick?.html){try{const h=await pick.html();r=h?{previewHtml:h}:{};}catch{r={};}}
+        else if(pick?.concordance){const html=window.ConcordancePreview.render(pick.concordance,host.esc);if(!html)return;r={previewHtml:host.pvVer(pick.concordance.versionTitle)+html};}
         else if(pick?.source&&(pick.source.path||pick.source.field)){try{r=await sourcePreview(pick.source);}catch{r={};}}
         else if (pick?.exact) {
           try { r = await exactVerse(pick.exact); } catch { r = {}; }
@@ -435,7 +540,7 @@ window.LibraryLinks = (() => {
         const vn = (a && a.dataset && a.dataset.oref ? `<div class="vnote">${host.esc(versNote(a))}</div>` : '')
           // gewählte Fassung (Wortkarte) gibt es für dieses Buch nicht: sagen, statt stillschweigend eine andere zu zeigen
           + (pick && r.pickMiss ? `<div class="vnote">${host.esc(I18N.t('{} enthält dieses Buch nicht – stattdessen:', pick.label || ''))}</div>` : '');
-        hov.innerHTML = `<b>${host.esc(ref)}</b>${r.sourceNote?`<div class="muted">${host.esc(r.sourceNote)}</div>`:''}${vn}${html}`;
+        hov.innerHTML = `<b>${host.esc(ref.split('\u0001')[0])}</b>${r.sourceNote?`<div class="muted">${host.esc(r.sourceNote)}</div>`:''}${vn}${html}`;
         if (pick?.exact && !markExact(hov, pick.exact)) return;
         if(pick?.masoraPhrase)markMasoraPhrase(hov,pick.masoraPhrase);
         hov.hidden = false;
@@ -513,6 +618,12 @@ window.LibraryLinks = (() => {
       startHov(a, ref, true, true);
     });
     host.$('#rOut').addEventListener('mouseout', e => { const a = e.target.closest && e.target.closest('a.aref[data-sref]'); if (a && !a.contains(e.relatedTarget)) hideHov(); });
+    host.$('#rOut').addEventListener('mouseover', e => {
+      const j = e.target.closest && e.target.closest('.mtt'); if (!j) return;
+      const ref = j.dataset.ref + '\u0001tf' + j.dataset.tf; if (ref === hovRef) return;
+      startHov(j, ref, true, false, { html: () => tfPreview(j) });
+    });
+    host.$('#rOut').addEventListener('mouseout', e => { const j = e.target.closest && e.target.closest('.mtt'); if (j && !j.contains(e.relatedTarget)) hideHov(); });
     host.$('#rOut').addEventListener('click', hideHov);
     host.$('#rOut').addEventListener('scroll', hideHov, true);
     // Wörterbuch: Vorschau beim Überfahren einer Bibelstelle oder Quellenangabe (nur wenn der Text lokal vorliegt)
