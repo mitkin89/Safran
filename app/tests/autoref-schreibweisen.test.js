@@ -36,3 +36,14 @@ test('Blattangaben (Philippson, Raschi), Tosefta im eigenen Traktat, Midrasch ra
   assert.deepEqual(refs('Jalk. II § 302'), ['Yalkut Shimoni on Nach 302']);
   assert.deepEqual(refs('Jalk. I, 195'), []);                 // Levy: Blatt, nicht Remes
 });
+
+test('Jalkut Schimoni nach Remes, mit Prüfung des Remes-Bereichs; Blattangaben bleiben unverlinkt', () => {
+  assert.deepEqual(refs('Jalk Esth § 1049'), ['Yalkut Shimoni on Nach 1049']);
+  assert.deepEqual(refs('Jalkut zu 1 M. §. 61'), ['Yalkut Shimoni on Torah 61']);
+  assert.deepEqual(refs('Jalkut Abschn. Emor. Nr. 631'), ['Yalkut Shimoni on Torah 631']);
+  assert.deepEqual(refs('Jalk. Jes. 264 f. 41ᵈ'), ['Yalkut Shimoni on Nach 396']); // ältere Zählung: Jesaja vor Jeremia
+  assert.deepEqual(refs('Jalkut zu Ps. 90'), []);            // Kapitel, kein Remes
+  assert.deepEqual(refs('Jalkut 5 B. Mos § 550'), []);       // außerhalb des Deuteronomium-Bereichs
+  assert.deepEqual(refs('Jalk. I, 195ᵃ'), []);               // Blatt und Spalte (Venedig 1566)
+  assert.equal(A.linkMishna('<abbr>Jalk</abbr> Esth § 1049'), '<abbr>Jalk</abbr> <a class="dsrc" data-sref="Yalkut Shimoni on Nach 1049">Esth § 1049</a>');
+});
