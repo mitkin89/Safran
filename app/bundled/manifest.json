@@ -12004,6 +12004,860 @@
    ],
    "kind": "he",
    "hash": "def98b28b28912484c93f6eb69f838e6ffef12c7"
+  },
+  {
+   "rel": "own/Tosefta Berakhot (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Berakhot (Lieberman)",
+   "heTitle": "תוספתא ברכות (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "0dd3a3559c853c8fb18843c8fd0bb75ef41609de"
+  },
+  {
+   "rel": "own/Tosefta Peah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Peah (Lieberman)",
+   "heTitle": "תוספתא פאה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "bb5de9ac0143dc90072c4b8629461f5b91396776"
+  },
+  {
+   "rel": "own/Tosefta Demai (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Demai (Lieberman)",
+   "heTitle": "תוספתא דמאי (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "7e2d64b9696186ea5199255e5f95d7e9e6a081bf"
+  },
+  {
+   "rel": "own/Tosefta Terumot (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Terumot (Lieberman)",
+   "heTitle": "תוספתא תרומות (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "c25b9341b6beb23b9f90908819ab394bd4aab603"
+  },
+  {
+   "rel": "own/Tosefta Sheviit (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Sheviit (Lieberman)",
+   "heTitle": "תוספתא שביעית (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "b4d9dba22808c420709d7016e505ac266ea1b122"
+  },
+  {
+   "rel": "own/Tosefta Kilayim (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Kilayim (Lieberman)",
+   "heTitle": "תוספתא כלאים (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "13987b8c3bff29271a3737f756a5a3f45d890665"
+  },
+  {
+   "rel": "own/Tosefta Maasrot (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Maasrot (Lieberman)",
+   "heTitle": "תוספתא מעשרות (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "ae868fd4c087ed74fe2d3e992eb7f0008996f22b"
+  },
+  {
+   "rel": "own/Tosefta Maaser Sheni (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Maaser Sheni (Lieberman)",
+   "heTitle": "תוספתא מעשר שני (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "c0ed97da889b27fb6c894039008da8b8058cb104"
+  },
+  {
+   "rel": "own/Tosefta Challah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Challah (Lieberman)",
+   "heTitle": "תוספתא חלה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "04a457d3fb491822cbc9f6a26ef08380c9a30e14"
+  },
+  {
+   "rel": "own/Tosefta Orlah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Orlah (Lieberman)",
+   "heTitle": "תוספתא ערלה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "a6c7c5e1ffcdffce7817cb6c169d039caf440dbd"
+  },
+  {
+   "rel": "own/Tosefta Bikkurim (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Bikkurim (Lieberman)",
+   "heTitle": "תוספתא ביכורים (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Zeraim"
+   ],
+   "kind": "he",
+   "hash": "e57f456f09fb6982a92426c76d11f43bda4faa52"
+  },
+  {
+   "rel": "own/Tosefta Shabbat (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Shabbat (Lieberman)",
+   "heTitle": "תוספתא שבת (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "ec155da077ddc6d8c13018585c95d2467db3b89c"
+  },
+  {
+   "rel": "own/Tosefta Eruvin (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Eruvin (Lieberman)",
+   "heTitle": "תוספתא עירובין (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "a53ad9ace2a4f90a9fb56bdb602a77ec35732aff"
+  },
+  {
+   "rel": "own/Tosefta Pesachim (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Pesachim (Lieberman)",
+   "heTitle": "תוספתא פסחים (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "8f9ca05aee1452ce9765fbdea659fd1f25374382"
+  },
+  {
+   "rel": "own/Tosefta Shekalim (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Shekalim (Lieberman)",
+   "heTitle": "תוספתא שקלים (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "cdabf7cd609eb22d4f9389e77c16caf252c95a87"
+  },
+  {
+   "rel": "own/Tosefta Yoma (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Yoma (Lieberman)",
+   "heTitle": "תוספתא יומא (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "4abb0210216698df6d42c3610f8c29eb7e20f9dc"
+  },
+  {
+   "rel": "own/Tosefta Sukkah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Sukkah (Lieberman)",
+   "heTitle": "תוספתא סוכה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "d29256b8733a4daf4c6f26f253851df1ce8a9409"
+  },
+  {
+   "rel": "own/Tosefta Beitzah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Beitzah (Lieberman)",
+   "heTitle": "תוספתא ביצה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "c62d6a6eb8270fdb0d2b90c80bc36bd2a459cf45"
+  },
+  {
+   "rel": "own/Tosefta Rosh Hashanah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Rosh Hashanah (Lieberman)",
+   "heTitle": "תוספתא ראש השנה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "4b83c8facbbe5f07f6d2f50fa9c5e2284899f755"
+  },
+  {
+   "rel": "own/Tosefta Taanit (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Taanit (Lieberman)",
+   "heTitle": "תוספתא תענית (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "52203a61541d8b3355aca6517583e6879dd32644"
+  },
+  {
+   "rel": "own/Tosefta Megillah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Megillah (Lieberman)",
+   "heTitle": "תוספתא מגילה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "999f90e8e4ad98504430588465eaa4c33d373bef"
+  },
+  {
+   "rel": "own/Tosefta Moed Katan (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Moed Katan (Lieberman)",
+   "heTitle": "תוספתא מועד קטן (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "5a903f349a6aa2d71c244fbe5a0adde38a590507"
+  },
+  {
+   "rel": "own/Tosefta Chagigah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Chagigah (Lieberman)",
+   "heTitle": "תוספתא חגיגה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Moed"
+   ],
+   "kind": "he",
+   "hash": "4f977971efc7c30d18b08b3606a94d57ca4a88b4"
+  },
+  {
+   "rel": "own/Tosefta Yevamot (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Yevamot (Lieberman)",
+   "heTitle": "תוספתא יבמות (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "4f66531bb1db978986f73b60cc2cab3891dc98c4"
+  },
+  {
+   "rel": "own/Tosefta Ketubot (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Ketubot (Lieberman)",
+   "heTitle": "תוספתא כתובות (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "3e1b11872fed86d6ae3ac9232271f598fcdbb614"
+  },
+  {
+   "rel": "own/Tosefta Nedarim (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Nedarim (Lieberman)",
+   "heTitle": "תוספתא נדרים (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "9685c48a861fc0e4e7003683bfccc759923d982d"
+  },
+  {
+   "rel": "own/Tosefta Nazir (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Nazir (Lieberman)",
+   "heTitle": "תוספתא נזיר (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "28c4798fb2ad3b570f1e2f5d8caf52fe560fbe7a"
+  },
+  {
+   "rel": "own/Tosefta Sotah (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Sotah (Lieberman)",
+   "heTitle": "תוספתא סוטה (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "6ed105227e0d6dd8bf8b73f1104dd7340ef8394a"
+  },
+  {
+   "rel": "own/Tosefta Gittin (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Gittin (Lieberman)",
+   "heTitle": "תוספתא גיטין (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "d8d024b41c135a15df882ea0df3903884a125fb5"
+  },
+  {
+   "rel": "own/Tosefta Kiddushin (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Kiddushin (Lieberman)",
+   "heTitle": "תוספתא קידושין (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "b1e2ec8bce014ad41f01ffbdfa0f476db1047b9b"
+  },
+  {
+   "rel": "own/Tosefta Bava Kamma (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Bava Kamma (Lieberman)",
+   "heTitle": "תוספתא בבא קמא (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "c4f3a6221c165f0a2e906bc6f45e4c40c1df93a2"
+  },
+  {
+   "rel": "own/Tosefta Bava Metzia (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Bava Metzia (Lieberman)",
+   "heTitle": "תוספתא בבא מציעא (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "13032142c0e09b501c2b7a066052a2c3818434eb"
+  },
+  {
+   "rel": "own/Tosefta Bava Batra (Lieberman)/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Bava Batra (Lieberman)",
+   "heTitle": "תוספתא בבא בתרא (ליברמן)",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Lieberman Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "a989764b7036292348372197299db1cdf907bf2e"
+  },
+  {
+   "rel": "own/Tosefta Sanhedrin/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Sanhedrin",
+   "heTitle": "תוספתא סנהדרין",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "0c695981c6fd88f2d4f0f11b0d022e4c7173a0d0"
+  },
+  {
+   "rel": "own/Tosefta Makkot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Makkot",
+   "heTitle": "תוספתא מכות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "0bf81920da42e415a872cf6da249eb45b939de7d"
+  },
+  {
+   "rel": "own/Tosefta Shevuot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Shevuot",
+   "heTitle": "תוספתא שבועות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "261e2ac7ca0f76df522ebbca9aecdc1b691c69d2"
+  },
+  {
+   "rel": "own/Tosefta Eduyot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Eduyot",
+   "heTitle": "תוספתא עדויות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "f6285edf5f4cccbb8dc6efbaac30585a7e28250b"
+  },
+  {
+   "rel": "own/Tosefta Avodah Zarah/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Avodah Zarah",
+   "heTitle": "תוספתא עבודה זרה",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "51845bd2975cb728081c67c21b8b65f22cda510b"
+  },
+  {
+   "rel": "own/Tosefta Horayot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Horayot",
+   "heTitle": "תוספתא הוריות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "49caa6283d50541b9480e58ca901f609f555ccea"
+  },
+  {
+   "rel": "own/Tosefta Zevachim/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Zevachim",
+   "heTitle": "תוספתא זבחים",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "ad81b531a0f28897d5326588c8e7f846e57647a0"
+  },
+  {
+   "rel": "own/Tosefta Chullin/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Chullin",
+   "heTitle": "תוספתא חולין",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "4b4880fa2c4781b9bc8a07e5592e3cfb4ad467ba"
+  },
+  {
+   "rel": "own/Tosefta Menachot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Menachot",
+   "heTitle": "תוספתא מנחות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "c12c52729f5143a06eb1bbdcd9ccc1ddbfa96d76"
+  },
+  {
+   "rel": "own/Tosefta Bekhorot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Bekhorot",
+   "heTitle": "תוספתא בכורות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "6854288fca516f58670fcc88ad2b572318a509cf"
+  },
+  {
+   "rel": "own/Tosefta Arakhin/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Arakhin",
+   "heTitle": "תוספתא ערכין",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "ae4cc13192c9dc6087290a759040d258cc15102e"
+  },
+  {
+   "rel": "own/Tosefta Temurah/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Temurah",
+   "heTitle": "תוספתא תמורה",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "b418983b4f9b2adea48d0f411197b8a299319b46"
+  },
+  {
+   "rel": "own/Tosefta Meilah/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Meilah",
+   "heTitle": "תוספתא מעילה",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "b3e39edb079b1c80792e54a4ae740e343b8f3ae7"
+  },
+  {
+   "rel": "own/Tosefta Keritot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Keritot",
+   "heTitle": "תוספתא כריתות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Kodashim"
+   ],
+   "kind": "he",
+   "hash": "6e0b808de279d99a3c70c59240f7fb691b1deb02"
+  },
+  {
+   "rel": "own/Tosefta Kelim Kamma/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Kelim Kamma",
+   "heTitle": "תוספתא כלים קמא",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "afbd23ee3da356e89e8d686d5b26f8f2efb0792c"
+  },
+  {
+   "rel": "own/Tosefta Kelim Metzia/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Kelim Metzia",
+   "heTitle": "תוספתא כלים מציעא",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "e89052abc6c6ef36e7ec174482b8e1a17f81f858"
+  },
+  {
+   "rel": "own/Tosefta Kelim Batra/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Kelim Batra",
+   "heTitle": "תוספתא כלים בתרא",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "366b023eb459a8157f7befd95ee6a1c1caea4acf"
+  },
+  {
+   "rel": "own/Tosefta Oholot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Oholot",
+   "heTitle": "תוספתא אהלות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "fed96d50690ebb4497cca86f3ec08dfaa735d7fb"
+  },
+  {
+   "rel": "own/Tosefta Negaim/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Negaim",
+   "heTitle": "תוספתא נגעים",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "3c827dd95ac3e7d37988c60716c0e2699f17d3f5"
+  },
+  {
+   "rel": "own/Tosefta Parah/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Parah",
+   "heTitle": "תוספתא פרה",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "eca1295feae8b1db0d4e8bc3802b577850b002b8"
+  },
+  {
+   "rel": "own/Tosefta Niddah/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Niddah",
+   "heTitle": "תוספתא נדה",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "a69f68ebcf3f6c1b33f796c3f392ff36c7c923cc"
+  },
+  {
+   "rel": "own/Tosefta Mikvaot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Mikvaot",
+   "heTitle": "תוספתא מקוואות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "8bb0bb3e8dc97c10d01daf44c8ea87e379e5bcef"
+  },
+  {
+   "rel": "own/Tosefta Tahorot/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Tahorot",
+   "heTitle": "תוספתא טהרות",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "8d4990831e930fd9f7bc39e7172a39904dc7366f"
+  },
+  {
+   "rel": "own/Tosefta Makhshirin/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Makhshirin",
+   "heTitle": "תוספתא מכשירין",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "e59f69168c7c391f3aed1d866fb00cd5f88d065c"
+  },
+  {
+   "rel": "own/Tosefta Zavim/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Zavim",
+   "heTitle": "תוספתא זבים",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "8683e6742901181f677a8a77676c019f30c950ef"
+  },
+  {
+   "rel": "own/Tosefta Yadayim/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Yadayim",
+   "heTitle": "תוספתא ידים",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "2bc142a5c27a72ba369a58a2df1752fbfbe99474"
+  },
+  {
+   "rel": "own/Tosefta Tevul Yom/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Tevul Yom",
+   "heTitle": "תוספתא טבול יום",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "1b9a26e98adefaac8868fbef724a4164563c52ad"
+  },
+  {
+   "rel": "own/Tosefta Oktsin/he/Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription.json",
+   "title": "Tosefta Oktsin",
+   "heTitle": "תוספתא עוקצין",
+   "language": "Hebrew",
+   "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+   "categories": [
+    "Tosefta",
+    "Vilna Edition",
+    "Seder Tahorot"
+   ],
+   "kind": "he",
+   "hash": "4cdb0523150ef6660c6fdef2b448c71f87c7f450"
   }
  ]
 }

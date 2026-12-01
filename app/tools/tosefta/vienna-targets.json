@@ -1,0 +1,1615 @@
+{
+"Tosefta Berakhot": {
+"heTitle": "תוספתא ברכות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+16,
+22,
+26,
+19,
+37,
+31,
+0
+]
+},
+"Tosefta Berakhot (Lieberman)": {
+"heTitle": "תוספתא ברכות (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+15,
+21,
+26,
+21,
+32,
+25
+],
+"lieberman": true
+},
+"Tosefta Orlah": {
+"heTitle": "תוספתא ערלה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+8
+]
+},
+"Tosefta Orlah (Lieberman)": {
+"heTitle": "תוספתא ערלה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+8
+],
+"lieberman": true
+},
+"Tosefta Bikkurim": {
+"heTitle": "תוספתא ביכורים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+10
+]
+},
+"Tosefta Bikkurim (Lieberman)": {
+"heTitle": "תוספתא ביכורים (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+7,
+16
+],
+"lieberman": true
+},
+"Tosefta Peah": {
+"heTitle": "תוספתא פאה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+16,
+22,
+22,
+20
+]
+},
+"Tosefta Peah (Lieberman)": {
+"heTitle": "תוספתא פאה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+13,
+21,
+16,
+21
+],
+"lieberman": true
+},
+"Tosefta Demai": {
+"heTitle": "תוספתא דמאי",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+22,
+15,
+21,
+23,
+27,
+14,
+13,
+16
+]
+},
+"Tosefta Demai (Lieberman)": {
+"heTitle": "תוספתא דמאי (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+29,
+24,
+17,
+32,
+25,
+14,
+15,
+24
+],
+"lieberman": true
+},
+"Tosefta Terumot": {
+"heTitle": "תוספתא תרומות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+19,
+14,
+19,
+15,
+18,
+16,
+23,
+14,
+12,
+18
+]
+},
+"Tosefta Terumot (Lieberman)": {
+"heTitle": "תוספתא תרומות (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+15,
+14,
+19,
+15,
+15,
+19,
+20,
+22,
+15,
+18
+],
+"lieberman": true
+},
+"Tosefta Sheviit": {
+"heTitle": "תוספתא שביעית",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+16,
+14,
+16,
+15,
+21,
+14,
+12
+]
+},
+"Tosefta Sheviit (Lieberman)": {
+"heTitle": "תוספתא שביעית (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+20,
+23,
+21,
+23,
+29,
+18,
+11
+],
+"lieberman": true
+},
+"Tosefta Kilayim": {
+"heTitle": "תוספתא כלאים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+14,
+17,
+14,
+11,
+14
+]
+},
+"Tosefta Kilayim (Lieberman)": {
+"heTitle": "תוספתא כלאים (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+19,
+16,
+17,
+13,
+27
+],
+"lieberman": true
+},
+"Tosefta Maasrot": {
+"heTitle": "תוספתא מעשרות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+24,
+18
+]
+},
+"Tosefta Maasrot (Lieberman)": {
+"heTitle": "תוספתא מעשרות (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+11,
+22,
+16
+],
+"lieberman": true
+},
+"Tosefta Maaser Sheni": {
+"heTitle": "תוספתא מעשר שני",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+18,
+21,
+18,
+18,
+14
+]
+},
+"Tosefta Maaser Sheni (Lieberman)": {
+"heTitle": "תוספתא מעשר שני (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+18,
+18,
+19,
+15,
+30
+],
+"lieberman": true
+},
+"Tosefta Challah": {
+"heTitle": "תוספתא חלה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+10
+]
+},
+"Tosefta Challah (Lieberman)": {
+"heTitle": "תוספתא חלה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Zeraim"
+],
+"shape": [
+12,
+12
+],
+"lieberman": true
+},
+"Tosefta Shabbat": {
+"heTitle": "תוספתא שבת",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+11,
+9,
+6,
+15,
+10,
+7,
+10,
+12,
+17,
+14,
+13,
+12,
+19,
+16,
+14,
+14,
+17,
+17
+]
+},
+"Tosefta Shabbat (Lieberman)": {
+"heTitle": "תוספתא שבת (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+23,
+22,
+23,
+13,
+14,
+19,
+24,
+34,
+21,
+19,
+18,
+17,
+17,
+16,
+16,
+24,
+29
+],
+"lieberman": true
+},
+"Tosefta Megillah": {
+"heTitle": "תוספתא מגילה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+14,
+11,
+21
+]
+},
+"Tosefta Megillah (Lieberman)": {
+"heTitle": "תוספתא מגילה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+21,
+18,
+41
+],
+"lieberman": true
+},
+"Tosefta Moed Katan": {
+"heTitle": "תוספתא מועד קטן",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+8,
+9
+]
+},
+"Tosefta Moed Katan (Lieberman)": {
+"heTitle": "תוספתא מועד קטן (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+12,
+17
+],
+"lieberman": true
+},
+"Tosefta Chagigah": {
+"heTitle": "תוספתא חגיגה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+11,
+7,
+13
+]
+},
+"Tosefta Chagigah (Lieberman)": {
+"heTitle": "תוספתא חגיגה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+9,
+13,
+35
+],
+"lieberman": true
+},
+"Tosefta Eruvin": {
+"heTitle": "תוספתא עירובין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+12,
+11,
+15,
+13,
+19,
+20,
+10,
+17
+]
+},
+"Tosefta Eruvin (Lieberman)": {
+"heTitle": "תוספתא עירובין (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+16,
+16,
+17,
+16,
+29,
+27,
+14,
+24
+],
+"lieberman": true
+},
+"Tosefta Pesachim": {
+"heTitle": "תוספתא פסחים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+11,
+15,
+18,
+12,
+10,
+9,
+10,
+8,
+9,
+8
+]
+},
+"Tosefta Pesachim (Lieberman)": {
+"heTitle": "תוספתא פסחים (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+12,
+22,
+22,
+15,
+13,
+11,
+17,
+22,
+20,
+13
+],
+"lieberman": true
+},
+"Tosefta Shekalim": {
+"heTitle": "תוספתא שקלים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+8,
+18,
+17
+]
+},
+"Tosefta Shekalim (Lieberman)": {
+"heTitle": "תוספתא שקלים (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+12,
+18,
+27
+],
+"lieberman": true
+},
+"Tosefta Yoma": {
+"heTitle": "תוספתא יומא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+17,
+14,
+15,
+15
+]
+},
+"Tosefta Yoma (Lieberman)": {
+"heTitle": "תוספתא יומא (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+23,
+16,
+20,
+17
+],
+"lieberman": true
+},
+"Tosefta Sukkah": {
+"heTitle": "תוספתא סוכה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+9,
+13,
+7,
+13
+]
+},
+"Tosefta Sukkah (Lieberman)": {
+"heTitle": "תוספתא סוכה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+13,
+11,
+16,
+28
+],
+"lieberman": true
+},
+"Tosefta Beitzah": {
+"heTitle": "תוספתא ביצה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+18,
+12,
+14,
+10
+]
+},
+"Tosefta Beitzah (Lieberman)": {
+"heTitle": "תוספתא ביצה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+23,
+19,
+21,
+11
+],
+"lieberman": true
+},
+"Tosefta Rosh Hashanah": {
+"heTitle": "תוספתא ראש השנה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+17,
+14
+]
+},
+"Tosefta Rosh Hashanah (Lieberman)": {
+"heTitle": "תוספתא ראש השנה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+18,
+18
+],
+"lieberman": true
+},
+"Tosefta Taanit": {
+"heTitle": "תוספתא תענית",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Moed"
+],
+"shape": [
+10,
+12,
+13
+],
+"title": "Tosefta Ta'anit"
+},
+"Tosefta Taanit (Lieberman)": {
+"heTitle": "תוספתא תענית (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Moed"
+],
+"shape": [
+13,
+17,
+14
+],
+"lieberman": true
+},
+"Tosefta Yevamot": {
+"heTitle": "תוספתא יבמות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+3,
+4,
+3,
+7,
+7,
+10,
+1,
+5,
+9,
+6,
+13,
+13,
+10,
+12
+]
+},
+"Tosefta Yevamot (Lieberman)": {
+"heTitle": "תוספתא יבמות (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+13,
+6,
+1,
+8,
+10,
+8,
+5,
+7,
+5,
+7,
+11,
+15,
+8,
+10
+],
+"lieberman": true
+},
+"Tosefta Ketubot": {
+"heTitle": "תוספתא כתובות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+9,
+9,
+10,
+18,
+8,
+11,
+11,
+8,
+12,
+6,
+9,
+14
+]
+},
+"Tosefta Ketubot (Lieberman)": {
+"heTitle": "תוספתא כתובות (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+6,
+3,
+8,
+18,
+10,
+10,
+11,
+9,
+7,
+4,
+8,
+6
+],
+"lieberman": true
+},
+"Tosefta Nedarim": {
+"heTitle": "תוספתא נדרים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+11,
+12,
+6,
+8,
+6,
+7,
+9
+]
+},
+"Tosefta Nedarim (Lieberman)": {
+"heTitle": "תוספתא נדרים (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+6,
+10,
+7,
+9,
+6,
+7,
+8
+],
+"lieberman": true
+},
+"Tosefta Nazir": {
+"heTitle": "תוספתא נזיר",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+8,
+11,
+11,
+10,
+5,
+5
+]
+},
+"Tosefta Nazir (Lieberman)": {
+"heTitle": "תוספתא נזיר (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+7,
+15,
+18,
+11,
+4,
+6
+],
+"lieberman": true
+},
+"Tosefta Sotah": {
+"heTitle": "תוספתא סוטה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+7,
+8,
+6,
+5,
+8,
+7,
+15,
+7,
+5,
+3,
+9,
+5,
+10,
+1,
+5
+]
+},
+"Tosefta Sotah (Lieberman)": {
+"heTitle": "תוספתא סוטה (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+10,
+9,
+19,
+19,
+13,
+11,
+23,
+11,
+8,
+10,
+19,
+6,
+10,
+10,
+15
+],
+"lieberman": true
+},
+"Tosefta Gittin": {
+"heTitle": "תוספתא גיטין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+11,
+14,
+18,
+11,
+13,
+11,
+11
+]
+},
+"Tosefta Gittin (Lieberman)": {
+"heTitle": "תוספתא גיטין (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+9,
+13,
+14,
+13,
+12,
+9,
+13
+],
+"lieberman": true
+},
+"Tosefta Kiddushin": {
+"heTitle": "תוספתא קידושין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nashim"
+],
+"shape": [
+11,
+11,
+10,
+12,
+14
+]
+},
+"Tosefta Kiddushin (Lieberman)": {
+"heTitle": "תוספתא קידושין (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nashim"
+],
+"shape": [
+17,
+9,
+10,
+16,
+21
+],
+"lieberman": true
+},
+"Tosefta Bava Kamma": {
+"heTitle": "תוספתא בבא קמא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+7,
+10,
+6,
+8,
+8,
+14,
+9,
+6,
+11,
+16,
+5
+]
+},
+"Tosefta Bava Kamma (Lieberman)": {
+"heTitle": "תוספתא בבא קמא (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nezikin"
+],
+"shape": [
+9,
+13,
+7,
+10,
+14,
+31,
+24,
+19,
+33,
+40,
+18
+],
+"lieberman": true
+},
+"Tosefta Bava Metzia": {
+"heTitle": "תוספתא בבא מציעא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+10,
+13,
+15,
+12,
+9,
+6,
+10,
+14,
+12,
+3,
+14
+]
+},
+"Tosefta Bava Metzia (Lieberman)": {
+"heTitle": "תוספתא בבא מציעא (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nezikin"
+],
+"shape": [
+21,
+33,
+29,
+25,
+26,
+18,
+19,
+33,
+33,
+11,
+37
+],
+"lieberman": true
+},
+"Tosefta Bava Batra": {
+"heTitle": "תוספתא בבא בתרא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+8,
+6,
+7,
+10,
+4,
+9,
+5,
+4,
+5,
+7,
+8
+]
+},
+"Tosefta Bava Batra (Lieberman)": {
+"heTitle": "תוספתא בבא בתרא (ליברמן)",
+"categories": [
+"Tosefta",
+"Lieberman Edition",
+"Seder Nezikin"
+],
+"shape": [
+15,
+17,
+7,
+15,
+13,
+28,
+18,
+19,
+14,
+13,
+15
+],
+"lieberman": true
+},
+"Tosefta Sanhedrin": {
+"heTitle": "תוספתא סנהדרין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+4,
+8,
+5,
+6,
+6,
+6,
+5,
+4,
+3,
+5,
+5,
+5,
+1,
+4
+]
+},
+"Tosefta Makkot": {
+"heTitle": "תוספתא מכות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+6,
+3,
+10,
+8
+]
+},
+"Tosefta Shevuot": {
+"heTitle": "תוספתא שבועות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+5,
+8,
+6,
+2,
+7,
+9
+]
+},
+"Tosefta Eduyot": {
+"heTitle": "תוספתא עדויות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+13,
+10,
+4
+]
+},
+"Tosefta Avodah Zarah": {
+"heTitle": "תוספתא עבודה זרה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+4,
+3,
+5,
+3,
+7,
+3,
+6,
+6,
+4
+]
+},
+"Tosefta Horayot": {
+"heTitle": "תוספתא הוריות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Nezikin"
+],
+"shape": [
+8,
+11
+]
+},
+"Tosefta Zevachim": {
+"heTitle": "תוספתא זבחים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+8,
+4,
+5,
+4,
+7,
+8,
+6,
+14,
+6,
+7,
+8,
+8,
+9
+]
+},
+"Tosefta Chullin": {
+"heTitle": "תוספתא חולין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+14,
+7,
+9,
+3,
+2,
+2,
+4,
+6,
+3,
+3
+]
+},
+"Tosefta Menachot": {
+"heTitle": "תוספתא מנחות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+10,
+6,
+11,
+9,
+9,
+7,
+10,
+14,
+10,
+7,
+10,
+5,
+4
+]
+},
+"Tosefta Bekhorot": {
+"heTitle": "תוספתא בכורות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+6,
+7,
+7,
+5,
+2,
+5,
+7
+]
+},
+"Tosefta Arakhin": {
+"heTitle": "תוספתא ערכין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+6,
+7,
+9,
+13,
+9
+]
+},
+"Tosefta Temurah": {
+"heTitle": "תוספתא תמורה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+12,
+7,
+6,
+4
+]
+},
+"Tosefta Meilah": {
+"heTitle": "תוספתא מעילה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+16,
+5,
+1
+]
+},
+"Tosefta Keritot": {
+"heTitle": "תוספתא כריתות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Kodashim"
+],
+"shape": [
+13,
+14,
+7,
+7
+]
+},
+"Tosefta Kelim Kamma": {
+"heTitle": "תוספתא כלים קמא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+11,
+3,
+7,
+10,
+7,
+10,
+10
+]
+},
+"Tosefta Makhshirin": {
+"heTitle": "תוספתא מכשירין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+7,
+6,
+9
+]
+},
+"Tosefta Zavim": {
+"heTitle": "תוספתא זבים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+4,
+5,
+3,
+7,
+11
+]
+},
+"Tosefta Yadayim": {
+"heTitle": "תוספתא ידים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+9,
+9
+]
+},
+"Tosefta Tevul Yom": {
+"heTitle": "תוספתא טבול יום",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+4,
+8
+]
+},
+"Tosefta Uktzin": {
+"heTitle": "תוספתא עוקצין",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+4,
+8,
+9
+],
+"title": "Tosefta Oktsin"
+},
+"Tosefta Kelim Metzia": {
+"heTitle": "תוספתא כלים מציעא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+5,
+6,
+9,
+7,
+10,
+5,
+4,
+3,
+3,
+2,
+5
+]
+},
+"Tosefta Kelim Batra": {
+"heTitle": "תוספתא כלים בתרא",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+4,
+4,
+4,
+4,
+4,
+5,
+4
+]
+},
+"Tosefta Oholot": {
+"heTitle": "תוספתא אהלות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+3,
+6,
+5,
+7,
+10,
+4,
+11,
+6,
+6,
+8,
+14,
+6,
+10,
+10,
+10,
+7,
+12,
+10
+]
+},
+"Tosefta Negaim": {
+"heTitle": "תוספתא נגעים",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+12,
+8,
+12,
+9,
+14,
+8,
+16,
+11,
+8
+]
+},
+"Tosefta Parah": {
+"heTitle": "תוספתא פרה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+5,
+5,
+8,
+8,
+8,
+5,
+9,
+7,
+6,
+5,
+4,
+9
+]
+},
+"Tosefta Niddah": {
+"heTitle": "תוספתא נדה",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+7,
+7,
+5,
+8,
+7,
+12,
+6,
+7,
+12
+]
+},
+"Tosefta Mikvaot": {
+"heTitle": "תוספתא מקוואות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+8,
+7,
+6,
+6,
+10,
+5,
+5,
+6
+]
+},
+"Tosefta Tahorot": {
+"heTitle": "תוספתא טהרות",
+"categories": [
+"Tosefta",
+"Vilna Edition",
+"Seder Tahorot"
+],
+"shape": [
+5,
+4,
+8,
+6,
+8,
+10,
+6,
+11,
+8,
+8,
+10
+]
+}
+}

@@ -40,3 +40,19 @@ test('with Lieberman in the reader’s library the parallel is shown there, with
  assert.match(h,/Tosefta Shabbat \(Lieberman\) 4:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/aus deiner Bibliothek \(Sefaria\)/);
  const raw=fs.readFileSync(path.join(root,'mishnah-tosefta/mishnah-shabbat.js'),'utf8');assert.doesNotMatch(raw,/data-commentator/,"no Lieberman text in the bundle");
 });
+
+test('codex Vienna stands as its own version beside Sefaria’s and the parallels highlight its own words',async()=>{
+ const V='Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription';
+ const man=JSON.parse(fs.readFileSync(path.join(root,'bundled/manifest.json'),'utf8')).items.filter(e=>e.versionTitle===V);
+ assert.equal(man.length,61);assert.ok(man.some(e=>e.title==='Tosefta Shabbat (Lieberman)'));assert.ok(man.some(e=>e.title==='Tosefta Zevachim'));
+ const read=t=>JSON.parse(fs.readFileSync(path.join(root,'bundled/own',t,'he',V+'.json'),'utf8'));
+ const sh=read('Tosefta Shabbat (Lieberman)');assert.match(sh.text[3][3],/^הסוס יוצא בשיר/);assert.match(sh.attribution,/Cod\. hebr\. 20/);
+ const s=ctx();const item=s.window.MISHNAH_TEXTCRIT_CATALOG['Mishnah Shabbat'];
+ vm.runInNewContext(fs.readFileSync(path.join(root,item.file),'utf8'),s);
+ const host={esc:t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;'),load:async(file,get)=>{if(/mishnah-tosefta\//.test(file))vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),s);return get();},
+  readText:async(title,prefer)=>prefer(V)?read(title):null};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'library-mishnah-textcrit.js'),'utf8'),s);
+ const ui=s.window.LibraryMishnahTextCrit.create(host);await ui.load('Mishnah Shabbat');
+ const h=ui.render(5,['5:1'],['K'],'tosefta');
+ assert.match(h,/Tosefta Shabbat \(Lieberman\) 4:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/Hs\. Wien/);
+});

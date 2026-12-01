@@ -283,6 +283,8 @@
   "Die Stelle wurde in der gemeinfreien Tosefta-Ausgabe nicht sicher gefunden.": "The passage was not found with confidence in the public-domain Tosefta edition.",
   "Automatisch zugeordnet": "Matched automatically",
   "aus deiner Bibliothek (Sefaria)": "from your library (Sefaria)",
+  "Hs. Wien (Digital Mishnah)": "MS Vienna (Digital Mishnah)",
+  "vom Projekt verknüpfte Wörter": "words linked by the project",
   "Übereinstimmung": "Agreement",
   "Hervorgehoben: die vom Projekt verknüpften Wörter, soweit sie in der gemeinfreien Ausgabe wiedergefunden wurden.": "Highlighted: the words linked by the project, as far as they were found in the public-domain edition.",
   "Mischna–Tosefta: vorhandene Passagenverknüpfungen des Projekts, keine Einzelwortvarianten.": "Mishnah–Tosefta: existing project passage links, not individual word variants.",

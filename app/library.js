@@ -1034,7 +1034,7 @@
     return out;
   }
   const mishnahReaderUI=window.LibraryMishnahReader.create({
-    readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&!e.own&&e.language!=='English');const entry=es.find(e=>prefer?.(e.versionTitle))||es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
+    readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&e.language!=='English');const entry=prefer?es.find(e=>prefer(e.versionTitle)):es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
     refreshMorph:()=>mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh()),
     remember:()=>rememberKinds(),reload:async expected=>{if(view===expected)await loadView();},
@@ -1196,7 +1196,7 @@
     openWord: w => wordPopupUI.openSamaritanWord(w),
     openQumran: w => wordPopupUI.openQumranWord(w),
     openGreek: (w, source) => wordPopupUI.openGreekApparatus(w, source),
-    readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&!e.own&&e.language!=='English');const entry=es.find(e=>prefer?.(e.versionTitle))||es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
+    readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&e.language!=='English');const entry=prefer?es.find(e=>prefer(e.versionTitle)):es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
     readPeshitta:async(book,source)=>{
       const entry=entries.find(e=>e.rel===source.rel)||entries.find(e=>e.title===book&&e.language==='Syriac'&&e.versionTitle===source.versionTitle);
       return entry?(cache.get(entry.rel)||await O.read(entry.rel)):null;

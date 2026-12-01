@@ -28,6 +28,9 @@ function create(host){
   // Lieberman's Tosefta (Sefaria) is shown from the reader's own library where it is there; nothing is bundled.
   const tb=window.MISHNAH_TOSEFTA_BOOKS?.[title];
   if(tb&&host.readText)for(const lt of Object.keys(tb.source?.lieberman||{}))if(!(lt in lieberman))lieberman[lt]=await host.readText(lt,v=>/^The Tosefta according to/.test(v||'')).catch(()=>null);
+  // Safran's own codex Vienna version: the words the project linked, so the highlight is exact everywhere.
+  const vv=tb?.source?.vienna?.versionTitle;
+  if(vv&&host.readText)for(const vt of new Set(tb.records.filter(r=>r.vn).map(r=>r.vn.title)))if(!(('vn|'+vt) in lieberman))lieberman['vn|'+vt]=await host.readText(vt,v=>v===vv).catch(()=>null);
   if(ticket===request)data=selected;return selected;
  }
  async function loadVocalized(title,versionTitle){
@@ -141,6 +144,9 @@ function create(host){
   return '<p class="tc-credit">'+esc('Mischna–Tosefta: Parallelstellen nach Digital Mishnah; die Tosefta-Stelle ist automatisch in der gemeinfreien Ausgabe gesucht.')+'</p>'+rs.map(r=>{
    const head='Mishnah '+r.refs.join(', ')+' ↔ '+(r.pd?r.pd.title+' '+r.pd.refs.join('–'):(r.toseftaTitle||'Tosefta')+' '+r.projectRefs.join(', '));
    let body='<p class="muted">'+esc('Die Stelle wurde in der gemeinfreien Tosefta-Ausgabe nicht sicher gefunden.')+'</p>';
+   const vnDoc=r.vn&&lieberman['vn|'+r.vn.title],vnText=vnDoc&&(Array.isArray(vnDoc.text)?vnDoc.text:vnDoc.text?.['']);
+   if(vnText){const words=r.vn.refs.flatMap(ref=>{const[c,h]=ref.split(':').map(Number);return String(vnText[c-1]?.[h-1]||'').split(/\s+/).filter(Boolean);}),[a,b]=r.vn.span,also=r.lb?' · '+esc('Lieberman')+' '+esc(r.lb.refs.join('–')):r.pd?' · '+esc(r.pd.title)+' '+esc(r.pd.refs.join('–')):'';
+    return '<section class="tc-reader-verse"><div class="tc-verse-summary">'+esc('Mishnah '+r.refs.join(', ')+' ↔ '+r.vn.title+' '+r.vn.refs.join('–'))+'</div><div class="tc-mishnah-context" dir="rtl" lang="he">'+words.map((w,i)=>i>=a&&i<=b?'<mark class="tc-tosefta-hit">'+esc(w)+'</mark>':esc(w)).join(' ')+'</div><small>'+esc('Hs. Wien (Digital Mishnah)')+' · '+esc('vom Projekt verknüpfte Wörter')+' · '+esc('Projektzählung')+' '+esc(r.projectRefs.join(', '))+also+'</small><details><summary>'+esc('Quellenverweise')+'</summary><p>'+esc(r.file)+' · '+esc(r.id)+'</p></details></section>';}
    const lbDoc=r.lb&&lieberman[r.lb.title],lbText=lbDoc&&(Array.isArray(lbDoc.text)?lbDoc.text:lbDoc.text?.['']);
    if(lbText){const at=ref=>{const[c,h]=ref.split(':').map(Number);return String(lbText[c-1]?.[h-1]||'').replace(/<[^>]+>/g,' ');},words=r.lb.refs.flatMap(ref=>at(ref).split(/\s+/).filter(Boolean)),[a,b]=r.lb.span;
     return '<section class="tc-reader-verse"><div class="tc-verse-summary">'+esc('Mishnah '+r.refs.join(', ')+' ↔ '+r.lb.title+' '+r.lb.refs.join('–'))+'</div><div class="tc-mishnah-context" dir="rtl" lang="he">'+words.map((w,i)=>i>=a&&i<=b?'<mark class="tc-tosefta-hit">'+esc(w)+'</mark>':esc(w)).join(' ')+'</div><small>'+esc('Automatisch zugeordnet')+' · '+esc('Übereinstimmung')+' '+Math.round(r.lb.score*100)+' % · '+esc('Projektzählung')+' '+esc(r.projectRefs.join(', '))+' · '+esc(lbDoc.versionTitle||r.lb.title)+' · '+esc('aus deiner Bibliothek (Sefaria)')+'</small><details><summary>'+esc('Quellenverweise')+'</summary><p>'+esc(r.file)+' · '+esc(r.id)+'</p></details></section>';}

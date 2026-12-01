@@ -1,0 +1,35 @@
+{
+ "language": "he",
+ "actualLanguage": "he",
+ "title": "Tosefta Orlah (Lieberman)",
+ "heTitle": "תוספתא ערלה (ליברמן)",
+ "versionTitle": "Codex Vienna (ÖNB Cod. hebr. 20), Digital Mishnah transcription",
+ "versionSource": "https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/tosefta/ref-t.xml",
+ "license": "Digital Mishnah (the file carries no licence statement of its own)",
+ "attribution": "Transcription of codex Vienna, Österreichische Nationalbibliothek Cod. hebr. 20: Digital Mishnah / Hayim Lapin, University of Maryland. Divided into halakhot like Lieberman’s edition by automatic word alignment.",
+ "versionNotes": "⟦ ⟧ gestrichen · ⸂ ⸃ von späterer Hand ergänzt · [ ] beschädigt, […] Buchstaben verloren · ⸢ ⸣ unsichere Lesung · ⟨ ⟩ nicht aus der Wiener Handschrift: Lücke, vom Projekt aus P120724 ergänzt",
+ "categories": [
+  "Tosefta",
+  "Lieberman Edition",
+  "Seder Zeraim"
+ ],
+ "sectionNames": [
+  "Chapter",
+  "Halakhah"
+ ],
+ "direction": "rtl",
+ "isSource": true,
+ "isPrimary": false,
+ "text": [
+  [
+   "הנוטע לסיג לקורות ולעצים פטור מן הערלה אמ' רבן שמעון בן גמליאל במי דברים אמורים בזמן שנטע לסיג ולקורות ולעצים דבר הראוי להם נטע לסיג לקורות ולעצים דבר שאין ראוי להם חייב בערלה נטעו לעצים וחשב עליו לאכילה מניין ת'ל כל עץ מאכל מאמתי מונין לו משעת נטיעתו",
+   "הנוטע לרבים חייב ור' יהודה פוטר ר' שמעון בן לעזר משמו הנוטע לרבים חייב בערלה",
+   "נטעו בעציץ שאינו נקוב נשבר וחזר נטעו בעציץ נקוב אם יכול לחיות חייב ואם לאו פטור ⟦הא⟧ כיצד יודע אם יכול לחיות אם לאו חופר לו גומא בארץ ונטעו בה אם יכול לחיות חייב ואם לאו פטור",
+   "אילן העולה בין מן הגזע ובין מן השרשים חייב ר' יהודה או' העולה מן הגזע חייב מן השרשים פטור הקדישו ואחר כך נטע פטור נטעו ואחר כך הקדישו ופדאו מאימתי מונה לו משעת נטיעתו",
+   "גוי שהרכיב עץ מאכל על גבי עץ סרק מונה לו משעת נטיעתו ר' יוסה או' נוטעין יחור של ערלה ואין נוטעין אגוז של ערלה מפני שהוא פרי ואין מרכיבין כפניות של ערלה ר' שמעון בן לעזר אומ' סמני ערלה עולין באחד ומאתים צובע בהן בלול והולכין אחר הרוב",
+   "ר' שמעון בן לעזר אומ' בשר בחלב מותר בהנאה בעלי מומין אסורין כל שהן ר' יוסה או' בעלי מומין יבקר",
+   "תנור שהסיקו בקלפי ערלה אם חדש יותץ אם ישן יושן אפה ובשל בגחלים מותר אפר בכולן מותר חוץ מעצי אשרה אפר בגדים שנתנגעו ועפר בתים שנתנגעו אסורין בהנאה",
+   "ספק הערלה בארץ ישראל אסור בסוריא ובחוצה לארץ מותר ר' יהודה אומ' אף זה ספיקו בסוריא אסור אי זהו בסוריא מותר כרם שנטוע ירק ושדה ירק בצדו וירק נמכר חוצה לו ספיקו בארץ ישראל אסור בסוריא ובחוצה לארץ מותר הרי שנמצא נטועה קטנה בתוך שדהו ספיקו בארץ ישראל אסור בסוריא ובחוצה לארץ ר' לעזר בי ר' יוסה אמ' משם ר' יוסה בן דורמסקית שאמר משם ר' יוסה הגלילי שאמ' משם ר' יוחנן בן נורי שאמ' ר' ליעזר הגדול אין ערלה בחוצה לארץ"
+  ]
+ ]
+}
