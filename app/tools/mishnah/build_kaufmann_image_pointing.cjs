@@ -54,7 +54,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     marks.set(d.ref+'/'+d.wordIndex+'/'+d.letterIndex,d);
   }
   const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
-  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,byRule:0,byModel:0,wordsWithDecision:0};
+  const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,byRule:0,byModel:0,byTexts:0,wordsWithDecision:0};
   for(const ref of refs){
     const[c,m]=ref.split(':').map(Number),u=D.units[ref],src=u.originalOffsetText;
     let out='',pos=0;
@@ -69,7 +69,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
         if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
-        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule',model:'byModel'}[d.decidedBy]]++;
+        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule',model:'byModel',texts:'byTexts'}[d.decidedBy]]++;
         if(SIGN[d.vowel]){word+=SIGN[d.vowel];stats.pointed++;}else stats.checkedNone++;
       }
       if(any)stats.wordsWithDecision++;
@@ -83,7 +83,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     language:'he',actualLanguage:'he',title:TITLE,heTitle:T.heTitle,versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
-    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; no reference edition supplied a vowel on its own.',
+    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; where no image reading was taken, the vowel on which two comparison editions agree (confirmed at the page images in a blind sample, 152 of 153).',
     categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs, ${markStats.dagesh} dagesh and ${markStats.shin+markStats.sin} shin/sin dots on ${stats.letters} letters; undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
