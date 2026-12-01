@@ -165,6 +165,16 @@
   // ---------- Lesen: Bücherliste ----------
   const closedCats = new Set(); // beim Filtern selbst zugeklappte obere Ebenen
   const openCats = new Set(); // vom Nutzer geöffnete Kategorien (bleiben beim Filtern erhalten)
+  const hayCache = new WeakMap();
+  function treeHay(g) {
+    let h = hayCache.get(g);
+    if (h === undefined) {
+      h = [...window.LibraryWorks.titlesFor(g.title), g.heTitle || '', ...g.cats, ...g.versions.map(v => v.versionTitle === 'merged' ? '' : v.versionTitle || '')].join(' ').toLowerCase();
+      hayCache.set(g, h);
+    }
+    return h;
+  }
+  window.LibraryTreeHay = treeHay;
   function renderTree() {
     const f = $('#treeFilter').value.trim().toLowerCase();
     const root = { name: '', children: new Map(), titles: [] };
@@ -176,8 +186,10 @@
       }
       n.titles.push(g);
     }
-    const match = g => !f || (window.LibraryWorks.titlesFor(g.title).join(' ') + ' ' + (g.heTitle || '') + ' ' + g.cats.join(' ')).toLowerCase().includes(f);
-    const count = n => n.titles.filter(match).length + [...n.children.values()].reduce((a, c) => a + count(c), 0);
+    // Suchtext je Buch: Titel, hebräischer Titel, Kategorien und Fassungsnamen (darin stehen Verfasser und Übersetzer, z. B. „Samuel Krauss, …“)
+    const memo = new Map(), cnt = new Map();
+    const match = g => { if (!f) return true; let r = memo.get(g); if (r === undefined) { r = treeHay(g).includes(f); memo.set(g, r); } return r; };
+    const count = n => { let c = cnt.get(n); if (c === undefined) { c = n.titles.filter(match).length + [...n.children.values()].reduce((a, k) => a + count(k), 0); cnt.set(n, c); } return c; };
     const node = (n, pth, depth = 0) => {
       const kids = SefOrder.sortCats([...n.children.keys()], n.name).map(k => n.children.get(k)).map(c => node(c, pth + '/' + c.name, depth + 1)).join('');
       const ts = SefOrder.sortTitles(n.titles.filter(match))
@@ -190,7 +202,7 @@
     };
     $('#tree').innerHTML = node(root, '') || `<p class="muted">${groups.length ? 'Keine Treffer.' : 'Noch keine Texte heruntergeladen.'}</p>`;
   }
-  { let tft = null; $('#treeFilter').addEventListener('input', () => { clearTimeout(tft); tft = setTimeout(renderTree, 80); }); }
+  { let tft = null; $('#treeFilter').addEventListener('input', () => { clearTimeout(tft); tft = setTimeout(renderTree, 150); }); }
   $('#tree').addEventListener('click', e => {
     const b = e.target.closest('.catall'); if (!b) return;
     e.preventDefault(); e.stopPropagation();

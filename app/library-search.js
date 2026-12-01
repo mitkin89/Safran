@@ -114,8 +114,8 @@ window.LibrarySearch = (() => {
 
     // Kategorien und einzelne Bücher für die Suche: ohne Häkchen wird überall gesucht
     const sCats = new Set(), sTitles = new Set();
-    function renderSCats() {
-      renderSyntaxBooks();
+    function renderSCats(filterOnly) {
+      if (!filterOnly) renderSyntaxBooks();
       const f = $('#sCatFilter').value.trim().toLowerCase();
       const root = { name: '', path: '', children: new Map(), count: 0, titles: [] };
       for (const g of getGroups()) {
@@ -126,12 +126,15 @@ window.LibrarySearch = (() => {
           if (!n.children.has(c)) n.children.set(c, { name: c, path: p, children: new Map(), count: 0, titles: [] });
           n = n.children.get(c); n.count++;
         }
-        if (!n.titles.includes(g.title)) n.titles.push(g.title);
+        (n.tset ??= new Set()).has(g.title) || (n.tset.add(g.title), n.titles.push(g.title));
       }
       const covered = p => [...sCats].some(c => c !== p && (p === c || p.startsWith(c + '/')));
       const anySel = n => n.titles.some(t => sTitles.has(t)) || [...sCats].some(c => c.startsWith(n.path + '/')) || [...n.children.values()].some(anySel);
-      const hit = (t) => (t+' '+I18N.t(t)).toLowerCase().includes(f);
-      const show = (n, anc) => !f || anc || hit(n.name) || n.titles.some(hit) || [...n.children.values()].some(c => show(c, false));
+      // Treffer je Name einmal prüfen; bei Büchern zählen auch die Fassungsnamen (Verfasser, Übersetzer)
+      const hitMemo = new Map(), showMemo = new Map();
+      const bookHay = new Map(); if (f) for (const g of getGroups()) { const h = window.LibraryTreeHay ? window.LibraryTreeHay(g) : ''; bookHay.set(g.title, (bookHay.get(g.title) || '') + ' ' + h); }
+      const hit = (t) => { let r = hitMemo.get(t); if (r === undefined) { r = (t + ' ' + I18N.t(t) + (bookHay.get(t) || '')).toLowerCase().includes(f); hitMemo.set(t, r); } return r; };
+      const show = (n, anc) => { if (!f || anc) return true; let r = showMemo.get(n); if (r === undefined) { r = hit(n.name) || n.titles.some(hit) || [...n.children.values()].some(c => show(c, false)); showMemo.set(n, r); } return r; };
       const node = (n, parentMatch) => {
         const m = !f || parentMatch || hit(n.name);
         if (!show(n, parentMatch)) return '';
@@ -150,7 +153,7 @@ window.LibrarySearch = (() => {
     }
     const sOpen = new Set(); // vom Nutzer aufgeklappte Kategorien in der Suchliste
     $('#sCatTree').addEventListener('toggle', e => { const d = e.target; if (d.dataset && d.dataset.p != null && !$('#sCatFilter').value.trim()) { if (d.open) sOpen.add(d.dataset.p); else sOpen.delete(d.dataset.p); } }, true);
-    { let sct = null; $('#sCatFilter').addEventListener('input', () => { clearTimeout(sct); sct = setTimeout(renderSCats, 80); }); }
+    { let sct = null; $('#sCatFilter').addEventListener('input', () => { clearTimeout(sct); sct = setTimeout(() => renderSCats(true), 150); }); }
     $('#sCatAll').onclick = () => { sTitles.clear(); sCats.clear(); getGroups().forEach(g => { const cats=window.SearchCategories.path(g.cats);if(cats[0])sCats.add(cats[0]); }); renderSCats(); }; // alle Hauptkategorien anhaken; danach z. B. ein Buch anklicken = nur dieses
     $('#sCatTree').addEventListener('change', e => {
       const d = e.target.dataset || {};
