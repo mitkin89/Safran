@@ -3423,3 +3423,7 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .lkRow{padding:.15em 0}
 .lkRow a{cursor:pointer}
 .lkH{margin:1em 0 .3em}
+
+#studyBtn{position:relative}
+#studyBtn .studyDot{position:absolute;top:-.35em;inset-inline-end:-.35em;min-width:1.2em;height:1.2em;padding:0 .25em;border-radius:.6em;background:var(--accent,#2f6fd1);color:#fff;font-size:.7em;line-height:1.2em;text-align:center;font-weight:600;pointer-events:none}
+#studyBtn .studyDot[hidden],#studyBtn.active .studyDot{display:none}

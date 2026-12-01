@@ -1706,6 +1706,7 @@
     'Editionen': 'Editions',
     'Ausgabe entfernen: {}': 'Remove edition: {}',
     'Entfernen …': 'Remove…',
+    'Für dieses Kapitel': 'For this chapter',
     'Bitte eine Quelle oder ein Ziel angeben.': 'Please enter a source or a target.',
     'die ersten 500 pro Quelle werden angezeigt': 'the first 500 per source are shown',
     'Keine Verlinkungen gefunden.': 'No links found.', 'Wörterbuchartikel': 'Dictionary entries',

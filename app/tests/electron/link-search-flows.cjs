@@ -15,4 +15,12 @@ module.exports=async({js,waitFor})=>{
  await waitFor("document.querySelector('#lkInfo').textContent.includes('Quelle oder ein Ziel')",'Leere Eingabe');
  await js("document.querySelector('#sTextTab').click()");
  assert.equal(await js("document.querySelector('#sLinks').hidden"),true);
+ // Hinweis am Werkzeuge-Knopf: Zahl der Werkzeuge mit Inhalt, nur bei geschlossener Leiste
+ await js("for(const id of ['mapBtn','tpBtn','lkBtn','tcBtn'])document.getElementById(id).hidden=true;document.getElementById('studyBtn').classList.remove('active')");
+ await waitFor("document.querySelector('#studyBtn .studyDot').hidden",'Zähler leer');
+ await js("document.getElementById('mapBtn').innerHTML='🗺<span class=\"bl\">Karte</span> 5';document.getElementById('mapBtn').hidden=false;document.getElementById('tpBtn').hidden=false");
+ await waitFor("document.querySelector('#studyBtn .studyDot').textContent==='2'",'Zähler 2');
+ assert((await js("document.getElementById('studyBtn').title")).includes('Karte (5)'));
+ await js("document.getElementById('studyBtn').classList.add('active')");
+ assert.equal(await js("getComputedStyle(document.querySelector('#studyBtn .studyDot')).display"),'none');
 };

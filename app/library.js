@@ -3373,6 +3373,18 @@
   dockController={sync:syncDocks};
   const panelVisible={};
   for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  { // Hinweis am Werkzeuge-Knopf: welche Werkzeuge für dieses Kapitel etwas bereithalten, solange die Leiste geschlossen ist
+    const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
+    dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
+    const tools = [['#mapBtn', 'Karte'], ['#tpBtn', 'Themen'], ['#lkBtn', 'Verknüpfungen'], ['#tcBtn', 'Apparatus']];
+    const refresh = () => {
+      const have = tools.map(([sel, name]) => { const b = $(sel); if (!b || b.hidden || b.disabled) return null; const m = b.textContent.trim().match(/(\d+)$/); return name + (m ? ' (' + m[1] + ')' : ''); }).filter(Boolean);
+      dot.hidden = !have.length; dot.textContent = have.length || '';
+      sb.title = have.length ? baseTitle + ' · ' + I18N.t('Für dieses Kapitel') + ': ' + have.map(x => x.replace(/^[^ (]+/, w => I18N.t(w))).join(', ') : baseTitle;
+    };
+    for (const [sel] of tools) new MutationObserver(refresh).observe($(sel), { attributes: true, attributeFilter: ['hidden', 'disabled'], childList: true, characterData: true, subtree: true });
+    refresh();
+  }
   $('#studyBtn').onclick=()=>dockTabs.toggle();
   function pinSync(anchor, preferredKey) {
     if (pinBusy) return; pinBusy = true;
