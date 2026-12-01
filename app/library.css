@@ -3416,3 +3416,10 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .wcHebCenter[lang="arc"] { font-family:var(--he-font); font-size:30px; }
 
 .row.head .dlmiss{margin-inline-start:.5em;font:inherit;font-size:.85em;padding:.1em .6em;cursor:pointer}
+
+#lkForm .bar{flex-wrap:wrap;gap:.5em}
+#lkForm label{display:flex;flex-direction:column;font-size:.85em}
+#lkForm input{min-width:18em}
+.lkRow{padding:.15em 0}
+.lkRow a{cursor:pointer}
+.lkH{margin:1em 0 .3em}

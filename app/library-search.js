@@ -35,7 +35,7 @@ window.LibrarySearch = (() => {
         tab.tabIndex = active ? 0 : -1;
 
       }
-      $('#sText').hidden=mode!=='text';$('#sSyntax').hidden=!['syntax','clauses'].includes(mode);$('#sOutline').hidden=true;
+      $('#sText').hidden=mode!=='text';if($('#sLinks'))$('#sLinks').hidden=mode!=='links';$('#sSyntax').hidden=!['syntax','clauses'].includes(mode);$('#sOutline').hidden=true;
       if(mode!=='text')$('#sSyntax').setAttribute('aria-labelledby',mode==='clauses'?'sClauseTab':'sSyntaxTab');
       sResults = [];
       fullCache = lastSearch = null;

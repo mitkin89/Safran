@@ -909,6 +909,16 @@ async function getLinks() {
   if (!linkStore || linkStore.dir !== path.join(lib.dir, 'links')) linkStore = new LK.LinkStore(lib.dir, fetchBuffer);
   return linkStore;
 }
+ipcMain.handle('links:search', async (_e, o) => {
+  try {
+    const q = { source: String(o && o.source || '').slice(0, 200), target: String(o && o.target || '').slice(0, 200), limit: 500 };
+    const out = { links: await (await getLinks()).search(q), dict: { rows: [], total: 0 } };
+    // Wörterbücher: Quelle nur als Wörterbuchname, Ziel als Buch/Kapitel/Vers
+    const sp = LK.splitRef(q.target), tp = q.target ? LK.parseTail(sp.tail) : null;
+    try { out.dict = await (await getDicts()).citesList({ book: q.target ? sp.book : '', chap: tp ? tp.chap : '', verse: tp ? tp.v1 : 0, dict: q.source, limit: 500 }); } catch { /* keine Wörterbücher */ }
+    return out;
+  } catch (err) { return { error: String(err.message || err) }; }
+});
 ipcMain.handle('links:status', async () => (await getLinks()).status());
 ipcMain.handle('links:build', async e => {
   linkCancel = false;

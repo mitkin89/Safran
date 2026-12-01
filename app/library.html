@@ -117,6 +117,18 @@
         <button id="sTextTab" data-mode="text" type="button" role="tab" aria-controls="sText" aria-selected="true">Textsuche</button>
         <button id="sSyntaxTab" data-mode="syntax" type="button" role="tab" aria-controls="sSyntax" aria-selected="false" tabindex="-1">Wortmerkmale</button>
         <button id="sClauseTab" data-mode="clauses" type="button" role="tab" aria-controls="sSyntax" aria-selected="false" tabindex="-1">Klauseln &amp; Beziehungen</button>
+        <button id="sLinksTab" data-mode="links" type="button" role="tab" aria-controls="sLinks" aria-selected="false" tabindex="-1">Verlinkungen</button>
+      </div>
+      <div id="sLinks" role="tabpanel" aria-labelledby="sLinksTab" hidden>
+        <form id="lkForm">
+          <div class="bar">
+            <label>Quelle (Buch oder Wörterbuch) <input id="lkSrc" list="lkBooks" autocomplete="off" placeholder="z. B. Graetz, Geschichte der Juden · Flora der Juden · Krauss"></label>
+            <label>verlinkt auf <input id="lkTgt" autocomplete="off" placeholder="z. B. Mishnah Peah 6 · Berakhot 57a · Genesis"></label>
+            <button id="lkGo" class="primary" type="submit">Suchen</button>
+          </div>
+          <datalist id="lkBooks"></datalist>
+          <p class="muted" id="lkInfo">Eines von beiden genügt: Quelle allein zeigt alle Ziele des Buchs, Ziel allein alle Stellen, die darauf verweisen.</p>
+        </form>
       </div>
       <div id="sText" role="tabpanel" aria-labelledby="sTextTab">
       <div class="bar" id="sBar">
@@ -753,6 +765,7 @@
   <script src="syntax-examples.js"></script>
   <script src="library-syntax-examples.js"></script>
   <script src="library-search.js"></script>
+  <script src="library-link-search.js"></script>
   <script src="chapter-comparison.js"></script>
   <script src="library-chapter-comparison.js"></script>
   <script src="library-passage-marks.js"></script>
