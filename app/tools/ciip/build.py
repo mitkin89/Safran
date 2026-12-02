@@ -723,6 +723,8 @@ _n0=len(REFS); REFS=[r for r in REFS if r.get('oref') or r['ref'] not in _gk.get
 print('griechisch gezählte Doppel entfernt:',_n0-len(REFS))
 for r in REFS:
   if r['raw']=='Ez 10,28' and r['ins']=='CIIP 3645': r['ref']='Ezra 10:28'  # „Ez“ = Esra (Sabbai)
+# Bibelverse aus Buchtiteln im Literaturverzeichnis (Festschriften „The Words of a Wise Man’s Mouth …“ (Qoh 10,12) u. a.): keine Parallelen
+REFS=[r for r in REFS if not (r['raw'] in ('Qoh 10,12','Prov 1:5','Ps 40:8') and ('Einl. Band' in r['ins'] or r['ins'] in ('CIIP I/2 Einl. Jerusalem','CIIP 3827')))]
 # Bibelstellen, die es nicht gibt („Dan, 1,600“ = Seitenangabe, „Obadiah 5, 20“): weglassen
 _bb=[r for r in REFS if r['ref'] and r.get('o')]
 _t3=tempfile.mkdtemp(); json.dump([r['ref'] for r in _bb],open(_t3+'/v.json','w'))
