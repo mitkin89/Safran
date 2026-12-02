@@ -15,8 +15,15 @@ Berakhot nach den Seitenbildern der Handschrift Kaufmann A50
 - Als „unsicher“ markierte Stellen sind nicht aufgenommen.
 - Kandidaten lieferte eine automatische Zeichenerkennung (eScriptorium/BiblIA
   für Buchstabenpositionen, eigene Erkennung der Vokalzeichen). Keine
-  Vergleichsausgabe hat Vokale beigesteuert; eine kommerzielle Ausgabe diente
+  Vergleichsausgabe hat diese Vokale beigesteuert; eine kommerzielle Ausgabe diente
   nur als Prüfwerkzeug, ihr Inhalt ist hier nicht enthalten.
+- Nachträglich ergänzt (Dezember 2026), nur für Buchstaben ohne Entscheidung, nach
+  demselben Verfahren wie in Naschim und Nesikin: `texts` = beide Vergleichsausgaben
+  (Accordance und AlHaTorah, nur zum Vergleich) stimmen überein; `model` mit
+  `konsens-model-*`/`test1-model-*` = ein eScriptorium-Zeilenmodell stimmt mit beiden
+  oder mit einer Ausgabe überein, während die andere nichts hat. Dagesch und
+  Schin/Sin-Punkte nur, wo zwei der drei Lesungen übereinstimmen. Die Texte der
+  Vergleichsausgaben sind nicht enthalten.
 
 Aufbau der Fassung: `node tools/mishnah/build_kaufmann_image_pointing.cjs`
 (schreibt die Fassung nach `bundled/own/Mishnah Berakhot/he/` und den
