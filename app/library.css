@@ -3445,3 +3445,10 @@ html[data-tab=research] :is(.pinp,#dockTabs,#leftDockTabs,#stackBar,#stackSplit,
 .lkGap{flex:1}
 .lkTools{flex-wrap:wrap}
 a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:color-mix(in srgb,var(--accent,#e8b400) 30%,transparent);transition:background .6s}
+#lkList{font-size:calc(var(--lkfs,1)*1em)}
+.lkTopic{font-size:.85em;margin:.05em 0 .15em}
+.lkTopic:empty{display:none}
+.lkOpen{font-size:.75em;padding:.05em .5em;margin-inline-start:.6em;vertical-align:middle;font-weight:400}
+.lkMoreT{font-size:.75em;padding:0 .5em;border-radius:999px;vertical-align:middle}
+#lkClearSel{font-size:.8em;padding:0 .5em;margin-inline-start:.4em}
+#lkDMore{margin:.6em 0}

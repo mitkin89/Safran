@@ -66,6 +66,7 @@ contextBridge.exposeInMainWorld('offline', {
   openRelease: u => ipcRenderer.invoke('app:openRelease', u),
   dictCites: (book, chap, v) => ipcRenderer.invoke('dict:cites', book, chap, v),
   dictHeads: id => ipcRenderer.invoke('dict:heads', id),
+  dictEntries: (id, ks) => ipcRenderer.invoke('dict:entries', id, ks),
   dictSuggest: q => ipcRenderer.invoke('dict:suggest', q),
   dictLookup: (q, only, full) => ipcRenderer.invoke('dict:lookup', q, only, full),
   dictSyriacMentions: (queries, only) => ipcRenderer.invoke('dict:syriacMentions', queries, only),
