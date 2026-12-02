@@ -657,6 +657,17 @@ window.LibraryMap = (() => {
   function mapVerseShow(v) { if (host.$('#mapPanel').hidden) mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapVerseSet(v))); }
   window.__mapOpenFor = mapOpenFor;
   // Prüfhilfen: Abschnitt eines Werkes mit Zeichenketten-Schlüssel (ALMA: Talmudblatt, Midrasch-Kapitel) öffnen; Zustand der Karte
+  // Fundorte von außen (Reiter „Inschriften“): [{n, lon, lat}] – vorhandener Ort bei fast gleicher Lage, sonst neuer Punkt „Fundort“
+  window.__mapOpenSites = (label, sites) => {
+    if (!BM || !sites || !sites.length) return 0; const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), m = new Map();
+    for (const s of sites) {
+      let i = BM.places.findIndex(p => km([p[2], p[3]], [s.lon, s.lat]) < 1.5);
+      if (i < 0) { i = BM.places.push([s.n, 'Fundort', s.lon, s.lat, [], '', []]) - 1; MP.byBook = null; MP.byChap = null; }
+      if (!m.has(i)) m.set(i, []);
+    }
+    const list = [...m].map(([i, vs]) => ({ i, vs })); MP.over = { label, list }; mapOpen(); MP.over = { label, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null;
+    host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length;
+  };
   window.__mapOpenKey = (title, key, label) => { const bi = BM.books.indexOf(title), m = new Map(); BM.places.forEach((p, i) => p[4].forEach(e => { if (e[0] === bi && String(e[1]) === String(key)) { if (!m.has(i)) m.set(i, []); m.get(i).push(e[2]); } })); const list = [...m].map(([i, vs]) => ({ i, vs })); if (!list.length) return 0; MP.over = { label: label || title, list }; mapOpen(); MP.over = { label: label || title, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; };
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;
   function mapOpen() {

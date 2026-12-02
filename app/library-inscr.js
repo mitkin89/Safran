@@ -114,7 +114,7 @@ function create(host) {
     const where = x.intro ? esc(o.d) + ` · ${esc(x.c)} ${esc(x.vol)}` + (pg.length ? ', ' + esc(t('S. {}', pg.join(', '))) : '')
       : `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(x.c === 'HLE' && pg.length ? BOOK + ', ' + t('S. {}', pg.join(', ')) : o.w) : ''}`;
     const allAlso = d.refs.filter(r => r[1] === id && !here.includes(r)).sort((x, y) => (x[4] || 0) - (y[4] || 0)), also = allAlso.slice(0, 15);
-    return `<div class="anE inE" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
+    return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span class="anS2">${esc(kw(x))}</span></div>`
       + `<div class="anT">${where}</div>`
       + `<div class="anW">${esc(t('zitiert:'))} ${here.map(r => esc(r[2])).join(' · ')}${also.length ? ` · ${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}${allAlso.length > also.length ? ' · ' + esc(t('und {} weitere', allAlso.length - also.length)) : ''}` : ''}</div></div>`;
@@ -141,7 +141,7 @@ function create(host) {
     const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
       const o = desc(id), head = `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(o.w) : ''}`;
       const rr = rs.filter(r => !r[4]), oo = rs.filter(r => r[4]);
-      return `<div class="anE inE nv"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}</div>`; };
+      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
@@ -168,6 +168,14 @@ function create(host) {
     $('#inBtn').onclick = () => { if (!$('#inscrPanel').hidden) { $('#inscrPanel').hidden = true; return; } open(); };
     $('#inClose').onclick = () => { $('#inscrPanel').hidden = true; };
     $('#inAll').onclick = () => { catalog = !catalog; render(); $('#inscrPanel').scrollTop = 0; };
+    // Fundorte der gerade angezeigten Einträge auf der Karte
+    $('#inMap').onclick = () => {
+      const d = data(); if (!d || !window.__mapOpenSites) return;
+      const ids = [...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], by = new Map();
+      for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1] }); }
+      if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
+      window.__mapOpenSites($('#inTitle').textContent, [...by.values()]);
+    };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
     const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('inFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#inBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };

@@ -632,6 +632,36 @@ used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
 
+# ---- Fundorte -> Koordinaten (Kartenreiter): Abgleich mit den Orten der Karte, sonst eigene Liste ----
+_t=tempfile.mkdtemp(); subprocess.run(['node',os.path.join(HERE,'gaz.cjs'),_t+'/g.json'],check=True)
+_GZ=collections.defaultdict(list)
+_nm=lambda s:re.sub(r'[^a-z]','',s.lower().replace('ḥ','h').replace('ṣ','s').replace('῾','').replace('ʿ',''))
+for n,lo,la in json.load(open(_t+'/g.json')):
+  for part in re.split(r'[/,]',re.sub(r'\(.*?\)','',n)):
+    if _nm(part): _GZ[_nm(part)].append((lo,la))
+GALIAS={'ascalon':'ashkelon','iamnia':'jabneel','azotus':'ashdod','ioppe':'joppa','dora':'dor','ptolemais':'acco','ptolemaisakko':'acco','scythopolis':'bethshan','lydda':'lod','eleutheropolis':'betguvrin','diocaesarea':'sepphoris','zippori':'sepphoris'}
+GMAN={'caesarea':(34.89,32.50),'sepphoris':(35.28,32.75),'tiberias':(35.54,32.79),'capernaum':(35.575,32.881),'nazareth':(35.30,32.70),'herodion':(35.241,31.666),
+ 'areaofmoderntelaviv':(34.78,32.08),'susiya':(35.11,31.39),'meroth':(35.53,32.97),'telmikhal':(34.79,32.16),'baram':(35.41,33.04),'nahariyya':(35.09,33.01),
+ 'mearaia':(35.40,32.89),'legio':(35.18,32.57),'apolloniaarsuf':(34.807,32.195),'cadasa':(35.53,33.11),'bethalfa':(35.43,32.52),'rehov':(35.49,32.46),
+ 'bethyerah':(35.57,32.72),'hippos':(35.66,32.78),'gabaphilippi':(35.11,32.66),'shavezion':(35.09,32.98),'kfaryasif':(35.17,32.95),'evron':(35.10,32.99),
+ 'shelomi':(35.15,33.07),'tamra':(35.20,32.85),'huqoq':(35.50,32.88),'homrit':(35.67,33.22),'telanafa':(35.63,33.18),'deirelbalah':(34.35,31.42),'jabaliya':(34.48,31.53),
+ 'hulda':(34.88,31.83),'megistelaura':(35.33,31.70),'hyrcania':(35.37,31.73),'einfeshkha':(35.46,31.71),'bethagla':(35.53,31.80),'choziba':(35.41,31.84),'iutta':(35.09,31.45),
+ 'gophna':(35.21,31.96),'bethennim':(35.13,31.56),'turrisader':(35.23,31.70),'sycamina':(34.99,32.82),
+ 'edfu':(32.875,24.98),'herakleopolis':(30.94,29.08),'sadaleionherakleopolitenome':(30.94,29.08),'phnebieusherakleopolitenome':(30.94,29.08),'alexandria':(29.92,31.20),'elibrahimiyaalexandria':(29.92,31.21),
+ 'athribis':(31.19,30.47),'leontopolis':(31.33,30.29),'telleylahudiya':(31.33,30.29),'tellelyahudiya':(31.33,30.29),'hierakonpolis':(32.78,25.10),'theben':(32.65,25.70),'thebes':(32.65,25.70),
+ 'philadelphia':(31.07,29.45),'trikomia':(30.84,29.31),'fayum':(30.84,29.31),'nordfayum':(30.84,29.45),'northfayum':(30.84,29.45),'akoriskomehermopolitenome':(30.82,28.23),'aphrodisias':(28.72,37.71)}
+def _geo(site):
+  if not site: return None
+  base=site.split('(')[0]; alts=re.findall(r'\(([^)]*)\)',site)
+  cands=[base]+base.split('/')+[x for a in alts for x in a.split(',')]
+  for x in cands:
+    k=_nm(re.sub(r'^\s*mod\.\s*','',x))
+    if not k: continue
+    if k in GMAN: return GMAN[k]
+    k2=GALIAS.get(k,k)
+    if k2 in _GZ: return _GZ[k2][0]
+    if k2 in GMAN: return GMAN[k2]
+  return None
 # ---- Ausgabe: inscriptions.json (lesbar) und app/inscr-data.js ----
 EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble column; votive',21:"Amphora with owner's name",28:'Plaque; honorific dedication of part of proseuche',32:'Stele; epitaph; metrical',34:'Stele; epitaph; metrical',36:'Stele; epitaph; metrical',126:'Stele; dedication of proseuche',129:'Plaque; honorific decree',133:'Mummy label; Hebrew',134:'Incense burner',153:'Ossuary; bilingual (Greek and Hebrew)'}
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
@@ -649,7 +679,11 @@ for k,v in INS.items():
   elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
+  g=_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None
+  if g: ins[k]['g']=[round(g[0],3),round(g[1],3)]
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
 refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')]+([1] if r.get('o') else []) for r in REFS]
 json.dump(dict(ins=ins,refs=refs),open(os.path.join(HERE,'inscriptions.json'),'w'),ensure_ascii=False,indent=1)
 open(os.path.join(HERE,'../../inscr-data.js'),'w').write('// Generated by tools/ciip/build.py – rabbinische Stellen in den Kommentaren von CIIP I–V und im Register von JIGRE (nur Verweisdaten).\nwindow.INSCR_DATA='+json.dumps(dict(ins=ins,refs=refs),ensure_ascii=False,separators=(',',':'))+';\n')
+
+print('mit Koordinaten:',sum(1 for x in ins.values() if x.get('g')),'von',len(ins))
