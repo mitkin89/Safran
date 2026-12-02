@@ -1827,6 +1827,19 @@
     32.5
    ]
   },
+  "CIIP 1277": {
+   "c": "CIIP",
+   "n": 1277,
+   "vol": "II",
+   "site": "Caesarea",
+   "t": "Inscription attesting the restoration of a lighthouse, called Tiberieum, by the praefectus Iudaeae Pontius Pilatus",
+   "find": "Found in 1961 reused in the theater.",
+   "p": 228,
+   "g": [
+    34.89,
+    32.5
+   ]
+  },
   "CIIP 1338": {
    "c": "CIIP",
    "n": 1338,
@@ -4550,6 +4563,19 @@
     32.75
    ]
   },
+  "CIIP 6813": {
+   "c": "CIIP",
+   "n": 6813,
+   "vol": "V/1",
+   "site": "Sepphoris (Diocaesarea, mod. Zippori)",
+   "t": "Greek affirmation of divine protection",
+   "find": "East end of the corridor north of the central hall of the Nile Festival",
+   "p": 915,
+   "g": [
+    35.28,
+    32.75
+   ]
+  },
   "CIIP 6851": {
    "c": "CIIP",
    "n": 6851,
@@ -5711,7 +5737,10 @@
    "date": "",
    "date_en": "",
    "k": "Juden als Spottfigur im Mimus",
-   "k_en": "Jews as figures of mockery in the mime"
+   "k_en": "Jews as figures of mockery in the mime",
+   "x": [
+    "CIJ 5"
+   ]
   },
   "CPJ I Prol. A": {
    "c": "CPJ",
@@ -5819,6 +5848,27 @@
    "g": [
     28.72,
     37.71
+   ],
+   "x": [
+    "CIJ 682",
+    "CIJ 712",
+    "CIJ 863",
+    "CIJ 864",
+    "CIJ 865",
+    "CIJ 879",
+    "CIJ 883",
+    "CIJ 908",
+    "CIJ 922",
+    "CIJ 934",
+    "CIJ 941",
+    "CIJ 944",
+    "CIJ 949",
+    "CIJ 952",
+    "CIJ 969",
+    "CIJ 1027",
+    "CIJ 1189",
+    "CPJ 22",
+    "CPJ 475"
    ]
   },
   "IJO II 229": {
@@ -6109,6 +6159,922 @@
    "p": "283–299",
    "k": "Speisen in Masada",
    "k_en": "Food at Masada"
+  },
+  "IJO II Einl. Band": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Einleitung",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Introduction",
+   "x": [
+    "CIJ 202",
+    "CIJ 678",
+    "CIJ 710",
+    "CIJ 738"
+   ]
+  },
+  "IJO II 1": {
+   "c": "IJO",
+   "n": 1,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Ein Anhänger unbekannter Herkunft",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ]
+  },
+  "IJO II 2": {
+   "c": "IJO",
+   "n": 2,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Ein Anhänger unbekannter Herkunft",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ]
+  },
+  "IJO II 3": {
+   "c": "IJO",
+   "n": 3,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Das Grab der lulia aus Asien in Jerusalem",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ]
+  },
+  "IJO II 4": {
+   "c": "IJO",
+   "n": 4,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Grabstein des Symmachos",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ],
+   "x": [
+    "CIJ 954"
+   ]
+  },
+  "IJO II 5": {
+   "c": "IJO",
+   "n": 5,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Ein Dekret der Gemeinde",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ],
+   "x": [
+    "CIJ 986"
+   ]
+  },
+  "IJO II 8": {
+   "c": "IJO",
+   "n": 8,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Das Grab des Aurelius Gaius",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ],
+   "x": [
+    "CIJ 712"
+   ]
+  },
+  "IJO II 10": {
+   "c": "IJO",
+   "n": 10,
+   "vol": "II",
+   "site": "Asia",
+   "site_en": "Asia",
+   "t": "Eine Stiftung für den Jerusalemer Tempel aus Rhodos (?)",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "g": [
+    87.331,
+    43.681
+   ],
+   "x": [
+    "CIJ 1404"
+   ]
+  },
+  "IJO II 13": {
+   "c": "IJO",
+   "n": 13,
+   "vol": "II",
+   "site": "Thrakien",
+   "site_en": "Thrakien",
+   "t": "Das Grab des Eugenis",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II Einl. Karien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Karien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Karien",
+   "x": [
+    "CIJ 683",
+    "CIJ 694",
+    "CIJ 700",
+    "CIJ 720",
+    "CIJ 740",
+    "CIJ 741",
+    "CIJ 742",
+    "CIJ 744",
+    "CIJ 745",
+    "CIJ 746",
+    "CIJ 747",
+    "CIJ 748",
+    "CIJ 756",
+    "CIJ 828",
+    "CIJ 829",
+    "CIJ 857",
+    "CPJ 77"
+   ]
+  },
+  "IJO II 15": {
+   "c": "IJO",
+   "n": 15,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Ein Platz im Odeion",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 718"
+   ]
+  },
+  "IJO II 19": {
+   "c": "IJO",
+   "n": 19,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Eine Jüdische (?) Weihung an Gott",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 20": {
+   "c": "IJO",
+   "n": 20,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Die Synagoge",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 694",
+    "CIJ 972"
+   ]
+  },
+  "IJO II 22": {
+   "c": "IJO",
+   "n": 22,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Eine Namenliste",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CPJ 150"
+   ]
+  },
+  "IJO II 24": {
+   "c": "IJO",
+   "n": 24,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Sichemiten",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 680",
+    "CPJ 143"
+   ]
+  },
+  "IJO II 26": {
+   "c": "IJO",
+   "n": 26,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Eine Stiftung für die Gemeinde",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 29": {
+   "c": "IJO",
+   "n": 29,
+   "vol": "II",
+   "site": "Karien",
+   "site_en": "Karien",
+   "t": "Eine Brücke?",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 509",
+    "CIJ 1281"
+   ]
+  },
+  "IJO II Einl. Lydien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Lydien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Lydien"
+  },
+  "IJO II 48": {
+   "c": "IJO",
+   "n": 48,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Das Grab des Straton in Magnesia a. S.",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 753"
+   ]
+  },
+  "IJO II 52": {
+   "c": "IJO",
+   "n": 52,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Eine Inschrift",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 53": {
+   "c": "IJO",
+   "n": 53,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Der Brunnen einer Synagoge",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 751",
+    "CPJ 432"
+   ]
+  },
+  "IJO II 63": {
+   "c": "IJO",
+   "n": 63,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Gelübde des Priesters Samoes",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 952",
+    "CIJ 1266",
+    "CIJ 1719"
+   ]
+  },
+  "IJO II 64": {
+   "c": "IJO",
+   "n": 64,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Gelübde des comes Paulus",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 68": {
+   "c": "IJO",
+   "n": 68,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Stiftung des Aur. Eulogios",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 71": {
+   "c": "IJO",
+   "n": 71,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Stiftung",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 113": {
+   "c": "IJO",
+   "n": 113,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Eine Stiftung",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 131": {
+   "c": "IJO",
+   "n": 131,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Eine liturgische Inschrift",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 1404"
+   ]
+  },
+  "IJO II 146": {
+   "c": "IJO",
+   "n": 146,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Das Grab des Fabius Zosimos",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 752"
+   ]
+  },
+  "IJO II Einl. Mysien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Mysien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Mysien"
+  },
+  "IJO II 148": {
+   "c": "IJO",
+   "n": 148,
+   "vol": "II",
+   "site": "Mysien",
+   "site_en": "Mysien",
+   "t": "Ein Archisynagogos aus Kyzikos (?) in Tarraco",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 877"
+   ]
+  },
+  "IJO II 151": {
+   "c": "IJO",
+   "n": 151,
+   "vol": "II",
+   "site": "Pontus et B ithynia",
+   "site_en": "Pontus et B ithynia",
+   "t": "Das Grab des Sanbatis",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 800"
+   ]
+  },
+  "IJO II 152": {
+   "c": "IJO",
+   "n": 152,
+   "vol": "II",
+   "site": "Pontus et Bithynia",
+   "site_en": "Pontus et Bithynia",
+   "t": "Das Grab des Alexandros",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 153": {
+   "c": "IJO",
+   "n": 153,
+   "vol": "II",
+   "site": "Pontus et Bithynia",
+   "site_en": "Pontus et Bithynia",
+   "t": "Ein Psalmenzitat",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II Einl. Galatien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Galatien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Galatien",
+   "x": [
+    "CIJ 797"
+   ]
+  },
+  "IJO II 166": {
+   "c": "IJO",
+   "n": 166,
+   "vol": "II",
+   "site": "Galatien",
+   "site_en": "Galatien",
+   "t": "Das Grab der Sara",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II Einl. Phrygien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Phrygien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Phrygien",
+   "x": [
+    "CIJ 762",
+    "CIJ 765",
+    "CIJ 766",
+    "CIJ 767",
+    "CPJ 490"
+   ]
+  },
+  "IJO II 169": {
+   "c": "IJO",
+   "n": 169,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Eine Weihung",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 170": {
+   "c": "IJO",
+   "n": 170,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Fragment eines Gebets",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 173": {
+   "c": "IJO",
+   "n": 173,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab der Makaria und Alexandria",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 174": {
+   "c": "IJO",
+   "n": 174,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Die Flüche des Deuteronomion",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 768"
+   ]
+  },
+  "IJO II 176": {
+   "c": "IJO",
+   "n": 176,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Ein Grabfluch",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 769"
+   ]
+  },
+  "IJO II 178": {
+   "c": "IJO",
+   "n": 178,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab des P. Catilius Hermas aus Akmoneia in Rom",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 185": {
+   "c": "IJO",
+   "n": 185,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab des Ignatios und der Dada",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 186": {
+   "c": "IJO",
+   "n": 186,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Ein Familiengrab",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 191": {
+   "c": "IJO",
+   "n": 191,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab des Nikotimos",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 205": {
+   "c": "IJO",
+   "n": 205,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab der Aurelia Augusta",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 1275",
+    "CPJ 143"
+   ]
+  },
+  "IJO II 211": {
+   "c": "IJO",
+   "n": 211,
+   "vol": "II",
+   "site": "Phrygien",
+   "site_en": "Phrygien",
+   "t": "Das Grab des Menis",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II Einl. Pisidien und Isaurien": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Pisidien und Isaurien",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Pisidien und Isaurien",
+   "x": [
+    "CIJ 11",
+    "CIJ 675",
+    "CIJ 688",
+    "CIJ 715",
+    "CIJ 721",
+    "CIJ 743",
+    "CIJ 758",
+    "CIJ 783",
+    "CIJ 784",
+    "CIJ 785",
+    "CIJ 787",
+    "CIJ 788",
+    "CIJ 789",
+    "CIJ 790",
+    "CIJ 791",
+    "CIJ 793",
+    "CIJ 794",
+    "CIJ 795",
+    "CIJ 830",
+    "CIJ 863",
+    "CIJ 870",
+    "CIJ 877",
+    "CIJ 882",
+    "CIJ 902",
+    "CIJ 910",
+    "CIJ 913",
+    "CIJ 918",
+    "CIJ 931",
+    "CIJ 948",
+    "CIJ 1230",
+    "CIJ 1448",
+    "CIJ 1719",
+    "CPJ 168"
+   ]
+  },
+  "IJO II 215": {
+   "c": "IJO",
+   "n": 215,
+   "vol": "II",
+   "site": "Pisidien und Isaurien",
+   "site_en": "Pisidien und Isaurien",
+   "t": "Der höchste Gott und die heilige Zuflucht",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ I Prolegomena": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Prolegomena",
+   "x": [
+    "CIJ 91",
+    "CIJ 532",
+    "CIJ 804",
+    "CIJ 918",
+    "CIJ 993",
+    "CIJ 1404",
+    "CIJ 1534"
+   ]
+  },
+  "CPJ I Einl. Abschnitt I": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Abschnitt I",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Section I",
+   "x": [
+    "CIJ 868"
+   ]
+  },
+  "CPJ 6": {
+   "c": "CPJ",
+   "n": 6,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "Letter from Alexandros to Oryas",
+   "t_en": "Letter from Alexandros to Oryas",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 10": {
+   "c": "CPJ",
+   "n": 10,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "Account of bricks",
+   "t_en": "Account of bricks",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 36": {
+   "c": "CPJ",
+   "n": 36,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "A fragment of a property-declaration",
+   "t_en": "A fragment of a property-declaration",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 535",
+    "CIJ 1394"
+   ]
+  },
+  "CPJ 126": {
+   "c": "CPJ",
+   "n": 126,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "A Greek testament",
+   "t_en": "A Greek testament",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 132": {
+   "c": "CPJ",
+   "n": 132,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "Letter from Herodes to Onias",
+   "t_en": "Letter from Herodes to Onias",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 137": {
+   "c": "CPJ",
+   "n": 137,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "A Prostagma of the king and queen",
+   "t_en": "A Prostagma of the king and queen",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ II Einl. Abschnitt VII": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "II",
+   "site": "Abschnitt VII",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Section VII"
+  },
+  "CPJ 149": {
+   "c": "CPJ",
+   "n": 149,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Repayment of loan to a loan-society",
+   "t_en": "Repayment of loan to a loan-society",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 150": {
+   "c": "CPJ",
+   "n": 150,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "The so-called 'Boule-papyrus'. An Alexandrian spokesman expresses",
+   "t_en": "The so-called 'Boule-papyrus'. An Alexandrian spokesman expresses",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 156": {
+   "c": "CPJ",
+   "n": 156,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Wilcken, Hermes, xxx , 1895, 481. BGU 511 . Dobschiitz, 733. Wilcken, Ant. 801 sqq.",
+   "t_en": "Wilcken, Hermes, xxx , 1895, 481. BGU 511 . Dobschiitz, 733. Wilcken, Ant. 801 sqq.",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 417": {
+   "c": "CPJ",
+   "n": 417,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "An agreement concerning a loan in form of",
+   "t_en": "An agreement concerning a loan in form of",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 418": {
+   "c": "CPJ",
+   "n": 418,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Tiberius Julius Alexander",
+   "t_en": "Tiberius Julius Alexander",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 419": {
+   "c": "CPJ",
+   "n": 419,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Marcus Julius Alexander",
+   "t_en": "Marcus Julius Alexander",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ 432": {
+   "c": "CPJ",
+   "n": 432,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Supply of water to two Jewish houses of",
+   "t_en": "Supply of water to two Jewish houses of",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ III Einl. Abschnitt XII": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "III",
+   "site": "Abschnitt XII",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Section XII"
+  },
+  "CPJ 462": {
+   "c": "CPJ",
+   "n": 462,
+   "vol": "III",
+   "site": "",
+   "site_en": "",
+   "t": "Pollia Maria the younger",
+   "t_en": "Pollia Maria the younger",
+   "date": "",
+   "date_en": ""
+  },
+  "CPJ III Einl. Abschnitt XIII": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "III",
+   "site": "Abschnitt XIII",
+   "t": "Einleitung",
+   "t_en": "Introduction",
+   "site_en": "Section XIII",
+   "x": [
+    "CIJ 68"
+   ]
+  },
+  "CPJ 501": {
+   "c": "CPJ",
+   "n": 501,
+   "vol": "III",
+   "site": "",
+   "site_en": "",
+   "t": "A list of persons",
+   "t_en": "A list of persons",
+   "date": "",
+   "date_en": ""
   },
   "CPJ 615": {
    "c": "CPJ",
@@ -6441,6 +7407,299 @@
    "g": [
     30.94,
     29.08
+   ]
+  },
+  "JIGRE 33": {
+   "c": "JIGRE",
+   "n": 33,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "Stele; epitaph; metrical",
+   "date": "mid-2nd-lst century B.C",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 39": {
+   "c": "JIGRE",
+   "n": 39,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "C",
+   "date": "mid-2nd century B",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 35": {
+   "c": "JIGRE",
+   "n": 35,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "Stele; epitaph; metrical",
+   "date": "T n i d - 2 n d century B.C.- early 2nd century A.D",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 48": {
+   "c": "JIGRE",
+   "n": 48,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropolis",
+   "t": "Stele; epitaph",
+   "date": "mid- 2nd century B.C.- early 2nd century A.D. (30 B.C.?)",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 16": {
+   "c": "JIGRE",
+   "n": 16,
+   "site": "Alexandria",
+   "t": "Stele; votive",
+   "date": "late Roman",
+   "g": [
+    29.92,
+    31.2
+   ]
+  },
+  "JIGRE 114": {
+   "c": "JIGRE",
+   "n": 114,
+   "site": "Demerdash, near Heliopolis",
+   "t": "Stele; epitaph; metrical",
+   "date": "1st century B.C. or A.D. (49 B.C.?)"
+  },
+  "JIGRE 151": {
+   "c": "JIGRE",
+   "n": 151,
+   "site": "Tiberias, Palestine",
+   "t": "Epitaph",
+   "date": "uncertain date"
+  },
+  "JIGRE 29": {
+   "c": "JIGRE",
+   "n": 29,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropolis",
+   "t": "Stele; epitaph; metrical",
+   "date": "1st century B.C. or A.D",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 27": {
+   "c": "JIGRE",
+   "n": 27,
+   "site": "Athribis (Benha)",
+   "t": "Plaque; honorific dedication of proseuche",
+   "date": "2nd or 1st century B.C",
+   "g": [
+    31.19,
+    30.47
+   ]
+  },
+  "JIGRE 6": {
+   "c": "JIGRE",
+   "n": 6,
+   "site": "",
+   "t": "Inschrift",
+   "date": ""
+  },
+  "JIGRE 127": {
+   "c": "JIGRE",
+   "n": 127,
+   "site": "Uncertain origin (bought at Alexandria)",
+   "t": "Fragment of marble plaque; dedication",
+   "date": "late Roman (?)"
+  },
+  "JIGRE 13": {
+   "c": "JIGRE",
+   "n": 13,
+   "site": "Gabbary, Alexandria",
+   "t": "Plaque; honorific dedication of proseuche",
+   "date": "37 B.C. (?)"
+  },
+  "JIGRE 10": {
+   "c": "JIGRE",
+   "n": 10,
+   "site": "Hadra, Alexandria; necropolis",
+   "t": "Epitaph painted in red",
+   "date": "late Srd-mid 2nd century B.C"
+  },
+  "JIGRE 58": {
+   "c": "JIGRE",
+   "n": 58,
+   "site": "",
+   "t": "Inschrift",
+   "date": ""
+  },
+  "JIGRE 43": {
+   "c": "JIGRE",
+   "n": 43,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropoHs",
+   "t": "Stele; epitaph",
+   "date": "A.D.5 (?)",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 38": {
+   "c": "JIGRE",
+   "n": 38,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "C",
+   "date": "mid- 2nd century B",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 31": {
+   "c": "JIGRE",
+   "n": 31,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "Stele; epitaph; metrical",
+   "date": "mid-2nd century B.C. - early 2nd century A.D",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 106": {
+   "c": "JIGRE",
+   "n": 106,
+   "site": "Demerdash, near Heliopolis",
+   "t": "Stele; epitaph",
+   "date": "1st century B.C. or A.D. (47 B.C.?)"
+  },
+  "JIGRE 50": {
+   "c": "JIGRE",
+   "n": 50,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropolis",
+   "t": "Stele; epitaph",
+   "date": "mid- 2nd century B.C.- early 2nd century A.D",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 41": {
+   "c": "JIGRE",
+   "n": 41,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropolis",
+   "t": "Stele; epitaph",
+   "date": "mid- 2nd century B.C.- early 1st century A.D. (12 B.C.?)",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 141": {
+   "c": "JIGRE",
+   "n": 141,
+   "site": "Rome",
+   "t": "Epitaph; metrical; biUngual (Greek and Latin)",
+   "date": "2nd century A.D. (?)",
+   "g": [
+    12.486,
+    41.891
+   ]
+  },
+  "JIGRE 30": {
+   "c": "JIGRE",
+   "n": 30,
+   "site": "Leontopolis (Tell el-Yehoudieh)",
+   "t": "Stele; epitaph; metrical",
+   "date": "117 B.C",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 113": {
+   "c": "JIGRE",
+   "n": 113,
+   "site": "Demerdash, near Heliopolis",
+   "t": "Stele; epitaph",
+   "date": "34 or 33 B.C"
+  },
+  "JIGRE 65": {
+   "c": "JIGRE",
+   "n": 65,
+   "site": "Leontopolis (Tell el-Yehoudieh) (?)",
+   "t": "Stele; epitaph",
+   "date": "A.D.1 (?)",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 107": {
+   "c": "JIGRE",
+   "n": 107,
+   "site": "Demerdash, near Heliopolis",
+   "t": "Stele; epitaph",
+   "date": "1st century B.C. or A.D"
+  },
+  "JIGRE 42": {
+   "c": "JIGRE",
+   "n": 42,
+   "site": "Leontopolis (Tell el-Yehoudieh); necropolis",
+   "t": "Stele; epitaph",
+   "date": "mid- 2nd century B.C.- early 1st century A.D",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 104": {
+   "c": "JIGRE",
+   "n": 104,
+   "site": "Leontopolis (Tell el-Yehoudieh) (?)",
+   "t": "Inschrift",
+   "date": "mid-2nd century B.C.- early 2nd century A.D, Stele; epitaph.",
+   "g": [
+    31.33,
+    30.29
+   ]
+  },
+  "JIGRE 20": {
+   "c": "JIGRE",
+   "n": 20,
+   "site": "Alexandria (?)",
+   "t": "Statue base; dedication",
+   "date": "late Ptolemaic or Roman (?)",
+   "g": [
+    29.92,
+    31.2
+   ]
+  },
+  "JIGRE 11": {
+   "c": "JIGRE",
+   "n": 11,
+   "site": "",
+   "t": "Inschrift",
+   "date": ""
+  },
+  "JIGRE 54": {
+   "c": "JIGRE",
+   "n": 54,
+   "site": "",
+   "t": "Inschrift",
+   "date": ""
+  },
+  "JIGRE 7": {
+   "c": "JIGRE",
+   "n": 7,
+   "site": "El-Ibrahimiya, Alexandria (see no.3); necropolis",
+   "t": "Epitaph painted on slab closing loculus",
+   "date": "early Ptolemaic",
+   "g": [
+    29.92,
+    31.21
    ]
   }
  },
@@ -10288,6 +11547,27 @@
    1
   ],
   [
+   "The War of the Jews 1:21:6",
+   "CIIP 1277",
+   "bell. 1,412",
+   229,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:9:6",
+   "CIIP 1277",
+   "ant. 15,336",
+   229,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:7",
+   "CIIP 1277",
+   "bell. 1,414",
+   229,
+   1
+  ],
+  [
    "The Antiquities of the Jews 12:6:1",
    "CIIP 1481",
    "AJ 12,266",
@@ -10985,6 +12265,13 @@
    "CIIP 2438",
    "BJ 2,460",
    382,
+   1
+  ],
+  [
+   "Against Apion 1:22:7",
+   "CIIP III Einl. Gaza",
+   "c. Ap. 1,184",
+   412,
    1
   ],
   [
@@ -12871,6 +14158,1224 @@
    1
   ],
   [
+   "The War of the Jews 7:3:3",
+   "IJO II Einl. Band",
+   "BJ 7, 43",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:5:5",
+   "IJO II Einl. Band",
+   "BJ 7, 148",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 3:6:7",
+   "IJO II Einl. Band",
+   "AJ 3, 144",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 3:10:4",
+   "IJO II Einl. Band",
+   "AJ 3, 245",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "IJO II Einl. Band",
+   "AJ 16, 163",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 4:8:2",
+   "IJO II Einl. Band",
+   "AJ 4, 190",
+   null,
+   1
+  ],
+  [
+   "Damascus Document (CD) 6:11",
+   "IJO II Einl. Band",
+   "CD 6, 11",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:7:2",
+   "IJO II Einl. Band",
+   "AJ 14, 114",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 4:4:3",
+   "IJO II Einl. Band",
+   "BJ 4, 262",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:16:4",
+   "IJO II Einl. Band",
+   "BJ 2, 398",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:2",
+   "IJO II Einl. Band",
+   "AJ 12, 126",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:1",
+   "IJO II Einl. Band",
+   "AJ 12, 119",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:11",
+   "IJO II Einl. Band",
+   "BJ 1, 422",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:2:2",
+   "IJO II Einl. Band",
+   "AJ 16, 23",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:5:3",
+   "IJO II Einl. Band",
+   "AJ 16, 146",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:1",
+   "IJO II Einl. Band",
+   "AJ 16, 160",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:3",
+   "IJO II Einl. Band",
+   "AJ 16, 166",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:6",
+   "IJO II Einl. Band",
+   "AJ 16, 171",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 17:2:4",
+   "IJO II 1",
+   "AJ 17, 44",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:13:1",
+   "IJO II 2",
+   "c. Ap. 1,71",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 5:6:4",
+   "IJO II 3",
+   "AJ 5, 220",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:2:2",
+   "IJO II 3",
+   "AJ 16, 18",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:11",
+   "IJO II 5",
+   "BJ 1, 423",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:11:6",
+   "IJO II 5",
+   "AJ 15, 421",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:7:2",
+   "IJO II 5",
+   "AJ 14, 112",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:15",
+   "IJO II 5",
+   "AJ 14, 233",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:26:4",
+   "IJO II 5",
+   "BJ 1, 532",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:10:2",
+   "IJO II 5",
+   "AJ 16, 312",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:11",
+   "IJO II 8",
+   "BJ 1, 424",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:5:3",
+   "IJO II 8",
+   "AJ 16, 147",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:1",
+   "IJO II 10",
+   "BJ 1, 401",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:11:1",
+   "IJO II 10",
+   "AJ 15, 380",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:11:5",
+   "IJO II 10",
+   "AJ 15, 420",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 5:5:2",
+   "IJO II 10",
+   "BJ 5, 192",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:23",
+   "IJO II 13",
+   "AJ 14, 256",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:8:1",
+   "IJO II Einl. Karien",
+   "AJ 15, 272",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 3:9:5",
+   "IJO II 14",
+   "BJ 3, 437",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 5:5:4",
+   "IJO II 14",
+   "AJ 5, 207",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 5:9:4",
+   "IJO II 14",
+   "AJ 5, 336",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:6:8",
+   "IJO II 14",
+   "AJ 18, 205",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 1:2:2",
+   "IJO II 14",
+   "AJ 1, 64",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "IJO II 20",
+   "AJ 16, 165",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 6:9:3",
+   "IJO II 20",
+   "BJ 6, 426",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:1",
+   "IJO II 22",
+   "AJ 12, 120",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:17",
+   "IJO II 26",
+   "AJ 14, 235",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:20",
+   "IJO II 26",
+   "AJ 14, 241",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:11",
+   "IJO II 29",
+   "BJ 1, 425",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:1",
+   "IJO II 29",
+   "AJ 12, 119",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:2",
+   "IJO II 29",
+   "AJ 12, 125",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:2:3",
+   "IJO II 29",
+   "AJ 16, 27",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:2:4",
+   "IJO II 29",
+   "AJ 16, 60",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:13",
+   "IJO II 29",
+   "AJ 14, 228",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:16",
+   "IJO II 29",
+   "AJ 14,234",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:18",
+   "IJO II 29",
+   "AJ 14, 237",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:11",
+   "IJO II 29",
+   "AJ 14, 223",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:25",
+   "IJO II 29",
+   "AJ 14, 262",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:9:4",
+   "IJO II 29",
+   "AJ 14, 172",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:1",
+   "IJO II Einl. Karien",
+   "AJ 13, 68",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:24",
+   "IJO II Einl. Karien",
+   "AJ 14, 260",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 3:6:2",
+   "IJO II Einl. Karien",
+   "AJ 3, 108",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:30:1",
+   "IJO II Einl. Karien",
+   "c. Ap. 2, 217",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:21",
+   "IJO II Einl. Karien",
+   "AJ 14, 244",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:2:4",
+   "IJO II Einl. Karien",
+   "AJ 20, 41",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:4",
+   "IJO II Einl. Karien",
+   "AJ 12, 147",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 1:4:2",
+   "IJO II Einl. Lydien",
+   "AJ 1, 114",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:26:3",
+   "IJO II 48",
+   "BJ 1, 527",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:10:3",
+   "IJO II 48",
+   "AJ 16, 314",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:17",
+   "IJO II 52",
+   "AJ 14, 235",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:24",
+   "IJO II 52",
+   "AJ 14, 259",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:17",
+   "IJO II 53",
+   "AJ 14, 235",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:1:4",
+   "IJO II 64",
+   "AJ 18, 16",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "IJO II 146",
+   "AJ 16, 164",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:8",
+   "IJO II 146",
+   "AJ 14, 213",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:22",
+   "IJO II Einl. Mysien",
+   "AJ 14, 255",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:11",
+   "IJO II Einl. Mysien",
+   "BJ 1, 425",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "IJO II Einl. Galatien",
+   "AJ 16, 162",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:3:4",
+   "IJO II 166",
+   "AJ 12, 147",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:5:5",
+   "IJO II Einl. Phrygien",
+   "AJ 18, 140",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:24",
+   "IJO II 205",
+   "AJ 14, 259",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:9:4",
+   "IJO II 205",
+   "AJ 14, 172",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:7:2",
+   "IJO II 205",
+   "AJ 14, 117",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:8:7",
+   "IJO II 205",
+   "BJ 7, 361",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:1:2",
+   "IJO II 205",
+   "c. Ap. 1, 3",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:2:1",
+   "IJO II 211",
+   "AJ 14, 24",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:12",
+   "IJO II Einl. Pisidien und Isaurien",
+   "BJ 1, 428",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 4:1:1",
+   "IJO II Einl. Pisidien und Isaurien",
+   "BJ 4, 2",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:13",
+   "IJO II Einl. Pisidien und Isaurien",
+   "AJ 14, 228",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:7",
+   "CPJ I Prolegomena",
+   "bell. 2. 487",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:4:1",
+   "CPJ I Prolegomena",
+   "c. Ap. 2. 35",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:2",
+   "CPJ I Prolegomena",
+   "ant. 19. 281",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:22:7",
+   "CPJ I Prolegomena",
+   "c. Ap. 1. 187",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:2:13",
+   "CPJ I Prolegomena",
+   "ant. 12. 108",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:7:2",
+   "CPJ I Prolegomena",
+   "ant. 14. 117",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:12:1",
+   "CPJ I Prolegomena",
+   "c. Ap. 1. 60",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:1:1",
+   "CPJ I Prolegomena",
+   "ant. 12. 8",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:7",
+   "CPJ I Prolegomena",
+   "ant. 12. 200",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:5:1",
+   "CPJ I Prolegomena",
+   "c. Ap. 2. 49",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:4",
+   "CPJ I Prolegomena",
+   "ant. 13. 74",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "CPJ I Prolegomena",
+   "ant. 13. 285",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:13:2",
+   "CPJ I Prolegomena",
+   "ant. 13. 354",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:13:1",
+   "CPJ I Prolegomena",
+   "Ant. 13. 349",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:2",
+   "CPJ I Prolegomena",
+   "ant. 12. 160",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:6",
+   "CPJ I Prolegomena",
+   "ant. 12. 186",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:10",
+   "CPJ I Prolegomena",
+   "ant. 12. 224",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:6:3",
+   "CPJ I Prolegomena",
+   "ant. 18. 160",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:7:3",
+   "CPJ I Prolegomena",
+   "ant 20. 147",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 5:5:3",
+   "CPJ I Prolegomena",
+   "bell. 5. 205",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:10:2",
+   "CPJ I Prolegomena",
+   "bell. 7. 420",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:8:7",
+   "CPJ I Prolegomena",
+   "bell. 1. 175",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:1",
+   "CPJ I Prolegomena",
+   "ant. 14. 188",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:13:1",
+   "CPJ I Prolegomena",
+   "c. Ap. 1. 70",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:8:1",
+   "CPJ I Prolegomena",
+   "ant. 18. 257",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:10:1",
+   "CPJ I Prolegomena",
+   "bell. 7. 409",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:6:6",
+   "CPJ I Prolegomena",
+   "bell. 7. 218",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 6:9:2",
+   "CPJ I Prolegomena",
+   "bell. 6. 418",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:26:1",
+   "CPJ I Prolegomena",
+   "c. Ap. 1. 248",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 17:10:5",
+   "CPJ I Prolegomena",
+   "ant. 17. 271",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:4:1",
+   "CPJ I Prolegomena",
+   "bell. 2. 55",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:17:8",
+   "CPJ I Prolegomena",
+   "bell. 2. 434",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:2:2",
+   "CPJ I Prolegomena",
+   "bell. 7. 29",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 6:5:4",
+   "CPJ I Prolegomena",
+   "bell. 6. 312",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "CPJ I Einl. Abschnitt I",
+   "ant. 13. 287",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:9:4",
+   "CPJ I Einl. Abschnitt I",
+   "bell. 1.190",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:13",
+   "CPJ I Einl. Abschnitt I",
+   "ant. 12. 233",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:4:2",
+   "CPJ I Einl. Abschnitt I",
+   "ant. 12. 160",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:5:5",
+   "CPJ I Einl. Abschnitt I",
+   "ant. 12. 258",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 2:14:3",
+   "CPJ 6",
+   "ant. II. 302",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:5:5",
+   "CPJ 10",
+   "ant. 12. 259",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 4:3:8",
+   "CPJ 36",
+   "bell. 4. 155",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:18",
+   "CPJ 126",
+   "ant. 14. 236",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:5:1",
+   "CPJ 132",
+   "c. Ap. 2. 50",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:9:7",
+   "CPJ 132",
+   "ant. 12. 387",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:7:3",
+   "CPJ 137",
+   "ant. 20. 147",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:8",
+   "CPJ II Einl. Abschnitt VII",
+   "bell. 2. 495",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 8:7:5",
+   "CPJ II Einl. Abschnitt VII",
+   "ant. 8. 191",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:7:10",
+   "CPJ II Einl. Abschnitt VII",
+   "ant. 15. 259",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:3:2",
+   "CPJ 143",
+   "ant. 14, 37",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:10",
+   "CPJ 149",
+   "ant. 14. 222,307",
+   null,
+   1
+  ],
+  [
+   "Against Apion 1:32:1",
+   "CPJ 150",
+   "c. Ap. 1. 288",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:5:1",
+   "CPJ 150",
+   "c. Ap. 2. 63",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:2",
+   "CPJ 150",
+   "ant. 19. 280",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:7",
+   "CPJ 150",
+   "bell. 2. 487",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:4:1",
+   "CPJ 150",
+   "c. Ap. 2. 35",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:3",
+   "CPJ 150",
+   "ant. 19. 287",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:1",
+   "CPJ 156",
+   "ant. 19. 274",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:6:3",
+   "CPJ 156",
+   "ant. 20. 135",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:12:7",
+   "CPJ 156",
+   "bell. 2. 245",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:15:1",
+   "CPJ 156",
+   "bell. 2. 309",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:6:3",
+   "CPJ 156",
+   "ant. 18. 159",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:6:2",
+   "CPJ 156",
+   "bell. 2. 84",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:8:1",
+   "CPJ 156",
+   "ant. 18. 257",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:6:1",
+   "CPJ 156",
+   "bell. 2. 81",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:2:2",
+   "CPJ 156",
+   "ant. 18.31",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:9:1",
+   "CPJ 156",
+   "bell. 2.167",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 4:11:5",
+   "CPJ 156",
+   "bell. 4. 658",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "CPJ 156",
+   "ant. 16. 163",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "CPJ 417",
+   "ant. 13. 285",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 18:6:3",
+   "CPJ 418",
+   "ant. 18 . 159",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 5:5:3",
+   "CPJ 418",
+   "bell. 5. 205",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:5:2",
+   "CPJ 418",
+   "ant. 20. 100",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:1",
+   "CPJ 418",
+   "ant. 19. 276",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:15:1",
+   "CPJ 418",
+   "bell. 2. 309",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:7",
+   "CPJ 418",
+   "bell. 2 . 487",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 4:10:6",
+   "CPJ 418",
+   "bell. 4. 616",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 6:4:3",
+   "CPJ 418",
+   "bell. 6. 237",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 4:8:49",
+   "CPJ 418",
+   "ant. 4. 656",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:5:1",
+   "CPJ 419",
+   "ant. 19 . 276",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:10:23",
+   "CPJ 432",
+   "ant. 14 . 258",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 6:3:4",
+   "CPJ 462",
+   "bell.6. 201",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:6:2",
+   "CPJ III Einl. Abschnitt XIII",
+   "ant. 16. 164",
+   null,
+   1
+  ],
+  [
+   "Against Apion 2:39:1",
+   "CPJ III Einl. Abschnitt XIII",
+   "c. Ap. 2. 282",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:4",
+   "CPJ 501",
+   "ant. 13 . 74",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 105",
+   "CIIP I/1 Einl. Jerusalem",
+   "Aristeas 105",
+   2,
+   1
+  ],
+  [
+   "Letter of Aristeas 89",
+   "CIIP I/1 Einl. Jerusalem",
+   "Aristeas 89",
+   2,
+   1
+  ],
+  [
    "Deuteronomy 16:16",
    "CIIP I/1 Einl. Jerusalem",
    "Deut 16,16",
@@ -12952,6 +15457,13 @@
    "CIIP 8",
    "Lev 5,8",
    52,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 299",
+   "CIIP 13",
+   "Philo, legatio ad Gaium 299",
+   61,
    1
   ],
   [
@@ -14019,6 +16531,13 @@
    1
   ],
   [
+   "Letter of Aristeas 115",
+   "CIIP 2171",
+   "Aristeas 115",
+   20,
+   1
+  ],
+  [
    "Ezra 3:7",
    "CIIP III Einl. Ioppe",
    "Ezra 3,7",
@@ -14271,6 +16790,13 @@
    1
   ],
   [
+   "Philo: Legatio Ad Gaium 200",
+   "CIIP 2264",
+   "Philo, Legatio ad Gaium 200-203",
+   152,
+   1
+  ],
+  [
    "The Book of Maccabees I 12:41",
    "CIIP III Einl. Iamnia",
    "1 Macc 12,41",
@@ -14295,6 +16821,13 @@
    "The Book of Maccabees I 14:34",
    "CIIP 2294",
    "1 Macc 14,34",
+   200,
+   1
+  ],
+  [
+   "Letter of Aristeas 117",
+   "CIIP 2294",
+   "Aristeas 117",
    200,
    1
   ],
@@ -14345,6 +16878,20 @@
    "CIIP 2320",
    "2 Sam 1,20",
    237,
+   1
+  ],
+  [
+   "Philo: De Plantatione 7",
+   "CIIP III Einl. Ascalon",
+   "Plant. 7",
+   239,
+   1
+  ],
+  [
+   "Letter of Aristeas 115",
+   "CIIP III Einl. Ascalon",
+   "Aristeas 115",
+   240,
    1
   ],
   [
@@ -15615,6 +18162,13 @@
    1
   ],
   [
+   "Book of Jubilees 46:9",
+   "CIIP IV/1 Einl. Hebron (Kiriath Arba, Mamre)",
+   "Jubilees 46,9",
+   1308,
+   1
+  ],
+  [
    "Genesis 23:13",
    "CIIP IV/1 Einl. Hebron (Kiriath Arba, Mamre)",
    "Gen 23,13",
@@ -15916,6 +18470,13 @@
    1
   ],
   [
+   "Book of Jubilees 46:9",
+   "CIIP IV/2 Einl. Hebron (Kiriath Arba, Mamre)",
+   "Jubilees 46,9",
+   1308,
+   1
+  ],
+  [
    "Genesis 23:13",
    "CIIP IV/2 Einl. Hebron (Kiriath Arba, Mamre)",
    "Gen 23,13",
@@ -16196,6 +18757,13 @@
    1
   ],
   [
+   "Letter of Aristeas 115",
+   "CIIP V/1 Einl. Ptolemais (Akko)",
+   "Aristeas 115",
+   313,
+   1
+  ],
+  [
    "The Book of Maccabees I 5:14",
    "CIIP V/1 Einl. Ptolemais (Akko)",
    "1 Macc 5,14",
@@ -16403,6 +18971,13 @@
    "CIIP 6792",
    "1 Chron 23,16",
    888,
+   1
+  ],
+  [
+   "Philo: Quis Rerum Divinarum Heres Sit 19",
+   "CIIP 6813",
+   "her. 19",
+   915,
    1
   ],
   [
@@ -16896,9 +19471,23 @@
    1
   ],
   [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:86",
+   "HLE Regev",
+   "Spec. Leg. 3.86",
+   45,
+   1
+  ],
+  [
    "Deuteronomy 22:13-19",
    "HLE Regev",
    "Deut 22:13-19",
+   46,
+   1
+  ],
+  [
+   "Book of Jubilees 7:1-7",
+   "HLE Regev",
+   "Jub 7:1-7",
    46,
    1
   ],
@@ -16907,6 +19496,41 @@
    "HLE Regev",
    "Deut 22:17",
    46,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:162",
+   "HLE Regev",
+   "Spec. Leg. 2.162",
+   47,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:76",
+   "HLE Regev",
+   "Spec. Leg. 1.76-78",
+   47,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:137",
+   "HLE Regev",
+   "Spec. Leg. 3.137-143",
+   47,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:80",
+   "HLE Regev",
+   "Spec. Leg. 3.80",
+   47,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:152",
+   "HLE Regev",
+   "Spec. Leg. 1.152",
+   47,
    1
   ],
   [
@@ -16931,6 +19555,27 @@
    1
   ],
   [
+   "Book of Jubilees 32:11",
+   "HLE Regev",
+   "Jub 32:11",
+   49,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:181",
+   "HLE Regev",
+   "Spec. Leg. 3.181-83",
+   49,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:72",
+   "HLE Regev",
+   "Spec. Leg. 1.72",
+   49,
+   1
+  ],
+  [
    "Book of Tobit 1:7-8",
    "HLE Regev",
    "Tob 1:7-8",
@@ -16949,6 +19594,146 @@
    "HLE Regev",
    "Lev 21:13-14",
    51,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 159",
+   "HLE Regev",
+   "Virt. 159",
+   51,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 95",
+   "HLE Regev",
+   "Virt. 95",
+   51,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:206",
+   "HLE Regev",
+   "Spec. Leg. 3.206",
+   52,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:179",
+   "HLE Regev",
+   "Spec. Leg. 2.179-180",
+   52,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:110",
+   "HLE Regev",
+   "Spec. Leg. 1.110-11",
+   52,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:71",
+   "HLE Regev",
+   "Spec. Leg. 1.71-75",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:66",
+   "HLE Regev",
+   "Spec. Leg. 1.66-70",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:79",
+   "HLE Regev",
+   "Spec. Leg. 1.79-298",
+   61,
+   1
+  ],
+  [
+   "Philo: De Vita Mosis (Lib. I-Ii) 2:71",
+   "HLE Regev",
+   "Vit. Mos. 2.71-158",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:96",
+   "HLE Regev",
+   "Spec. Leg. 1.96-97",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:82",
+   "HLE Regev",
+   "Spec. Leg. 1.82-94",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:80",
+   "HLE Regev",
+   "Spec. Leg. 1.80-116",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:153",
+   "HLE Regev",
+   "Spec. Leg. 1.153-4",
+   61,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:243",
+   "HLE Regev",
+   "Spec. Leg. 1.243",
+   62,
+   1
+  ],
+  [
+   "Philo: De Somniis (Lib. I-Ii) 1:215",
+   "HLE Regev",
+   "Somn. 1.215",
+   62,
+   1
+  ],
+  [
+   "Philo: De Plantatione 126",
+   "HLE Regev",
+   "Plant. 126",
+   62,
+   1
+  ],
+  [
+   "Philo: De Praemiis Et Poenis + De Exsecrationibus 123",
+   "HLE Regev",
+   "Praem. 123",
+   62,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 188",
+   "HLE Regev",
+   "Virt. 188",
+   62,
+   1
+  ],
+  [
+   "Philo: De Somniis (Lib. I-Ii) 1:149",
+   "HLE Regev",
+   "Somn. 1:149",
+   62,
+   1
+  ],
+  [
+   "Philo: De Cherubim 98",
+   "HLE Regev",
+   "Cher. 98-101",
+   62,
    1
   ],
   [
@@ -16991,6 +19776,13 @@
    "HLE Schiffman",
    "Ezek 47:9",
    66,
+   1
+  ],
+  [
+   "Book of Jubilees 50:12",
+   "HLE Schiffman",
+   "Jub. 50:12",
+   67,
    1
   ],
   [
@@ -18044,6 +20836,13 @@
    1
   ],
   [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:27",
+   "HLE Stiebel",
+   "Philo De Specialibus Legibus 1.27",
+   298,
+   1
+  ],
+  [
    "Leviticus 23:17",
    "HLE Stiebel",
    "Lev 23:17",
@@ -18069,6 +20868,1140 @@
    "HLE Stiebel",
    "Josh 9:5",
    303,
+   1
+  ],
+  [
+   "Philo: De Vita Mosis (Lib. I-Ii) 2:232",
+   "IJO II Einl. Band",
+   "Philo, vit. Mos. 2, 232",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 43",
+   "IJO II Einl. Band",
+   "Flacc. 43",
+   null,
+   1
+  ],
+  [
+   "Zechariah 4:2",
+   "IJO II Einl. Band",
+   "Zach 4, 2",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 10:7",
+   "IJO II Einl. Band",
+   "2 Makk 10, 7",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 46",
+   "IJO II Einl. Band",
+   "Flacc. 46",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 29:4",
+   "IJO II Einl. Band",
+   "Jer 29, 4",
+   null,
+   1
+  ],
+  [
+   "Esther 3:8",
+   "IJO II Einl. Band",
+   "Esth 3, 8",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:271",
+   "IJO II Einl. Band",
+   "Sib. 3, 271",
+   null,
+   1
+  ],
+  [
+   "Leviticus 26:32",
+   "IJO II Einl. Band",
+   "Lev 26, 32",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 4:27",
+   "IJO II Einl. Band",
+   "Dtn 4, 27",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 5:14",
+   "IJO II Einl. Band",
+   "Ezechiel 5, 14",
+   null,
+   1
+  ],
+  [
+   "Psalms 43:12",
+   "IJO II Einl. Band",
+   "Ps 43, 12",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 30:2",
+   "IJO II Einl. Band",
+   "Dtn 30, 2",
+   null,
+   1
+  ],
+  [
+   "Isaiah 11:12",
+   "IJO II Einl. Band",
+   "Jes 11, 12",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 39:37",
+   "IJO II Einl. Band",
+   "Jer 39, 37",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 11:16",
+   "IJO II Einl. Band",
+   "Ez 11, 16",
+   null,
+   1
+  ],
+  [
+   "Psalms 146:2",
+   "IJO II Einl. Band",
+   "Ps 146, 2",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 1:27",
+   "IJO II Einl. Band",
+   "2 Makk 1, 27",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 4:26",
+   "IJO II Einl. Band",
+   "Dtn 4, 26",
+   null,
+   1
+  ],
+  [
+   "Isaiah 53:13",
+   "IJO II Einl. Band",
+   "Jes 53, 13",
+   null,
+   1
+  ],
+  [
+   "Book of Tobit 13:3",
+   "IJO II Einl. Band",
+   "Tob 13, 3",
+   null,
+   1
+  ],
+  [
+   "Amos 7:11",
+   "IJO II Einl. Band",
+   "Amos 7, 11",
+   null,
+   1
+  ],
+  [
+   "Hosea 2:25",
+   "IJO II Einl. Band",
+   "Hosea 2, 25",
+   null,
+   1
+  ],
+  [
+   "I Kings 8:41",
+   "IJO II Einl. Band",
+   "1 Reg 8, 41",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 6:32",
+   "IJO II Einl. Band",
+   "2 Chron 6, 32",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:15-24",
+   "IJO II Einl. Band",
+   "1 Macc 15, 15-24",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:15",
+   "IJO II Einl. Band",
+   "1 Macc 15, 15",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 33:27",
+   "IJO II Einl. Band",
+   "Dtn 33,27",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 36:14",
+   "IJO II 3",
+   "Jer 36, 14",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 4",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 1:26",
+   "IJO II 5",
+   "1 Makk 1, 26",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:28",
+   "IJO II 5",
+   "1 Macc 14, 28",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 5",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 8",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 33:1",
+   "IJO II 13",
+   "Dtn. 33, 1",
+   null,
+   1
+  ],
+  [
+   "Exodus 18:4",
+   "IJO II 14",
+   "Ex 18,4",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 7:4",
+   "IJO II 14",
+   "Dtn 7, 4",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 26:22",
+   "IJO II 14",
+   "2 Chr 26, 22",
+   null,
+   1
+  ],
+  [
+   "Job 31:32",
+   "IJO II 14",
+   "Hiob 31, 32",
+   null,
+   1
+  ],
+  [
+   "Philo: De Abrahamo 20",
+   "IJO II 15",
+   "Abr. 20",
+   null,
+   1
+  ],
+  [
+   "I Chronicles 29:14",
+   "IJO II 19",
+   "1 Chr 29, 14",
+   null,
+   1
+  ],
+  [
+   "Ecclesiastes 5:18",
+   "IJO II 19",
+   "Eccl. 5, 18",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 97",
+   "IJO II 20",
+   "Philo, Flacc. 97",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 10:39",
+   "IJO II 20",
+   "1 Makk 10, 39",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 12:9",
+   "IJO II 20",
+   "1 Macc 12, 9",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 48",
+   "IJO II 20",
+   "Flacc. 48",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 24",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 27:13",
+   "IJO II 29",
+   "Ez 27, 13",
+   null,
+   1
+  ],
+  [
+   "Isaiah 66:19",
+   "IJO II 29",
+   "Jes. 66, 19",
+   null,
+   1
+  ],
+  [
+   "Isaiah 19:19",
+   "IJO II Einl. Karien",
+   "Jes 19, 19",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 48",
+   "IJO II Einl. Karien",
+   "Philo, Flacc. 48",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 27:18",
+   "IJO II Einl. Karien",
+   "Ez 27, 18",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II Einl. Karien",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Isaiah 1:10",
+   "IJO II Einl. Karien",
+   "Is 1, 10",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 26:9",
+   "IJO II Einl. Lydien",
+   "Jer 26, 9",
+   null,
+   1
+  ],
+  [
+   "Obadiah 5:20",
+   "IJO II 52",
+   "Obadiah 5, 20",
+   null,
+   1
+  ],
+  [
+   "Numbers 13:4",
+   "IJO II 63",
+   "Numbers 13:4",
+   null,
+   1
+  ],
+  [
+   "I Kings 10:21",
+   "IJO II 68",
+   "1 Reg 10, 21",
+   null,
+   1
+  ],
+  [
+   "Genesis 49:9",
+   "IJO II 68",
+   "Gen 49, 9",
+   null,
+   1
+  ],
+  [
+   "Job 10:12",
+   "IJO II 71",
+   "Hi 10, 12",
+   null,
+   1
+  ],
+  [
+   "Daniel 6:9",
+   "IJO II 71",
+   "Dan 6, 9",
+   null,
+   1
+  ],
+  [
+   "Daniel 1:20",
+   "IJO II 113",
+   "Dan 1, 20",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 11:6",
+   "IJO II 131",
+   "Jer 11, 6",
+   null,
+   1
+  ],
+  [
+   "Psalms 66:3",
+   "IJO II 131",
+   "Psalm. 66, 3",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 43:20",
+   "IJO II 131",
+   "Jer 43, 20",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 146",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 67",
+   "IJO II 146",
+   "Flacc. 67",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 68",
+   "IJO II 146",
+   "Flacc. 68",
+   null,
+   1
+  ],
+  [
+   "Exodus 3:14",
+   "IJO II 146",
+   "Ex 3, 14",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:22",
+   "IJO II 148",
+   "1 Macc 15, 22",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II 148",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Job 15:10",
+   "IJO II 151",
+   "Hiob 15, 10",
+   null,
+   1
+  ],
+  [
+   "Daniel 7:9",
+   "IJO II 151",
+   "Dan 7, 9",
+   null,
+   1
+  ],
+  [
+   "Genesis 10:3",
+   "IJO II 152",
+   "Gen 10, 3",
+   null,
+   1
+  ],
+  [
+   "Proverbs 10:7",
+   "IJO II 153",
+   "Proverb. 10, 7",
+   null,
+   1
+  ],
+  [
+   "I Samuel 25:29",
+   "IJO II 153",
+   "1 Sam 25, 29",
+   null,
+   1
+  ],
+  [
+   "Isaiah 14:23",
+   "IJO II Einl. Phrygien",
+   "Is 14, 23",
+   null,
+   1
+  ],
+  [
+   "Exodus 34:7",
+   "IJO II Einl. Phrygien",
+   "Ex 34, 7",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 46",
+   "IJO II 169",
+   "Philo, Flacc. 46",
+   null,
+   1
+  ],
+  [
+   "Psalms 6:10",
+   "IJO II 170",
+   "Ps. 6, 10",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 28:22",
+   "IJO II 173",
+   "Dtn 28, 22",
+   null,
+   1
+  ],
+  [
+   "Zechariah 5:1-4",
+   "IJO II 174",
+   "Zach 5, 1-4",
+   null,
+   1
+  ],
+  [
+   "Joel 4:13",
+   "IJO II 176",
+   "Joel 4, 13",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 28",
+   "IJO II 178",
+   "Flacc. 28",
+   null,
+   1
+  ],
+  [
+   "Malachi 1:2",
+   "IJO II 185",
+   "Mal 1, 2",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:276",
+   "IJO II 186",
+   "Sib. 3, 276",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 9:11",
+   "IJO II 186",
+   "2 Macc 9, 11",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 4:321",
+   "IJO II 191",
+   "Sib. 5, 321",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 28",
+   "IJO II 211",
+   "Flacc. 28",
+   null,
+   1
+  ],
+  [
+   "Exodus 17:15",
+   "IJO II 215",
+   "Ex. 17, 15",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 30:14",
+   "IJO II Einl. Pisidien und Isaurien",
+   "2 Chr 30, 14",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:23",
+   "IJO II Einl. Pisidien und Isaurien",
+   "1 Macc 15, 23",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 67",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Flacc. 67",
+   null,
+   1
+  ],
+  [
+   "Psalms 33:8",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Ps. 33, 8",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 40:4",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Sir 40, 4",
+   null,
+   1
+  ],
+  [
+   "Genesis 3:19",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Gen 3, 19",
+   null,
+   1
+  ],
+  [
+   "Daniel 12:3",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Dan 12, 3",
+   null,
+   1
+  ],
+  [
+   "Exodus 12:3",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Ex 12, 3",
+   null,
+   1
+  ],
+  [
+   "I Samuel 1:11",
+   "IJO II Einl. Pisidien und Isaurien",
+   "1 Sam 1,11",
+   null,
+   1
+  ],
+  [
+   "Exodus 3:14",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Ex 3, 14",
+   null,
+   1
+  ],
+  [
+   "Isaiah 6:3",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Isaiah 6, 3",
+   null,
+   1
+  ],
+  [
+   "Das Buch Henoch 1:9",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Henoch 1, 9",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:15",
+   "IJO II Einl. Pisidien und Isaurien",
+   "1 Macc 15,15",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 15:22",
+   "IJO II Einl. Pisidien und Isaurien",
+   "1 Macc 15,22",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:271",
+   "IJO II Einl. Pisidien und Isaurien",
+   "Sib. 3, 271",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 182",
+   "CPJ I Prolegomena",
+   "Arist. 182",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 13",
+   "CPJ I Prolegomena",
+   "Arist. 13",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 55",
+   "CPJ I Prolegomena",
+   "Philo, Flacc. 55",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 43",
+   "CPJ I Prolegomena",
+   "Flacc. 43",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 22",
+   "CPJ I Prolegomena",
+   "Arist. 22",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 39",
+   "CPJ I Prolegomena",
+   "Flacc. 39",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 56",
+   "CPJ I Prolegomena",
+   "Flacc. 56",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:67",
+   "CPJ I Prolegomena",
+   "spec. leg. 3. 67",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:169",
+   "CPJ I Prolegomena",
+   "spec. leg. 3. 169-71",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 89",
+   "CPJ I Prolegomena",
+   "Flacc. 89",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:229",
+   "CPJ I Prolegomena",
+   "spec. leg. 2. 229",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 78",
+   "CPJ I Prolegomena",
+   "Philo, Flacc. 78",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 79",
+   "CPJ I Prolegomena",
+   "Flacc. 79",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 121",
+   "CPJ I Prolegomena",
+   "Arist. 121",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 311",
+   "CPJ I Prolegomena",
+   "Arist. 311",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 30",
+   "CPJ I Prolegomena",
+   "Arist. 30",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 16",
+   "CPJ I Prolegomena",
+   "Arist. 16",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 139",
+   "CPJ I Prolegomena",
+   "Arist. 139",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 57",
+   "CPJ I Prolegomena",
+   "FlaCC. 57",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:75",
+   "CPJ I Prolegomena",
+   "spec. leg. 2. 75",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:74",
+   "CPJ I Prolegomena",
+   "spec. leg. 2. 74",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 50",
+   "CPJ I Prolegomena",
+   "Philo, Flacc. 50",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 74",
+   "CPJ I Prolegomena",
+   "Philo, Flacc. 74",
+   null,
+   1
+  ],
+  [
+   "Philo: De Decalogo 76",
+   "CPJ I Prolegomena",
+   "decal. 76",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:146",
+   "CPJ I Prolegomena",
+   "spec. leg. 2. 146",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:23",
+   "CPJ I Prolegomena",
+   "spec. leg. 3. 23",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 54",
+   "CPJ I Prolegomena",
+   "Flacc. 54",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 121",
+   "CPJ I Prolegomena",
+   "Flacc. 121",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 90",
+   "CPJ I Prolegomena",
+   "Flacc. 90",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 46",
+   "CPJ I Prolegomena",
+   "Philo, Flacc. 46",
+   null,
+   1
+  ],
+  [
+   "Philo: De Congressu Eruditionis Gratia 79",
+   "CPJ I Prolegomena",
+   "congr., 79",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 2:163",
+   "CPJ I Prolegomena",
+   "spec. leg. 2. 163",
+   null,
+   1
+  ],
+  [
+   "Philo: De Abrahamo 89",
+   "CPJ I Prolegomena",
+   "Abr. 89",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 5",
+   "CPJ II Einl. Abschnitt VII",
+   "Philo, Flacc. 5",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:29",
+   "CPJ II Einl. Abschnitt VII",
+   "spec. leg. 3. 29",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 55",
+   "CPJ II Einl. Abschnitt VII",
+   "Philo, Flacc. 55",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 76",
+   "CPJ 144",
+   "Flacc. 76",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 46",
+   "CPJ 150",
+   "Philo, Flacc. 46",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 20",
+   "CPJ 150",
+   "Flacc. 20",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 50",
+   "CPJ 150",
+   "Philo, Flacc. 50",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 90",
+   "CPJ 150",
+   "Flacc. 90",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 44",
+   "CPJ 150",
+   "Flacc. 44",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 116",
+   "CPJ 150",
+   "Flacc. 116",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 1",
+   "CPJ 150",
+   "Flacc. 1",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 54",
+   "CPJ 150",
+   "Flacc. 54",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 27",
+   "CPJ 156",
+   "Flacc. 27",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 20",
+   "CPJ 156",
+   "Flacc. 20",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 135",
+   "CPJ 156",
+   "Flacc. 135",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 128",
+   "CPJ 156",
+   "Flacc. 128",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 2",
+   "CPJ 156",
+   "Flacc. 2",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 13",
+   "CPJ 156",
+   "Flacc. 13",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 125",
+   "CPJ 156",
+   "Flacc. 125",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 36",
+   "CPJ 156",
+   "Flacc. 36",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 86",
+   "CPJ 156",
+   "Flacc. 86",
+   null,
+   1
+  ],
+  [
+   "Philo: De Cherubim 92",
+   "CPJ III Einl. Abschnitt XII",
+   "De Cherubim, 92",
+   null,
+   1
+  ],
+  [
+   "Philo: De Vita Contemplativa 83",
+   "CPJ III Einl. Abschnitt XII",
+   "De vita contemplativa, 83",
+   null,
+   1
+  ],
+  [
+   "Micah 75:238",
+   "CPJ 519",
+   "Mich. 75, 238",
+   null,
    1
   ],
   [
@@ -19363,6 +23296,1525 @@
    "Against Apion 2:4:1",
    "CPJ 556",
    "C.A. 2:35-6",
+   null,
+   1
+  ],
+  [
+   "Genesis 4:26",
+   "JIGRE 36",
+   "Genesis iv 26",
+   null,
+   1
+  ],
+  [
+   "Genesis 15:13",
+   "JIGRE 33",
+   "Genesis X V 13",
+   null,
+   1
+  ],
+  [
+   "Genesis 20:2",
+   "JIGRE 39",
+   "Genesis xx 2",
+   null,
+   1
+  ],
+  [
+   "Genesis 20:14",
+   "JIGRE 39",
+   "Genesis X X 14",
+   null,
+   1
+  ],
+  [
+   "Genesis 23:2",
+   "JIGRE 35",
+   "Genesis xxiii 2",
+   null,
+   1
+  ],
+  [
+   "Genesis 26:7",
+   "JIGRE 32",
+   "Genesis xxvi 7",
+   null,
+   1
+  ],
+  [
+   "Genesis 29:17",
+   "JIGRE 32",
+   "Genesis xxix 17",
+   null,
+   1
+  ],
+  [
+   "Genesis 31:10",
+   "JIGRE 33",
+   "Genesis xxxi 10",
+   null,
+   1
+  ],
+  [
+   "Genesis 37:15",
+   "JIGRE 34",
+   "Genesis xxxvii 15",
+   null,
+   1
+  ],
+  [
+   "Genesis 39:6",
+   "JIGRE 32",
+   "Genesis xxxix 6",
+   null,
+   1
+  ],
+  [
+   "Genesis 46:24",
+   "JIGRE 48",
+   "Genesis xlvi 24",
+   null,
+   1
+  ],
+  [
+   "Genesis 49:3",
+   "JIGRE 33",
+   "Genesis xlix 3",
+   null,
+   1
+  ],
+  [
+   "Genesis 49:25",
+   "JIGRE 16",
+   "Genesis xlix 25",
+   null,
+   1
+  ],
+  [
+   "Exodus 12:43",
+   "JIGRE 114",
+   "Exodus xii 43",
+   null,
+   1
+  ],
+  [
+   "Exodus 17:9-10",
+   "JIGRE 34",
+   "Exodus xvii 9-10",
+   null,
+   1
+  ],
+  [
+   "Exodus 20:6",
+   "JIGRE 36",
+   "Exodus XX 6",
+   null,
+   1
+  ],
+  [
+   "Exodus 35:34",
+   "JIGRE 151",
+   "Exodus xxxv 34",
+   null,
+   1
+  ],
+  [
+   "Leviticus 26:19",
+   "JIGRE 21",
+   "Leviticus xxvi 19",
+   null,
+   1
+  ],
+  [
+   "Numbers 12:7",
+   "JIGRE 29",
+   "Numbers xii 7",
+   null,
+   1
+  ],
+  [
+   "Numbers 16:6-7",
+   "JIGRE 134",
+   "Numbers xvi 6-7",
+   null,
+   1
+  ],
+  [
+   "Numbers 24:16",
+   "JIGRE 27",
+   "Numbers xxiv 16",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 5:10",
+   "JIGRE 36",
+   "Deuteronomy V 10",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 20:5",
+   "JIGRE 28",
+   "Deuteronomy XX 5",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 28:11",
+   "JIGRE 36",
+   "Deuteronomy xxviii 11",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 30:9",
+   "JIGRE 6",
+   "Deuteronomy XXX 9",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 30:9",
+   "JIGRE 36",
+   "Deuteronomy XXX 9",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 32:8",
+   "JIGRE 27",
+   "Deuteronomy xxxii 8",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 32:36-43",
+   "JIGRE 36",
+   "Deuteronomy xxxii 36-43",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 32:39",
+   "JIGRE 39",
+   "Deuteronomy xxxii 39",
+   null,
+   1
+  ],
+  [
+   "Judges 9:6",
+   "JIGRE 127",
+   "Judges ix 6",
+   null,
+   1
+  ],
+  [
+   "Ruth 4:20",
+   "JIGRE 48",
+   "Ruth iv 20-1",
+   null,
+   1
+  ],
+  [
+   "I Samuel 2:6",
+   "JIGRE 39",
+   "I Samuel ii 6",
+   null,
+   1
+  ],
+  [
+   "I Samuel 7:12",
+   "JIGRE 16",
+   "I Samuel vii 12",
+   null,
+   1
+  ],
+  [
+   "I Samuel 31:11-13",
+   "JIGRE 32",
+   "I Samuel xxxi 11-13",
+   null,
+   1
+  ],
+  [
+   "II Samuel 23:1",
+   "JIGRE 29",
+   "II Samuel xxiii 1",
+   null,
+   1
+  ],
+  [
+   "I Kings 7:7",
+   "JIGRE 28",
+   "I Kings vii 7 (44)",
+   null,
+   1
+  ],
+  [
+   "II Kings 15:10",
+   "JIGRE 48",
+   "II Kings X V 10",
+   null,
+   1
+  ],
+  [
+   "II Kings 15:13",
+   "JIGRE 48",
+   "II Kings X V 13",
+   null,
+   1
+  ],
+  [
+   "I Chronicles 2:11",
+   "JIGRE 48",
+   "I Chronicles ii 11",
+   null,
+   1
+  ],
+  [
+   "I Chronicles 3:23",
+   "JIGRE 3",
+   "I Chronicles iii 23-4",
+   null,
+   1
+  ],
+  [
+   "I Chronicles 10:12",
+   "JIGRE 32",
+   "I Chronicles X 12",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 6:4",
+   "JIGRE 13",
+   "II Chronicles vi 4",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 7:15",
+   "JIGRE 13",
+   "II Chronicles vii 15",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 26:19",
+   "JIGRE 134",
+   "II Chronicles xxvi 19",
+   null,
+   1
+  ],
+  [
+   "Ezra 2:2",
+   "JIGRE 10",
+   "Ezra ii 2",
+   null,
+   1
+  ],
+  [
+   "Ezra 8:4",
+   "JIGRE 3",
+   "Ezra viii 4",
+   null,
+   1
+  ],
+  [
+   "Ezra 10:15",
+   "JIGRE 58",
+   "Ezra X 15",
+   null,
+   1
+  ],
+  [
+   "Ezra 10:22",
+   "JIGRE 29",
+   "Ezra X 22",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 3:30",
+   "JIGRE 43",
+   "Nehemiah iii 30",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 7:7",
+   "JIGRE 10",
+   "Nehemiah vii 7",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 7:48",
+   "JIGRE 48",
+   "Nehemiah vii 48",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 8:7",
+   "JIGRE 58",
+   "Nehemiah viii 7",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 12:3",
+   "JIGRE 6",
+   "Nehemiah xii 3",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 12:41",
+   "JIGRE 3",
+   "Nehemiah xii 41",
+   null,
+   1
+  ],
+  [
+   "Esther 2:5",
+   "JIGRE 10",
+   "Esther ii5",
+   null,
+   1
+  ],
+  [
+   "Esther 13:4-7",
+   "JIGRE 34",
+   "Esther xiii 4-7",
+   null,
+   1
+  ],
+  [
+   "Job 2:9",
+   "JIGRE 36",
+   "Job ii 9",
+   null,
+   1
+  ],
+  [
+   "Job 7:9-10",
+   "JIGRE 38",
+   "Job vii 9-10",
+   null,
+   1
+  ],
+  [
+   "Job 14:1-2",
+   "JIGRE 38",
+   "Job xiv 1-2",
+   null,
+   1
+  ],
+  [
+   "Job 14:7-12",
+   "JIGRE 114",
+   "Job xiv 7-12",
+   null,
+   1
+  ],
+  [
+   "Job 17:13-16",
+   "JIGRE 38",
+   "Job xvii 13-16",
+   null,
+   1
+  ],
+  [
+   "Job 17:15",
+   "JIGRE 36",
+   "Job xvii 15",
+   null,
+   1
+  ],
+  [
+   "Psalms 6:6",
+   "JIGRE 38",
+   "Psalms vi 6",
+   null,
+   1
+  ],
+  [
+   "Psalms 18:3",
+   "JIGRE 16",
+   "Psalms xvii (xviii) 3",
+   null,
+   1
+  ],
+  [
+   "Psalms 48:12",
+   "JIGRE 34",
+   "Psalms xlviii 12",
+   null,
+   1
+  ],
+  [
+   "Psalms 54:6",
+   "JIGRE 16",
+   "Psalms liii (liv) 6",
+   null,
+   1
+  ],
+  [
+   "Psalms 70:5",
+   "JIGRE 16",
+   "Psalms Ixix (Ixx) 5",
+   null,
+   1
+  ],
+  [
+   "Psalms 88:12-13",
+   "JIGRE 38",
+   "Psalms Ixxxvii (Ixxxviii) 12-13",
+   null,
+   1
+  ],
+  [
+   "Psalms 113:25",
+   "JIGRE 38",
+   "Psalms cxiii 25 (cv 17)",
+   null,
+   1
+  ],
+  [
+   "Psalms 147:11",
+   "JIGRE 36",
+   "Psalms cxlvi (cxlvii) 11",
+   null,
+   1
+  ],
+  [
+   "Proverbs 3:22",
+   "JIGRE 29",
+   "Proverbs iii 22",
+   null,
+   1
+  ],
+  [
+   "Ecclesiastes 9:10",
+   "JIGRE 38",
+   "Ecclesiastes ix 10",
+   null,
+   1
+  ],
+  [
+   "Ecclesiastes 12:5",
+   "JIGRE 34",
+   "Ecclesiastes xii 5",
+   null,
+   1
+  ],
+  [
+   "Song of Songs 6:3",
+   "JIGRE 32",
+   "Song of Songs vi 3 (5)",
+   null,
+   1
+  ],
+  [
+   "Isaiah 5:14",
+   "JIGRE 31",
+   "Isaiah v 14",
+   null,
+   1
+  ],
+  [
+   "Isaiah 6:13",
+   "JIGRE 127",
+   "Isaiah vi 13",
+   null,
+   1
+  ],
+  [
+   "Isaiah 19:18",
+   "JIGRE 106",
+   "Isaiah xix 18",
+   null,
+   1
+  ],
+  [
+   "Isaiah 38:18",
+   "JIGRE 38",
+   "Isaiah xxxviii 18",
+   null,
+   1
+  ],
+  [
+   "Isaiah 49:21",
+   "JIGRE 50",
+   "Isaiah xHx 21",
+   null,
+   1
+  ],
+  [
+   "Isaiah 65:20",
+   "JIGRE 41",
+   "Isaiah Ixv 20",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 9:16-19",
+   "JIGRE 34",
+   "Jeremiah ix 16-19",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 18:21",
+   "JIGRE 50",
+   "Jeremiah xviii 21",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 8:11",
+   "JIGRE 134",
+   "Ezekiel viii 11",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 13:1",
+   "JIGRE 28",
+   "Ezekiel xiii 1",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 44:19",
+   "JIGRE 28",
+   "Ezekiel xliv 19",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 46:19-20",
+   "JIGRE 28",
+   "Ezekiel xlvi 19-20",
+   null,
+   1
+  ],
+  [
+   "Daniel 12:2",
+   "JIGRE 114",
+   "Daniel xii 2",
+   null,
+   1
+  ],
+  [
+   "Daniel 12:13",
+   "JIGRE 32",
+   "Daniel xii 13",
+   null,
+   1
+  ],
+  [
+   "Amos 6:10",
+   "JIGRE 32",
+   "Amos vi 10",
+   null,
+   1
+  ],
+  [
+   "Book of Tobit 1:17-19",
+   "JIGRE 32",
+   "Tobit i 17-19",
+   null,
+   1
+  ],
+  [
+   "Book of Tobit 2:3-9",
+   "JIGRE 32",
+   "Tobit ii 3-9",
+   null,
+   1
+  ],
+  [
+   "Book of Tobit 12:12-13",
+   "JIGRE 32",
+   "Tobit xii 12-13",
+   null,
+   1
+  ],
+  [
+   "Book of Tobit 13:2",
+   "JIGRE 39",
+   "Tobit xiii 2",
+   null,
+   1
+  ],
+  [
+   "Book of Judith 8:7",
+   "JIGRE 32",
+   "Judith viii 7",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 1:14",
+   "JIGRE 31",
+   "Wisdom of Solomon i 14",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 1:14",
+   "JIGRE 34",
+   "Wisdom of Solomon i 14",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 1:14",
+   "JIGRE 141",
+   "Wisdom of Solomon i 14",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 3:4",
+   "JIGRE 36",
+   "Wisdom of Solomon iii 4",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 3:9",
+   "JIGRE 36",
+   "Wisdom of Solomon iii 9",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 4:5",
+   "JIGRE 41",
+   "Wisdom of Solomon iv5",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 9:15",
+   "JIGRE 39",
+   "Wisdom of Solomon ix 15",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 7:27",
+   "JIGRE 33",
+   "Wisdom of Solomon vii 27",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 8:15",
+   "JIGRE 39",
+   "Wisdom of Solomon viii 15",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 8:19",
+   "JIGRE 39",
+   "Wisdom of Solomon viii 19",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 12:21",
+   "JIGRE 36",
+   "Wisdom of Solomon xii 21-2",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 16:13",
+   "JIGRE 39",
+   "Wisdom of Solomon xvi 13",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 17:13",
+   "JIGRE 34",
+   "Wisdom of Solomon xvii 13 (14)",
+   null,
+   1
+  ],
+  [
+   "The Wisdom of Solomon 17:14",
+   "JIGRE 34",
+   "Wisdom of Solomon xvii 14",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 1:27",
+   "JIGRE 29",
+   "Ecclesiasticus i 27",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 2:7-9",
+   "JIGRE 6",
+   "Ecclesiasticus ii 7-9",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 2:7-9",
+   "JIGRE 36",
+   "Ecclesiasticus ii 7-9",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 2:7-9",
+   "JIGRE 38",
+   "Ecclesiasticus ii 7-9",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 11:14",
+   "JIGRE 39",
+   "Ecclesiasticus xi 14",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 13:17",
+   "JIGRE 33",
+   "Ecclesiasticus xiii 17",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 14:16",
+   "JIGRE 38",
+   "Ecclesiasticus xiv 16",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 17:1",
+   "JIGRE 39",
+   "Ecclesiasticus xvii 1",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 17:27",
+   "JIGRE 38",
+   "Ecclesiasticus xvii 27-8",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 23:5",
+   "JIGRE 36",
+   "Ecclesiasticus xxiii 5",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 35:18",
+   "JIGRE 38",
+   "Ecclesiasticus xxxv 18-xxxvi 17",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:3",
+   "JIGRE 30",
+   "Ecclesiasticus xxxviii 3",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:6",
+   "JIGRE 30",
+   "Ecclesiasticus xxxviii 6",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:16",
+   "JIGRE 32",
+   "Ecclesiasticus xxxviii 16",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:16-23",
+   "JIGRE 36",
+   "Ecclesiasticus xxxviii 16-23",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:24",
+   "JIGRE 30",
+   "Ecclesiasticus xxxviii 24",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:31",
+   "JIGRE 30",
+   "Ecclesiasticus xxxviii 31",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 38:33",
+   "JIGRE 30",
+   "Ecclesiasticus xxxviii 33",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 39:6",
+   "JIGRE 30",
+   "Ecclesiasticus xxxix 6",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 39:10",
+   "JIGRE 30",
+   "Ecclesiasticus xxxix 10",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 40:12",
+   "JIGRE 29",
+   "Ecclesiasticus xl 12",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 40:17",
+   "JIGRE 29",
+   "Ecclesiasticus xl 17",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 13:9",
+   "JIGRE 33",
+   "Ecclesiasticus xiii 9",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 44:19",
+   "JIGRE 39",
+   "Ecclesiasticus xliv 19",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 44:19-20",
+   "JIGRE 114",
+   "Ecclesiasticus xliv 19-20",
+   null,
+   1
+  ],
+  [
+   "Ben Sira 14:4",
+   "JIGRE 29",
+   "Ecclesiasticus xiv 4",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:35",
+   "JIGRE 29",
+   "I Maccabees xiv 35",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 2:7",
+   "JIGRE 36",
+   "II Maccabees ii 7",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 4:37",
+   "JIGRE 32",
+   "II Maccabees iv 37-8",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 9:19",
+   "JIGRE 114",
+   "II Maccabees ix 19",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 12:7",
+   "JIGRE 30",
+   "II Maccabees xii 7",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 15:14",
+   "JIGRE 113",
+   "II Maccabees X V 14",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 15:14",
+   "JIGRE 114",
+   "II Maccabees X V 14",
+   null,
+   1
+  ],
+  [
+   "The Book of Maccabees II 15:36",
+   "JIGRE 10",
+   "II Maccabees X V 36",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 16",
+   "JIGRE 39",
+   "Letter of Aristeas 16",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 47",
+   "JIGRE 29",
+   "Letter of Aristeas 47-50",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 47",
+   "JIGRE 38",
+   "Letter of Aristeas 47-50",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 47",
+   "JIGRE 58",
+   "Letter of Aristeas 47-50",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 48",
+   "JIGRE 48",
+   "Letter of Aristeas 48",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 48",
+   "JIGRE 65",
+   "Letter of Aristeas 48-9",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 48",
+   "JIGRE 107",
+   "Letter of Aristeas 48-9",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 49",
+   "JIGRE 39",
+   "Letter of Aristeas 49",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 50",
+   "JIGRE 42",
+   "Letter of Aristeas 50",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 50",
+   "JIGRE 104",
+   "Letter of Aristeas 50",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 308",
+   "JIGRE 129",
+   "Letter of Aristeas 308",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 310",
+   "JIGRE 20",
+   "Letter of Aristeas 310",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 310",
+   "JIGRE 30",
+   "Letter of Aristeas 310",
+   null,
+   1
+  ],
+  [
+   "Letter of Aristeas 310",
+   "JIGRE 129",
+   "Letter of Aristeas 310",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:501",
+   "JIGRE 39",
+   "Sibylline Oracles iii 501",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:502",
+   "JIGRE 33",
+   "Sibylline Oracles iii 502",
+   null,
+   1
+  ],
+  [
+   "Die Sibyllinischen Orakel 2:513",
+   "JIGRE 33",
+   "Sibylline Oracles iii 513",
+   null,
+   1
+  ],
+  [
+   "Philo: De Cherubim 86",
+   "JIGRE 43",
+   "Philo Cher. 86",
+   null,
+   1
+  ],
+  [
+   "Philo: Quod Deterius Potiori Insidiari Soleat 138",
+   "JIGRE 36",
+   "Philo DetPot 138-40",
+   null,
+   1
+  ],
+  [
+   "Philo: In Flaccum 47",
+   "JIGRE 30",
+   "Philo Place. 47",
+   null,
+   1
+  ],
+  [
+   "Philo: Quis Rerum Divinarum Heres Sit 45",
+   "JIGRE 34",
+   "Philo Heres 45",
+   null,
+   1
+  ],
+  [
+   "Philo: De Josepho 50",
+   "JIGRE 36",
+   "Philo Jos. 50",
+   null,
+   1
+  ],
+  [
+   "Philo: De Josepho 219",
+   "JIGRE 113",
+   "Philo Jos. 219",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 49",
+   "JIGRE 34",
+   "Philo Leg. 49",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 133",
+   "JIGRE 20",
+   "Philo Z.eg. 133",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 133",
+   "JIGRE 39",
+   "Philo Z.eg. 133",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 156",
+   "JIGRE 28",
+   "Philo Leg. 156",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 195",
+   "JIGRE 36",
+   "Philo Le^. 195",
+   null,
+   1
+  ],
+  [
+   "Philo: Legatio Ad Gaium 283",
+   "JIGRE 38",
+   "Philo Le^. 283",
+   null,
+   1
+  ],
+  [
+   "Philo: De Vita Mosis (Lib. I-Ii) 2:30",
+   "JIGRE 113",
+   "Philo A/os. ii 30",
+   null,
+   1
+  ],
+  [
+   "Philo: De Opificio Mundi 104",
+   "JIGRE 41",
+   "Philo Opif. 104",
+   null,
+   1
+  ],
+  [
+   "Philo: De Praemiis Et Poenis + De Exsecrationibus 13",
+   "JIGRE 36",
+   "Philo Praem. 13-14",
+   null,
+   1
+  ],
+  [
+   "Philo: De Praemiis Et Poenis + De Exsecrationibus 139",
+   "JIGRE 36",
+   "Philo Praem. 139",
+   null,
+   1
+  ],
+  [
+   "Philo: De Somniis (Lib. I-Ii) 1:151",
+   "JIGRE 34",
+   "Philo Somn. i 151",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:116",
+   "JIGRE 43",
+   "Philo SpecLeg. i 116",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 1:124",
+   "JIGRE 114",
+   "Philo SpecLeg. i 124",
+   null,
+   1
+  ],
+  [
+   "Philo: De Specialibus Legibus (Lib. I-Iv) 3:59",
+   "JIGRE 36",
+   "Philo SpecLeg. iii 59",
+   null,
+   1
+  ],
+  [
+   "Philo: De Vita Mosis (Lib. I-Ii) 1:7",
+   "JIGRE 114",
+   "Philo V.Mos. i 7",
+   null,
+   1
+  ],
+  [
+   "Philo: De Vita Mosis (Lib. I-Ii) 2:137",
+   "JIGRE 33",
+   "Philo V.Mos. ii 137",
+   null,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 67",
+   "JIGRE 36",
+   "Philo Virt. 67",
+   null,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 75",
+   "JIGRE 36",
+   "Philo Vtrt. 75",
+   null,
+   1
+  ],
+  [
+   "Philo: De Virtutibus 119",
+   "JIGRE 114",
+   "Philo Vir^ 119",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 2:6:9",
+   "JIGRE 113",
+   "Josephus, An^ ii 161",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 2:9:4",
+   "JIGRE 11",
+   "Josephus, Ant. ii 221",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 2:9:5",
+   "JIGRE 11",
+   "Josephus, An^ ii 226",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 4:2:4",
+   "JIGRE 113",
+   "Josephus, Aa^ iv 26",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 6:8:1",
+   "JIGRE 151",
+   "Josephus, Ant. vi 161",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 6:14:8",
+   "JIGRE 32",
+   "Josephus, Ani. vi 377",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 8:5:2",
+   "JIGRE 28",
+   "Josephus, Ant viii 134",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:9:3",
+   "JIGRE 54",
+   "Josephus, Ant. xii 365",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:9:7",
+   "JIGRE 38",
+   "Josephus, Ant. xii 388",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 12:10:1",
+   "JIGRE 54",
+   "Josephus, Ant. xii 392",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:1",
+   "JIGRE 13",
+   "Josephus, Ant xiii 67",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:1",
+   "JIGRE 126",
+   "Josephus, Ant xiii 67",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:3:4",
+   "JIGRE 38",
+   "Josephus, Ant. xiii 75",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "JIGRE 129",
+   "Josephus, Ant. xiii 284-7",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "JIGRE 3",
+   "Josephus, Ant. xiii 285-7",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "JIGRE 38",
+   "Josephus, Ant. xiii 287",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:13:1",
+   "JIGRE 3",
+   "Josephus, Ant. xiii 348-55",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 19:8:1",
+   "JIGRE 3",
+   "Josephus, Atti. xix 342",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:8:5",
+   "JIGRE 29",
+   "Josephus, Ant. XX 163",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:1:1",
+   "JIGRE 30",
+   "Josephus, B.J. i 33",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:1:1",
+   "JIGRE 38",
+   "Josephus, B.J. i 33",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:1:1",
+   "JIGRE 39",
+   "Josephus, B.J. i 33",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:9:4",
+   "JIGRE 38",
+   "Josephus, B.t/. i 190",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:17:5",
+   "JIGRE 126",
+   "Josephus, B.J. i 333",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:17:6",
+   "JIGRE 126",
+   "Josephus, B.J. i 335",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 1:17:8",
+   "JIGRE 126",
+   "Josephus, B.J. i 342",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:5",
+   "JIGRE 7",
+   "Josephus, B.J. ii 479",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 3:9:5",
+   "JIGRE 34",
+   "Josephus, S . J . iii 437",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 5:5:2",
+   "JIGRE 114",
+   "Josephus, B.J. V 194",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 5:5:3",
+   "JIGRE 28",
+   "Josephus, S . J . V 203",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:10:3",
+   "JIGRE 38",
+   "Josephus, B.J. vii 426",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:10:3",
+   "JIGRE 129",
+   "Josephus, B.J. vii 430",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 7:10:4",
+   "JIGRE 129",
+   "Josephus, B.J. vii 434",
    null,
    1
   ]

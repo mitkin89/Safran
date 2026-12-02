@@ -62,6 +62,8 @@ Object.entries({ 'schel': 'Proverbs', 'sprch': 'Proverbs', 'sprchw': 'Proverbs',
   'levitic': 'Leviticus', 'deuteron': 'Deuteronomy', 'deuteronom': 'Deuteronomy', 'deuteronomium': 'Deuteronomy', 'deutron': 'Deuteronomy', 'numeri': 'Numbers', 'thren': 'Lamentations',
   '1 reg': 'I Kings', '2 reg': 'II Kings', 'i reg': 'I Kings', 'ii reg': 'II Kings', '1 sch': 'I Samuel', '2 sch': 'II Samuel',
   // Apokryphen und Pseudepigraphen (eigene Texte in Safran)
+  'jub': 'Book of Jubilees', 'jubil': 'Book of Jubilees', 'jubilees': 'Book of Jubilees', 'jubiläen': 'Book of Jubilees', 'sib or': 'Die Sibyllinischen Orakel', 'sib. or': 'Die Sibyllinischen Orakel', 'sib.or': 'Die Sibyllinischen Orakel', 'or sib': 'Die Sibyllinischen Orakel', 'sib': 'Die Sibyllinischen Orakel',
+  '1 en': 'Das Buch Henoch', '1 enoch': 'Das Buch Henoch', 'i en': 'Das Buch Henoch', 'i enoch': 'Das Buch Henoch', 'äth hen': 'Das Buch Henoch',
   'weish': 'The Wisdom of Solomon', 'tob': 'Book of Tobit', 'sir': 'Ben Sira', 'bar': 'Das Buch Baruch', 'hen': 'Das Buch Henoch', 'henoch': 'Das Buch Henoch', 'judith': 'Book of Judith',
   '1 makkab': 'The Book of Maccabees I', 'i makkab': 'The Book of Maccabees I', '1 makk': 'The Book of Maccabees I', 'i makk': 'The Book of Maccabees I', '1 macc': 'The Book of Maccabees I',
   '2 makkab': 'The Book of Maccabees II', 'ii makkab': 'The Book of Maccabees II', '2 makk': 'The Book of Maccabees II', 'ii makk': 'The Book of Maccabees II', '2 macc': 'The Book of Maccabees II' }).forEach(([k, v]) => { if (!ALIAS.has(k)) ALIAS.set(k, v); });
@@ -211,6 +213,34 @@ function josephus(text, matches) {
       matches.push({ s: m.index, e: m.index + m[0].length, ref: `${title} ${b}:${c}` + (p ? ':' + p : ''), book: title, nolast: true });
     }
   }
+}
+// Philo (Open Greek Corpus, Paragraphen nach Cohn/Wendland): „Flacc. 122“, „Legat. 132“, „Mos. 2:216“, „Spec. 3.67“, „spec. leg. 3, 67“, „Philo, Decal. 51“
+const PHILO = [['Opif|De opificio mundi', 'Philo: De Opificio Mundi'], ['Leg\\.?\\s*All|Legum allegoriae|All', 'Philo: Legum Allegoriarum Libri I-Iii', 3], ['Cher|De cherubim', 'Philo: De Cherubim'],
+  ['Sacr', 'Philo: De Sacrificiis Abelis Et Caini'], ['Det', 'Philo: Quod Deterius Potiori Insidiari Soleat'], ['Post', 'Philo: De Posteritate Caini'], ['Gig', 'Philo: De Gigantibus'],
+  ['Deus|Immut', 'Philo: Quod Deus Sit Immutabilis'], ['Agr', 'Philo: De Agricultura'], ['Plant', 'Philo: De Plantatione'], ['Ebr', 'Philo: De Ebrietate'], ['Sobr', 'Philo: De Sobrietate'],
+  ['Conf', 'Philo: De Confusione Linguarum'], ['Migr', 'Philo: De Migratione Abrahami'], ['Her|Rer\\.?\\s*Div\\.?\\s*Her|Quis rerum divinarum heres sit', 'Philo: Quis Rerum Divinarum Heres Sit'],
+  ['Congr', 'Philo: De Congressu Eruditionis Gratia'], ['Fug', 'Philo: De Fuga Et Inventione'], ['Mut', 'Philo: De Mutatione Nominum'], ['Somn', 'Philo: De Somniis (Lib. I-Ii)', 2],
+  ['Abr|De Abrahamo', 'Philo: De Abrahamo'], ['Ios|Jos|De Josepho', 'Philo: De Josepho'], ['Mos|Vit\\.?\\s*Mos|De vita Mosis', 'Philo: De Vita Mosis (Lib. I-Ii)', 2],
+  ['Decal|De Decalogo', 'Philo: De Decalogo'], ['Spec\\.?(?:\\s*Leg)?|De specialibus legibus', 'Philo: De Specialibus Legibus (Lib. I-Iv)', 4], ['Virt|De Virtutibus', 'Philo: De Virtutibus'],
+  ['Praem|Exsecr', 'Philo: De Praemiis Et Poenis + De Exsecrationibus'], ['Prob|Quod omnis probus', 'Philo: Quod Omnis Probus Liber Sit'], ['Contempl|Vit\\.?\\s*Cont|De vita contemplativa', 'Philo: De Vita Contemplativa'],
+  ['Aet|De aeternitate mundi', 'Philo: De Aeternitate Mundi'], ['Flacc|In Flaccum', 'Philo: In Flaccum'], ['Legat|Leg\\.?\\s*(?:ad\\s*)?Gai|Legatio(?: ad Gaium)?', 'Philo: Legatio Ad Gaium']];
+// Kurzformen, die auch anderes bedeuten (Mos, Jos, Her, Det, Post, Deus, All, Abr, Conf, Fug, Mut, Prob, Aet …), nur nach „Philo“ im selben Zitat
+const PH_SAFE = /^(Opif|Cher|Sacr|Gig|Agr|Plant|Ebr|Sobr|Migr|Congr|Somn|Decal|Spec|Virt|Praem|Exsecr|Contempl|Flacc|Legat|Leg\\.?\\s*All|Leg\\.?\\s*(?:ad\\s*)?Gai|Vit\\.?\\s*Mos|Vit\\.?\\s*Cont|Rer|Immut|De |In |Legatio|Quis|Quod|Legum)/i;
+const PH_RE = new RegExp('(?<![\\p{L}\\d])(Philo(?:n)?(?:,|\\s)\\s*)?(' + PHILO.map(x => x[0]).join('|') + ')\\.?,?\\s*(?:([IVX]{1,3}|[1-4])\\s*[.,:]\\s*)?(\\d{1,3})(?:\\s?[-–]\\s?\\d{1,3})?(?![\\d\\p{L}])', 'giu');
+const PH_ALT = PHILO.map(([a, t, n]) => [new RegExp('^(?:' + a + ')$', 'i'), t, n || 0]);
+function philo(text, matches) {
+  let m; PH_RE.lastIndex = 0;
+  while ((m = PH_RE.exec(text))) {
+    const ab = m[2].replace(/\\.$/, ''); if (!m[1] && !PH_SAFE.test(ab + ' ') && !/Philo/.test(text.slice(Math.max(0, m.index - 90), m.index))) continue;
+    const w = PH_ALT.find(([re]) => re.test(ab) || re.test(ab + '.')); if (!w) continue;
+    const books = w[2], bk = m[3] ? (/^[IVX]+$/i.test(m[3]) ? roman(m[3].toUpperCase()) : +m[3]) : 0, para = +m[4];
+    if (books && (!bk || bk > books)) continue; if (!books && bk) continue;
+    if (/\\d[.\\s]*$/.test(text.slice(Math.max(0, m.index - 3), m.index)) && !m[1]) continue; // „2. Mos. 21, 5“ = Exodus
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: w[1] + ' ' + (books ? bk + ':' : '') + para, book: w[1], nolast: true });
+  }
+  // Aristeasbrief: „Arist. 310“, „Ep. Arist. 49“, „Aristeas 310“
+  const AR = /(?<![\p{L}\d])(?:Ep\.?\s*|Let\.?\s*)?Arist(?:eas|\.)?\s*(\d{1,3})(?![\d\p{L}:,.]\d)/gu; AR.lastIndex = 0;
+  while ((m = AR.exec(text))) if (+m[1] <= 322) matches.push({ s: m.index, e: m.index + m[0].length, ref: 'Letter of Aristeas ' + m[1], book: 'Letter of Aristeas', nolast: true });
 }
 // Qumran (nichtbiblische Rollen): „1QS 6:1“, „1QS vi 1“, „CD 12,3“, „11QT 45:7“, „4Q251 1-2 4“ -> Abschnitt:Zeile im Safran-Buch (qumran-cols.js aus den ETCBC-Daten)
 let QC = null;
@@ -402,6 +432,7 @@ function rabbinic(text, matches) {
   jalkut(text, matches);
   josephus(text, matches);
   qumran(text, matches);
+  philo(text, matches);
   mekhilta(text, matches);
   RAB_RE.lastIndex = 0;
   while ((m = RAB_RE.exec(text))) {
@@ -491,6 +522,8 @@ function linkText(text, st) {
   }
   rabbinic(text, matches);
   maimonides(text, matches);
+  // Sibyllinen (Kautzsch): Abschnitt 1 = Proömium, 2–4 = Buch III–V; andere Bücher fehlen
+  for (let i = matches.length - 1; i >= 0; i--) { const x = matches[i], m = /^Die Sibyllinischen Orakel (\d+)(:.*)?$/.exec(x.ref || ''); if (!m) continue; const k = { 3: 2, 4: 3, 5: 4 }[m[1]]; if (k) x.ref = 'Die Sibyllinischen Orakel ' + k + (m[2] || ''); else matches.splice(i, 1); }
   matches.sort((a, b) => a.s - b.s || b.e - a.e);
   for (const x of matches) {
     if (x.s < i) continue; // Überlappung: erste gewinnt

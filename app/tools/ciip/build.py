@@ -447,6 +447,41 @@ for o in out:
   k=('HLE '+o['ch'],o['ref'] or o['raw'])
   if k in seenH: continue
   seenH.add(k); addref('HLE '+o['ch'],o['raw'],o['ref'],True); REFS[-1]['page']=o['page']
+# ---- IJO II und CPJ I–III: Zeilen mit Zuordnung zu Inschrift/Papyrus bzw. Einleitung (für Bibel, Josephus, Philo, Qumran) ----
+def _ijo2_lines():
+  L=open(os.path.join(SRC,'ijo2.txt'),encoding='utf8').read().split('\n')
+  H=re.compile(r'^\s{0,40}(\d(?: ?\d){0,2})\s{1,3}([A-ZÄÖÜ][^\d]{3,90})$')
+  cands=[(i,int(m.group(1).replace(' ',''))) for i,l in enumerate(L) if (m:=H.match(l)) and 1<=int(m.group(1).replace(' ',''))<=260]
+  keep=dict((i,n) for i,n in cands if i in chain(cands))
+  region='';rng=(0,0);cur=None;out=[]
+  for i,l in enumerate(L):
+    s2=re.sub(r'(?<=\w) (?=\w\b)','',l) if re.search(r'\b\w \w \w\b',l) else l
+    m=re.search(r'\d+\.\s*([A-ZÄÖÜ][\w ]+?)\s*\(Nr\.\s*(\d+)\s*[-–]\s*(\d+)\)',s2)
+    if m: region=m.group(1).strip(); rng=(int(m.group(2)),int(m.group(3)))
+    if i in keep:
+      cur=keep[i]; iid=f'IJO II {cur}'
+      INS.setdefault(iid,dict(c='IJO',vol='II',n=cur,site=region,site_en=region,title=re.sub(r'\s+',' ',H.match(l).group(2)).strip(),title_en='',date='',date_en=''))
+    if cur and rng[0]<=cur<=rng[1]: iid=f'IJO II {cur}'
+    else:
+      iid=f'IJO II Einl. {region or "Band"}'
+      INS.setdefault(iid,dict(c='IJO',intro=True,vol='II',site=region or 'Einleitung',site_en=region or 'Introduction',title='Einleitung',title_en='Introduction'))
+    out.append((iid,None,l))
+  return out
+def _cpj_lines(v,fn):
+  L=open(os.path.join(SRC,fn),encoding='utf8',errors='replace').read().split('\n'); cur=None;intro=f'CPJ {v} Einl.';out=[]
+  if v=='I': intro='CPJ I Prolegomena'
+  for l in L:
+    m=re.match(r'^\s*No\.?\s*(\d{1,3})([a-z])?\s*\.\s+(.+?)\s*$',l)
+    if m:
+      cur=int(m.group(1)); INS.setdefault(f'CPJ {cur}',dict(c='CPJ',vol=v,n=cur,site='',site_en='',title=m.group(3),title_en=m.group(3),date='',date_en=''))
+    ms=re.match(r'^\s*SECTION\s+([IVXL]+)\s*$',l)
+    if ms: cur=None; intro=f'CPJ {v} Einl. Abschnitt {ms.group(1)}'
+    iid=f'CPJ {cur}' if cur else intro
+    if not cur: INS.setdefault(iid,dict(c='CPJ',intro=True,vol=v,site='Prolegomena' if 'Prolegomena' in iid else ('Abschnitt '+iid.split()[-1] if 'Abschnitt' in iid else 'Einleitung'),site_en='Prolegomena' if 'Prolegomena' in iid else ('Section '+iid.split()[-1] if 'Abschnitt' in iid else 'Introduction'),title='Einleitung',title_en='Introduction'))
+    out.append((iid,None,l))
+  return out
+EXTRA_LINES=_ijo2_lines()+_cpj_lines('I','cpj1.txt')+_cpj_lines('II','cpj2.txt')+_cpj_lines('III','cpj3.txt')
+print('IJO II/CPJ I–III Zeilen:',len(EXTRA_LINES))
 # ---- Weitere Stellen: Bibel/Apokryphen (AutoRef), Josephus (Niese -> Whiston), Qumran (Kolumne -> Abschnitt) ----
 import subprocess,tempfile,gzip as _gz,bisect as _bis
 APP=os.path.join(HERE,'../../')
@@ -468,7 +503,7 @@ def niese(title,b,n):
 JT={'aj':'The Antiquities of the Jews','a.j.':'The Antiquities of the Jews','ant':'The Antiquities of the Jews','ant.':'The Antiquities of the Jews','antiquities':'The Antiquities of the Jews',
     'bj':'The War of the Jews','b.j.':'The War of the Jews','war':'The War of the Jews','bell':'The War of the Jews','bell.':'The War of the Jews',
     'c.ap.':'Against Apion','c. ap.':'Against Apion','cap':'Against Apion','c.a.':'Against Apion','ap.':'Against Apion','against apion':'Against Apion'}
-JRX=re.compile(r'(?<![A-Za-z])(AJ|A\.J\.|Ant\.?|Antiquities|BJ|B\.J\.|War|Bell\.?|C\.\s?Ap\.|C\.A\.|CAp|Against Apion)\s*([IVX]{1,5}|\d{1,2})[\s.,:]+(\d{1,4})(?:[.,:](\d{1,3}))?(?![\d])')
+JRX=re.compile(r'(?<![A-Za-z])(AJ|A\.J\.|(?i:ant)\.?|Antiquities|BJ|B\.J\.|War|(?i:bell)\.?|(?i:c\.\s?ap)\.|C\.A\.|CAp|Against Apion)\s*([IVX]{1,5}|\d{1,2})[\s.,:]+(\d{1,4})(?:[.,:](\d{1,3}))?(?![\d])')
 ROMV={'I':1,'V':5,'X':10,'L':50}
 def roman(x):
   v=0;p=0
@@ -516,7 +551,7 @@ def qum(x):
   return res
 import glob
 cnt=collections.Counter()
-LINES=[(MOVE.get(i,i),p,x) for i,p,x in LINES]
+LINES=[(MOVE.get(i,i),p,x) for i,p,x in LINES]+EXTRA_LINES
 for iid,pg,x in LINES:
   for raw,ref in jos(x)+qum(x):
     addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Josephus' if 'Jews' in ref or 'Apion' in ref else 'Qumran']+=1
@@ -526,7 +561,7 @@ for i,ref,raw in json.load(open(tmp+'/out.json')):
   iid,pg,_ln=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
   _p=_ln.find(raw)
   if _p>=0 and re.match(r'^[^;]{0,12}\b(LXX|Septuaginta|G)\b',_ln[_p+len(raw):]) and 'LXX' in _ln[_p+len(raw):_p+len(raw)+15]: raw+=' (LXX)'
-  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Bibel']+=1
+  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
 print('weitere Stellen (roh):',dict(cnt))
 # ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----
 def _cpj4_items():
@@ -601,6 +636,47 @@ for sec,bk,loc,tg in CPJ4_ITEMS:
       INS[iid]=dict(c='CPJ',vol='IV',n=d,site=prov.get(d,''),site_en=prov.get(d,''),title=toc.get(d,''),title_en=toc.get(d,''),date='',date_en='')
     addref(iid,raw,ref,True); REFS[-1]['o']=1; n4+=1
 print('CPJ IV, Register:',n4)
+# ---- JIGRE: Register der Quellen (Bibel, Apokryphen, Pseudepigraphen, Aristeas, Sibyllinen, Philo, Josephus) ----
+sys.path.insert(0,HERE); import jigre_index as _JI
+_JH=_JI.heads(os.path.join(SRC,'jigre.txt'))
+PHJ=[(r'^A.?6?r\.?$|^Abr\.?$','Philo: De Abrahamo',0),(r'^Cher','Philo: De Cherubim',0),(r'^DetPot','Philo: Quod Deterius Potiori Insidiari Soleat',0),(r'^(Flacc|Place)','Philo: In Flaccum',0),
+ (r'^Heres','Philo: Quis Rerum Divinarum Heres Sit',0),(r'^Jos\.','Philo: De Josepho',0),(r'^Leg\.?\s?All','Philo: Legum Allegoriarum Libri I-Iii',3),(r'^(Leg|Z\.eg|Le\^)\.','Philo: Legatio Ad Gaium',0),
+ (r'^(V\.)?(Mos|A/os)\.','Philo: De Vita Mosis (Lib. I-Ii)',2),(r'^Opif','Philo: De Opificio Mundi',0),(r'^Post','Philo: De Posteritate Caini',0),(r'^Praem','Philo: De Praemiis Et Poenis + De Exsecrationibus',0),
+ (r'^(Somn|5omtt)','Philo: De Somniis (Lib. I-Ii)',2),(r'^SpecLeg','Philo: De Specialibus Legibus (Lib. I-Iv)',4),(r'^(Virt|Vtrt|Vir\^)','Philo: De Virtutibus',0)]
+nj=0
+for sec,bk,loc,tg in _JI.parse(os.path.join(SRC,'jigre.txt')):
+  ref=None; raw=f'{bk} {loc}'
+  if sec in ('ot','apoc','pseud') and bk in _JI.OT:
+    l=_JI.fixroman(loc); m=re.match(r'^([ivxlc]+)\s*(?:\(([ivxlc]+)\))?\s*(\d+)(?:-(\d+))?',l)
+    if m:
+      ch=_JI.rom(m.group(2) if (m.group(2) and bk=='Psalms') else m.group(1)); v=int(m.group(3))
+      ref=f'{_JI.OT[bk]} {ch}:{v}'+(f'-{m.group(4)}' if m.group(4) and int(m.group(4))>v else '')
+  elif sec=='jewish' and bk=='Letter of Aristeas':
+    m=re.match(r'^(\d+)',loc); ref=f'Letter of Aristeas {m.group(1)}' if m else None
+  elif sec=='jewish' and bk and bk.startswith('Sibyl'):
+    m=re.match(r'^([ivx]+)\s+(\d+)',_JI.fixroman(loc)); k={3:2,4:3,5:4}.get(_JI.rom(m.group(1))) if m else None
+    ref=f'Die Sibyllinischen Orakel {k}:{m.group(2)}' if k else None
+  elif sec=='jewish' and bk=='Philo':
+    for rx,t,nb in PHJ:
+      if re.match(rx,loc):
+        rest=re.sub(rx,'',loc).strip(' .'); m=re.match(r'^(?:([ivx]+)\s+)?(\d+)',_JI.fixroman(rest))
+        if m and (bool(nb)==bool(m.group(1))): ref=f'{t} '+(f'{_JI.rom(m.group(1))}:' if nb else '')+m.group(2)
+        break
+  elif sec=='jewish' and bk in ('lUS','JOSEPHUS','Josephus'):
+    raw='Josephus, '+loc
+    l=re.sub(r'^(An\^|Aa\^|Ani\.|Atti\.|Ant)\.?','Ant.',loc); l=re.sub(r'^(B\.t/\.|S \. J \.|B\.J\.)','B.J.',l)
+    m=re.match(r'^(Ant\.|B\.J\.)\s*([ivxlcIVXLC ]+?)\s*(\d+)',l)
+    if m:
+      t='The Antiquities of the Jews' if m.group(1)=='Ant.' else 'The War of the Jews'; b=_JI.rom(_JI.fixroman(m.group(2)).replace(' ',''))
+      w=niese(t,b,int(m.group(3))); ref=f'{t} {w}' if w else None
+  if not ref: continue
+  for n in tg:
+    iid=f'JIGRE {n}'
+    if iid not in INS:
+      pl,da,kd=_JH.get(n,('','',''))
+      INS[iid]=dict(c='JIGRE',n=n,site=pl,title=kd or 'Inschrift',date=da,new=True)
+    addref(iid,raw,ref,True); REFS[-1]['o']=1; nj+=1
+print('JIGRE, Register:',nj)
 # doppelte Stellen (z. B. aus beiden Idumäa-Dateien) nur einmal
 _seen=set();_u=[]
 for r in REFS:
@@ -687,7 +763,9 @@ miss=[k for k in INS if k not in KW and k in _rab]
 if miss: print('ohne Stichwort (mit rabbinischen Stellen):',miss)
 print('Einträge nur mit Bibel/Josephus/Qumran:',sum(1 for k in INS if k not in _rab))
 for k,v in INS.items():
-  if v['c']=='JIGRE':
+  if v['c']=='JIGRE' and v.get('new'):
+    ins[k]=dict(c='JIGRE',n=v['n'],site=v['site'],t=v['title'],date=v['date'])
+  elif v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
   elif v['c'] in ('JIWE','CPJ','IJO') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
   elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
