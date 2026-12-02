@@ -196,7 +196,8 @@ function create(host) {
   }
   function entryHtml(id, here, { verse = true } = {}) {
     const x = insOf(id), p = here[0] && parse(here[0][0]);
-    const vs = verse && p && p.b != null ? `<a class="anV" data-v="${esc(sectionVerse(p))}" title="${esc(t('Zum Vers springen'))}">${esc(sectionVerse(p).replace('-', '–'))}</a>` : '';
+    const sv = verse && p && p.b != null ? sectionVerse(p) : '', svShow = sv && /^\d+$/.test(sv) && p.b2 > p.b ? sv + '–' + (+sv + p.b2 - p.b) : sv.replace('-', '–'); // „4:1-3“ zeigt 1–3, springt zu 1
+    const vs = sv ? `<a class="anV" data-v="${esc(sv)}" title="${esc(t('Zum Vers springen'))}">${esc(svShow)}</a>` : '';
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
