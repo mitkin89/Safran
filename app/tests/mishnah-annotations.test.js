@@ -40,7 +40,7 @@ test('every annotated Kaufmann word is found at its position in each Digital-Mis
    for(const [i,[w]]of Object.entries(u.w)){assert.equal(cons(words[i]),cons(w),e.title+' '+ref+' #'+i);marked++;}
   }
  }
- assert.equal(editions,52);assert.ok(marked>5000,String(marked));
+ assert.equal(editions,75);assert.ok(marked>5000,String(marked));
 });
 
 test('overwrite corrections no longer split a word; the original TEI keeps the overwrite',()=>{

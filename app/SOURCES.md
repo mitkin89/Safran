@@ -84,8 +84,10 @@ Seder Nashim (Yevamot to Kiddushin, fol. 84v–126v, 30 image-pointing tractates
 
 Seder Nezikin (Bava Kamma to Horayot, fol. 128r–175r, 40 image-pointing tractates in all) follows the same procedure as Nashim: 79,381 vowel signs, with dagesh and shin/sin dots where two of three readings agree. The word locations (`sources/kaufmann-nezikin-word-locations.json.gz`) come from the page breaks in the Digital Mishnah TEI (S07326) and the Kaufmann witness words. Safran has no candidate analyses for Nezikin yet; word cards there come only from Ma’agarim forms and lemmas checked against the image pointing.
 
-The image-pointing Kaufmann edition is the reading line of the interlinear view in all 40 Zeraim, Moed, Nashim and Nezikin
-tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
+Seder Kodashim and Seder Tohorot (Zevachim to Oktzin, fol. 175v–286r, 63 image-pointing tractates in all) follow the same procedure. AlHaTorah’s Kaufmann text ends with Kodashim, so in Tohorot a vowel is taken only where a model reading agrees with Accordance (in Zeraim and Moed such readings were right 417 of 447 times at the reviewer’s decisions). Word locations: `sources/kaufmann-kodashim-tahorot-word-locations.json.gz`. Keritot has no chapter 4 of its own in the manuscript.
+
+The image-pointing Kaufmann edition is the reading line of the interlinear view in all 63 tractates of the six orders
+(where the witness alignment exists): Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
 carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
 carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary
 engine (4,395 further forms). Candidates only, not reviewed. Builder:

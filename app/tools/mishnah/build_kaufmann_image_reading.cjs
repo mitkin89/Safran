@@ -41,7 +41,7 @@ function buildOne(root,slug){
  const {item,data:book}=loadBook(root,title),K=book.witnesses.K,B=donorFor(root,title),bsrc=B.sources[title];
  const units={},forms=[],chapters=[],index=new Map(),stats={words:0,tokens:0,carried:0,unaligned:0,noAnalysis:0,unitsWithoutPointing:0};
  const addForm=f=>{const k=f.key+'\u0000'+(f.donor??'');if(!index.has(k)){index.set(k,forms.length);const{donor,...g}=f;forms.push(g);}return index.get(k);};
- doc.text.forEach((chapter,ci)=>chapter.forEach((seg,mi)=>{
+ doc.text.forEach((chapter,ci)=>(chapter||[]).forEach((seg,mi)=>{
   if(seg==null)return; // a mishnah the manuscript does not have as a unit of its own (e.g. Sotah 9:4)
   const ref=(ci+1)+':'+(mi+1),u=K.units[ref];if(!u)throw new Error('No Digital Mishnah unit '+title+' '+ref);
   const pointed=[...String(seg).matchAll(/[א-ת□][א-ת\u0591-\u05c7□'’׳"]*/gu)].map(m=>m[0]);

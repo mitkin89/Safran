@@ -91,8 +91,9 @@ Seder Naschim (Jevamot bis Kidduschin, fol. 84v–126v, insgesamt 30 Traktate mi
 
 Seder Nesikin (Bava Kamma bis Horajot, fol. 128r–175r, insgesamt 40 Traktate mit Bild-Punktierung) folgt demselben Verfahren wie Naschim: 79.381 Vokalzeichen, Dagesch und Schin/Sin-Punkte, wo zwei der drei Lesungen übereinstimmen. Die Wortpositionen (`sources/kaufmann-nezikin-word-locations.json.gz`) stammen aus den Seitenwechseln im TEI der Digital Mishnah (S07326) und den Wörtern des Kaufmann-Zeugen. Für Nesikin hat Safran noch keine eigenen Bestimmungskandidaten; die Wortkarten stammen dort nur aus Ma’agarim-Formen und -Grundformen, geprüft an der Bild-Punktierung.
 
-Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 40 Traktaten von
-Seraim, Moed, Naschim und Nesikin die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
+Seder Kodaschim und Seder Toharot (Sevachim bis Okzin, fol. 175v–286r, insgesamt 63 Traktate mit Bild-Punktierung) folgen demselben Verfahren. AlHaTorahs Kaufmann-Text endet mit Kodaschim; in Toharot wird ein Vokal deshalb nur übernommen, wo eine Modelllesung mit Accordance übereinstimmt (in Zeraim und Moed waren solche Lesungen an den Entscheidungen des Bearbeiters 417 von 447 Mal richtig). Wortpositionen: `sources/kaufmann-kodashim-tahorot-word-locations.json.gz`. Keritot hat in der Handschrift kein eigenes Kapitel 4.
+
+Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 63 Traktaten der sechs Ordnungen die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
 stehen Wort für Wort darunter. Ihre Wörter haben Wortkarten mit Safrans eigenen Bestimmungsvorschlägen
 an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Safrans Regel- und
 Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:
