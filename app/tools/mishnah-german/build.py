@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
 """Source-preserving, explicitly provisional German–Kaufmann word alignment."""
-import collections,gzip,hashlib,html,json,math,pathlib,re,unicodedata
+import collections,gzip,hashlib,html,json,math,pathlib,re,unicodedata,sys
+P=pathlib.Path(__file__).resolve().parent;ROOT=P.parents[1]
+# Add editions using the frozen model without rewriting any existing word links.
+APPEND='--append-missing-versions' in sys.argv
+existing={}
+if APPEND:
+ import subprocess
+ existing=json.loads(subprocess.check_output(['node','-e',"const fs=require('fs'),vm=require('vm');let w={window:{}};vm.runInNewContext(fs.readFileSync('app/mishnah-german-catalog.js','utf8'),w);const out={};for(const [title,c] of Object.entries(w.window.MISHNAH_GERMAN_CATALOG)){let s={window:{}};vm.runInNewContext(fs.readFileSync('app/'+c.file,'utf8'),s);out[title]=s.window.MISHNAH_GERMAN_BOOKS[title];}process.stdout.write(JSON.stringify(out));"],cwd=ROOT.parent))
 from html.parser import HTMLParser
-P=pathlib.Path(__file__).parent;ROOT=P.parents[1]
 class Plain(HTMLParser):
  def __init__(self):super().__init__(convert_charrefs=True);self.stack=[];self.out=[]
  def handle_starttag(self,t,a):
@@ -57,7 +63,8 @@ for h,words in list(seed.items()):seed[h]={d for w in words for d in stems.get(s
 model=P/'sources/model.json.gz'
 modelKey=hashlib.sha256(json.dumps([{'units':{r:u['words'] for r,u in b['units'].items()},'versions':{k:v['text'] for k,v in b['versions'].items()}} for b in corpus],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()+json.dumps({h:sorted(v) for h,v in seed.items()},sort_keys=True).encode()+b'position-aware-mishnah-v2').hexdigest()
 cached=json.load(gzip.open(model,'rt')) if model.exists() else {}
-if cached.get('key')==modelKey:
+if APPEND and not cached.get('lex'):raise RuntimeError('Append requires the existing trained model; run the full build first')
+if APPEND or cached.get('key')==modelKey:
  lex=cached['lex']
 else:
  lex=collections.defaultdict(dict)
@@ -97,6 +104,7 @@ reviewFiles=[P/'reviewed-prefixes.json',*sorted(P.glob('context-review-*.json'))
 reviews={(x['title'],x['version'],x['ref']):x for f in reviewFiles for x in json.load(open(f))}
 hCounts=collections.Counter(h for hs,_,_,_ in samples for h in hs)
 for r in records:
+ if APPEND and r['key'] in existing.get(r['book']['title'],{}).get('versions',{}):continue
  hs,ds=r['hs'],r['ds'];groups=[]
  for j,(tok,d) in enumerate(zip(r['tokens'],ds)):
   anchors=[];confidence=0.
@@ -161,13 +169,19 @@ OUT=ROOT/'mishnah-german';OUT.mkdir(exist_ok=True);catalog={};summary={}
 for b in corpus:
  versions={}
  for key,v in b['versions'].items():
-  units=bybook[b['title']][key];versions[key]={k:v[k] for k in ['rel','versionTitle','label','textHash']};versions[key]['units']=units
+  units=existing[b['title']]['versions'][key]['units'] if APPEND and key in existing[b['title']]['versions'] else bybook[b['title']][key];versions[key]={k:v[k] for k in ['rel','versionTitle','label','textHash']};versions[key]['units']=units
   summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),contextReviewedUnits=sum(bool(u.get('contextReview')) for u in units.values()),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
  data={'title':b['title'],'witnessSha256':b['witnessSha256'],'versions':versions,'method':'Position-aware lexical probabilities with Safran Mishnah gloss candidates and own lexical seeds; automatic candidates and explicitly source-bound context reviews; group status is authoritative.'}
+ if APPEND:
+  original=existing[b['title']]
+  for key in original['versions']:
+   assert versions[key]==original['versions'][key], 'Append changed existing translation'
+  data={**original,'versions':versions}
  for (title,version,ref),review in reviews.items():
   if title==b['title']:
    for target,source in review.get('crossUnitSources',{}).items():data.setdefault('crossUnitSources',{})[target]=source
- (OUT/(b['slug']+'.js')).write_text('window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+json.dumps(b['title'])+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
  catalog[b['title']]={'file':'mishnah-german/'+b['slug']+'.js','versions':{k:{kk:vv for kk,vv in v.items() if kk!='units'} for k,v in versions.items()}}
+ if APPEND and set(versions)==set(existing[b['title']]['versions']):continue
+ (OUT/(b['slug']+'.js')).write_text('window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+json.dumps(b['title'])+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
 (ROOT/'mishnah-german-catalog.js').write_text('window.MISHNAH_GERMAN_CATALOG='+json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+';\n')
 (P/'coverage.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));(P/'lexicon.json').write_text(json.dumps(SEEDS,ensure_ascii=False,indent=2));print(json.dumps(summary),flush=True)

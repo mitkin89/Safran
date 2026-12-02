@@ -1,5 +1,7 @@
 # Kontextprüfung Seder Zeraim
 
+**Scope note (Sefaria Goldschmidt expansion):** this completed review covers the previously available 711 source units. The subsequently imported 598 Goldschmidt units in Peah–Bikkurim are not included; their word links remain automatic proposals pending context review. See `goldschmidt-zeraim-import.json` and the current audit output.
+
 Abgeschlossen am 2. Dezember 2026 durch Codex. Geprüft sind alle elf Traktate anhand der vorhandenen deutschen Haupttexte und der unveränderten Digital-Mishnah-Kaufmann-Wortfolge: **711/711 deutsche Quellabschnitte, 47.387 deutsche Wörter, 18.308 Wort-/Idiomgruppen**. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, nicht alleinige Autorschaft.
 
 | Traktat | Deutsche Quellabschnitte | Deutsche Wörter | Wörter in unsicheren Gruppen |

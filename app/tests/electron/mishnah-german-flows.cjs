@@ -23,8 +23,8 @@ module.exports=async({js,waitFor,book,win})=>{
  assert(await js("[...document.querySelectorAll('#rOut .mgi-cluster')].every(c=>{const words=[...c.querySelectorAll('.mgi-hebrew')].map(w=>w.getBoundingClientRect());return words.every((r,i)=>!i||words[i-1].left>=r.right-1);})"),'narrow layout never overlaps or compresses Hebrew source words');
  await win.setSize(1250,900);await new Promise(r=>setTimeout(r,200));
  fs.writeFileSync('/workspace/exports/mishnah-german-interlinear-preview.png',(await win.webContents.capturePage()).toPNG());
- await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Hoffmann in a tractate without Goldschmidt');
- assert.equal(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')"),false);
+ await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Mischnajot and new Sefaria Goldschmidt in Peah');
+ await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')",'new Goldschmidt translation visible');
  let chapters=0;
  const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];
  for(const title of scope.titles){
@@ -33,7 +33,9 @@ module.exports=async({js,waitFor,book,win})=>{
   for(let c=0;c<count;c++){
    await js(`{const s=document.querySelector('#rSection');s.value='${c}';s.dispatchEvent(new Event('change',{bubbles:true}));}`);
    await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
-   assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' has no unchecked German candidates');
+   const pendingGold=scope.pendingVersions?.goldschmidt?.includes(title);
+   assert(await js(pendingGold?"!document.querySelector('#rOut .mgi-piece.mgi-hoffmann.mgi-machine')":"!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
+   if(pendingGold)assert(await js("[...document.querySelectorAll('#rOut .mgi-piece[data-mgi-version=goldschmidt]')].every(p=>!p.classList.contains('mgi-reviewed'))"),'new Goldschmidt candidates are not labeled as reviewed');
    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
    assert(await js(`(()=>{for(const grid of document.querySelectorAll('#rOut .mgi-grid')){const b=window.MISHNAH_GERMAN_BOOKS[grid.dataset.mgiTitle];for(const [version,v]of Object.entries(b.versions)){if(!grid.querySelector('.mgi-cell.mgi-'+version))continue;const expected=window.MishnahGermanInterlinear.project(v,grid.dataset.mgiRef,b.crossUnitSources).groups,actual=[...grid.querySelectorAll('.mgi-piece[data-mgi-version="'+version+'"]')].sort((a,b)=>+a.dataset.mgiGroup-+b.dataset.mgiGroup);if(actual.length!==expected.length||actual.some((p,i)=>p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))return false;}}return true;})()`),title+' keeps every German group inline exactly once with its original source identity');
    if(title==='Mishnah Yevamot'&&c===0){

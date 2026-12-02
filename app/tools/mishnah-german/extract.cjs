@@ -12,7 +12,7 @@ for(const [title,cat] of Object.entries(C)){
  fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,JSON.stringify(deDoc));
  const heEntry=manifest.items.find(x=>x.title===title&&x.rel.includes('/he/'));
  manifest.items=manifest.items.filter(x=>x.rel!==rel);manifest.items.push({rel,title,heTitle:doc.heTitle,language:'English',kind:'de',versionTitle:doc.versionTitle,categories:heEntry?.categories||['Mishnah'],bytes:fs.statSync(dest).size,hash:crypto.createHash('sha1').update(fs.readFileSync(dest)).digest('hex')});
- const goldEntry=manifest.items.find(x=>x.title===title&&x.rel.includes('/de/')&&x.versionTitle.startsWith('Mischna aus dem Babylonischen Talmud,'));
+ const goldEntry=manifest.items.find(x=>x.title===title&&x.rel.includes('/de/')&&(x.versionTitle.startsWith('Mischna aus dem Babylonischen Talmud,')||x.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]'));
  const versions={hoffmann:{rel,versionTitle:doc.versionTitle,label:'Mischnajot',textHash:sha(JSON.stringify(doc.text)),text:doc.text}};
  if(goldEntry){const g=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled',goldEntry.rel)));versions.goldschmidt={rel:goldEntry.rel,versionTitle:g.versionTitle,label:'Goldschmidt',textHash:sha(JSON.stringify(g.text)),text:g.text};}
  output.push({title,slug:cat.slug,witnessSha256:K.sha256,units:Object.fromEntries(Object.entries(K.units).map(([ref,u])=>[ref,{words:u.words.map(w=>w.text),offsetText:u.offsetText,notes:u.annotations.filter(x=>x.tag==='add'&&x.attrs?.type==='comm').map(x=>[x.start,x.end])}])),versions});

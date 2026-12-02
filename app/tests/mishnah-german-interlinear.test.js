@@ -44,7 +44,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,37);assert.equal(units,6401);assert(reviewed>10);
+ assert.equal(gold,47);assert.equal(units,6999);assert(reviewed>10);
 });
 test('Changed or unavailable local German text never inherits the saved word links',async()=>{
  const title='Mishnah Berakhot',version={rel:'own/test.json',versionTitle:'German source',textHash:'expected',units:{}};
@@ -85,7 +85,7 @@ test('Numbering differences project only explicitly bound groups and preserve th
  assert.equal(JSON.stringify(v),before,'Projection never rewrites German or Kaufmann source');
 });
 
-for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')))test('The whole existing '+scope.name+' German scope has source-bound context reviews',()=>{
+for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')))test('The pinned reviewed '+scope.name+' German scope retains source-bound context reviews',()=>{
  const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-catalog.js'),'utf8'),raw);
  const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
  for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
@@ -93,7 +93,8 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
  for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===Number(seder))){
   tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
   const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const k=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K.units;
-  for(const v of Object.values(b.versions)){
+  for(const [version,v]of Object.entries(b.versions)){
+   if(scope.pendingVersions?.[version]?.includes(title))continue;
    const seen=new Set(),targets=new Set([...Object.keys(k),...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
    for(const target of targets){
     const projected=M.project(v,target,b.crossUnitSources);assert(projected,title+' '+target+' Kaufmann unit needs a source review binding');
@@ -104,6 +105,7 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
    assert.equal(seen.size,Object.values(v.units).reduce((n,u)=>n+u.groups.length,0),'Every German group displayed exactly once');
   }
   for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){
+   if(scope.pendingVersions?.[version]?.includes(title))continue;
    const key=[title,version,ref].join('|'),r=reviews.get(key);assert(r,'Missing source review '+key);assert(u.contextReview,'Review not applied '+key);assert.equal(u.status,'context-reviewed');
    assert.equal(u.groups.length,r.groups.length,key+' keeps reviewed phrase boundaries');
    u.groups.forEach((g,i)=>{const expected=r.groups[i];assert.equal(g.de,expected.de);assert.equal(g.status,expected.status||'reviewed');assert.equal(g.he.join(','),expected.he.join(','));assert.equal(g.heRef,expected.heRef);});
@@ -146,4 +148,22 @@ test('standalone German punctuation stays inline without an addition or uncertai
  const saved=JSON.stringify(unit),groups=M.displayPlan(unit);
  assert.equal(groups[1].placement,'punctuation');assert.equal(groups[2].placement,'punctuation');assert.equal(groups[3].placement,'addition');
  assert.deepEqual(groups.map(g=>g.de),unit.groups.map(g=>g.de));assert.deepEqual(groups[1].he,[]);assert.deepEqual(groups[1].displayHe,[0]);assert.equal(JSON.stringify(unit),saved);
+});
+
+test('Sefaria Goldschmidt Zeraim imports retain exact edition and main text without inventing context reviews',()=>{
+ const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-zeraim-import.json'),'utf8'));
+ const pending=require('./fixtures/mishnah-german-sedarim.cjs')[1].pendingVersions.goldschmidt;
+ assert.deepEqual(records.map(x=>x.title),pending);let units=0;
+ for(const source of records){
+  const item=catalog[source.title],w={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,item.file),'utf8'),w);
+  const version=w.window.MISHNAH_GERMAN_BOOKS[source.title].versions.goldschmidt,doc=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled',version.rel),'utf8'));
+  assert.equal(version.versionTitle,'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');assert.equal(doc.license,'Public Domain');assert.equal(doc.sourceApi,source.sourceApi);
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),source.textSha256);assert.equal(version.textHash,source.textSha256);assert.equal(Object.keys(version.units).length,source.units);
+  for(const [ref,u]of Object.entries(version.units)){
+   assert(!u.contextReview);assert(!u.groups.some(g=>g.status==='reviewed'));assert(['machine','missing-hebrew-unit'].includes(u.status));
+   const projected=M.project(version,ref);assert(projected);assert.equal(M.displayPlan(projected).map(g=>g.de).join(' '),u.text);
+   units++;
+  }
+ }
+ assert.equal(units,598);
 });
