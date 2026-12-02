@@ -74,13 +74,13 @@ def main(xlsxs,out,scope):
                     k=(m.group(3),cons(word))
                     if k in seen:continue
                     seen.add(k)
-                    entries.append({'title':'Mishnah '+title,'ref':ref,'word':cons(word),'wordId':int(m.group(3)),'url':m.group(4),'analyses':aa})
+                    entries.append({'title':title if title.startswith('Pirkei ') else 'Mishnah '+title,'ref':ref,'word':cons(word),'wordId':int(m.group(3)),'url':m.group(4),'analyses':aa})
     entries.sort(key=lambda e:(e['title'],[int(x) for x in e['ref'].split(':')],e['wordId']))
     doc={'version':1,'source':'Ma’agarim – Historical Dictionary Project, Academy of the Hebrew Language (Mishnah, MS Kaufmann); analyses looked up by the reviewer','scope':scope,'entries':entries}
     with open(out,'w',encoding='utf-8') as f:json.dump(doc,f,ensure_ascii=False,separators=(',',':'));f.write('\n')
     return len(entries)
 if __name__=='__main__':
     import os,argparse
-    ap=argparse.ArgumentParser();ap.add_argument('xlsx',nargs='+');ap.add_argument('--seder',default='moed',choices=['moed','zeraim'])
+    ap=argparse.ArgumentParser();ap.add_argument('xlsx',nargs='+');ap.add_argument('--seder',default='moed',choices=['zeraim','moed','nashim','nezikin','kodashim','toharot'])
     a=ap.parse_args();here=os.path.dirname(os.path.abspath(__file__))
     print(main(a.xlsx,os.path.join(here,'maagarim-%s-evidence.json'%a.seder),'Seder %s, words queued by Safran'%a.seder.capitalize()))
