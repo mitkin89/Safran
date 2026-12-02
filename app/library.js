@@ -3856,7 +3856,8 @@
         const list = (res && res.list) || [], by = new Map();
         for (const x of list) { if (!by.has(x.dictId)) by.set(x.dictId, { name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
         const CAP = 24;
-        const html = [...by.values()].map(d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`);
+        let openDicts = {}; try { openDicts = JSON.parse(localStorage.getItem('apDictsOpen') || '{}') || {}; } catch { /* egal */ } // aufgeklappte Wörterbücher (nach Name)
+        const html = [...by.values()].map(d => `<details class="apDic" data-dn="${esc(d.name)}"${openDicts[d.name] ? ' open' : ''}><summary class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></summary><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></details>`);
         apSet('dicts', list.length, html.join(''));
       }).catch(() => { if (token === AP.token) apSet('dicts', 0, ''); });
     }
@@ -3951,6 +3952,7 @@
       if (b.isConnected && b.textContent === '▾') b.parentElement.insertAdjacentHTML('afterend', `<div class="pv">${html}</div>`);
     }
   });
+  $('#apBody').addEventListener('toggle', e => { const d = e.target; if (!d.matches || !d.matches('details.apDic')) return; let o = {}; try { o = JSON.parse(localStorage.getItem('apDictsOpen') || '{}') || {}; } catch { /* egal */ } if (d.open) o[d.dataset.dn] = 1; else delete o[d.dataset.dn]; try { localStorage.setItem('apDictsOpen', JSON.stringify(o)); } catch { /* egal */ } }, true); // aufgeklappte Wörterbücher merken
   $('#apBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.parentElement.classList.contains('off') || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/-.*$/, ''), true, false); });
   $('#apBody').addEventListener('mouseout', e => { const a = e.target.closest('a[data-ref]'); if (a && linksUI.hovApi && !a.contains(e.relatedTarget)) linksUI.hovApi.hide(); });
   $('#allPanel').addEventListener('scroll', () => linksUI.hovApi && linksUI.hovApi.hide(), { passive: true });
