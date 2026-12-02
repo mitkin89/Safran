@@ -14,8 +14,8 @@ function create(host) {
   const tuat = () => window.TUAT_DATA || { t: {}, c: {}, r: {} };
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
-    if (data() && window.ANET_SITES && window.TUAT_SITES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -34,7 +34,23 @@ function create(host) {
     return [...by.values()];
   }
   function siteButtons(cosIds=[],tuIds=[]){
-    return textSites(cosIds,tuIds).map(p=>'<button type="button" class="anSite" data-an-site="'+esc(JSON.stringify({n:p.name+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}))+'" title="'+esc(I18N.t('Diesen Fundort auf der Karte zeigen'))+'">📍 '+esc(p.name)+(p.uncertain?' ?':'')+'</button>').join(' ');
+    return textSites(cosIds,tuIds).map(p=>'<button type="button" class="anSite" data-an-site="'+esc(JSON.stringify({n:p.name+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}))+'" title="'+esc(I18N.t('Diesen Fundort auf der Karte zeigen'))+'">📍 '+esc(p.name)+(p.uncertain?' ?':'')+'</button>').join(' ')+siteSources(cosIds,tuIds);
+  }
+  function siteSources(cosIds=[],tuIds=[]){
+    const data=window.ANET_SITE_SOURCES;if(!data)return '';
+    const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);
+    for(const id of tuIds){
+      if(data.tuat[id])entries.push(data.tuat[id]);
+      else for(const cos of tuText(id)?.[7]||[])if(data.cos[cos])entries.push(data.cos[cos]);
+    }
+    if(!entries.length)return '';
+    const links=new Map();let incomplete=false;
+    for(const entry of entries){incomplete ||= !!entry.missing.length;for(const link of entry.links){const old=links.get(link.url);if(!old||old.kind==='edition'&&link.kind==='findspot')links.set(link.url,link);}}
+    const headings={findspot:'Fundortnachweis',edition:'Textedition / Katalog',research:'Weitere Literatur',coordinates:'Koordinatenquelle'};
+    return '<details class="anSources"><summary>'+esc(I18N.t('Quellen zur Ortszuordnung'))+'</summary>'+(incomplete?'<p class="muted">'+esc(I18N.t('Für mindestens einen Fundort fehlt noch ein konkreter Objekt- oder Katalognachweis. Koordinatenquellen belegen nur den Ort.'))+'</p>':'')+Object.entries(headings).map(([kind,label])=>{
+      const rows=[...links.values()].filter(x=>x.kind===kind);if(!rows.length)return '';
+      return '<div class="anSourceGroup"><b>'+esc(I18N.t(label))+'</b><ul>'+rows.map(x=>'<li><a class="anExt" href="'+esc(x.url)+'" data-url="'+esc(x.url)+'">'+esc(x.label)+' ↗</a>'+(x.provenience?' <small>'+esc(x.provenience)+'</small>':'')+'</li>').join('')+'</ul></div>';
+    }).join('')+'</details>';
   }
   // Kapitel des aktuellen Abschnitts: „Genesis 1“ oder null (nur Bücher des Tanach mit Kapitelzählung)
   function chapterKey() {
@@ -90,7 +106,7 @@ function create(host) {
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
   // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
-  const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org|archive\.org)\//;
+  const EXT = { test: url => window.AnetExternal.allowed(url) };
   const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
   const tuSeries = b => /^TUAT\.NF/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Neue Folge') : /^TUAT EL/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Ergänzungslieferung') : I18N.t('Texte aus der Umwelt des Alten Testaments');
     const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
@@ -298,7 +314,7 @@ function create(host) {
     if (before) before(); host.setCmtRow(row.dataset.l); return true;
   }
   $('#anBody').addEventListener('click', e => {
-    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(x.dataset.url); return; }
+    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(window.AnetExternal.current(x.dataset.url)); return; }
     const a = e.target.closest('.anV'); if (a) { gotoVerse(a.dataset.v); return; }
     const ar = e.target.closest('button.anA[data-art]'); if (ar) { art = art === ar.dataset.art ? '' : ar.dataset.art; render(); return; }
     const cp = e.target.closest('.anCp'); if (cp) { navigator.clipboard.writeText(cp.dataset.cp).then(() => { cp.textContent = '✓'; setTimeout(() => { cp.textContent = '⧉'; }, 1200); }, () => {}); return; }
@@ -310,6 +326,7 @@ function create(host) {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
   return {
     open, render, available, overview, load, gotoVerse,
+    openExternal(url){if(EXT.test(url))window.api?.openExternal?.(window.AnetExternal.current(url));},
     refresh() { syncButton(); if (!$('#anetPanel').hidden) { if (!available()) $('#anetPanel').hidden = true; else render(); } },
     select() { if (!$('#anetPanel').hidden && !catalog) { if (!whole) render(); else mark(host.verseOf(host.cmtRow)); } },
   };

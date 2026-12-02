@@ -14,6 +14,12 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu a.anExt')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org');
  assert(await js("window.TUAT_DATA.s['3.46'].d[0][1]==='n69'"),'Sachau 1911: Passahbrief S. 36');
+ // The UI separates provenance evidence from coordinate references and discloses gaps.
+ await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
+ await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
+ assert(await js("/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'Missing object-level provenance is disclosed');
+ assert(await js("[...document.querySelectorAll('#anBody .anSources a')].some(a=>a.dataset.url.includes('cdli.earth/artifacts/'))"),'Exact public catalogue records are linked');
+ assert(await js("[...document.querySelectorAll('#anBody .anSources a')].every(a=>a.href.startsWith('https://'))"),'Source links are usable HTTPS URLs');
  // Individual pin opens just the entry’s findspot.
  await waitFor("document.querySelector('#anBody [data-an-site]')",'Individual findspot pin');
  const pin=await js("JSON.parse(document.querySelector('#anBody [data-an-site]').dataset.anSite)");

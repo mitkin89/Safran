@@ -3535,3 +3535,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 
 .anSite { font:inherit; font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; }
 .anSite:hover { background:var(--card); }
+
+.anSources { margin:6px 0; font-size:.9em; }
+.anSources > summary { cursor:pointer; color:var(--accent); }
+.anSourceGroup { margin:8px 0; }
+.anSourceGroup ul { margin:4px 0; padding-inline-start:22px; }
+.anSourceGroup li { overflow-wrap:anywhere; }
