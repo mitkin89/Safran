@@ -1481,6 +1481,9 @@
     if (book && !partSel && !groups.some(x => titleHit(x.title, book))) {
       const k = String(m[1]).lastIndexOf(',');
       if (k > 0) { const base = normT(m[1].slice(0, k)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k + 1).trim().toLowerCase(); book = base; } }
+      // zweistufiger Knoten („Sifra, Kedoshim, Chapter 11:8“): Buch vor dem ersten Komma, Abschnitt „Kedoshim › Chapter 11“, Zeile 8
+      const k1 = String(m[1]).indexOf(',');
+      if (!nodeSel && k1 > 0 && k1 !== k) { const base = normT(m[1].slice(0, k1)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k1 + 1).trim().toLowerCase().replace(/\s*,\s*/g, ' › '); book = base; } }
     }
     let g = view && view.group;
     if (book) {
@@ -1502,7 +1505,9 @@
     }
     if (nodeSel) { // Teil eines komplexen Werks: Abschnitt „Teil“ (Zeile n) oder „Teil › n“ (Zeile verse)
       const lo = s => s.label.toLowerCase();
-      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
+      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' ' + num);
+      if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(verse); return true; }
+      ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(tri && verse ? verse + ':' + tri[2] : verse); return true; } // Kommentar „Teil 27:45:1“: Zeile „45:1“
       ix = view.sections.findIndex(s => lo(s) === nodeSel);
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(num); return true; }

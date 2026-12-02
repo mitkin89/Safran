@@ -561,7 +561,7 @@ for i,ref,raw in json.load(open(tmp+'/out.json')):
   iid,pg,_ln=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
   _p=_ln.find(raw)
   if _p>=0 and re.match(r'^[^;]{0,12}\b(LXX|Septuaginta|G)\b',_ln[_p+len(raw):]) and 'LXX' in _ln[_p+len(raw):_p+len(raw)+15]: raw+=' (LXX)'
-  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
+  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; REFS[-1]['ar']=1; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
 print('weitere Stellen (roh):',dict(cnt))
 # ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----
 def _cpj4_items():
@@ -706,6 +706,30 @@ for r in REFS:
   x=jt_folio(r['raw'])
   if x: r['ref']=x; nf+=1
 print('Jeruschalmi-Blätter aufgelöst:',nf)
+# ---- Septuaginta-Zählung: „Ps 21,5 (LXX)“ zitiert griechisch (= hebr. Ps 22:5); AutoRef rechnet selbst um, die übrigen Quellen hier ----
+_lx=[r for r in REFS if r['ref'] and not r.get('ar') and re.search(r'\bLXX\b|Septuag',r['raw'])]
+if _lx:
+  _t2=tempfile.mkdtemp(); json.dump([r['ref'] for r in _lx],open(_t2+'/l.json','w'))
+  _o=subprocess.run(['node','-e',"const V=require(process.argv[1]);const a=require(process.argv[2]);console.log(JSON.stringify(a.map(r=>V.resolve(r,'grk').ref)))",os.path.join(HERE,'../../versemap.js'),_t2+'/l.json'],check=True,capture_output=True,text=True).stdout
+  _n=0
+  for r,x in zip(_lx,json.loads(_o)):
+    if x!=r['ref']: r['ref']=x; _n+=1
+  print('Septuaginta-Zählung umgerechnet:',_n,'von',len(_lx))
+# ---- von Hand aufgelöst: Stellen, die die Muster nicht treffen (Sifra nach Weiss: „parashah“ = Section, Kapitel = Chapter) ----
+HAND={'Sifre Deut Ki tetze 237':'Sifrei Devarim 237','Sifre Deut Ki tavo ’ 302':'Sifrei Devarim 302','Sifre Deut Shoftim 144':'Sifrei Devarim 144',
+  'Sifre Num Korakh 219':'Sifrei Bamidbar 119',  # Druckfehler: Korach = Piska 116–119; Horovitz S. 142 f. = Piska 119
+  'Sifra Akhrei mot 3:10':'Sifra, Acharei Mot, Chapter 3:10','Sifra Kedoshim 11:8':'Sifra, Kedoshim, Chapter 11:8','Sifra Emor 12':'Sifra, Emor, Chapter 12',
+  'Sifra BeHar 4:1':'Sifra, Behar, Section 4:1','Sifra Lev 1:1':'Sifra, Vayikra Dibbura DeNedavah, Section 1:1',
+  'Mekhilta deRashbi ad 19:1':'Mekhilta DeRabbi Shimon Ben Yochai 19:1','Avot de-Rabbi Nathan A 30:5':'Avot DeRabbi Natan 30',
+  'Midrash Echa Rabbati, Introduction no. 17':'Eikhah Rabbah, Petichta 17','yHag. 83,79':'Jerusalem Talmud Chagigah 3:6','b.Shabbat 16,121':'Shabbat 121a','1QS vi 1-2':'Community Rule (1QS) 6'}
+nh=0
+for r in REFS:
+  if not r['ref'] and r['raw'] in HAND: r['ref']=HAND[r['raw']]; nh+=1
+print('von Hand aufgelöst:',nh)
+# Versehen der Edition: „LXX Ps 24,1“ (CIIP 2470) zitiert „Die Erde ist des Herrn“ = hebr. Ps 24:1 (LXX 23:1)
+for r in REFS:
+  if r['ins']=='CIIP 2470' and r['raw']=='Ps 24,1': r['ref']='Psalms 24:1'
+REFS=[r for r in REFS if r['raw'] not in ('Mekhilta de 4','Mekhilta quotes Lev 20:21','Sifra ad 10c','Sifre passage on 449')]  # keine Stellenangaben (Satzbruchstücke)
 used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')

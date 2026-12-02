@@ -8293,7 +8293,7 @@
    217
   ],
   [
-   null,
+   "Jerusalem Talmud Chagigah 3:6",
    "CIIP 2807",
    "yHag. 83,79",
    254
@@ -8497,7 +8497,7 @@
    860
   ],
   [
-   null,
+   "Shabbat 121a",
    "CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)",
    "b.Shabbat 16,121",
    860
@@ -8785,7 +8785,7 @@
    null
   ],
   [
-   null,
+   "Community Rule (1QS) 6",
    "JIGRE 129",
    "1QS vi 1-2",
    null
@@ -9193,7 +9193,7 @@
    null
   ],
   [
-   null,
+   "Eikhah Rabbah, Petichta 17",
    "CPJ 519",
    "Midrash Echa Rabbati, Introduction no. 17",
    null
@@ -9511,7 +9511,7 @@
    46
   ],
   [
-   null,
+   "Sifrei Devarim 237",
    "HLE Regev",
    "Sifre Deut Ki tetze 237",
    46
@@ -9559,7 +9559,7 @@
    49
   ],
   [
-   null,
+   "Sifra, Acharei Mot, Chapter 3:10",
    "HLE Regev",
    "Sifra Akhrei mot 3:10",
    49
@@ -9571,7 +9571,7 @@
    49
   ],
   [
-   null,
+   "Sifrei Devarim 302",
    "HLE Regev",
    "Sifre Deut Ki tavo ’ 302",
    49
@@ -9589,7 +9589,7 @@
    50
   ],
   [
-   null,
+   "Sifrei Devarim 144",
    "HLE Regev",
    "Sifre Deut Shoftim 144",
    50
@@ -9607,7 +9607,7 @@
    51
   ],
   [
-   null,
+   "Sifrei Bamidbar 119",
    "HLE Regev",
    "Sifre Num Korakh 219",
    51
@@ -9763,7 +9763,7 @@
    91
   ],
   [
-   null,
+   "Sifra, Kedoshim, Chapter 11:8",
    "HLE Shemesh",
    "Sifra Kedoshim 11:8",
    92
@@ -9793,27 +9793,9 @@
    96
   ],
   [
-   null,
-   "HLE Shemesh",
-   "Mekhilta de 4",
-   96
-  ],
-  [
    "Yevamot 2a",
    "HLE Shemesh",
    "bYev 2a",
-   97
-  ],
-  [
-   null,
-   "HLE Shemesh",
-   "Mekhilta quotes Lev 20:21",
-   97
-  ],
-  [
-   null,
-   "HLE Shemesh",
-   "Sifra ad 10c",
    97
   ],
   [
@@ -10009,12 +9991,6 @@
    165
   ],
   [
-   null,
-   "HLE Fraade",
-   "Sifre passage on 449",
-   166
-  ],
-  [
    "Sifrei Bamidbar 82",
    "HLE Fraade",
    "Sifre Num 82",
@@ -10141,7 +10117,7 @@
    190
   ],
   [
-   null,
+   "Mekhilta DeRabbi Shimon Ben Yochai 19:1",
    "HLE Goodblatt",
    "Mekhilta deRashbi ad 19:1",
    202
@@ -10171,7 +10147,7 @@
    208
   ],
   [
-   null,
+   "Sifra, Vayikra Dibbura DeNedavah, Section 1:1",
    "HLE Adler",
    "Sifra Lev 1:1",
    208
@@ -10201,7 +10177,7 @@
    214
   ],
   [
-   null,
+   "Sifra, Emor, Chapter 12",
    "HLE Adler",
    "Sifra Emor 12",
    225
@@ -10267,7 +10243,7 @@
    237
   ],
   [
-   null,
+   "Sifra, Behar, Section 4:1",
    "HLE Ben David",
    "Sifra BeHar 4:1",
    237
@@ -10681,7 +10657,7 @@
    296
   ],
   [
-   null,
+   "Avot DeRabbi Natan 30",
    "HLE Stiebel",
    "Avot de-Rabbi Nathan A 30:5",
    296
@@ -16251,7 +16227,7 @@
    1
   ],
   [
-   "Psalms 21:5",
+   "Psalms 22:5",
    "CIIP 1153",
    "Ps 21,5 (LXX)",
    80,
@@ -16272,21 +16248,28 @@
    1
   ],
   [
-   "Psalms 28:3",
+   "Psalms 29:3",
    "CIIP 1174",
    "Ps 28,3 (LXX)",
    98,
    1
   ],
   [
-   "Psalms 137:7",
+   "Psalms 28:3",
+   "CIIP 1174",
+   "Psalm 28,3",
+   99,
+   1
+  ],
+  [
+   "Psalms 138:7",
    "CIIP 1175",
    "Ps 137,7 (LXX)",
    99,
    1
   ],
   [
-   "Psalms 71:5",
+   "Psalms 72:5",
    "CIIP 1175",
    "Ps 71,5 (LXX)",
    100,
@@ -16356,7 +16339,7 @@
    1
   ],
   [
-   "Psalms 92:5",
+   "Psalms 93:5",
    "CIIP 1348",
    "Ps 92,5 (LXX)",
    306,
@@ -16923,14 +16906,14 @@
    1
   ],
   [
-   "Psalms 22:1",
+   "Psalms 23:1",
    "CIIP 2327",
    "Ps 22,1 (LXX)",
    265,
    1
   ],
   [
-   "Psalms 92:5",
+   "Psalms 93:5",
    "CIIP 2327",
    "Ps 92,5 (LXX)",
    265,
@@ -16986,7 +16969,7 @@
    1
   ],
   [
-   "Psalms 64:5",
+   "Psalms 65:5",
    "CIIP 2536",
    "Ps 64,5 (LXX)",
    531,
@@ -17098,7 +17081,7 @@
    1
   ],
   [
-   "Psalms 79:5",
+   "Psalms 80:5",
    "CIIP IV/1 Einl. Ḥadid (Adida, mod. el-Ḥaditha)",
    "Ps 79,5",
    37,
@@ -17224,7 +17207,7 @@
    1
   ],
   [
-   "Psalms 41:2",
+   "Psalms 42:2",
    "CIIP IV/1 Einl. Na῾aran (Noorath, mod. ῾Ein ed-Duq, ῾Ein Duyuk)",
    "Ps 41,2",
    150,
@@ -17805,7 +17788,7 @@
    1
   ],
   [
-   "Psalms 117:19",
+   "Psalms 118:19",
    "CIIP 3229",
    "Ps 117,19",
    650,
@@ -17819,17 +17802,24 @@
    1
   ],
   [
-   "Psalms 36:8",
+   "Psalms 37:8",
    "CIIP 3272",
    "Ps 36,8",
    689,
    1
   ],
   [
-   "Psalms 120:7",
+   "Psalms 121:7",
    "CIIP 3287",
    "Ps 120,7",
    705,
+   1
+  ],
+  [
+   "Psalms 120:7",
+   "CIIP 3287",
+   "Ps 120,7",
+   706,
    1
   ],
   [
@@ -17847,7 +17837,7 @@
    1
   ],
   [
-   "Psalms 117:20",
+   "Psalms 118:20",
    "CIIP 3325",
    "Ps 117,20",
    761,
@@ -18071,7 +18061,7 @@
    1
   ],
   [
-   "Psalms 120:8",
+   "Psalms 121:8",
    "CIIP 3751",
    "Ps 120,8",
    1221,
@@ -18547,7 +18537,7 @@
    1
   ],
   [
-   "Psalms 117:19",
+   "Psalms 118:19",
    "CIIP 6004",
    "Ps 117,19",
    137,
@@ -18603,7 +18593,7 @@
    1
   ],
   [
-   "Psalms 90:1",
+   "Psalms 91:1",
    "CIIP 6037",
    "Ps 90,1",
    179,
@@ -18722,6 +18712,13 @@
    1
   ],
   [
+   "Psalms 33:6",
+   "CIIP 6107",
+   "Ps 32,6",
+   271,
+   1
+  ],
+  [
    "Genesis 1:6",
    "CIIP 6107",
    "Gen 1,6",
@@ -18736,14 +18733,14 @@
    1
   ],
   [
-   "Psalms 86:2",
+   "Psalms 87:2",
    "CIIP 6134",
    "Ps 86,2",
    301,
    1
   ],
   [
-   "Psalms 79:20",
+   "Psalms 80:20",
    "CIIP 6138",
    "Ps 79,20",
    307,
@@ -18995,7 +18992,7 @@
    1
   ],
   [
-   "Psalms 120:8",
+   "Psalms 121:8",
    "CIIP 6908",
    "Ps 120,8",
    1021,
@@ -19156,10 +19153,17 @@
    1
   ],
   [
-   "Psalms 117:20",
+   "Psalms 118:20",
    "CIIP 7570",
    "Ps 117,20",
    1725,
+   1
+  ],
+  [
+   "Psalms 121:8",
+   "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
+   "Ps 120,8",
+   1726,
    1
   ],
   [
@@ -22397,14 +22401,14 @@
    1
   ],
   [
-   "Deuteronomy 23:25",
+   "Deuteronomy 23:26",
    "CPJ 613",
    "Deut 23:25 (LXX)",
    null,
    1
   ],
   [
-   "Deuteronomy 23:25",
+   "Deuteronomy 23:26",
    "CPJ 610",
    "Deut 23:25-24:3 (LXX)",
    null,

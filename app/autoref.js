@@ -489,6 +489,17 @@ function maimonides(text, matches) {
 }
 // text: reiner Text (nach dem Entfernen der Tags); st.last: zuletzt genannte Schrift (für „ibid.“); st.trad: Zähltradition der Stellenangaben
 // ('heb' | 'eng' | 'lat' | 'grk', siehe versemap.js); st.vers === false schaltet die Umrechnung ab; st.note(Angabe, hebräische Stelle, Tradition): eigener Hinweistext
+// Septuaginta-Zählung: „Ps 21,5 (LXX)“, „LXX Ps 22,1“, „Ps. 28:3 LXX“ -> Stelle in griechischer Zählung, auf die hebräische umgerechnet (Ps 22:5, 23:1, 29:3)
+const LXX_PRE = /(?<![\p{L}])(?:LXX|Septuaginta|Sept\.|G)\s*$/u, LXX_POST = /^\s*(?:\((?:LXX|Septuaginta|Sept\.|G)\)|LXX\b)/u;
+function septuagint(text, matches) {
+  for (const x of matches) {
+    if (!x.book || x.ibid || x.trad) continue;
+    const post = LXX_POST.exec(text.slice(x.e, x.e + 16)), pre = !post && LXX_PRE.exec(text.slice(Math.max(0, x.s - 14), x.s));
+    if (pre && /G\s*$/.test(pre[0]) && !/(?:^|[\s(;,])G\s*$/.test(text.slice(Math.max(0, x.s - 3), x.s))) continue;
+    if (!post && !pre) continue;
+    x.trad = 'grk'; if (post) x.e += post[0].length;
+  }
+}
 // Targum-Zitate: „Targ. Onq. Gen 15:2“, „Tg. Ps.-J. Num 24:17“, „Targ Nev Isa 22:15“, „Targum Cant. 5,14“, „Targ.O. Ex. XXV, 39“, „Aramaic Targum to Ps 34,22“.
 // Die Bibelstelle ist schon erkannt; steht davor ein Targum-Hinweis, zeigt der Link auf das Targum (Sefaria-Titel) und hilfsweise (data-alt) auf den Vers,
 // bei dem in Safran Onkelos, Pseudo-Jonathan und Neofiti (ETCBC) als Spalten mitkommen.
@@ -547,6 +558,7 @@ function linkText(text, st) {
   }
   rabbinic(text, matches);
   maimonides(text, matches);
+  septuagint(text, matches);
   targum(text, matches);
   // Sibyllinen (Kautzsch): Abschnitt 1 = Proömium, 2–4 = Buch III–V; andere Bücher fehlen
   for (let i = matches.length - 1; i >= 0; i--) { const x = matches[i], m = /^Die Sibyllinischen Orakel (\d+)(:.*)?$/.exec(x.ref || ''); if (!m) continue; const k = { 3: 2, 4: 3, 5: 4 }[m[1]]; if (k) x.ref = 'Die Sibyllinischen Orakel ' + k + (m[2] || ''); else matches.splice(i, 1); }
@@ -556,7 +568,7 @@ function linkText(text, st) {
     if (x.ibid) { if (!st.last) continue; x.book = st.last; x.ref = st.last + ' ' + x.ref; }
     out.push(esc2(text.slice(i, x.s)));
     // Zählung: st.trad = Tradition, nach der dieser Text zitiert (Standard hebräisch); umgerechnete Stellen behalten die Angabe des Textes in data-oref
-    const r = VM && !x.nolast && st.vers !== false ? VM.resolve(x.ref, st.trad || 'heb') : null;
+    const r = VM && (!x.nolast || x.trad) && st.vers !== false ? VM.resolve(x.ref, x.trad || st.trad || 'heb') : null;
     if (r && r.from) out.push(`<a class="aref" data-sref="${esc(r.ref)}" data-oref="${esc(x.ref)}" data-vt="${r.from}" title="${esc((st.note || VM.note)(x.ref, r.ref, r.from))}">${esc2(text.slice(x.s, x.e))}</a>`);
     else if (x.tg) out.push(`<a class="aref" data-sref="${esc(x.ref)}"${x.alt !== x.ref ? ` data-alt="${esc(x.alt)}"` : ''} title="${esc(x.tg)}">${esc2(text.slice(x.s, x.e))}</a>`);
     else out.push(`<a class="aref" data-sref="${esc(x.ref)}" title="${esc(x.ref)}">${esc2(text.slice(x.s, x.e))}</a>`);

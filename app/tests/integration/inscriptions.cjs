@@ -173,6 +173,10 @@ console.log('inscription tab ok');
   assert.deepStrictEqual(refs('Targ Onq Gen 15:2; Tg. Ps.-J. Num 24:17; Targ Nev Isa 22:15; Targum Cant. 5,14; Targum on 1 Chron 16,39; Targ Neof Deut 32:4; Targ. Jer. II Gen 3:15; Gen 1:1'),
     ['Onkelos Genesis 15:2', 'Targum Jonathan on Numbers 24:17', 'Targum Jonathan on Isaiah 22:15', 'Aramaic Targum to Song of Songs 5:14', 'Targum of I Chronicles 16:39', 'Deuteronomy 32:4', 'Genesis 3:15', 'Genesis 1:1']);
   assert.ok(/data-alt="Isaiah 22:15"/.test(A.link('Targ Nev Isa 22:15', { last: '' })));
+  // Septuaginta-Zählung: „(LXX)“ dahinter oder „LXX“ davor -> hebräische Zählung
+  assert.deepStrictEqual(refs('Ps 21,5 (LXX); LXX Ps 22,1; Ps 28,3 LXX; Ps 28,3'), ['Psalms 22:5', 'Psalms 23:1', 'Psalms 29:3', 'Psalms 28:3']);
+  assert.ok(D.refs.some(r => r[1] === 'CIIP 1174' && r[0] === 'Psalms 29:3'));                     // „Ps 28,3 (LXX)“ im Kommentar
+  assert.ok(D.refs.some(r => r[0] === 'Sifra, Kedoshim, Chapter 11:8') && D.refs.some(r => r[0] === 'Sifrei Devarim 237'));
   const L = I;
   assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');
