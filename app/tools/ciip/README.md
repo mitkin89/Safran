@@ -20,6 +20,12 @@ Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die di
 
 Jeruschalmi-Stellen mit Blatt (Venedig = Krotoschin) werden über `app/yerushalmi-pages.js` in Kapitel:Halacha umgesetzt.
 
+Weitere Stellen (in den Daten mit 1 im fünften Feld markiert):
+- **Bibel und Apokryphen:** in CIIP und HLE über Safrans AutoRef (`autoref_bible.cjs`), in CPJ IV aus dem Register „Literary sources“.
+- **Josephus:** Niese-Paragraphen („AJ 15.417“) über `app/josephus-niese.js` (aus den Paragraphenzahlen im Clementz-Text) in Whistons
+  Buch:Kapitel:Abschnitt; dreiteilige Angaben gelten als Whiston.
+- **Qumran:** Kolumne bzw. Fragment über `app/qumran-cols.js` (aus den ETCBC-Daten, `tools/dss/cols.py`) in den Abschnitt des Safran-Buchs.
+
 Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
 Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Kapitel), Midrasch `Bereshit Rabbah a:b` usw.
 `T. Nazir 52a` (mit Blatt) ist Bavli. Jeruschalmi-Stellen nur mit Blatt (`jSota 19a`) bleiben unverlinkt.
@@ -31,4 +37,4 @@ Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten a
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
 
-Stand: 498 Verweise (469 verlinkt) zu 146 Einträgen: CIIP, JIGRE, CPJ I–IV, IJO II, JIWE, 14 Beiträge aus HLE.
+Stand: 1917 Verweise (1888 verlinkt) zu 469 Einträgen; davon 323 Einträge nur mit Bibel-, Josephus- oder Qumran-Stellen.

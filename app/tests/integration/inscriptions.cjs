@@ -13,8 +13,9 @@ const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
-  if (x.intro) { assert.ok(x.vol && x.k); continue; }
-  assert.ok(x.t && x.k && x.k_en, 'ohne Titel oder Stichwort: ' + id);
+  if (x.intro) { assert.ok(x.vol && (x.k || !D.refs.some(r => r[1] === id && !r[4]))); continue; }
+  assert.ok(x.t, 'ohne Titel: ' + id);
+  if (D.refs.some(r => r[1] === id && !r[4])) assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);
   if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
 }
@@ -31,7 +32,7 @@ for (const id of hle) assert.ok(/^\d+–\d+$/.test(D.ins[id].p) && D.ins[id].au,
 
 // CPJ IV
 assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && r[0] === 'Mishnah Tamid 5:1'));
-assert.strictEqual(Object.values(D.ins).filter(x => x.c === 'CPJ' && !x.intro && x.vol === 'IV').length, 12);
+assert.strictEqual(Object.entries(D.ins).filter(([id, x]) => x.c === 'CPJ' && !x.intro && x.vol === 'IV' && D.refs.some(r => r[1] === id && !r[4])).length, 12);
 assert.ok(D.refs.some(r => r[1] === 'CPJ I Prol. D' && r[0] === 'Tosefta Ketubot 4:9' && r[3] === 30));
 assert.ok(D.refs.some(r => r[1] === 'CPJ 421' && r[0] === 'Mishnah Kiddushin 4:2'));
 
@@ -39,6 +40,12 @@ assert.ok(D.refs.some(r => r[1] === 'CPJ 421' && r[0] === 'Mishnah Kiddushin 4:2
 assert.ok(D.refs.some(r => r[1] === 'IJO II 14' && r[0] === 'Pirkei Avot 6:2'));
 assert.ok(D.refs.some(r => r[2] === 'jSota 19a' && r[0] === 'Jerusalem Talmud Sotah 3:4'));
 assert.ok(D.refs.some(r => r[2] === 'j. Yebamoth 15a' && r[0] === 'Jerusalem Talmud Yevamot 15:3'));
+
+// Bibel, Josephus (Niese -> Whiston), Qumran (Kolumne -> Abschnitt)
+assert.ok(D.refs.some(r => r[1] === 'CIIP 2' && r[0] === 'The Antiquities of the Jews 15:11:5' && r[4]));   // AJ 15.417: Warninschrift am Soreg
+assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && /^Deuteronomy 6:4/.test(r[0] || '')));                     // Papyrus Nash: Schma
+assert.ok(D.refs.some(r => r[0] === 'Damascus Document (CD) 12:11'));
+assert.strictEqual(JSON.parse(JSON.stringify(I.parse('The War of the Jews 5:5:2'))).a, '5:5');
 
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
@@ -48,6 +55,7 @@ assert.strictEqual(I.parse('Jerusalem Talmud Yoma 8:7').a, '8:7');
 assert.strictEqual(I.normBook('Tosefta Megillah (Lieberman)'), 'Tosefta Megillah');
 
 const ids = (t, c, v) => [...new Set(I.hits(t, c, v).map(h => D.refs[h.i][1]))];
+assert.ok(ids('The Antiquities of the Jews', '15:11', 5).includes('CIIP 2'));
 // Trompetenblas-Inschrift: Mischna Sukka 5,5 und Schabbat 35b
 assert.ok(ids('Mishnah Sukkah', '5', 5).includes('CIIP 5'));
 assert.ok(!ids('Mishnah Sukkah', '5', 4).includes('CIIP 5'));
@@ -75,7 +83,7 @@ assert.ok(html[0].includes('data-ref="Tosefta Megillah 2:17"') && html[0].includ
 assert.ok(!html[0].includes('data-ref="Megillah 26a"'));                  // die eigene Stelle nicht noch einmal
 assert.ok(ui.overview('Tosefta Ketubot', '4', 9).some(h => /CPJ I<\/b> Prolegomena: Aramäische Ketubbot/.test(h) && /Bd\. I, S\. 30/.test(h)));
 assert.ok(ui.overview('Mishnah Sukkah', '4', 4).some(h => /📚 <b>Moshe Benovitz<\/b>/.test(h) && /hier S\./.test(h)));
-assert.strictEqual(ui.overview('Genesis', '1', 1).length, 0);
+assert.strictEqual(ui.overview('Mishnah Kinnim', '3', 1).length, 0);
 console.log('inscriptions ok');
 
 // Zeichen unter der Versnummer (jsdom, falls vorhanden)
@@ -136,7 +144,7 @@ if (JSDOM) {
   fi.value = 'Tefillin'; fi.dispatchEvent(new w.Event('input'));
   assert.ok(/Halakhah in Light of Epigraphy/.test(d.querySelector('#inBody').textContent) && /Adler/.test(d.querySelector('#inBody').textContent));
   // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
-  d.querySelector('#inAll').click(); host.view.group.title = 'Genesis'; host.view.sections[0].label = '1'; u.render();
+  d.querySelector('#inAll').click(); host.view.group.title = 'Mishnah Kinnim'; host.view.sections[0].label = '3'; u.render();
   assert.ok(d.querySelector('#inBody .inCat'));
 }
 console.log('inscription tab ok');

@@ -28,7 +28,7 @@ def mk(col,t,l):
   return None,True
 VOL={'jerusalem1':'I/1','jerusalem2':'I/2','middlecoast':'II','southcoast':'III','idumea1':'IV/1','idumea2':'IV/2','galil1':'V/1','galil2':'V/2'}
 hdrE=re.compile(r'^\s*(\d{1,4})\s{2,}| +')
-INS={};REFS=[]
+INS={};REFS=[];LINES=[]
 def addref(iid,raw,ref,ok):
   REFS.append(dict(ins=iid,raw=raw.strip(),ref=ref,ok=ok))
 seenI=set()
@@ -86,6 +86,7 @@ for vk in VOL:
       vol=VOL[vk]; iid=f'CIIP {vol} Einl. {siteAt[i] or ("Jerusalem" if vol.startswith("I/") else "Band")}'
       INS.setdefault(iid,dict(c='CIIP',intro=True,vol=vol,site=siteAt[i],title='Einleitung zu '+(siteAt[i] or ('Jerusalem' if vol.startswith('I/') else 'Bandeinleitung'))))
     else: iid=f'CIIP {num[i]}'
+    LINES.append((iid,pr.get(p),x))
     found=[]
     for m in rx1.finditer(x):
       col=PRE.get(m['p'].rstrip('.').lower())
@@ -396,6 +397,7 @@ for pi,pg in enumerate(pages):
   if not num or num<17: continue
   ch=max(i for i,(p,_) in enumerate(CH) if p<=num)
   for x in pg.split('\n'):
+    LINES.append(('HLE '+CH[ch][1],num,x))
     found=[]
     for m in rx1.finditer(x):
       col=PRE.get(m['p'].rstrip('.').lower())
@@ -445,6 +447,165 @@ for o in out:
   k=('HLE '+o['ch'],o['ref'] or o['raw'])
   if k in seenH: continue
   seenH.add(k); addref('HLE '+o['ch'],o['raw'],o['ref'],True); REFS[-1]['page']=o['page']
+# ---- Weitere Stellen: Bibel/Apokryphen (AutoRef), Josephus (Niese -> Whiston), Qumran (Kolumne -> Abschnitt) ----
+import subprocess,tempfile,gzip as _gz,bisect as _bis
+APP=os.path.join(HERE,'../../')
+def _jsdata(fn):
+  t=open(APP+fn,encoding='utf8').read(); i=t.index('const D = ')+10; return json.loads(t[i:t.index(';\n',i)])
+NIESE=_jsdata('josephus-niese.js'); QCOLS=_jsdata('qumran-cols.js')
+NIESE_KEYS={t:{} for t in NIESE}
+for t,m in NIESE.items():
+  for k in m:
+    b,n=k.split('.') if '.' in k else ('0',k); NIESE_KEYS[t].setdefault(b,[]).append(int(n))
+for t in NIESE_KEYS:
+  for b in NIESE_KEYS[t]: NIESE_KEYS[t][b].sort()
+def niese(title,b,n):
+  ks=NIESE_KEYS.get(title,{}).get(str(b))
+  if not ks: return None
+  i=_bis.bisect_right(ks,n)-1
+  if i<0: return None
+  return NIESE[title][f'{b}.{ks[i]}']
+JT={'aj':'The Antiquities of the Jews','a.j.':'The Antiquities of the Jews','ant':'The Antiquities of the Jews','ant.':'The Antiquities of the Jews','antiquities':'The Antiquities of the Jews',
+    'bj':'The War of the Jews','b.j.':'The War of the Jews','war':'The War of the Jews','bell':'The War of the Jews','bell.':'The War of the Jews',
+    'c.ap.':'Against Apion','c. ap.':'Against Apion','cap':'Against Apion','c.a.':'Against Apion','ap.':'Against Apion','against apion':'Against Apion'}
+JRX=re.compile(r'(?<![A-Za-z])(AJ|A\.J\.|Ant\.?|Antiquities|BJ|B\.J\.|War|Bell\.?|C\.\s?Ap\.|C\.A\.|CAp|Against Apion)\s*([IVX]{1,5}|\d{1,2})[\s.,:]+(\d{1,4})(?:[.,:](\d{1,3}))?(?![\d])')
+ROMV={'I':1,'V':5,'X':10,'L':50}
+def roman(x):
+  v=0;p=0
+  for ch in reversed(x.upper()):
+    c=ROMV[ch]; v=v-c if c<p else v+c; p=max(p,c)
+  return v
+def jos(x):
+  res=[]
+  for m in JRX.finditer(x):
+    t=JT.get(re.sub(r'\s+',' ',m.group(1).lower()).replace('. ','.'),None) or JT.get(m.group(1).lower().rstrip('.'))
+    if not t: continue
+    b=roman(m.group(2)) if re.fullmatch(r'[IVX]+',m.group(2)) else int(m.group(2))
+    if t=='Against Apion' and b>2 or b>20: continue
+    c=int(m.group(3)); d=m.group(4)
+    if d and c<=60: ref=f'{t} {b}:{c}:{int(d)}' if t!='Against Apion' else None   # Whiston: Buch, Kapitel, Abschnitt
+    else:
+      w=niese(t,b,c); ref=f'{t} {w}' if w else None                                     # Niese: Buch.Paragraph
+    if ref: res.append((m.group(0),ref))
+  return res
+# Qumran
+QSIG={'11QT':'11Q19','11QTa':'11Q19','11QTb':'11Q20','1QH':'1QHa','1QapGen':'1Q20','GenAp':'1Q20'}
+QRX=re.compile(r'(?<![A-Za-z0-9])(CD|1QS|1QM|1QHa|1QH|1QpHab|1QapGen|1Q\d{1,2}|11QTa?|11QTb|11Q\d{1,2}|4Q\d{2,3}[a-z]?)\s*(?:(?:frg?s?\.?|f)\s*)?(\d{1,3}(?:[-–]\d{1,3})?|[ivxlIVXL]{1,6})(?:\s+([ivx]{1,4}))?[\s:.,]+(\d{1,2})(?![\d:])')
+_QB={}
+def qbook(t):
+  if t not in _QB:
+    fs=glob.glob(APP+'bundled/own/'+t+'/he/*')
+    raw=_gz.open(fs[0]).read() if fs[0].endswith('.gz') else open(fs[0],'rb').read()
+    _QB[t]=json.loads(raw)['text']
+  return _QB[t]
+def qum(x):
+  res=[]
+  for m in QRX.finditer(x):
+    sig=QSIG.get(m.group(1),m.group(1)); e=QCOLS.get(sig)
+    if not e: continue
+    book,fr=e; c=m.group(2); sub=m.group(3) or ''
+    cn=str(roman(c)) if re.fullmatch(r'[ivxlIVXL]+',c) else c
+    cands=[cn,'f'+cn.replace('-','_').replace('–','_')+sub,'f'+cn.replace('-','_').replace('–','_'),'f'+cn+sub,cn+sub]
+    sec=next((fr[k] for k in cands if k in fr),None)
+    if not sec: continue
+    lines=qbook(book)[sec-1]; ln=m.group(4); j=None
+    for k,l in enumerate(lines,1):
+      mm=re.match(r'<b>(?:\S+ [^:<]+:)?([^<]+)</b>',l)
+      if mm and mm.group(1).strip()==ln: j=k;break
+    res.append((m.group(0),f'{book} {sec}:{j}' if j else f'{book} {sec}'))
+  return res
+import glob
+cnt=collections.Counter()
+LINES=[(MOVE.get(i,i),p,x) for i,p,x in LINES]
+for iid,pg,x in LINES:
+  for raw,ref in jos(x)+qum(x):
+    addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Josephus' if 'Jews' in ref or 'Apion' in ref else 'Qumran']+=1
+tmp=tempfile.mkdtemp(); json.dump([x for _,_,x in LINES],open(tmp+'/in.json','w'))
+subprocess.run(['node',os.path.join(HERE,'autoref_bible.cjs'),tmp+'/in.json',tmp+'/out.json'],check=True)
+for i,ref,raw in json.load(open(tmp+'/out.json')):
+  iid,pg,_=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
+  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Bibel']+=1
+print('weitere Stellen (roh):',dict(cnt))
+# ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----
+def _cpj4_items():
+  import re,json
+  L=open(os.path.join(SRC,'cpj4.txt'),encoding='utf8').read().split('\n')
+  a=next(i for i,l in enumerate(L) if l.strip()=='1.1 Bible'); b=next(i for i,l in enumerate(L) if l.strip().startswith('1.6 Philo'))
+  SEC={'1.1 Bible':'bible','1.2 New Testament':'nt','1.3 Qumran':'qumran','1.4 Apocrypha and Pseudepigrapha':'apoc','1.5 Josephus':'jos'}
+  BOOKS=set('Gen Ex Lev Num Deut Josh Judg Ruth 1 Sam 2 Sam 1 Kgs 2 Kgs 1 Chr 2 Chr Ezra Neh Esth Job Ps Prov Eccl Qoh Song Isa Jer Lam Ezek Dan Hos Joel Amos Obad Jonah Mic Nah Hab Zeph Hag Zech Mal Mark Luke Matt John Acts'.split())|{'1 Sam','2 Sam','1 Kgs','2 Kgs','1 Chr','2 Chr','1 Macc','2 Macc','3 Macc','4 Macc','Judith','Tobit','Sib. Or.','Letter of Aristeas','Ben Sira','1 Enoch','B.J.','A.J.','Vita','C.A.','Jub.','Jubilees','Wis','Sir'}
+  # Segmente: zwischen Seitenwechseln und Abschnittsköpfen
+  segs=[[]]
+  for l in L[a:b]:
+    if '\f' in l: segs.append([]); l=l.replace('\f','')
+    if l.strip() in SEC: segs.append([('SEC',SEC[l.strip()])]); continue
+    if re.match(r'^\s*(\d+\s+)?Indices(\s+\d+)?\s*$',l): continue
+    segs[-1].append(l)
+  items=[];sec=None;book=None
+  for sg in segs:
+    if sg and isinstance(sg[0],tuple): sec=sg[0][1]; sg=sg[1:]; book=None
+    cols=[[],[]]
+    for l in sg:
+      for m in re.finditer(r'\S+(?: \S+)*',l):
+        cols[0 if m.start()<45 else 1].append(m.group(0))
+    for col in cols:
+      last=None
+      for t in col:
+        if t in BOOKS: book=t; last=None; continue
+        if sec=='qumran':
+          items.append([sec,None,t,'']); continue
+        if re.match(r'^\d+(:\d+)?[\d:,\-\s\[\]]*(\s?\(LXX\))?$',t) and (':' in t or sec in ('jos','apoc') or book in ('Vita',)) and not (last and last[3]=='' ):
+          last=[sec,book,t,'']; items.append(last)
+        elif last is not None:
+          last[3]=(last[3]+' '+t).strip()
+        else:
+          pass
+  
+  return items,L
+CPJ4_ITEMS,_L4=_cpj4_items()
+toc={};prov={}
+for l in _L4[100:400]:
+  m=re.match(r'^\s*(\d{3})[a-z]?\.\s+(.+?)\s*\.{3,}\s*\d+\s*$',l)
+  if m: toc.setdefault(int(m.group(1)),m.group(2).strip())
+for l in _L4[18990:19200]:
+  for m in re.finditer(r'(\d{3})\.\s+([A-Z][^\d]{2,40}?)(?=\s{2,}\d{3}\.|\s*$)',l): prov.setdefault(int(m.group(1)),m.group(2).strip())
+SBL={'Gen':'Genesis','Ex':'Exodus','Lev':'Leviticus','Num':'Numbers','Deut':'Deuteronomy','Josh':'Joshua','Judg':'Judges','Ruth':'Ruth','1 Sam':'I Samuel','2 Sam':'II Samuel','1 Kgs':'I Kings','2 Kgs':'II Kings','1 Chr':'I Chronicles','2 Chr':'II Chronicles','Ezra':'Ezra','Neh':'Nehemiah','Esth':'Esther','Job':'Job','Ps':'Psalms','Prov':'Proverbs','Eccl':'Ecclesiastes','Qoh':'Ecclesiastes','Song':'Song of Songs','Isa':'Isaiah','Jer':'Jeremiah','Lam':'Lamentations','Ezek':'Ezekiel','Dan':'Daniel','Hos':'Hosea','Joel':'Joel','Amos':'Amos','Obad':'Obadiah','Jonah':'Jonah','Mic':'Micah','Nah':'Nahum','Hab':'Habakkuk','Zeph':'Zephaniah','Hag':'Haggai','Zech':'Zechariah','Mal':'Malachi',
+  '1 Macc':'The Book of Maccabees I','2 Macc':'The Book of Maccabees II','Judith':'Book of Judith','Tobit':'Book of Tobit'}
+JOSB={'B.J.':'The War of the Jews','A.J.':'The Antiquities of the Jews','C.A.':'Against Apion'}
+def _range(loc):
+  m=re.match(r'^(\d+):(\d+)(?:-(\d+))?',loc)
+  if not m: return None
+  c,v,e=m.group(1),int(m.group(2)),m.group(3)
+  if e:
+    e=int(e)
+    if e<v: e=int(str(v)[:len(str(v))-len(str(e))]+str(e))
+    return f'{c}:{v}-{e}' if e>v else f'{c}:{v}'
+  return f'{c}:{v}'
+n4=0
+for sec,bk,loc,tg in CPJ4_ITEMS:
+  docs=[int(x) for x in re.findall(r'(?<![\d.])(5[2-9]\d|6[0-2]\d)(?![\d])',re.sub(r'JIGRE \d+','',tg))]
+  if not docs: continue
+  ref=None; raw=f'{bk} {loc}'
+  if sec in ('bible','apoc') and bk in SBL:
+    r=_range(loc.replace(' (LXX)','').replace('(LXX)',''))
+    if r: ref=f'{SBL[bk]} {r}'
+  elif sec=='jos' and bk in JOSB:
+    m=re.match(r'^(\d+):(\d+)',loc)
+    if m:
+      w=niese(JOSB[bk],int(m.group(1)),int(m.group(2))); ref=f'{JOSB[bk]} {w}' if w else None
+  if not ref: continue
+  for d in sorted(set(docs)):
+    iid=f'CPJ {d}'
+    if iid not in INS:
+      INS[iid]=dict(c='CPJ',vol='IV',n=d,site=prov.get(d,''),site_en=prov.get(d,''),title=toc.get(d,''),title_en=toc.get(d,''),date='',date_en='')
+    addref(iid,raw,ref,True); REFS[-1]['o']=1; n4+=1
+print('CPJ IV, Register:',n4)
+# doppelte Stellen (z. B. aus beiden Idumäa-Dateien) nur einmal
+_seen=set();_u=[]
+for r in REFS:
+  k=(r['ins'],r['ref'] or r['raw'])
+  if r.get('o') and k in _seen: continue
+  _seen.add(k);_u.append(r)
+REFS=_u
 # ---- Jeruschalmi nach Blatt (Venedig = Krotoschin): über yerushalmi-pages.js in Kapitel:Halacha (Guggenheimer/Sefaria) ----
 _yp=open(os.path.join(HERE,'../../yerushalmi-pages.js'),encoding='utf8').read()
 YP=json.loads(_yp[_yp.index('{',_yp.index('const D')):_yp.index('};',_yp.index('const D'))+1])
@@ -476,8 +637,10 @@ EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble colu
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
 DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
 ins={}
-miss=[k for k in INS if k not in KW]
-if miss: print('ohne Stichwort:',miss)
+_rab={r['ins'] for r in REFS if not r.get('o')}
+miss=[k for k in INS if k not in KW and k in _rab]
+if miss: print('ohne Stichwort (mit rabbinischen Stellen):',miss)
+print('Einträge nur mit Bibel/Josephus/Qumran:',sum(1 for k in INS if k not in _rab))
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
@@ -487,6 +650,6 @@ for k,v in INS.items():
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
-refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')] for r in REFS]
+refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')]+([1] if r.get('o') else []) for r in REFS]
 json.dump(dict(ins=ins,refs=refs),open(os.path.join(HERE,'inscriptions.json'),'w'),ensure_ascii=False,indent=1)
 open(os.path.join(HERE,'../../inscr-data.js'),'w').write('// Generated by tools/ciip/build.py – rabbinische Stellen in den Kommentaren von CIIP I–V und im Register von JIGRE (nur Verweisdaten).\nwindow.INSCR_DATA='+json.dumps(dict(ins=ins,refs=refs),ensure_ascii=False,separators=(',',':'))+';\n')

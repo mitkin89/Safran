@@ -16,6 +16,8 @@ function load() {
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 // Verweis zerlegen: „Mishnah Sukkah 5:5“ -> { book, a: '5', b: 5, b2: 5 }, „Shabbat 35b“ -> { book, a: '35b' }, „Jerusalem Talmud Yoma 8:7“ -> { book, a: '8:7', jt: true }
 function parse(ref) {
+  const j3 = String(ref).match(/^(.*\S)\s+(\d+):(\d+):(\d+)$/); // Josephus: Buch:Kapitel:Abschnitt
+  if (j3) { const b = +j3[4]; return { book: normBook(j3[1]), a: j3[2] + ':' + j3[3], b, b2: b }; }
   const m = String(ref).match(/^(.*\S)\s+(\d+[ab]|\d+(?::\d+(?:-\d+)?)?)$/); if (!m) return null;
   const book = normBook(m[1]), loc = m[2], jt = /^Jerusalem Talmud /.test(book);
   if (/[ab]$/.test(loc)) return { book, a: loc };
@@ -73,10 +75,10 @@ function create(host) {
     return [...byIns.keys()].sort((a, b) => order(a) - order(b)).map(id => {
       const here = byIns.get(id), x = insOf(id);
       const pages = x.intro || x.c === 'HLE' ? [...new Set(here.map(r => r[3]).filter(Boolean))] : [];
-      const also = d.refs.filter(r => r[1] === id && !here.includes(r)).slice(0, 15);
+      const rest = d.refs.filter(r => r[1] === id && !here.includes(r)), also = rest.filter(r => !r[4]).slice(0, 15), other = rest.filter(r => r[4]).slice(0, 12);
       const tip = [x.find ? t('Fundort: {}', x.find) : '', here.map(r => r[2]).join('; ')].filter(Boolean).join('\n');
       const k = (en() ? x.k_en : x.k) || '';
-      return `<div class="ent inscr" title="${esc(tip)}">${k ? `<div class="inKw">${esc(k)}</div>` : ''}${desc(id).ic} ${head(id)}${pages.length ? ` <small class="muted">${esc(x.c === 'HLE' ? t('hier S. {}', pages.join(', ')) : t('Bd. {}, S. {}', x.vol, pages.join(', ')))}</small>` : ''}${also.length ? `<div class="inAlso"><small>${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}</small></div>` : ''}</div>`;
+      return `<div class="ent inscr" title="${esc(tip)}">${k ? `<div class="inKw">${esc(k)}</div>` : ''}${desc(id).ic} ${head(id)}${pages.length ? ` <small class="muted">${esc(x.c === 'HLE' ? t('hier S. {}', pages.join(', ')) : t('Bd. {}, S. {}', x.vol, pages.join(', ')))}</small>` : ''}${also.length ? `<div class="inAlso"><small>${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}</small></div>` : ''}${other.length ? `<div class="inAlso"><small>${esc(t('Bibel, Josephus, Qumran:'))} ${other.map(refLink).join(' · ')}</small></div>` : ''}</div>`;
     });
   }
   // Zeichen 🪨 unter der Versnummer jeder Zeile, zu der eine Inschrift gehört (Klick: „Alles zu dieser Stelle“)
@@ -111,7 +113,7 @@ function create(host) {
     const o = desc(id), pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     const where = x.intro ? esc(o.d) + ` · ${esc(x.c)} ${esc(x.vol)}` + (pg.length ? ', ' + esc(t('S. {}', pg.join(', '))) : '')
       : `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(x.c === 'HLE' && pg.length ? BOOK + ', ' + t('S. {}', pg.join(', ')) : o.w) : ''}`;
-    const allAlso = d.refs.filter(r => r[1] === id && !here.includes(r)), also = allAlso.slice(0, 15);
+    const allAlso = d.refs.filter(r => r[1] === id && !here.includes(r)).sort((x, y) => (x[4] || 0) - (y[4] || 0)), also = allAlso.slice(0, 15);
     return `<div class="anE inE" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span class="anS2">${esc(kw(x))}</span></div>`
       + `<div class="anT">${where}</div>`
@@ -138,7 +140,8 @@ function create(host) {
     const all = Object.keys(d.ins).filter(id => match(id, q));
     const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
       const o = desc(id), head = `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(o.w) : ''}`;
-      return `<div class="anE inE nv"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div><div class="anW">${rs.map(refLink).join(' · ')}</div></div>`; };
+      const rr = rs.filter(r => !r[4]), oo = rs.filter(r => r[4]);
+      return `<div class="anE inE nv"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
