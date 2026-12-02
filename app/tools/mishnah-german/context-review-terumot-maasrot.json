@@ -73,9 +73,11 @@
       {
         "de": "vom fremden Eigentum",
         "he": [
+          12,
           13,
           14
-        ]
+        ],
+        "note": "את markiert das Objekt des Absonderns; im deutschen nominalen Herkunftsausdruck mitgetragen, kein selbständiges deutsches Partikelwort."
       },
       {
         "de": "absondert.",
@@ -104,8 +106,10 @@
       {
         "de": "vom Eigentume eines Israeliten",
         "he": [
+          17,
           18
-        ]
+        ],
+        "note": "את markiert das hebräische Objekt; gehört zur Frucht-/Eigentumsgruppe, nicht zum Israeliten als handelndem Subjekt."
       },
       {
         "de": "absondert,",
@@ -1391,7 +1395,15 @@
       "germanMainTextSha256": "d07d1adcec46d56e31d7da6f3a2ca754ef3ab38fbe977c43cbd8a8739cbb5700"
     },
     "note": "Die Ausnahme betrifft Teile desselben Kuchens/Bündels/Haufens, nicht zwei getrennte Gegenstände. Die umgekehrte deutsche Reihenfolge unrein/rein bleibt an den tatsächlichen Wortindizes.",
-    "unrenderedHebrew": [],
+    "unrenderedHebrew": [
+      {
+        "he": [
+          18,
+          19
+        ],
+        "reason": "שיש בו nach dem reinen Teil („der darin vorhanden ist“) fehlt als eigenes deutsches Relativglied. „von dem reinem Teil“ identifiziert ihn nur implizit als Teil desselben Feigenkuchens; nicht mit dem ausdrücklich übersetzten zweiten שיש בו beim unreinen Teil verwechselt."
+      }
+    ],
     "groups": [
       {
         "de": "Man darf nicht תרומה bestimmen",
@@ -1942,8 +1954,12 @@
           15,
           16,
           17,
-          18
-        ]
+          18,
+          19,
+          20,
+          21
+        ],
+        "note": "Kaufmann wiederholt כל מין תאינים vor der Reihe Feigen/dürre Feigen/Feigenkuchen. Der deutsche einmalige Ausdruck „alle Arten Feigen“ führt beide zusammen; keine zusätzliche Fruchtart oder neue Satzwörter erfunden."
       },
       {
         "de": "dürre Feigen",
@@ -2800,9 +2816,11 @@
       {
         "de": "auch nur ein Mitglied seiner Familie",
         "he": [
+          7,
           8,
           9
-        ]
+        ],
+        "note": "את ist Objektmarker vor בן ביתו, deutsch durch die nominale Objektgruppe wiedergegeben."
       },
       {
         "de": "etwa seinen Sohn,",
@@ -4785,8 +4803,10 @@
       {
         "de": "die weissen",
         "he": [
+          6,
           7
-        ]
+        ],
+        "note": "את ist der Objektmarker vor der jeweiligen zum Aufgehen gebrachten Fruchtgruppe; ohne eigenes deutsches Wort."
       },
       {
         "de": "aufgehen,",
@@ -4820,8 +4840,10 @@
       {
         "de": "die kleinen",
         "he": [
+          16,
           17
-        ]
+        ],
+        "note": "את ist der Objektmarker vor der jeweiligen zum Aufgehen gebrachten Fruchtgruppe; ohne eigenes deutsches Wort."
       },
       {
         "de": "aufgehen",
@@ -4853,8 +4875,10 @@
       {
         "de": "die viereckigen",
         "he": [
+          24,
           25
-        ]
+        ],
+        "note": "את ist der Objektmarker vor der jeweiligen zum Aufgehen gebrachten Fruchtgruppe; ohne eigenes deutsches Wort."
       },
       {
         "de": "aufgehen",
@@ -5288,8 +5312,10 @@
       {
         "de": "die oberen",
         "he": [
+          29,
           30
-        ]
+        ],
+        "note": "את markiert die oberen Feigen als Objekt des Aufhebens, nicht als Subjekt."
       },
       {
         "de": "mit in der Rechnung aufgehen.",
@@ -6191,7 +6217,10 @@
       },
       {
         "de": "so soll man nach",
-        "he": []
+        "he": [
+          9
+        ],
+        "note": "אומ׳ wird hier durch die deutsche indirekte Autoritätsformel „nach R. Elieser“ ausgedrückt, kein zusätzlicher behaupteter Befehl."
       },
       {
         "de": "R. Elieser",
@@ -10568,7 +10597,10 @@
       },
       {
         "de": "sollen sie solche nach",
-        "he": []
+        "he": [
+          7
+        ],
+        "note": "אומ׳ ist in der deutschen indirekten Formel „nach R. Elieser“ enthalten."
       },
       {
         "de": "R. Elieser",
@@ -10628,7 +10660,10 @@
       },
       {
         "de": "so soll er sie nach",
-        "he": []
+        "he": [
+          20
+        ],
+        "note": "אומ׳ ist in der zweiten deutschen indirekten Formel „nach R. Elieser“ enthalten."
       },
       {
         "de": "R. Elieser",
@@ -10819,7 +10854,10 @@
       },
       {
         "de": "so kann er solche nach",
-        "he": []
+        "he": [
+          9
+        ],
+        "note": "אומ׳ wird im ersten Traubenfall als indirektes „nach R. Elieser“ wiedergegeben."
       },
       {
         "de": "R. Elieser",
@@ -10838,8 +10876,10 @@
         "de": "nach R. Josua",
         "he": [
           11,
-          12
-        ]
+          12,
+          13
+        ],
+        "note": "או׳ ist in der deutschen indirekten Autoritätsformel nach R. Josua enthalten (erster Fall)."
       },
       {
         "de": "aber nicht.",
@@ -10863,7 +10903,10 @@
       },
       {
         "de": "so kann er nach",
-        "he": []
+        "he": [
+          21
+        ],
+        "note": "או׳ als indirekte Autoritätsformel; diese Zuordnung beseitigt nicht den separat unsicheren Widerspruch der Sabbatentscheidung."
       },
       {
         "de": "R. Elieser",
@@ -10886,8 +10929,10 @@
         "de": "nach R. Josua",
         "he": [
           24,
-          25
-        ]
+          25,
+          26
+        ],
+        "note": "או׳ ist in der deutschen indirekten Autoritätsformel nach R. Josua enthalten (zweiter Sabbatfall); der Entscheidungsgegensatz bleibt separat unsicher."
       },
       {
         "de": "aber nicht.",
@@ -11694,7 +11739,10 @@
       },
       {
         "de": "so möge nach",
-        "he": []
+        "he": [
+          22
+        ],
+        "note": "או׳ wird in der deutschen Autoritätsformel „nach R. Elieser“ indirekt wiedergegeben."
       },
       {
         "de": "R. Elieser,",
@@ -11828,7 +11876,10 @@
       },
       {
         "de": "möge nach",
-        "he": []
+        "he": [
+          20
+        ],
+        "note": "או׳ wird in der deutschen Autoritätsformel „nach R. Elieser“ indirekt wiedergegeben."
       },
       {
         "de": "R. Elieser,",
@@ -15069,8 +15120,10 @@
         "de": "Aber Wein",
         "he": [
           9,
+          11,
           12
-        ]
+        ],
+        "note": "את markiert Wein als Gegenstand des Hineintuns; keine eigenständige deutsche Partikel."
       },
       {
         "de": "darf man",
@@ -15093,8 +15146,10 @@
       {
         "de": "Öl",
         "he": [
+          16,
           17
-        ]
+        ],
+        "note": "את markiert Öl als Objekt des Würzens."
       },
       {
         "de": "von תרומה",
@@ -15117,8 +15172,10 @@
         "de": "aber aus Wein",
         "he": [
           18,
+          20,
           21
-        ]
+        ],
+        "note": "את markiert Wein als Objekt der Herstellung von ינמילין; deutsche Umformung mit aus."
       },
       {
         "de": "darf man",
@@ -19136,7 +19193,14 @@
       "germanMainTextSha256": "0a107eade3c001067bd00ba8179515120c7956136c93309205e9f3e6ccad246c"
     },
     "note": "Erste Zahlenangabe widerspricht: Kaufmann בעשרים תאינים = zwanzig, deutsch zehn. Spätere „diese zwanzig“ stimmt; keine Übertragung der ersten Zahl als gleichwertig.",
-    "unrenderedHebrew": [],
+    "unrenderedHebrew": [
+      {
+        "he": [
+          30
+        ],
+        "reason": "לו wiederholt den früher eingeführten Gesprächspartner („zu ihm“); im deutschen zweiten Wenn-er-spricht-Satz wird dieser Empfänger nicht erneut ausdrücklich genannt."
+      }
+    ],
     "groups": [
       {
         "de": "Spricht Einer",

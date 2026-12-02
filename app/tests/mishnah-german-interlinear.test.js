@@ -78,7 +78,12 @@ test('The whole existing Zeraim German scope has source-bound context reviews',(
   tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
   for(const v of Object.values(b.versions)){
    const seen=new Set(),targets=new Set([...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
-   for(const target of targets)for(const g of M.project(v,target,b.crossUnitSources)?.groups||[]){const id=g.originRef+'|'+g.originGroup;assert(!seen.has(id),'Duplicate German source group');seen.add(id);}
+   for(const target of targets){
+    const projected=M.project(v,target,b.crossUnitSources);if(!projected)continue;
+    for(const g of projected.groups){const id=g.originRef+'|'+g.originGroup;assert(!seen.has(id),'Duplicate German source group');seen.add(id);}
+    const accounted=new Set([...projected.groups,...projected.contextReview?.unrenderedHebrew||[]].flatMap(g=>[...g.he,...g.candidateHe||[]]));
+    projected.he.forEach((_,i)=>assert(accounted.has(i),title+' '+target+' Kaufmann word '+i+' needs a link, candidate or explicit context finding'));
+   }
    assert.equal(seen.size,Object.values(v.units).reduce((n,u)=>n+u.groups.length,0),'Every German group displayed exactly once');
   }
   for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){

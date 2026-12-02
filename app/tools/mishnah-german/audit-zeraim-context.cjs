@@ -7,7 +7,7 @@ const catalog=load('mishnah-german-catalog.js').MISHNAH_GERMAN_CATALOG;
 const tc=load('mishnah-textcrit-catalog.js').MISHNAH_TEXTCRIT_CATALOG;
 const records=new Map();
 for(const file of ['reviewed-prefixes.json',...fs.readdirSync(__dirname).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8')))if(r.fullUnit)records.set([r.title,r.version,r.ref].join('|'),r);
-const report={scope:'All existing German main-text units in Seder Zeraim',units:0,germanWords:0,contextReviewedUnits:0,reviewedGermanWords:0,mappedGermanWords:0,uncertainGermanWords:0,missing:[],schemaIssues:[],tractates:[]};
+const report={scope:'All existing German main-text units in Seder Zeraim',units:0,germanWords:0,contextReviewedUnits:0,reviewedGermanWords:0,mappedGermanWords:0,uncertainGermanWords:0,missing:[],schemaIssues:[],unaccountedHebrew:[],tractates:[]};
 for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===1)){
  const b=load(catalog[title].file).MISHNAH_GERMAN_BOOKS[title];
  const raw=load(item.file),k=(raw.MISHNAH_TEXTCRIT||raw.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K.units;
@@ -42,7 +42,20 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===1))
   }
   report.contextReviewedUnits++;stats.reviewed++;
  }
+ for(const [version,v]of Object.entries(b.versions)){
+  const targets=new Map(Object.entries(v.units).map(([ref,u])=>[ref,u.he])),seen=new Map();
+  for(const [ref]of Object.entries(v.units)){
+   const r=records.get([title,version,ref].join('|'));if(!r)continue;
+   for(const [target,source]of Object.entries(r.crossUnitSources||{}))targets.set(target,source.he);
+   for(const g of [...r.groups,...r.unrenderedHebrew||[]]){
+    if(!Array.isArray(g?.he))continue;
+    const target=g.heRef||ref;if(!seen.has(target))seen.set(target,new Set());
+    for(const i of [...g.he,...g.candidateHe||[]])seen.get(target).add(i);
+   }
+  }
+  for(const [ref,he]of targets){const missing=he.map((_,i)=>i).filter(i=>!seen.get(ref)?.has(i));if(missing.length)report.unaccountedHebrew.push({title,version,ref,indices:missing});}
+ }
  report.tractates.push(stats);
 }
 console.log(JSON.stringify(report,null,2));
-if(process.argv.includes('--require-complete')&&(report.missing.length||report.schemaIssues.length))process.exitCode=1;
+if(process.argv.includes('--require-complete')&&(report.missing.length||report.schemaIssues.length||report.unaccountedHebrew.length))process.exitCode=1;

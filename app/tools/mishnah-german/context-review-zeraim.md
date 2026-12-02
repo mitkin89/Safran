@@ -1,6 +1,6 @@
 # Kontextprüfung Seder Zeraim
 
-Abgeschlossen am 2. Dezember 2026 durch Codex. Geprüft sind alle elf Traktate anhand der vorhandenen deutschen Haupttexte und der unveränderten Digital-Mishnah-Kaufmann-Wortfolge: **711/711 deutsche Quellabschnitte, 47.387 deutsche Wörter, 18,308 Wort-/Idiomgruppen**. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, nicht alleinige Autorschaft.
+Abgeschlossen am 2. Dezember 2026 durch Codex. Geprüft sind alle elf Traktate anhand der vorhandenen deutschen Haupttexte und der unveränderten Digital-Mishnah-Kaufmann-Wortfolge: **711/711 deutsche Quellabschnitte, 47.387 deutsche Wörter, 18.308 Wort-/Idiomgruppen**. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, nicht alleinige Autorschaft.
 
 | Traktat | Deutsche Quellabschnitte | Deutsche Wörter | Wörter in unsicheren Gruppen |
 |---|---:|---:|---:|
@@ -18,7 +18,7 @@ Abgeschlossen am 2. Dezember 2026 durch Codex. Geprüft sind alle elf Traktate a
 
 Die Abschnitte zählen Übersetzungsquellen: 655 aus *Mischnajot mit deutscher Übersetzung und Erklärung* und 56 aus Goldschmidts Mischna-Auszügen zu Berakhot. Unterschiedliche Abschnittszählungen sind berücksichtigt; es wird kein fehlender deutscher Abschnitt erfunden. Goldschmidts bei4:5 angehängte Schiffspassage erscheint interlinear bei Kaufmann4:6. Weitere explizite Abschnittsverknüpfungen betreffen Berakhot3:2→3:3 und5:4→5:3 sowie Bikkurim4:2→4:4. Auch unsichere Kandidaten können ausdrücklich einen anderen Abschnitt benennen.
 
-**43,875 deutsche Wörter** haben bestätigte Kaufmann-Anker. **607 Wörter in 158 Gruppen** bleiben ausdrücklich unsicher; sie bekommen keine normalen Wortverknüpfungen. Weitere **2,905 Wörter** sind im Kontext geprüfte Übersetzererläuterungen, implizite Satzbestandteile oder andere Zusätze ohne einzelne hebräische Entsprechung. Somit bedeutet abgeschlossen: der gesamte vorliegende Umfang ist geprüft, nicht jede Lesart aufgelöst oder jedes Wort einem isolierten hebräischen Wort gleichgesetzt.
+**43.902 deutsche Wörter** haben bestätigte Kaufmann-Anker. **607 Wörter in 158 Gruppen** bleiben ausdrücklich unsicher; sie bekommen keine normalen Wortverknüpfungen. Weitere **2.878 Wörter** sind im Kontext geprüfte Übersetzererläuterungen, implizite Satzbestandteile oder andere Zusätze ohne einzelne hebräische Entsprechung. Somit bedeutet abgeschlossen: der gesamte vorliegende Umfang ist geprüft, nicht jede Lesart aufgelöst oder jedes Wort einem isolierten hebräischen Wort gleichgesetzt.
 
 ## Konkrete Befunde
 
@@ -36,4 +36,4 @@ Weitere Entscheidungen stehen in den traktatweisen `context-review-*.md`-Bericht
 
 Kaufmann-Konsonanten, Wortgrenzen, Wort-IDs und deutsche Originaltexte einschließlich HTML und Fußnoten bleiben unverändert. Gruppen rekonstruieren den deutschen Haupttext exakt. Alle Quellwortfolgen und Haupttexte sind durch SHA-256 gebunden. Abschnittsübergreifende Ziele erfordern zusätzlich genaue Kaufmann-Wortarrays und Hashes. Kontextstatus wird nicht aus formaler Kompatibilität hergeleitet.
 
-`node app/tools/mishnah-german/audit-zeraim-context.cjs --require-complete --require-applied` prüft die711 erwarteten Quellabschnitte, Hashes, tatsächliche K-Wortfolge, Rekonstruktion, Indexgrenzen und Übernahme der geprüften Gruppen in die erzeugten Buchdaten. Die vollständige Prüfübersicht steht in `zeraim-context-audit.json`.
+`node app/tools/mishnah-german/audit-zeraim-context.cjs --require-complete --require-applied` prüft die711 erwarteten Quellabschnitte, Hashes, tatsächliche K-Wortfolge, Rekonstruktion, Indexgrenzen vollständigen dokumentierten Verbleib der Kaufmann-Wörter (Anker, Kandidat oder begründete fehlende deutsche Wiedergabe) und Übernahme der geprüften Gruppen in die erzeugten Buchdaten. Die vollständige Prüfübersicht steht in `zeraim-context-audit.json`.

@@ -39,6 +39,6 @@ Only Python's standard library and Node are needed. Temporary API snapshots, cor
 
 ## Current coverage
 
-- hoffmann: 173,237/362,528 German words linked; 656 whole units context-reviewed (655 Zeraim plus Avot1:1); 43,190 German words in reviewed groups.
+- hoffmann: 173,264/362,528 German words linked; 656 whole units context-reviewed (655 Zeraim plus Avot1:1); 43,190 German words in reviewed groups.
 - goldschmidt: 73,308/186,226 German words linked; all56 existing Berakhot units context-reviewed; 3,643 German words in reviewed groups.
 - Zeraim specifically: 711/711 source units,47,387 German words examined. Explicit uncertainties remain open. Other sedarim retain automatic candidates.

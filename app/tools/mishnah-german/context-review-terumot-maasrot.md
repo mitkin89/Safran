@@ -40,3 +40,7 @@ Stand: 2026-12-02. Version `hoffmann`; unveränderte lokale Kaufmann-Wortarrays.
 Die konkreten Konfliktgründe und Kandidaten stehen jeweils an der JSON-Gruppe. Fehlende hebräische Wiederholungen, Quellmarker und unklare Einschübe sind unter `unrenderedHebrew` mit Begründung erfasst; deutsche Erklärungseinschübe behalten leere `he`-Listen und eigene Hinweise.
 
 Die Kontextdurchsicht ist keine Prüfung am Faksimile und keine nachträgliche Änderung einer Ausgabe. Negations-, Zahlen- und Namenskonflikte bleiben überprüfbar offen.
+
+## Ergänzender Indexaudit
+
+Alle 141 Einheiten erneut auf vollständige Berücksichtigung jedes Kaufmann-Index geprüft: jeder Index ist Gruppenanker, unsicherer Kandidat oder mit konkretem Auslassungsgrund erfasst. Objektmarker wurden ihren tatsächlichen Objekten, indirekte „nach R. …“-Formeln dem jeweiligen אמר zugeordnet. Nicht ausdrücklich übersetztes שיש בו (Terumot 2:1) und לו (Maasrot 2:6) bleiben separat erläutert. Exakte deutsche Rekonstruktion und beide Quellhashes erneut bestätigt.
