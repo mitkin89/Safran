@@ -69,3 +69,48 @@ if (JSDOM) {
   assert.ok(/CIIP 5: Sign marking/.test(d.querySelector('.inMk').title));
 }
 console.log('inscription marks ok');
+
+// Reiter „Inschriften“: Abschnitt, Filter, Katalog (jsdom, falls vorhanden)
+if (JSDOM) {
+  const html = fs.readFileSync(path.join(__dirname, '../../library.html'), 'utf8');
+  const aside = html.match(/<aside id="inscrPanel"[\s\S]*?<\/aside>/)[0];
+  const dom = new JSDOM('<button id="inBtn" hidden></button>' + aside + '<div id="rOut"><div class="row" data-l="5"><div class="lab"></div></div></div>', { runScripts: 'outside-only' });
+  const w = dom.window, d = w.document;
+  w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'));
+  let jumped = '', went = 0;
+  const host = { esc: s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {},
+    view: { group: { title: 'Megillah' }, sections: [{ label: '26a' }], idx: 0 }, cmtRow: '1', $: s => d.querySelector(s), $$: s => [...d.querySelectorAll(s)],
+    apChap: s => s.label, verseOf: l => (l ? +l : null), deNames: t => t, jumpTo: r => { jumped = r; }, gotoVerse: v => { went = v; } };
+  const u = w.LibraryInscr.create(host);
+  u.open();
+  assert.strictEqual(d.querySelector('#inBtn').hidden, false);
+  assert.ok(/Inschriften · Megillah 26a/.test(d.querySelector('#inTitle').textContent));
+  const es = d.querySelectorAll('#inBody .inE');
+  assert.strictEqual(es.length, 1);
+  assert.ok(/Synagogen in Jerusalem vor 70/.test(es[0].textContent));                // Stichwort
+  assert.ok(/zitiert: bMeg\. 26a/.test(es[0].textContent));
+  es[0].querySelector('a[data-ref="Tosefta Megillah 2:17"]').click();
+  assert.strictEqual(jumped, 'Tosefta Megillah 2:17');
+  // Mischna: Versnummer, Hervorhebung des gewählten Verses
+  host.view.group.title = 'Mishnah Sukkah'; host.view.sections[0].label = '5'; u.render();
+  const e5 = d.querySelector('#inBody .inE');
+  assert.strictEqual(e5.querySelector('.anV').textContent, '5');
+  u.select('5'); assert.ok(e5.classList.contains('cur'));
+  u.select('4'); assert.ok(!e5.classList.contains('cur'));
+  e5.querySelector('.anV').click(); assert.strictEqual(went, 5);
+  // Katalog mit Suche
+  d.querySelector('#inAll').click();
+  assert.strictEqual(d.querySelector('#inTitle').textContent, 'Alle Inschriften');
+  const nAll = d.querySelectorAll('#inBody .inE').length;
+  assert.ok(nAll > 80);
+  const fi = d.querySelector('#inFilter'); fi.value = 'qorban'; fi.dispatchEvent(new w.Event('input'));
+  const hitsQ = [...d.querySelectorAll('#inBody .inE')].map(e => e.querySelector('.anT b')?.textContent);
+  assert.ok(hitsQ.includes('CIIP 287') && hitsQ.includes('CIIP 466') && hitsQ.includes('CIIP 605') && hitsQ.length < 10, hitsQ.join());
+  fi.value = 'priesterwachen'; fi.dispatchEvent(new w.Event('input'));
+  assert.strictEqual(d.querySelectorAll('#inBody .inE').length, 4);                 // CIIP 1145, 2324, 2541, 7346
+  // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
+  d.querySelector('#inAll').click(); host.view.group.title = 'Genesis'; host.view.sections[0].label = '1'; u.render();
+  assert.ok(d.querySelector('#inBody .inCat'));
+}
+console.log('inscription tab ok');

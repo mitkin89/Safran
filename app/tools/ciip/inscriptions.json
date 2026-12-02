@@ -7,7 +7,9 @@
    "site": "Jerusalem",
    "t": "Greek warning sign on Temple Mount, 23 BCE-70 CE",
    "find": "Copy One: north of Temple Mount. Copy Two: Lion’s Gate, Jerusalem.",
-   "p": 42
+   "p": 42,
+   "k": "Schranke (Soreg) um den inneren Tempelbezirk",
+   "k_en": "Balustrade (soreg) around the inner Temple precinct"
   },
   "CIIP 5": {
    "c": "CIIP",
@@ -16,7 +18,9 @@
    "site": "Jerusalem",
    "t": "Sign marking “the place of the trumpeting” in Hebrew, 1 c. CE",
    "find": "Herodian pavement below the southwestern corner of Temple Mount.",
-   "p": 49
+   "p": 49,
+   "k": "Trompetensignal des Priesters zu Beginn und Ende des Schabbat",
+   "k_en": "Priest’s trumpet signal at the beginning and end of Shabbat"
   },
   "CIIP 8": {
    "c": "CIIP",
@@ -25,7 +29,9 @@
    "site": "Jerusalem",
    "t": "Fragmentary limestone vessel inscribed “sacrifice” in Hebrew, 1 c. BCE-1 c. CE",
    "find": "West of the Temple Mount, opposite Robinson’s Arch.",
-   "p": 52
+   "p": 52,
+   "k": "Gefäß mit der Aufschrift „Opfer“ – Regel für gefundene beschriftete Gefäße",
+   "k_en": "Vessel inscribed “sacrifice” – rule on found vessels with inscriptions"
   },
   "CIIP 9": {
    "c": "CIIP",
@@ -34,7 +40,9 @@
    "site": "Jerusalem",
    "t": "Synagogue building inscription of Theodotos in Greek, 1 c. BCE-1 c. CE",
    "find": "Found with other building fragments in a cistern in the Ophel, to the south",
-   "p": 53
+   "p": 53,
+   "k": "Synagogen in Jerusalem vor 70 (Synagoge der Alexandriner)",
+   "k_en": "Synagogues in Jerusalem before 70 (synagogue of the Alexandrians)"
   },
   "CIIP 45": {
    "c": "CIIP",
@@ -43,7 +51,9 @@
    "site": "Jerusalem",
    "t": "Ossuary with “House of David” inscription in Hebrew and Aramaic, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 88
+   "p": 88,
+   "k": "„Haus David“: Davididen und das Holzopfer; dwd als „Onkel“",
+   "k_en": "“House of David”: descendants of David and the wood offering; dwd as “uncle”"
   },
   "CIIP 69": {
    "c": "CIIP",
@@ -52,7 +62,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Ashini son of Shimʿon with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 113
+   "p": 113,
+   "k": "Name Aschini – ähnliche Namen palästinischer Amoräer",
+   "k_en": "Name Ashini – similar names of Palestinian Amoraim"
   },
   "CIIP 70": {
    "c": "CIIP",
@@ -61,7 +73,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Ḥananiya son of Yehonatan the Nazirite with Aramaic and Hebrew inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 114
+   "p": 114,
+   "k": "Nasiräer auf Lebenszeit („Nasiräer wie Simson“)",
+   "k_en": "Lifelong Nazirite (“Nazirite like Samson”)"
   },
   "CIIP 79": {
    "c": "CIIP",
@@ -70,7 +84,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Ḥanana with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 122
+   "p": 122,
+   "k": "mögliche Namensparallele",
+   "k_en": "Possible name parallel"
   },
   "CIIP 98": {
    "c": "CIIP",
@@ -79,7 +95,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of (the sons of?) Nicanor from Alexandria with Greek and Hebrew/Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "Botanical Gardens, Mount Scopus.",
-   "p": 140
+   "p": 140,
+   "k": "Nikanor aus Alexandria und das Nikanor-Tor",
+   "k_en": "Nicanor of Alexandria and the Nicanor Gate"
   },
   "CIIP 180": {
    "c": "CIIP",
@@ -88,7 +106,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Shalom with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 215
+   "p": 215,
+   "k": "Name ʿAwwai – später Name eines Talmudweisen",
+   "k_en": "Name ʿAwwai – later borne by a Talmudic sage"
   },
   "CIIP 282": {
    "c": "CIIP",
@@ -97,7 +117,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Shimʿon son of Ḥidka with Aramaic inscription, 1 c. BCE-1 c. CE.",
    "find": "",
-   "p": 304
+   "p": 304,
+   "k": "Vatersname Ḥidka – ein Tannait gleichen Namens",
+   "k_en": "Patronym Ḥidka – a Tanna of the same name"
   },
   "CIIP 287": {
    "c": "CIIP",
@@ -106,7 +128,9 @@
    "site": "Jerusalem",
    "t": "Qorban-vow on ossuary, Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 307
+   "p": 307,
+   "k": "Qorban-Gelübde („für Gott“)",
+   "k_en": "Qorban vow (“to God”)"
   },
   "CIIP 304": {
    "c": "CIIP",
@@ -115,7 +139,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Ariston from Apamea with Greek and Hebrew/Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "Cave 3, Chamber D, ossuary 31.",
-   "p": 326
+   "p": 326,
+   "k": "Ariston aus Apamea bringt Erstlingsfrüchte nach Jerusalem",
+   "k_en": "Ariston of Apamea brings first fruits to Jerusalem"
   },
   "CIIP 346": {
    "c": "CIIP",
@@ -124,7 +150,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Imma with Hebrew/Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 367
+   "p": 367,
+   "k": "Name Imma (Imma Schalom)",
+   "k_en": "Name Imma (Imma Shalom)"
   },
   "CIIP 368": {
    "c": "CIIP",
@@ -133,7 +161,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of the children of Yeḥzaq of the priestly course Yeshʾebab with Hebrew and Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 388
+   "p": 388,
+   "k": "Priesterwache Jeschewav",
+   "k_en": "Priestly course Yeshevav"
   },
   "CIIP 369": {
    "c": "CIIP",
@@ -142,7 +172,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Shelamzion, wife of Yehoʿezer with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 390
+   "p": 390,
+   "k": "Priestername Gamla (Hohepriester Josua ben Gamla)",
+   "k_en": "Priestly name Gamla (high priest Joshua b. Gamla)"
   },
   "CIIP 461": {
    "c": "CIIP",
@@ -151,7 +183,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Joseph Qyfʾ with Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 482
+   "p": 482,
+   "k": "Hohepriesterfamilie Qajafa (Kaiphas)",
+   "k_en": "High-priestly family Qayafa (Caiaphas)"
   },
   "CIIP 465": {
    "c": "CIIP",
@@ -160,7 +194,9 @@
    "site": "Jerusalem",
    "t": "Ossuary with fragmentary inscription in Hebrew/Aramaic, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 488
+   "p": 488,
+   "k": "Zwei-Buchstaben-Abkürzung für Schimʿon",
+   "k_en": "Two-letter abbreviation for Shimʿon"
   },
   "CIIP 466": {
    "c": "CIIP",
@@ -169,7 +205,9 @@
    "site": "Jerusalem",
    "t": "Ossuary inscribed in Aramaic and Hebrew with qorban-vow, 1 c. BCE-1 c. CE",
    "find": "Beth Ha-ʿArava Street, Arnona.",
-   "p": 488
+   "p": 488,
+   "k": "ק als Abkürzung für Qorban",
+   "k_en": "Qof as abbreviation for qorban"
   },
   "CIIP 501": {
    "c": "CIIP",
@@ -178,7 +216,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Ima daughter of Ḥananiya with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 522
+   "p": 522,
+   "k": "Herkunft „aus Sokho“ (Antigonos aus Sokho)",
+   "k_en": "Origin “from Sokho” (Antigonus of Sokho)"
   },
   "CIIP 519": {
    "c": "CIIP",
@@ -187,7 +227,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of ʿAvirʾa the son of Mariam with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 537
+   "p": 537,
+   "k": "seltener Name ʿAvira – später ein Talmudweiser",
+   "k_en": "Rare name ʿAvira – later a Talmudic sage"
   },
   "CIIP 521": {
    "c": "CIIP",
@@ -196,7 +238,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Bar Giora with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 539
+   "p": 539,
+   "k": "Lesung Gudgada (R. Jochanan ben Gudgada, Levit im Tempel)",
+   "k_en": "Reading Gudgada (R. Yoḥanan b. Gudgada, Levite in the Temple)"
   },
   "CIIP 565": {
    "c": "CIIP",
@@ -205,7 +249,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Mariam with Hebrew and Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 575
+   "p": 575,
+   "k": "Tiernamen als Personennamen („das Kalb“; Ben Torta)",
+   "k_en": "Animal names as personal names (“the calf”; ben Torta)"
   },
   "CIIP 599": {
    "c": "CIIP",
@@ -214,7 +260,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Shelomzion daughter of Peresh with Hebrew inscription, 1 c. BCE-1 c. CE.",
    "find": "",
-   "p": 600
+   "p": 600,
+   "k": "seltener Name Peresch",
+   "k_en": "Rare name Peresh"
   },
   "CIIP 600": {
    "c": "CIIP",
@@ -223,7 +271,9 @@
    "site": "Jerusalem",
    "t": "Ossuary of Shimʿon bir Perekh with Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 601
+   "p": 601,
+   "k": "byr = bar „Sohn“",
+   "k_en": "byr = bar “son”"
   },
   "CIIP 605": {
    "c": "CIIP",
@@ -232,7 +282,9 @@
    "site": "Jerusalem",
    "t": "Ossuary with qorban-vow inscribed in Aramaic, 1 c. BCE-1 c. CE",
    "find": "",
-   "p": 606
+   "p": 606,
+   "k": "Gelübde „beim Lamm“ (Tamid) gilt als Qorban-Gelübde",
+   "k_en": "Vow “by the lamb” (daily offering) counts as a qorban vow"
   },
   "CIIP 621": {
    "c": "CIIP",
@@ -241,7 +293,9 @@
    "site": "Jerusalem",
    "t": "Fragment of a letter(?) in Aramaic, 1 c. BCE-1 c. CE",
    "find": "The Upper City, Area X-2, 35304, L. 5504, Str. 7.",
-   "p": 626
+   "p": 626,
+   "k": "Selbstbezeichnung „der Elende“",
+   "k_en": "Self-designation “the miserable”"
   },
   "CIIP 654": {
    "c": "CIIP",
@@ -250,7 +304,9 @@
    "site": "Jerusalem",
    "t": "Jar fragment inscribed smwqʾ, 1 c. CE",
    "find": "Near Herod’s Gate.",
-   "p": 648
+   "p": 648,
+   "k": "smwqʾ – „Rotschopf“ als Beiname",
+   "k_en": "smwqʾ – “red-haired” as a nickname"
   },
   "CIIP 674": {
    "c": "CIIP",
@@ -259,7 +315,9 @@
    "site": "Jerusalem",
    "t": "Stone weight of “Bar Kathros” with Aramaic inscription, 1 c. CE",
    "find": "The “Burnt House”, the Upper City, Area B, locus 204, inv. no. 4210/11.",
-   "p": 666
+   "p": 666,
+   "k": "Hohepriesterhaus Kathros („wegen ihrer Federn“)",
+   "k_en": "High-priestly house of Kathros (“because of their pens”)"
   },
   "CIIP 693": {
    "c": "CIIP",
@@ -268,13 +326,17 @@
    "site": "Jerusalem",
    "t": "Hebrew List of payments to workers on ossuary lid, 1 c. CE Limestone ossuary lid, outside surface white, inner surface yellow-gray and pol- ished. An inscription of 27 short lines incised in cursive Jewish script in two col- umns, along one short edge of the inner surface. The last 4 lines were added with a",
    "find": "Mount of Olives, Bethphage.",
-   "p": 681
+   "p": 681,
+   "k": "Name Pazi",
+   "k_en": "Name Pazi"
   },
   "CIIP I/1 Einl. Jerusalem": {
    "c": "CIIP",
    "intro": 1,
    "vol": "I/1",
-   "site": ""
+   "site": "",
+   "k": "Juden in Jerusalem nach 70 (Familienregister)",
+   "k_en": "Jews in Jerusalem after 70 (family register)"
   },
   "CIIP 1145": {
    "c": "CIIP",
@@ -283,7 +345,9 @@
    "site": "Caesarea",
    "t": "List of the 24 priestly courses in Hebrew, 4-5 c. CE",
    "find": "Caesarea, Areas D and F (b and c); surface find (a).",
-   "p": 66
+   "p": 66,
+   "k": "Liste der 24 Priesterwachen",
+   "k_en": "List of the 24 priestly courses"
   },
   "CIIP 1338": {
    "c": "CIIP",
@@ -292,22 +356,17 @@
    "site": "Caesarea",
    "t": "A benediction for people entering or exiting the Revenue Office, later 5-early 6 c. AD",
    "find": "Just inside the threshold of room VII of the Revenue Office; it belongs to",
-   "p": 293
-  },
-  "CIIP 2146": {
-   "c": "CIIP",
-   "n": 2146,
-   "vol": "II",
-   "site": "Mikhmoret",
-   "t": "Seal of Georgius",
-   "find": "On the south side of the canyon leading to the",
-   "p": 870
+   "p": 293,
+   "k": "Grußformeln; R. Abbahu in Caesarea begrüßt",
+   "k_en": "Greeting formulas; R. Abbahu greeted at Caesarea"
   },
   "CIIP II Einl. Caesarea": {
    "c": "CIIP",
    "intro": 1,
    "vol": "II",
-   "site": "Caesarea"
+   "site": "Caesarea",
+   "k": "Juden und Rabbinen in Caesarea; Abgaben und Schemitta",
+   "k_en": "Jews and rabbis in Caesarea; tithes and the sabbatical year"
   },
   "CIIP 2174": {
    "c": "CIIP",
@@ -316,7 +375,9 @@
    "site": "Ioppe",
    "t": "Aramaic epitaph of Cyra daughter of Ḥalfon, 4-5 c. CE",
    "find": "See introduction to nos. 2174-2175.",
-   "p": 39
+   "p": 39,
+   "k": "Name Ḥalfon",
+   "k_en": "Name Ḥalfon"
   },
   "CIIP 2179": {
    "c": "CIIP",
@@ -325,7 +386,9 @@
    "site": "Ioppe",
    "t": "Funerary inscription of the mother of Abudemmus, Samuel and Zenon with Greek and Hebrew inscriptions, 3-6 c. CE",
    "find": "See Introduction to nos. 2179-2181.",
-   "p": 45
+   "p": 45,
+   "k": "Name Avdimos („der Mutter ähnlich“)",
+   "k_en": "Name Avdimos (“resembling the mother”)"
   },
   "CIIP 2203": {
    "c": "CIIP",
@@ -334,7 +397,9 @@
    "site": "Ioppe",
    "t": "Greek funerary inscription of Isakis from Tarsus, 3-6 c. CE",
    "find": "Jaffa necropolis.",
-   "p": 76
+   "p": 76,
+   "k": "Synagoge der Kappadokier in Sepphoris",
+   "k_en": "Synagogue of the Cappadocians in Sepphoris"
   },
   "CIIP 2211": {
    "c": "CIIP",
@@ -343,7 +408,9 @@
    "site": "Ioppe",
    "t": "Greek funerary inscription of Iuses (son) of Lulabus, 3-6 c. CE",
    "find": "Jaffa necropolis.",
-   "p": 86
+   "p": 86,
+   "k": "Vatersname Lulav („Palmzweig“)",
+   "k_en": "Patronym Lulav (“palm branch”)"
   },
   "CIIP 2212": {
    "c": "CIIP",
@@ -352,7 +419,9 @@
    "site": "Ioppe",
    "t": "Tomb of Iustus and Iaco with Greek inscription, 3-6 c. CE",
    "find": "Jaffa necropolis.",
-   "p": 87
+   "p": 87,
+   "k": "Kümmel(händler)",
+   "k_en": "Cumin (dealer)"
   },
   "CIIP 2230": {
    "c": "CIIP",
@@ -361,7 +430,9 @@
    "site": "Ioppe",
    "t": "Greek funerary inscription for Samoes, Abbomares and Esses, 3-6 c. CE",
    "find": "Jaffa necropolis.",
-   "p": 107
+   "p": 107,
+   "k": "Name Abba Mari",
+   "k_en": "Name Abba Mari"
   },
   "CIIP 2322": {
    "c": "CIIP",
@@ -370,7 +441,9 @@
    "site": "Ascalon",
    "t": "Greek dedication in a synagogue, 6-7 c. CE",
    "find": "",
-   "p": 257
+   "p": 257,
+   "k": "Name Matrona",
+   "k_en": "Name Matrona"
   },
   "CIIP 2324": {
    "c": "CIIP",
@@ -379,7 +452,9 @@
    "site": "Ascalon",
    "t": "Hebrew fragment of the 24 Priestly Courses, 5-6 c. CE",
    "find": "",
-   "p": 260
+   "p": 260,
+   "k": "Liste der 24 Priesterwachen",
+   "k_en": "List of the 24 priestly courses"
   },
   "CIIP 2518": {
    "c": "CIIP",
@@ -388,7 +463,9 @@
    "site": "Gaza",
    "t": "Gold leaves with wishes for newly married couples",
    "find": "Said to come from Gaza (information by a dealer of antiques).",
-   "p": 508
+   "p": 508,
+   "k": "Verbot der Brautkränze nach dem Krieg",
+   "k_en": "Ban on bridal crowns after the war"
   },
   "CIIP 2541": {
    "c": "CIIP",
@@ -397,22 +474,25 @@
    "site": "H. Gerarit",
    "t": "Hebrew fragment of the 24 priestly courses, 5-6 c. CE?",
    "find": "Chance find west of Kissufim, near Gaza.",
-   "p": 540
-  },
-  "CIIP 2561": {
-   "c": "CIIP",
-   "n": 2561,
-   "vol": "III",
-   "site": "Kh. Jamma",
-   "t": "Greek dedication of a mosaic",
-   "find": "Abasan el-Kabir, 20 km south of Gaza and 10 km from the sea; “une pièce",
-   "p": 569
+   "p": 540,
+   "k": "Liste der 24 Priesterwachen",
+   "k_en": "List of the 24 priestly courses"
   },
   "CIIP III Einl. Ioppe": {
    "c": "CIIP",
    "intro": 1,
    "vol": "III",
-   "site": "Ioppe"
+   "site": "Ioppe",
+   "k": "Jaffa in der rabbinischen Literatur",
+   "k_en": "Jaffa in rabbinic literature"
+  },
+  "CIIP III Einl. Raphia": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "III",
+   "site": "Raphia",
+   "k": "Raphia an der Grenze des Landes",
+   "k_en": "Raphia on the border of the Land"
   },
   "CIIP 3484": {
    "c": "CIIP",
@@ -421,7 +501,9 @@
    "site": "Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)",
    "t": "Funerary inscription of Ioses son of Zenon and Thanuma son of Zacharias, 4-7 c. AD",
    "find": "Cave 1.33 within the south cemetery, which lies some 300 m to the south",
-   "p": 914
+   "p": 914,
+   "k": "Namen Tanḥum und Zenon",
+   "k_en": "Names Tanḥum and Zenon"
   },
   "CIIP 3870": {
    "c": "CIIP",
@@ -430,64 +512,57 @@
    "site": "Susiya",
    "t": "Mosaic floor with Hebrew inscription of Rabbi Isi/Isai and Rabbi Yoḥanan, 4-8 c. CE",
    "find": "Mosaic floor in the southeastern end of the southern portico of the outer",
-   "p": 1416
-  },
-  "CIIP IV/1 Einl. Band": {
-   "c": "CIIP",
-   "intro": 1,
-   "vol": "IV/1",
-   "site": ""
+   "p": 1416,
+   "k": "Ehrentitel „Heiligkeit“",
+   "k_en": "Honorific “the sanctity of”"
   },
   "CIIP IV/1 Einl. Ḥadid (Adida, mod. el-Ḥaditha)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Ḥadid (Adida, mod. el-Ḥaditha)"
+   "site": "Ḥadid (Adida, mod. el-Ḥaditha)",
+   "k": "Ḥadid in der Mischna",
+   "k_en": "Ḥadid in the Mishnah"
   },
   "CIIP IV/1 Einl. Lydda (Diospolis, Georgioupolis, mod. Lod)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Lydda (Diospolis, Georgioupolis, mod. Lod)"
+   "site": "Lydda (Diospolis, Georgioupolis, mod. Lod)",
+   "k": "Lod: Weise, Synagogen, Schaltjahr",
+   "k_en": "Lod: sages, synagogues, intercalation"
   },
   "CIIP IV/1 Einl. Gezer (Gazara)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Gezer (Gazara)"
-  },
-  "CIIP IV/1 Einl. Jericho": {
-   "c": "CIIP",
-   "intro": 1,
-   "vol": "IV/1",
-   "site": "Jericho"
+   "site": "Gezer (Gazara)",
+   "k": "Land Gezer unter Johannes Hyrkanos",
+   "k_en": "Land of Gezer under John Hyrcanus"
   },
   "CIIP IV/1 Einl. Emmaus (Nicopolis, mod. ῾Imwas)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Emmaus (Nicopolis, mod. ῾Imwas)"
+   "site": "Emmaus (Nicopolis, mod. ῾Imwas)",
+   "k": "Emmaus in rabbinischen Erzählungen",
+   "k_en": "Emmaus in rabbinic narratives"
   },
   "CIIP IV/1 Einl. Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)"
+   "site": "Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)",
+   "k": "Bet Guvrin in der rabbinischen Literatur",
+   "k_en": "Beth Guvrin in rabbinic literature"
   },
   "CIIP IV/1 Einl. Hebron (Kiriath Arba, Mamre)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "IV/1",
-   "site": "Hebron (Kiriath Arba, Mamre)"
-  },
-  "CIIP 6027": {
-   "c": "CIIP",
-   "n": 6027,
-   "vol": "V/1",
-   "site": "Qision (mod. Ḥ. Qazyon)",
-   "t": "Fragmentary Greek mosaic inscription",
-   "find": "Probably a church as Tzaferis - Abu ʿUqsa conclude with regards to the",
-   "p": 167
+   "site": "Hebron (Kiriath Arba, Mamre)",
+   "k": "Grab Adams in Hebron",
+   "k_en": "Tomb of Adam at Hebron"
   },
   "CIIP 6141": {
    "c": "CIIP",
@@ -496,7 +571,9 @@
    "site": "Ḥ. Ḥesheq",
    "t": "Lintel with Aramaic inscription of Rabbi ʾElʿazar, 3-4 c. CE",
    "find": "Found in the tel excavated at Rama.",
-   "p": 309
+   "p": 309,
+   "k": "Name Peraḥja",
+   "k_en": "Name Peraḥiah"
   },
   "CIIP 6433": {
    "c": "CIIP",
@@ -505,16 +582,9 @@
    "site": "Gabara (mod. ʿArraba)",
    "t": "Latin burial inscription for Kapitolina, late 1-2 c. AD",
    "find": "Found near Arrabat el-Battuf in the Galilee, from a rock-cut tomb near",
-   "p": 539
-  },
-  "CIIP 6649": {
-   "c": "CIIP",
-   "n": 6649,
-   "vol": "V/1",
-   "site": "Shepharʿam",
-   "t": "Boundary stone with Hebrew inscription in Greek script (?)",
-   "find": "508 m east of the ancient site counting from the eastern city wall, 100 m",
-   "p": 698
+   "p": 539,
+   "k": "Aussprache in Haifa (Ḥet und ʿAjin); Purpurfischer",
+   "k_en": "Pronunciation at Hefa (ḥet and ʿayin); purple fishers"
   },
   "CIIP 6671": {
    "c": "CIIP",
@@ -523,49 +593,33 @@
    "site": "Tiberias",
    "t": "Greek dedication of a tomb(?) for Siricius",
    "find": "Jewish house, halfway between the post office and the synagogue, where",
-   "p": 746
-  },
-  "CIIP 6706": {
-   "c": "CIIP",
-   "n": 6706,
-   "vol": "V/1",
-   "site": "Tiberias",
-   "t": "Fragmentary inscription",
-   "find": "",
-   "p": 782
-  },
-  "CIIP 6910": {
-   "c": "CIIP",
-   "n": 6910,
-   "vol": "V/1",
-   "site": "Kh. es-Samra",
-   "t": "Marinus’ grave with Greek inscription",
-   "find": "Ḥ. Raqit/Kh. Rouqtiyeh in the vicinity of Daliyeh; a description (with",
-   "p": 1022
-  },
-  "CIIP V/1 Einl. Rama": {
-   "c": "CIIP",
-   "intro": 1,
-   "vol": "V/1",
-   "site": "Rama"
+   "p": 746,
+   "k": "Grab des Siricius als Ortsmarke",
+   "k_en": "Grave of Siricius as a landmark"
   },
   "CIIP V/1 Einl. Ptolemais (Akko)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "V/1",
-   "site": "Ptolemais (Akko)"
+   "site": "Ptolemais (Akko)",
+   "k": "Akko (Ptolemais) in der rabbinischen Literatur",
+   "k_en": "Akko (Ptolemais) in rabbinic literature"
   },
   "CIIP V/1 Einl. Tiberias": {
    "c": "CIIP",
    "intro": 1,
    "vol": "V/1",
-   "site": "Tiberias"
+   "site": "Tiberias",
+   "k": "Gründung und Rang von Tiberias; Ḥammat",
+   "k_en": "Founding and status of Tiberias; Ḥammat"
   },
   "CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "V/1",
-   "site": "Sepphoris (Diocaesarea, mod. Zippori)"
+   "site": "Sepphoris (Diocaesarea, mod. Zippori)",
+   "k": "Kastell, Synagogen und Lehrhäuser in Sepphoris",
+   "k_en": "Citadel, synagogues and study houses of Sepphoris"
   },
   "CIIP 7105": {
    "c": "CIIP",
@@ -574,7 +628,9 @@
    "site": "Beth Sheʿarim",
    "t": "Greek funerary inscription of Caliope from Byblos",
    "find": "Catacomb 12, Hall B,",
-   "p": 1209
+   "p": 1209,
+   "k": "Name Matrona",
+   "k_en": "Name Matrona"
   },
   "CIIP 7243": {
    "c": "CIIP",
@@ -583,7 +639,9 @@
    "site": "Beth Sheʿarim",
    "t": "Hebrew boundary inscription",
    "find": "West of Timrat.",
-   "p": 1351
+   "p": 1351,
+   "k": "Schabbatgrenze (2000 Ellen)",
+   "k_en": "Sabbath limit (2000 cubits)"
   },
   "CIIP 7346": {
    "c": "CIIP",
@@ -592,7 +650,9 @@
    "site": "Nazareth",
    "t": "Hebrew inscription of the 24 priestly courses",
    "find": "",
-   "p": 1433
+   "p": 1433,
+   "k": "Liste der 24 Priesterwachen",
+   "k_en": "List of the 24 priestly courses"
   },
   "CIIP 7362": {
    "c": "CIIP",
@@ -601,25 +661,9 @@
    "site": "Nazareth",
    "t": "(Synagogue?) column base with Aramaic donor’s inscription",
    "find": "Among the ruins of the Tel Yizḥaqi.",
-   "p": 1454
-  },
-  "CIIP 7536": {
-   "c": "CIIP",
-   "n": 7536,
-   "vol": "V/2",
-   "site": "Kokhav Ha-Yarden",
-   "t": "Hebrew inscribed stone bowl",
-   "find": "",
-   "p": 1656
-  },
-  "CIIP 7571": {
-   "c": "CIIP",
-   "n": 7571,
-   "vol": "V/2",
-   "site": "Beth Alfa",
-   "t": "Greek mosaic inscription",
-   "find": "See descr.",
-   "p": 1725
+   "p": 1454,
+   "k": "Jose ben Joʿeser aus Zereda",
+   "k_en": "Yose b. Yoʿezer of Ṣereda"
   },
   "CIIP 7793": {
    "c": "CIIP",
@@ -628,13 +672,25 @@
    "site": "Tel Eshtori",
    "t": "Halakhic Hebrew text from synagogue mosaic floor, 4-7 c. CE",
    "find": "Narthex of synagogue, positioned so that anyone entering the prayer hall",
-   "p": 1963
+   "p": 1963,
+   "k": "Grenzen des Landes Israel (Baraita de-Techumin)",
+   "k_en": "Boundaries of the Land of Israel (Baraita of the Boundaries)"
+  },
+  "CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "V/2",
+   "site": "Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)",
+   "k": "Kefar ʿOtnai in Scheidebriefen und Abgaben",
+   "k_en": "Kefar ʿOtnai in bills of divorce and tithes"
   },
   "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)": {
    "c": "CIIP",
    "intro": 1,
    "vol": "V/2",
-   "site": "Beth Shean (Nysa, Scythopolis)"
+   "site": "Beth Shean (Nysa, Scythopolis)",
+   "k": "Bet Schean: Markt, Leinen, Landesgrenze",
+   "k_en": "Beth Shean: market, linen, border of the Land"
   },
   "JIGRE 3": {
    "c": "JIGRE",
@@ -644,7 +700,9 @@
    "t": "Epitaph auf bemaltem Stuck, aramäisch mit hebräisch",
    "t_en": "Painted stucco; epitaph; Aramaic with Hebrew",
    "date": "frühptolemäisch",
-   "date_en": "early Ptolemaic"
+   "date_en": "early Ptolemaic",
+   "k": "Namen Akavja/Akiva und Eljehoʿenai",
+   "k_en": "Names Akavia/Akiva and Eliehoenai"
   },
   "JIGRE 19": {
    "c": "JIGRE",
@@ -654,7 +712,9 @@
    "t": "Fragment einer Marmorsäule; Weihinschrift",
    "t_en": "Fragment of marble column; votive",
    "date": "römisch",
-   "date_en": "Roman"
+   "date_en": "Roman",
+   "k": "Name Abiba = Ḥaviva (Name von Rabbinen)",
+   "k_en": "Name Abiba = Ḥaviva (borne by rabbis)"
   },
   "JIGRE 21": {
    "c": "JIGRE",
@@ -664,7 +724,9 @@
    "t": "Amphore mit Besitzername",
    "t_en": "Amphora with owner's name",
    "date": "römisch",
-   "date_en": "Roman"
+   "date_en": "Roman",
+   "k": "Name Lulianus/Luliani; Lulianus und Pappus aus Alexandria",
+   "k_en": "Name Lulianus/Luliani; Lulianus and Pappus of Alexandria"
   },
   "JIGRE 28": {
    "c": "JIGRE",
@@ -674,7 +736,9 @@
    "t": "Platte; Ehrenweihung eines Teils der Proseuche",
    "t_en": "Plaque; honorific dedication of part of proseuche",
    "date": "2./1. Jh. v. Chr.",
-   "date_en": "2nd or 1st c. BCE"
+   "date_en": "2nd or 1st c. BCE",
+   "k": "Exedra – offener Raum am Haus",
+   "k_en": "Exedra – open room attached to a house"
   },
   "JIGRE 34": {
    "c": "JIGRE",
@@ -684,7 +748,9 @@
    "t": "Stele; metrisches Epitaph",
    "t_en": "Stele; epitaph; metrical",
    "date": "Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.",
-   "date_en": "mid-2nd c. BCE – early 2nd c. CE"
+   "date_en": "mid-2nd c. BCE – early 2nd c. CE",
+   "k": "Totenklage mit Händeschlagen",
+   "k_en": "Mourning with beating of the hands"
   },
   "JIGRE 36": {
    "c": "JIGRE",
@@ -694,7 +760,9 @@
    "t": "Stele; metrisches Epitaph",
    "t_en": "Stele; epitaph; metrical",
    "date": "Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.",
-   "date_en": "mid-2nd c. BCE – early 2nd c. CE"
+   "date_en": "mid-2nd c. BCE – early 2nd c. CE",
+   "k": "Name Rachel (Frau R. Akivas)",
+   "k_en": "Name Rachel (R. Akiva’s wife)"
   },
   "JIGRE 126": {
    "c": "JIGRE",
@@ -704,7 +772,9 @@
    "t": "Stele; Weihung einer Proseuche",
    "t_en": "Stele; dedication of proseuche",
    "date": "1./Anf. 2. Jh. n. Chr.",
-   "date_en": "1st or early 2nd c. CE"
+   "date_en": "1st or early 2nd c. CE",
+   "k": "Lulianus und Pappus aus Alexandria",
+   "k_en": "Lulianus and Pappus of Alexandria"
   },
   "JIGRE 32": {
    "c": "JIGRE",
@@ -714,7 +784,9 @@
    "t": "Stele; metrisches Epitaph",
    "t_en": "Stele; epitaph; metrical",
    "date": "Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.",
-   "date_en": "mid-2nd c. BCE – early 2nd c. CE"
+   "date_en": "mid-2nd c. BCE – early 2nd c. CE",
+   "k": "Bestattung: Verbrennen von Spezereien",
+   "k_en": "Burial: burning of spices"
   },
   "JIGRE 129": {
    "c": "JIGRE",
@@ -724,7 +796,9 @@
    "t": "Platte; Ehrendekret",
    "t_en": "Plaque; honorific decree",
    "date": "ptolemäisch (?)",
-   "date_en": "Ptolemaic (?)"
+   "date_en": "Ptolemaic (?)",
+   "k": "die Gemeinde als Körperschaft",
+   "k_en": "The community as a body"
   },
   "JIGRE 133": {
    "c": "JIGRE",
@@ -734,7 +808,9 @@
    "t": "Mumienetikett; hebräisch",
    "t_en": "Mummy label; Hebrew",
    "date": "2. Jh. n. Chr. oder später (?)",
-   "date_en": "2nd c. CE or later (?)"
+   "date_en": "2nd c. CE or later (?)",
+   "k": "Wort kšr „würdig“",
+   "k_en": "The word kšr “worthy”"
   },
   "JIGRE 134": {
    "c": "JIGRE",
@@ -744,7 +820,9 @@
    "t": "Räuchergefäß",
    "t_en": "Incense burner",
    "date": "4.–5. Jh. n. Chr.",
-   "date_en": "4th–5th c. CE"
+   "date_en": "4th–5th c. CE",
+   "k": "6. Bitte der Amida (Vergebung)",
+   "k_en": "6th benediction of the Amidah (forgiveness)"
   },
   "JIGRE 153": {
    "c": "JIGRE",
@@ -754,7 +832,63 @@
    "t": "Ossuar; zweisprachig (griechisch und hebräisch)",
    "t_en": "Ossuary; bilingual (Greek and Hebrew)",
    "date": "1. Jh. n. Chr. (?)",
-   "date_en": "1st c. CE (?)"
+   "date_en": "1st c. CE (?)",
+   "k": "Nikanor-Tor",
+   "k_en": "Nicanor Gate"
+  },
+  "CIIP 2779": {
+   "c": "CIIP",
+   "n": 2779,
+   "vol": "IV/1",
+   "site": "Gezer (Gazara)",
+   "t": "Ossuary of Elʿazar son of Gannai(?) from Akabet el-Bir, near Gezer",
+   "find": "",
+   "p": 216,
+   "k": "Name Geniva",
+   "k_en": "Name Geniva"
+  },
+  "CIIP 2807": {
+   "c": "CIIP",
+   "n": 2807,
+   "vol": "IV/1",
+   "site": "Jericho",
+   "t": "Community dedication from a synagogue, 6-8 c. CE",
+   "find": "",
+   "p": 253,
+   "k": "Gebetssprache; „Freunde ganz Israels“",
+   "k_en": "Liturgical language; “friends of all Israel”"
+  },
+  "CIIP II Einl. Sycamina": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "II",
+   "site": "Sycamina",
+   "k": "Sykamina (Haifa) in der rabbinischen Literatur",
+   "k_en": "Sycamina (Haifa) in rabbinic literature"
+  },
+  "CIIP V/1 Einl. Gischala (Gush Ḥalav)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "V/1",
+   "site": "Gischala (Gush Ḥalav)",
+   "k": "Gusch Chalav in der rabbinischen Literatur",
+   "k_en": "Gush Ḥalav in rabbinic literature"
+  },
+  "CIIP V/1 Einl. Hippos (Sussita)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "V/1",
+   "site": "Hippos (Sussita)",
+   "k": "Afeq bei Hippos",
+   "k_en": "Apheca near Hippos"
+  },
+  "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "V/1",
+   "site": "Beth Yeraḥ (Philoteria)",
+   "k": "Bet Jerach als gemischte Stadt",
+   "k_en": "Beth Yeraḥ as a mixed town"
   }
  },
  "refs": [
@@ -1120,7 +1254,7 @@
   ],
   [
    "Mishnah Demai 1:1",
-   "CIIP 2146",
+   "CIIP II Einl. Sycamina",
    "M. Demai 1,1",
    872
   ],
@@ -1258,15 +1392,9 @@
   ],
   [
    "Tosefta Sheviit 4:11",
-   "CIIP 2561",
+   "CIIP III Einl. Raphia",
    "Tosefta Sheviit 4.11",
    573
-  ],
-  [
-   "Mishnah Avodah Zarah 4:5",
-   "CIIP IV/1 Einl. Band",
-   "Mishnah Avodah Zarah 4:5",
-   null
   ],
   [
    "Mishnah Eduyot 7:5",
@@ -1342,19 +1470,19 @@
   ],
   [
    "Berakhot 25a",
-   "CIIP IV/1 Einl. Gezer (Gazara)",
+   "CIIP 2779",
    "bBer. 25a",
    217
   ],
   [
    null,
-   "CIIP IV/1 Einl. Jericho",
+   "CIIP 2807",
    "yHag. 83,79",
    254
   ],
   [
    "Taanit 23b",
-   "CIIP IV/1 Einl. Jericho",
+   "CIIP 2807",
    "bTaan. 23b",
    255
   ],
@@ -1414,13 +1542,13 @@
   ],
   [
    "Tosefta Menachot 9:5",
-   "CIIP 6027",
+   "CIIP V/1 Einl. Gischala (Gush Ḥalav)",
    "t.Menahot 9,5",
    169
   ],
   [
    "Menachot 85b",
-   "CIIP 6027",
+   "CIIP V/1 Einl. Gischala (Gush Ḥalav)",
    "b.Menahot 85b",
    169
   ],
@@ -1432,7 +1560,7 @@
   ],
   [
    "Mishnah Nedarim 3:6",
-   "CIIP V/1 Einl. Rama",
+   "CIIP V/1 Einl. Ptolemais (Akko)",
    "m. Nedarim 3,6",
    313
   ],
@@ -1456,31 +1584,31 @@
   ],
   [
    "Bereshit Rabbah 23",
-   "CIIP 6649",
+   "CIIP V/1 Einl. Tiberias",
    "Genesis Rabbah 23",
    701
   ],
   [
    "Jerusalem Talmud Chagigah 7:1",
-   "CIIP 6649",
+   "CIIP V/1 Einl. Tiberias",
    "y.Hagigah 7,1",
    702
   ],
   [
    "Jerusalem Talmud Horayot 3:7",
-   "CIIP 6649",
+   "CIIP V/1 Einl. Tiberias",
    "y.Horayot 3,7",
    702
   ],
   [
    "Jerusalem Talmud Shabbat 6:2",
-   "CIIP 6649",
+   "CIIP V/1 Einl. Tiberias",
    "y.Shabbat 6,2",
    702
   ],
   [
    "Bereshit Rabbah 79",
-   "CIIP 6649",
+   "CIIP V/1 Einl. Tiberias",
    "Genesis Rabba 79",
    702
   ],
@@ -1522,7 +1650,7 @@
   ],
   [
    "Tosefta Oholot 18:4",
-   "CIIP 6706",
+   "CIIP V/1 Einl. Hippos (Sussita)",
    "t.Oholot 18,4",
    783
   ],
@@ -1582,25 +1710,25 @@
   ],
   [
    null,
-   "CIIP 6910",
+   "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)",
    "y.Megilah 70a",
    1026
   ],
   [
    "Jerusalem Talmud Kilayim 1:4",
-   "CIIP 6910",
+   "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)",
    "y.Kilʾayim 1,4",
    1026
   ],
   [
    "Tosefta Kilayim 1:3",
-   "CIIP 6910",
+   "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)",
    "t.Kilʾayim 1,3",
    1026
   ],
   [
    "Sifrei Bamidbar 131",
-   "CIIP 6910",
+   "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)",
    "Sifrei Bamidbar 131",
    1026
   ],
@@ -1648,37 +1776,37 @@
   ],
   [
    "Mishnah Gittin 1:5",
-   "CIIP 7536",
+   "CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)",
    "m.Gittin 1,5, 7",
    1658
   ],
   [
    "Tosefta Gittin 1:4",
-   "CIIP 7536",
+   "CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)",
    "t.Gittin 1,4",
    1658
   ],
   [
    "Tosefta Demai 5:3",
-   "CIIP 7536",
+   "CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)",
    "t.Demai 5,3",
    1658
   ],
   [
    "Tosefta Gittin 7:9",
-   "CIIP 7536",
+   "CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)",
    "t.Gittin 7,9",
    1658
   ],
   [
    "Mishnah Avodah Zarah 1:4",
-   "CIIP 7571",
+   "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
    "m.Avodah Zarah 1,4, 4",
    1728
   ],
   [
    "Mishnah Peah 7:1",
-   "CIIP 7571",
+   "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
    "m.Peʾah 7,1",
    1728
   ],

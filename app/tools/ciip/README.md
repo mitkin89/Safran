@@ -17,4 +17,8 @@ Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Ka
 Aufruf: `python3 build.py <Ordner>` mit den Textdateien `jerusalem1.txt jerusalem2.txt middlecoast.txt southcoast.txt
 idumea1.txt idumea2.txt galil1.txt galil2.txt` (die PDFs sind nicht im Repository).
 
-Stand: 178 Verweise (162 verlinkt) zu 72 Inschriften, 16 Orts-Einleitungen und 12 JIGRE-Nummern.
+Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten aus Orts-Einleitungen, die der vorangehenden
+Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
+Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
+
+Stand: 177 Verweise (161 verlinkt) zu 85 Einträgen (CIIP-Inschriften, Orts-Einleitungen, 12 JIGRE-Nummern).

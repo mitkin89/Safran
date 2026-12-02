@@ -142,6 +142,106 @@ for r in REFS:
   if k in s: continue
   s.add(k);u.append(r)
 REFS=u
+# ---- Korrekturen von Hand: Fußnoten der Orts-Einleitungen, die der vorangehenden Inschrift zugeschlagen wurden, u. ä. ----
+def intro(vol,site): INS.setdefault(f'CIIP {vol} Einl. {site}',dict(c='CIIP',intro=True,vol=vol,site=site,title='Einleitung zu '+site)); return f'CIIP {vol} Einl. {site}'
+INS.setdefault('CIIP 2779',dict(c='CIIP',n=2779,vol='IV/1',site='Gezer (Gazara)',title='Ossuary of Elʿazar son of Gannai(?) from Akabet el-Bir, near Gezer',find='',page=216))
+INS.setdefault('CIIP 2807',dict(c='CIIP',n=2807,vol='IV/1',site='Jericho',title='Community dedication from a synagogue, 6-8 c. CE',find='',page=253))
+MOVE={'CIIP 2146':intro('II','Sycamina'),'CIIP 6027':intro('V/1','Gischala (Gush Ḥalav)'),'CIIP 6649':intro('V/1','Tiberias'),
+ 'CIIP 6706':intro('V/1','Hippos (Sussita)'),'CIIP 6910':intro('V/1','Beth Yeraḥ (Philoteria)'),
+ 'CIIP 7536':intro('V/2','Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)'),'CIIP 7571':intro('V/2','Beth Shean (Nysa, Scythopolis)'),
+ 'CIIP 2561':intro('III','Raphia'),'CIIP V/1 Einl. Rama':intro('V/1','Ptolemais (Akko)'),'CIIP IV/1 Einl. Jericho':'CIIP 2807'}
+for r in REFS:
+  if r['ins'] in MOVE: r['ins']=MOVE[r['ins']]
+  if r['ins']=='CIIP IV/1 Einl. Gezer (Gazara)' and r['raw'].startswith('bBer. 25a'): r['ins']='CIIP 2779'
+REFS=[r for r in REFS if r['ins']!='CIIP IV/1 Einl. Band']   # Literaturverzeichnis, kein Verweis
+# ---- Stichwort je Eintrag: worum es bei der Parallele geht (eigene Kurzbeschreibung, deutsch | englisch) ----
+KW={
+'CIIP 2':('Schranke (Soreg) um den inneren Tempelbezirk','Balustrade (soreg) around the inner Temple precinct'),
+'CIIP 5':('Trompetensignal des Priesters zu Beginn und Ende des Schabbat','Priest’s trumpet signal at the beginning and end of Shabbat'),
+'CIIP 8':('Gefäß mit der Aufschrift „Opfer“ – Regel für gefundene beschriftete Gefäße','Vessel inscribed “sacrifice” – rule on found vessels with inscriptions'),
+'CIIP 9':('Synagogen in Jerusalem vor 70 (Synagoge der Alexandriner)','Synagogues in Jerusalem before 70 (synagogue of the Alexandrians)'),
+'CIIP 45':('„Haus David“: Davididen und das Holzopfer; dwd als „Onkel“','“House of David”: descendants of David and the wood offering; dwd as “uncle”'),
+'CIIP 69':('Name Aschini – ähnliche Namen palästinischer Amoräer','Name Ashini – similar names of Palestinian Amoraim'),
+'CIIP 70':('Nasiräer auf Lebenszeit („Nasiräer wie Simson“)','Lifelong Nazirite (“Nazirite like Samson”)'),
+'CIIP 79':('mögliche Namensparallele','Possible name parallel'),
+'CIIP 98':('Nikanor aus Alexandria und das Nikanor-Tor','Nicanor of Alexandria and the Nicanor Gate'),
+'CIIP 180':('Name ʿAwwai – später Name eines Talmudweisen','Name ʿAwwai – later borne by a Talmudic sage'),
+'CIIP 282':('Vatersname Ḥidka – ein Tannait gleichen Namens','Patronym Ḥidka – a Tanna of the same name'),
+'CIIP 287':('Qorban-Gelübde („für Gott“)','Qorban vow (“to God”)'),
+'CIIP 304':('Ariston aus Apamea bringt Erstlingsfrüchte nach Jerusalem','Ariston of Apamea brings first fruits to Jerusalem'),
+'CIIP 346':('Name Imma (Imma Schalom)','Name Imma (Imma Shalom)'),
+'CIIP 368':('Priesterwache Jeschewav','Priestly course Yeshevav'),
+'CIIP 369':('Priestername Gamla (Hohepriester Josua ben Gamla)','Priestly name Gamla (high priest Joshua b. Gamla)'),
+'CIIP 461':('Hohepriesterfamilie Qajafa (Kaiphas)','High-priestly family Qayafa (Caiaphas)'),
+'CIIP 465':('Zwei-Buchstaben-Abkürzung für Schimʿon','Two-letter abbreviation for Shimʿon'),
+'CIIP 466':('ק als Abkürzung für Qorban','Qof as abbreviation for qorban'),
+'CIIP 501':('Herkunft „aus Sokho“ (Antigonos aus Sokho)','Origin “from Sokho” (Antigonus of Sokho)'),
+'CIIP 519':('seltener Name ʿAvira – später ein Talmudweiser','Rare name ʿAvira – later a Talmudic sage'),
+'CIIP 521':('Lesung Gudgada (R. Jochanan ben Gudgada, Levit im Tempel)','Reading Gudgada (R. Yoḥanan b. Gudgada, Levite in the Temple)'),
+'CIIP 565':('Tiernamen als Personennamen („das Kalb“; Ben Torta)','Animal names as personal names (“the calf”; ben Torta)'),
+'CIIP 599':('seltener Name Peresch','Rare name Peresh'),
+'CIIP 600':('byr = bar „Sohn“','byr = bar “son”'),
+'CIIP 605':('Gelübde „beim Lamm“ (Tamid) gilt als Qorban-Gelübde','Vow “by the lamb” (daily offering) counts as a qorban vow'),
+'CIIP 621':('Selbstbezeichnung „der Elende“','Self-designation “the miserable”'),
+'CIIP 654':('smwqʾ – „Rotschopf“ als Beiname','smwqʾ – “red-haired” as a nickname'),
+'CIIP 674':('Hohepriesterhaus Kathros („wegen ihrer Federn“)','High-priestly house of Kathros (“because of their pens”)'),
+'CIIP 693':('Name Pazi','Name Pazi'),
+'CIIP I/1 Einl. Jerusalem':('Juden in Jerusalem nach 70 (Familienregister)','Jews in Jerusalem after 70 (family register)'),
+'CIIP 1145':('Liste der 24 Priesterwachen','List of the 24 priestly courses'),
+'CIIP 1338':('Grußformeln; R. Abbahu in Caesarea begrüßt','Greeting formulas; R. Abbahu greeted at Caesarea'),
+'CIIP II Einl. Caesarea':('Juden und Rabbinen in Caesarea; Abgaben und Schemitta','Jews and rabbis in Caesarea; tithes and the sabbatical year'),
+'CIIP II Einl. Sycamina':('Sykamina (Haifa) in der rabbinischen Literatur','Sycamina (Haifa) in rabbinic literature'),
+'CIIP 2174':('Name Ḥalfon','Name Ḥalfon'),
+'CIIP 2179':('Name Avdimos („der Mutter ähnlich“)','Name Avdimos (“resembling the mother”)'),
+'CIIP 2203':('Synagoge der Kappadokier in Sepphoris','Synagogue of the Cappadocians in Sepphoris'),
+'CIIP 2211':('Vatersname Lulav („Palmzweig“)','Patronym Lulav (“palm branch”)'),
+'CIIP 2212':('Kümmel(händler)','Cumin (dealer)'),
+'CIIP 2230':('Name Abba Mari','Name Abba Mari'),
+'CIIP 2322':('Name Matrona','Name Matrona'),
+'CIIP 2324':('Liste der 24 Priesterwachen','List of the 24 priestly courses'),
+'CIIP 2518':('Verbot der Brautkränze nach dem Krieg','Ban on bridal crowns after the war'),
+'CIIP 2541':('Liste der 24 Priesterwachen','List of the 24 priestly courses'),
+'CIIP III Einl. Raphia':('Raphia an der Grenze des Landes','Raphia on the border of the Land'),
+'CIIP III Einl. Ioppe':('Jaffa in der rabbinischen Literatur','Jaffa in rabbinic literature'),
+'CIIP 2779':('Name Geniva','Name Geniva'),
+'CIIP 2807':('Gebetssprache; „Freunde ganz Israels“','Liturgical language; “friends of all Israel”'),
+'CIIP 3484':('Namen Tanḥum und Zenon','Names Tanḥum and Zenon'),
+'CIIP 3870':('Ehrentitel „Heiligkeit“','Honorific “the sanctity of”'),
+'CIIP IV/1 Einl. Ḥadid (Adida, mod. el-Ḥaditha)':('Ḥadid in der Mischna','Ḥadid in the Mishnah'),
+'CIIP IV/1 Einl. Lydda (Diospolis, Georgioupolis, mod. Lod)':('Lod: Weise, Synagogen, Schaltjahr','Lod: sages, synagogues, intercalation'),
+'CIIP IV/1 Einl. Gezer (Gazara)':('Land Gezer unter Johannes Hyrkanos','Land of Gezer under John Hyrcanus'),
+'CIIP IV/1 Einl. Emmaus (Nicopolis, mod. ῾Imwas)':('Emmaus in rabbinischen Erzählungen','Emmaus in rabbinic narratives'),
+'CIIP IV/1 Einl. Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)':('Bet Guvrin in der rabbinischen Literatur','Beth Guvrin in rabbinic literature'),
+'CIIP IV/1 Einl. Hebron (Kiriath Arba, Mamre)':('Grab Adams in Hebron','Tomb of Adam at Hebron'),
+'CIIP V/1 Einl. Gischala (Gush Ḥalav)':('Gusch Chalav in der rabbinischen Literatur','Gush Ḥalav in rabbinic literature'),
+'CIIP 6141':('Name Peraḥja','Name Peraḥiah'),
+'CIIP 6433':('Aussprache in Haifa (Ḥet und ʿAjin); Purpurfischer','Pronunciation at Hefa (ḥet and ʿayin); purple fishers'),
+'CIIP V/1 Einl. Tiberias':('Gründung und Rang von Tiberias; Ḥammat','Founding and status of Tiberias; Ḥammat'),
+'CIIP 6671':('Grab des Siricius als Ortsmarke','Grave of Siricius as a landmark'),
+'CIIP V/1 Einl. Hippos (Sussita)':('Afeq bei Hippos','Apheca near Hippos'),
+'CIIP V/1 Einl. Beth Yeraḥ (Philoteria)':('Bet Jerach als gemischte Stadt','Beth Yeraḥ as a mixed town'),
+'CIIP V/1 Einl. Ptolemais (Akko)':('Akko (Ptolemais) in der rabbinischen Literatur','Akko (Ptolemais) in rabbinic literature'),
+'CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)':('Kastell, Synagogen und Lehrhäuser in Sepphoris','Citadel, synagogues and study houses of Sepphoris'),
+'CIIP 7105':('Name Matrona','Name Matrona'),
+'CIIP 7243':('Schabbatgrenze (2000 Ellen)','Sabbath limit (2000 cubits)'),
+'CIIP 7346':('Liste der 24 Priesterwachen','List of the 24 priestly courses'),
+'CIIP 7362':('Jose ben Joʿeser aus Zereda','Yose b. Yoʿezer of Ṣereda'),
+'CIIP V/2 Einl. Legio (Caparcotna, Kefar ʿOtnay, Maximianopolis)':('Kefar ʿOtnai in Scheidebriefen und Abgaben','Kefar ʿOtnai in bills of divorce and tithes'),
+'CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)':('Bet Schean: Markt, Leinen, Landesgrenze','Beth Shean: market, linen, border of the Land'),
+'CIIP 7793':('Grenzen des Landes Israel (Baraita de-Techumin)','Boundaries of the Land of Israel (Baraita of the Boundaries)'),
+'JIGRE 3':('Namen Akavja/Akiva und Eljehoʿenai','Names Akavia/Akiva and Eliehoenai'),
+'JIGRE 19':('Name Abiba = Ḥaviva (Name von Rabbinen)','Name Abiba = Ḥaviva (borne by rabbis)'),
+'JIGRE 21':('Name Lulianus/Luliani; Lulianus und Pappus aus Alexandria','Name Lulianus/Luliani; Lulianus and Pappus of Alexandria'),
+'JIGRE 28':('Exedra – offener Raum am Haus','Exedra – open room attached to a house'),
+'JIGRE 32':('Bestattung: Verbrennen von Spezereien','Burial: burning of spices'),
+'JIGRE 34':('Totenklage mit Händeschlagen','Mourning with beating of the hands'),
+'JIGRE 36':('Name Rachel (Frau R. Akivas)','Name Rachel (R. Akiva’s wife)'),
+'JIGRE 126':('Lulianus und Pappus aus Alexandria','Lulianus and Pappus of Alexandria'),
+'JIGRE 129':('die Gemeinde als Körperschaft','The community as a body'),
+'JIGRE 133':('Wort kšr „würdig“','The word kšr “worthy”'),
+'JIGRE 134':('6. Bitte der Amida (Vergebung)','6th benediction of the Amidah (forgiveness)'),
+'JIGRE 153':('Nikanor-Tor','Nicanor Gate'),
+}
 used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
@@ -151,11 +251,14 @@ EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble colu
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
 DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
 ins={}
+miss=[k for k in INS if k not in KW]
+if miss: print('ohne Stichwort:',miss)
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
   elif v.get('intro'): ins[k]=dict(c='CIIP',intro=1,vol=v['vol'],site=v['site'] or '')
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
+  if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
 refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')] for r in REFS]
 json.dump(dict(ins=ins,refs=refs),open(os.path.join(HERE,'inscriptions.json'),'w'),ensure_ascii=False,indent=1)

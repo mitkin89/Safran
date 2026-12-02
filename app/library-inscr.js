@@ -66,7 +66,8 @@ function create(host) {
       const pages = x.intro ? [...new Set(here.map(r => r[3]).filter(Boolean))] : [];
       const also = d.refs.filter(r => r[1] === id && !here.includes(r));
       const tip = [x.find ? t('Fundort: {}', x.find) : '', here.map(r => r[2]).join('; ')].filter(Boolean).join('\n');
-      return `<div class="ent inscr" title="${esc(tip)}">🪨 ${head(id)}${pages.length ? ` <small class="muted">${esc(t('Bd. {}, S. {}', x.vol, pages.join(', ')))}</small>` : ''}${also.length ? `<div class="inAlso"><small>${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}</small></div>` : ''}</div>`;
+      const k = (en() ? x.k_en : x.k) || '';
+      return `<div class="ent inscr" title="${esc(tip)}">${k ? `<div class="inKw">${esc(k)}</div>` : ''}🪨 ${head(id)}${pages.length ? ` <small class="muted">${esc(t('Bd. {}, S. {}', x.vol, pages.join(', ')))}</small>` : ''}${also.length ? `<div class="inAlso"><small>${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}</small></div>` : ''}</div>`;
     });
   }
   // Zeichen 🪨 unter der Versnummer jeder Zeile, zu der eine Inschrift gehört (Klick: „Alles zu dieser Stelle“)
@@ -80,12 +81,94 @@ function create(host) {
     for (const r of rows) {
       const n = host.verseOf(r.dataset.l), hs = hits(v.group.title, chap, n); if (!hs.length) continue;
       const ids = [...new Set(hs.map(h => data().refs[h.i][1]))];
-      const names = ids.map(id => { const x = insOf(id); return x.intro ? 'CIIP ' + x.vol + ' (' + t('Einleitung zu {}', x.site || t('diesem Band')) + ')' : (x.c + ' ' + x.n + (x.t ? ': ' + (en() && x.t_en ? x.t_en : x.t) : '')); });
+      const names = ids.map(id => { const x = insOf(id); const k = (en() ? x.k_en : x.k) || ''; return (x.intro ? 'CIIP ' + x.vol + ' (' + t('Einleitung zu {}', x.site || t('diesem Band')) + ')' : (x.c + ' ' + x.n + (x.t ? ': ' + (en() && x.t_en ? x.t_en : x.t) : ''))) + (k ? ' – ' + k : ''); });
       const lab = r.querySelector('.lab'); if (!lab) continue;
       lab.insertAdjacentHTML('beforeend', `<button type="button" class="inMk" title="${esc(t('Inschriften zu dieser Stelle') + ':\n' + names.join('\n'))}" aria-label="${esc(t('Inschriften zu dieser Stelle') + ': ' + ids.length)}">🪨</button>`);
     }
   }
-  return { overview, load, markRows };
+  // ---------- Reiter „Inschriften“: Stellen des Abschnitts und Katalog aller Inschriften, beide durchsuchbar ----------
+  const $ = q => (host.$ ? host.$(q) : null);
+  let catalog = false, qSec = '', qCat = '';
+  const kw = x => (en() ? x.k_en : x.k) || '';
+  const book = () => { const v = host.view; return v && v.group && !v.sres && v.sections ? v.group.title : null; };
+  const secChap = () => { const v = host.view; if (!book()) return null; const s = v.sections[v.idx]; return s ? host.apChap(s) : null; };
+  const available = () => !!book();
+  function syncButton() { const b = $('#inBtn'); if (b) b.hidden = !available(); }
+  // Zeile eines Eintrags: Stichwort, Inschrift, Zitat wie gedruckt, weitere Stellen
+  const vsOf = p => (p && p.b != null ? p.b + (p.b2 > p.b ? '-' + p.b2 : '') : '');
+  function entryHtml(id, here, { verse = true } = {}) {
+    const d = data(), x = insOf(id), p = here[0] && parse(here[0][0]);
+    const vs = verse && p && p.b != null ? `<a class="anV" data-v="${p.b}" title="${esc(t('Zum Vers springen'))}">${esc(vsOf(p).replace('-', '–'))}</a>` : '';
+    const where = x.intro ? esc(t('Einleitung zu {}', x.site || t('diesem Band'))) + ` · CIIP ${esc(x.vol)}` + (here.some(r => r[3]) ? ', ' + esc(t('S. {}', [...new Set(here.map(r => r[3]).filter(Boolean))].join(', '))) : '')
+      : x.c === 'JIGRE' ? `<b>JIGRE ${x.n}</b> ${esc(en() ? x.t_en : x.t)} · ${esc(en() ? x.site_en : x.site)} · ${esc(en() ? x.date_en : x.date)}`
+      : `<b>CIIP ${x.n}</b> ${esc(x.t)} · ${esc(x.site || '')}${x.p ? ' · ' + esc(t('Bd. {}, S. {}', x.vol, x.p)) : ''}`;
+    const also = d.refs.filter(r => r[1] === id && !here.includes(r));
+    return `<div class="anE inE" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
+      + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span class="anS2">${esc(kw(x))}</span></div>`
+      + `<div class="anT">${where}</div>`
+      + `<div class="anW">${esc(t('zitiert:'))} ${here.map(r => esc(r[2])).join(' · ')}${also.length ? ` · ${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}` : ''}</div></div>`;
+  }
+  const hay = id => { const x = insOf(id); return [id, x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.vol && 'CIIP ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
+  const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
+  function renderSection() {
+    const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();
+    const name = b ? (en() ? b : (host.deNames(b).split(' / ')[0] || b)) : '';
+    title.textContent = t('Inschriften') + (b ? ' · ' + name + (c ? ' ' + c : '') : '');
+    const hs = b && c != null ? hits(b, c, null) : [], d = data(), q = qSec.toLowerCase().trim();
+    const by = new Map(); for (const { i } of hs) { const r = d.refs[i]; (by.get(r[1]) || by.set(r[1], []).get(r[1])).push(r); }
+    const first = rs => { const p = parse(rs[0][0]); return p && p.b != null ? p.b : 0; };
+    const ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)) - first(by.get(z)) || (insOf(a).n || 0) - (insOf(z).n || 0));
+    if (!hs.length) { body.innerHTML = `<p class="muted">${esc(t('Zu diesem Abschnitt nennen CIIP und JIGRE keine Stelle.'))}</p><p><button type="button" class="wholeBtn inCat">${esc(t('Alle Inschriften'))}</button></p>`; return; }
+    body.innerHTML = `<p class="muted anSum">${esc(t('{} Verweise · {} Einträge', hs.length, by.size))}</p>` + (ids.length ? ids.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
+    select(host.cmtRow);
+  }
+  const VOLS = [['I/1', 'Jerusalem'], ['I/2', 'Jerusalem'], ['II', 'Caesarea'], ['III', ''], ['IV/1', 'Iudaea/Idumaea'], ['IV/2', 'Iudaea/Idumaea'], ['V/1', 'Galilaea'], ['V/2', 'Galilaea']];
+  function renderCatalog() {
+    const body = $('#inBody'), d = data(), q = qCat.toLowerCase().trim();
+    $('#inTitle').textContent = t('Alle Inschriften');
+    const all = Object.keys(d.ins).filter(id => match(id, q));
+    const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
+      const head = x.intro ? `<b>CIIP ${esc(x.vol)}</b> ${esc(t('Einleitung zu {}', x.site || t('diesem Band')))}` : x.c === 'JIGRE' ? `<b>JIGRE ${x.n}</b> ${esc(en() ? x.t_en : x.t)} · ${esc(en() ? x.site_en : x.site)}` : `<b>CIIP ${x.n}</b> ${esc(x.t)} · ${esc(x.site || '')}${x.p ? ' · ' + esc(t('S. {}', x.p)) : ''}`;
+      return `<div class="anE inE nv"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div><div class="anW">${rs.map(refLink).join(' · ')}</div></div>`; };
+    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')]].filter(g => g[1].length);
+    const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0);
+    body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
+      + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
+  }
+  function render() {
+    const panel = $('#inscrPanel'); if (!panel || panel.hidden) return;
+    const fi = $('#inFilter'), body = $('#inBody');
+    $('#inAll').classList.toggle('on', catalog); $('#inAll').textContent = t(catalog ? 'Zum Abschnitt' : 'Alle Inschriften');
+    fi.placeholder = t(catalog ? 'Alle Inschriften durchsuchen (z. B. Ossuar, Caesarea, Qorban, Taanit, CIIP 9) …' : 'Abschnitt filtern (z. B. Name, Priester, Synagoge) …');
+    if (fi.value !== (catalog ? qCat : qSec)) fi.value = catalog ? qCat : qSec;
+    if (!data()) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
+    if (catalog || !book()) renderCatalog(); else renderSection();
+  }
+  // gewählten Vers hervorheben
+  function select(label) {
+    if ($('#inscrPanel')?.hidden || catalog) return;
+    const v = host.verseOf(label);
+    host.$$('#inBody .inE').forEach(el => { const on = v != null && (el.dataset.vs || '').split(',').filter(Boolean).some(x => { const [a, b] = x.split('-').map(Number); return v >= a && v <= (b || a); }); el.classList.toggle('cur', on); });
+  }
+  function open() { syncButton(); if (!available()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
+  function refresh() { syncButton(); if (!$('#inscrPanel').hidden) render(); markRows(); }
+  if ($('#inscrPanel')) {
+    $('#inBtn').onclick = () => { if (!$('#inscrPanel').hidden) { $('#inscrPanel').hidden = true; return; } open(); };
+    $('#inClose').onclick = () => { $('#inscrPanel').hidden = true; };
+    $('#inAll').onclick = () => { catalog = !catalog; render(); $('#inscrPanel').scrollTop = 0; };
+    $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
+    let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
+    const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('inFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#inBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };
+    setFs(fs);
+    $('#inFsM').onclick = () => setFs(fs - 0.1); $('#inFsP').onclick = () => setFs(fs + 0.1);
+    $('#inBody').addEventListener('click', e => {
+      const a = e.target.closest('a[data-ref]'); if (a) { e.preventDefault(); host.jumpTo(a.dataset.ref, e.metaKey || e.ctrlKey); return; }
+      const v = e.target.closest('.anV[data-v]'); if (v) { host.gotoVerse(+v.dataset.v); return; }
+      if (e.target.closest('.inCat')) { catalog = true; render(); }
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#inscrPanel').hidden && !$('#inscrPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#inscrPanel').hidden = true; e.stopPropagation(); } }, true);
+  }
+  return { overview, load, markRows, open, refresh, select, render, available };
 }
 return { create, parse, hits, load, normBook };
 })();

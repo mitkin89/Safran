@@ -130,16 +130,16 @@ aside input { width: 100%; margin-bottom: 8px; }
 #lkBody > details.lkLeg > summary { color: var(--accent); }
 #lkBody details.lkLeg details > summary { font-weight: 600; }
 #lkBody details.lkLeg .ent small { font-size: 10.5px; opacity: .8; font-variant-numeric: tabular-nums; }
-#linkPanel, #topicPanel, #outlinePanel, #anetPanel, #allPanel { position: fixed; top: calc(44px - var(--hdoff, 0px)); right: 0; bottom: 0; width: 400px; max-width: 90vw; z-index: 30; background: var(--bg); border-left: 1px solid var(--line); box-shadow: -6px 0 22px rgba(0,0,0,.35); padding: 12px 14px; overflow: auto; max-height: none; }
-#linkPanel[hidden], #topicPanel[hidden], #outlinePanel[hidden], #anetPanel[hidden], #allPanel[hidden] { display: none; }
-#topicPanel, #outlinePanel, #anetPanel { top: calc(44px - var(--hdoff, 0px)); width: var(--cmt-w, 400px); }
+#linkPanel, #topicPanel, #outlinePanel, #anetPanel, #inscrPanel, #allPanel { position: fixed; top: calc(44px - var(--hdoff, 0px)); right: 0; bottom: 0; width: 400px; max-width: 90vw; z-index: 30; background: var(--bg); border-left: 1px solid var(--line); box-shadow: -6px 0 22px rgba(0,0,0,.35); padding: 12px 14px; overflow: auto; max-height: none; }
+#linkPanel[hidden], #topicPanel[hidden], #outlinePanel[hidden], #anetPanel[hidden], #inscrPanel[hidden], #allPanel[hidden] { display: none; }
+#topicPanel, #outlinePanel, #anetPanel, #inscrPanel { top: calc(44px - var(--hdoff, 0px)); width: var(--cmt-w, 400px); }
 #tpResize { position: fixed; top: calc(44px - var(--hdoff, 0px)); bottom: 0; right: var(--cmt-w, 400px); width: 8px; margin-right: -4px; cursor: col-resize; z-index: 31; }
 #tpResize[hidden] { display: none; }
 #tpResize:hover, html.cmt-dragging #tpResize { background: rgba(120,160,255,.35); }
 html.split #tpResize { right: calc(var(--p2w) + var(--cmt-w, 400px)); }
-#topicPanel .lhead, #outlinePanel .lhead, #anetPanel .lhead { position: sticky; top: -12px; background: var(--bg); padding: 4px 0; z-index: 1; }
-#topicPanel .lhead, #outlinePanel .lhead, #anetPanel .lhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-#topicPanel input, #anetPanel input { width: 100%; box-sizing: border-box; margin-bottom: 8px; }
+#topicPanel .lhead, #outlinePanel .lhead, #anetPanel .lhead, #inscrPanel .lhead { position: sticky; top: -12px; background: var(--bg); padding: 4px 0; z-index: 1; }
+#topicPanel .lhead, #outlinePanel .lhead, #anetPanel .lhead, #inscrPanel .lhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+#topicPanel input, #anetPanel input, #inscrPanel input { width: 100%; box-sizing: border-box; margin-bottom: 8px; }
 #tpBody .tpItem { display: block; width: 100%; text-align: start; margin: 2px 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; cursor: pointer; }
 #tpBody .tpItem:hover { background: var(--hover, rgba(127,127,127,.15)); }
 #tpBody .tpTabs { display: flex; gap: 6px; margin: 10px 0 6px; flex-wrap: wrap; align-items: center; }
@@ -362,7 +362,7 @@ html { --p2w: 50vw; }
 #splitter:hover { background: rgba(120,160,255,.35); }
 html.split body { width: calc(100% - var(--p2w)); overflow-x: hidden; }
 html.split { --cmt-off: var(--p2w); }
-html.split #linkPanel, html.split #topicPanel, html.split #outlinePanel, html.split #anetPanel, html.split #allPanel { right: var(--p2w); }
+html.split #linkPanel, html.split #topicPanel, html.split #outlinePanel, html.split #anetPanel, html.split #inscrPanel, html.split #allPanel { right: var(--p2w); }
 html.split #findBar, html.split #dispPanel { right: calc(var(--p2w) + 18px); }
 html.dragging #pane2 { pointer-events: none; }
 html.pane2 header > :not(#togglePanel):not(#closePane):not(#tabbar) { display: none; }
@@ -933,8 +933,8 @@ html.split #mapPanel { right: var(--p2w); }
 #mapOl { margin-inline: 8px; font-size: 12px; }
 
 /* angepinnte Fenster: rechts neben dem Haupttext, wie Kommentare und Wörterbuch */
-#linkPanel.docked, #topicPanel.docked, #outlinePanel.docked, #anetPanel.docked, #mapPanel.docked, #allPanel.docked { top: calc(57px - var(--hdoff, 0px)); right: var(--cmt-off, 0px); box-shadow: none; z-index: 20; }
-#linkPanel.docked, #topicPanel.docked, #outlinePanel.docked, #anetPanel.docked, #allPanel.docked { width: var(--cmt-w, 400px); }
+#linkPanel.docked, #topicPanel.docked, #outlinePanel.docked, #anetPanel.docked, #inscrPanel.docked, #mapPanel.docked, #allPanel.docked { top: calc(57px - var(--hdoff, 0px)); right: var(--cmt-off, 0px); box-shadow: none; z-index: 20; }
+#linkPanel.docked, #topicPanel.docked, #outlinePanel.docked, #anetPanel.docked, #inscrPanel.docked, #allPanel.docked { width: var(--cmt-w, 400px); }
 #cmtPanel.pinp:not(.docked), #dictPanel.pinp:not(.docked) { z-index: 30; box-shadow: -6px 0 22px rgba(0,0,0,.35); }
 .lhead .pinB, .pinB { width: 26px; height: 24px; display: inline-flex; align-items: center; justify-content: center; margin: 0 4px 0 auto; padding: 0; border: 0; border-radius: 6px; background: none; color: #9a9a9f; cursor: pointer; }
 .pinB svg { width: 14px; height: 14px; }
@@ -3526,3 +3526,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 /* Zeichen unter der Versnummer: zu dieser Stelle gibt es Inschriften (CIIP · JIGRE) */
 .row .lab .inMk { display: block; margin: .25em auto 0; padding: 0; border: 0; background: none; font-size: 13px; line-height: 1; cursor: pointer; opacity: .8; }
 .row .lab .inMk:hover, .row .lab .inMk:focus-visible { opacity: 1; transform: scale(1.15); }
+#inscrPanel .lhead #inTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#inscrPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }
+#inAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
+#inscrPanel .anW a[data-ref] { cursor: pointer; color: var(--accent, #6aa0ff); }
+.apBox .ent.inscr .inKw { font-weight: 600; margin-top: .3em; }
