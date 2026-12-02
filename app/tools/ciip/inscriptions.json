@@ -308,9 +308,9 @@
    "t": "Ossuary of Ḥanana with Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
    "p": 122,
-   "k": "mögliche Namensparallele",
-   "k_en": "Possible name parallel",
-   "a": "rabbinic",
+   "k": "Zweiter Name schwer lesbar – vielleicht Zhm wie die (erfundene) Gestalt in bBer 53b",
+   "k_en": "Second name hard to read – perhaps Zhm like the (fictitious) figure in bBer 53b",
+   "a": "name",
    "g": [
     35.234,
     31.777
@@ -711,8 +711,8 @@
    "t": "Qorban-vow on ossuary, Aramaic inscription, 1 c. BCE-1 c. CE",
    "find": "",
    "p": 307,
-   "k": "Qorban-Gelübde („für Gott“)",
-   "k_en": "Qorban vow (“to God”)",
+   "k": "Qorban „für Gott“ – Gelübde, das das Ossuar jeder anderen Verwendung entzieht (mNed 2,5)",
+   "k_en": "Qorban “to God” – a vow withdrawing the ossuary from any other use (mNed 2:5)",
    "a": "quote",
    "g": [
     35.234,
@@ -870,8 +870,8 @@
    "t": "Ossuary of the children of Yeḥzaq of the priestly course Yeshʾebab with Hebrew and Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
    "p": 388,
-   "k": "Priesterwache Jeschewav",
-   "k_en": "Priestly course Yeshevav",
+   "k": "Familie aus der Priesterwache Jeschewav, der 14. der 24 Wachen",
+   "k_en": "Family of the priestly course Yeshevav, the 14th of the 24 courses",
    "a": "priest",
    "g": [
     35.234,
@@ -1047,8 +1047,8 @@
    "t": "Ossuary of Joseph Qyfʾ with Aramaic inscriptions, 1 c. BCE-1 c. CE",
    "find": "",
    "p": 482,
-   "k": "Hohepriesterfamilie Qajafa (Kaiphas)",
-   "k_en": "High-priestly family Qayafa (Caiaphas)",
+   "k": "Josef Qajafa – die Hohepriesterfamilie „Haus Qajafa“ der Tosefta, gleiche Schreibung",
+   "k_en": "Joseph Qayafa – the high-priestly “house of Qayafa” of the Tosefta, same spelling",
    "a": "priest",
    "g": [
     35.234,
@@ -1063,9 +1063,9 @@
    "t": "Ossuary with fragmentary inscription in Hebrew/Aramaic, 1 c. BCE-1 c. CE",
    "find": "",
    "p": 488,
-   "k": "Zwei-Buchstaben-Abkürzung für Schimʿon",
-   "k_en": "Two-letter abbreviation for Shimʿon",
-   "a": "rabbinic",
+   "k": "Nur „šm“ – Zwei-Buchstaben-Kürzel für Schimʿon, wie es die Mischna kennt (mShab 12,3)",
+   "k_en": "Only “šm” – two-letter abbreviation for Shimon, as known to the Mishnah (mShab 12:3)",
+   "a": "quote",
    "g": [
     35.234,
     31.777
@@ -1423,9 +1423,9 @@
    "t": "Ossuary of Shelomzion daughter of Peresh with Hebrew inscription, 1 c. BCE-1 c. CE.",
    "find": "",
    "p": 600,
-   "k": "seltener Name Peresch",
-   "k_en": "Rare name Peresh",
-   "a": "name",
+   "k": "Vatersname Peresch – sonst nur in Sifre Dtn 240 (Prischa)",
+   "k_en": "Father’s name Peresh – otherwise only in Sifre Deut 240 (Prisha)",
+   "a": "rabbinic",
    "g": [
     35.234,
     31.777
@@ -1503,8 +1503,8 @@
    "t": "Fragment of a letter(?) in Aramaic, 1 c. BCE-1 c. CE",
    "find": "The Upper City, Area X-2, 35304, L. 5504, Str. 7.",
    "p": 626,
-   "k": "Selbstbezeichnung „der Elende“",
-   "k_en": "Self-designation “the miserable”",
+   "k": "„Der Elende, Arme“ als Selbstbezeichnung – wie „Jannai der Elende“ im Jeruschalmi",
+   "k_en": "“The miserable, poor one” as self-designation – like “Yannai the miserable” in the Yerushalmi",
    "a": "quote",
    "g": [
     35.234,
@@ -1551,8 +1551,8 @@
    "t": "Hebrew List of payments to workers on ossuary lid, 1 c. CE Limestone ossuary lid, outside surface white, inner surface yellow-gray and pol- ished. An inscription of 27 short lines incised in cursive Jewish script in two col- umns, along one short edge of the inner surface. The last 4 lines were added with a",
    "find": "Mount of Olives, Bethphage.",
    "p": 681,
-   "k": "Name Pazi",
-   "k_en": "Name Pazi",
+   "k": "Lohnliste: Name Pazi, aus den Rabbinen bekannt",
+   "k_en": "Wage list: name Pazi, known among the rabbis",
    "a": "name",
    "g": [
     35.234,
@@ -2341,8 +2341,8 @@
    "t": "Aramaic epitaph of Cyra daughter of Ḥalfon, 4-5 c. CE",
    "find": "See introduction to nos. 2174-2175.",
    "p": 39,
-   "k": "Name Ḥalfon",
-   "k_en": "Name Ḥalfon",
+   "k": "Name Ḥalfon – sonst nur in Bereschit Rabba",
+   "k_en": "Name Ḥalfon – otherwise only in Genesis Rabbah",
    "a": "name",
    "g": [
     34.753,
@@ -2463,9 +2463,9 @@
    "t": "Greek funerary inscription of Iuses (son) of Lulabus, 3-6 c. CE",
    "find": "Jaffa necropolis.",
    "p": 86,
-   "k": "Vatersname Lulav („Palmzweig“)",
-   "k_en": "Patronym Lulav (“palm branch”)",
-   "a": "quote",
+   "k": "Vatersname nach dem Lulav (Palmzweig) – das Wort erst in der rabbinischen Literatur",
+   "k_en": "Father’s name after the lulav (palm branch) – a word first found in rabbinic literature",
+   "a": "rabbinic",
    "g": [
     34.753,
     32.054
@@ -2482,8 +2482,8 @@
    "t": "Tomb of Iustus and Iaco with Greek inscription, 3-6 c. CE",
    "find": "Jaffa necropolis.",
    "p": 87,
-   "k": "Kümmel(händler)",
-   "k_en": "Cumin (dealer)",
+   "k": "Kümmelhändler – Kümmel kennen die Rabbinen nur als Pflanze, nicht als Handelsware",
+   "k_en": "Cumin dealer – the rabbis mention cumin as a plant, not as merchandise",
    "a": "rabbinic",
    "g": [
     34.753,
@@ -2559,9 +2559,9 @@
    "t": "Greek funerary inscription for Samoes, Abbomares and Esses, 3-6 c. CE",
    "find": "Jaffa necropolis.",
    "p": 107,
-   "k": "Name Abba Mari",
-   "k_en": "Name Abba Mari",
-   "a": "name",
+   "k": "Abba Mari („Vater, mein Herr“) – häufiger Name in beiden Talmuden",
+   "k_en": "Abba Mari (“father, my master”) – common name in both Talmuds",
+   "a": "quote",
    "g": [
     34.753,
     32.054
@@ -2776,8 +2776,8 @@
    "t": "Greek dedication in a synagogue, 6-7 c. CE",
    "find": "",
    "p": 257,
-   "k": "Name Matrona",
-   "k_en": "Name Matrona",
+   "k": "Matrona – Name oder Ehrentitel; die „Matrona“ als Gesprächspartnerin der Rabbinen",
+   "k_en": "Matrona – name or title; the “matrona” as the rabbis’ interlocutor",
    "a": "name",
    "g": [
     34.546,
@@ -4115,8 +4115,8 @@
    "t": "Mosaic floor with Hebrew inscription of Rabbi Isi/Isai and Rabbi Yoḥanan, 4-8 c. CE",
    "find": "Mosaic floor in the southeastern end of the southern portico of the outer",
    "p": 1416,
-   "k": "Ehrentitel „Heiligkeit“",
-   "k_en": "Honorific “the sanctity of”",
+   "k": "„Heiligkeit“ als Ehrentitel eines Rabbi – wie in Briefen im Jeruschalmi",
+   "k_en": "“Holiness” as honorific of a rabbi – as in letters in the Yerushalmi",
    "a": "quote",
    "g": [
     35.11,
@@ -4884,9 +4884,9 @@
    "t": "Lintel with Aramaic inscription of Rabbi ʾElʿazar, 3-4 c. CE",
    "find": "Found in the tel excavated at Rama.",
    "p": 309,
-   "k": "Name Peraḥja",
-   "k_en": "Name Peraḥiah",
-   "a": "name",
+   "k": "Stifter einer Herberge vor der Synagoge, Sohn des Peraḥja (Name wie in Avot 1,6)",
+   "k_en": "Donor of a hostel before the synagogue, son of Peraḥiah (name as in Avot 1:6)",
+   "a": "rabbinic",
    "g": [
     35.25,
     33.0
@@ -5594,9 +5594,9 @@
    "t": "Greek funerary inscription of Caliope from Byblos",
    "find": "Catacomb 12, Hall B,",
    "p": 1209,
-   "k": "Name Matrona",
-   "k_en": "Name Matrona",
-   "a": "name",
+   "k": "Matrona – hier wohl Ehrentitel; die „Matrona“ in der rabbinischen Literatur",
+   "k_en": "Matrona – here probably a title; the “matrona” in rabbinic literature",
+   "a": "quote",
    "g": [
     35.135,
     32.7
@@ -5670,9 +5670,9 @@
    "t": "Hebrew boundary inscription",
    "find": "West of Timrat.",
    "p": 1351,
-   "k": "Schabbatgrenze (2000 Ellen)",
-   "k_en": "Sabbath limit (2000 cubits)",
-   "a": "rabbinic",
+   "k": "Grenzstein „Schabbat“ – Schabbatgrenze von 2000 Ellen um den Ort",
+   "k_en": "Boundary stone “Sabbath” – Sabbath limit of 2000 cubits around the town",
+   "a": "quote",
    "g": [
     35.135,
     32.7
@@ -5997,8 +5997,8 @@
    "t_en": "Stele; epitaph; metrical",
    "date": "Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.",
    "date_en": "mid-2nd c. BCE – early 2nd c. CE",
-   "k": "Totenklage mit Händeschlagen",
-   "k_en": "Mourning with beating of the hands",
+   "k": "Totenklage mit Händeschlagen – an Halbfeiertagen von der Mischna geregelt",
+   "k_en": "Lament with clapping of hands – regulated by the Mishnah for intermediate festival days",
    "a": "rabbinic",
    "g": [
     31.33,
@@ -6074,8 +6074,8 @@
    "t_en": "Mummy label; Hebrew",
    "date": "2. Jh. n. Chr. oder später (?)",
    "date_en": "2nd c. CE or later (?)",
-   "k": "Wort kšr „würdig“",
-   "k_en": "The word kšr “worthy”",
+   "k": "Wort kšr („würdig“) auf einem Mumienetikett – Gebrauch im Jeruschalmi",
+   "k_en": "Word kšr (“worthy”) on a mummy label – usage in the Yerushalmi",
    "a": "word"
   },
   "JIGRE 134": {
@@ -6100,8 +6100,8 @@
    "t_en": "Ossuary; bilingual (Greek and Hebrew)",
    "date": "1. Jh. n. Chr. (?)",
    "date_en": "1st c. CE (?)",
-   "k": "Nikanor-Tor",
-   "k_en": "Nicanor Gate",
+   "k": "Nikanor, der die Tempeltore stiftete – das Nikanortor im Talmud",
+   "k_en": "Nicanor, donor of the Temple gates – the Nicanor Gate in the Talmud",
    "a": "rabbinic",
    "g": [
     35.234,
@@ -6116,9 +6116,9 @@
    "t": "Ossuary of Elʿazar son of Gannai(?) from Akabet el-Bir, near Gezer",
    "find": "",
    "p": 216,
-   "k": "Name Geniva",
-   "k_en": "Name Geniva",
-   "a": "name",
+   "k": "Vatersname unsicher – vielleicht Geniva wie der babylonische Amoräer",
+   "k_en": "Father’s name uncertain – perhaps Geniva like the Babylonian amora",
+   "a": "rabbinic",
    "g": [
     34.919,
     31.859
@@ -6179,8 +6179,8 @@
    "intro": 1,
    "vol": "V/1",
    "site": "Hippos (Sussita)",
-   "k": "Afeq bei Hippos",
-   "k_en": "Apheca near Hippos",
+   "k": "Afeq bei Hippos – das Dorf Fiq in Tosefta und Onomastikon",
+   "k_en": "Aphek near Hippos – the village of Fiq in the Tosefta and the Onomasticon",
    "a": "rabbinic",
    "g": [
     35.66,
@@ -6320,8 +6320,8 @@
    "t_en": "A Demotic receipt of measurement",
    "date": "",
    "date_en": "",
-   "k": "Name Japhet",
-   "k_en": "Name Japheth",
+   "k": "Name Japhet – bei Juden erst rund 400 Jahre später im Jeruschalmi belegt",
+   "k_en": "Name Japheth – among Jews attested only some 400 years later in the Yerushalmi",
    "a": "name",
    "g": [
     32.65,
@@ -6410,8 +6410,8 @@
    "t_en": "A list of products from Palestine",
    "date": "",
    "date_en": "",
-   "k": "Frauennamen auf -it",
-   "k_en": "Women’s names ending in -it",
+   "k": "Frauenname Mattanit – Endung -it wie bei Namen in der Mischna",
+   "k_en": "Female name Mattanit – ending -it as in names in the Mishnah",
    "a": "name",
    "g": [
     31.07,
@@ -6428,8 +6428,8 @@
    "t_en": "An account submitted by Hermias to Zenon",
    "date": "",
    "date_en": "",
-   "k": "Tiere „zum Schlachten“",
-   "k_en": "Animals “for slaughter”",
+   "k": "Tiere „zum Schlachten“ – Deutung nach dem Bavli",
+   "k_en": "Animals “for slaughter” – interpretation after the Bavli",
    "a": "quote",
    "g": [
     31.07,
@@ -6657,8 +6657,8 @@
    "vol": "I",
    "site": "Prolegomena",
    "t": "„Heilige Gemeinde Jerusalems“",
-   "k": "„Heilige Gemeinde Jerusalems“",
-   "k_en": "“Holy congregation of Jerusalem”",
+   "k": "„Heilige Gemeinde Jerusalems“ – im Talmud wohl das Lehrhaus, nicht die Gemeinde",
+   "k_en": "“Holy congregation of Jerusalem” – in the Talmud probably the academy, not the community",
    "a": "quote"
   },
   "CPJ I Prol. H": {
@@ -6794,8 +6794,8 @@
    "t": "„Asia“ im Midrasch",
    "t_en": "“Asia” in the midrash",
    "site_en": "Jewish diaspora",
-   "k": "„Asia“ im Midrasch",
-   "k_en": "“Asia” in the midrash",
+   "k": "„Asia“ in Sifre Dtn – geographisch unklar",
+   "k_en": "“Asia” in Sifre Deut – geographically unclear",
    "a": "quote"
   },
   "IJO II Einl. E": {
@@ -6818,8 +6818,8 @@
    "t": "Der Archisynagogos",
    "t_en": "The archisynagogos",
    "site_en": "Asia",
-   "k": "Der Archisynagogos",
-   "k_en": "The archisynagogos",
+   "k": "Der Archisynagogos – was Mischna und Tosefta zu seinem Amt (nicht) sagen",
+   "k_en": "The archisynagogos – what Mishnah and Tosefta do (not) say about his office",
    "a": "rabbinic",
    "g": [
     87.331,
@@ -6850,9 +6850,9 @@
    "t": "Aschkenas = Asia (Askania)",
    "t_en": "Ashkenaz = Asia (Askania)",
    "site_en": "Pontus and Bithynia",
-   "k": "Aschkenas = Asia",
-   "k_en": "Ashkenaz = Asia",
-   "a": "rabbinic"
+   "k": "Aschkenas (Gen 10,3) als „Asia“ im Talmud – Dorfname Askania",
+   "k_en": "Ashkenaz (Gen 10:3) as “Asia” in the Talmud – village name Askania",
+   "a": "quote"
   },
   "IJO II Einl. I": {
    "c": "IJO",
@@ -6862,8 +6862,8 @@
    "t": "Galatien im Talmud",
    "t_en": "Galatia in the Talmud",
    "site_en": "Galatia",
-   "k": "Galatien im Talmud",
-   "k_en": "Galatia in the Talmud",
+   "k": "Galatien im Jeruschalmi – Juden außerhalb der Städte",
+   "k_en": "Galatia in the Yerushalmi – Jews outside the cities",
    "a": "rabbinic",
    "g": [
     33,
@@ -6894,8 +6894,8 @@
    "t": "Kalenden (Neujahrsfest)",
    "t_en": "Kalendae (New Year festival)",
    "site_en": "Phrygia",
-   "k": "Kalenden (Neujahrsfest)",
-   "k_en": "Kalendae (New Year festival)",
+   "k": "Kalenden (römisches Neujahrsfest) – in der Mischna unter den Götzenfesten",
+   "k_en": "Calends (Roman New Year) – listed by the Mishnah among idolatrous festivals",
    "a": "rabbinic",
    "g": [
     31,
@@ -7042,8 +7042,8 @@
    "au": "Guy D. Stiebel",
    "t": "“Meager Bread and Scant Water” – Food for Thought at Masada",
    "p": "283–299",
-   "k": "Speisen in Masada",
-   "k_en": "Food at Masada",
+   "k": "Was in Masada gegessen wurde – Pflanzen als Speise und als Viehfutter nach der Mischna",
+   "k_en": "What was eaten at Masada – plants as food and as fodder according to the Mishnah",
    "a": "rabbinic"
   },
   "IJO II Einl. Band": {
