@@ -1482,6 +1482,9 @@
     if (book && !partSel && !groups.some(x => titleHit(x.title, book))) {
       const k = String(m[1]).lastIndexOf(',');
       if (k > 0) { const base = normT(m[1].slice(0, k)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k + 1).trim().toLowerCase(); book = base; } }
+      // zweistufiger Knoten („Sifra, Kedoshim, Chapter 11:8“): Buch vor dem ersten Komma, Abschnitt „Kedoshim › Chapter 11“, Zeile 8
+      const k1 = String(m[1]).indexOf(',');
+      if (!nodeSel && k1 > 0 && k1 !== k) { const base = normT(m[1].slice(0, k1)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k1 + 1).trim().toLowerCase().replace(/\s*,\s*/g, ' › '); book = base; } }
     }
     let g = view && view.group;
     if (book) {
@@ -1503,7 +1506,9 @@
     }
     if (nodeSel) { // Teil eines komplexen Werks: Abschnitt „Teil“ (Zeile n) oder „Teil › n“ (Zeile verse)
       const lo = s => s.label.toLowerCase();
-      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
+      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' ' + num);
+      if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(verse); return true; }
+      ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(tri && verse ? verse + ':' + tri[2] : verse); return true; } // Kommentar „Teil 27:45:1“: Zeile „45:1“
       ix = view.sections.findIndex(s => lo(s) === nodeSel);
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(num); return true; }
@@ -2840,8 +2845,10 @@
     e.preventDefault(); e.stopPropagation();
     if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/-.*$/, '') }); return; }
     if (!BG(e)) navigationUI.navRemember(a); // „Zurück“ führt wieder an diese Stelle
-    jumpTo(a.dataset.sref, BG(e)).then(ok => {
+    // Targum-Stelle: fehlt das Targum als eigenes Buch, hilfsweise den Vers (dort stehen Onkelos, Pseudo-Jonathan und Neofiti als Spalten)
+    jumpTo(a.dataset.sref, BG(e)).then(ok => ok || !a.dataset.alt ? ok : jumpTo(a.dataset.alt, BG(e))).then(ok => {
       a.classList.toggle('dmiss', !ok);
+      if (a.dataset.alt) { if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); return; }
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);
@@ -3809,7 +3816,7 @@
         .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
     }
     { const xs = anetUI.overview(title, chap, v); if (xs) boxes.anet = xs; } // Randverweise aus COS (lädt beim ersten Mal nach)
-    { const xs = inscrUI.overview(title, chap, whole ? null : v); if (xs) boxes.inscr = xs; } // Inschriften, deren Edition diese Stelle nennt (lädt beim ersten Mal nach)
+    { const xs = inscrUI.overview(title, chap ?? window.LibraryInscr.nodeKey(s), whole ? null : v); if (xs) boxes.inscr = xs; } // Inschriften, deren Edition diese Stelle nennt (lädt beim ersten Mal nach)
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();

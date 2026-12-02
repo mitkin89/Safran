@@ -38,6 +38,6 @@ idumea1.txt idumea2.txt galil1.txt galil2.txt hle.txt` (die PDFs sind nicht im R
 
 Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten aus Orts-Einleitungen, die der vorangehenden
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
-Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
+Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`). Einträge, deren Edition nur Bibel-, Josephus-, Qumran- oder Philo-Stellen nennt, haben ihr Stichwort in `kw_more.py` (`KW2`). Bibelstellen, die es nicht gibt, fallen weg; ist eine Psalmstelle nur in griechischer Zählung möglich („Ps 120,8“), wird sie umgerechnet.
 
 Stand: 2516 Verweise (2487 verlinkt) zu 571 Einträgen.

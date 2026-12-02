@@ -557,11 +557,11 @@ for iid,pg,x in LINES:
     addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Josephus' if 'Jews' in ref or 'Apion' in ref else 'Qumran']+=1
 tmp=tempfile.mkdtemp(); json.dump([x for _,_,x in LINES],open(tmp+'/in.json','w'))
 subprocess.run(['node',os.path.join(HERE,'autoref_bible.cjs'),tmp+'/in.json',tmp+'/out.json'],check=True)
-for i,ref,raw in json.load(open(tmp+'/out.json')):
+for i,ref,raw,_oref in json.load(open(tmp+'/out.json')):
   iid,pg,_ln=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
   _p=_ln.find(raw)
   if _p>=0 and re.match(r'^[^;]{0,12}\b(LXX|Septuaginta|G)\b',_ln[_p+len(raw):]) and 'LXX' in _ln[_p+len(raw):_p+len(raw)+15]: raw+=' (LXX)'
-  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
+  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; REFS[-1]['ar']=1; REFS[-1]['oref']=_oref; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
 print('weitere Stellen (roh):',dict(cnt))
 # ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----
 def _cpj4_items():
@@ -706,6 +706,51 @@ for r in REFS:
   x=jt_folio(r['raw'])
   if x: r['ref']=x; nf+=1
 print('Jeruschalmi-Blätter aufgelöst:',nf)
+# ---- Septuaginta-Zählung: „Ps 21,5 (LXX)“ zitiert griechisch (= hebr. Ps 22:5); AutoRef rechnet selbst um, die übrigen Quellen hier ----
+_lx=[r for r in REFS if r['ref'] and not r.get('ar') and re.search(r'\bLXX\b|Septuag',r['raw'])]
+if _lx:
+  _t2=tempfile.mkdtemp(); json.dump([r['ref'] for r in _lx],open(_t2+'/l.json','w'))
+  _o=subprocess.run(['node','-e',"const V=require(process.argv[1]);const a=require(process.argv[2]);console.log(JSON.stringify(a.map(r=>V.resolve(r,'grk').ref)))",os.path.join(HERE,'../../versemap.js'),_t2+'/l.json'],check=True,capture_output=True,text=True).stdout
+  _n=0
+  for r,x in zip(_lx,json.loads(_o)):
+    if x!=r['ref']: r['ref']=x; _n+=1
+  print('Septuaginta-Zählung umgerechnet:',_n,'von',len(_lx))
+# dieselbe Psalmstelle ohne „LXX“ an anderer Stelle desselben Eintrags („LXX Ps 120,7 … Ps 120,7 and 8“): griechisch gemeint, nicht hebräisch Ps 120:7
+_gk=collections.defaultdict(set)
+for r in REFS:
+  if r.get('oref'): _gk[r['ins']].add(r['oref'])
+_n0=len(REFS); REFS=[r for r in REFS if r.get('oref') or r['ref'] not in _gk.get(r['ins'],())]
+print('griechisch gezählte Doppel entfernt:',_n0-len(REFS))
+for r in REFS:
+  if r['raw']=='Ez 10,28' and r['ins']=='CIIP 3645': r['ref']='Ezra 10:28'  # „Ez“ = Esra (Sabbai)
+# Bibelverse aus Buchtiteln im Literaturverzeichnis (Festschriften „The Words of a Wise Man’s Mouth …“ (Qoh 10,12) u. a.): keine Parallelen
+REFS=[r for r in REFS if not (r['raw'] in ('Qoh 10,12','Prov 1:5','Ps 40:8') and ('Einl. Band' in r['ins'] or r['ins'] in ('CIIP I/2 Einl. Jerusalem','CIIP 3827')))]
+# Bibelstellen, die es nicht gibt („Dan, 1,600“ = Seitenangabe, „Obadiah 5, 20“): weglassen
+_bb=[r for r in REFS if r['ref'] and r.get('o')]
+_t3=tempfile.mkdtemp(); json.dump([r['ref'] for r in _bb],open(_t3+'/v.json','w'))
+_o=subprocess.run(['node','-e',"const V=require(process.argv[1]);const a=require(process.argv[2]);console.log(JSON.stringify(a.map(r=>{const p=/^(.*) (\\d+):(\\d+)/.exec(r);if(!p||!V.known(p[1])||V.valid(p[1]+' '+p[2]+':'+p[3]))return true;const g=V.resolve(r,'grk');return g.from&&V.valid(g.ref.replace(/-\\d+$/,''))?g.ref:false;})))",os.path.join(HERE,'../../versemap.js'),_t3+'/v.json'],check=True,capture_output=True,text=True).stdout
+_bad=set(); _gr=0
+for r,ok in zip(_bb,json.loads(_o)):
+  if ok is False: _bad.add(id(r))
+  elif isinstance(ok,str): r['ref']=ok; _gr+=1   # hebräisch unmöglich, griechisch gezählt passt: „Ps 120,8“ = Ps 121:8
+print('ohne Vermerk griechisch gezählt:',_gr)
+print('ungültige Bibelstellen entfernt:',len(_bad),[r['raw'] for r in REFS if id(r) in _bad][:12])
+REFS=[r for r in REFS if id(r) not in _bad]
+# ---- von Hand aufgelöst: Stellen, die die Muster nicht treffen (Sifra nach Weiss: „parashah“ = Section, Kapitel = Chapter) ----
+HAND={'Sifre Deut Ki tetze 237':'Sifrei Devarim 237','Sifre Deut Ki tavo ’ 302':'Sifrei Devarim 302','Sifre Deut Shoftim 144':'Sifrei Devarim 144',
+  'Sifre Num Korakh 219':'Sifrei Bamidbar 119',  # Druckfehler: Korach = Piska 116–119; Horovitz S. 142 f. = Piska 119
+  'Sifra Akhrei mot 3:10':'Sifra, Acharei Mot, Chapter 3:10','Sifra Kedoshim 11:8':'Sifra, Kedoshim, Chapter 11:8','Sifra Emor 12':'Sifra, Emor, Chapter 12',
+  'Sifra BeHar 4:1':'Sifra, Behar, Section 4:1','Sifra Lev 1:1':'Sifra, Vayikra Dibbura DeNedavah, Section 1:1',
+  'Mekhilta deRashbi ad 19:1':'Mekhilta DeRabbi Shimon Ben Yochai 19:1','Avot de-Rabbi Nathan A 30:5':'Avot DeRabbi Natan 30',
+  'Midrash Echa Rabbati, Introduction no. 17':'Eikhah Rabbah, Petichta 17','yHag. 83,79':'Jerusalem Talmud Chagigah 3:6','b.Shabbat 16,121':'Shabbat 121a','1QS vi 1-2':'Community Rule (1QS) 6'}
+nh=0
+for r in REFS:
+  if not r['ref'] and r['raw'] in HAND: r['ref']=HAND[r['raw']]; nh+=1
+print('von Hand aufgelöst:',nh)
+# Versehen der Edition: „LXX Ps 24,1“ (CIIP 2470) zitiert „Die Erde ist des Herrn“ = hebr. Ps 24:1 (LXX 23:1)
+for r in REFS:
+  if r['ins']=='CIIP 2470' and r['raw']=='Ps 24,1': r['ref']='Psalms 24:1'
+REFS=[r for r in REFS if r['raw'] not in ('Mekhilta de 4','Mekhilta quotes Lev 20:21','Sifra ad 10c','Sifre passage on 449')]  # keine Stellenangaben (Satzbruchstücke)
 used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
@@ -727,7 +772,20 @@ GMAN={'caesarea':(34.89,32.50),'sepphoris':(35.28,32.75),'tiberias':(35.54,32.79
  'gophna':(35.21,31.96),'bethennim':(35.13,31.56),'turrisader':(35.23,31.70),'sycamina':(34.99,32.82),
  'edfu':(32.875,24.98),'herakleopolis':(30.94,29.08),'sadaleionherakleopolitenome':(30.94,29.08),'phnebieusherakleopolitenome':(30.94,29.08),'alexandria':(29.92,31.20),'elibrahimiyaalexandria':(29.92,31.21),
  'athribis':(31.19,30.47),'leontopolis':(31.33,30.29),'telleylahudiya':(31.33,30.29),'tellelyahudiya':(31.33,30.29),'hierakonpolis':(32.78,25.10),'theben':(32.65,25.70),'thebes':(32.65,25.70),
- 'philadelphia':(31.07,29.45),'trikomia':(30.84,29.31),'fayum':(30.84,29.31),'nordfayum':(30.84,29.45),'northfayum':(30.84,29.45),'akoriskomehermopolitenome':(30.82,28.23),'aphrodisias':(28.72,37.71)}
+ 'philadelphia':(31.07,29.45),'trikomia':(30.84,29.31),'fayum':(30.84,29.31),'nordfayum':(30.84,29.45),'northfayum':(30.84,29.45),'akoriskomehermopolitenome':(30.82,28.23),'aphrodisias':(28.72,37.71),
+ # nachgetragen (ungefähre Lage nach Karte; nur sicher zuzuordnende Orte)
+ 'eleutheropolis':(34.90,31.61),'hhesheq':(35.25,33.00),'bethloya':(34.93,31.53),'castrasamaritanorum':(34.96,32.80),'telyonah':(34.74,31.87),
+ 'orhaner':(34.60,31.56),'einfattir':(35.09,31.62),'khjuhzum':(35.24,31.68),'roglit':(34.98,31.69),'tellavnin':(34.88,31.64),'sdemoshe':(34.84,31.62),
+ 'khzaaquqa':(34.95,31.60),'khelmuraq':(34.98,31.52),'heitun':(34.93,31.50),'capharorsa':(35.07,31.43),'telkerioth':(35.13,31.30),'yarma':(34.98,31.71),
+ 'nahalnevallat':(34.95,31.95),'khelaujaelfauqa':(35.45,31.95),'elaleiliyat':(35.46,31.85),'pimasoba':(35.17,33.06),'khkarkara':(35.15,33.04),
+ 'shavzion':(35.09,32.98),'hammatha':(35.67,32.68),'demerdashnearheliopolis':(31.31,30.08),'tiberiaspalestine':(35.54,32.79),
+ 'gabbaryalexandria':(29.88,31.19),'hadraalexandrianecropolis':(29.93,31.21),'einfatir':(35.09,31.62),'damon':(35.19,32.87),'hadraalexandria':(29.93,31.21),'aquileia':(13.37,45.77),'taranto':(17.24,40.47),'romecatacombofsspietromarcellino':(12.55,41.88)}
+# IJO II: die Edition ordnet nach Landschaften; Fundort aus der FO-Zeile bzw. der Edition (nur eindeutige)
+GINS={'IJO II 13':(27.96,40.97),'IJO II 15':(28.72,37.71),'IJO II 19':(28.72,37.71),'IJO II 20':(28.34,37.27),'IJO II 22':(27.58,37.28),'IJO II 24':(28.62,36.83),
+ 'IJO II 26':(28.32,37.91),'IJO II 29':(27.84,37.86),'IJO II 48':(27.43,38.61),'IJO II 63':(28.04,38.49),'IJO II 64':(28.04,38.49),'IJO II 68':(28.04,38.49),
+ 'IJO II 71':(28.04,38.49),'IJO II 92':(28.04,38.49),'IJO II 113':(28.04,38.49),'IJO II 131':(28.04,38.49),'IJO II 146':(27.98,38.22),'IJO II 148':(1.25,41.12),
+ 'IJO II 151':(29.25,41.10),'IJO II 152':(31.75,40.73),'IJO II 166':(34.62,40.02),'IJO II 170':(29.86,38.65),'IJO II 173':(29.40,38.68),'IJO II 174':(29.90,38.70),
+ 'IJO II 178':(12.50,41.90),'IJO II 186':(29.85,38.33),'IJO II 191':(29.13,37.93),'IJO II 211':(29.98,39.42)}
 def _geo(site):
   if not site: return None
   base=site.split('(')[0]; alts=re.findall(r'\(([^)]*)\)',site)
@@ -757,10 +815,26 @@ print('Querverweise:',sum(len(v) for v in CROSS.values()),'bei',len(CROSS),'Eint
 EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble column; votive',21:"Amphora with owner's name",28:'Plaque; honorific dedication of part of proseuche',32:'Stele; epitaph; metrical',34:'Stele; epitaph; metrical',36:'Stele; epitaph; metrical',126:'Stele; dedication of proseuche',129:'Plaque; honorific decree',133:'Mummy label; Hebrew',134:'Incense burner',153:'Ossuary; bilingual (Greek and Hebrew)'}
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
 DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
+from kw_more import KW2
+for _k,_v in KW2.items(): KW.setdefault(_k,_v)
 ins={}
 _rab={r['ins'] for r in REFS if not r.get('o')}
 miss=[k for k in INS if k not in KW and k in _rab]
 if miss: print('ohne Stichwort (mit rabbinischen Stellen):',miss)
+if os.environ.get('KWCTX'):  # Arbeitshilfe: Zusammenhang der Stellen bei Einträgen ohne Stichwort
+  _need=[k for k in INS if k not in KW]
+  _byl=collections.defaultdict(list)
+  for i,p,x in LINES: _byl[i].append(x)
+  _out={}
+  for k in _need:
+    v=INS[k]; rs=[r['raw'] for r in REFS if r['ins']==k]
+    ctx=[]
+    for raw in rs[:6]:
+      for x in _byl.get(k,[]):
+        j=x.find(raw)
+        if j>=0: ctx.append(re.sub(r'\s+',' ',x[max(0,j-170):j+len(raw)+60])); break
+    _out[k]=dict(t=v.get('title') or v.get('title_en') or '',site=v.get('site_en') or v.get('site') or '',refs=rs,ctx=ctx)
+  json.dump(_out,open(os.environ['KWCTX'],'w'),ensure_ascii=False,indent=0)
 print('Einträge nur mit Bibel/Josephus/Qumran:',sum(1 for k in INS if k not in _rab))
 for k,v in INS.items():
   if v['c']=='JIGRE' and v.get('new'):
@@ -772,7 +846,7 @@ for k,v in INS.items():
   elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
-  g=_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None
+  g=GINS.get(k) or (_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None)
   if g: ins[k]['g']=[round(g[0],3),round(g[1],3)]
   if CROSS.get(k): ins[k]['x']=sorted(CROSS[k],key=lambda z:(z.split()[0],[int(t) if t.isdigit() else 0 for t in z.split()[1:]]))
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}

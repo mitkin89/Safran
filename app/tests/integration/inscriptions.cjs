@@ -13,9 +13,9 @@ const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
-  if (x.intro) { assert.ok(x.vol && (x.k || !D.refs.some(r => r[1] === id && !r[4]))); continue; }
+  assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);                                  // jeder Eintrag sagt, warum er zitiert wird
+  if (x.intro) { assert.ok(x.vol); continue; }
   assert.ok(x.t, 'ohne Titel: ' + id);
-  if (D.refs.some(r => r[1] === id && !r[4])) assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);
   if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
 }
@@ -169,5 +169,23 @@ console.log('inscription tab ok');
   assert.deepStrictEqual(refs('Philo, Flacc. 122; Legat. 132-8; spec. leg. 3, 67; Deus 151'), ['Philo: In Flaccum 122', 'Philo: Legatio Ad Gaium 132', 'Philo: De Specialibus Legibus (Lib. I-Iv) 3:67', 'Philo: Quod Deus Sit Immutabilis 151']);
   assert.deepStrictEqual(refs('2. Mos. 21, 5; Mos. 2:216'), ['Exodus 21:5']);                          // „Mos.“ ohne Philo bleibt Mose
   assert.deepStrictEqual(refs('Jub 49:1; Sib. Or. 3:192; Sib. Or. 1:5; Arist. 310'), ['Book of Jubilees 49:1', 'Die Sibyllinischen Orakel 2:192', 'Letter of Aristeas 310']);
+  // Targum: Sefaria-Titel, hilfsweise der Vers (data-alt); Neofiti und Fragmententargum direkt auf den Vers
+  assert.deepStrictEqual(refs('Targ Onq Gen 15:2; Tg. Ps.-J. Num 24:17; Targ Nev Isa 22:15; Targum Cant. 5,14; Targum on 1 Chron 16,39; Targ Neof Deut 32:4; Targ. Jer. II Gen 3:15; Gen 1:1'),
+    ['Onkelos Genesis 15:2', 'Targum Jonathan on Numbers 24:17', 'Targum Jonathan on Isaiah 22:15', 'Aramaic Targum to Song of Songs 5:14', 'Targum of I Chronicles 16:39', 'Deuteronomy 32:4', 'Genesis 3:15', 'Genesis 1:1']);
+  assert.ok(/data-alt="Isaiah 22:15"/.test(A.link('Targ Nev Isa 22:15', { last: '' })));
+  // Septuaginta-Zählung: „(LXX)“ dahinter oder „LXX“ davor -> hebräische Zählung
+  assert.deepStrictEqual(refs('Ps 21,5 (LXX); LXX Ps 22,1; Ps 28,3 LXX; Ps 28,3'), ['Psalms 22:5', 'Psalms 23:1', 'Psalms 29:3', 'Psalms 28:3']);
+  assert.ok(D.refs.some(r => r[1] === 'CIIP 1174' && r[0] === 'Psalms 29:3'));                     // „Ps 28,3 (LXX)“ im Kommentar
+  assert.ok(D.refs.some(r => r[0] === 'Sifra, Kedoshim, Chapter 11:8') && D.refs.some(r => r[0] === 'Sifrei Devarim 237'));
+  // Bücher der Septuaginta: eigene Texte, Königtümer/Paralipomena in griechischer Zählung, 2 Esdras, Zusätze zu Esther und Daniel
+  assert.deepStrictEqual(refs('3 Macc 2:4; Pss. Sol. 17:21; 1 Esdr 4:1; Sus 22; EpJer 5; 3 Kgdms 2:35; 2 Par 3:1; 2 Esdr 11:1; Add Esth 13:1; Add Esth A 3; Dan 3:52; Dan 3:26'),
+    ['Das dritte Buch der Makkabäer 2:4', 'Die Psalmen Salomos 17:21', 'Esdras I (Septuaginta) 4:1', 'Susanna (Septuaginta) 1:22', 'Der Brief Jeremias 1:5', 'I Kings 2:35', 'II Chronicles 3:1', 'Nehemiah 1:1', 'Zusätze zu Esther 2:1', 'Zusätze zu Esther 1:3', 'Zusätze zu Daniel 1:29', 'Daniel 3:26']);
+  // mehrstufige Werke: Abschnittsname statt Kapitel
+  assert.strictEqual(JSON.stringify(I.parseNode('Sifra, Kedoshim, Chapter 11:8')), JSON.stringify({ book: 'Sifra', a: 'kedoshim › chapter 11', b: 8, b2: 8, node: true }));
+  assert.ok(I.hits('Sifra', 'kedoshim › chapter 11', 8).length && !I.hits('Sifra', 'kedoshim › chapter 11', 9).length);
+  assert.ok(I.hits('Eikhah Rabbah', 'petichta', 17).length && !I.hits('Eikhah Rabbah', 'petichta', 16).length);
+  assert.strictEqual(I.nodeKey({ path: ['Kedoshim', 'Chapter 11'], label: 'Kedoshim › Chapter 11' }), 'kedoshim › chapter 11');
+  const L = I;
+  assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');
 }

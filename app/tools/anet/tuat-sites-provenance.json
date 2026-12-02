@@ -1,0 +1,4970 @@
+{
+  "coordinatePolicy": "Reuse app/map/places.js coordinates where available; otherwise Wikidata P625 (CC0), retrieved 2026-12-02. Empty arrays are deliberately unresolved. References support provenance; no translations reproduced.",
+  "texts": {
+    "T0119": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P264322",
+          "museum_no": "CBS 06895 + CBS 06896 + CBS 06906 + CBS 07663",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0570": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P413920",
+          "museum_no": "VAT 13719",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0572": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P369037",
+          "museum_no": "VAT 08786",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0646": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P229662",
+          "museum_no": "CBS 06893 + CBS 07082 + N 5409 + N 5639",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0647": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P229662",
+          "museum_no": "CBS 06893 + CBS 07082 + N 5409 + N 5639",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0659": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P263872",
+          "museum_no": "CBS 06094",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0660": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P263872",
+          "museum_no": "CBS 06094",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0714": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P282595",
+          "museum_no": "VAT 09307",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0716": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285850",
+          "museum_no": "BM 074329",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T0848": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P120829",
+          "museum_no": "CBS 08372",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0850": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P121000",
+          "museum_no": "CBS 09792",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0853": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P105569",
+          "museum_no": "CBS 12575",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0860": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P120796",
+          "museum_no": "CBS 08291",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T0874": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946",
+      "records": [
+        {
+          "url": "https://cdli.earth/P112984",
+          "museum_no": "AO 02462",
+          "provenience": "Girsu (mod. Tello)"
+        }
+      ]
+    },
+    "T0879": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285772",
+          "museum_no": "BM 078217",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T0881": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P366266",
+          "museum_no": "BM 082393 & BM 082393A",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T0884": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P372438",
+          "museum_no": "VAT 00815",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T0887": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P492622",
+          "museum_no": "AO 07812 & AO 07816",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T0889": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P365128",
+          "museum_no": "BM 080156",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T0940": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528296",
+          "museum_no": "VAT 09359",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0947": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P522973",
+          "museum_no": "VAT 20363",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        },
+        {
+          "url": "https://cdli.earth/P528275",
+          "museum_no": "VAT 14436",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0948": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P514460",
+          "museum_no": "VAT 08643 + VAT 20782",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0949": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P514468",
+          "museum_no": "VAT 08653",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0950": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528354",
+          "museum_no": "VAT 08893",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0952": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528287",
+          "museum_no": "VAT 20362",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0957": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528279",
+          "museum_no": "VAT 20343",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0958": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528241",
+          "museum_no": "VAT 20338",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0960": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P528300",
+          "museum_no": "VAT 09685",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0963": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P371279",
+          "museum_no": "VAT 05604",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T0965": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P453501",
+          "museum_no": "BM 065149",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T0970": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P311563",
+          "museum_no": "YBC 11389",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T0971": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P311553",
+          "museum_no": "YBC 11378",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T1153": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P257548",
+          "museum_no": "BM 035603",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T1156": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P479383",
+          "museum_no": "BM 092502",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T1270": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946",
+      "records": [
+        {
+          "url": "https://cdli.earth/P020317",
+          "museum_no": "VAT 04845",
+          "provenience": "Girsu (mod. Tello)"
+        }
+      ]
+    },
+    "T1271": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946",
+      "records": [
+        {
+          "url": "https://cdli.earth/P020317",
+          "museum_no": "VAT 04845",
+          "provenience": "Girsu (mod. Tello)"
+        }
+      ]
+    },
+    "T1283": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P101756",
+          "museum_no": "VAT 20418",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T1290": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946",
+      "records": [
+        {
+          "url": "https://cdli.earth/P145659",
+          "museum_no": "BM 087135",
+          "provenience": "Girsu (mod. Tello)"
+        }
+      ]
+    },
+    "T1291": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P124788",
+          "museum_no": "CBS 09263",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T1298": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P372885",
+          "museum_no": "VAT 00923",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T1304": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P275161",
+          "museum_no": "BM 026970",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T1305": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P275158",
+          "museum_no": "BM 026961",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T1310": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P313317",
+          "museum_no": "BM 016494",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T1313": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P365092",
+          "museum_no": "BM 078332",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T1419": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P281738",
+          "museum_no": "VAT 08032",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1495": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285574",
+          "museum_no": "VAT 11510",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1496": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285572",
+          "museum_no": "VAT 08872 & VAT 08877 ",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1513": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P311536",
+          "museum_no": "YBC 11361",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T1514": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P309719",
+          "museum_no": "YBC 08920",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T1517": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P304919",
+          "museum_no": "YBC 03483",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T1518": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P314421",
+          "museum_no": "BM 056657",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+        }
+      ]
+    },
+    "T1527": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271038",
+          "museum_no": "VAT 00152",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1531": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271214",
+          "museum_no": "VAT 00422",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1534": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271204",
+          "museum_no": "VAT 00342",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1542": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271090",
+          "museum_no": "VAT 01644",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1543": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271089",
+          "museum_no": "VAT 01643",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1545": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271205",
+          "museum_no": "VAT 00343",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1546": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271123",
+          "museum_no": "VAT 01680",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1547": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P270901",
+          "museum_no": "BM 029798(Egypt)",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1549": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271186",
+          "museum_no": "VAT 00324",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1550": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P270970",
+          "museum_no": "BM 037648(Egypt)",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1552": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271080",
+          "museum_no": "VAT 01633",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1553": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271073",
+          "museum_no": "VAT 01626",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1555": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271074",
+          "museum_no": "VAT 01627",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1556": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271118",
+          "museum_no": "VAT 01675",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1558": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271075",
+          "museum_no": "VAT 01628",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1560": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271199",
+          "museum_no": "VAT 00337",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1562": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736",
+      "records": [
+        {
+          "url": "https://cdli.earth/P271189",
+          "museum_no": "VAT 00327",
+          "provenience": "Akhetaten (mod. el-Amarna)"
+        }
+      ]
+    },
+    "T1573": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007",
+      "records": [
+        {
+          "url": "https://cdli.earth/P444778",
+          "museum_no": "VAT 07499",
+          "provenience": "Ḫattusa (mod. Boğazkale)"
+        }
+      ]
+    },
+    "T1732": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946",
+      "records": [
+        {
+          "url": "https://cdli.earth/P222388",
+          "museum_no": "AO 03866",
+          "provenience": "Girsu (mod. Tello)"
+        }
+      ]
+    },
+    "T1749": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P421737",
+          "museum_no": "BM 050494",
+          "provenience": "Nineveh (mod. Kuyunjik)"
+        }
+      ]
+    },
+    "T1791": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P336244",
+          "museum_no": "VAT 09947",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1795": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P414046",
+          "museum_no": "VAT 13958",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1956": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P269190",
+          "museum_no": "CBS 14221 (cast: Ashm 1994-0054)",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T1986": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P281806",
+          "museum_no": "VAT 10267",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1993": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285132",
+          "museum_no": "VAT 13725",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T1998": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395",
+      "records": [
+        {
+          "url": "https://cdli.earth/P270002",
+          "museum_no": "CBS 19801",
+          "provenience": "Nippur (mod. Nuffar)"
+        }
+      ]
+    },
+    "T1999": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P396019",
+          "museum_no": "BM 098584 + BM 098589",
+          "provenience": "Nineveh (mod. Kuyunjik)"
+        }
+      ]
+    },
+    "T2012": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707",
+      "records": [
+        {
+          "url": "https://cdli.earth/P345545",
+          "museum_no": "BM 078434",
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?"
+        }
+      ]
+    },
+    "T2014": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285134",
+          "museum_no": "VAT 08912",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2017": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285108",
+          "museum_no": "VAT 09029",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2023": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P363706",
+          "museum_no": "AO 06469",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T2026": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285395",
+          "museum_no": "VAT 08914",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2027": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285448",
+          "museum_no": "VAT 13823 + VAT 14044",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2035": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P282413",
+          "museum_no": "VAT 08722",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2036": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P282413",
+          "museum_no": "VAT 08722",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2037": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P281815",
+          "museum_no": "VAT 09587",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2041": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285227",
+          "museum_no": "VAT 13742 + VAT 13746",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2042": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285227",
+          "museum_no": "VAT 13742 + VAT 13746",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2046": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285326",
+          "museum_no": "VAT 08881",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2049": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285331",
+          "museum_no": "VAT 13896",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2051": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285323",
+          "museum_no": "VAT 08577 + VAT 13655b + VAT 13671 + VAT 13706 + VAT 13707 + VAT 13708 + VAT 13828 + VAT 14177 + VAT 14185 (+?) VAT 14123",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        },
+        {
+          "url": "https://cdli.earth/P369162",
+          "museum_no": "VAT 08577",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2052": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285326",
+          "museum_no": "VAT 08881",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2053": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285333",
+          "museum_no": "VAT 08869",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2054": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285326",
+          "museum_no": "VAT 08881",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2058": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P369052",
+          "museum_no": "VAT 08916",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2060": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285405",
+          "museum_no": "VAT 08242",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2063": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P414064",
+          "museum_no": "VAT 13609 + VAT 13665",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2073": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P480859",
+          "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T2074": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P480859",
+          "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T2075": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P480859",
+          "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T2076": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P480859",
+          "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T2079": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P285142",
+          "museum_no": "VAT 13735 + VAT 13936 + VAT 13984 + VAT 14173",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2087": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P453461",
+          "museum_no": "VAT 13769 + VAT 13780 + VAT 16460 (+) VAT 14112",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        },
+        {
+          "url": "https://cdli.earth/P282904",
+          "museum_no": "Ist A 00012 + VAT 10070 + VAT 10160 + VAT 10734",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2088": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P453448",
+          "museum_no": "VAT 10069 (+?) VAT 10245",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        },
+        {
+          "url": "https://cdli.earth/P453445",
+          "museum_no": "VAT 09000",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2090": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P453463",
+          "museum_no": "VAT 13784",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2092": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P282904",
+          "museum_no": "Ist A 00012 + VAT 10070 + VAT 10160 + VAT 10734",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2285": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P499655",
+          "museum_no": "VAT 10166",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2891": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q168518",
+      "records": [
+        {
+          "url": "https://cdli.earth/P363238",
+          "museum_no": "VAT 07819",
+          "provenience": "Uruk (mod. Warka)"
+        }
+      ]
+    },
+    "T2892": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P481611",
+          "museum_no": "BM 033631",
+          "provenience": "Bābili (mod. Babylon)"
+        }
+      ]
+    },
+    "T2946": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P282617",
+          "museum_no": "VAT 10165 + VAT 10445 (+) VAT12269 (+) frag.",
+          "provenience": "Assur (mod. Qalat Sherqat)"
+        }
+      ]
+    },
+    "T2960": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Multiple named witnesses or question marks are flagged uncertain.",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)",
+      "records": [
+        {
+          "url": "https://cdli.earth/P137815",
+          "museum_no": "BM 130458",
+          "provenience": "Ur (mod. Tell Muqayyar)"
+        }
+      ]
+    },
+    "T0044": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 16.343",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0046": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Feldkauf in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0047": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Landschenkung in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0048": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Adoption in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0050": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "KTU 3.4",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0051": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "KTU 3.8",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0053": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Personalverzeichnis aus dem Königspalast in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0054": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Personalverzeichnis aus einem Tempel in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0055": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 18.35",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0056": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 18.46",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0057": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 14.84",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0058": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 18.78",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0059": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 16.268",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0060": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.392",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0061": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 15.83",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0062": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Verzeichnis über den Zugang von Kampfwagen aus dem Königspalast in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0063": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Auflistung von Kleidungsstücken aus dem Königspalast in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0064": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Getreideausgabe in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0065": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 15.39",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0066": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Verzeichnis der Ausstattung eines Mannes aus dem Königspalast in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0067": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "Verzeichnis über Rindvieh aus dem Königspalast in Ugarit",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0077": {
+      "reason": "Excavation provenance in catalogue title",
+      "evidence": "Ostraka von Samaria. Lieferungen von Wein und Öl an den Hof des Königs von Israel",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "T0084": {
+      "reason": "Explicit archive findspot in catalogue title",
+      "evidence": "Sklavenverteilungsvertrag aus Elephantine",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "T0176": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 24. 2 57; RS 24.257",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0180": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 15.08",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0181": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 34",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0182": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "3 Brief des Königs von Tyros an den König von Ugarit (RS 18.31)",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0183": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 34",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0187": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS2; RS 20.238",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0189": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 286",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0190": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 289",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0191": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 292",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0192": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 17; EA 22",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0193": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 30",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0323": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 24.246",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0328": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 24.253",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0332": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 19.13",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0336": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 24.291",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0340": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 1.5",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0349": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 24.244",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0430": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 6.13; KTU 6.14; RS 6.021",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0787": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "II Erbteilung aus Assur",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "T0945": {
+      "reason": "Explicit archival findspot in catalogue title",
+      "evidence": "7 Ein Adoptionsvertrag betreffs eines Knaben aus Assur",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "T0987": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 8.208",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0988": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 8.145",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0989": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 16.144",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0990": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.86+",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0991": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.149",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0992": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 3.3; RS 15.81",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0993": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 3.2; RS 15",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0994": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 16.356",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0995": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 3.9; RS 1957.702",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0998": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 34.147",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0999": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 4.63; RS 10.052",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1000": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 4.295; RS 17.312",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1001": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 4.96; RS 11.840",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1002": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 20.425",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1003": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 4.132; RS 15.004",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1196": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 19.68",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1197": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.338",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1198": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.380+382",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1200": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.159",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1201": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.396",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1203": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.228",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1204": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.82",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1206": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 3.1; RS 11.772",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1528": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 9; BM 29785",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1529": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 15",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1530": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 16",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1532": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 41",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1535": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 31",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1537": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 254",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1538": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 250",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1539": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 244",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1540": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 245; BM 29855",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1541": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 280",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1548": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 74; BM 29795",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1551": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 83; BM 29797",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1554": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 88",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1557": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 101; BM 29827",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1559": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 104",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1561": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 161; BM 29818",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1563": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 162",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1564": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 137",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1565": {
+      "reason": "Amarna archive siglum; EA 333 excluded",
+      "evidence": "EA 166",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T1579": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.132",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1580": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.116",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1581": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 20.22",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1582": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.247",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1583": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 34.165",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1584": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 88.2158",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1585": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 20.212",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1586": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 20.16",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1587": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 86.2221+; RS 86.2221",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1589": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.36; RS 17.434+; RS 17.434",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1590": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.39; RS 18.038",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1591": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.46; RS 18.147",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1593": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.23; RS 16.078 + 16.109 + 16.117",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1594": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.76; RS 34.356",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1597": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 20.33",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1598": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 17.383",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1600": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.11; RS 8.315",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1601": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.12; RS 9.479",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1602": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.13; RS 11.872",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1603": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.34; RS 17.139",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1604": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.14; RS 11.875",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1605": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.30; RS 16.379",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1606": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.68; RS 20.199",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1607": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.70; RS 29.093",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1609": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 92.2010",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1610": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 94.2406",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1611": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.10; RS 4.475",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1612": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 2.26; RS 16.264",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1613": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 94.2479",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1829": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.161; RS 34.126",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1831": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.96; RS 22.225",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1832": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.107; RS 24.251 + 24.262 + 24.267 + 24.265",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T1833": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 92.2014",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2108": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.124; RS 24.272",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2109": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.85; RS 17.120",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2326": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 6.13; KTU 6.14; RS 6.021; RS 6.028",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2327": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 6.62; RS 25.318",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2328": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "RS 1.089 + 2.033 + 5.183",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2640": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.65; RS 4.474",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2641": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.102; RS 24.246",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2642": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.123; RS 24.271",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2643": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.119, 26-36; RS 24.266",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2644": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.108, 18-27; RS 24.252",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T2806": {
+      "reason": "Ras Shamra excavation siglum",
+      "evidence": "KTU 1.19; RS 3.322",
+      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "T0797": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1193666",
+      "records": [
+        {
+          "url": "https://cdli.earth/P365303",
+          "museum_no": "BM 047449",
+          "provenience": "Dilbat (mod. Deilam)"
+        }
+      ]
+    },
+    "T0883": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q108153301",
+      "records": [
+        {
+          "url": "https://cdli.earth/P498213",
+          "museum_no": "BM 033214",
+          "provenience": "Kutalla (mod. Tell Sifr) "
+        }
+      ]
+    },
+    "T0891": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P464392",
+          "museum_no": "BM 013912",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T0903": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P260367",
+          "museum_no": "CBS 04051",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1149": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1758030",
+      "records": [
+        {
+          "url": "https://cdli.earth/P216389",
+          "museum_no": "AO 19938",
+          "provenience": "Urkesh (mod. Tell Mozan)"
+        }
+      ]
+    },
+    "T1284": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q740952",
+      "records": [
+        {
+          "url": "https://cdli.earth/P142181",
+          "museum_no": "YBC 01317",
+          "provenience": "Umma (mod. Tell Jokha)"
+        }
+      ]
+    },
+    "T1285": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q740952",
+      "records": [
+        {
+          "url": "https://cdli.earth/P142181",
+          "museum_no": "YBC 01317",
+          "provenience": "Umma (mod. Tell Jokha)"
+        }
+      ]
+    },
+    "T1300": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P510726",
+          "museum_no": "BM 093749",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T1301": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P510726",
+          "museum_no": "BM 093749",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T1307": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q132272",
+      "records": [
+        {
+          "url": "https://cdli.earth/P345051",
+          "museum_no": "AO 10796",
+          "provenience": "Kish (mod. Tell Uhaimir)"
+        }
+      ]
+    },
+    "T1314": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q910253",
+      "records": [
+        {
+          "url": "https://cdli.earth/P479902",
+          "museum_no": "BM 028447",
+          "provenience": "Kisurra (mod. Abu Hatab)"
+        }
+      ]
+    },
+    "T1404": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P357568",
+          "museum_no": "AO 12130",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1406": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P357591",
+          "museum_no": "AO 09289",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1729": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q392725",
+      "records": [
+        {
+          "url": "https://cdli.earth/P010644",
+          "museum_no": "VAT 12597",
+          "provenience": "Šuruppak (mod. Fara)"
+        }
+      ]
+    },
+    "T2909": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P275089",
+          "museum_no": "BM 012835",
+          "provenience": "Larsa (mod. Tell as-Senkereh) ?"
+        }
+      ]
+    },
+    "T2965": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q625134",
+      "records": [
+        {
+          "url": "https://cdli.earth/P521565",
+          "museum_no": "BM 029400",
+          "provenience": "Borsippa (mod. Birs Nimrud)"
+        }
+      ]
+    }
+  },
+  "cdli": {
+    "url": "https://media.githubusercontent.com/media/cdli-gh/data/master/cdli_cat.csv",
+    "retrieved": "2026-12-02",
+    "sha256": "2e3232f75325b61c4d1e788d4d8c074c6230a947aed422110f9f35a6e353d09c",
+    "matches": {
+      "T0119": {
+        "edition": "CBS 6895",
+        "records": [
+          {
+            "museum_no": "CBS 06895 + CBS 06896 + CBS 06906 + CBS 07663",
+            "id_text": "264322",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "CDLI Literary 000559, ex. 001",
+            "primary_publication": "CDLI Literary 000559, ex. 001",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0262": {
+        "edition": "YBC 4642",
+        "records": [
+          {
+            "museum_no": "YBC 04642",
+            "id_text": "293404",
+            "provenience": "",
+            "designation": "YOS 10, 24",
+            "primary_publication": "YOS 10, 24",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0263": {
+        "edition": "YBC 4642",
+        "records": [
+          {
+            "museum_no": "YBC 04642",
+            "id_text": "293404",
+            "provenience": "",
+            "designation": "YOS 10, 24",
+            "primary_publication": "YOS 10, 24",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0551": {
+        "edition": "YBC 5023",
+        "records": [
+          {
+            "museum_no": "YBC 05023",
+            "id_text": "306157",
+            "provenience": "",
+            "designation": "YOS 11, 22",
+            "primary_publication": "YOS 11, 22",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0553": {
+        "edition": "VAT 5798",
+        "records": [
+          {
+            "museum_no": "VAT 05798",
+            "id_text": "343020",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "VS 10, 215",
+            "primary_publication": "VS 10, 215",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0570": {
+        "edition": "VAT 13719",
+        "records": [
+          {
+            "museum_no": "VAT 13719",
+            "id_text": "413920",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "LKA 016",
+            "primary_publication": "LKA 016",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0572": {
+        "edition": "VAT 8786",
+        "records": [
+          {
+            "museum_no": "VAT 08786",
+            "id_text": "369037",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAR 055",
+            "primary_publication": "KAR 055",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0646": {
+        "edition": "CBS 6893",
+        "records": [
+          {
+            "museum_no": "CBS 06893 + CBS 07082 + N 5409 + N 5639",
+            "id_text": "229662",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "CDLI Literary 000799, ex. 004",
+            "primary_publication": "CDLI Literary 000799, ex. 004",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0647": {
+        "edition": "CBS 6893",
+        "records": [
+          {
+            "museum_no": "CBS 06893 + CBS 07082 + N 5409 + N 5639",
+            "id_text": "229662",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "CDLI Literary 000799, ex. 004",
+            "primary_publication": "CDLI Literary 000799, ex. 004",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0659": {
+        "edition": "CBS 6094",
+        "records": [
+          {
+            "museum_no": "CBS 06094",
+            "id_text": "263872",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "CDLI Literary 000754, ex. 012",
+            "primary_publication": "CDLI Literary 000754, ex. 012",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0660": {
+        "edition": "CBS 6094",
+        "records": [
+          {
+            "museum_no": "CBS 06094",
+            "id_text": "263872",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "CDLI Literary 000754, ex. 012",
+            "primary_publication": "CDLI Literary 000754, ex. 012",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0668": {
+        "edition": "AO 4462",
+        "records": [
+          {
+            "museum_no": "AO 04462",
+            "id_text": "492288",
+            "provenience": "",
+            "designation": "AO 04462",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0700": {
+        "edition": "YBC 9867",
+        "records": [
+          {
+            "museum_no": "YBC 09867",
+            "id_text": "357319",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CDLI Literary 000351, ex. 076",
+            "primary_publication": "CDLI Literary 000351, ex. 076",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0714": {
+        "edition": "VAT 9307",
+        "records": [
+          {
+            "museum_no": "VAT 09307",
+            "id_text": "282595",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAR 004",
+            "primary_publication": "KAR 004",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0716": {
+        "edition": "BM 74329",
+        "records": [
+          {
+            "museum_no": "BM 074329",
+            "id_text": "285850",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "CT 46, 43",
+            "primary_publication": "CT 46, 43",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T0797": {
+        "edition": "BM 47449",
+        "records": [
+          {
+            "museum_no": "BM 047449",
+            "id_text": "365303",
+            "provenience": "Dilbat (mod. Deilam)",
+            "designation": "CT 13, pl. 43, BM 047449",
+            "primary_publication": "CT 13, pl. 43, BM 047449",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0848": {
+        "edition": "CBS 8372",
+        "records": [
+          {
+            "museum_no": "CBS 08372",
+            "id_text": "120829",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "NATN 131",
+            "primary_publication": "NATN 131",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0850": {
+        "edition": "CBS 9792",
+        "records": [
+          {
+            "museum_no": "CBS 09792",
+            "id_text": "121000",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "NATN 302 (cast)",
+            "primary_publication": "NATN 302 (cast)",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0853": {
+        "edition": "CBS 12575",
+        "records": [
+          {
+            "museum_no": "CBS 12575",
+            "id_text": "105569",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "BE 03/1, 016",
+            "primary_publication": "BE 03/1, 016",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0857": {
+        "edition": "AO 11412",
+        "records": [
+          {
+            "museum_no": "AO 11412",
+            "id_text": "215329",
+            "provenience": "",
+            "designation": "MAD 4, 169",
+            "primary_publication": "MAD 4, 169",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0860": {
+        "edition": "CBS 8291",
+        "records": [
+          {
+            "museum_no": "CBS 08291",
+            "id_text": "120796",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "NATN 098",
+            "primary_publication": "NATN 098",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0874": {
+        "edition": "AO 2462",
+        "records": [
+          {
+            "museum_no": "AO 02462",
+            "id_text": "112984",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "Metal 281 5",
+            "primary_publication": "Metal 281 5",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0879": {
+        "edition": "BM 78217",
+        "records": [
+          {
+            "museum_no": "BM 078217",
+            "id_text": "285772",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "CT 45, 086",
+            "primary_publication": "CT 45, 086",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T0881": {
+        "edition": "BM 82393",
+        "records": [
+          {
+            "museum_no": "BM 082393 & BM 082393A",
+            "id_text": "366266",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "CT 48, 070",
+            "primary_publication": "CT 48, 070",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0883": {
+        "edition": "BM 33214",
+        "records": [
+          {
+            "museum_no": "BM 033214",
+            "id_text": "498213",
+            "provenience": "Kutalla (mod. Tell Sifr) ",
+            "designation": "TS 058",
+            "primary_publication": "TS 058",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0884": {
+        "edition": "VAT 815",
+        "records": [
+          {
+            "museum_no": "VAT 00815",
+            "id_text": "372438",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "VS 08, 019",
+            "primary_publication": "VS 08, 019",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0886": {
+        "edition": "VAT 6682",
+        "records": [
+          {
+            "museum_no": "VAT 06682",
+            "id_text": "373092",
+            "provenience": "",
+            "designation": "VS 18, 029",
+            "primary_publication": "VS 18, 029",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0887": {
+        "edition": "AO 7812",
+        "records": [
+          {
+            "museum_no": "AO 07812 & AO 07816",
+            "id_text": "492622",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "BBVOT 01, 111 & 112",
+            "primary_publication": "BBVOT 01, 111 & 112",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T0889": {
+        "edition": "BM 80156",
+        "records": [
+          {
+            "museum_no": "BM 080156",
+            "id_text": "365128",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "CT 06, pl. 06, Bu 1891-05-09, 0270",
+            "primary_publication": "CT 06, pl. 06, Bu 1891-05-09, 0270",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0891": {
+        "edition": "BM 13912",
+        "records": [
+          {
+            "museum_no": "BM 013912",
+            "id_text": "464392",
+            "provenience": "Larsa (mod. Tell as-Senkereh)",
+            "designation": "RA 069, 121 no. 08",
+            "primary_publication": "RA 069, 121 no. 08",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0903": {
+        "edition": "CBS 4051",
+        "records": [
+          {
+            "museum_no": "CBS 04051",
+            "id_text": "260367",
+            "provenience": "Kanesh (mod. Kültepe)",
+            "designation": "KTP 19",
+            "primary_publication": "KTP 19",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0940": {
+        "edition": "VAT 9359",
+        "records": [
+          {
+            "museum_no": "VAT 09359",
+            "id_text": "528296",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 09, 073",
+            "primary_publication": "SAAB 09, 073",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0947": {
+        "edition": "VAT 14436; VAT 20363",
+        "records": [
+          {
+            "museum_no": "VAT 20363",
+            "id_text": "522973",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAN 04, 53",
+            "primary_publication": "KAN 04, 53",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "VAT 14436",
+            "id_text": "528275",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 05, 052",
+            "primary_publication": "SAAB 05, 052",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T0948": {
+        "edition": "VAT 8643",
+        "records": [
+          {
+            "museum_no": "VAT 08643 + VAT 20782",
+            "id_text": "514460",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "StAT 1, 001",
+            "primary_publication": "StAT 1, 001",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0949": {
+        "edition": "VAT 8653",
+        "records": [
+          {
+            "museum_no": "VAT 08653",
+            "id_text": "514468",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "StAT 1, 011",
+            "primary_publication": "StAT 1, 011",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0950": {
+        "edition": "VAT 8893",
+        "records": [
+          {
+            "museum_no": "VAT 08893",
+            "id_text": "528354",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 09, 131",
+            "primary_publication": "SAAB 09, 131",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0952": {
+        "edition": "VAT 20362",
+        "records": [
+          {
+            "museum_no": "VAT 20362",
+            "id_text": "528287",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 05, 064",
+            "primary_publication": "SAAB 05, 064",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0955": {
+        "edition": "BM 139950",
+        "records": [
+          {
+            "museum_no": "BM 139950 + BM —",
+            "id_text": "336247",
+            "provenience": "",
+            "designation": "NALK App. I",
+            "primary_publication": "NALK App. I",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T0957": {
+        "edition": "VAT 20343",
+        "records": [
+          {
+            "museum_no": "VAT 20343",
+            "id_text": "528279",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 05, 056",
+            "primary_publication": "SAAB 05, 056",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0958": {
+        "edition": "VAT 20338",
+        "records": [
+          {
+            "museum_no": "VAT 20338",
+            "id_text": "528241",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 05, 018",
+            "primary_publication": "SAAB 05, 018",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0960": {
+        "edition": "VAT 9685",
+        "records": [
+          {
+            "museum_no": "VAT 09685",
+            "id_text": "528300",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "SAAB 09, 077",
+            "primary_publication": "SAAB 09, 077",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0963": {
+        "edition": "VAT 5604",
+        "records": [
+          {
+            "museum_no": "VAT 05604",
+            "id_text": "371279",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "VS 01, 101",
+            "primary_publication": "VS 01, 101",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0965": {
+        "edition": "BM 65149",
+        "records": [
+          {
+            "museum_no": "BM 065149",
+            "id_text": "453501",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "AOAT 222, 26",
+            "primary_publication": "AOAT 222, 26",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0970": {
+        "edition": "YBC 11389",
+        "records": [
+          {
+            "museum_no": "YBC 11389",
+            "id_text": "311563",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "TBC 1, 19 ",
+            "primary_publication": "TBC 1, 19 ",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0971": {
+        "edition": "YBC 11378",
+        "records": [
+          {
+            "museum_no": "YBC 11378",
+            "id_text": "311553",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "TBC 1, 24 ",
+            "primary_publication": "TBC 1, 24 ",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T0979": {
+        "edition": "BM 103451",
+        "records": [
+          {
+            "museum_no": "BM 103451",
+            "id_text": "413301",
+            "provenience": "",
+            "designation": "BM 103451",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1146": {
+        "edition": "BM 104744",
+        "records": [
+          {
+            "museum_no": "BM 104744",
+            "id_text": "226723",
+            "provenience": "",
+            "designation": "RIME 3/2.01.01.18, ex. 01",
+            "primary_publication": "RIME 3/2.01.01.18, ex. 01",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1149": {
+        "edition": "AO 19938",
+        "records": [
+          {
+            "museum_no": "AO 19938",
+            "id_text": "216389",
+            "provenience": "Urkesh (mod. Tell Mozan)",
+            "designation": "RIME 3/2.07.03.01, ex. 03",
+            "primary_publication": "RIME 3/2.07.03.01, ex. 03",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1153": {
+        "edition": "BM 35603",
+        "records": [
+          {
+            "museum_no": "BM 035603",
+            "id_text": "257548",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "BKL 1",
+            "primary_publication": "BKL 1",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1156": {
+        "edition": "BM 92502",
+        "records": [
+          {
+            "museum_no": "BM 092502",
+            "id_text": "479383",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "CT 34, pl. 46-50, BM 092502",
+            "primary_publication": "CT 34, pl. 46-50, BM 092502",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T1270": {
+        "edition": "VAT 4845",
+        "records": [
+          {
+            "museum_no": "VAT 04845",
+            "id_text": "20317",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "VS 27, 098",
+            "primary_publication": "VS 27, 098",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1271": {
+        "edition": "VAT 4845",
+        "records": [
+          {
+            "museum_no": "VAT 04845",
+            "id_text": "20317",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "VS 27, 098",
+            "primary_publication": "VS 27, 098",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1273": {
+        "edition": "BM 121205",
+        "records": [
+          {
+            "museum_no": "BM 121205",
+            "id_text": "213212",
+            "provenience": "",
+            "designation": "FAOS 19, p. 89ff, Gir 19",
+            "primary_publication": "FAOS 19, p. 89ff, Gir 19",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1274": {
+        "edition": "BM 121205",
+        "records": [
+          {
+            "museum_no": "BM 121205",
+            "id_text": "213212",
+            "provenience": "",
+            "designation": "FAOS 19, p. 89ff, Gir 19",
+            "primary_publication": "FAOS 19, p. 89ff, Gir 19",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1279": {
+        "edition": "BM 122181",
+        "records": [
+          {
+            "museum_no": "BM 122181",
+            "id_text": "212976",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CT 50, 070",
+            "primary_publication": "CT 50, 070",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1283": {
+        "edition": "VAT 20418",
+        "records": [
+          {
+            "museum_no": "VAT 20418",
+            "id_text": "101756",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "AoF 15, 210, W 15966, c",
+            "primary_publication": "AoF 15, 210, W 15966, c",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1284": {
+        "edition": "YBC 1317",
+        "records": [
+          {
+            "museum_no": "YBC 01317",
+            "id_text": "142181",
+            "provenience": "Umma (mod. Tell Jokha)",
+            "designation": "YOS 04, 117",
+            "primary_publication": "YOS 04, 117",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1285": {
+        "edition": "YBC 1317",
+        "records": [
+          {
+            "museum_no": "YBC 01317",
+            "id_text": "142181",
+            "provenience": "Umma (mod. Tell Jokha)",
+            "designation": "YOS 04, 117",
+            "primary_publication": "YOS 04, 117",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1290": {
+        "edition": "BM 87135",
+        "records": [
+          {
+            "museum_no": "BM 087135",
+            "id_text": "145659",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "TCS 1, 074",
+            "primary_publication": "TCS 1, 074",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1291": {
+        "edition": "CBS 9263",
+        "records": [
+          {
+            "museum_no": "CBS 09263",
+            "id_text": "124788",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "OrNS 40, 398 12",
+            "primary_publication": "OrNS 40, 398 12",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1294": {
+        "edition": "YBC 5011",
+        "records": [
+          {
+            "museum_no": "YBC 05011",
+            "id_text": "357298",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CDLI Literary 000550, ex. 001",
+            "primary_publication": "CDLI Literary 000550, ex. 001",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1295": {
+        "edition": "VAT 13294",
+        "records": [
+          {
+            "museum_no": "VAT 13294",
+            "id_text": "200375",
+            "provenience": "",
+            "designation": "AoF 19, 31-32",
+            "primary_publication": "AoF 19, 31-32",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1298": {
+        "edition": "VAT 923",
+        "records": [
+          {
+            "museum_no": "VAT 00923",
+            "id_text": "372885",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "VS 16, 030",
+            "primary_publication": "VS 16, 030",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1299": {
+        "edition": "BM 92652",
+        "records": [
+          {
+            "museum_no": "BM 092652",
+            "id_text": "275121",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "LIH 048",
+            "primary_publication": "LIH 048",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1300": {
+        "edition": "BM 93749",
+        "records": [
+          {
+            "museum_no": "BM 093749",
+            "id_text": "510726",
+            "provenience": "Larsa (mod. Tell as-Senkereh)",
+            "designation": "AbB 13, 004",
+            "primary_publication": "AbB 13, 004",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1301": {
+        "edition": "BM 93749",
+        "records": [
+          {
+            "museum_no": "BM 093749",
+            "id_text": "510726",
+            "provenience": "Larsa (mod. Tell as-Senkereh)",
+            "designation": "AbB 13, 004",
+            "primary_publication": "AbB 13, 004",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1302": {
+        "edition": "BM 23120",
+        "records": [
+          {
+            "museum_no": "BM 023120",
+            "id_text": "275103",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "LIH 028",
+            "primary_publication": "LIH 028",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1303": {
+        "edition": "BM 12829",
+        "records": [
+          {
+            "museum_no": "BM 012829",
+            "id_text": "275086",
+            "provenience": "Larsa (mod. Tell as-Senkereh) ?",
+            "designation": "LIH 011",
+            "primary_publication": "LIH 011",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 127845 + BM 127996 + BM 128228 + BM 128265 (+) OIM A08134 + OIM A16918 (+) BM 127903 + BM 128297 (+) BM 127914 (+) BM 127932 + BM 128076 + BM 12829",
+            "id_text": "399282",
+            "provenience": "Nineveh (mod. Kuyunjik)",
+            "designation": "RINAP 3/1 Sennacherib 018, ex. 001",
+            "primary_publication": "RINAP 3/1 Sennacherib 018, ex. 001",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1304": {
+        "edition": "BM 26970",
+        "records": [
+          {
+            "museum_no": "BM 026970",
+            "id_text": "275161",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "LIH 088",
+            "primary_publication": "LIH 088",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1305": {
+        "edition": "BM 26961",
+        "records": [
+          {
+            "museum_no": "BM 026961",
+            "id_text": "275158",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "LIH 085",
+            "primary_publication": "LIH 085",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1306": {
+        "edition": "BM 23131",
+        "records": [
+          {
+            "museum_no": "BM 023131",
+            "id_text": "275109",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "LIH 034",
+            "primary_publication": "LIH 034",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1307": {
+        "edition": "AO 10796",
+        "records": [
+          {
+            "museum_no": "AO 10796",
+            "id_text": "345051",
+            "provenience": "Kish (mod. Tell Uhaimir)",
+            "designation": "PRAK D 037",
+            "primary_publication": "PRAK D 037",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1308": {
+        "edition": "BM 16887",
+        "records": [
+          {
+            "museum_no": "BM 016887",
+            "id_text": "313341",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "CT 43, 051",
+            "primary_publication": "CT 43, 051",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1309": {
+        "edition": "BM 16887",
+        "records": [
+          {
+            "museum_no": "BM 016887",
+            "id_text": "313341",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "CT 43, 051",
+            "primary_publication": "CT 43, 051",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1310": {
+        "edition": "BM 16494",
+        "records": [
+          {
+            "museum_no": "BM 016494",
+            "id_text": "313317",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "CT 43, 027",
+            "primary_publication": "CT 43, 027",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T1311": {
+        "edition": "BM 17026",
+        "records": [
+          {
+            "museum_no": "BM 017026",
+            "id_text": "313344",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "CT 43, 054",
+            "primary_publication": "CT 43, 054",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1313": {
+        "edition": "BM 78332",
+        "records": [
+          {
+            "museum_no": "BM 078332",
+            "id_text": "365092",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "CT 02, pl. 11, Bu 1888-05-12, 207",
+            "primary_publication": "CT 02, pl. 11, Bu 1888-05-12, 207",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1314": {
+        "edition": "BM 28447",
+        "records": [
+          {
+            "museum_no": "BM 028447",
+            "id_text": "479902",
+            "provenience": "Kisurra (mod. Abu Hatab)",
+            "designation": "CT 29, pl. 01, BM 028447",
+            "primary_publication": "CT 29, pl. 01, BM 028447",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1315": {
+        "edition": "BM 40037",
+        "records": [
+          {
+            "museum_no": "BM 040037",
+            "id_text": "365956",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "CT 29, pl. 22, BM 040037",
+            "primary_publication": "CT 29, pl. 22, BM 040037",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1320": {
+        "edition": "BM 29402",
+        "records": [
+          {
+            "museum_no": "BM 029402",
+            "id_text": "510700",
+            "provenience": "uncertain (mod. Babylonia)",
+            "designation": "AbB 12, 177",
+            "primary_publication": "AbB 12, 177",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1404": {
+        "edition": "AO 12130",
+        "records": [
+          {
+            "museum_no": "AO 12130",
+            "id_text": "357568",
+            "provenience": "Kanesh (mod. Kültepe)",
+            "designation": "TCL 19, 001",
+            "primary_publication": "TCL 19, 001",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1406": {
+        "edition": "AO 9289",
+        "records": [
+          {
+            "museum_no": "AO 09289",
+            "id_text": "357591",
+            "provenience": "Kanesh (mod. Kültepe)",
+            "designation": "TCL 19, 025",
+            "primary_publication": "TCL 19, 025",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1419": {
+        "edition": "VAT 8032",
+        "records": [
+          {
+            "museum_no": "VAT 08032",
+            "id_text": "281738",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAV 102",
+            "primary_publication": "KAV 102",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1495": {
+        "edition": "VAT 11510",
+        "records": [
+          {
+            "museum_no": "VAT 11510",
+            "id_text": "285574",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAV 114",
+            "primary_publication": "KAV 114",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1496": {
+        "edition": "VAT 8872",
+        "records": [
+          {
+            "museum_no": "VAT 08872 & VAT 08877 ",
+            "id_text": "285572",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAV 112 + 206",
+            "primary_publication": "KAV 112 + 206",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1503": {
+        "edition": "BM 64380",
+        "records": [
+          {
+            "museum_no": "BM 064380",
+            "id_text": "365699",
+            "provenience": "",
+            "designation": "CT 22, pl. 40, 222",
+            "primary_publication": "CT 22, pl. 40, 222",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1504": {
+        "edition": "BM 64781",
+        "records": [
+          {
+            "museum_no": "BM 064781",
+            "id_text": "365517",
+            "provenience": "",
+            "designation": "CT 22, pl. 09, 040",
+            "primary_publication": "CT 22, pl. 09, 040",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1506": {
+        "edition": "BM 103491",
+        "records": [
+          {
+            "museum_no": "BM 103491",
+            "id_text": "413340",
+            "provenience": "",
+            "designation": "BM 103491",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1509": {
+        "edition": "AO 8576",
+        "records": [
+          {
+            "museum_no": "AO 08576",
+            "id_text": "386769",
+            "provenience": "",
+            "designation": "TCL 09, 099",
+            "primary_publication": "TCL 09, 099",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1512": {
+        "edition": "BM 75610",
+        "records": [
+          {
+            "museum_no": "BM 075610",
+            "id_text": "365707",
+            "provenience": "",
+            "designation": "CT 22, pl. 42, 230",
+            "primary_publication": "CT 22, pl. 42, 230",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1513": {
+        "edition": "YBC 11361",
+        "records": [
+          {
+            "museum_no": "YBC 11361",
+            "id_text": "311536",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "YOS 21, 030",
+            "primary_publication": "YOS 21, 030",
+            "provenience_remarks": "Eanna"
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1514": {
+        "edition": "YBC 8920",
+        "records": [
+          {
+            "museum_no": "YBC 08920",
+            "id_text": "309719",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "YOS 03, 091",
+            "primary_publication": "YOS 03, 091",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1517": {
+        "edition": "YBC 3483",
+        "records": [
+          {
+            "museum_no": "YBC 03483",
+            "id_text": "304919",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "YOS 03, 019",
+            "primary_publication": "YOS 03, 019",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1518": {
+        "edition": "BM 56657",
+        "records": [
+          {
+            "museum_no": "BM 056657",
+            "id_text": "314421",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+            "designation": "CT 55, 030",
+            "primary_publication": "CT 55, 030",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1521": {
+        "edition": "BM 67402",
+        "records": [
+          {
+            "museum_no": "BM 067402",
+            "id_text": "479953",
+            "provenience": "",
+            "designation": "CT 49, 036",
+            "primary_publication": "CT 49, 036",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1523": {
+        "edition": "BM 34555",
+        "records": [
+          {
+            "museum_no": "BM 034555",
+            "id_text": "285934",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CT 51, 072",
+            "primary_publication": "CT 51, 072",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1527": {
+        "edition": "EA 8; VAT 152",
+        "records": [
+          {
+            "museum_no": "VAT 00152",
+            "id_text": "271038",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 008",
+            "primary_publication": "EA 008",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1528": {
+        "edition": "EA 9; BM 29785",
+        "records": [
+          {
+            "museum_no": "BM 029785",
+            "id_text": "206524",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "BM 029785",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029785(Egypt)",
+            "id_text": "270888",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 009",
+            "primary_publication": "EA 009",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1531": {
+        "edition": "EA 24; VAT 422",
+        "records": [
+          {
+            "museum_no": "VAT 00422",
+            "id_text": "271214",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 024",
+            "primary_publication": "EA 024",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1534": {
+        "edition": "EA 32; VAT 342",
+        "records": [
+          {
+            "museum_no": "VAT 00342",
+            "id_text": "271204",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 032",
+            "primary_publication": "EA 032",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1540": {
+        "edition": "EA 245; BM 29855",
+        "records": [
+          {
+            "museum_no": "BM 029855",
+            "id_text": "211376",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "CRRAI 40, 172",
+            "primary_publication": "CRRAI 40, 172",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029855(Egypt)",
+            "id_text": "270957",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 245",
+            "primary_publication": "EA 245",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1542": {
+        "edition": "EA 287; VAT 1644",
+        "records": [
+          {
+            "museum_no": "VAT 01644",
+            "id_text": "271090",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 287",
+            "primary_publication": "EA 287",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1543": {
+        "edition": "EA 288; VAT 1643",
+        "records": [
+          {
+            "museum_no": "VAT 01643",
+            "id_text": "271089",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 288",
+            "primary_publication": "EA 288",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1545": {
+        "edition": "EA 60; VAT 343",
+        "records": [
+          {
+            "museum_no": "VAT 00343",
+            "id_text": "271205",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 060",
+            "primary_publication": "EA 060",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1546": {
+        "edition": "EA 62; VAT 1680",
+        "records": [
+          {
+            "museum_no": "VAT 01680",
+            "id_text": "271123",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 062",
+            "primary_publication": "EA 062",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1547": {
+        "edition": "EA 73; BM 29798",
+        "records": [
+          {
+            "museum_no": "BM 029798(Egypt)",
+            "id_text": "270901",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 073",
+            "primary_publication": "EA 073",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1548": {
+        "edition": "EA 74; BM 29795",
+        "records": [
+          {
+            "museum_no": "BM 029795",
+            "id_text": "206525",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "BM 029795",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029795(Egypt)",
+            "id_text": "270898",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 074",
+            "primary_publication": "EA 074",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1549": {
+        "edition": "EA 76; VAT 324",
+        "records": [
+          {
+            "museum_no": "VAT 00324",
+            "id_text": "271186",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 076",
+            "primary_publication": "EA 076",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1550": {
+        "edition": "EA 82; BM 37648",
+        "records": [
+          {
+            "museum_no": "BM 037648(Egypt)",
+            "id_text": "270970",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 082",
+            "primary_publication": "EA 082",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1551": {
+        "edition": "EA 83; BM 29797",
+        "records": [
+          {
+            "museum_no": "BM 029797",
+            "id_text": "205243",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "BM 029797",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029797(Egypt)",
+            "id_text": "270900",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 083",
+            "primary_publication": "EA 083",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1552": {
+        "edition": "EA 84; VAT 1633",
+        "records": [
+          {
+            "museum_no": "VAT 01633",
+            "id_text": "271080",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 084",
+            "primary_publication": "EA 084",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1553": {
+        "edition": "EA 85; VAT 1626",
+        "records": [
+          {
+            "museum_no": "VAT 01626",
+            "id_text": "271073",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 085",
+            "primary_publication": "EA 085",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1555": {
+        "edition": "EA 89; VAT 1627",
+        "records": [
+          {
+            "museum_no": "VAT 01627",
+            "id_text": "271074",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 089",
+            "primary_publication": "EA 089",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1556": {
+        "edition": "EA 98; VAT 1675",
+        "records": [
+          {
+            "museum_no": "VAT 01675",
+            "id_text": "271118",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 098",
+            "primary_publication": "EA 098",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1557": {
+        "edition": "EA 101; BM 29827",
+        "records": [
+          {
+            "museum_no": "BM 029827",
+            "id_text": "205285",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "BM 029827",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029827(Egypt)",
+            "id_text": "270929",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 101",
+            "primary_publication": "EA 101",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1558": {
+        "edition": "EA 105; VAT 1628",
+        "records": [
+          {
+            "museum_no": "VAT 01628",
+            "id_text": "271075",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 105",
+            "primary_publication": "EA 105",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1560": {
+        "edition": "EA 156; VAT 337",
+        "records": [
+          {
+            "museum_no": "VAT 00337",
+            "id_text": "271199",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 156",
+            "primary_publication": "EA 156",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1561": {
+        "edition": "EA 161; BM 29818",
+        "records": [
+          {
+            "museum_no": "BM 029818(Egypt)",
+            "id_text": "270920",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 161",
+            "primary_publication": "EA 161",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "BM 029818",
+            "id_text": "512897",
+            "provenience": "",
+            "designation": "BM 029818",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1562": {
+        "edition": "EA 170; VAT 327",
+        "records": [
+          {
+            "museum_no": "VAT 00327",
+            "id_text": "271189",
+            "provenience": "Akhetaten (mod. el-Amarna)",
+            "designation": "EA 170",
+            "primary_publication": "EA 170",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1573": {
+        "edition": "VAT 7499",
+        "records": [
+          {
+            "museum_no": "VAT 07499",
+            "id_text": "444778",
+            "provenience": "Ḫattusa (mod. Boğazkale)",
+            "designation": "KUB 23, 102",
+            "primary_publication": "KUB 23, 102",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1729": {
+        "edition": "VAT 12597",
+        "records": [
+          {
+            "museum_no": "VAT 12597",
+            "id_text": "10644",
+            "provenience": "Šuruppak (mod. Fara)",
+            "designation": "SF 054",
+            "primary_publication": "SF 054",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1732": {
+        "edition": "AO 3866",
+        "records": [
+          {
+            "museum_no": "AO 03866",
+            "id_text": "222388",
+            "provenience": "Girsu (mod. Tello)",
+            "designation": "RIME 1.09.01.32, ex. 01",
+            "primary_publication": "RIME 1.09.01.32, ex. 01",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1737": {
+        "edition": "AO 11276",
+        "records": [
+          {
+            "museum_no": "AO 11276",
+            "id_text": "101856",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "ArOr 17, 213",
+            "primary_publication": "ArOr 17, 213",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1738": {
+        "edition": "AO 11276",
+        "records": [
+          {
+            "museum_no": "AO 11276",
+            "id_text": "101856",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "ArOr 17, 213",
+            "primary_publication": "ArOr 17, 213",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1749": {
+        "edition": "BM 50494",
+        "records": [
+          {
+            "museum_no": "BM 050494",
+            "id_text": "421737",
+            "provenience": "Nineveh (mod. Kuyunjik)",
+            "designation": "RA 062, 037-041",
+            "primary_publication": "RA 062, 037-041",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1781": {
+        "edition": "BM 17305",
+        "records": [
+          {
+            "museum_no": "BM 017305",
+            "id_text": "283754",
+            "provenience": "",
+            "designation": "CT 42, 32 BM 017305",
+            "primary_publication": "CT 42, 32 BM 017305",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1782": {
+        "edition": "VAT 8539",
+        "records": [
+          {
+            "museum_no": "VAT 08539",
+            "id_text": "343053",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "VS 17, 34",
+            "primary_publication": "VS 17, 34",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1783": {
+        "edition": "YBC 4603",
+        "records": [
+          {
+            "museum_no": "YBC 04603",
+            "id_text": "305836",
+            "provenience": "",
+            "designation": "YOS 11, 86",
+            "primary_publication": "YOS 11, 86",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1791": {
+        "edition": "VAT 9947",
+        "records": [
+          {
+            "museum_no": "VAT 09947",
+            "id_text": "336244",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "LKA 073",
+            "primary_publication": "LKA 073",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1795": {
+        "edition": "VAT 13958",
+        "records": [
+          {
+            "museum_no": "VAT 13958",
+            "id_text": "414046",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "LKA 137",
+            "primary_publication": "LKA 137",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1956": {
+        "edition": "CBS 14221",
+        "records": [
+          {
+            "museum_no": "CBS 14221 (cast: Ashm 1994-0054)",
+            "id_text": "269190",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "RA 054, 058-059",
+            "primary_publication": "RA 054, 058-059",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1969": {
+        "edition": "AO 6681",
+        "records": [
+          {
+            "museum_no": "AO 06681",
+            "id_text": "273352",
+            "provenience": "",
+            "designation": "TDP, pl. 13-14, AO 6681",
+            "primary_publication": "TDP, pl. 13-14, AO 6681",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T1986": {
+        "edition": "VAT 10267",
+        "records": [
+          {
+            "museum_no": "VAT 10267",
+            "id_text": "281806",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 1, 011",
+            "primary_publication": "BAM 1, 011",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1993": {
+        "edition": "VAT 13725",
+        "records": [
+          {
+            "museum_no": "VAT 13725",
+            "id_text": "285132",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 1, 030",
+            "primary_publication": "BAM 1, 030",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1998": {
+        "edition": "CBS 19801",
+        "records": [
+          {
+            "museum_no": "CBS 19801",
+            "id_text": "270002",
+            "provenience": "Nippur (mod. Nuffar)",
+            "designation": "BAM 4, 396",
+            "primary_publication": "BAM 4, 396",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T1999": {
+        "edition": "BM 98589",
+        "records": [
+          {
+            "museum_no": "BM 098584 + BM 098589",
+            "id_text": "396019",
+            "provenience": "Nineveh (mod. Kuyunjik)",
+            "designation": "AMT pl. 045 05",
+            "primary_publication": "AMT pl. 045 05",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2008": {
+        "edition": "VAT 13934",
+        "records": [
+          {
+            "museum_no": "VAT 13934",
+            "id_text": "285271",
+            "provenience": "",
+            "designation": "BAM 2, 179",
+            "primary_publication": "BAM 2, 179",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2012": {
+        "edition": "BM 78434",
+        "records": [
+          {
+            "museum_no": "BM 078434",
+            "id_text": "345545",
+            "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah) ?",
+            "designation": "CT 44, 36",
+            "primary_publication": "CT 44, 36",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T2014": {
+        "edition": "VAT 8912",
+        "records": [
+          {
+            "museum_no": "VAT 08912",
+            "id_text": "285134",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 1, 032",
+            "primary_publication": "BAM 1, 032",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2017": {
+        "edition": "VAT 9029",
+        "records": [
+          {
+            "museum_no": "VAT 09029",
+            "id_text": "285108",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 1, 003",
+            "primary_publication": "BAM 1, 003",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2023": {
+        "edition": "AO 6469",
+        "records": [
+          {
+            "museum_no": "AO 06469",
+            "id_text": "363706",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "TCL 06, 34",
+            "primary_publication": "TCL 06, 34",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2025": {
+        "edition": "VAT 13899",
+        "records": [
+          {
+            "museum_no": "VAT 13899",
+            "id_text": "285276",
+            "provenience": "",
+            "designation": "BAM 2, 184",
+            "primary_publication": "BAM 2, 184",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2026": {
+        "edition": "VAT 8914",
+        "records": [
+          {
+            "museum_no": "VAT 08914",
+            "id_text": "285395",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 311",
+            "primary_publication": "BAM 3, 311",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2027": {
+        "edition": "VAT 13823",
+        "records": [
+          {
+            "museum_no": "VAT 13823 + VAT 14044",
+            "id_text": "285448",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 4, 377",
+            "primary_publication": "BAM 4, 377",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2035": {
+        "edition": "VAT 8722",
+        "records": [
+          {
+            "museum_no": "VAT 08722",
+            "id_text": "282413",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "AfO 13, pl. 7",
+            "primary_publication": "AfO 13, pl. 7",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2036": {
+        "edition": "VAT 8722",
+        "records": [
+          {
+            "museum_no": "VAT 08722",
+            "id_text": "282413",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "AfO 13, pl. 7",
+            "primary_publication": "AfO 13, pl. 7",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2037": {
+        "edition": "VAT 9587",
+        "records": [
+          {
+            "museum_no": "VAT 09587",
+            "id_text": "281815",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 2, 194",
+            "primary_publication": "BAM 2, 194",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2038": {
+        "edition": "VAT 9546",
+        "records": [
+          {
+            "museum_no": "VAT 09546",
+            "id_text": "285218",
+            "provenience": "",
+            "designation": "BAM 2, 120",
+            "primary_publication": "BAM 2, 120",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2041": {
+        "edition": "VAT 13742",
+        "records": [
+          {
+            "museum_no": "VAT 13742 + VAT 13746",
+            "id_text": "285227",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 2, 130",
+            "primary_publication": "BAM 2, 130",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2042": {
+        "edition": "VAT 13742",
+        "records": [
+          {
+            "museum_no": "VAT 13742 + VAT 13746",
+            "id_text": "285227",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 2, 130",
+            "primary_publication": "BAM 2, 130",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2043": {
+        "edition": "VAT 14527",
+        "records": [
+          {
+            "museum_no": "VAT 14527 + VAT 14533",
+            "id_text": "285476",
+            "provenience": "",
+            "designation": "BAM 4, 405",
+            "primary_publication": "BAM 4, 405",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2046": {
+        "edition": "VAT 8881",
+        "records": [
+          {
+            "museum_no": "VAT 08881",
+            "id_text": "285326",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 240",
+            "primary_publication": "BAM 3, 240",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2049": {
+        "edition": "VAT 13896",
+        "records": [
+          {
+            "museum_no": "VAT 13896",
+            "id_text": "285331",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 246",
+            "primary_publication": "BAM 3, 246",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2051": {
+        "edition": "VAT 8577",
+        "records": [
+          {
+            "museum_no": "VAT 08577 + VAT 13655b + VAT 13671 + VAT 13706 + VAT 13707 + VAT 13708 + VAT 13828 + VAT 14177 + VAT 14185 (+?) VAT 14123",
+            "id_text": "285323",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 237 + 238(?)",
+            "primary_publication": "BAM 3, 237 + 238(?)",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "VAT 08577",
+            "id_text": "369162",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAR 194",
+            "primary_publication": "KAR 194",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2052": {
+        "edition": "VAT 8881",
+        "records": [
+          {
+            "museum_no": "VAT 08881",
+            "id_text": "285326",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 240",
+            "primary_publication": "BAM 3, 240",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2053": {
+        "edition": "VAT 8869",
+        "records": [
+          {
+            "museum_no": "VAT 08869",
+            "id_text": "285333",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 248",
+            "primary_publication": "BAM 3, 248",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2054": {
+        "edition": "VAT 8881",
+        "records": [
+          {
+            "museum_no": "VAT 08881",
+            "id_text": "285326",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 3, 240",
+            "primary_publication": "BAM 3, 240",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2055": {
+        "edition": "VAT 10575",
+        "records": [
+          {
+            "museum_no": "VAT 09543 + VAT 10575",
+            "id_text": "285327",
+            "provenience": "",
+            "designation": "BAM 3, 241",
+            "primary_publication": "BAM 3, 241",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2058": {
+        "edition": "VAT 8916",
+        "records": [
+          {
+            "museum_no": "VAT 08916",
+            "id_text": "369052",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAR 070",
+            "primary_publication": "KAR 070",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2060": {
+        "edition": "VAT 8242",
+        "records": [
+          {
+            "museum_no": "VAT 08242",
+            "id_text": "285405",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 4, 323",
+            "primary_publication": "BAM 4, 323",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2062": {
+        "edition": "VAT 13776",
+        "records": [
+          {
+            "museum_no": "VAT 13776",
+            "id_text": "285282",
+            "provenience": "",
+            "designation": "BAM 2, 190",
+            "primary_publication": "BAM 2, 190",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2063": {
+        "edition": "VAT 13609",
+        "records": [
+          {
+            "museum_no": "VAT 13609 + VAT 13665",
+            "id_text": "414064",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "LKA 154 + 155",
+            "primary_publication": "LKA 154 + 155",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2064": {
+        "edition": "CBS 1720",
+        "records": [
+          {
+            "museum_no": "CBS 01720",
+            "id_text": "259052",
+            "provenience": "",
+            "designation": "CBS 01720",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2073": {
+        "edition": "BM 45483",
+        "records": [
+          {
+            "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "id_text": "480859",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2074": {
+        "edition": "BM 45483",
+        "records": [
+          {
+            "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "id_text": "480859",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2075": {
+        "edition": "BM 45483",
+        "records": [
+          {
+            "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "id_text": "480859",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2076": {
+        "edition": "BM 45483",
+        "records": [
+          {
+            "museum_no": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "id_text": "480859",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "BM 045483 + BM 046299 + BM 046319 + BM 046394 + BM 046397 + BM 046507 + BM 046525",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2078": {
+        "edition": "BM 59634",
+        "records": [
+          {
+            "museum_no": "BM 059634",
+            "id_text": "502937",
+            "provenience": "",
+            "designation": "Fs Walker 101",
+            "primary_publication": "Fs Walker 101",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2079": {
+        "edition": "VAT 13735",
+        "records": [
+          {
+            "museum_no": "VAT 13735 + VAT 13936 + VAT 13984 + VAT 14173",
+            "id_text": "285142",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "BAM 1, 042",
+            "primary_publication": "BAM 1, 042",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2087": {
+        "edition": "VAT 10070; VAT 13769; BM 44204",
+        "records": [
+          {
+            "museum_no": "VAT 13769 + VAT 13780 + VAT 16460 (+) VAT 14112",
+            "id_text": "453461",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 02",
+            "primary_publication": "KADP 02",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "Ist A 00012 + VAT 10070 + VAT 10160 + VAT 10734",
+            "id_text": "282904",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 01",
+            "primary_publication": "KADP 01",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T2088": {
+        "edition": "VAT 10069; VAT 9000; IM 67593",
+        "records": [
+          {
+            "museum_no": "VAT 10069 (+?) VAT 10245",
+            "id_text": "453448",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 06a (unclerar join)",
+            "primary_publication": "KADP 06a (unclerar join)",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "VAT 09000",
+            "id_text": "453445",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 11",
+            "primary_publication": "KADP 11",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T2090": {
+        "edition": "VAT 13784",
+        "records": [
+          {
+            "museum_no": "VAT 13784",
+            "id_text": "453463",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 33",
+            "primary_publication": "KADP 33",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2092": {
+        "edition": "VAT 10070",
+        "records": [
+          {
+            "museum_no": "Ist A 00012 + VAT 10070 + VAT 10160 + VAT 10734",
+            "id_text": "282904",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KADP 01",
+            "primary_publication": "KADP 01",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2284": {
+        "edition": "AO 2489",
+        "records": [
+          {
+            "museum_no": "AO 02489",
+            "id_text": "466631",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "RIMA 1.0.083.x2001, ex. 01",
+            "primary_publication": "RIMA 1.0.083.x2001, ex. 01",
+            "provenience_remarks": "Lake Urmia"
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2285": {
+        "edition": "VAT 10166",
+        "records": [
+          {
+            "museum_no": "VAT 10166",
+            "id_text": "499655",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAL 03, 073",
+            "primary_publication": "KAL 03, 073",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2600": {
+        "edition": "BM 13963",
+        "records": [
+          {
+            "museum_no": "BM 013963",
+            "id_text": "345447",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CT 15, pl. 10, BM 013963",
+            "primary_publication": "CT 15, pl. 10, BM 013963",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2602": {
+        "edition": "AO 5385",
+        "records": [
+          {
+            "museum_no": "AO 05385",
+            "id_text": "345364",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CDLI Literary 000636, ex. 003 & 000714, ex. 002 & 000781, ex. 002",
+            "primary_publication": "CDLI Literary 000636, ex. 003 & 000714, ex. 002 & 000781, ex. 002",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2606": {
+        "edition": "YBC 4620; YBC 7205; YBC 8630",
+        "records": [
+          {
+            "museum_no": "YBC 08630",
+            "id_text": "309466",
+            "provenience": "",
+            "designation": "JAOS 088, 082-88",
+            "primary_publication": "JAOS 088, 082-88",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "YBC 04620",
+            "id_text": "305845",
+            "provenience": "",
+            "designation": "JAOS 088, 082ff ",
+            "primary_publication": "JAOS 088, 082ff ",
+            "provenience_remarks": ""
+          },
+          {
+            "museum_no": "YBC 07205",
+            "id_text": "357316",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "YBC 07205",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2891": {
+        "edition": "VAT 7819",
+        "records": [
+          {
+            "museum_no": "VAT 07819",
+            "id_text": "363238",
+            "provenience": "Uruk (mod. Warka)",
+            "designation": "ACT 0702",
+            "primary_publication": "ACT 0702",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2892": {
+        "edition": "BM 33582; BM 33631",
+        "records": [
+          {
+            "museum_no": "BM 033631",
+            "id_text": "481611",
+            "provenience": "Bābili (mod. Babylon)",
+            "designation": "ACT 0200b",
+            "primary_publication": "ACT 0200b",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T2909": {
+        "edition": "BM 12835",
+        "records": [
+          {
+            "museum_no": "BM 012835",
+            "id_text": "275089",
+            "provenience": "Larsa (mod. Tell as-Senkereh) ?",
+            "designation": "LIH 014",
+            "primary_publication": "LIH 014",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped (uncertain/partial witnesses)"
+      },
+      "T2925": {
+        "edition": "CBS 1862",
+        "records": [
+          {
+            "museum_no": "CBS 01862",
+            "id_text": "230219",
+            "provenience": "",
+            "designation": "CBS 01862",
+            "primary_publication": "unpublished unassigned ?",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2946": {
+        "edition": "VAT 10165",
+        "records": [
+          {
+            "museum_no": "VAT 10165 + VAT 10445 (+) VAT12269 (+) frag.",
+            "id_text": "282617",
+            "provenience": "Assur (mod. Qalat Sherqat)",
+            "designation": "KAR 220",
+            "primary_publication": "KAR 220",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2947": {
+        "edition": "YBC 8958",
+        "records": [
+          {
+            "museum_no": "YBC 08958",
+            "id_text": "309744",
+            "provenience": "",
+            "designation": "YOS 11, 26",
+            "primary_publication": "YOS 11, 26",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2948": {
+        "edition": "AO 5385",
+        "records": [
+          {
+            "museum_no": "AO 05385",
+            "id_text": "345364",
+            "provenience": "uncertain (mod. uncertain)",
+            "designation": "CDLI Literary 000636, ex. 003 & 000714, ex. 002 & 000781, ex. 002",
+            "primary_publication": "CDLI Literary 000636, ex. 003 & 000714, ex. 002 & 000781, ex. 002",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "conflicting/unknown provenance"
+      },
+      "T2960": {
+        "edition": "BM 130458",
+        "records": [
+          {
+            "museum_no": "BM 130458",
+            "id_text": "137815",
+            "provenience": "Ur (mod. Tell Muqayyar)",
+            "designation": "UET 3, 1490",
+            "primary_publication": "UET 3, 1490",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      },
+      "T2965": {
+        "edition": "BM 29400",
+        "records": [
+          {
+            "museum_no": "BM 029400",
+            "id_text": "521565",
+            "provenience": "Borsippa (mod. Birs Nimrud)",
+            "designation": "AchHist 15, 078",
+            "primary_publication": "AchHist 15, 078",
+            "provenience_remarks": ""
+          }
+        ],
+        "decision": "mapped"
+      }
+    }
+  },
+  "excluded": {
+    "T2670": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 29559"
+    },
+    "T2682": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 50720"
+    },
+    "T2713": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 9999"
+    },
+    "T2714": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10554"
+    },
+    "T2715": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10299"
+    },
+    "T2718": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 1224"
+    },
+    "T2723": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10474; BM 10474"
+    },
+    "T3108": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10686"
+    }
+  }
+}
