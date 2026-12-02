@@ -169,5 +169,11 @@ console.log('inscription tab ok');
   assert.deepStrictEqual(refs('Philo, Flacc. 122; Legat. 132-8; spec. leg. 3, 67; Deus 151'), ['Philo: In Flaccum 122', 'Philo: Legatio Ad Gaium 132', 'Philo: De Specialibus Legibus (Lib. I-Iv) 3:67', 'Philo: Quod Deus Sit Immutabilis 151']);
   assert.deepStrictEqual(refs('2. Mos. 21, 5; Mos. 2:216'), ['Exodus 21:5']);                          // „Mos.“ ohne Philo bleibt Mose
   assert.deepStrictEqual(refs('Jub 49:1; Sib. Or. 3:192; Sib. Or. 1:5; Arist. 310'), ['Book of Jubilees 49:1', 'Die Sibyllinischen Orakel 2:192', 'Letter of Aristeas 310']);
+  // Targum: Sefaria-Titel, hilfsweise der Vers (data-alt); Neofiti und Fragmententargum direkt auf den Vers
+  assert.deepStrictEqual(refs('Targ Onq Gen 15:2; Tg. Ps.-J. Num 24:17; Targ Nev Isa 22:15; Targum Cant. 5,14; Targum on 1 Chron 16,39; Targ Neof Deut 32:4; Targ. Jer. II Gen 3:15; Gen 1:1'),
+    ['Onkelos Genesis 15:2', 'Targum Jonathan on Numbers 24:17', 'Targum Jonathan on Isaiah 22:15', 'Aramaic Targum to Song of Songs 5:14', 'Targum of I Chronicles 16:39', 'Deuteronomy 32:4', 'Genesis 3:15', 'Genesis 1:1']);
+  assert.ok(/data-alt="Isaiah 22:15"/.test(A.link('Targ Nev Isa 22:15', { last: '' })));
+  const L = I;
+  assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');
 }

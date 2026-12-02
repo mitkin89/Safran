@@ -5,6 +5,7 @@
 window.LibraryInscr = (() => {
 'use strict';
 const SRC = 'inscr-data.js';
+const TG_BOOK = /^(?:Onkelos |Targum Jonathan on |Aramaic Targum to |Targum of )/; // Targum-Stellen (Sefaria-Titel) gehören zum Bibelvers
 let loading = null, idx = null;
 const data = () => window.INSCR_DATA || null;
 function load() {
@@ -19,7 +20,7 @@ function parse(ref) {
   const j3 = String(ref).match(/^(.*\S)\s+(\d+):(\d+):(\d+)$/); // Josephus: Buch:Kapitel:Abschnitt
   if (j3) { const b = +j3[4]; return { book: normBook(j3[1]), a: j3[2] + ':' + j3[3], b, b2: b }; }
   const m = String(ref).match(/^(.*\S)\s+(\d+[ab]|\d+(?::\d+(?:-\d+)?)?)$/); if (!m) return null;
-  const book = normBook(m[1]), loc = m[2], jt = /^Jerusalem Talmud /.test(book);
+  const book = normBook(m[1].replace(TG_BOOK, '')), loc = m[2], jt = /^Jerusalem Talmud /.test(book);
   if (/[ab]$/.test(loc)) return { book, a: loc };
   const [a, rest] = loc.split(':');
   if (jt) return { book, a: rest ? a + ':' + String(rest).split('-')[0] : a, jt };
@@ -184,7 +185,9 @@ function create(host) {
     setFs(fs);
     $('#inFsM').onclick = () => setFs(fs - 0.1); $('#inFsP').onclick = () => setFs(fs + 0.1);
     $('#inBody').addEventListener('click', e => {
-      const a = e.target.closest('a[data-ref]'); if (a) { e.preventDefault(); host.jumpTo(a.dataset.ref, e.metaKey || e.ctrlKey); return; }
+      const a = e.target.closest('a[data-ref]'); if (a) { // Targum ohne eigenes Buch in der Bibliothek: hilfsweise der Vers (mit den Targum-Spalten)
+        e.preventDefault(); const r = a.dataset.ref, bg = e.metaKey || e.ctrlKey, base = r.replace(TG_BOOK, '');
+        Promise.resolve(host.jumpTo(r, bg)).then(ok => ok || base === r ? ok : host.jumpTo(base, bg)); return; }
       const v = e.target.closest('.anV[data-v]'); if (v) { host.gotoVerse(+v.dataset.v); return; }
       if (e.target.closest('.inCat')) { catalog = true; render(); }
       const go = e.target.closest('.inGo[data-ins]'); if (go) { catalog = true; qCat = go.dataset.ins; render(); $('#inscrPanel').scrollTop = 0; }

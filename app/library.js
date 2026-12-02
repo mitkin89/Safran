@@ -2839,8 +2839,10 @@
     e.preventDefault(); e.stopPropagation();
     if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/-.*$/, '') }); return; }
     if (!BG(e)) navigationUI.navRemember(a); // „Zurück“ führt wieder an diese Stelle
-    jumpTo(a.dataset.sref, BG(e)).then(ok => {
+    // Targum-Stelle: fehlt das Targum als eigenes Buch, hilfsweise den Vers (dort stehen Onkelos, Pseudo-Jonathan und Neofiti als Spalten)
+    jumpTo(a.dataset.sref, BG(e)).then(ok => ok || !a.dataset.alt ? ok : jumpTo(a.dataset.alt, BG(e))).then(ok => {
       a.classList.toggle('dmiss', !ok);
+      if (a.dataset.alt) { if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); return; }
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);

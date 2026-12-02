@@ -489,6 +489,31 @@ function maimonides(text, matches) {
 }
 // text: reiner Text (nach dem Entfernen der Tags); st.last: zuletzt genannte Schrift (für „ibid.“); st.trad: Zähltradition der Stellenangaben
 // ('heb' | 'eng' | 'lat' | 'grk', siehe versemap.js); st.vers === false schaltet die Umrechnung ab; st.note(Angabe, hebräische Stelle, Tradition): eigener Hinweistext
+// Targum-Zitate: „Targ. Onq. Gen 15:2“, „Tg. Ps.-J. Num 24:17“, „Targ Nev Isa 22:15“, „Targum Cant. 5,14“, „Targ.O. Ex. XXV, 39“, „Aramaic Targum to Ps 34,22“.
+// Die Bibelstelle ist schon erkannt; steht davor ein Targum-Hinweis, zeigt der Link auf das Targum (Sefaria-Titel) und hilfsweise (data-alt) auf den Vers,
+// bei dem in Safran Onkelos, Pseudo-Jonathan und Neofiti (ETCBC) als Spalten mitkommen.
+const TG_PRE = /(?<![\p{L}])(?:Aramaic\s+|Aram\.\s*)?(?:Targum|Targ\.?|Tg\.?|Trg\.?)\s*(?:(Onq(?:elos)?|Onk(?:elos)?|O|Ps\.?\s?-?\s?J(?:on(?:athan)?)?|Jon(?:athan)?|Neof(?:iti)?(?:\s*(?:Margin|mg))?|N|Nev|Jer(?:uschalmi|\.)?\s*I{1,2}|Frag(?:m)?)\.?\s*)?(?:,\s*)?(?:(?:to|zu|on|ad|of|on the)\s+)?$/iu;
+const TORAH = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'];
+const NEVIIM = ['Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'];
+const KETUVIM = ['Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther'];
+function targum(text, matches) {
+  for (const x of matches) {
+    if (!x.book || x.ibid || x.tg) continue;
+    const pre = text.slice(Math.max(0, x.s - 40), x.s), m = TG_PRE.exec(pre); if (!m) continue;
+    const b = x.book, v = x.ref.slice(b.length + 1); let w = (m[1] || '').toLowerCase().replace(/[\s.-]/g, '');
+    let t = '', lab = 'Targum';
+    if (TORAH.includes(b)) {
+      if (/^jer.*ii$/.test(w)) w = 'frag';
+      if (/^(psj|psjon|psjonathan|jon|jonathan|jer|ps)/.test(w)) { t = 'Targum Jonathan on ' + b; lab = 'Targum Pseudo-Jonathan'; }
+      else if (/^(neof|n$|jer|frag)/.test(w)) { t = ''; lab = /^neof|^n$/.test(w) ? 'Targum Neofiti' : 'Fragmententargum'; }
+      else { t = 'Onkelos ' + b; lab = 'Targum Onkelos'; }
+    } else if (NEVIIM.includes(b)) { t = 'Targum Jonathan on ' + b; lab = 'Targum Jonathan'; }
+    else if (KETUVIM.includes(b)) t = 'Aramaic Targum to ' + b;
+    else if (/^I{1,2} Chronicles$/.test(b)) t = 'Targum of ' + b;
+    else continue;
+    x.s -= m[0].length; x.tg = lab + ' · ' + x.ref; x.alt = x.ref; x.ref = t ? t + ' ' + v : x.ref; x.nolast = true;
+  }
+}
 function linkText(text, st) {
   const out = [];
   let i = 0;
@@ -522,6 +547,7 @@ function linkText(text, st) {
   }
   rabbinic(text, matches);
   maimonides(text, matches);
+  targum(text, matches);
   // Sibyllinen (Kautzsch): Abschnitt 1 = Proömium, 2–4 = Buch III–V; andere Bücher fehlen
   for (let i = matches.length - 1; i >= 0; i--) { const x = matches[i], m = /^Die Sibyllinischen Orakel (\d+)(:.*)?$/.exec(x.ref || ''); if (!m) continue; const k = { 3: 2, 4: 3, 5: 4 }[m[1]]; if (k) x.ref = 'Die Sibyllinischen Orakel ' + k + (m[2] || ''); else matches.splice(i, 1); }
   matches.sort((a, b) => a.s - b.s || b.e - a.e);
@@ -532,6 +558,7 @@ function linkText(text, st) {
     // Zählung: st.trad = Tradition, nach der dieser Text zitiert (Standard hebräisch); umgerechnete Stellen behalten die Angabe des Textes in data-oref
     const r = VM && !x.nolast && st.vers !== false ? VM.resolve(x.ref, st.trad || 'heb') : null;
     if (r && r.from) out.push(`<a class="aref" data-sref="${esc(r.ref)}" data-oref="${esc(x.ref)}" data-vt="${r.from}" title="${esc((st.note || VM.note)(x.ref, r.ref, r.from))}">${esc2(text.slice(x.s, x.e))}</a>`);
+    else if (x.tg) out.push(`<a class="aref" data-sref="${esc(x.ref)}"${x.alt !== x.ref ? ` data-alt="${esc(x.alt)}"` : ''} title="${esc(x.tg)}">${esc2(text.slice(x.s, x.e))}</a>`);
     else out.push(`<a class="aref" data-sref="${esc(x.ref)}" title="${esc(x.ref)}">${esc2(text.slice(x.s, x.e))}</a>`);
     st.last = x.nolast ? '' : x.book; i = x.e;
   }
