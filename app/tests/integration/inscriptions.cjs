@@ -18,7 +18,7 @@ for (const [id, x] of Object.entries(D.ins)) {
   if (x.intro) { assert.ok(x.vol); continue; }
   assert.ok(x.t, 'ohne Titel: ' + id);
   if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
-  if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
+  if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12]|VI\/[13])$/.test(x.vol), id + ' ' + x.vol);
 }
 // keine Steuerzeichen aus dem PDF-Text
 assert.ok(!/[\u0000-\u001f]/.test(JSON.stringify(D)));

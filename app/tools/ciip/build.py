@@ -26,7 +26,7 @@ def mk(col,t,l):
   if col=='M': return ('Pirkei Avot' if tr=='Pirkei Avot' else 'Mishnah '+tr)+f' {a}:{b}',True
   if col=='T': return 'Tosefta '+TOSFIX.get(tr,tr)+f' {a}:{b}',True
   return None,True
-VOL={'jerusalem1':'I/1','jerusalem2':'I/2','middlecoast':'II','southcoast':'III','idumea1':'IV/1','idumea2':'IV/2','galil1':'V/1','galil2':'V/2'}
+VOL={'jerusalem1':'I/1','jerusalem2':'I/2','middlecoast':'II','southcoast':'III','idumea1':'IV/1','idumea2':'IV/2','galil1':'V/1','galil2':'V/2','negev1':'VI/1','negev2main':'VI/3'}  # CIIP VI: Teil 1–2 (Negev) und Teil 3 (neue Nummern zu allen Regionen); Teil 4 (Addenda) nennt keine Stellen
 hdrE=re.compile(r'^\s*(\d{1,4})\s{2,}| +')
 INS={};REFS=[];LINES=[]
 def addref(iid,raw,ref,ok):
@@ -38,7 +38,7 @@ for vk in VOL:
   cands=[(i,n) for i,n in cands if any(re.match(r'^\s*(Meas\.|Findspot|Pres\. ?loc)',L[k]) for k in range(i+1,min(i+30,len(L))))]
   keep=chain(cands)
   # Seiten: Kopfzeile (erste nichtleere Zeile nach \f)
-  page=0;pp={};site='';siteAt={};intro={};pr={}
+  page=0;pp={};site='';siteAt={};intro={};pr={};secStart=set()
   cur_head=None
   for i,x in enumerate(L):
     if '\f' in x or i==0:
@@ -50,18 +50,24 @@ for vk in VOL:
         j+=1
       m=re.match(r'^(\d+)\s+([IVXLC]+)\.\s+(.+)$',re.sub(r'[ \s]+',' ',hl))
       if m: site=m.group(3).strip()
+      m3=re.match(r'^(.+?) \((?:I|II|III|IV|V|VI)\), [A-Z]\. ',re.sub(r'[ \s]+',' ',hl))  # CIIP VI Teil 3: neue Nummern zu älteren Bänden, „Jerusalem (I), C. Funerary inscriptions 1165“
+      if m3: site=m3.group(1).strip()
       m2=re.match(r'^(.+?)\s+(\d+)$',re.sub(r'[ \s]+',' ',hl))
       cur_head=hl; num=None
       mm=re.search(r'(?:^(\d+)\s)|(?:\s(\d+)$)',re.sub(r'[ \s]+',' ',hl))
       if mm: num=int(mm.group(1) or mm.group(2))
       if num is None and pr.get(page-1): num=pr[page-1]+1
       pr[page]=num; intro[page]=bool(re.match(r'Introduction\b',re.sub(r'[ \s]+',' ',hl))) or 'Introduction' in hl
+    # CIIP VI: Ortsabschnitt beginnt mitten auf der Seite mit „XIII. Birsama (…)“ – ab hier Einleitung des Ortes (bis zur ersten Inschrift)
+    if vk.startswith('negev') and '. . .' not in x and (mh:=re.match(r'^([IVX]{1,6})\.\s{1,8}(\S.{2,80})$',x.replace('\f','').strip())) and not re.search(r'\d{4}',x):
+      site=re.sub(r'[\x00-\x1f]','',re.sub(r'\s+',' ',mh.group(2))).strip().rstrip(','); secStart.add(i)
     pp[i]=page; siteAt[i]=site
   cur=None;num={};inI={};flag=False;lastp=0
   for i,x in enumerate(L):
     if pp[i]!=lastp:
       lastp=pp[i]
       if intro.get(lastp): flag=True
+    if i in secStart: flag=True
     if i in keep: flag=False
     inI[i]=flag
     if i in keep:
@@ -724,7 +730,7 @@ print('griechisch gezählte Doppel entfernt:',_n0-len(REFS))
 for r in REFS:
   if r['raw']=='Ez 10,28' and r['ins']=='CIIP 3645': r['ref']='Ezra 10:28'  # „Ez“ = Esra (Sabbai)
 # Bibelverse aus Buchtiteln im Literaturverzeichnis (Festschriften „The Words of a Wise Man’s Mouth …“ (Qoh 10,12) u. a.): keine Parallelen
-REFS=[r for r in REFS if not (r['raw'] in ('Qoh 10,12','Prov 1:5','Ps 40:8') and ('Einl. Band' in r['ins'] or r['ins'] in ('CIIP I/2 Einl. Jerusalem','CIIP 3827')))]
+REFS=[r for r in REFS if not (r['raw'] in ('Qoh 10,12','Prov 1:5','Ps 40:8') and ('Einl.' in r['ins'] or r['ins']=='CIIP 3827'))]
 # Bibelstellen, die es nicht gibt („Dan, 1,600“ = Seitenangabe, „Obadiah 5, 20“): weglassen
 _bb=[r for r in REFS if r['ref'] and r.get('o')]
 _t3=tempfile.mkdtemp(); json.dump([r['ref'] for r in _bb],open(_t3+'/v.json','w'))
@@ -747,6 +753,10 @@ nh=0
 for r in REFS:
   if not r['ref'] and r['raw'] in HAND: r['ref']=HAND[r['raw']]; nh+=1
 print('von Hand aufgelöst:',nh)
+# CIIP VI: Mischna-Stellen in römischer Zählung („Men. VIII 1, 3 and 6“, „Tamid 1, 3, 8“), von Hand
+for _ins,_raw,_ref in [('CIIP 9155','Men. VIII 1','Mishnah Menachot 8:1'),('CIIP 9155','Men. VIII 3','Mishnah Menachot 8:3'),('CIIP 9155','Men. VIII 6','Mishnah Menachot 8:6'),('CIIP 9221','Tamid 1, 3','Mishnah Tamid 1:3'),('CIIP 9221','Tamid 3, 8','Mishnah Tamid 3:8')]:
+  if _ins in INS and not any(r['ins']==_ins and r['ref']==_ref for r in REFS): addref(_ins,_raw,_ref,True)
+REFS=[r for r in REFS if not (r['ins']=='CIIP 8774' and r['raw']=='agr. 11')]  # kein Philo-Zitat
 for r in REFS:  # Safrai: „Hilkh. Mikvaot 11:9; mBer 6:9“ – gemeint ist Rambam, Hilchot Berachot 6,9 (Mischna Berachot 6 hat 8 Mischnajot)
   if r['ins']=='HLE Safrai' and r['raw']=='mBer 6:9': r['ref']='Mishneh Torah, Blessings 6:9'; r['raw']='Rambam, Hil. Berakhot 6:9'
 # Versehen der Edition: „LXX Ps 24,1“ (CIIP 2470) zitiert „Die Erde ist des Herrn“ = hebr. Ps 24:1 (LXX 23:1)
@@ -781,7 +791,9 @@ GMAN={'caesarea':(34.89,32.50),'sepphoris':(35.28,32.75),'tiberias':(35.54,32.79
  'khzaaquqa':(34.95,31.60),'khelmuraq':(34.98,31.52),'heitun':(34.93,31.50),'capharorsa':(35.07,31.43),'telkerioth':(35.13,31.30),'yarma':(34.98,31.71),
  'nahalnevallat':(34.95,31.95),'khelaujaelfauqa':(35.45,31.95),'elaleiliyat':(35.46,31.85),'pimasoba':(35.17,33.06),'khkarkara':(35.15,33.04),
  'shavzion':(35.09,32.98),'hammatha':(35.67,32.68),'demerdashnearheliopolis':(31.31,30.08),'tiberiaspalestine':(35.54,32.79),
- 'gabbaryalexandria':(29.88,31.19),'hadraalexandrianecropolis':(29.93,31.21),'einfatir':(35.09,31.62),'damon':(35.19,32.87),'hadraalexandria':(29.93,31.21),'aquileia':(13.37,45.77),'taranto':(17.24,40.47),'romecatacombofsspietromarcellino':(12.55,41.88)}
+ 'gabbaryalexandria':(29.88,31.19),'hadraalexandrianecropolis':(29.93,31.21),'einfatir':(35.09,31.62),'damon':(35.19,32.87),'hadraalexandria':(29.93,31.21),'aquileia':(13.37,45.77),'taranto':(17.24,40.47),'romecatacombofsspietromarcellino':(12.55,41.88),
+ # CIIP VI (Negev)
+ 'mampsis':(35.07,31.02),'elusa':(34.65,31.10),'eboda':(34.77,30.79),'sobata':(34.63,30.88),'nessana':(34.43,30.88),'rehovotinthenegev':(34.60,31.03),'birsama':(34.78,31.31),'telira':(35.01,31.18),'magen':(34.43,31.30),'khhura':(34.93,31.30),'mizpeshivta':(34.66,30.91),'bahan':(34.98,32.33),'pardesiya':(34.91,32.30)}
 # IJO II: die Edition ordnet nach Landschaften; Fundort aus der FO-Zeile bzw. der Edition (nur eindeutige)
 GINS={'IJO II 13':(27.96,40.97),'IJO II 15':(28.72,37.71),'IJO II 19':(28.72,37.71),'IJO II 20':(28.34,37.27),'IJO II 22':(27.58,37.28),'IJO II 24':(28.62,36.83),
  'IJO II 26':(28.32,37.91),'IJO II 29':(27.84,37.86),'IJO II 48':(27.43,38.61),'IJO II 63':(28.04,38.49),'IJO II 64':(28.04,38.49),'IJO II 68':(28.04,38.49),

@@ -230,7 +230,7 @@ function create(host) {
         : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
     select(host.cmtRow);
   }
-  const VOLS = [['I/1', 'Jerusalem'], ['I/2', 'Jerusalem'], ['II', 'Caesarea'], ['III', ''], ['IV/1', 'Iudaea/Idumaea'], ['IV/2', 'Iudaea/Idumaea'], ['V/1', 'Galilaea'], ['V/2', 'Galilaea']];
+  const VOLS = [['I/1', 'Jerusalem'], ['I/2', 'Jerusalem'], ['II', 'Caesarea'], ['III', ''], ['IV/1', 'Iudaea/Idumaea'], ['IV/2', 'Iudaea/Idumaea'], ['V/1', 'Galilaea'], ['V/2', 'Galilaea'], ['VI/1', 'Negev'], ['VI/3', 'Nachträge']];
   function renderCatalog() {
     const body = $('#inBody'), d = data(), q = qCat.toLowerCase().trim();
     $('#inTitle').textContent = t('Alle Inschriften');

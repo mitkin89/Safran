@@ -73,3 +73,6 @@ node tests/integration/inscriptions.cjs
 node tests/integration/interface-languages.cjs
 SAFRAN_SMOKE_INSCRIPTIONS=1 ../node_modules/.bin/electron --no-sandbox --ozone-platform=headless tests/electron/smoke.cjs
 ```
+
+
+CIIP VI (2026): Teil 1–2 (Negev) als `negev1.txt`, Teil 3 (neue Nummern 9109–9992 zu allen Regionen) als `negev2main.txt`; Teil 4 (Addenda zu CIIP I–V) nennt keine Stellen und wird nicht eingelesen. Die Ortseinleitungen beginnen dort mitten auf der Seite mit „XIII. Birsama (…)“ und werden daran erkannt. Rabbinische Stellen gibt es im Negev kaum; die Mischna-Stellen in römischer Zählung bei CIIP 9155 und 9221 sind von Hand ergänzt.

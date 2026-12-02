@@ -5920,6 +5920,787 @@
     "CIIP 1338"
    ]
   },
+  "CIIP 7825": {
+   "c": "CIIP",
+   "n": 7825,
+   "vol": "VI/1",
+   "site": "Menois (Maon, mod. Kh. Maʿin, Ḥ. Maʿon)",
+   "t": "Magic amulet on bronze plate with Aramaic and Hebrew inscription, 6-7 c. CE",
+   "find": "In the apse of the synagogue.",
+   "p": 15,
+   "k": "Amulett: „Ich bin der Herr, dein Arzt“ (Ex 15,26) – beliebtes Heilungszitat trotz Rabbi Akivas Warnung",
+   "k_en": "Amulet: “I am the Lord your healer” (Exod 15:26) – a popular healing verse despite Rabbi Akiva’s warning",
+   "a": "magic",
+   "g": [
+    35.134,
+    31.409
+   ]
+  },
+  "CIIP 7827": {
+   "c": "CIIP",
+   "n": 7827,
+   "vol": "VI/1",
+   "site": "Menois (Maon, mod. Kh. Maʿin, Ḥ. Maʿon)",
+   "t": "Magic amulet on bronze plate with Aramaic and Hebrew inscription, 6-7 c. CE",
+   "find": "In the apse of the synagogue. For additional information about the find-",
+   "p": 19,
+   "k": "Amulett mit Psalmvers („Gott der Vergeltung“)",
+   "k_en": "Amulet with psalm verse (“God of vengeance”)",
+   "a": "magic",
+   "g": [
+    35.134,
+    31.409
+   ]
+  },
+  "CIIP 7861": {
+   "c": "CIIP",
+   "n": 7861,
+   "vol": "VI/1",
+   "site": "Magen",
+   "t": "Greek mosaic inscription quoting LXX Ps 117,20",
+   "find": "Building A, near the entrance from the atrium to the narthex.",
+   "p": 54,
+   "k": "„Dies ist das Tor des Herrn“ (Ps 118)",
+   "k_en": "“This is the gate of the Lord” (Ps 118)",
+   "a": "quote",
+   "g": [
+    34.43,
+    31.3
+   ]
+  },
+  "CIIP 7866": {
+   "c": "CIIP",
+   "n": 7866,
+   "vol": "VI/1",
+   "site": "Magen",
+   "t": "Greek mosaic inscription quoting of LXX Ps 45,5",
+   "find": "Building C, Room 2, center of the western margin.",
+   "p": 59,
+   "k": "Psalmzitat im Kirchenmosaik",
+   "k_en": "Psalm quotation in a church mosaic",
+   "a": "quote",
+   "g": [
+    34.43,
+    31.3
+   ]
+  },
+  "CIIP 7872": {
+   "c": "CIIP",
+   "n": 7872,
+   "vol": "VI/1",
+   "site": "Kh. Ḥura",
+   "t": "Bilingual Greek and Christian Palestinian Aramaic mosaic inscription of Abbot Hilarion, 596 AD",
+   "find": "Room L 7, the narthex.",
+   "p": 67,
+   "k": "„Dies ist das Tor des Herrn“ (Ps 118), griechisch und christlich-palästinisch-aramäisch",
+   "k_en": "“This is the gate of the Lord” (Ps 118), Greek and Christian Palestinian Aramaic",
+   "a": "quote",
+   "g": [
+    34.93,
+    31.3
+   ]
+  },
+  "CIIP 7979": {
+   "c": "CIIP",
+   "n": 7979,
+   "vol": "VI/1",
+   "site": "Birsama (mod. Kh. el-Fār, Ḥ. Beer Shema)",
+   "t": "Mosaic with Greek inscription for the salvation of the donors",
+   "find": "Western border of the bema, towards the nave.",
+   "p": 149,
+   "k": "Psalmzitat: Heiligkeit des Hauses Gottes",
+   "k_en": "Psalm quotation: holiness of God’s house",
+   "a": "quote",
+   "g": [
+    34.78,
+    31.31
+   ]
+  },
+  "CIIP 7998": {
+   "c": "CIIP",
+   "n": 7998,
+   "vol": "VI/1",
+   "site": "Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "t": "Greek building inscription of Severus, 6 c. AD(?)",
+   "find": "In a house in the eastern quarter (ed. pr.).",
+   "p": 172,
+   "k": "Beerscheba – der „Schwurbrunnen“ (Gen 21,31)",
+   "k_en": "Beersheba – the “well of the oath” (Gen 21:31)",
+   "a": "quote",
+   "g": [
+    34.841,
+    31.245
+   ]
+  },
+  "CIIP 8002": {
+   "c": "CIIP",
+   "n": 8002,
+   "vol": "VI/1",
+   "site": "Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "t": "Greek dedication of Abeus(?)",
+   "find": "In the pavement of a private courtyard (Jaussen - Savignac - Vincent).",
+   "p": 176,
+   "k": "Name unsicher: Abija oder Abel",
+   "k_en": "Name uncertain: Abijah or Abel",
+   "a": "name",
+   "g": [
+    34.841,
+    31.245
+   ]
+  },
+  "CIIP 8124": {
+   "c": "CIIP",
+   "n": 8124,
+   "vol": "VI/1",
+   "site": "Tel ʿIra (Kh. el-Gharra)",
+   "t": "Greek mosaic inscription quoting LXX Ps. 66,7f.",
+   "find": "Ruins of a Byzantine monastery, narthex of the church. “Today irrepara-",
+   "p": 295,
+   "k": "Psalmzitat (Segen der Erde)",
+   "k_en": "Psalm quotation (blessing of the earth)",
+   "a": "quote",
+   "g": [
+    35.01,
+    31.18
+   ]
+  },
+  "CIIP 8169": {
+   "c": "CIIP",
+   "n": 8169,
+   "vol": "VI/1",
+   "site": "Elusa (mod. el-Khalasa, Ḥaluẓa)",
+   "t": "Greek building inscription established under Flavius Demarchus and Abraamius son of Zenobius, 454/5 AD",
+   "find": "In the theater, under the debris near the north entrance in the back wall",
+   "p": 339,
+   "k": "Wort πλάξ („Tafel“) – wie die Gesetzestafeln in der Septuaginta",
+   "k_en": "Word πλάξ (“tablet”) – as for the tablets of the Law in the Septuagint",
+   "a": "word",
+   "g": [
+    34.65,
+    31.1
+   ]
+  },
+  "CIIP 8243": {
+   "c": "CIIP",
+   "n": 8243,
+   "vol": "VI/1",
+   "site": "Elusa (mod. el-Khalasa, Ḥaluẓa)",
+   "t": "Greek epitaph",
+   "find": "Southwest cemetery.",
+   "p": 390,
+   "k": "„Die Erde ist des Herrn“ – Psalmzitat im Grabtext",
+   "k_en": "“The earth is the Lord’s” – psalm in an epitaph",
+   "a": "quote",
+   "g": [
+    34.65,
+    31.1
+   ],
+   "x": [
+    "CIIP 2470"
+   ]
+  },
+  "CIIP 8420": {
+   "c": "CIIP",
+   "n": 8420,
+   "vol": "VI/1",
+   "site": "Mampsis (mod. Kurnub, Mamshit)",
+   "t": "Column drum with Greek inscription of the physician Romanus",
+   "find": "In the debris of the nave, close to the bema.",
+   "p": 514,
+   "k": "„Der Herr behüte deinen Ausgang und Eingang“ (Ps 121)",
+   "k_en": "“The Lord shall preserve your going out and coming in” (Ps 121)",
+   "a": "quote",
+   "g": [
+    35.07,
+    31.02
+   ],
+   "x": [
+    "CIIP 1338"
+   ]
+  },
+  "CIIP 8436": {
+   "c": "CIIP",
+   "n": 8436,
+   "vol": "VI/1",
+   "site": "Mampsis (mod. Kurnub, Mamshit)",
+   "t": "Bullae of the city of Characmoba with Greek inscriptions",
+   "find": "See introduction to nos. 8432-8441.",
+   "p": 532,
+   "k": "Monatsname Kislew in den Makkabäerbüchern",
+   "k_en": "Month name Kislev in Maccabees",
+   "a": "motif",
+   "g": [
+    35.07,
+    31.02
+   ]
+  },
+  "CIIP 8437": {
+   "c": "CIIP",
+   "n": 8437,
+   "vol": "VI/1",
+   "site": "Mampsis (mod. Kurnub, Mamshit)",
+   "t": "Bulla of the city of Characmoba with Greek inscriptions",
+   "find": "See introduction to nos. 8432-8441.",
+   "p": 533,
+   "k": "Monatsname in 1 Esdras",
+   "k_en": "Month name in 1 Esdras",
+   "a": "motif",
+   "g": [
+    35.07,
+    31.02
+   ]
+  },
+  "CIIP 8441": {
+   "c": "CIIP",
+   "n": 8441,
+   "vol": "VI/1",
+   "site": "Mampsis (mod. Kurnub, Mamshit)",
+   "t": "Bulla of the city of Rabbathmoba with Greek inscriptions",
+   "find": "See introduction to nos. 8432-8441.",
+   "p": 539,
+   "k": "Monatsname Kislew in den Makkabäerbüchern",
+   "k_en": "Month name Kislev in Maccabees",
+   "a": "motif",
+   "g": [
+    35.07,
+    31.02
+   ]
+  },
+  "CIIP 8494": {
+   "c": "CIIP",
+   "n": 8494,
+   "vol": "VI/1",
+   "site": "Mizpe Shivta (el-Mishrefa)",
+   "t": "Greek graffito with a prayer",
+   "find": "At the entrance to four rock-cut rooms (see photographs in ZPE 228, 214",
+   "p": 574,
+   "k": "Psalmvers als Gebetsruf",
+   "k_en": "Psalm verse as invocation",
+   "a": "quote",
+   "g": [
+    34.66,
+    30.91
+   ]
+  },
+  "CIIP 8547": {
+   "c": "CIIP",
+   "n": 8547,
+   "vol": "VI/1",
+   "site": "Sobata (mod. Isbeita, Shivta)",
+   "t": "Greek inscription about characteristics of biblical personalities",
+   "find": "West gate. The inscription is only documented by a copy made by the",
+   "p": 636,
+   "k": "Tugenden biblischer Gestalten: Abrahams Glaube, Moses Sanftmut",
+   "k_en": "Virtues of biblical figures: Abraham’s faith, Moses’ meekness",
+   "a": "motif",
+   "g": [
+    34.63,
+    30.88
+   ]
+  },
+  "CIIP 8707": {
+   "c": "CIIP",
+   "n": 8707,
+   "vol": "VI/1",
+   "site": "Nessana (mod. ʿAuja el-Hafir, Nizana)",
+   "t": "Fragmentary chancel screen with remains of a Greek inscription",
+   "find": "“Probably of one of the four or five churches and their chapels existing",
+   "p": 772,
+   "k": "„Gedenke meiner, mein Gott, und schone mich“ (Neh 13,22)?",
+   "k_en": "“Remember me, my God, and spare me” (Neh 13:22)?",
+   "a": "quote",
+   "g": [
+    34.43,
+    30.88
+   ]
+  },
+  "CIIP 8814": {
+   "c": "CIIP",
+   "n": 8814,
+   "vol": "VI/1",
+   "site": "Eboda/Oboda (mod. ʿAbdeh, ʿAvdat)",
+   "t": "Several Greek invocations to Zeus Obodas, 3 c. AD",
+   "find": "Lintel of the main entrance from the portico to the acropolis, where there",
+   "p": 880,
+   "k": "König Obodas bei Josephus – Zeus Obodas",
+   "k_en": "King Obodas in Josephus – Zeus Obodas",
+   "a": "history",
+   "g": [
+    34.77,
+    30.79
+   ]
+  },
+  "CIIP 8821": {
+   "c": "CIIP",
+   "n": 8821,
+   "vol": "VI/1",
+   "site": "Eboda/Oboda (mod. ʿAbdeh, ʿAvdat)",
+   "t": "Nabataean invocation graffito to ʿObodat on a rock",
+   "find": "Around 80 m south of the round esplanade on the hilltop.",
+   "p": 889,
+   "k": "„ʿObodat lebt“ – wie die biblische Schwurformel „So wahr der Herr lebt“",
+   "k_en": "“ʿObodat lives” – like the biblical oath formula “as the Lord lives”",
+   "a": "quote",
+   "g": [
+    34.77,
+    30.79
+   ]
+  },
+  "CIIP 8877": {
+   "c": "CIIP",
+   "n": 8877,
+   "vol": "VI/1",
+   "site": "Eboda/Oboda (mod. ʿAbdeh, ʿAvdat)",
+   "t": "Greek ostracon",
+   "find": "A rectangular room (3.5x4.5 m) adjacent to the south wall of the bath-",
+   "p": 947,
+   "k": "Iorda – Dorf an der Südgrenze Judäas (Josephus)",
+   "k_en": "Iorda – village on the southern border of Judaea (Josephus)",
+   "a": "history",
+   "g": [
+    34.77,
+    30.79
+   ]
+  },
+  "CIIP 9060": {
+   "c": "CIIP",
+   "n": 9060,
+   "vol": "VI/1",
+   "site": "ʿEn Kushi (mod. Kh. Kusiya, Ḥ. Kosit)",
+   "t": "Samaritan ring amulet, 4-6 c. CE",
+   "find": "",
+   "p": 4,
+   "k": "Samaritanisches Ringamulett mit Bibelversen (Dekalog, „dein Arzt“)",
+   "k_en": "Samaritan ring amulet with biblical verses (Decalogue, “your healer”)",
+   "a": "quote"
+  },
+  "CIIP 9087": {
+   "c": "CIIP",
+   "n": 9087,
+   "vol": "VI/1",
+   "site": "Baḥan",
+   "t": "Mosaic with Greek quotation of LXX Ps 92,5",
+   "find": "In the nave of the church.",
+   "p": 1108,
+   "k": "Psalmzitat: Heiligkeit des Hauses Gottes",
+   "k_en": "Psalm quotation: holiness of God’s house",
+   "a": "quote",
+   "g": [
+    34.98,
+    32.33
+   ]
+  },
+  "CIIP 9092": {
+   "c": "CIIP",
+   "n": 9092,
+   "vol": "VI/1",
+   "site": "Pardesiya",
+   "t": "Fragmentary Greek mosaic inscription in a church",
+   "find": "Late antique church in Pardesiya. “A small whitewashed room in the east",
+   "p": 1112,
+   "k": "„Ich hebe meine Augen auf zu den Bergen“ (Ps 121)",
+   "k_en": "“I lift up my eyes to the hills” (Ps 121)",
+   "a": "quote",
+   "g": [
+    34.91,
+    32.3
+   ]
+  },
+  "CIIP 9106": {
+   "c": "CIIP",
+   "n": 9106,
+   "vol": "VI/1",
+   "site": "Kh. Teʾena (Kh. Umm el-Tineh)",
+   "t": "Greek mosaic inscription of Theodosius the priest",
+   "find": "At the entrance to the",
+   "p": 1125,
+   "k": "„Kommst du in Frieden?“ und Psalm 121 im Kirchenmosaik",
+   "k_en": "“Do you come in peace?” and Psalm 121 in a church mosaic",
+   "a": "quote",
+   "x": [
+    "CIIP 1338"
+   ]
+  },
+  "CIIP VI/1 Einl. Menois (Maon, mod. Kh. Maʿin, Ḥ. Maʿon)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/1",
+   "site": "Menois (Maon, mod. Kh. Maʿin, Ḥ. Maʿon)",
+   "k": "Madmanna in der Ortsliste Judas (Eusebius)",
+   "k_en": "Madmannah in the list of Judahite towns (Eusebius)",
+   "a": "place",
+   "g": [
+    35.134,
+    31.409
+   ]
+  },
+  "CIIP VI/1 Einl. Arad (Tell ʿArad)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/1",
+   "site": "Arad (Tell ʿArad)",
+   "k": "Arad in der Wüstenwanderung",
+   "k_en": "Arad in the wilderness wanderings",
+   "a": "place",
+   "g": [
+    35.125,
+    31.281
+   ]
+  },
+  "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/1",
+   "site": "Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "k": "Beerscheba: Name und Geschichte in Bibel und Josephus",
+   "k_en": "Beersheba: name and history in the Bible and Josephus",
+   "a": "name",
+   "g": [
+    34.841,
+    31.245
+   ]
+  },
+  "CIIP VI/1 Einl. Elusa (mod. el-Khalasa, Ḥaluẓa)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/1",
+   "site": "Elusa (mod. el-Khalasa, Ḥaluẓa)",
+   "k": "Elusa im Nabatäerreich (Josephus)",
+   "k_en": "Elusa in the Nabataean kingdom (Josephus)",
+   "a": "place",
+   "g": [
+    34.65,
+    31.1
+   ]
+  },
+  "CIIP VI/1 Einl. Reḥovot-in-the-Negev (Betomolachon[?]": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/1",
+   "site": "Reḥovot-in-the-Negev (Betomolachon[?]",
+   "k": "Reḥovot – Isaaks Brunnen (Gen 26,22)",
+   "k_en": "Rehoboth – Isaac’s well (Gen 26:22)",
+   "a": "place",
+   "g": [
+    34.6,
+    31.03
+   ]
+  },
+  "CIIP 9116": {
+   "c": "CIIP",
+   "n": 9116,
+   "vol": "VI/3",
+   "site": "Jerusalem",
+   "t": "Hebrew epitaph of the son of a High Priest, 30-70 CE",
+   "find": "North of Jerusalem.",
+   "p": 1146,
+   "k": "Sohn eines Hohepriesters – die Hohepriesterliste des Josephus",
+   "k_en": "Son of a high priest – Josephus’ list of high priests",
+   "a": "priest",
+   "g": [
+    35.234,
+    31.777
+   ]
+  },
+  "CIIP 9123": {
+   "c": "CIIP",
+   "n": 9123,
+   "vol": "VI/3",
+   "site": "Jerusalem",
+   "t": "Hebrew/Aramaic ossuary inscription of Yehonatan, 1 c. BCE-1 c. CE",
+   "find": "Peace Forest (north Talpiyot), in a rock-cut burial cave.",
+   "p": 1150,
+   "k": "Vatersname Schelemja (Jer 37,3)",
+   "k_en": "Father’s name Shelemiah (Jer 37:3)",
+   "a": "motif",
+   "g": [
+    35.234,
+    31.777
+   ]
+  },
+  "CIIP 9155": {
+   "c": "CIIP",
+   "n": 9155,
+   "vol": "VI/3",
+   "site": "Jerusalem",
+   "t": "Hebrew seal of Elʿazar, before 70 CE",
+   "find": "“This stamp was bought in Jerusalem and is said to have been found at",
+   "p": 1175,
+   "k": "Siegel „Elʿazar“ und „Alpha“ – beste Qualität für Tempelopfer (mMenachot 8); Weinsiegel im Talmud",
+   "k_en": "Seal “Elʿazar” and “alpha” – best quality for Temple offerings (mMenahot 8); wine seals in the Talmud",
+   "a": "quote",
+   "g": [
+    35.234,
+    31.777
+   ]
+  },
+  "CIIP 9221": {
+   "c": "CIIP",
+   "n": 9221,
+   "vol": "VI/3",
+   "site": "Jerusalem",
+   "t": "Column with Aramaic name Ḥananiah son of Dydlus/Dudlus(?), 1 c. CE",
+   "find": "Excavations at Binyanei Ha-",
+   "p": 1216,
+   "k": "Vatersname Daidalos – Kunsthandwerker wie Ben Qatin, der die Tempelmaschine baute (mYoma 3,10)",
+   "k_en": "Father’s name Daidalos – a craftsman like Ben Qatin, who built the Temple machine (mYoma 3:10)",
+   "a": "rabbinic",
+   "g": [
+    35.234,
+    31.777
+   ],
+   "x": [
+    "CIIP 51",
+    "CIIP 54"
+   ]
+  },
+  "CIIP 9366": {
+   "c": "CIIP",
+   "n": 9366,
+   "vol": "VI/3",
+   "site": "Caesarea",
+   "t": "Lead tablet with Greek circus curse, 4-5 c. CE",
+   "find": "In the well of the upper courtyard of the Promontory Palace.",
+   "p": 1358,
+   "k": "Zirkusfluch mit biblischen Bildern (Sodom und Gomorra)",
+   "k_en": "Circus curse with biblical images (Sodom and Gomorrah)",
+   "a": "motif",
+   "g": [
+    34.89,
+    32.5
+   ]
+  },
+  "CIIP 9367": {
+   "c": "CIIP",
+   "n": 9367,
+   "vol": "VI/3",
+   "site": "Caesarea",
+   "t": "Lead tablet with Greek circus curse, 4-5 c. CE",
+   "find": "In the well of the upper courtyard of the Promontory Palace.",
+   "p": 1365,
+   "k": "Zirkusfluch mit Psalmanklang",
+   "k_en": "Circus curse with an echo of the Psalms",
+   "a": "quote",
+   "g": [
+    34.89,
+    32.5
+   ]
+  },
+  "CIIP 9374": {
+   "c": "CIIP",
+   "n": 9374,
+   "vol": "VI/3",
+   "site": "Caesarea",
+   "t": "Lead tablet with Greek circus curse, 4-5 c. CE",
+   "find": "In the well of the upper courtyard of the Promontory Palace.",
+   "p": 1404,
+   "k": "Zirkusfluch – Philo als Vergleich",
+   "k_en": "Circus curse – Philo for comparison",
+   "a": "history",
+   "g": [
+    34.89,
+    32.5
+   ]
+  },
+  "CIIP 9388": {
+   "c": "CIIP",
+   "n": 9388,
+   "vol": "VI/3",
+   "site": "Caesarea",
+   "t": "Late antique amulet with Greek inscriptions",
+   "find": "In 1994, during the University of Haifa’s excavation of a complex of ware-",
+   "p": 1450,
+   "k": "Amulett mit dem Schma",
+   "k_en": "Amulet with the Shema",
+   "a": "magic",
+   "g": [
+    34.89,
+    32.5
+   ]
+  },
+  "CIIP 9663": {
+   "c": "CIIP",
+   "n": 9663,
+   "vol": "VI/3",
+   "site": "Area of modern Tel Aviv",
+   "t": "Samaritan ring amulet, 4-6 c. CE",
+   "find": "",
+   "p": 1639,
+   "k": "Samaritanisches Ringamulett: „Es ist keiner wie der Gott Jeschuruns“",
+   "k_en": "Samaritan ring amulet: “there is none like the God of Jeshurun”",
+   "a": "quote",
+   "g": [
+    34.78,
+    32.08
+   ]
+  },
+  "CIIP 9664": {
+   "c": "CIIP",
+   "n": 9664,
+   "vol": "VI/3",
+   "site": "Area of modern Tel Aviv",
+   "t": "Samaritan ring amulet, 4-6 c. CE",
+   "find": "",
+   "p": 1640,
+   "k": "Samaritanisches Ringamulett: „Es ist keiner wie der Gott Jeschuruns“",
+   "k_en": "Samaritan ring amulet: “there is none like the God of Jeshurun”",
+   "a": "quote",
+   "g": [
+    34.78,
+    32.08
+   ],
+   "x": [
+    "CIIP 1126"
+   ]
+  },
+  "CIIP 9668": {
+   "c": "CIIP",
+   "n": 9668,
+   "vol": "VI/3",
+   "site": "Ioppe",
+   "t": "Marble fragment with Greek quotation of Mt 2,5",
+   "find": "St. Louis Hospital district, “at the corner of Yefet and Louis Pasteur",
+   "p": 1644,
+   "k": "Bethlehem bei Micha (zitiert in Mt 2,5)",
+   "k_en": "Bethlehem in Micah (quoted in Matt 2:5)",
+   "a": "motif",
+   "g": [
+    34.753,
+    32.054
+   ]
+  },
+  "CIIP 9687": {
+   "c": "CIIP",
+   "n": 9687,
+   "vol": "VI/3",
+   "site": "Azotus",
+   "t": "Mosaic with Greek quotation of LXX Ps 120,8",
+   "find": "Eastern part of the nave, in the axis of the reliquary.",
+   "p": 1665,
+   "k": "„Der Herr behüte deinen Ausgang und Eingang“ (Ps 121)",
+   "k_en": "“The Lord shall preserve your going out and coming in” (Ps 121)",
+   "a": "quote",
+   "g": [
+    34.658,
+    31.757
+   ],
+   "x": [
+    "CIIP 1338"
+   ]
+  },
+  "CIIP 9712": {
+   "c": "CIIP",
+   "n": 9712,
+   "vol": "VI/3",
+   "site": "Ascalon",
+   "t": "Greek inscription quoting LXX Ps 117,19f.",
+   "find": "See introduction to nos. 9712-9715.",
+   "p": 1690,
+   "k": "„Öffnet mir die Tore der Gerechtigkeit“ (Ps 118)",
+   "k_en": "“Open to me the gates of righteousness” (Ps 118)",
+   "a": "quote",
+   "g": [
+    34.546,
+    31.664
+   ]
+  },
+  "CIIP 9750": {
+   "c": "CIIP",
+   "n": 9750,
+   "vol": "VI/3",
+   "site": "Kh. Jamma",
+   "t": "Phoenician inscription on a sherd mentioning Bʿnʾ, 3 c. BCE",
+   "find": "On the surface, approximately a few hundred meters south of Tell Jamma.",
+   "p": 1724,
+   "k": "Name Baʿana (1 Kön 4,12)",
+   "k_en": "Name Baana (1 Kgs 4:12)",
+   "a": "name"
+  },
+  "CIIP 9838": {
+   "c": "CIIP",
+   "n": 9838,
+   "vol": "VI/3",
+   "site": "Gophna (mod. Jifna)",
+   "t": "Greek quotation of LXX Ps 58,2",
+   "find": "In a church in Ḥ Barod (Di Segni).",
+   "p": 1803,
+   "k": "Psalmzitat",
+   "k_en": "Psalm quotation",
+   "a": "quote",
+   "g": [
+    35.21,
+    31.96
+   ]
+  },
+  "CIIP 9839": {
+   "c": "CIIP",
+   "n": 9839,
+   "vol": "VI/3",
+   "site": "Gophna (mod. Jifna)",
+   "t": "Greek Quotation of LXX Ps 64,6f.",
+   "find": "From the same church as no. 9838.",
+   "p": 1803,
+   "k": "Psalmzitat",
+   "k_en": "Psalm quotation",
+   "a": "quote",
+   "g": [
+    35.21,
+    31.96
+   ]
+  },
+  "CIIP 9840": {
+   "c": "CIIP",
+   "n": 9840,
+   "vol": "VI/3",
+   "site": "Gophna (mod. Jifna)",
+   "t": "Greek inscription on mosaic floor, 6 c. AD",
+   "find": "At the entrance of the upper church, in its inner part, in the opposite",
+   "p": 1804,
+   "k": "„Öffnet mir die Tore der Gerechtigkeit“ (Ps 118)",
+   "k_en": "“Open to me the gates of righteousness” (Ps 118)",
+   "a": "quote",
+   "g": [
+    35.21,
+    31.96
+   ]
+  },
+  "CIIP 9925": {
+   "c": "CIIP",
+   "n": 9925,
+   "vol": "VI/3",
+   "site": "Eṭ-Ṭuweiri (mod. Ḥ. Ṭuri)",
+   "t": "Fragment of a Greek building inscription of a church(?)",
+   "find": "Area of the modern church.",
+   "p": 1881,
+   "k": "Ortsname Tabor – Schreibung bei Josephus und in der Septuaginta",
+   "k_en": "Place name Tabor – spelling in Josephus and the Septuagint",
+   "a": "place"
+  },
+  "CIIP VI/3 Einl. Band": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/3",
+   "site": "",
+   "k": "Herodes und die Hasmonäer – Rom als Bündnispartner",
+   "k_en": "Herod and the Hasmoneans – Rome as ally",
+   "a": "place",
+   "x": [
+    "CIIP 98"
+   ]
+  },
+  "CIIP VI/3 Einl. Jerusalem": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "VI/3",
+   "site": "Jerusalem",
+   "k": "Jerusalem unter Hasmonäern und Herodes; Bündnis mit Rom (1 Makk 8)",
+   "k_en": "Jerusalem under Hasmoneans and Herod; alliance with Rome (1 Macc 8)",
+   "a": "place",
+   "g": [
+    35.234,
+    31.777
+   ]
+  },
   "JIGRE 3": {
    "c": "JIGRE",
    "n": 3,
@@ -10095,6 +10876,18 @@
    "CIIP 7793",
    "Tosefta Sheviʿit 4, 5",
    1968
+  ],
+  [
+   "Avodah Zarah 29b",
+   "CIIP 9155",
+   "b. Az. 29b",
+   1175
+  ],
+  [
+   "Mishnah Yoma 3:10",
+   "CIIP 9221",
+   "Mishnah Yoma 3, 10",
+   1217
   ],
   [
    "Mishnah Berakhot 4:3",
@@ -15179,6 +15972,97 @@
    "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
    "AJ 15,268",
    1733,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 1:12:1",
+   "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "AJ 1,212",
+   158,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 8:13:7",
+   "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "AJ 8,347",
+   158,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 1:2:1",
+   "CIIP 8002",
+   "AJ 1,52",
+   176,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:1:4",
+   "CIIP VI/1 Einl. Elusa (mod. el-Khalasa, Ḥaluẓa)",
+   "AJ 14,18",
+   330,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:9:2",
+   "CIIP 8814",
+   "AJ 16,284",
+   882,
+   1
+  ],
+  [
+   "The War of the Jews 3:3:5",
+   "CIIP 8877",
+   "BJ 3,51",
+   947,
+   1
+  ],
+  [
+   "The War of the Jews 1:21:8",
+   "CIIP VI/3 Einl. Band",
+   "BJ 1, 416",
+   4,
+   1
+  ],
+  [
+   "The War of the Jews 1:33:2",
+   "CIIP VI/3 Einl. Band",
+   "BJ 1,650",
+   4,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 17:6:2",
+   "CIIP VI/3 Einl. Band",
+   "AJ 17,151",
+   4,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 14:15:4",
+   "CIIP VI/3 Einl. Jerusalem",
+   "AJ 14,415",
+   1139,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 15:8:1",
+   "CIIP VI/3 Einl. Jerusalem",
+   "AJ 15,272",
+   1143,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:10:1",
+   "CIIP 9116",
+   "AJ 20,250",
+   1146,
+   1
+  ],
+  [
+   "The War of the Jews 1:8:7",
+   "CIIP 9925",
+   "BJ 1,177",
+   1882,
    1
   ],
   [
@@ -20450,6 +21334,510 @@
    "CIIP 7794",
    "2 Kgs 25,7",
    1975,
+   1
+  ],
+  [
+   "Joshua 15:31",
+   "CIIP VI/1 Einl. Menois (Maon, mod. Kh. Maʿin, Ḥ. Maʿon)",
+   "Jos 15,31",
+   7,
+   1
+  ],
+  [
+   "Exodus 15:26",
+   "CIIP 7825",
+   "Ex 15,26",
+   16,
+   1
+  ],
+  [
+   "Psalms 94:1",
+   "CIIP 7827",
+   "Ps 94,1",
+   21,
+   1
+  ],
+  [
+   "Psalms 118:20",
+   "CIIP 7861",
+   "Ps 117,20",
+   54,
+   1
+  ],
+  [
+   "Psalms 46:5",
+   "CIIP 7866",
+   "Ps 45,5",
+   59,
+   1
+  ],
+  [
+   "Psalms 118:20",
+   "CIIP 7872",
+   "Ps 117,20",
+   68,
+   1
+  ],
+  [
+   "Numbers 33:40",
+   "CIIP VI/1 Einl. Arad (Tell ʿArad)",
+   "Num 33,40",
+   82,
+   1
+  ],
+  [
+   "Psalms 93:5",
+   "CIIP 7979",
+   "Ps 92,5",
+   150,
+   1
+  ],
+  [
+   "Genesis 21:31",
+   "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "Gen 21,31",
+   158,
+   1
+  ],
+  [
+   "Joshua 15:28",
+   "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "Jos 15,28",
+   158,
+   1
+  ],
+  [
+   "Genesis 21:30",
+   "CIIP VI/1 Einl. Beersheba (mod. Bir es-Seba, Beer Sheva)",
+   "Gen 21,30",
+   158,
+   1
+  ],
+  [
+   "Genesis 21:31",
+   "CIIP 7998",
+   "Gen 21,31",
+   173,
+   1
+  ],
+  [
+   "Psalms 67:7",
+   "CIIP 8124",
+   "Ps. 66,7",
+   295,
+   1
+  ],
+  [
+   "Exodus 31:18",
+   "CIIP 8169",
+   "Ex 31,18",
+   340,
+   1
+  ],
+  [
+   "Psalms 25:1",
+   "CIIP 8243",
+   "Ps 24,1",
+   390,
+   1
+  ],
+  [
+   "Genesis 26:22",
+   "CIIP VI/1 Einl. Reḥovot-in-the-Negev (Betomolachon[?]",
+   "Gen 26,22",
+   424,
+   1
+  ],
+  [
+   "Psalms 122:8",
+   "CIIP 8420",
+   "Ps 121,8",
+   515,
+   1
+  ],
+  [
+   "The Book of Maccabees I 1:54",
+   "CIIP 8436",
+   "1 Macc 1,54",
+   533,
+   1
+  ],
+  [
+   "The Book of Maccabees II 1:9",
+   "CIIP 8436",
+   "2 Macc 1,9",
+   533,
+   1
+  ],
+  [
+   "Esdras I (Septuaginta) 5:6",
+   "CIIP 8437",
+   "1 Esd 5,6",
+   534,
+   1
+  ],
+  [
+   "The Book of Maccabees I 1:54",
+   "CIIP 8441",
+   "1 Macc 1,54",
+   539,
+   1
+  ],
+  [
+   "The Book of Maccabees II 1:9",
+   "CIIP 8441",
+   "2 Macc 1,9",
+   539,
+   1
+  ],
+  [
+   "Psalms 69:28",
+   "CIIP 8494",
+   "Ps 68,28",
+   574,
+   1
+  ],
+  [
+   "Genesis 15:6",
+   "CIIP 8547",
+   "Gen 15,6",
+   636,
+   1
+  ],
+  [
+   "Numbers 12:3",
+   "CIIP 8547",
+   "Num 12,3",
+   637,
+   1
+  ],
+  [
+   "Nehemiah 13:22",
+   "CIIP 8707",
+   "Neh 13,22",
+   773,
+   1
+  ],
+  [
+   "I Samuel 14:45",
+   "CIIP 8821",
+   "I Sam 14,45",
+   889,
+   1
+  ],
+  [
+   "II Samuel 2:27",
+   "CIIP 8821",
+   "II Sam 2,27",
+   889,
+   1
+  ],
+  [
+   "Jeremiah 44:26",
+   "CIIP 8821",
+   "Jer 44,26",
+   889,
+   1
+  ],
+  [
+   "Numbers 10:36",
+   "CIIP 9060",
+   "Num 10,36",
+   4,
+   1
+  ],
+  [
+   "Exodus 20:7",
+   "CIIP 9060",
+   "Ex 20,7",
+   4,
+   1
+  ],
+  [
+   "Deuteronomy 5:6",
+   "CIIP 9060",
+   "Deut 5,6",
+   4,
+   1
+  ],
+  [
+   "Exodus 15:26",
+   "CIIP 9060",
+   "Ex 15,26",
+   4,
+   1
+  ],
+  [
+   "Deuteronomy 33:26",
+   "CIIP 9060",
+   "Deut 33,26",
+   4,
+   1
+  ],
+  [
+   "Exodus 15:3",
+   "CIIP 9060",
+   "Ex 15,3",
+   4,
+   1
+  ],
+  [
+   "Psalms 93:5",
+   "CIIP 9087",
+   "Ps 92,5",
+   1108,
+   1
+  ],
+  [
+   "Psalms 122:1",
+   "CIIP 9092",
+   "Ps 121,1",
+   1112,
+   1
+  ],
+  [
+   "I Samuel 16:4",
+   "CIIP 9106",
+   "1 Sam 16,4",
+   1126,
+   1
+  ],
+  [
+   "I Kings 2:13",
+   "CIIP 9106",
+   "1 Kgs 2,13",
+   1126,
+   1
+  ],
+  [
+   "Psalms 121:8",
+   "CIIP 9106",
+   "Ps 121,8",
+   1126,
+   1
+  ],
+  [
+   "The Book of Maccabees I 8:17-21",
+   "CIIP VI/3 Einl. Band",
+   "1 Macc 8,17-21",
+   4,
+   1
+  ],
+  [
+   "The Book of Maccabees I 8:22",
+   "CIIP VI/3 Einl. Band",
+   "1 Macc 8,22",
+   1138,
+   1
+  ],
+  [
+   "The Book of Maccabees I 8:22-32",
+   "CIIP VI/3 Einl. Band",
+   "1 Macc 8,22-32",
+   1138,
+   1
+  ],
+  [
+   "The Book of Maccabees I 8:22",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 8,22",
+   1139,
+   1
+  ],
+  [
+   "The Book of Maccabees I 8:22-32",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 8,22-32",
+   1139,
+   1
+  ],
+  [
+   "The Book of Maccabees I 11:30-37",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 11,30-37",
+   1140,
+   1
+  ],
+  [
+   "The Book of Maccabees I 10:32",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 10,32",
+   1140,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:27-45",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14,27-45",
+   1141,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:26",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14,26",
+   1141,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:48",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14,48",
+   1141,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:27-49",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14:27-49",
+   1142,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:25-49",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14:25-49",
+   1142,
+   1
+  ],
+  [
+   "The Book of Maccabees I 14:35",
+   "CIIP VI/3 Einl. Jerusalem",
+   "1 Macc 14:35",
+   1142,
+   1
+  ],
+  [
+   "Jeremiah 37:3",
+   "CIIP 9123",
+   "Jer. 37,3",
+   1150,
+   1
+  ],
+  [
+   "Deuteronomy 29:22",
+   "CIIP 9366",
+   "Dt 29,22",
+   1363,
+   1
+  ],
+  [
+   "Isaiah 13:19",
+   "CIIP 9366",
+   "Is 13,19",
+   1363,
+   1
+  ],
+  [
+   "Exodus 4:22",
+   "CIIP 9366",
+   "Ex 4,22",
+   1364,
+   1
+  ],
+  [
+   "Isaiah 7:7",
+   "CIIP 9366",
+   "Is 7,7",
+   1364,
+   1
+  ],
+  [
+   "Jeremiah 2:2",
+   "CIIP 9366",
+   "Jer 2,2",
+   1364,
+   1
+  ],
+  [
+   "Psalms 11:4",
+   "CIIP 9367",
+   "Ps. 10,4",
+   1370,
+   1
+  ],
+  [
+   "Philo: De Opificio Mundi 47",
+   "CIIP 9374",
+   "Philo, De opificio mundi 47",
+   1406,
+   1
+  ],
+  [
+   "Deuteronomy 6:4",
+   "CIIP 9388",
+   "Deut. 6:4",
+   1450,
+   1
+  ],
+  [
+   "Deuteronomy 33:26",
+   "CIIP 9663",
+   "Deut 33,26",
+   1640,
+   1
+  ],
+  [
+   "Deuteronomy 33:26",
+   "CIIP 9664",
+   "Deut 33,26",
+   1641,
+   1
+  ],
+  [
+   "Micah 5:1",
+   "CIIP 9668",
+   "Mi 5,1",
+   1644,
+   1
+  ],
+  [
+   "Psalms 121:8",
+   "CIIP 9687",
+   "Ps 120,8",
+   1665,
+   1
+  ],
+  [
+   "Psalms 118:19",
+   "CIIP 9712",
+   "Ps 117,19",
+   1690,
+   1
+  ],
+  [
+   "I Kings 4:12",
+   "CIIP 9750",
+   "1 Kgs 4,12",
+   1724,
+   1
+  ],
+  [
+   "Psalms 59:2",
+   "CIIP 9838",
+   "Ps 58,2",
+   1803,
+   1
+  ],
+  [
+   "Psalms 65:6",
+   "CIIP 9839",
+   "Ps 64,6",
+   1803,
+   1
+  ],
+  [
+   "Psalms 118:19",
+   "CIIP 9840",
+   "Ps 117,19 (LXX)",
+   1804,
+   1
+  ],
+  [
+   "Psalms 88:13",
+   "CIIP 9925",
+   "Ps 88,13",
+   1882,
    1
   ],
   [
@@ -25974,6 +27362,36 @@
    "Josephus, B.J. vii 434",
    null,
    1
+  ],
+  [
+   "Mishnah Menachot 8:1",
+   "CIIP 9155",
+   "Men. VIII 1",
+   null
+  ],
+  [
+   "Mishnah Menachot 8:3",
+   "CIIP 9155",
+   "Men. VIII 3",
+   null
+  ],
+  [
+   "Mishnah Menachot 8:6",
+   "CIIP 9155",
+   "Men. VIII 6",
+   null
+  ],
+  [
+   "Mishnah Tamid 1:3",
+   "CIIP 9221",
+   "Tamid 1, 3",
+   null
+  ],
+  [
+   "Mishnah Tamid 3:8",
+   "CIIP 9221",
+   "Tamid 3, 8",
+   null
   ]
  ]
 }
