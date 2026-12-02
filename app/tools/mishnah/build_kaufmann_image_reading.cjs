@@ -82,6 +82,12 @@ function buildOne(root,slug){
     stats['krauss-filled']=(stats['krauss-filled']||0)+1;
     return add({...f,donor:'krauss:'+sha(JSON.stringify(ka)),status:ka.length===1?'candidate':'ambiguous',analyses:ka,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});
    }
+   // Ma'agarim gives the analysis at this passage but no form could be built from its tags (e.g. with a prefix):
+   // Safran's inflection rules on the image-pointed word, kept only where they agree with that analysis.
+   if(r.change==='hint'&&!f.analyses.length){const ev=EVIDENCE.get(title,ref,tk.word),ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants);
+    const ra=ms.length&&/[\u05b0-\u05bb\u05c7]/.test(tk.word)?[...new Map(engine().analyze(tk.word,title).filter(a=>!a._genderOnly&&!/(^H|\/)Np/.test(a.morph)&&ms.some(m=>MG.agrees(a,m))).map(a=>{const{_sourceWord,_scopeTitles,_priority,_genderOnly,dictionaryEvidence,note,...c}=a;return {...c,method:'image-pointing-inflection-maagarim-passage',rules:[...new Set([...(c.rules||[]).filter(x=>!/^rabbinic|^moed|^nashim/.test(x)),MG.RULE])],evidence:{source:'Ma’agarim',wordId:ev.wordId,url:ev.url,scope:'passage'}};}).map(a=>[a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph,a])).values()]:[];
+    if(ra.length){stats['maagarim-rules-filled']=(stats['maagarim-rules-filled']||0)+1;const next=analysesAt(i+1),an=ra.map(a=>toConstruct(a,next));
+     return add({...f,donor:'mrules:'+sha(JSON.stringify(an)),status:an.length===1?'candidate':'ambiguous',analyses:an,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});}}
    const sk='maagarim-'+r.change+(r.scope&&r.scope!=='passage'?'-'+r.scope:'');stats[sk]=(stats[sk]||0)+1;
    const next=analysesAt(i+1),analyses=r.change==='filled'||r.change==='replaced'?r.analyses.map(a=>toConstruct(a,next)):r.analyses;
    const hints=r.change==='hint'?[...f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h)),r.hint]:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h));
