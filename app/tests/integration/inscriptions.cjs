@@ -154,3 +154,12 @@ if (JSDOM) {
   assert.ok(d.querySelector('#inBody .inCat'));
 }
 console.log('inscription tab ok');
+
+// AutoRef: Josephus nach Niese und Qumran nach Kolumne (gilt für alle Texte in Safran)
+{
+  const A = require(path.join(__dirname, '../../autoref.js'));
+  const refs = s => [...A.link(s, { last: '' }).matchAll(/data-sref="([^"]+)"/g)].map(m => m[1]);
+  assert.deepStrictEqual(refs('AJ 15,417; BJ 5.194; Ant. XI, 8, 6; c. Ap. II, 24'), ['The Antiquities of the Jews 15:11:5', 'The War of the Jews 5:5:2', 'The Antiquities of the Jews 11:8:6', 'Against Apion 2:24']);
+  assert.deepStrictEqual(refs('1QS vi 1; CD 19:33; 11QT 45:7'), ['Community Rule (1QS) 6', 'Damascus Document (CD) 17', 'Temple Scroll (11Q19) 44']);
+  console.log('autoref josephus/qumran ok');
+}

@@ -523,7 +523,9 @@ for iid,pg,x in LINES:
 tmp=tempfile.mkdtemp(); json.dump([x for _,_,x in LINES],open(tmp+'/in.json','w'))
 subprocess.run(['node',os.path.join(HERE,'autoref_bible.cjs'),tmp+'/in.json',tmp+'/out.json'],check=True)
 for i,ref,raw in json.load(open(tmp+'/out.json')):
-  iid,pg,_=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
+  iid,pg,_ln=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
+  _p=_ln.find(raw)
+  if _p>=0 and re.match(r'^[^;]{0,12}\b(LXX|Septuaginta|G)\b',_ln[_p+len(raw):]) and 'LXX' in _ln[_p+len(raw):_p+len(raw)+15]: raw+=' (LXX)'
   addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Bibel']+=1
 print('weitere Stellen (roh):',dict(cnt))
 # ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----

@@ -183,10 +183,20 @@ function folios(text, matches) {
 // Josephus: „Ant. XI, 8, 6“, „Jos. Antt. 14, 9. 4“, „B. J. VI 3, 4“, „c. Ap. II, 24“ – in Whistons Zählung (Buch:Kapitel:Abschnitt)
 const JNUM = '([IVXL]{1,5}|\\d{1,2})';
 const JSEP = '\\s*[,.]?\\s*';
-const JOS_ANT = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:Antt?|Antiqu?|Antiquit|Alterth|Altert|Jüd\\.?\\s*Altert)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
+const JOS_ANT = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:Antt?|Antiqu?|Antiquit|Alterth|Altert|Jüd\\.?\\s*Altert|AJ|A\\.\\s?J)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
 const JOS_BJ = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:B\\.\\s?J|BJ|Bell\\.?\\s?Jud|Bellum|[Jj]üd(?:\\.|ischer?)?\\s*Kr(?:ieg)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
 const JOS_AP = new RegExp('(?<![\\p{L}\\d])(?:(?:Jos(?:eph)?\\.?,?\\s*)?(?:c|cont|contra)\\.?\\s*Ap(?:ion(?:em)?)?|Jos(?:eph)?\\.?\\s*Ap(?:ion)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?![\\d\\p{L}])', 'gu');
 const jnum = x => (/^[IVXL]+$/.test(x) ? roman(x) : +x);
+// Niese-Paragraphen („BJ 5.194“, „AJ 15,417“) -> Whiston (josephus-niese.js, aus dem Clementz-Text); nächstkleinerer Paragraph, wenn genau dieser fehlt
+let JN = null;
+try { JN = typeof module !== 'undefined' && module.exports ? require('./josephus-niese.js') : window.JosephusNiese; } catch { JN = null; }
+const JNK = {};
+function niese(title, b, n) {
+  const m = JN && JN[title]; if (!m) return null;
+  if (!JNK[title]) { JNK[title] = {}; for (const k of Object.keys(m)) { const [bb, nn] = k.split('.'); (JNK[title][bb] = JNK[title][bb] || []).push(+nn); } for (const k in JNK[title]) JNK[title][k].sort((x, y) => x - y); }
+  const ks = JNK[title][b]; if (!ks) return null; let lo = -1; for (const k of ks) { if (k <= n) lo = k; else break; }
+  return lo < 0 ? null : m[b + '.' + lo];
+}
 function josephus(text, matches) {
   let m;
   for (const [re, title, three] of [[JOS_ANT, 'The Antiquities of the Jews', true], [JOS_BJ, 'The War of the Jews', true], [JOS_AP, 'Against Apion', false]]) {
@@ -194,8 +204,26 @@ function josephus(text, matches) {
     while ((m = re.exec(text))) {
       const b = jnum(m[1]), c = +m[2], p = three && m[3] ? +m[3] : 0;
       if (!b || !c || b > (title === 'Against Apion' ? 2 : 20)) continue;
+      if (!p && c > (title === 'Against Apion' ? 41 : 25)) { // zwei Zahlen und großer Paragraph: Zählung nach Niese
+        const w = niese(title, b, c); if (w) matches.push({ s: m.index, e: m.index + m[0].length, ref: `${title} ${w}`, book: title, nolast: true });
+        continue;
+      }
       matches.push({ s: m.index, e: m.index + m[0].length, ref: `${title} ${b}:${c}` + (p ? ':' + p : ''), book: title, nolast: true });
     }
+  }
+}
+// Qumran (nichtbiblische Rollen): „1QS 6:1“, „1QS vi 1“, „CD 12,3“, „11QT 45:7“, „4Q251 1-2 4“ -> Abschnitt:Zeile im Safran-Buch (qumran-cols.js aus den ETCBC-Daten)
+let QC = null;
+try { QC = typeof module !== 'undefined' && module.exports ? require('./qumran-cols.js') : window.QumranCols; } catch { QC = null; }
+const QSIG = { '11QT': '11Q19', '11QTa': '11Q19', '11QTb': '11Q20', '1QH': '1QHa', '1QapGen': '1Q20' };
+const QUM_RE = /(?<![\p{L}\d])(CD|1QS|1QM|1QHa|1QH|1QpHab|1QapGen|1Q\d{1,2}|11QTa?|11QTb|11Q\d{1,2}|4Q\d{2,3}[a-z]?)\s*(?:(?:frg?s?\.?|f)\s*)?(\d{1,3}(?:[-–]\d{1,3})?|[ivxlIVXL]{1,6})(?:\s+([ivx]{1,4}))?[\s:.,]+(\d{1,2})(?![\d:])/gu;
+function qumran(text, matches) {
+  if (!QC) return; let m; QUM_RE.lastIndex = 0;
+  while ((m = QUM_RE.exec(text))) {
+    const e = QC[QSIG[m[1]] || m[1]]; if (!e) continue;
+    const [book, fr] = e, c = /^[ivxl]+$/i.test(m[2]) ? String(roman(m[2].toUpperCase())) : m[2], sub = m[3] || '', f = 'f' + c.replace(/[-–]/g, '_');
+    const sec = [c, f + sub, f, 'f' + c + sub, c + sub].map(k => fr[k]).find(Boolean); if (!sec) continue;
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `${book} ${sec}`, book, nolast: true }); // Abschnitt; die Zeilenzählung im Buch folgt der Rolle nicht immer
   }
 }
 // Mechiltha (Winter/Wünsche): „Mech. Pischa 7“, „Mechilta Beschallach 3, 2“, „Mech. R. Jischm. Bachodesch 5“ – Traktat, Kapitel, Abschnitt
@@ -373,6 +401,7 @@ function rabbinic(text, matches) {
   midrash(text, matches);
   jalkut(text, matches);
   josephus(text, matches);
+  qumran(text, matches);
   mekhilta(text, matches);
   RAB_RE.lastIndex = 0;
   while ((m = RAB_RE.exec(text))) {
