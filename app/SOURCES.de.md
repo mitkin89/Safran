@@ -89,8 +89,10 @@ Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.
 
 Seder Naschim (Jevamot bis Kidduschin, fol. 84v–126v, insgesamt 30 Traktate mit Bild-Punktierung): Die Seitenbilder wurden mit zwei in eScriptorium an Zeraim und Moed trainierten Kraken-Zeilenmodellen gelesen (Kaufmann_Konsens und Kaufmann_Vokale_Test1). Ein Vokal wird übernommen, wo beide Vergleichsausgaben der Hs. Kaufmann (Accordance und AlHaTorah, nur zum Vergleich, nicht angezeigt) übereinstimmen oder eine Modelllesung mit einer von ihnen übereinstimmt und die andere nichts hat; stimmt das Modell mit AlHaTorah gegen Accordance, wird nichts übernommen, weil solche Lesungen in Zeraim und Moed an den Entscheidungen des Bearbeiters nur 93 von 330 Mal richtig waren. Dagesch und Schin/Sin-Punkte, wo zwei der drei Lesungen übereinstimmen. 66.991 Vokalzeichen; Buchstaben ohne solche Übereinstimmung bleiben unpunktiert. In Naschim noch nicht am Bild geprüft. Die Wortbestimmungen stammen aus Safrans Naschim-Kandidaten und, wo keiner passt, aus den Flexionsregeln an der Bild-Punktierung mit Bestätigung der Grundform durch Ma’agarim; eine Ma’agarim-Abfrage für Naschim steht aus.
 
-Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 30 Traktaten von
-Seraim, Moed und Naschim die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
+Seder Nesikin (Bava Kamma bis Horajot, fol. 128r–175r, insgesamt 40 Traktate mit Bild-Punktierung) folgt demselben Verfahren wie Naschim: 79.381 Vokalzeichen, Dagesch und Schin/Sin-Punkte, wo zwei der drei Lesungen übereinstimmen. Die Wortpositionen (`sources/kaufmann-nezikin-word-locations.json.gz`) stammen aus den Seitenwechseln im TEI der Digital Mishnah (S07326) und den Wörtern des Kaufmann-Zeugen. Für Nesikin hat Safran noch keine eigenen Bestimmungskandidaten; die Wortkarten stammen dort nur aus Ma’agarim-Formen und -Grundformen, geprüft an der Bild-Punktierung.
+
+Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 40 Traktaten von
+Seraim, Moed, Naschim und Nesikin die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
 stehen Wort für Wort darunter. Ihre Wörter haben Wortkarten mit Safrans eigenen Bestimmungsvorschlägen
 an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Safrans Regel- und
 Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:

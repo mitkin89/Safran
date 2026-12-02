@@ -12909,7 +12909,7 @@
     "Seder Nashim"
    ],
    "kind": "he",
-   "hash": "649f2a71d602f9ab2ccb27dc196368bd03000d9e"
+   "hash": "ef2929b83011744b11789233130fa34a868ea34e"
   },
   {
    "rel": "own/Mishnah Sotah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
@@ -12949,6 +12949,136 @@
    ],
    "kind": "he",
    "hash": "349494ae106210aea59b544d345b0584841f6d89"
+  },
+  {
+   "rel": "own/Mishnah Bava Kamma/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Bava Kamma",
+   "heTitle": "משנה בבא קמא",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "7ca865d3cf8de5b8162ecb7ee24a11a6025050d8"
+  },
+  {
+   "rel": "own/Mishnah Bava Metzia/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Bava Metzia",
+   "heTitle": "משנה בבא מציעא",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "1f06af3824a6f88dcbd6f6d32909d95201917fb7"
+  },
+  {
+   "rel": "own/Mishnah Bava Batra/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Bava Batra",
+   "heTitle": "משנה בבא בתרא",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "e649e3b7fa1fef2deef5f4edf7bba3453fd5f4e4"
+  },
+  {
+   "rel": "own/Mishnah Sanhedrin/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Sanhedrin",
+   "heTitle": "משנה סנהדרין",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "e1431e77f2d12c0c624aae77f5b4ee782fd77254"
+  },
+  {
+   "rel": "own/Mishnah Makkot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Makkot",
+   "heTitle": "משנה מכות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "49d58e0e9b6ba509131415ddcbf241e509e6d432"
+  },
+  {
+   "rel": "own/Mishnah Shevuot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Shevuot",
+   "heTitle": "משנה שבועות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "d5cd4d036ece79faac02c38eae6dc7071828d65c"
+  },
+  {
+   "rel": "own/Mishnah Eduyot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Eduyot",
+   "heTitle": "משנה עדיות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "84c71ff2451f24ccaa8a31c2f0f6e693db0ed33a"
+  },
+  {
+   "rel": "own/Mishnah Avodah Zarah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Avodah Zarah",
+   "heTitle": "משנה עבודה זרה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "15f0de5bff113c7a50ecb8d2913ca168662d10db"
+  },
+  {
+   "rel": "own/Pirkei Avot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Pirkei Avot",
+   "heTitle": "משנה אבות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "556269963301c66accd2d56f5d2ded18a5c50746"
+  },
+  {
+   "rel": "own/Mishnah Horayot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Horayot",
+   "heTitle": "משנה הוריות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "kind": "he",
+   "hash": "adaa797a4b5f9f1f90d21d5bd27e8a6764656d19"
   }
  ]
 }

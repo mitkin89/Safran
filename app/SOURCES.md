@@ -82,7 +82,9 @@ Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
 
 Seder Nashim (Yevamot to Kiddushin, fol. 84v–126v, 30 image-pointing tractates in all): the page images were run through two Kraken line models trained in eScriptorium on Zeraim and Moed (Kaufmann_Konsens and Kaufmann_Vokale_Test1). A vowel is taken where both comparison editions of MS Kaufmann (Accordance and AlHaTorah, comparison only, not shown) agree, or where a model reading agrees with one of them and the other has nothing; a model reading that agrees with AlHaTorah against Accordance is not taken, because in Zeraim and Moed such readings were right only 93 of 330 times at the reviewer’s decisions. Dagesh and shin/sin dots where two of the three readings agree. 66,991 vowel signs; letters without such agreement stay unpointed. Not yet reviewed at the images in Nashim. Word analyses come from Safran’s Nashim candidates and, where none fit, from the inflection rules on the image pointing confirmed by a Ma’agarim lemma; a Ma’agarim lookup for Nashim is pending.
 
-The image-pointing Kaufmann edition is the reading line of the interlinear view in all 30 Zeraim, Moed and Nashim
+Seder Nezikin (Bava Kamma to Horayot, fol. 128r–175r, 40 image-pointing tractates in all) follows the same procedure as Nashim: 79,381 vowel signs, with dagesh and shin/sin dots where two of three readings agree. The word locations (`sources/kaufmann-nezikin-word-locations.json.gz`) come from the page breaks in the Digital Mishnah TEI (S07326) and the Kaufmann witness words. Safran has no candidate analyses for Nezikin yet; word cards there come only from Ma’agarim forms and lemmas checked against the image pointing.
+
+The image-pointing Kaufmann edition is the reading line of the interlinear view in all 40 Zeraim, Moed, Nashim and Nezikin
 tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
 carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
 carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary

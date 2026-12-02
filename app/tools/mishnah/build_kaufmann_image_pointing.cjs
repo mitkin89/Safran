@@ -11,10 +11,11 @@ const zlib=require('zlib');
 const TRACTATES={
   berakhot:{title:'Mishnah Berakhot',heTitle:'משנה ברכות',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/decisions.json',units:root=>require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).units},
 };
-// Further tractates of Zeraim, Moed and Nashim: text from the TEI word locations, Hebrew title and categories from the Be'eri entry.
+// Further tractates of Zeraim, Moed, Nashim and Nezikin: text from the TEI word locations, Hebrew title and categories from the Be'eri entry.
 const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim'],
   'kaufmann-moed-word-locations.json.gz':['Mishnah Shabbat','Mishnah Eruvin','Mishnah Pesachim','Mishnah Yoma','Mishnah Shekalim','Mishnah Sukkah','Mishnah Beitzah','Mishnah Rosh Hashanah',"Mishnah Ta'anit",'Mishnah Megillah','Mishnah Chagigah','Mishnah Moed Katan'],
-  'kaufmann-nashim-word-locations.json.gz':['Mishnah Yevamot','Mishnah Ketubot','Mishnah Nedarim','Mishnah Nazir','Mishnah Sotah','Mishnah Gittin','Mishnah Kiddushin']};
+  'kaufmann-nashim-word-locations.json.gz':['Mishnah Yevamot','Mishnah Ketubot','Mishnah Nedarim','Mishnah Nazir','Mishnah Sotah','Mishnah Gittin','Mishnah Kiddushin'],
+  'kaufmann-nezikin-word-locations.json.gz':['Mishnah Bava Kamma','Mishnah Bava Metzia','Mishnah Bava Batra','Mishnah Sanhedrin','Mishnah Makkot','Mishnah Shevuot','Mishnah Eduyot','Mishnah Avodah Zarah','Pirkei Avot','Mishnah Horayot']};
 const slug=t=>t.replace('Mishnah ','').toLowerCase().replace(/ /g,'-').replace(/'/g,'');
 for(const[file,titles]of Object.entries(SEDER))for(const title of titles){
   const beeri=()=>JSON.parse(fs.readFileSync(path.join(ROOT,'bundled/manifest.json'),'utf8')).items.find(e=>e.title===title&&/^Mishnah based on the Kaufmann/.test(e.versionTitle));

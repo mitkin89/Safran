@@ -11,8 +11,8 @@
    "letterIndex": 0,
    "letter": "כ",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -22,8 +22,8 @@
    "letterIndex": 0,
    "letter": "כ",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -33,8 +33,8 @@
    "letterIndex": 3,
    "letter": "ו",
    "vowel": "shureq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -55,8 +55,8 @@
    "letterIndex": 0,
    "letter": "נ",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -88,8 +88,8 @@
    "letterIndex": 0,
    "letter": "כ",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -99,8 +99,8 @@
    "letterIndex": 1,
    "letter": "נ",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -121,8 +121,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -132,8 +132,8 @@
    "letterIndex": 2,
    "letter": "ו",
    "vowel": "holam",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -143,8 +143,19 @@
    "letterIndex": 3,
    "letter": "מ",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
+  },
+  {
+   "ref": "1:1",
+   "folio": "113r",
+   "wordIndex": 6,
+   "originalWord": "הא",
+   "letterIndex": 0,
+   "letter": "ה",
+   "vowel": "tsere",
+   "decidedBy": "model",
+   "method": "konsens-model-alhatorah"
   },
   {
    "ref": "1:1",
@@ -154,8 +165,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -165,8 +176,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -176,8 +187,8 @@
    "letterIndex": 0,
    "letter": "ז",
    "vowel": "segol",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -187,8 +198,8 @@
    "letterIndex": 0,
    "letter": "נ",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -198,8 +209,8 @@
    "letterIndex": 1,
    "letter": "ז",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -209,8 +220,8 @@
    "letterIndex": 1,
    "letter": "ו",
    "vowel": "holam",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -231,8 +242,8 @@
    "letterIndex": 0,
    "letter": "נ",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -242,8 +253,8 @@
    "letterIndex": 1,
    "letter": "א",
    "vowel": "segol",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -352,8 +363,8 @@
    "letterIndex": 1,
    "letter": "ז",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -374,8 +385,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -385,8 +396,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -396,8 +407,8 @@
    "letterIndex": 0,
    "letter": "ז",
    "vowel": "segol",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -407,8 +418,8 @@
    "letterIndex": 0,
    "letter": "נ",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -418,8 +429,8 @@
    "letterIndex": 1,
    "letter": "ז",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -429,8 +440,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -440,8 +451,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -451,8 +462,8 @@
    "letterIndex": 3,
    "letter": "נ",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -462,8 +473,8 @@
    "letterIndex": 0,
    "letter": "ב",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -473,8 +484,8 @@
    "letterIndex": 1,
    "letter": "ז",
    "vowel": "segol",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -484,8 +495,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -495,8 +506,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -506,8 +517,8 @@
    "letterIndex": 3,
    "letter": "נ",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -517,8 +528,8 @@
    "letterIndex": 0,
    "letter": "מ",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -528,8 +539,8 @@
    "letterIndex": 1,
    "letter": "ס",
    "vowel": "patah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -539,8 +550,8 @@
    "letterIndex": 2,
    "letter": "ל",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -550,8 +561,8 @@
    "letterIndex": 3,
    "letter": "ס",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -561,8 +572,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -572,8 +583,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -583,8 +594,8 @@
    "letterIndex": 3,
    "letter": "נ",
    "vowel": "hiriq",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -594,8 +605,19 @@
    "letterIndex": 0,
    "letter": "מ",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
+  },
+  {
+   "ref": "1:1",
+   "folio": "113r",
+   "wordIndex": 26,
+   "originalWord": "מכלכל",
+   "letterIndex": 2,
+   "letter": "ל",
+   "vowel": "patah",
+   "decidedBy": "model",
+   "method": "konsens-model-accordance"
   },
   {
    "ref": "1:1",
@@ -605,8 +627,8 @@
    "letterIndex": 3,
    "letter": "כ",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -616,8 +638,8 @@
    "letterIndex": 0,
    "letter": "ה",
    "vowel": "hpatah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -627,8 +649,8 @@
    "letterIndex": 1,
    "letter": "ר",
    "vowel": "tsere",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -638,8 +660,8 @@
    "letterIndex": 0,
    "letter": "ע",
    "vowel": "qamats",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -660,8 +682,8 @@
    "letterIndex": 0,
    "letter": "ל",
    "vowel": "sheva",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -671,8 +693,8 @@
    "letterIndex": 1,
    "letter": "ש",
    "vowel": "patah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",
@@ -682,8 +704,8 @@
    "letterIndex": 2,
    "letter": "ל",
    "vowel": "patah",
-   "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "decidedBy": "model",
+   "method": "konsens-model-texts"
   },
   {
    "ref": "1:1",

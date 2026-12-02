@@ -32,7 +32,9 @@ function loadBook(root,title){
  const item=cat.window.MISHNAH_TEXTCRIT_CATALOG[title],c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,item.file),'utf8'),c);
  return {item,data:title==='Mishnah Berakhot'?c.window.MISHNAH_TEXTCRIT:c.window.MISHNAH_TEXTCRIT_BOOKS[title]};
 }
-function donorFor(root,title){for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js','mishnah-nashim-data.js']){const D=require(path.join(root,f));if(D.sources?.[title])return D;}throw new Error('No candidate analyses for '+title);}
+function donorFor(root,title){for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js','mishnah-nashim-data.js']){const D=require(path.join(root,f));if(D.sources?.[title])return D;}
+ // No candidate analyses yet (Nezikin): every word starts unresolved; Krauss and Ma'agarim stages may still fill it.
+ return {sources:{[title]:{chapters:[]}},forms:[],rules:{}};}
 function buildOne(root,slug){
  const T=TRACTATES[slug],title=T.title,rel=`own/${title}/he/${VERSION}.json`;
  const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',rel),'utf8')),textHash=sha(JSON.stringify(doc.text));
