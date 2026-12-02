@@ -200,7 +200,9 @@ function create(host) {
       const a = e.target.closest('a[data-ref]'); if (a) { // Targum ohne eigenes Buch in der Bibliothek: hilfsweise der Vers (mit den Targum-Spalten)
         e.preventDefault(); const r = a.dataset.ref, bg = e.metaKey || e.ctrlKey, base = r.replace(TG_BOOK, '');
         Promise.resolve(host.jumpTo(r, bg)).then(ok => ok || base === r ? ok : host.jumpTo(base, bg)); return; }
-      const v = e.target.closest('.anV[data-v]'); if (v) { host.gotoVerse(+v.dataset.v); return; }
+      const v = e.target.closest('.anV[data-v]'); if (v) { // Vers fehlt in der geöffneten Fassung: sagen statt stumm bleiben
+        const ok = host.gotoVerse(+v.dataset.v); v.classList.toggle('dmiss', ok === false);
+        if (ok === false) v.title = t('Diese Stelle gibt es in der geöffneten Fassung nicht.'); return; }
       if (e.target.closest('.inCat')) { catalog = true; render(); }
       const go = e.target.closest('.inGo[data-ins]'); if (go) { catalog = true; qCat = go.dataset.ins; render(); $('#inscrPanel').scrollTop = 0; }
     });

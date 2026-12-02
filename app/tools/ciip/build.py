@@ -747,6 +747,8 @@ nh=0
 for r in REFS:
   if not r['ref'] and r['raw'] in HAND: r['ref']=HAND[r['raw']]; nh+=1
 print('von Hand aufgelöst:',nh)
+for r in REFS:  # Safrai: „Hilkh. Mikvaot 11:9; mBer 6:9“ – gemeint ist Rambam, Hilchot Berachot 6,9 (Mischna Berachot 6 hat 8 Mischnajot)
+  if r['ins']=='HLE Safrai' and r['raw']=='mBer 6:9': r['ref']='Mishneh Torah, Blessings 6:9'; r['raw']='Rambam, Hil. Berakhot 6:9'
 # Versehen der Edition: „LXX Ps 24,1“ (CIIP 2470) zitiert „Die Erde ist des Herrn“ = hebr. Ps 24:1 (LXX 23:1)
 for r in REFS:
   if r['ins']=='CIIP 2470' and r['raw']=='Ps 24,1': r['ref']='Psalms 24:1'
