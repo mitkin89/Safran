@@ -241,7 +241,98 @@ KW={
 'JIGRE 133':('Wort kšr „würdig“','The word kšr “worthy”'),
 'JIGRE 134':('6. Bitte der Amida (Vergebung)','6th benediction of the Amidah (forgiveness)'),
 'JIGRE 153':('Nikanor-Tor','Nicanor Gate'),
+'JIWE I 7':('Name Dama (Eleazar ben Dama)','Name Dama (Eleazar b. Dama)'),
+'JIWE I 121':('Grabformel „sie mögen auf ihren Lagern ruhen“','Burial formula “may they rest on their resting-places”'),
+'JIWE II 561':('Name Alypius – Gönner R. Schimʿon b. Abbas','Name Alypius – patron of R. Shimʿon b. Abba'),
+'JIWE II 588':('Leuchter der Helena von Adiabene über dem Tempeltor','Helena of Adiabene’s lamp over the Temple gate'),
+'HLE Benovitz':('Laubhütten auf dem Dach von Parwar und Säulenhalle: Tempelrolle und Mischna Sukka','Booths on the roofs of the Parwar and the stoa: Temple Scroll and Mishnah Sukkah'),
+'HLE Noam':('Reinigung durch Feuer (Num 31,23)','Purification by fire (Num 31:23)'),
+'HLE Regev':('Qumran-Halacha bei Josephus und Philo','Qumran halakhah in Josephus and Philo'),
+'HLE Schiffman':('Speisegesetze in den Qumranrollen','Food laws in the Dead Sea Scrolls'),
+'HLE Shemesh':('Inzestverbote in den Qumranrollen','Incest laws in the Dead Sea Scrolls'),
+'HLE Eshel':('Rechtsurkunden aus den Fluchthöhlen','Legal documents from the refuge caves'),
+'HLE Fraade':('Der Parnas als Gemeindeleiter','The parnas as local leader'),
+'HLE Friedman':('Der Scheidebrief seit Masada','The bill of divorce from Masada onwards'),
+'HLE Goodblatt':('Datierung von Urkunden in tannaitischer Überlieferung','Dating documents in tannaitic tradition'),
+'HLE Adler':('Inhalt und Reihenfolge der Tefillin-Abschnitte','Content and order of the tefillin passages'),
+'HLE Ben David':('Die Rehov-Inschrift als halachischer Text','The Rehov inscription as a halakhic text'),
+'HLE Ilan':('Kever Israel: getrennte jüdische Bestattung','Kever Israel: separate Jewish burial'),
+'HLE Safrai':('Papyrus Oxyrhynchus 840: Reinheit im Tempel','Papyrus Oxyrhynchus 840: purity in the Temple'),
+'HLE Stiebel':('Speisen in Masada','Food at Masada'),
 }
+# ---- JIWE (Noy, Jewish Inscriptions of Western Europe I–II): kein Stellenregister, die wenigen Stellen von Hand ----
+JIWE={'JIWE I 7':dict(c='JIWE',vol='I',n=7,site='Aquileia',title='Grabinschrift (?), lateinisch',title_en='Epitaph (?); Latin',date='1. Jh. v. Chr.',date_en='1st c. BCE',page=11),
+ 'JIWE I 121':dict(c='JIWE',vol='I',n=121,site='Taranto',title='Grabinschrift, lateinisch und hebräisch',title_en='Epitaph; Latin and Hebrew',date='spätes 7.–8. Jh.',date_en='late 7th–8th c.'),
+ 'JIWE II 561':dict(c='JIWE',vol='II',n=561,site='Rom (Herkunft unbekannt)',site_en='Rome (unknown provenance)',title='Grabinschrift, griechisch',title_en='Epitaph; Greek',date='2.–4. Jh. (?)',date_en='2nd–4th c. (?)',page=445),
+ 'JIWE II 588':dict(c='JIWE',vol='II',n=588,site='Rom, Katakombe SS. Pietro e Marcellino',site_en='Rome, catacomb of SS. Pietro & Marcellino',title='Goldglas, griechisch',title_en='Gold glass; Greek',date='3.–Anf. 4. Jh. (?)',date_en='3rd–early 4th c. (?)')}
+INS.update(JIWE)
+for raw,ref,iid in [('Tosefta Hullin ii 22','Tosefta Chullin 2:22','JIWE I 7'),('y Ket. 104a','Ketubot 104a','JIWE I 121'),
+  ('y. Bikkurim III.3 65d','Jerusalem Talmud Bikkurim 3:3','JIWE II 561'),('(y.) Baba Mezia II.3 8c','Jerusalem Talmud Bava Metzia 2:3','JIWE II 561'),('m. Yoma III 10','Mishnah Yoma 3:10','JIWE II 588')]:
+  addref(iid,raw,ref,True)
+# ---- Halakhah in Light of Epigraphy (Baumgarten/Eshel/Katzoff/Tzoref 2011): rabbinische Stellen je Beitrag ----
+CH=[(17,'Benovitz'),(27,'Noam'),(43,'Regev'),(65,'Schiffman'),(81,'Shemesh'),(103,'Eshel'),(155,'Fraade'),(175,'Friedman'),(185,'Goodblatt'),(205,'Adler'),(231,'Ben David'),(241,'Ilan'),(255,'Safrai'),(283,'Stiebel'),(9999,'')]
+pages=open(os.path.join(SRC,'hle.txt'),encoding='utf8').read().split('\f')
+out=[];prev=0
+for pi,pg in enumerate(pages):
+  ls=[l for l in pg.split('\n') if l.strip()]
+  num=None
+  for l in ls[:1]+ls[-1:]:
+    m=re.match(r'^\s*(\d{1,3})\s{2,}',l) or re.search(r'\s{2,}(\d{1,3})\s*$',l)
+    if m: num=int(m.group(1));break
+  if num is None: num=prev+1 if prev else None
+  prev=num or prev
+  if not num or num<17: continue
+  ch=max(i for i,(p,_) in enumerate(CH) if p<=num)
+  for x in pg.split('\n'):
+    found=[]
+    for m in rx1.finditer(x):
+      col=PRE.get(m['p'].rstrip('.').lower())
+      if not col: continue
+      r,ok=mk(col,m['t'],m['l'])
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in rx3.finditer(x):
+      col=PREX[m['p'].lower()]; l=m['l'] if col=='B' else (f"{ROM.get(m['r'],0)},99a" if col=='Y' else f"{ROM.get(m['r'],0)},{m['l']}")
+      r,ok=mk(col,m['t'],l)
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in rx4.finditer(x):
+      r,ok=mk('M',m['t'],m['l'])
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in mid.finditer(x):
+      if m['b']:
+        b=key(m['b']); w=MID.get(b[:4]) or MID.get(b[:3]); l=re.sub(r'\s','',m['l']).replace(',',':').replace('.',':').strip(':'); r=f'{w} {l}'
+      else:
+        w=m['w'].strip(); mm=re.match(r'^(\d+)',m['l2'].strip())
+        W='Sifrei Devarim' if re.search(r'Deut|Devarim',w) else 'Sifrei Bamidbar' if re.search(r'Num|Bamidbar',w) else None
+        r=f'{W} {mm.group(1)}' if W and mm else None
+      found.append((m.start(),m.group(0),r))
+    seen=[]
+    for s,raw,r in sorted(found):
+      if any(abs(s-q)<3 for q in seen): continue
+      seen.append(s); out.append(dict(ch=CH[ch][1],page=num,raw=re.sub(r'\s+',' ',raw).strip(' ,(;'),ref=r))
+HLET={'Benovitz':('Moshe Benovitz','Booths on the Roof of the Parwar and Branches on the Roof of the Stoa: Echoes of an Early Halakhah in the Temple Scroll and Mishnah Sukkah'),
+ 'Noam':('Vered Noam','“You Shall Pass Through Fire” (Numbers 31:23): An Early Exegetic Tradition'),
+ 'Regev':('Eyal Regev','From Qumran to Alexandria and Rome: Qumranic Halakhah in Josephus and Philo'),
+ 'Schiffman':('Lawrence H. Schiffman','Laws Pertaining to Forbidden Foods in the Dead Sea Scrolls'),
+ 'Shemesh':('Aharon Shemesh','The Laws of Incest in the Dead Sea Scrolls and the History of Halakhah'),
+ 'Eshel':('Hanan Eshel','A Survey of Scholarship on the Legal Documents Found in the Refuge Caves'),
+ 'Fraade':('Steven D. Fraade','Local Jewish Leadership in Roman Palestine: The Case of the Parnas in Early Rabbinic Sources in Light of Extra-Rabbinic Evidence'),
+ 'Friedman':('Shamma Friedman','The Jewish Bill of Divorce from Masada Onwards'),
+ 'Goodblatt':('David Goodblatt','Tannaitic Traditions and Dating Documents in Second Temple Judah'),
+ 'Adler':('Yonatan Adler','The Content and Order of the Scriptural Passages in Tefillin: A Reexamination of the Early Rabbinic Sources in Light of the Evidence from the Judean Desert'),
+ 'Ben David':('Chaim Ben David','The Rehov Inscription: A Galilean Halakhic Text Formula?'),
+ 'Ilan':('Tal Ilan','Kever Israel: Since When Do Jews Bury their Dead Separately and What Did They Do Beforehand?'),
+ 'Safrai':('Ze’ev Safrai and Chana Safrai','Papyrus Oxyrhynchus 840'),
+ 'Stiebel':('Guy D. Stiebel','“Meager Bread and Scant Water” – Food for Thought at Masada')}
+last=max(o['page'] for o in out)
+for i,(p0,a) in enumerate(CH[:-1]):
+  if a not in HLET: continue
+  p1=(CH[i+1][0]-1) if CH[i+1][0]<9999 else last
+  INS['HLE '+a]=dict(c='HLE',author=HLET[a][0],title=HLET[a][1],page=f'{p0}–{p1}')
+seenH=set()
+for o in out:
+  k=('HLE '+o['ch'],o['ref'] or o['raw'])
+  if k in seenH: continue
+  seenH.add(k); addref('HLE '+o['ch'],o['raw'],o['ref'],True); REFS[-1]['page']=o['page']
 used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
@@ -256,6 +347,8 @@ if miss: print('ohne Stichwort:',miss)
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
+  elif v['c']=='JIWE': ins[k]=dict(c='JIWE',n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
+  elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
   elif v.get('intro'): ins[k]=dict(c='CIIP',intro=1,vol=v['vol'],site=v['site'] or '')
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]

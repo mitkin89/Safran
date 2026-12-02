@@ -9,16 +9,19 @@ Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die di
   in den folgenden Zeilen), bzw. der Einleitung zu einem Ort (Kolumnentitel `Introduction`). Ort und Seite stammen aus
   den Kolumnentiteln.
 - **JIGRE** (Horbury/Noy): von Hand aus dem Register „Hebrew and Aramaic“ übernommen.
+- **JIWE I–II** (Noy): kein Stellenregister; die fünf Stellen in den Kommentaren von Hand (JIWE I 7, 121; II 561, 588).
+- **Halakhah in Light of Epigraphy** (2011): Aufsatzband ohne Register; `build.py` liest `hle.txt` und ordnet jede
+  Stelle über die Seitenzahl dem Beitrag zu (Seitenanfänge aus dem Inhaltsverzeichnis), je Beitrag und Stelle einmal.
 
 Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
 Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Kapitel), Midrasch `Bereshit Rabbah a:b` usw.
 `T. Nazir 52a` (mit Blatt) ist Bavli. Jeruschalmi-Stellen nur mit Blatt (`jSota 19a`) bleiben unverlinkt.
 
 Aufruf: `python3 build.py <Ordner>` mit den Textdateien `jerusalem1.txt jerusalem2.txt middlecoast.txt southcoast.txt
-idumea1.txt idumea2.txt galil1.txt galil2.txt` (die PDFs sind nicht im Repository).
+idumea1.txt idumea2.txt galil1.txt galil2.txt hle.txt` (die PDFs sind nicht im Repository).
 
 Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten aus Orts-Einleitungen, die der vorangehenden
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
 
-Stand: 177 Verweise (161 verlinkt) zu 85 Einträgen (CIIP-Inschriften, Orts-Einleitungen, 12 JIGRE-Nummern).
+Stand: 411 Verweise (369 verlinkt) zu 103 Einträgen: CIIP (Inschriften und Orts-Einleitungen), 12 JIGRE-, 4 JIWE-Nummern, 14 Beiträge aus HLE.

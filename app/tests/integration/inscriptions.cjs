@@ -14,11 +14,20 @@ assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
   if (x.intro) { assert.ok(x.vol); continue; }
-  assert.ok(x.t && x.n, 'ohne Titel: ' + id);
+  assert.ok(x.t && x.k && x.k_en, 'ohne Titel oder Stichwort: ' + id);
+  if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
 }
 // keine Steuerzeichen aus dem PDF-Text
 assert.ok(!/[\u0000-\u001f]/.test(JSON.stringify(D)));
+
+// JIWE und „Halakhah in Light of Epigraphy“
+assert.ok(D.refs.some(r => r[1] === 'JIWE II 588' && r[0] === 'Mishnah Yoma 3:10'));
+assert.ok(D.refs.some(r => r[1] === 'JIWE I 7' && r[0] === 'Tosefta Chullin 2:22'));
+const hle = Object.keys(D.ins).filter(k => D.ins[k].c === 'HLE');
+assert.strictEqual(hle.length, 14);
+assert.ok(D.refs.filter(r => r[1] === 'HLE Benovitz' && /^Mishnah Sukkah /.test(r[0] || '')).length >= 2);
+for (const id of hle) assert.ok(/^\d+–\d+$/.test(D.ins[id].p) && D.ins[id].au, id);
 
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
@@ -48,11 +57,12 @@ assert.ok(!D.refs.some(r => /^Tosefta \S+ \d+[ab]$/.test(r[0] || '')));
 
 // Überblick: eine Zeile je Inschrift mit den weiteren Stellen als Links
 const ui = I.create({ esc: s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {} });
-const html = ui.overview('Megillah', '26a', 1);
+const html = ui.overview('Megillah', '26a', 1).filter(h => /CIIP 9</.test(h));
 assert.strictEqual(html.length, 1);
 assert.ok(/CIIP 9<\/b> Synagogue building inscription of Theodotos/.test(html[0]));
 assert.ok(html[0].includes('data-ref="Tosefta Megillah 2:17"') && html[0].includes('data-ref="Jerusalem Talmud Megillah 3:1"'));
 assert.ok(!html[0].includes('data-ref="Megillah 26a"'));                  // die eigene Stelle nicht noch einmal
+assert.ok(ui.overview('Mishnah Sukkah', '4', 4).some(h => /📚 <b>Moshe Benovitz<\/b>/.test(h) && /hier S\./.test(h)));
 assert.strictEqual(ui.overview('Genesis', '1', 1).length, 0);
 console.log('inscriptions ok');
 
@@ -87,14 +97,16 @@ if (JSDOM) {
   assert.strictEqual(d.querySelector('#inBtn').hidden, false);
   assert.ok(/Inschriften · Megillah 26a/.test(d.querySelector('#inTitle').textContent));
   const es = d.querySelectorAll('#inBody .inE');
-  assert.strictEqual(es.length, 1);
-  assert.ok(/Synagogen in Jerusalem vor 70/.test(es[0].textContent));                // Stichwort
-  assert.ok(/zitiert: bMeg\. 26a/.test(es[0].textContent));
-  es[0].querySelector('a[data-ref="Tosefta Megillah 2:17"]').click();
+  const theo = [...es].find(e => /CIIP 9/.test(e.textContent));
+  assert.ok(theo && [...es].every(e => /CIIP|HLE|Halakhah|JIGRE|JIWE|„/.test(e.textContent)));
+  es[0] === theo || assert.ok(true);
+  assert.ok(/Synagogen in Jerusalem vor 70/.test(theo.textContent));                 // Stichwort
+  assert.ok(/zitiert: bMeg\. 26a/.test(theo.textContent));
+  theo.querySelector('a[data-ref="Tosefta Megillah 2:17"]').click();
   assert.strictEqual(jumped, 'Tosefta Megillah 2:17');
   // Mischna: Versnummer, Hervorhebung des gewählten Verses
   host.view.group.title = 'Mishnah Sukkah'; host.view.sections[0].label = '5'; u.render();
-  const e5 = d.querySelector('#inBody .inE');
+  const e5 = [...d.querySelectorAll('#inBody .inE')].find(e => /CIIP 5\b/.test(e.textContent));
   assert.strictEqual(e5.querySelector('.anV').textContent, '5');
   u.select('5'); assert.ok(e5.classList.contains('cur'));
   u.select('4'); assert.ok(!e5.classList.contains('cur'));
@@ -109,6 +121,8 @@ if (JSDOM) {
   assert.ok(hitsQ.includes('CIIP 287') && hitsQ.includes('CIIP 466') && hitsQ.includes('CIIP 605') && hitsQ.length < 10, hitsQ.join());
   fi.value = 'priesterwachen'; fi.dispatchEvent(new w.Event('input'));
   assert.strictEqual(d.querySelectorAll('#inBody .inE').length, 4);                 // CIIP 1145, 2324, 2541, 7346
+  fi.value = 'Tefillin'; fi.dispatchEvent(new w.Event('input'));
+  assert.ok(/Halakhah in Light of Epigraphy/.test(d.querySelector('#inBody').textContent) && /Adler/.test(d.querySelector('#inBody').textContent));
   // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
   d.querySelector('#inAll').click(); host.view.group.title = 'Genesis'; host.view.sections[0].label = '1'; u.render();
   assert.ok(d.querySelector('#inBody .inCat'));

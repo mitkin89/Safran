@@ -889,6 +889,172 @@
    "site": "Beth Yeraḥ (Philoteria)",
    "k": "Bet Jerach als gemischte Stadt",
    "k_en": "Beth Yeraḥ as a mixed town"
+  },
+  "JIWE I 7": {
+   "c": "JIWE",
+   "n": 7,
+   "vol": "I",
+   "site": "Aquileia",
+   "site_en": "Aquileia",
+   "t": "Grabinschrift (?), lateinisch",
+   "t_en": "Epitaph (?); Latin",
+   "date": "1. Jh. v. Chr.",
+   "date_en": "1st c. BCE",
+   "p": 11,
+   "k": "Name Dama (Eleazar ben Dama)",
+   "k_en": "Name Dama (Eleazar b. Dama)"
+  },
+  "JIWE I 121": {
+   "c": "JIWE",
+   "n": 121,
+   "vol": "I",
+   "site": "Taranto",
+   "site_en": "Taranto",
+   "t": "Grabinschrift, lateinisch und hebräisch",
+   "t_en": "Epitaph; Latin and Hebrew",
+   "date": "spätes 7.–8. Jh.",
+   "date_en": "late 7th–8th c.",
+   "k": "Grabformel „sie mögen auf ihren Lagern ruhen“",
+   "k_en": "Burial formula “may they rest on their resting-places”"
+  },
+  "JIWE II 561": {
+   "c": "JIWE",
+   "n": 561,
+   "vol": "II",
+   "site": "Rom (Herkunft unbekannt)",
+   "site_en": "Rome (unknown provenance)",
+   "t": "Grabinschrift, griechisch",
+   "t_en": "Epitaph; Greek",
+   "date": "2.–4. Jh. (?)",
+   "date_en": "2nd–4th c. (?)",
+   "p": 445,
+   "k": "Name Alypius – Gönner R. Schimʿon b. Abbas",
+   "k_en": "Name Alypius – patron of R. Shimʿon b. Abba"
+  },
+  "JIWE II 588": {
+   "c": "JIWE",
+   "n": 588,
+   "vol": "II",
+   "site": "Rom, Katakombe SS. Pietro e Marcellino",
+   "site_en": "Rome, catacomb of SS. Pietro & Marcellino",
+   "t": "Goldglas, griechisch",
+   "t_en": "Gold glass; Greek",
+   "date": "3.–Anf. 4. Jh. (?)",
+   "date_en": "3rd–early 4th c. (?)",
+   "k": "Leuchter der Helena von Adiabene über dem Tempeltor",
+   "k_en": "Helena of Adiabene’s lamp over the Temple gate"
+  },
+  "HLE Benovitz": {
+   "c": "HLE",
+   "au": "Moshe Benovitz",
+   "t": "Booths on the Roof of the Parwar and Branches on the Roof of the Stoa: Echoes of an Early Halakhah in the Temple Scroll and Mishnah Sukkah",
+   "p": "17–26",
+   "k": "Laubhütten auf dem Dach von Parwar und Säulenhalle: Tempelrolle und Mischna Sukka",
+   "k_en": "Booths on the roofs of the Parwar and the stoa: Temple Scroll and Mishnah Sukkah"
+  },
+  "HLE Noam": {
+   "c": "HLE",
+   "au": "Vered Noam",
+   "t": "“You Shall Pass Through Fire” (Numbers 31:23): An Early Exegetic Tradition",
+   "p": "27–42",
+   "k": "Reinigung durch Feuer (Num 31,23)",
+   "k_en": "Purification by fire (Num 31:23)"
+  },
+  "HLE Regev": {
+   "c": "HLE",
+   "au": "Eyal Regev",
+   "t": "From Qumran to Alexandria and Rome: Qumranic Halakhah in Josephus and Philo",
+   "p": "43–64",
+   "k": "Qumran-Halacha bei Josephus und Philo",
+   "k_en": "Qumran halakhah in Josephus and Philo"
+  },
+  "HLE Schiffman": {
+   "c": "HLE",
+   "au": "Lawrence H. Schiffman",
+   "t": "Laws Pertaining to Forbidden Foods in the Dead Sea Scrolls",
+   "p": "65–80",
+   "k": "Speisegesetze in den Qumranrollen",
+   "k_en": "Food laws in the Dead Sea Scrolls"
+  },
+  "HLE Shemesh": {
+   "c": "HLE",
+   "au": "Aharon Shemesh",
+   "t": "The Laws of Incest in the Dead Sea Scrolls and the History of Halakhah",
+   "p": "81–102",
+   "k": "Inzestverbote in den Qumranrollen",
+   "k_en": "Incest laws in the Dead Sea Scrolls"
+  },
+  "HLE Eshel": {
+   "c": "HLE",
+   "au": "Hanan Eshel",
+   "t": "A Survey of Scholarship on the Legal Documents Found in the Refuge Caves",
+   "p": "103–154",
+   "k": "Rechtsurkunden aus den Fluchthöhlen",
+   "k_en": "Legal documents from the refuge caves"
+  },
+  "HLE Fraade": {
+   "c": "HLE",
+   "au": "Steven D. Fraade",
+   "t": "Local Jewish Leadership in Roman Palestine: The Case of the Parnas in Early Rabbinic Sources in Light of Extra-Rabbinic Evidence",
+   "p": "155–174",
+   "k": "Der Parnas als Gemeindeleiter",
+   "k_en": "The parnas as local leader"
+  },
+  "HLE Friedman": {
+   "c": "HLE",
+   "au": "Shamma Friedman",
+   "t": "The Jewish Bill of Divorce from Masada Onwards",
+   "p": "175–184",
+   "k": "Der Scheidebrief seit Masada",
+   "k_en": "The bill of divorce from Masada onwards"
+  },
+  "HLE Goodblatt": {
+   "c": "HLE",
+   "au": "David Goodblatt",
+   "t": "Tannaitic Traditions and Dating Documents in Second Temple Judah",
+   "p": "185–204",
+   "k": "Datierung von Urkunden in tannaitischer Überlieferung",
+   "k_en": "Dating documents in tannaitic tradition"
+  },
+  "HLE Adler": {
+   "c": "HLE",
+   "au": "Yonatan Adler",
+   "t": "The Content and Order of the Scriptural Passages in Tefillin: A Reexamination of the Early Rabbinic Sources in Light of the Evidence from the Judean Desert",
+   "p": "205–230",
+   "k": "Inhalt und Reihenfolge der Tefillin-Abschnitte",
+   "k_en": "Content and order of the tefillin passages"
+  },
+  "HLE Ben David": {
+   "c": "HLE",
+   "au": "Chaim Ben David",
+   "t": "The Rehov Inscription: A Galilean Halakhic Text Formula?",
+   "p": "231–240",
+   "k": "Die Rehov-Inschrift als halachischer Text",
+   "k_en": "The Rehov inscription as a halakhic text"
+  },
+  "HLE Ilan": {
+   "c": "HLE",
+   "au": "Tal Ilan",
+   "t": "Kever Israel: Since When Do Jews Bury their Dead Separately and What Did They Do Beforehand?",
+   "p": "241–254",
+   "k": "Kever Israel: getrennte jüdische Bestattung",
+   "k_en": "Kever Israel: separate Jewish burial"
+  },
+  "HLE Safrai": {
+   "c": "HLE",
+   "au": "Ze’ev Safrai and Chana Safrai",
+   "t": "Papyrus Oxyrhynchus 840",
+   "p": "255–282",
+   "k": "Papyrus Oxyrhynchus 840: Reinheit im Tempel",
+   "k_en": "Papyrus Oxyrhynchus 840: purity in the Temple"
+  },
+  "HLE Stiebel": {
+   "c": "HLE",
+   "au": "Guy D. Stiebel",
+   "t": "“Meager Bread and Scant Water” – Food for Thought at Masada",
+   "p": "283–299",
+   "k": "Speisen in Masada",
+   "k_en": "Food at Masada"
   }
  },
  "refs": [
@@ -1953,6 +2119,1410 @@
    "JIGRE 129",
    "1QS vi 1-2",
    null
+  ],
+  [
+   "Tosefta Chullin 2:22",
+   "JIWE I 7",
+   "Tosefta Hullin ii 22",
+   null
+  ],
+  [
+   "Ketubot 104a",
+   "JIWE I 121",
+   "y Ket. 104a",
+   null
+  ],
+  [
+   "Jerusalem Talmud Bikkurim 3:3",
+   "JIWE II 561",
+   "y. Bikkurim III.3 65d",
+   null
+  ],
+  [
+   "Jerusalem Talmud Bava Metzia 2:3",
+   "JIWE II 561",
+   "y.) Baba Mezia II.3 8c",
+   null
+  ],
+  [
+   "Mishnah Yoma 3:10",
+   "JIWE II 588",
+   "m. Yoma III 10",
+   null
+  ],
+  [
+   "Sukkah 44b",
+   "HLE Benovitz",
+   "bSuk 44b",
+   18
+  ],
+  [
+   "Mishnah Pesachim 1:5",
+   "HLE Benovitz",
+   "mPes 1:5",
+   18
+  ],
+  [
+   "Pesachim 13b",
+   "HLE Benovitz",
+   "bPes 13b",
+   19
+  ],
+  [
+   "Mishnah Sukkah 3:1",
+   "HLE Benovitz",
+   "mSuk 3:1",
+   19
+  ],
+  [
+   "Mishnah Sukkah 4:4",
+   "HLE Benovitz",
+   "mSuk 4:4",
+   20
+  ],
+  [
+   "Mishnah Shekalim 8:4",
+   "HLE Benovitz",
+   "mShek 8:4",
+   22
+  ],
+  [
+   "Mishnah Middot 2:3",
+   "HLE Benovitz",
+   "Mishnah Middot 2:3",
+   23
+  ],
+  [
+   "Mishnah Makhshirin 1:4",
+   "HLE Benovitz",
+   "mMakh 1:4",
+   23
+  ],
+  [
+   "Mishnah Shekalim 4:8",
+   "HLE Benovitz",
+   "mShek 4:8",
+   23
+  ],
+  [
+   "Berakhot 33b",
+   "HLE Benovitz",
+   "bBer 33b",
+   26
+  ],
+  [
+   "Sifrei Bamidbar 127",
+   "HLE Noam",
+   "Sifre Numbers 127",
+   30
+  ],
+  [
+   "Sifrei Bamidbar 157",
+   "HLE Noam",
+   "Sifre Numbers 157",
+   31
+  ],
+  [
+   "Tosefta Oholot 1:4",
+   "HLE Noam",
+   "tOhal 1:4",
+   31
+  ],
+  [
+   "Yevamot 60b",
+   "HLE Noam",
+   "bYev 60b",
+   31
+  ],
+  [
+   "Sifrei Bamidbar 158",
+   "HLE Noam",
+   "Sifre Numbers 158",
+   33
+  ],
+  [
+   "Mishnah Avodah Zarah 5:12",
+   "HLE Noam",
+   "mAZ 5:12",
+   33
+  ],
+  [
+   "Jerusalem Talmud Avodah Zarah 5:15",
+   "HLE Noam",
+   "yAZ 5:15",
+   33
+  ],
+  [
+   "Nazir 37b",
+   "HLE Noam",
+   "bNaz 37b",
+   33
+  ],
+  [
+   "Avodah Zarah 75b",
+   "HLE Noam",
+   "bAZ 75b",
+   33
+  ],
+  [
+   "Pesachim 44b",
+   "HLE Noam",
+   "bPes 44b",
+   33
+  ],
+  [
+   "Avodah Zarah 38b",
+   "HLE Noam",
+   "bAZ 38b",
+   33
+  ],
+  [
+   "Tosefta Avodah Zarah 8:2",
+   "HLE Noam",
+   "tAZ 8:2",
+   34
+  ],
+  [
+   "Sifrei Bamidbar 126",
+   "HLE Noam",
+   "Sifre Numbers 126",
+   35
+  ],
+  [
+   null,
+   "HLE Noam",
+   "Sifre Zuta45",
+   41
+  ],
+  [
+   null,
+   "HLE Noam",
+   "Sifre Zuta 31:23",
+   41
+  ],
+  [
+   null,
+   "HLE Noam",
+   "Sifre Zuta 106",
+   41
+  ],
+  [
+   "Mishnah Menachot 10:3",
+   "HLE Regev",
+   "mMen 10:3",
+   45
+  ],
+  [
+   "Tosefta Menachot 10:23",
+   "HLE Regev",
+   "tMen 10:23",
+   45
+  ],
+  [
+   "Mishnah Makkot 1:6",
+   "HLE Regev",
+   "mMak 1:6",
+   45
+  ],
+  [
+   "Menachot 65a",
+   "HLE Regev",
+   "bMen 65a",
+   45
+  ],
+  [
+   "Mishnah Shekalim 3:3",
+   "HLE Regev",
+   "mShek 3:3",
+   45
+  ],
+  [
+   "Sifrei Bamidbar 6",
+   "HLE Regev",
+   "Sifre Num 6",
+   46
+  ],
+  [
+   null,
+   "HLE Regev",
+   "Sifre Deut Ki tetze 237",
+   46
+  ],
+  [
+   "Jerusalem Talmud Sotah 9:11",
+   "HLE Regev",
+   "ySota 9:11",
+   47
+  ],
+  [
+   "Mishnah Yadayim 4:7",
+   "HLE Regev",
+   "mYad 4:7",
+   47
+  ],
+  [
+   "Mishnah Sanhedrin 7:2",
+   "HLE Regev",
+   "mSan 7:2",
+   48
+  ],
+  [
+   "Sanhedrin 52b",
+   "HLE Regev",
+   "bSan 52b",
+   48
+  ],
+  [
+   "Mishnah Yevamot 12:6",
+   "HLE Regev",
+   "mYev 12:6",
+   48
+  ],
+  [
+   "Sifrei Devarim 291",
+   "HLE Regev",
+   "Sifre Deut 291",
+   48
+  ],
+  [
+   "Mishnah Yoma 5:1",
+   "HLE Regev",
+   "mYoma 5:1",
+   49
+  ],
+  [
+   null,
+   "HLE Regev",
+   "Sifra Akhrei mot 3:10",
+   49
+  ],
+  [
+   "Jerusalem Talmud Yoma 1:5",
+   "HLE Regev",
+   "yYoma 1:5",
+   49
+  ],
+  [
+   null,
+   "HLE Regev",
+   "Sifre Deut Ki tavo ’ 302",
+   49
+  ],
+  [
+   "Mishnah Negaim 14:2",
+   "HLE Regev",
+   "mNeg 14:2",
+   50
+  ],
+  [
+   "Mishnah Peah 8:9",
+   "HLE Regev",
+   "mPeah 8:9",
+   50
+  ],
+  [
+   null,
+   "HLE Regev",
+   "Sifre Deut Shoftim 144",
+   50
+  ],
+  [
+   "Mishnah Kelim 1:8",
+   "HLE Regev",
+   "mKelim 1:8",
+   51
+  ],
+  [
+   "Mishnah Zevachim 5:8",
+   "HLE Regev",
+   "mZev 5:8",
+   51
+  ],
+  [
+   null,
+   "HLE Regev",
+   "Sifre Num Korakh 219",
+   51
+  ],
+  [
+   "Mishnah Menachot 10:6",
+   "HLE Regev",
+   "mMen. 10:6",
+   52
+  ],
+  [
+   "Yevamot 61a",
+   "HLE Regev",
+   "bYev 61a",
+   54
+  ],
+  [
+   "Tosefta Terumot 7:11",
+   "HLE Schiffman",
+   "tTer 7:11",
+   67
+  ],
+  [
+   "Bereshit Rabbah 7:2",
+   "HLE Schiffman",
+   "Gen Rab 7:2",
+   67
+  ],
+  [
+   "Chullin 67a",
+   "HLE Schiffman",
+   "bHul 67a",
+   67
+  ],
+  [
+   "Tosefta Terumot 9:6",
+   "HLE Schiffman",
+   "tTer 9:6,14",
+   68
+  ],
+  [
+   null,
+   "HLE Schiffman",
+   "Sifra parashah 10:11",
+   68
+  ],
+  [
+   "Keritot 20b",
+   "HLE Schiffman",
+   "bKer 20b",
+   68
+  ],
+  [
+   "Chullin 66a",
+   "HLE Schiffman",
+   "bHul 66a",
+   68
+  ],
+  [
+   "Chullin 27b",
+   "HLE Schiffman",
+   "bHul 27b",
+   68
+  ],
+  [
+   "Mishnah Chullin 4:5",
+   "HLE Schiffman",
+   "mHul 4:5",
+   70
+  ],
+  [
+   "Menachot 45a",
+   "HLE Schiffman",
+   "bMen 45a",
+   71
+  ],
+  [
+   "Mishnah Chullin 3:1",
+   "HLE Schiffman",
+   "mHul 3:1",
+   72
+  ],
+  [
+   "Mishnah Chullin 7:1",
+   "HLE Schiffman",
+   "Mishnah Hullin 7:1",
+   74
+  ],
+  [
+   "Tosefta Chullin 7:1",
+   "HLE Schiffman",
+   "tHul 7:1",
+   74
+  ],
+  [
+   "Bereshit Rabbah 78:6",
+   "HLE Schiffman",
+   "Gen Rab 78:6",
+   74
+  ],
+  [
+   "Chullin 91a",
+   "HLE Schiffman",
+   "bHul 91a",
+   75
+  ],
+  [
+   "Mishnah Chullin 3:7",
+   "HLE Schiffman",
+   "mHul 3:7",
+   78
+  ],
+  [
+   null,
+   "HLE Schiffman",
+   "Sifra Shera^im 5:8",
+   78
+  ],
+  [
+   "Mishnah Sanhedrin 7:4",
+   "HLE Shemesh",
+   "mSan 7:4",
+   86
+  ],
+  [
+   "Mishnah Yevamot 2:3",
+   "HLE Shemesh",
+   "Mishnah Yevamot 2:3",
+   87
+  ],
+  [
+   "Tosefta Yevamot 3:1",
+   "HLE Shemesh",
+   "tYev 3:1",
+   87
+  ],
+  [
+   "Mishnah Sanhedrin 1:9",
+   "HLE Shemesh",
+   "mSan 1:9",
+   87
+  ],
+  [
+   "Tosefta Kiddushin 1:4",
+   "HLE Shemesh",
+   "tKidd 1:4",
+   91
+  ],
+  [
+   "Yevamot 62b",
+   "HLE Shemesh",
+   "bYev 62b",
+   91
+  ],
+  [
+   null,
+   "HLE Shemesh",
+   "Sifra Kedoshim 11:8",
+   92
+  ],
+  [
+   "Yevamot 55a",
+   "HLE Shemesh",
+   "bYev 55a",
+   94
+  ],
+  [
+   "Yevamot 17b",
+   "HLE Shemesh",
+   "bYev 17b",
+   94
+  ],
+  [
+   null,
+   "HLE Shemesh",
+   "Sifra Kedoshim 1",
+   95
+  ],
+  [
+   "Mishnah Yevamot 1:1",
+   "HLE Shemesh",
+   "Mishnah Yevamot 1:1",
+   96
+  ],
+  [
+   null,
+   "HLE Shemesh",
+   "Mekhilta de 4",
+   96
+  ],
+  [
+   "Yevamot 2a",
+   "HLE Shemesh",
+   "bYev 2a",
+   97
+  ],
+  [
+   null,
+   "HLE Shemesh",
+   "Mekhilta quotes Lev 20:21",
+   97
+  ],
+  [
+   null,
+   "HLE Shemesh",
+   "Sifra ad 10c",
+   97
+  ],
+  [
+   "Shabbat 66b",
+   "HLE Eshel",
+   "bShabb 66b",
+   116
+  ],
+  [
+   "Mishnah Avodah Zarah 1:5",
+   "HLE Eshel",
+   "mAZ 1:5",
+   129
+  ],
+  [
+   "Mishnah Shekalim 5:2",
+   "HLE Fraade",
+   "mShek 5.2",
+   157
+  ],
+  [
+   "Tosefta Megillah 2:15",
+   "HLE Fraade",
+   "tMeg 2.15",
+   158
+  ],
+  [
+   "Tosefta Gittin 3:13",
+   "HLE Fraade",
+   "tGit 3.13",
+   158
+  ],
+  [
+   "Tosefta Shekalim 1:2",
+   "HLE Fraade",
+   "tShek 1.2, 2",
+   158
+  ],
+  [
+   "Tosefta Megillah 2:12",
+   "HLE Fraade",
+   "tMeg 2.12",
+   159
+  ],
+  [
+   "Mishnah Megillah 3:1",
+   "HLE Fraade",
+   "mMeg 3.1",
+   159
+  ],
+  [
+   "Sifrei Devarim 153",
+   "HLE Fraade",
+   "Sifre Deut 153",
+   160
+  ],
+  [
+   "Sifrei Devarim 306",
+   "HLE Fraade",
+   "Sifre Deut 306",
+   160
+  ],
+  [
+   "Jerusalem Talmud Berakhot 2:9",
+   "HLE Fraade",
+   "yBer 2.9",
+   160
+  ],
+  [
+   "Tosefta Taanit 1:7",
+   "HLE Fraade",
+   "tTa‘an 1.7",
+   160
+  ],
+  [
+   "Sifrei Devarim 343",
+   "HLE Fraade",
+   "Sifre Deut 343",
+   161
+  ],
+  [
+   "Shabbat 114a",
+   "HLE Fraade",
+   "bShab 114a",
+   162
+  ],
+  [
+   "Mishnah Ketubot 7:1",
+   "HLE Fraade",
+   "mKet 7.1",
+   163
+  ],
+  [
+   "Tosefta Sotah 11:8",
+   "HLE Fraade",
+   "tSot 11.8",
+   163
+  ],
+  [
+   "Mishnah Gittin 5:4",
+   "HLE Fraade",
+   "mGit 5.4",
+   163
+  ],
+  [
+   "Mishnah Bava Kamma 4:4",
+   "HLE Fraade",
+   "mBK 4.4",
+   163
+  ],
+  [
+   "Sifrei Bamidbar 103",
+   "HLE Fraade",
+   "Sifre Num 103, 153",
+   163
+  ],
+  [
+   null,
+   "HLE Fraade",
+   "Sifre Zuta Num 30:14",
+   163
+  ],
+  [
+   "Sifrei Devarim 26",
+   "HLE Fraade",
+   "Sifre Deut 26",
+   163
+  ],
+  [
+   "Sifrei Bamidbar 137",
+   "HLE Fraade",
+   "Sifre Num 137",
+   163
+  ],
+  [
+   "Tosefta Sotah 7:12",
+   "HLE Fraade",
+   "tSot 7.12",
+   164
+  ],
+  [
+   "Sifrei Devarim 334",
+   "HLE Fraade",
+   "Sifre Deut 334",
+   164
+  ],
+  [
+   "Sifrei Bamidbar 138",
+   "HLE Fraade",
+   "Sifre Num 138, 141",
+   164
+  ],
+  [
+   "Sifrei Devarim 357",
+   "HLE Fraade",
+   "Sifre Deut 357",
+   165
+  ],
+  [
+   "Bereshit Rabbah 30:8",
+   "HLE Fraade",
+   "Gen Rab 30.8",
+   165
+  ],
+  [
+   "Sanhedrin 41a",
+   "HLE Fraade",
+   "bSan 41a",
+   165
+  ],
+  [
+   "Sifrei Devarim 157",
+   "HLE Fraade",
+   "Sifre Deut 157",
+   165
+  ],
+  [
+   "Sifrei Devarim 162",
+   "HLE Fraade",
+   "Sifre Deut 162",
+   165
+  ],
+  [
+   null,
+   "HLE Fraade",
+   "Sifre Zuta Num 27:21",
+   165
+  ],
+  [
+   "Jerusalem Talmud Peah 8:7",
+   "HLE Fraade",
+   "yPeah 8.7",
+   165
+  ],
+  [
+   null,
+   "HLE Fraade",
+   "Sifre passage on 449",
+   166
+  ],
+  [
+   "Sifrei Bamidbar 82",
+   "HLE Fraade",
+   "Sifre Num 82",
+   167
+  ],
+  [
+   "Sifrei Devarim 38",
+   "HLE Fraade",
+   "Sifre Deut 38",
+   167
+  ],
+  [
+   "Tosefta Ketubot 4:7",
+   "HLE Fraade",
+   "tKet 4.7",
+   167
+  ],
+  [
+   "Mishnah Ketubot 6:5",
+   "HLE Fraade",
+   "mKet 6.5",
+   167
+  ],
+  [
+   "Mishnah Bava Batra 8:7",
+   "HLE Fraade",
+   "mBB 8.7",
+   167
+  ],
+  [
+   "Sifrei Devarim 294",
+   "HLE Fraade",
+   "Sifre Deut 294",
+   169
+  ],
+  [
+   "Bava Batra 89a",
+   "HLE Fraade",
+   "bBB 89a",
+   169
+  ],
+  [
+   "Mishnah Gittin 9:3",
+   "HLE Fraade",
+   "mGit 9:3",
+   174
+  ],
+  [
+   "Mishnah Gittin 9:3",
+   "HLE Friedman",
+   "mGit 9:3",
+   176
+  ],
+  [
+   "Mishnah Gittin 3:2",
+   "HLE Friedman",
+   "mGit 3:2",
+   177
+  ],
+  [
+   "Gittin 85b",
+   "HLE Friedman",
+   "bGit 85b",
+   178
+  ],
+  [
+   "Tosefta Bava Batra 1:4",
+   "HLE Friedman",
+   "Tosefta Bava Batra 1:4",
+   181
+  ],
+  [
+   "Tosefta Bava Batra 11:2",
+   "HLE Friedman",
+   "tBB 11:2",
+   184
+  ],
+  [
+   "Tosefta Bava Batra 11:2",
+   "HLE Goodblatt",
+   "tBB 11:2",
+   186
+  ],
+  [
+   "Mishnah Gittin 8:5",
+   "HLE Goodblatt",
+   "mGit 8:5",
+   186
+  ],
+  [
+   "Gittin 80a",
+   "HLE Goodblatt",
+   "bGit 80a",
+   186
+  ],
+  [
+   "Gittin 79b",
+   "HLE Goodblatt",
+   "bGit 79b",
+   186
+  ],
+  [
+   "Avodah Zarah 10a",
+   "HLE Goodblatt",
+   "bAZ 10a",
+   187
+  ],
+  [
+   "Pirkei Avot 3:2",
+   "HLE Goodblatt",
+   "mAvot 3:2",
+   187
+  ],
+  [
+   "Jerusalem Talmud Gittin 8:5",
+   "HLE Goodblatt",
+   "yGit 8:5, 49c",
+   189
+  ],
+  [
+   "Tosefta Gittin 6:3",
+   "HLE Goodblatt",
+   "tGit 6:3",
+   190
+  ],
+  [
+   null,
+   "HLE Goodblatt",
+   "Mekhilta deRashbi ad 19:1",
+   202
+  ],
+  [
+   "Sifrei Devarim 34",
+   "HLE Adler",
+   "Sifre Deut 34",
+   207
+  ],
+  [
+   "Mishnah Shabbat 8:3",
+   "HLE Adler",
+   "mShab 8.3",
+   208
+  ],
+  [
+   "Menachot 34b",
+   "HLE Adler",
+   "bMen 34b",
+   208
+  ],
+  [
+   "Sifrei Devarim 35",
+   "HLE Adler",
+   "Sifre Deut 35",
+   208
+  ],
+  [
+   null,
+   "HLE Adler",
+   "Sifra Lev 1:1",
+   208
+  ],
+  [
+   "Sifrei Devarim 36",
+   "HLE Adler",
+   "Sifre Deut 36",
+   208
+  ],
+  [
+   "Jerusalem Talmud Megillah 1:9",
+   "HLE Adler",
+   "yMeg 1:9",
+   208
+  ],
+  [
+   "Shabbat 103b",
+   "HLE Adler",
+   "bShab 103b",
+   208
+  ],
+  [
+   "Jerusalem Talmud Megillah 1:8",
+   "HLE Adler",
+   "yMeg 1.8",
+   214
+  ],
+  [
+   null,
+   "HLE Adler",
+   "Sifra Emor 12",
+   225
+  ],
+  [
+   "Menachot 65b",
+   "HLE Adler",
+   "bMen 65b",
+   225
+  ],
+  [
+   "Mishnah Menachot 10:3",
+   "HLE Adler",
+   "mMen 10, 3",
+   226
+  ],
+  [
+   "Menachot 65a",
+   "HLE Adler",
+   "bMen 65a",
+   226
+  ],
+  [
+   "Mishnah Chagigah 2:4",
+   "HLE Adler",
+   "mHag 2, 4",
+   226
+  ],
+  [
+   "Mishnah Tamid 5:1",
+   "HLE Adler",
+   "mTam 5.1",
+   226
+  ],
+  [
+   "Jerusalem Talmud Berakhot 1:4",
+   "HLE Adler",
+   "yBer 1.4",
+   226
+  ],
+  [
+   "Mishnah Sheviit 9:2",
+   "HLE Ben David",
+   "mShevi‘it 9:2",
+   237
+  ],
+  [
+   "Mishnah Ketubot 13:10",
+   "HLE Ben David",
+   "mKet 13:10",
+   237
+  ],
+  [
+   "Mishnah Bava Batra 3:2",
+   "HLE Ben David",
+   "mBB 3:2",
+   237
+  ],
+  [
+   "Tosefta Sanhedrin 2:3",
+   "HLE Ben David",
+   "tSan 2:3",
+   237
+  ],
+  [
+   null,
+   "HLE Ben David",
+   "Sifra BeHar 4:1",
+   237
+  ],
+  [
+   "Sanhedrin 47a",
+   "HLE Ilan",
+   "bSan 47a",
+   243
+  ],
+  [
+   "Mishnah Sanhedrin 6:5",
+   "HLE Ilan",
+   "mSan 6:5",
+   243
+  ],
+  [
+   "Tosefta Gittin 3:14",
+   "HLE Ilan",
+   "tGit 3:14",
+   243
+  ],
+  [
+   "Gittin 61a",
+   "HLE Ilan",
+   "bGit 61a",
+   244
+  ],
+  [
+   "Ketubot 103b",
+   "HLE Ilan",
+   "bKet 103b",
+   251
+  ],
+  [
+   "Sifrei Bamidbar 116",
+   "HLE Safrai",
+   "Sifre Num 116",
+   259
+  ],
+  [
+   "Mishnah Middot 1:2",
+   "HLE Safrai",
+   "mMid 1:2",
+   259
+  ],
+  [
+   null,
+   "HLE Safrai",
+   "Sifre Zuta 18:2",
+   259
+  ],
+  [
+   "Mishnah Middot 4:6",
+   "HLE Safrai",
+   "mMid 4:6",
+   261
+  ],
+  [
+   "Mishnah Yadayim 1:2",
+   "HLE Safrai",
+   "mYad 1:2",
+   261
+  ],
+  [
+   "Tosefta Yadayim 1:14",
+   "HLE Safrai",
+   "tYad 1:14",
+   261
+  ],
+  [
+   "Mishnah Berakhot 6:9",
+   "HLE Safrai",
+   "mBer 6:9",
+   261
+  ],
+  [
+   "Bava Batra 58b",
+   "HLE Safrai",
+   "bBB 58b",
+   261
+  ],
+  [
+   "Tosefta Yadayim 2:2",
+   "HLE Safrai",
+   "tYad 2:2",
+   261
+  ],
+  [
+   "Mishnah Makkot 4:7",
+   "HLE Safrai",
+   "mMak 4:7",
+   261
+  ],
+  [
+   "Tosefta Makkot 2:8",
+   "HLE Safrai",
+   "tMak 2:8",
+   261
+  ],
+  [
+   "Bereshit Rabbah 50:2",
+   "HLE Safrai",
+   "Gen Rab 50, 2",
+   262
+  ],
+  [
+   "Sifrei Devarim 325",
+   "HLE Safrai",
+   "Sifre Deut 325",
+   262
+  ],
+  [
+   "Menachot 85b",
+   "HLE Safrai",
+   "bMen 85b",
+   263
+  ],
+  [
+   "Shabbat 25b",
+   "HLE Safrai",
+   "bShab 25b",
+   263
+  ],
+  [
+   "Shabbat 108b",
+   "HLE Safrai",
+   "bShab 108b",
+   263
+  ],
+  [
+   "Moed Katan 24a",
+   "HLE Safrai",
+   "bMK 24a",
+   263
+  ],
+  [
+   "Berakhot 14b",
+   "HLE Safrai",
+   "bBer 14b",
+   264
+  ],
+  [
+   "Mishnah Chagigah 2:5",
+   "HLE Safrai",
+   "mHag 2:5, 3",
+   264
+  ],
+  [
+   "Mishnah Berakhot 9:5",
+   "HLE Safrai",
+   "mBer 9:5",
+   266
+  ],
+  [
+   "Tosefta Chagigah 3:35",
+   "HLE Safrai",
+   "tHag 3:35",
+   267
+  ],
+  [
+   "Jerusalem Talmud Chagigah 3",
+   "HLE Safrai",
+   "yHag 3:30",
+   267
+  ],
+  [
+   "Mishnah Shekalim 8:4",
+   "HLE Safrai",
+   "mShek 8:4",
+   267
+  ],
+  [
+   "Tosefta Menachot 13:19",
+   "HLE Safrai",
+   "tMen 13:19",
+   267
+  ],
+  [
+   "Tosefta Zevachim 11:17",
+   "HLE Safrai",
+   "tZev 11:17",
+   267
+  ],
+  [
+   "Tosefta Kelim 1:12",
+   "HLE Safrai",
+   "tKelim 1:12",
+   269
+  ],
+  [
+   "Sifrei Bamidbar 1",
+   "HLE Safrai",
+   "Sifre Num 1",
+   269
+  ],
+  [
+   "Pesachim 68a",
+   "HLE Safrai",
+   "bPes 68a",
+   269
+  ],
+  [
+   "Zevachim 116b",
+   "HLE Safrai",
+   "bZev 116b",
+   269
+  ],
+  [
+   "Tosefta Oholot 16:13",
+   "HLE Safrai",
+   "tOhal 16:13",
+   270
+  ],
+  [
+   "Tosefta Sanhedrin 3:4",
+   "HLE Safrai",
+   "tSan 3:4",
+   270
+  ],
+  [
+   "Jerusalem Talmud Sanhedrin 1:19",
+   "HLE Safrai",
+   "ySan 1:19",
+   270
+  ],
+  [
+   "Tosefta Tahorot 5:7",
+   "HLE Safrai",
+   "tToh 5:7",
+   271
+  ],
+  [
+   "Mishnah Shekalim 8:2",
+   "HLE Safrai",
+   "Mishnah Sheqalim 8:2",
+   271
+  ],
+  [
+   "Mishnah Yoma 4:6",
+   "HLE Safrai",
+   "mYoma 4:6",
+   272
+  ],
+  [
+   "Mishnah Yadayim 4:7",
+   "HLE Safrai",
+   "mYad 4:7",
+   274
+  ],
+  [
+   "Mishnah Oholot 7:1",
+   "HLE Safrai",
+   "mOhal 7:1",
+   275
+  ],
+  [
+   "Mishnah Oholot 15:8",
+   "HLE Safrai",
+   "mOhal 15:8",
+   275
+  ],
+  [
+   "Mishnah Oholot 17:5",
+   "HLE Safrai",
+   "mOhal 17:5",
+   275
+  ],
+  [
+   "Arakhin 14a",
+   "HLE Safrai",
+   "bArak 14a",
+   275
+  ],
+  [
+   "Mishnah Parah 8:9",
+   "HLE Safrai",
+   "mPara 8:9",
+   276
+  ],
+  [
+   "Mishnah Parah 8:11",
+   "HLE Safrai",
+   "mPara 8:11",
+   276
+  ],
+  [
+   "Mishnah Parah 8:10",
+   "HLE Safrai",
+   "mPara 8:10",
+   276
+  ],
+  [
+   "Mishnah Parah 6:5",
+   "HLE Safrai",
+   "m.Para 6:5",
+   276
+  ],
+  [
+   "Yoma 31a",
+   "HLE Safrai",
+   "b Yoma 31a",
+   277
+  ],
+  [
+   "Tosefta Berakhot 5:29",
+   "HLE Safrai",
+   "tBer 5:29",
+   278
+  ],
+  [
+   "Jerusalem Talmud Berakhot 8:5",
+   "HLE Safrai",
+   "yBer 8:5, 12b",
+   278
+  ],
+  [
+   "Berakhot 43b",
+   "HLE Safrai",
+   "bBer 43b",
+   278
+  ],
+  [
+   "Mishnah Berakhot 8:2",
+   "HLE Safrai",
+   "mBer 8:2",
+   279
+  ],
+  [
+   "Mishnah Sheviit 7:1",
+   "HLE Stiebel",
+   "mShevi’it 7:1",
+   286
+  ],
+  [
+   null,
+   "HLE Stiebel",
+   "yHallah 60b",
+   286
+  ],
+  [
+   "Mishnah Terumot 11:9",
+   "HLE Stiebel",
+   "mTer 11:9",
+   286
+  ],
+  [
+   "Mishnah Kelim 13:9",
+   "HLE Stiebel",
+   "mKelim 13:9, 11",
+   291
+  ],
+  [
+   "Tosefta Kelim 6:17",
+   "HLE Stiebel",
+   "tKelim 6:17",
+   291
+  ],
+  [
+   "Pesachim 31b",
+   "HLE Stiebel",
+   "bPes 31b",
+   291
+  ],
+  [
+   "Ketubot 54a",
+   "HLE Stiebel",
+   "bKet 54a",
+   291
+  ],
+  [
+   "Shabbat 35b",
+   "HLE Stiebel",
+   "bShab 35b",
+   292
+  ],
+  [
+   "Pesachim 42a",
+   "HLE Stiebel",
+   "bPes 42a",
+   293
+  ],
+  [
+   "Tosefta Shabbat 6:14",
+   "HLE Stiebel",
+   "tShab 6:14",
+   293
+  ],
+  [
+   "Tosefta Bava Kamma 10:9",
+   "HLE Stiebel",
+   "tBK 10:9",
+   293
+  ],
+  [
+   "Tosefta Bava Metzia 8:30",
+   "HLE Stiebel",
+   "tBM 8:30",
+   293
+  ],
+  [
+   null,
+   "HLE Stiebel",
+   "yBB 13:2",
+   293
+  ],
+  [
+   "Kiddushin 62a",
+   "HLE Stiebel",
+   "bKidd 62a",
+   296
+  ],
+  [
+   null,
+   "HLE Stiebel",
+   "Avot de-Rabbi Nathan A 30:5",
+   296
+  ],
+  [
+   "Jerusalem Talmud Sotah 9:11",
+   "HLE Stiebel",
+   "ySot 9:11",
+   299
   ]
  ]
 }
