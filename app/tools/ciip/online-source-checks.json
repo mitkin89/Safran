@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-02",
+  "iip_repository": "https://github.com/Brown-University-Library/iip-texts",
+  "iip_revision": "0b7dc8358ccdfd0c9391f049da4839fbd91c26e5",
+  "records": [
+    {
+      "entry": "CIIP 2",
+      "iip": "jeru0598",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0598.xml",
+      "sha256": "ca1d7996a629577d4c32feda9c36881c231c6553c116beaaa08bd9e5a0886a5d",
+      "identity": "Two Temple balustrade warning tablets; Jerusalem; same Greek legal warning, including Istanbul and Jerusalem witnesses."
+    },
+    {
+      "entry": "CIIP 2",
+      "iip": "jeru0599",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0599.xml",
+      "sha256": "667c8df1c809527d74513f95af8c6d2b628239733fe6ef2230d6dd726e3a788a",
+      "identity": "Two Temple balustrade warning tablets; Jerusalem; same Greek legal warning, including Istanbul and Jerusalem witnesses."
+    },
+    {
+      "entry": "CIIP 5",
+      "iip": "jeru0309",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0309.xml",
+      "sha256": "7044c03a42b9ffbf719d207e9211c8ca2abda12512e73ec15545012bcc9ea7a4",
+      "identity": "Temple Mount stone bearing the place-of-trumpeting inscription."
+    },
+    {
+      "entry": "CIIP 9",
+      "iip": "jeru0591",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0591.xml",
+      "sha256": "f6287734009df5376f50ef3746431424d977eb5d397d1a1fb7a947756f6ca28f",
+      "identity": "Theodotos son of Vettenus synagogue dedication in Jerusalem."
+    },
+    {
+      "entry": "CIIP 602",
+      "iip": "unkn0136",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/unkn0136.xml",
+      "sha256": "b7e0ff2246aae16f2e9920cc3cc86cc60509f337cc47cf561240b31f88832ec8",
+      "identity": "Aramaic epitaph naming the reburied bones of Uzziah, king of Judah."
+    },
+    {
+      "entry": "CIIP 1277",
+      "iip": "caes0043",
+      "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/caes0043.xml",
+      "sha256": "2e6f5bba72042c0b7d585e3034e8f4a41fa35057bfc977cedb7060290f1d1e84",
+      "identity": "Pontius Pilatus, prefect of Judaea, Tiberieum dedication from Caesarea."
+    }
+  ],
+  "volume_source": "https://www.degruyterbrill.com/serial/ciip-b/html",
+  "notes": [
+    "IIP current public search endpoint returned HTTP 405; former Brown viewer redirected to institutional authentication. Links therefore use reviewed public EpiDoc records at the fixed source revision.",
+    "Cross-corpus references in Safran may be bibliographic comparisons, not equivalent objects. They are never automatically inherited.",
+    "No inscription text, translation or commentary retained.",
+    "Cambridge JIGRE publisher excerpt visually checked: its last page is page 10, entry 6; linked only to selected entries 3 and 6, not entry 7."
+  ]
+}
