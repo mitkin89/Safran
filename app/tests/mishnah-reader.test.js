@@ -4,7 +4,7 @@ test('Main-reader manuscripts retain original chapter/unit numbering and correct
  const root={addEventListener(){}},sandbox={window:{},document:{addEventListener(){}},addEventListener(){},localStorage:{getItem(){return null;}}};
  for(const file of ['mishnah-textcrit-data.js','library-mishnah-textcrit.js','library-mishnah-reader.js'])vm.runInNewContext(fs.readFileSync(require.resolve('../'+file),'utf8'),sandbox);
  const d=sandbox.window.MISHNAH_TEXTCRIT,module=sandbox.window.LibraryMishnahReader,g={title:'Mishnah Berakhot',cats:['Mishnah']},entries=module.entries(g);
- assert.equal(entries.length,3);assert.equal(module.entries({title:'Genesis'}).length,0);
+ assert.equal(entries.length,2);assert.ok(!entries.some(e=>e.mishnahWitness==='K'),'Kaufmann ohne Punktierung nicht mehr als Spalte');assert.equal(module.entries({title:'Genesis'}).length,0);
  let loads=0;const ui=module.create({$:()=>root,esc:s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'),getView:()=>null,load:async()=>{loads++;return d;}});
  for(const entry of entries){
   const doc=await ui.read(entry),units=d.witnesses[entry.mishnahWitness].units;

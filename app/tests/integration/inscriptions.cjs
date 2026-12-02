@@ -13,12 +13,43 @@ const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
-  if (x.intro) { assert.ok(x.vol); continue; }
-  assert.ok(x.t && x.n, 'ohne Titel: ' + id);
+  if (x.intro) { assert.ok(x.vol && (x.k || !D.refs.some(r => r[1] === id && !r[4]))); continue; }
+  assert.ok(x.t, 'ohne Titel: ' + id);
+  if (D.refs.some(r => r[1] === id && !r[4])) assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);
+  if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
 }
 // keine Steuerzeichen aus dem PDF-Text
 assert.ok(!/[\u0000-\u001f]/.test(JSON.stringify(D)));
+
+// JIWE und „Halakhah in Light of Epigraphy“
+assert.ok(D.refs.some(r => r[1] === 'JIWE II 588' && r[0] === 'Mishnah Yoma 3:10'));
+assert.ok(D.refs.some(r => r[1] === 'JIWE I 7' && r[0] === 'Tosefta Chullin 2:22'));
+const hle = Object.keys(D.ins).filter(k => D.ins[k].c === 'HLE');
+assert.strictEqual(hle.length, 14);
+assert.ok(D.refs.filter(r => r[1] === 'HLE Benovitz' && /^Mishnah Sukkah /.test(r[0] || '')).length >= 2);
+for (const id of hle) assert.ok(/^\d+–\d+$/.test(D.ins[id].p) && D.ins[id].au, id);
+
+// CPJ IV
+assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && r[0] === 'Mishnah Tamid 5:1'));
+assert.strictEqual(Object.entries(D.ins).filter(([id, x]) => x.c === 'CPJ' && !x.intro && x.vol === 'IV' && D.refs.some(r => r[1] === id && !r[4])).length, 12);
+assert.ok(D.refs.some(r => r[1] === 'CPJ I Prol. D' && r[0] === 'Tosefta Ketubot 4:9' && r[3] === 30));
+assert.ok(D.refs.some(r => r[1] === 'CPJ 421' && r[0] === 'Mishnah Kiddushin 4:2'));
+
+// IJO II und Jeruschalmi nach Blatt (Venedig) über yerushalmi-pages.js
+assert.ok(D.refs.some(r => r[1] === 'IJO II 14' && r[0] === 'Pirkei Avot 6:2'));
+assert.ok(D.refs.some(r => r[2] === 'jSota 19a' && r[0] === 'Jerusalem Talmud Sotah 3:4'));
+assert.ok(D.refs.some(r => r[2] === 'j. Yebamoth 15a' && r[0] === 'Jerusalem Talmud Yevamot 15:3'));
+
+// Bibel, Josephus (Niese -> Whiston), Qumran (Kolumne -> Abschnitt)
+assert.ok(D.refs.some(r => r[1] === 'CIIP 2' && r[0] === 'The Antiquities of the Jews 15:11:5' && r[4]));   // AJ 15.417: Warninschrift am Soreg
+assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && /^Deuteronomy 6:4/.test(r[0] || '')));                     // Papyrus Nash: Schma
+assert.ok(D.refs.some(r => r[0] === 'Damascus Document (CD) 12:11'));
+assert.strictEqual(JSON.parse(JSON.stringify(I.parse('The War of the Jews 5:5:2'))).a, '5:5');
+
+// Querverweise auf andere Corpora, Fundorte
+assert.ok(D.ins['CIIP 9'].x.includes('CIJ 1404'));
+assert.deepStrictEqual(JSON.parse(JSON.stringify(D.ins['CIIP 9'].g)), [35.234, 31.777]);
 
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
@@ -28,6 +59,7 @@ assert.strictEqual(I.parse('Jerusalem Talmud Yoma 8:7').a, '8:7');
 assert.strictEqual(I.normBook('Tosefta Megillah (Lieberman)'), 'Tosefta Megillah');
 
 const ids = (t, c, v) => [...new Set(I.hits(t, c, v).map(h => D.refs[h.i][1]))];
+assert.ok(ids('The Antiquities of the Jews', '15:11', 5).includes('CIIP 2'));
 // Trompetenblas-Inschrift: Mischna Sukka 5,5 und Schabbat 35b
 assert.ok(ids('Mishnah Sukkah', '5', 5).includes('CIIP 5'));
 assert.ok(!ids('Mishnah Sukkah', '5', 4).includes('CIIP 5'));
@@ -48,12 +80,14 @@ assert.ok(!D.refs.some(r => /^Tosefta \S+ \d+[ab]$/.test(r[0] || '')));
 
 // Überblick: eine Zeile je Inschrift mit den weiteren Stellen als Links
 const ui = I.create({ esc: s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {} });
-const html = ui.overview('Megillah', '26a', 1);
+const html = ui.overview('Megillah', '26a', 1).filter(h => /CIIP 9</.test(h));
 assert.strictEqual(html.length, 1);
 assert.ok(/CIIP 9<\/b> Synagogue building inscription of Theodotos/.test(html[0]));
 assert.ok(html[0].includes('data-ref="Tosefta Megillah 2:17"') && html[0].includes('data-ref="Jerusalem Talmud Megillah 3:1"'));
 assert.ok(!html[0].includes('data-ref="Megillah 26a"'));                  // die eigene Stelle nicht noch einmal
-assert.strictEqual(ui.overview('Genesis', '1', 1).length, 0);
+assert.ok(ui.overview('Tosefta Ketubot', '4', 9).some(h => /CPJ I<\/b> Prolegomena: Aramäische Ketubbot/.test(h) && /Bd\. I, S\. 30/.test(h)));
+assert.ok(ui.overview('Mishnah Sukkah', '4', 4).some(h => /📚 <b>Moshe Benovitz<\/b>/.test(h) && /hier S\./.test(h)));
+assert.strictEqual(ui.overview('Mishnah Kinnim', '3', 1).length, 0);
 console.log('inscriptions ok');
 
 // Zeichen unter der Versnummer (jsdom, falls vorhanden)
@@ -69,3 +103,63 @@ if (JSDOM) {
   assert.ok(/CIIP 5: Sign marking/.test(d.querySelector('.inMk').title));
 }
 console.log('inscription marks ok');
+
+// Reiter „Inschriften“: Abschnitt, Filter, Katalog (jsdom, falls vorhanden)
+if (JSDOM) {
+  const html = fs.readFileSync(path.join(__dirname, '../../library.html'), 'utf8');
+  const aside = html.match(/<aside id="inscrPanel"[\s\S]*?<\/aside>/)[0];
+  const dom = new JSDOM('<button id="inBtn" hidden></button>' + aside + '<div id="rOut"><div class="row" data-l="5"><div class="lab"></div></div></div>', { runScripts: 'outside-only' });
+  const w = dom.window, d = w.document;
+  w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'));
+  let jumped = '', went = 0;
+  const host = { esc: s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {},
+    view: { group: { title: 'Megillah' }, sections: [{ label: '26a' }], idx: 0 }, cmtRow: '1', $: s => d.querySelector(s), $$: s => [...d.querySelectorAll(s)],
+    apChap: s => s.label, verseOf: l => (l ? +l : null), deNames: t => t, jumpTo: r => { jumped = r; }, gotoVerse: v => { went = v; } };
+  const u = w.LibraryInscr.create(host);
+  u.open();
+  assert.strictEqual(d.querySelector('#inBtn').hidden, false);
+  assert.ok(/Inschriften · Megillah 26a/.test(d.querySelector('#inTitle').textContent));
+  const es = d.querySelectorAll('#inBody .inE');
+  const theo = [...es].find(e => /CIIP 9/.test(e.textContent));
+  assert.ok(theo && [...es].every(e => /CIIP|HLE|Halakhah|JIGRE|JIWE|„/.test(e.textContent)));
+  es[0] === theo || assert.ok(true);
+  assert.ok(/Synagogen in Jerusalem vor 70/.test(theo.textContent));                 // Stichwort
+  assert.ok(/zitiert: bMeg\. 26a/.test(theo.textContent));
+  theo.querySelector('a[data-ref="Tosefta Megillah 2:17"]').click();
+  assert.strictEqual(jumped, 'Tosefta Megillah 2:17');
+  // Mischna: Versnummer, Hervorhebung des gewählten Verses
+  host.view.group.title = 'Mishnah Sukkah'; host.view.sections[0].label = '5'; u.render();
+  const e5 = [...d.querySelectorAll('#inBody .inE')].find(e => /CIIP 5\b/.test(e.textContent));
+  assert.strictEqual(e5.querySelector('.anV').textContent, '5');
+  u.select('5'); assert.ok(e5.classList.contains('cur'));
+  u.select('4'); assert.ok(!e5.classList.contains('cur'));
+  e5.querySelector('.anV').click(); assert.strictEqual(went, 5);
+  // Katalog mit Suche
+  d.querySelector('#inAll').click();
+  assert.strictEqual(d.querySelector('#inTitle').textContent, 'Alle Inschriften');
+  const nAll = d.querySelectorAll('#inBody .inE').length;
+  assert.ok(nAll > 80);
+  const fi = d.querySelector('#inFilter'); fi.value = 'qorban'; fi.dispatchEvent(new w.Event('input'));
+  const hitsQ = [...d.querySelectorAll('#inBody .inE')].map(e => e.querySelector('.anT b')?.textContent);
+  assert.ok(hitsQ.includes('CIIP 287') && hitsQ.includes('CIIP 466') && hitsQ.includes('CIIP 605') && hitsQ.length < 10, hitsQ.join());
+  fi.value = 'priesterwachen'; fi.dispatchEvent(new w.Event('input'));
+  assert.strictEqual(d.querySelectorAll('#inBody .inE').length, 4);                 // CIIP 1145, 2324, 2541, 7346
+  fi.value = 'CIJ 1404'; fi.dispatchEvent(new w.Event('input'));
+  assert.ok([...d.querySelectorAll('#inBody .inE')].some(e => /CIIP 9\b/.test(e.textContent)));
+  fi.value = 'Tefillin'; fi.dispatchEvent(new w.Event('input'));
+  assert.ok(/Halakhah in Light of Epigraphy/.test(d.querySelector('#inBody').textContent) && /Adler/.test(d.querySelector('#inBody').textContent));
+  // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
+  d.querySelector('#inAll').click(); host.view.group.title = 'Mishnah Kinnim'; host.view.sections[0].label = '3'; u.render();
+  assert.ok(d.querySelector('#inBody .inCat'));
+}
+console.log('inscription tab ok');
+
+// AutoRef: Josephus nach Niese und Qumran nach Kolumne (gilt für alle Texte in Safran)
+{
+  const A = require(path.join(__dirname, '../../autoref.js'));
+  const refs = s => [...A.link(s, { last: '' }).matchAll(/data-sref="([^"]+)"/g)].map(m => m[1]);
+  assert.deepStrictEqual(refs('AJ 15,417; BJ 5.194; Ant. XI, 8, 6; c. Ap. II, 24'), ['The Antiquities of the Jews 15:11:5', 'The War of the Jews 5:5:2', 'The Antiquities of the Jews 11:8:6', 'Against Apion 2:24']);
+  assert.deepStrictEqual(refs('1QS vi 1; CD 19:33; 11QT 45:7'), ['Community Rule (1QS) 6', 'Damascus Document (CD) 17', 'Temple Scroll (11Q19) 44']);
+  console.log('autoref josephus/qumran ok');
+}

@@ -1,0 +1,15 @@
+// Bibel- und Apokryphenstellen in Zeilen finden (AutoRef aus Safran). Eingabe: JSON-Liste von Zeilen; Ausgabe: JSON [[Zeilennr, Ref, Text], …]
+const fs = require('fs'), path = require('path');
+const A = require(path.join(__dirname, '../../autoref.js'));
+const BIBLE = new Set(['Genesis','Exodus','Leviticus','Numbers','Deuteronomy','Joshua','Judges','I Samuel','II Samuel','I Kings','II Kings','Isaiah','Jeremiah','Ezekiel','Hosea','Joel','Amos','Obadiah','Jonah','Micah','Nahum','Habakkuk','Zephaniah','Haggai','Zechariah','Malachi','Psalms','Proverbs','Job','Song of Songs','Ruth','Lamentations','Ecclesiastes','Esther','Daniel','Ezra','Nehemiah','I Chronicles','II Chronicles',
+  'The Book of Maccabees I','The Book of Maccabees II','Book of Tobit','Book of Judith','Ben Sira','The Wisdom of Solomon','Das Buch Baruch','Das Buch Henoch']);
+const lines = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), out = [];
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+lines.forEach((l, i) => {
+  const h = A.link(esc(l), { last: '' });
+  for (const m of h.matchAll(/<a [^>]*data-sref="([^"]+)"[^>]*>([^<]*)<\/a>/g)) {
+    const ref = m[1].replace(/&amp;/g, '&'), book = ref.replace(/\s+[\d:ab\-–,]+$/, '');
+    if (BIBLE.has(book)) out.push([i, ref, m[2].replace(/&amp;/g, '&')]);
+  }
+});
+fs.writeFileSync(process.argv[3], JSON.stringify(out));

@@ -21,7 +21,6 @@
     <div id="tabbar"></div>
     <button id="togglePanel" title="Bücherliste ein-/ausblenden (Cmd+B)">☰<span class="bl">Bücher</span></button>
     <button id="syncBtn" title="Gleichlauf: Blättern im ersten Fenster blättert im zweiten mit (für Parallelstellen)" aria-pressed="false">⇅<span class="bl">Gleichlauf</span></button>
-    <button id="splitBtn" title="Zweites Lesefenster rechts ein-/ausblenden – so bleibt das erste Buch offen">⧉<span class="bl">Zweites Fenster</span></button>
     <button id="closePane" title="Dieses Fenster schließen" hidden>✕ Schließen</button>
     <details id="moreMenu">
       <summary title="Weitere Funktionen">⋯</summary>
@@ -98,8 +97,10 @@
                 <button id="bavliIlBtn" title="Goldschmidt und Pinner: geprüfte Wortzuordnungen und getrennt gekennzeichnete Vorschläge für Berachot 2a–10b" hidden>Wortzuordnung · Test</button>
                 <button id="tpBtn" title="Themen (Sefaria Topics) zu diesem Abschnitt" hidden>🏷<span class="bl">Themen</span></button>
                 <button id="anBtn" title="Altorientalische Parallelen zum Kapitel (The Context of Scripture, ANET)" hidden>🏛<span class="bl">ANET</span></button>
+                <button id="inBtn" title="Inschriften und Papyri, deren Edition diesen Abschnitt nennt (CIIP, JIGRE, JIWE, CPJ), Beiträge aus „Halakhah in Light of Epigraphy“ und Katalog" hidden>🪨<span class="bl">Inschriften</span></button>
                 <button id="mapBtn" title="Karte: Orte in diesem Kapitel" hidden>🗺<span class="bl">Karte</span></button>
                 <span class="spacer"></span>
+                <button id="splitBtn" title="Zweites Lesefenster rechts ein-/ausblenden – so bleibt das erste Buch offen">⧉<span class="bl">Zweites Fenster</span></button>
                 <button id="rResearchBtn" title="Gewählte Edition und Zeilen in ein Quellenblatt übernehmen">＋ Quellenblatt</button>
                 <button id="dispBtn" title="Anzeige, Fußnoten, Schrift, Export">⚙<span class="bl">Anzeige</span></button>
               </div>
@@ -495,6 +496,12 @@
     <div id="anBody"></div>
   </aside>
 
+  <aside id="inscrPanel" hidden>
+    <div class="lhead"><b id="inTitle">Inschriften</b><button id="inAll" class="wholeBtn" type="button" title="Katalog aller Einträge aus CIIP, JIGRE, JIWE, CPJ und „Halakhah in Light of Epigraphy“">Alle Inschriften</button><button id="inMap" class="anFs" type="button" title="Fundorte der angezeigten Einträge auf der Karte zeigen">🗺</button><button id="inFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="inFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="inClose" title="Schließen">✕</button></div>
+    <input id="inFilter" type="search" placeholder="Filtern …">
+    <div id="inBody"></div>
+  </aside>
+
   <aside id="formsPanel" hidden>
     <div class="lhead"><b>Wortkarte</b><span class="fmTools"><button id="fmBack" type="button" title="Zurück" disabled>←</button><button id="fmFwd" type="button" title="Vor" disabled>→</button><button id="fmSm" type="button" title="Schrift kleiner">A−</button><button id="fmBg" type="button" title="Schrift größer">A+</button><button id="fmWide" type="button" title="Breiter / schmaler">⇔</button><button id="fmClose" type="button" title="Schließen (Esc)">✕</button></span><div id="fmFind" hidden><input id="fmFindIn" type="text" placeholder="In der Wortkarte suchen …" autocomplete="off" spellcheck="false"><span id="fmFindN" class="muted" aria-live="polite"></span><button id="fmFindPrev" type="button" title="Vorheriger Treffer">▲</button><button id="fmFindNext" type="button" title="Nächster Treffer">▼</button><button id="fmFindX" type="button" title="Suche schließen (Esc)">✕</button></div></div>
     <div id="fmHead"></div>
@@ -645,6 +652,8 @@
   <script src="versemap.js"></script>
   <script src="graetz-pages.js"></script>
   <script src="yerushalmi-pages.js"></script>
+  <script src="josephus-niese.js"></script>
+  <script src="qumran-cols.js"></script>
   <script src="autoref.js"></script>
   <script src="map/places.js"></script><script src="map/borders.js"></script><script src="map/hi/meta.js"></script>
 <script src="map/routes.js"></script>

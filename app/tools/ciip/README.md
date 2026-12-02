@@ -9,12 +9,32 @@ Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die di
   in den folgenden Zeilen), bzw. der Einleitung zu einem Ort (Kolumnentitel `Introduction`). Ort und Seite stammen aus
   den Kolumnentiteln.
 - **JIGRE** (Horbury/Noy): von Hand aus dem Register „Hebrew and Aramaic“ übernommen.
+- **CPJ I–III** (Tcherikover/Fuks): kein rabbinisches Register; die Stellen aus den Prolegomena (nach Thema, mit Seite) und aus
+  den Kommentaren zu CPJ 138, 143, 144, 421, 473, 479, 519 von Hand.
+- **CPJ IV** (Hacham/Ilan 2020): von Hand aus dem Register „Rabbinic literature“ (16 Stellen zu 12 Dokumenten).
+- **IJO II** (Ameling): kein rabbinisches Register; zwei Inschriften (II 14, 229) und elf Themen der Kapitel-Einleitungen von Hand.
+  IJO I nennt keine rabbinischen Stellen.
+- **JIWE I–II** (Noy): kein Stellenregister; die fünf Stellen in den Kommentaren von Hand (JIWE I 7, 121; II 561, 588).
+- **Halakhah in Light of Epigraphy** (2011): Aufsatzband ohne Register; `build.py` liest `hle.txt` und ordnet jede
+  Stelle über die Seitenzahl dem Beitrag zu (Seitenanfänge aus dem Inhaltsverzeichnis), je Beitrag und Stelle einmal.
+
+Jeruschalmi-Stellen mit Blatt (Venedig = Krotoschin) werden über `app/yerushalmi-pages.js` in Kapitel:Halacha umgesetzt.
+
+Weitere Stellen (in den Daten mit 1 im fünften Feld markiert):
+- **Bibel und Apokryphen:** in CIIP und HLE über Safrans AutoRef (`autoref_bible.cjs`), in CPJ IV aus dem Register „Literary sources“.
+- **Josephus:** Niese-Paragraphen („AJ 15.417“) über `app/josephus-niese.js` (aus den Paragraphenzahlen im Clementz-Text) in Whistons
+  Buch:Kapitel:Abschnitt; dreiteilige Angaben gelten als Whiston.
+- **Qumran:** Kolumne bzw. Fragment über `app/qumran-cols.js` (aus den ETCBC-Daten, `tools/dss/cols.py`) in den Abschnitt des Safran-Buchs.
 
 Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
 Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Kapitel), Midrasch `Bereshit Rabbah a:b` usw.
 `T. Nazir 52a` (mit Blatt) ist Bavli. Jeruschalmi-Stellen nur mit Blatt (`jSota 19a`) bleiben unverlinkt.
 
 Aufruf: `python3 build.py <Ordner>` mit den Textdateien `jerusalem1.txt jerusalem2.txt middlecoast.txt southcoast.txt
-idumea1.txt idumea2.txt galil1.txt galil2.txt` (die PDFs sind nicht im Repository).
+idumea1.txt idumea2.txt galil1.txt galil2.txt hle.txt` (die PDFs sind nicht im Repository).
 
-Stand: 178 Verweise (162 verlinkt) zu 72 Inschriften, 16 Orts-Einleitungen und 12 JIGRE-Nummern.
+Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten aus Orts-Einleitungen, die der vorangehenden
+Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
+Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
+
+Stand: 1917 Verweise (1888 verlinkt) zu 469 Einträgen; davon 323 Einträge nur mit Bibel-, Josephus- oder Qumran-Stellen.
