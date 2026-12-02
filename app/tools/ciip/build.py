@@ -772,7 +772,20 @@ GMAN={'caesarea':(34.89,32.50),'sepphoris':(35.28,32.75),'tiberias':(35.54,32.79
  'gophna':(35.21,31.96),'bethennim':(35.13,31.56),'turrisader':(35.23,31.70),'sycamina':(34.99,32.82),
  'edfu':(32.875,24.98),'herakleopolis':(30.94,29.08),'sadaleionherakleopolitenome':(30.94,29.08),'phnebieusherakleopolitenome':(30.94,29.08),'alexandria':(29.92,31.20),'elibrahimiyaalexandria':(29.92,31.21),
  'athribis':(31.19,30.47),'leontopolis':(31.33,30.29),'telleylahudiya':(31.33,30.29),'tellelyahudiya':(31.33,30.29),'hierakonpolis':(32.78,25.10),'theben':(32.65,25.70),'thebes':(32.65,25.70),
- 'philadelphia':(31.07,29.45),'trikomia':(30.84,29.31),'fayum':(30.84,29.31),'nordfayum':(30.84,29.45),'northfayum':(30.84,29.45),'akoriskomehermopolitenome':(30.82,28.23),'aphrodisias':(28.72,37.71)}
+ 'philadelphia':(31.07,29.45),'trikomia':(30.84,29.31),'fayum':(30.84,29.31),'nordfayum':(30.84,29.45),'northfayum':(30.84,29.45),'akoriskomehermopolitenome':(30.82,28.23),'aphrodisias':(28.72,37.71),
+ # nachgetragen (ungefähre Lage nach Karte; nur sicher zuzuordnende Orte)
+ 'eleutheropolis':(34.90,31.61),'hhesheq':(35.25,33.00),'bethloya':(34.93,31.53),'castrasamaritanorum':(34.96,32.80),'telyonah':(34.74,31.87),
+ 'orhaner':(34.60,31.56),'einfattir':(35.09,31.62),'khjuhzum':(35.24,31.68),'roglit':(34.98,31.69),'tellavnin':(34.88,31.64),'sdemoshe':(34.84,31.62),
+ 'khzaaquqa':(34.95,31.60),'khelmuraq':(34.98,31.52),'heitun':(34.93,31.50),'capharorsa':(35.07,31.43),'telkerioth':(35.13,31.30),'yarma':(34.98,31.71),
+ 'nahalnevallat':(34.95,31.95),'khelaujaelfauqa':(35.45,31.95),'elaleiliyat':(35.46,31.85),'pimasoba':(35.17,33.06),'khkarkara':(35.15,33.04),
+ 'shavzion':(35.09,32.98),'hammatha':(35.67,32.68),'demerdashnearheliopolis':(31.31,30.08),'tiberiaspalestine':(35.54,32.79),
+ 'gabbaryalexandria':(29.88,31.19),'hadraalexandrianecropolis':(29.93,31.21),'einfatir':(35.09,31.62),'damon':(35.19,32.87),'hadraalexandria':(29.93,31.21),'aquileia':(13.37,45.77),'taranto':(17.24,40.47),'romecatacombofsspietromarcellino':(12.55,41.88)}
+# IJO II: die Edition ordnet nach Landschaften; Fundort aus der FO-Zeile bzw. der Edition (nur eindeutige)
+GINS={'IJO II 13':(27.96,40.97),'IJO II 15':(28.72,37.71),'IJO II 19':(28.72,37.71),'IJO II 20':(28.34,37.27),'IJO II 22':(27.58,37.28),'IJO II 24':(28.62,36.83),
+ 'IJO II 26':(28.32,37.91),'IJO II 29':(27.84,37.86),'IJO II 48':(27.43,38.61),'IJO II 63':(28.04,38.49),'IJO II 64':(28.04,38.49),'IJO II 68':(28.04,38.49),
+ 'IJO II 71':(28.04,38.49),'IJO II 92':(28.04,38.49),'IJO II 113':(28.04,38.49),'IJO II 131':(28.04,38.49),'IJO II 146':(27.98,38.22),'IJO II 148':(1.25,41.12),
+ 'IJO II 151':(29.25,41.10),'IJO II 152':(31.75,40.73),'IJO II 166':(34.62,40.02),'IJO II 170':(29.86,38.65),'IJO II 173':(29.40,38.68),'IJO II 174':(29.90,38.70),
+ 'IJO II 178':(12.50,41.90),'IJO II 186':(29.85,38.33),'IJO II 191':(29.13,37.93),'IJO II 211':(29.98,39.42)}
 def _geo(site):
   if not site: return None
   base=site.split('(')[0]; alts=re.findall(r'\(([^)]*)\)',site)
@@ -833,7 +846,7 @@ for k,v in INS.items():
   elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
-  g=_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None
+  g=GINS.get(k) or (_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None)
   if g: ins[k]['g']=[round(g[0],3),round(g[1],3)]
   if CROSS.get(k): ins[k]['x']=sorted(CROSS[k],key=lambda z:(z.split()[0],[int(t) if t.isdigit() else 0 for t in z.split()[1:]]))
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
