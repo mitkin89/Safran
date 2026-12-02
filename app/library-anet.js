@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
     if (data()) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
     return loading;
   }
   // Kapitel des aktuellen Abschnitts: „Genesis 1“ oder null (nur Bücher des Tanach mit Kapitelzählung)
@@ -49,7 +49,12 @@ function create(host) {
     'Cyl.': 'Zylinder', 'Col.': 'Kolumne', 'Rs.': 'Rückseite', 'Vs.': 'Vorderseite',
   };
   const SIG_RE = new RegExp('(^|[\\s(;,·])(' + Object.keys(SIGLA).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?=[\\s\\d.,;)]|$)', 'g');
-  const abbrHtml = txt => esc(txt).replace(SIG_RE, (m0, pre, k) => `${pre}<abbr title="${esc(I18N.t(SIGLA[k]))}">${k}</abbr>`);
+  const abbrHtml = txt => esc(txt).replace(SIG_RE, (m0, pre, k) => `${pre}<abbr title="${esc(sigT(k))}">${k}</abbr>`);
+  // Englische Oberfläche: eigene Stichwörter, Arten und Siglen-Erklärungen aus anet-en.js
+  const EN = () => (I18N.lang !== 'de' && window.ANET_EN) || null;
+  const kwT = w => (w && EN()?.kw[w]) || w || '';
+  const kindT = w => (w && EN()?.kind[w]) || w || '';
+  const sigT = k => EN()?.sig[k] || SIGLA[k];
   const marke = m => !m || m === 'keine' ? '' : m; // „keine“ = der Randverweis nennt keine Stelle im Text
   const markeText = m => { m = marke(m); const n = /^\((\d+)\)$/.exec(m); return n ? I18N.t('Stelle {}', n[1]) : m; };
   // Fundstelle als Teile mit Erklärung beim Darüberfahren; where() liefert dieselbe Angabe als Text (zum Kopieren)
@@ -107,7 +112,7 @@ function create(host) {
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
     $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
-      + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(e[7] || '')}</span>${e[8] ? ` <span class="anA">${esc(e[8])}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
+      + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
   // Verlauf für „← Zurück“ (Kapitel → TUAT-Katalog → COS-Text → …)
   const nav = [];
@@ -143,7 +148,7 @@ function create(host) {
     const bib = `${bookDe(key.slice(0, sp))} ${key.slice(sp + 1)}${vs ? (I18N.lang === 'de' ? ',' : ':') + vs : ''}`;
     return `${bib} – COS ${m.e[2]} (${d[0]}), ${where(m.e).replace(/ · /g, ', ')}${d[3] ? '; ANET ' + d[3] : ''}${tuRefs(m.e[2]).map(([t]) => '; ' + tuWhere(t)).join('')}`;
   }
-  const head = (m, cp) => `<span class="anS2">${esc(m.e[7] || '')}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(m.e[8])}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
+  const head = (m, cp) => `<span class="anS2">${esc(kwT(m.e[7]))}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(m.e[8]))}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
   const docLine = (id) => { const d = docOf(id); return `<b>COS ${esc(id)}</b> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
   const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
@@ -184,7 +189,7 @@ function create(host) {
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
     const q = qChap.toLowerCase();
     let list = entries(key, only ? v : null), tlist = tuEntries(key, only ? v : null);
-    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
+    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
     if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], t[3], t[4], 'tuat'].join(' ').toLowerCase().includes(q); });
     const arts = new Map(); for (const e of list) if (e[8]) arts.set(e[8], (arts.get(e[8]) || 0) + 1);
     if (art && !arts.has(art)) art = '';
@@ -193,7 +198,7 @@ function create(host) {
     const wb = $('#anWhole'); wb.hidden = v == null; wb.textContent = I18N.t(only ? 'Ganzes Kapitel' : 'Nur V. {}', v ?? ''); wb.title = I18N.t(only ? 'Alle Parallelen des Kapitels zeigen' : 'Nur die Parallelen dieses Verses zeigen');
     const tuHtml = tlist.length && !art ? `<h4 class="tuHead">${esc(I18N.t('Erwähnungen in TUAT'))} <small class="muted">${esc(I18N.t('Bibelstellen, die TUAT/TUAT.NF in Einleitung oder Anmerkung nennt'))}</small></h4>` + tlist.map(e => tuItem(e)).join('') : '';
     const ms = merge(list), docsN = new Set(list.map(e => e[2])).size;
-    const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(k)} <small>${c}</small></button>`).join('')}${art ? `<button type="button" class="anA" data-art="" title="${esc(I18N.t('Filter aufheben'))}">✕</button>` : ''}</div>` : '';
+    const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(k))} <small>${c}</small></button>`).join('')}${art ? `<button type="button" class="anA" data-art="" title="${esc(I18N.t('Filter aufheben'))}">✕</button>` : ''}</div>` : '';
     const sum = `<p class="muted anSum" title="${esc(I18N.t('Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz, deutsche Fundstellen in TUAT/TUAT.NF'))}">${esc(I18N.t(docsN === 1 ? '{} Verweise · {} Text' : '{} Verweise · {} Texte', ms.length, docsN))}</p>`;
     const vline = `<p class="anVline muted" id="anVline"></p>`;
     if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; return; }
