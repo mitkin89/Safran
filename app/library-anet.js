@@ -58,9 +58,12 @@ function create(host) {
   function readLinks(cosIds=[],tuIds=[]){
     const data=window.ANET_SITE_SOURCES||{cos:{},tuat:{}};
     const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
-    const seen=new Set(),out=[];
-    for(const entry of entries)for(const link of entry.links){const r=READ.find(([re])=>re.test(link.url));if(!r||seen.has(link.url))continue;seen.add(link.url);
-      const url=window.AnetExternal.current(link.url);out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+link.label)+'">📖 '+esc(r[1])+'</a>');}
+    const cand=[];for(const id of cosIds)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
+    for(const entry of entries)for(const link of entry.links)cand.push(link);
+    const seen=new Set(),hits=[],out=[];
+    for(const link of cand){const url=window.AnetExternal.current(link.url),r=READ.find(([re])=>re.test(url));if(!r)continue;if(seen.has(url))continue;seen.add(url);hits.push([r,url,link.label]);}
+    for(const [r,url,label] of hits){const same=hits.filter(h=>h[0]===r).length>1,sub=same?String(label).split(' · ').filter(x=>x&&!/^CDLI|^Oracc|^ETCSL|^P\d{6}$|—/.test(x))[0]||'':'';
+      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+label)+'">📖 '+esc(r[1])+(sub?' '+esc(sub):'')+'</a>');}
     for(const id of cosIds)out.push(...ownReads(id));
     return out.length?' '+out.join(' '):'';
   }
@@ -130,6 +133,8 @@ function create(host) {
   }
   const where = e => whereParts(e).map(x => x[0]).join(' · ');
   const whereHtml = e => whereParts(e).map(([t, tip]) => `<span title="${esc(tip)}">${abbrHtml(t)}</span>`).join(' · ');
+  // kurz für die Liste: nur Band und Seite; Rand und Stelle im Hinweis beim Darüberfahren
+  const whereShort = e => { const ps = whereParts(e); return `<span title="${esc(ps.map(([t, tip]) => t + ' – ' + tip).join('\n'))}">${abbrHtml(ps[0][0])}</span>`; };
   // TUAT: Fundstelle eines Textes („TUAT III/4, S. 646“) und Link zur Hethitologie-Konkordanz bei CTH-Nummern
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
@@ -152,7 +157,7 @@ function create(host) {
     const seen = new Set(), ext = [];
     for (const [l, n] of sa.e || []) { const u = saUrl(2, n); if (!seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911, Tafelband') + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">${esc(l)} ↗</a>`); } }
     for (const [t] of refs) for (const [l, u] of (t[8] || [])) if (EXT.test(u) && !seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`); }
-    if (inline) xs.splice(refs.length); // AOT² und Sachaus Übersetzung stehen als 📖 in der COS-Zeile
+    if (inline) { xs.splice(refs.length); for (let k = ext.length - 1; k >= 0; k--) { const u = (ext[k].match(/data-url="([^"]+)"/) || [])[1] || ''; if (READ.some(([re]) => re.test(window.AnetExternal.current(u.replace(/&amp;/g, '&'))))) ext.splice(k, 1); } } // AOT², Sachau und Lesetexte stehen als 📖 in der COS-Zeile
     if (inline) return [xs.length ? `${esc(I18N.t('dt.'))} ${xs.join('; ')}` : '', ext.length ? `${esc(I18N.t('online:'))} ${ext.join(' · ')}` : ''].filter(Boolean).join(' · ');
     return (xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '')
       + (ext.length ? `<div class="anTu anOnl"><span class="muted">${esc(I18N.t('Edition online:'))}</span> ${ext.join(' · ')}</div>` : '');
@@ -223,7 +228,7 @@ function create(host) {
   function itemM(m, { verse = true, key = '' } = {}) {
     const an = anetHtml(m.e[2]);
     return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
-      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereHtml(m.e), an, tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
+      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
   }
   const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
   // Nach Text: Kopf je COS-Text, darunter seine Verse
