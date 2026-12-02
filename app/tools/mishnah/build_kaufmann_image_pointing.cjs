@@ -11,7 +11,7 @@ const zlib=require('zlib');
 const TRACTATES={
   berakhot:{title:'Mishnah Berakhot',heTitle:'משנה ברכות',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/decisions.json',units:root=>require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).units},
 };
-// Further tractates of all six orders: text from the TEI word locations, Hebrew title and categories from the Be'eri entry.
+// Further tractates of all six orders: text from the TEI word locations, Hebrew title and categories from the manifest.
 const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim'],
   'kaufmann-moed-word-locations.json.gz':['Mishnah Shabbat','Mishnah Eruvin','Mishnah Pesachim','Mishnah Yoma','Mishnah Shekalim','Mishnah Sukkah','Mishnah Beitzah','Mishnah Rosh Hashanah',"Mishnah Ta'anit",'Mishnah Megillah','Mishnah Chagigah','Mishnah Moed Katan'],
   'kaufmann-nashim-word-locations.json.gz':['Mishnah Yevamot','Mishnah Ketubot','Mishnah Nedarim','Mishnah Nazir','Mishnah Sotah','Mishnah Gittin','Mishnah Kiddushin'],
@@ -19,8 +19,11 @@ const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah D
   'kaufmann-kodashim-tahorot-word-locations.json.gz':['Mishnah Zevachim','Mishnah Menachot','Mishnah Chullin','Mishnah Bekhorot','Mishnah Arakhin','Mishnah Temurah','Mishnah Keritot','Mishnah Meilah','Mishnah Tamid','Mishnah Middot','Mishnah Kinnim','Mishnah Kelim','Mishnah Oholot','Mishnah Negaim','Mishnah Parah','Mishnah Tahorot','Mishnah Mikvaot','Mishnah Niddah','Mishnah Makhshirin','Mishnah Zavim','Mishnah Tevul Yom','Mishnah Yadayim','Mishnah Oktzin']};
 const slug=t=>t.replace('Mishnah ','').toLowerCase().replace(/ /g,'-').replace(/'/g,'');
 for(const[file,titles]of Object.entries(SEDER))for(const title of titles){
-  const beeri=()=>JSON.parse(fs.readFileSync(path.join(ROOT,'bundled/manifest.json'),'utf8')).items.find(e=>e.title===title&&/^Mishnah based on the Kaufmann/.test(e.versionTitle));
-  TRACTATES[slug(title)]={title,get heTitle(){return beeri()?.heTitle||title;},get categories(){return beeri()?.categories||['Mishnah'];},decisions:`kaufmann-image-pointing/${slug(title)}/decisions.json`,units:()=>wordUnits(file,title)};
+  const metadata=()=>{
+    const entries=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled/manifest.json'),'utf8')).items.filter(e=>e.title===title);
+    return entries.find(e=>e.versionTitle===VERSION)||entries.find(e=>/^Mishnah based on the Kaufmann/.test(e.versionTitle));
+  };
+  TRACTATES[slug(title)]={title,get heTitle(){return metadata()?.heTitle||title;},get categories(){return metadata()?.categories||['Mishnah'];},decisions:`kaufmann-image-pointing/${slug(title)}/decisions.json`,units:()=>wordUnits(file,title)};
 }
 function wordUnits(file,title){
   const W=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'sources',file)))).words,units={};
@@ -58,6 +61,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
   }
   const refs=Object.keys(D.units).sort((a,b)=>{const[x,y]=a.split(':').map(Number),[p,q]=b.split(':').map(Number);return x-p||y-q;});
   const text=[],stats={letters:0,decided:0,pointed:0,checkedNone:0,byReviewer:0,byClaude:0,byAuto:0,byRule:0,byModel:0,byTexts:0,wordsWithDecision:0};
+  if(input.decisions.some(d=>d.decidedBy==='codex'))stats.byCodex=0;
   for(const ref of refs){
     const[c,m]=ref.split(':').map(Number),u=D.units[ref],src=u.originalOffsetText;
     let out='',pos=0;
@@ -72,7 +76,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
         if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(mk.dagesh&&mk.mark!=='dagesh'){word+=MARK.dagesh;markStats.dagesh++;any=true;}if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
-        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule',model:'byModel',texts:'byTexts'}[d.decidedBy]]++;
+        any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',codex:'byCodex',auto:'byAuto',rule:'byRule',model:'byModel',texts:'byTexts'}[d.decidedBy]]++;
         if(SIGN[d.vowel]){word+=SIGN[d.vowel];stats.pointed++;}else stats.checkedNone++;
       }
       if(any)stats.wordsWithDecision++;
@@ -86,7 +90,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     language:'he',actualLanguage:'he',title:TITLE,heTitle:T.heTitle,versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
-    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; where no image reading was taken, the vowel or dagesh on which two comparison editions agree (vowels confirmed at the page images in a blind sample, 152 of 153; dagesh confirmed at 8,966 of 8,970 letters the reviewer decided).',
+    attribution:input.imageReview?.attribution || 'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; where no image reading was taken, the vowel or dagesh on which two comparison editions agree (vowels confirmed at the page images in a blind sample, 152 of 153; dagesh confirmed at 8,966 of 8,970 letters the reviewer decided).',
     categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs, ${markStats.dagesh} dagesh and ${markStats.shin+markStats.sin} shin/sin dots on ${stats.letters} letters; undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',

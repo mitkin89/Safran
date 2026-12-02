@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'../..'),M=require('../../mishnah-morph'),B=require('../../bavli-core'),R=require('../../reader'),AutoRef=require('../../autoref'),{stripHtml}=require('../../lib');
 const version="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",title='Mishnah Berakhot',rules=require('./rules.json');
-const e=require('../../bundled/manifest.json').items.find(e=>e.title===title&&e.versionTitle===version),doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel))),seed=require('../../bavli-morph');
+const seed=require('../../bavli-morph');
 const hash=v=>crypto.createHash('sha256').update(typeof v==='string'?v:JSON.stringify(v)).digest('hex');
 const main=s=>stripHtml(AutoRef.link(R.splitFootnotes(s).main,{last:''}).replace(/<a\b[^>]*class="aref"[^>]*>[\s\S]*?<\/a>/gi,' ').replace(/<small\b[^>]*>[\s\S]*?<\/small>/gi,' ').replace(/<sup\b[^>]*>[\s\S]*?<\/sup>/gi,' ').replace(/<br\s*\/?\s*>/gi,'\n')).replace(/&#(x[0-9a-f]+|\d+);/gi,(_,n)=>String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):+n));
 const lex=new Map();
@@ -61,6 +61,8 @@ function analyze(word,depth=0){const k=M.normalize(word),cacheKey=k+'|'+depth;if
  const unique=new Map();for(const a of aa){const id=a.lemma+'|'+a.morph;if(!unique.has(id))unique.set(id,a);}aa=[...unique.values()];memo.set(cacheKey,aa);return aa;
 }
 function build(){
+const e=require('../../bundled/manifest.json').items.find(e=>e.title===title&&e.versionTitle===version);
+const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel)));
 const contexts=new Map(require('./context-corrections.json').map(r=>[r.ref+'/'+r.token,r]));
 const forms=[],byKey=new Map(),rawForms=new Set(),chapters=[],totals={candidate:0,ambiguous:0,partial:0,unresolved:0};
 for(const [c,ch]of doc.text.entries()){
