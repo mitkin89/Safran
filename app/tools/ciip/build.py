@@ -721,6 +721,19 @@ for r in REFS:
   if r.get('oref'): _gk[r['ins']].add(r['oref'])
 _n0=len(REFS); REFS=[r for r in REFS if r.get('oref') or r['ref'] not in _gk.get(r['ins'],())]
 print('griechisch gezählte Doppel entfernt:',_n0-len(REFS))
+for r in REFS:
+  if r['raw']=='Ez 10,28' and r['ins']=='CIIP 3645': r['ref']='Ezra 10:28'  # „Ez“ = Esra (Sabbai)
+# Bibelstellen, die es nicht gibt („Dan, 1,600“ = Seitenangabe, „Obadiah 5, 20“): weglassen
+_bb=[r for r in REFS if r['ref'] and r.get('o')]
+_t3=tempfile.mkdtemp(); json.dump([r['ref'] for r in _bb],open(_t3+'/v.json','w'))
+_o=subprocess.run(['node','-e',"const V=require(process.argv[1]);const a=require(process.argv[2]);console.log(JSON.stringify(a.map(r=>{const p=/^(.*) (\\d+):(\\d+)/.exec(r);if(!p||!V.known(p[1])||V.valid(p[1]+' '+p[2]+':'+p[3]))return true;const g=V.resolve(r,'grk');return g.from&&V.valid(g.ref.replace(/-\\d+$/,''))?g.ref:false;})))",os.path.join(HERE,'../../versemap.js'),_t3+'/v.json'],check=True,capture_output=True,text=True).stdout
+_bad=set(); _gr=0
+for r,ok in zip(_bb,json.loads(_o)):
+  if ok is False: _bad.add(id(r))
+  elif isinstance(ok,str): r['ref']=ok; _gr+=1   # hebräisch unmöglich, griechisch gezählt passt: „Ps 120,8“ = Ps 121:8
+print('ohne Vermerk griechisch gezählt:',_gr)
+print('ungültige Bibelstellen entfernt:',len(_bad),[r['raw'] for r in REFS if id(r) in _bad][:12])
+REFS=[r for r in REFS if id(r) not in _bad]
 # ---- von Hand aufgelöst: Stellen, die die Muster nicht treffen (Sifra nach Weiss: „parashah“ = Section, Kapitel = Chapter) ----
 HAND={'Sifre Deut Ki tetze 237':'Sifrei Devarim 237','Sifre Deut Ki tavo ’ 302':'Sifrei Devarim 302','Sifre Deut Shoftim 144':'Sifrei Devarim 144',
   'Sifre Num Korakh 219':'Sifrei Bamidbar 119',  # Druckfehler: Korach = Piska 116–119; Horovitz S. 142 f. = Piska 119
@@ -787,10 +800,26 @@ print('Querverweise:',sum(len(v) for v in CROSS.values()),'bei',len(CROSS),'Eint
 EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble column; votive',21:"Amphora with owner's name",28:'Plaque; honorific dedication of part of proseuche',32:'Stele; epitaph; metrical',34:'Stele; epitaph; metrical',36:'Stele; epitaph; metrical',126:'Stele; dedication of proseuche',129:'Plaque; honorific decree',133:'Mummy label; Hebrew',134:'Incense burner',153:'Ossuary; bilingual (Greek and Hebrew)'}
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
 DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
+from kw_more import KW2
+for _k,_v in KW2.items(): KW.setdefault(_k,_v)
 ins={}
 _rab={r['ins'] for r in REFS if not r.get('o')}
 miss=[k for k in INS if k not in KW and k in _rab]
 if miss: print('ohne Stichwort (mit rabbinischen Stellen):',miss)
+if os.environ.get('KWCTX'):  # Arbeitshilfe: Zusammenhang der Stellen bei Einträgen ohne Stichwort
+  _need=[k for k in INS if k not in KW]
+  _byl=collections.defaultdict(list)
+  for i,p,x in LINES: _byl[i].append(x)
+  _out={}
+  for k in _need:
+    v=INS[k]; rs=[r['raw'] for r in REFS if r['ins']==k]
+    ctx=[]
+    for raw in rs[:6]:
+      for x in _byl.get(k,[]):
+        j=x.find(raw)
+        if j>=0: ctx.append(re.sub(r'\s+',' ',x[max(0,j-170):j+len(raw)+60])); break
+    _out[k]=dict(t=v.get('title') or v.get('title_en') or '',site=v.get('site_en') or v.get('site') or '',refs=rs,ctx=ctx)
+  json.dump(_out,open(os.environ['KWCTX'],'w'),ensure_ascii=False,indent=0)
 print('Einträge nur mit Bibel/Josephus/Qumran:',sum(1 for k in INS if k not in _rab))
 for k,v in INS.items():
   if v['c']=='JIGRE' and v.get('new'):

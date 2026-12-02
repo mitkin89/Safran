@@ -13,9 +13,9 @@ const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
-  if (x.intro) { assert.ok(x.vol && (x.k || !D.refs.some(r => r[1] === id && !r[4]))); continue; }
+  assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);                                  // jeder Eintrag sagt, warum er zitiert wird
+  if (x.intro) { assert.ok(x.vol); continue; }
   assert.ok(x.t, 'ohne Titel: ' + id);
-  if (D.refs.some(r => r[1] === id && !r[4])) assert.ok(x.k && x.k_en, 'ohne Stichwort: ' + id);
   if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
 }
@@ -180,6 +180,11 @@ console.log('inscription tab ok');
   // Bücher der Septuaginta: eigene Texte, Königtümer/Paralipomena in griechischer Zählung, 2 Esdras, Zusätze zu Esther und Daniel
   assert.deepStrictEqual(refs('3 Macc 2:4; Pss. Sol. 17:21; 1 Esdr 4:1; Sus 22; EpJer 5; 3 Kgdms 2:35; 2 Par 3:1; 2 Esdr 11:1; Add Esth 13:1; Add Esth A 3; Dan 3:52; Dan 3:26'),
     ['Das dritte Buch der Makkabäer 2:4', 'Die Psalmen Salomos 17:21', 'Esdras I (Septuaginta) 4:1', 'Susanna (Septuaginta) 1:22', 'Der Brief Jeremias 1:5', 'I Kings 2:35', 'II Chronicles 3:1', 'Nehemiah 1:1', 'Zusätze zu Esther 2:1', 'Zusätze zu Esther 1:3', 'Zusätze zu Daniel 1:29', 'Daniel 3:26']);
+  // mehrstufige Werke: Abschnittsname statt Kapitel
+  assert.strictEqual(JSON.stringify(I.parseNode('Sifra, Kedoshim, Chapter 11:8')), JSON.stringify({ book: 'Sifra', a: 'kedoshim › chapter 11', b: 8, b2: 8, node: true }));
+  assert.ok(I.hits('Sifra', 'kedoshim › chapter 11', 8).length && !I.hits('Sifra', 'kedoshim › chapter 11', 9).length);
+  assert.ok(I.hits('Eikhah Rabbah', 'petichta', 17).length && !I.hits('Eikhah Rabbah', 'petichta', 16).length);
+  assert.strictEqual(I.nodeKey({ path: ['Kedoshim', 'Chapter 11'], label: 'Kedoshim › Chapter 11' }), 'kedoshim › chapter 11');
   const L = I;
   assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');

@@ -259,7 +259,7 @@ const PH_ALT = PHILO.map(([a, t, n]) => [new RegExp('^(?:' + a + ')$', 'i'), t, 
 function philo(text, matches) {
   let m; PH_RE.lastIndex = 0;
   while ((m = PH_RE.exec(text))) {
-    const ab = m[2].replace(/\\.$/, ''); if (!m[1] && !PH_SAFE.test(ab + ' ') && !/Philo/.test(text.slice(Math.max(0, m.index - 90), m.index))) continue;
+    const ab = m[2].replace(/\\.$/, ''); if (!m[1] && !PH_SAFE.test(ab + ' ') && !/\bPhil(?:o|on)\b/.test(text.slice(Math.max(0, m.index - 90), m.index))) continue;
     const w = PH_ALT.find(([re]) => re.test(ab) || re.test(ab + '.')); if (!w) continue;
     const books = w[2], bk = m[3] ? (/^[IVX]+$/i.test(m[3]) ? roman(m[3].toUpperCase()) : +m[3]) : 0, para = +m[4];
     if (books && (!bk || bk > books)) continue; if (!books && bk) continue;
@@ -561,6 +561,7 @@ function linkText(text, st) {
   LAT_RE.lastIndex = 0;
   while ((m = LAT_RE.exec(text))) {
     if (/^[a-zäöü]/.test(m[1])) continue; // „Ex. 24:10“, nicht „ex 24:10“ mitten im Satz
+    if (m[1] === 'BAR') continue; // Biblical Archaeology Review, nicht Baruch
     const t = titleOf(m[1]); if (!t) continue;
     const ch = +m[2], v = +m[3]; if (!ch || !v || ch > 150) continue;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t, trad: TRAD_OF.get(norm(m[1]).replace(/\s/g, '')) });
@@ -574,6 +575,7 @@ function linkText(text, st) {
     if (/^[a-zäöü]/.test(m[1])) continue;
     const t = titleOf(m[1]); if (!t) continue;
     if (!/^[IVXLC]+$/.test(m[2])) continue;
+    if (/^[IVXLC]/.test(text.charAt(m.index + m[1].length))) continue; // „LVIII,1“ (Tafel) ist nicht „Lv III,1“
     const ch = roman(m[2]), v = +m[3]; if (!ch || !v || ch > 150) continue;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t });
   }

@@ -16,6 +16,15 @@ function load() {
 // „Tosefta Kippurim (Lieberman)“ und „Tosefta Kippurim“ sind dasselbe Werk
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
 // Verweis zerlegen: „Mishnah Sukkah 5:5“ -> { book, a: '5', b: 5, b2: 5 }, „Shabbat 35b“ -> { book, a: '35b' }, „Jerusalem Talmud Yoma 8:7“ -> { book, a: '8:7', jt: true }
+// Abschnitt eines mehrstufigen Werks ohne Kapitelzählung („Kedoshim › Chapter 11“ in Sifra, „Petichta“ in Echa Rabba): Schlüssel = Abschnittsname
+const nodeKey = s => s && Array.isArray(s.path) && s.path.length && s.path.every(x => typeof x === 'string') ? String(s.label).toLowerCase() : null;
+// „Sifra, Kedoshim, Chapter 11:8“ -> Buch „Sifra“, Abschnitt „kedoshim › chapter 11“, Zeile 8; „Eikhah Rabbah, Petichta 17“ -> „eikhah rabbah“, „petichta“, Zeile 17
+function parseNode(ref) {
+  const m = String(ref).match(/^([^,]+),\s*(.+?)\s+(\d+)(?::(\d+))?$/); if (!m) return null;
+  const parts = m[2].split(/\s*,\s*/), last = parts.pop();
+  if (parts.length) { const a = parts.concat(last + ' ' + m[3]).join(' › ').toLowerCase(), b = m[4] ? +m[4] : null; return { book: normBook(m[1]), a, b, b2: b, node: true }; }
+  if (m[4]) return null; return { book: normBook(m[1]), a: last.toLowerCase(), b: +m[3], b2: +m[3], node: true };
+}
 function parse(ref) {
   const j3 = String(ref).match(/^(.*\S)\s+(\d+):(\d+):(\d+)$/); // Josephus: Buch:Kapitel:Abschnitt
   if (j3) { const b = +j3[4]; return { book: normBook(j3[1]), a: j3[2] + ':' + j3[3], b, b2: b }; }
@@ -32,7 +41,8 @@ function index() {
   if (idx) return idx;
   const d = data(); if (!d) return new Map();
   idx = new Map();
-  d.refs.forEach((r, i) => { if (!r[0]) return; const p = parse(r[0]); if (!p) return; (idx.get(p.book) || idx.set(p.book, []).get(p.book)).push({ p, i }); });
+  const put = (p, i) => (idx.get(p.book) || idx.set(p.book, []).get(p.book)).push({ p, i });
+  d.refs.forEach((r, i) => { if (!r[0]) return; const p = parse(r[0]); if (p) put(p, i); const q = /,/.test(r[0]) && parseNode(r[0]); if (q) put(q, i); }); // beide Lesarten: das Buch mit Komma im Titel oder Werk mit Abschnitt
   return idx;
 }
 // Treffer zu Buch/Abschnitt/Vers (v = null: ganzer Abschnitt)
@@ -40,7 +50,7 @@ function hits(title, chap, v) {
   const xs = index().get(normBook(title)); if (!xs || chap == null) return [];
   const c = String(chap);
   return xs.filter(({ p }) => {
-    if (/[ab]$/.test(p.a)) return p.a === c;                          // Talmud-Blatt
+    if (!p.node && /[ab]$/.test(p.a)) return p.a === c;                          // Talmud-Blatt
     if (p.jt) { const [pc, ph] = p.a.split(':'), [cc, ch] = c.split(':'); return pc === cc && (!ph || !ch || ph === ch); } // Jeruschalmi: Kapitel:Halacha bzw. nur Kapitel
     if (p.a !== c) return false;
     return v == null || p.b == null || (v >= p.b && v <= p.b2);
@@ -85,7 +95,7 @@ function create(host) {
   // Zeichen 🪨 unter der Versnummer jeder Zeile, zu der eine Inschrift gehört (Klick: „Alles zu dieser Stelle“)
   function markRows() {
     const v = host.view; if (!v || !v.group || v.sres || !v.sections) return;
-    const s = v.sections[v.idx], chap = s && host.apChap(s), rows = host.$$('#rOut .row[data-l]');
+    const s = v.sections[v.idx], chap = s && (host.apChap(s) ?? nodeKey(s)), rows = host.$$('#rOut .row[data-l]');
     rows.forEach(r => r.querySelectorAll('.inMk').forEach(x => x.remove()));
     if (chap == null || !index().size && data()) return;
     if (!data()) { if (!loading) load().then(() => markRows()).catch(() => {}); else loading.then(() => markRows()).catch(() => {}); return; }
@@ -103,7 +113,7 @@ function create(host) {
   let catalog = false, qSec = '', qCat = '';
   const kw = x => (en() ? x.k_en : x.k) || '';
   const book = () => { const v = host.view; return v && v.group && !v.sres && v.sections ? v.group.title : null; };
-  const secChap = () => { const v = host.view; if (!book()) return null; const s = v.sections[v.idx]; return s ? host.apChap(s) : null; };
+  const secChap = () => { const v = host.view; if (!book()) return null; const s = v.sections[v.idx]; return s ? host.apChap(s) ?? nodeKey(s) : null; };
   const available = () => !!book();
   function syncButton() { const b = $('#inBtn'); if (b) b.hidden = !available(); }
   // Zeile eines Eintrags: Stichwort, Inschrift, Zitat wie gedruckt, weitere Stellen
@@ -196,5 +206,5 @@ function create(host) {
   }
   return { overview, load, markRows, open, refresh, select, render, available };
 }
-return { create, parse, hits, load, normBook };
+return { create, parse, parseNode, nodeKey, hits, load, normBook };
 })();
