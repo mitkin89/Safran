@@ -125,7 +125,7 @@ function create(host){
     }else{base.style.gridColumn=String(slot++);base.style.gridRow='1';base.dataset.mgiRow='0';cluster.append(base);}
     original.push({cells:cells.slice(1),first,last:slot-1});
    }
-   cluster.style.gridTemplateColumns='repeat('+Math.max(1,slot-1)+', minmax(0, auto))';
+   cluster.style.gridTemplateColumns='repeat('+Math.max(1,slot-1)+', minmax(max-content, auto))';
    plans.forEach(([k,v,u,groups],vi)=>{
     const lines=[];
     for(const g of groups){

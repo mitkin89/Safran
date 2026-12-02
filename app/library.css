@@ -3529,7 +3529,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 
 /* Compact Torah-style German lines; source word nodes and manuscript rows stay intact. */
 #rOut .mgi-grid .mci-columns{gap:.65em .5em}
-#rOut .mgi-grid .mgi-cluster{display:grid;align-items:start;column-gap:.3em;row-gap:0;border:0;max-width:100%}
+#rOut .mgi-grid .mgi-cluster{display:grid;align-items:start;column-gap:.3em;row-gap:0;border:0;min-width:0;max-width:100%;overflow-x:auto;scrollbar-width:thin}
 #rOut .mgi-grid .mgi-hebrew{white-space:nowrap;line-height:1.55;min-height:1.55em}
 #rOut .mgi-grid .mgi-cell{font:.6em/1.25 var(--ui-font,system-ui,sans-serif);padding:.15em .05em .25em;box-sizing:border-box;min-width:1px;max-width:24em;white-space:normal;text-align:center;overflow-wrap:anywhere;align-content:start}
 #rOut .mgi-grid .mgi-label{font:.6em/1.25 var(--ui-font,system-ui,sans-serif);padding:.15em .05em .25em;box-sizing:border-box;white-space:normal!important}

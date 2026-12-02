@@ -20,6 +20,7 @@ module.exports=async({js,waitFor,book,win})=>{
  await js("document.querySelector('#ilBtn').click()");
  await win.setSize(750,900);await new Promise(r=>setTimeout(r,200));
  assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.scrollWidth<=g.clientWidth+2)"),'narrow German comparison does not overflow');
+ assert(await js("[...document.querySelectorAll('#rOut .mgi-cluster')].every(c=>{const words=[...c.querySelectorAll('.mgi-hebrew')].map(w=>w.getBoundingClientRect());return words.every((r,i)=>!i||words[i-1].left>=r.right-1);})"),'narrow layout never overlaps or compresses Hebrew source words');
  await win.setSize(1250,900);await new Promise(r=>setTimeout(r,200));
  fs.writeFileSync('/workspace/exports/mishnah-german-interlinear-preview.png',(await win.webContents.capturePage()).toPNG());
  await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Hoffmann in a tractate without Goldschmidt');
