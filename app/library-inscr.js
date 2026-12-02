@@ -224,9 +224,10 @@ function create(host) {
     $('#inMap').onclick = () => {
       const d = data(); if (!d || !window.__mapOpenSites) return;
       const ids = [...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], by = new Map();
-      for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1] }); }
+      for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: x.intro ? o.d : o.d, note: kw(x) }); }
       if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
-      window.__mapOpenSites($('#inTitle').textContent, [...by.values()]);
+      for (const v of by.values()) v.n += ' · ' + (v.texts.length === 1 ? t('1 Eintrag') : t('{} Einträge', v.texts.length));
+      window.__mapOpenSites($('#inTitle').textContent, [...by.values()], id => { qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
     };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }

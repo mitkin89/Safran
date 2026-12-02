@@ -3566,6 +3566,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anRead { font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; white-space:nowrap; text-decoration:none; }
 .anRead:hover { background:var(--card); }
 #anMap, #inMap { position:relative; }
+#mapInfo .mapTexts { margin:2px 0 8px; }
+#mapInfo .mapText { padding:2px 0; line-height:1.35; }
+#mapInfo .mapText[data-text] { cursor:pointer; }
+#mapInfo .mapText[data-text]:hover b { color:var(--accent); }
 #anMap.hasSites::after, #inMap.hasSites::after { content:''; position:absolute; top:3px; inset-inline-end:3px; width:.5em; height:.5em; border-radius:50%; background:#e5484d; pointer-events:none; }
 .anE .anCp { opacity:0; transition:opacity .1s; }
 .anE:hover .anCp, .anE .anCp:focus-visible { opacity:1; }

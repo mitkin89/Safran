@@ -328,8 +328,10 @@ function create(host) {
       const by=textSites(ids,tuIds);
       if(!by.length){button.title=I18N.t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.');return;}
       button.title=I18N.t('Fundorte der angezeigten Texte auf der Karte zeigen');
-      const sites=by.map(p=>({n:p.name+' · '+I18N.t('{} Texte',p.ids.size)+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}));
-      window.__mapOpenSites($('#anTitle').textContent,sites);
+      // je Fundort die Texte (COS-Sigle und Titel bzw. TUAT-Fundstelle) für die Ortsinfo der Karte
+      const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?t[2]:''};};
+      const sites=by.map(p=>({n:p.name+' · '+(p.ids.size===1?I18N.t('1 Text'):I18N.t('{} Texte',p.ids.size))+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
+      window.__mapOpenSites($('#anTitle').textContent,sites,k=>{const x=textOf(k),f=$('#anFilter');f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
     }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}
   };
   $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
