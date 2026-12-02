@@ -3449,3 +3449,6 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 .lkTopic{font-size:.85em;margin:.05em 0 .15em}
 .lkTopic:empty{display:none}
 .lkOpen{font-size:.75em;padding:.05em .5em;margin-inline-start:.6em;vertical-align:middle;font-weight:400}
+.lkMoreT{font-size:.75em;padding:0 .5em;border-radius:999px;vertical-align:middle}
+#lkClearSel{font-size:.8em;padding:0 .5em;margin-inline-start:.4em}
+#lkDMore{margin:.6em 0}

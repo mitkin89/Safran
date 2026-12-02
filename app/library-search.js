@@ -602,6 +602,7 @@ window.LibrarySearch = (() => {
       researchSnapshot: () => ({ params: lastSearch, hits: sResults.slice(0, 200), complete: !sBusy() && !sSumState?.res?.cancelled && sResults.length <= 200 && !(sSumState?.res?.truncated), total: sResults.length }),
       mode: () => searchMode,
       selectedDicts: () => [...sDicts],
+      clearSelection() { sCats.clear(); sTitles.clear(); sDicts.clear(); renderSCats(true); },
       // angekreuzte Bücher (ausdrücklich oder über eine Kategorie), als Titelliste
       selectedTitles() {
         const out = new Set(sTitles);

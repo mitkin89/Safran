@@ -794,6 +794,7 @@ ipcMain.handle('dict:syriacMentions', async (_e, queries, only) => { try { retur
 
 ipcMain.handle('dict:heads', async (_e, id) => { try { return { list: /^[0-9a-f]{12}$/.test(String(id || '')) ? await (await getDicts()).headList(String(id)) : [] }; } catch (err) { return { list: [], error: err.message }; } });
 ipcMain.handle('dict:cites', async (_e, book, chap, v) => { try { return { list: await (await getDicts()).citesAt(String(book || '').slice(0, 120), String(chap || '').slice(0, 12), +v || 0) }; } catch (err) { return { list: [], error: err.message }; } });
+ipcMain.handle('dict:entries', async (_e, id, ks) => { try { if (!/^[0-9a-f]{12}$/.test(String(id || ''))) return { list: [] }; const d = await (await getDicts()).load(String(id)); return { list: (Array.isArray(ks) ? ks.slice(0, 40) : []).map(k => { const h = d.html[+k]; return typeof h === 'string' ? h.slice(0, 60000) : ''; }) }; } catch (err) { return { list: [], error: err.message }; } });
 ipcMain.handle('dict:suggest', async (_e, q) => { try { return { list: await (await getDicts()).suggest(String(q || '').slice(0, 60)) }; } catch { return { list: [] }; } });
 
 ipcMain.handle('off:ownExportBundle', async e => {
@@ -921,7 +922,7 @@ ipcMain.handle('links:search', async (_e, o) => {
     if (!onlyDicts) for (const source of srcList) {
       const r = await store.search({ source, target: q.target, limit: 500 });
       links.total += r.total;
-      for (const row of r.rows) if (links.rows.length < 500) links.rows.push(row);
+      for (const row of r.rows) if (links.rows.length < 2000) links.rows.push(row); // je Quelle höchstens 500, insgesamt 2000
       for (const [b, c] of r.byBook) by.set(b, (by.get(b) || 0) + c);
     }
     links.byBook = [...by].sort((a, b) => b[1] - a[1]).slice(0, 40);
