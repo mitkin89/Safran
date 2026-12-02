@@ -1738,6 +1738,7 @@
     get loadTgIL() { return loadTgIL; },
     get loadTopics() { return outlineUI.loadTopics; },
     get mapRefresh() { return mapUI.mapRefresh; },
+    get anetRefresh() { return () => anetUI.refresh(); },
     get O() { return O; },
     get olOwn() { return outlineUI.olOwn; },
     get pvVer() { return pvVer; },
@@ -1974,6 +1975,20 @@
     get topOrder() { return notesUI.topOrder; },
     get view() { return view; }, set view(value) { view = value; },
   });
+  // reader-module:anet
+  const anetUI = window.LibraryAnet.create({
+    get $() { return $; },
+    get $$() { return $$; },
+    get esc() { return esc; },
+    get view() { return view; },
+    get cmtRow() { return cmtRow; },
+    get deNames() { return deNames; },
+    apChap: s => apChap(s),
+    verseOf: l => linksUI.verseOf(l),
+    setCmtRow: l => setCmtRow(l),
+    apSoon: () => apSoon(),
+  });
+  // end-reader-module:anet
   // end-reader-module:map
 
   // Höhe der festen Leiste messen, damit die Spaltenköpfe direkt darunter haften
@@ -3289,6 +3304,7 @@
     if (cmtOpen && !cmtWhole) renderCmt(); // ganzes Kapitel: die Markierung wechselt, der Inhalt bleibt
     apSoon();
     textcritUI.select(label);
+    anetUI.select(label);
     masoraUI.refresh();
     if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
   }
@@ -3348,8 +3364,8 @@
       return true;
     },
   });
-  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
-  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, cmt: true, dict: true };
+  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
+  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, cmt: true, dict: true };
   try { const o = JSON.parse(localStorage.getItem('pins') || '{}'); for (const k in pins) if (typeof o[k] === 'boolean') pins[k] = o[k]; } catch { /* egal */ }
   const panelSide=k=>$(PINS[k][0]).dataset.studySide==='left'?'left':'right';
   let savedSides={};try{savedSides=JSON.parse(localStorage.getItem('studySides')||'{}')||{};}catch{}
@@ -3378,20 +3394,20 @@
     $,panels:PINS,pins,automatic:()=>pinBusy,afterOpen:key=>pinSync(undefined,key),
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
-    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn'}[key]).hidden),
+    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]).hidden),
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
       link:()=>linksUI.renderLinkPanel(),topic:()=>{if($('#topicPanel').hidden)$('#tpBtn').click();},
-      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();}}
+      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open()}
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
-  const verseTools=['cmt','all','textcrit','masora','link'];
+  const verseTools=['cmt','all','textcrit','masora','link','anet'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};
-  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
   { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
@@ -3531,11 +3547,11 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
-  const AP_ALL = { commentary: 1, parallels: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
+  const AP_ALL = { commentary: 1, parallels: 1, anet: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
   let krOl, krIdx = null; // Gliederung von Krauss (wird beim ersten Bedarf geladen)
   function krLabel(ref) { // „Talmudische Archäologie 12:3“ -> { t: '12. Bett (S. 64)', head: 'I. Wohnung und Hausgerät', par: 3 }
     if (!krOl) return null;
@@ -3785,6 +3801,7 @@
       boxes.loew = cl.loew.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
         .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
     }
+    { const xs = anetUI.overview(title, chap, v); if (xs) boxes.anet = xs; } // Randverweise aus COS (lädt beim ersten Mal nach)
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();
@@ -3866,6 +3883,7 @@
     if (b === 'places') { if (v != null) mapUI.mapVerseShow(v); else if ($('#mapPanel').hidden) mapUI.mapOpen(); return; }
     if (b === 'topics') { $('#tpBtn').click(); return; }
     if (b === 'outline') { if ($('#outlinePanel').hidden) $('#olBtn').click(); return; }
+    if (b === 'anet') { if (!dockTabs.activate('anet')) anetUI.open(); return; }
     if (b === 'notes') { showTab('notes'); return; }
     if (b === 'krauss') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.KRAUSS; linksUI.renderLinkPanel(); return; }
     if (b === 'loew') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.LOEW; linksUI.renderLinkPanel(); return; } // Löw: Verknüpfungs-Fenster nach dem Titel gefiltert

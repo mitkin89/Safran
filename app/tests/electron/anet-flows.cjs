@@ -1,0 +1,42 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+// ANET-Reiter (COS-Randverweise) und das Fach im Überblick.
+module.exports=async({win,js,waitFor,book})=>{
+ await book('Genesis');await waitFor("document.querySelector('#rTitle').textContent.includes('Genesis')",'Genesis');
+ await js("document.querySelector('#rSection').value='0';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
+ await waitFor("document.querySelector('#rOut .row[data-l=\"1\"] .w')",'Lesetext');
+ await waitFor("!document.querySelector('#anBtn').hidden",'ANET-Knopf für ein Buch des Tanach');
+ await js("document.querySelector('#anBtn').click()");
+ await waitFor("!document.querySelector('#anetPanel').hidden&&document.querySelector('#anBody .anE')",'ANET-Fenster mit Einträgen');
+ assert.match(await js("document.querySelector('#anTitle').textContent"),/Genesis 1|1\. Mose 1|Bereschit 1|1/);
+ const n=await js("document.querySelectorAll('#anBody .anE').length");assert(n>10,'viele Parallelen zu Gen 1: '+n);
+ assert(await js("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))"),'Enuma Elisch zu Gen 1');
+ // anpinnen -> Reiter in der Werkzeugleiste
+ await js("{const p=document.querySelector('#anetPanel');if(!p.querySelector('.pinB').classList.contains('on'))p.querySelector('.pinB').click();}");
+ await waitFor("document.querySelector('#anetPanel').classList.contains('docked')&&document.querySelector('#dockTabs [data-panel=anet]')",'ANET als Werkzeug-Reiter');
+ assert.equal(await js("document.querySelector('#dockTabs [data-panel=anet] .dock-tab-label').textContent"),'ANET');
+ // Vers wählen: Hervorhebung und „Nur V. 7“
+ await js("document.querySelector('#rOut .row[data-l=\"7\"] .verse-tool').click()");
+ await waitFor("document.querySelector('#anBody .anE.cur')",'Einträge zu V. 7 hervorgehoben');
+ await js("document.querySelector('#anWhole').click()");await js("new Promise(r=>setTimeout(r,500))");
+ await waitFor("document.querySelector('#anTitle').textContent.includes(',7')||document.querySelector('#anTitle').textContent.includes(':7')",'nur V. 7');
+ const only=await js("document.querySelectorAll('#anBody .anE').length");assert(only>0&&only<n,'Vers-Auswahl filtert: '+only);
+ await js("document.querySelector('#anWhole').click()");
+ // Filter
+ await js("{const f=document.querySelector('#anFilter');f.value='1.111';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .anE')].every(e=>e.textContent.includes('1.111'))",'Filter');
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");
+ // Kapitelwechsel
+ await js("document.querySelector('#nextSec').click()");
+ await waitFor("/2\\b/.test(document.querySelector('#anTitle').textContent)&&document.querySelector('#anBody .anE')",'ANET folgt dem Kapitel');
+ await js("document.querySelector('#prevSec').click()");
+ await waitFor("document.querySelector('#anBody .anE')",'zurück zu Kapitel 1');
+ // Überblick: Fach „Altorientalische Parallelen“
+ await js("document.querySelector('#dockTabs [data-panel=all]')?document.querySelector('#dockTabs [data-panel=all]').click():document.querySelector('#apBtn').click()");
+ await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody .apBox[data-b=anet]:not([hidden]) .anE')",'ANET-Fach im Überblick');
+ assert(await js("[...document.querySelectorAll('#apBody .apBox[data-b=anet] .anE')].every(e=>e.textContent.includes('COS'))"),'Einträge mit COS-Nummer');
+ assert(await js("!document.querySelector('#anBtn').getClientRects().length"),'ANET-Knopf nicht doppelt in der Leiste');
+ await js("document.querySelector('#apBody .apBox[data-b=anet] .apAll').click()");
+ await waitFor("!document.querySelector('#anetPanel').hidden",'„alle anzeigen“ öffnet den ANET-Reiter');
+ if(process.env.SAFRAN_ANET_CAPTURE){await js("document.querySelector('#rOut .row[data-l=\"7\"] .verse-tool').click()");await js("new Promise(r=>setTimeout(r,300))");fs.writeFileSync(process.env.SAFRAN_ANET_CAPTURE+'-tab.png',(await win.webContents.capturePage()).toPNG());}
+};

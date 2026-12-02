@@ -97,6 +97,7 @@
                 <button id="ilBtn" title="Interlinear: Übersetzungen (Zunz, Breuer, Philippson, Herxheimer) und die Septuaginta Wort für Wort unter dem hebräischen Text – Werke auswählen" aria-haspopup="true" aria-expanded="false" hidden>א<span class="bl">Interlinear</span></button>
                 <button id="bavliIlBtn" title="Goldschmidt und Pinner: geprüfte Wortzuordnungen und getrennt gekennzeichnete Vorschläge für Berachot 2a–10b" hidden>Wortzuordnung · Test</button>
                 <button id="tpBtn" title="Themen (Sefaria Topics) zu diesem Abschnitt" hidden>🏷<span class="bl">Themen</span></button>
+                <button id="anBtn" title="Altorientalische Parallelen zum Kapitel (The Context of Scripture, ANET)" hidden>🏛<span class="bl">ANET</span></button>
                 <button id="mapBtn" title="Karte: Orte in diesem Kapitel" hidden>🗺<span class="bl">Karte</span></button>
                 <span class="spacer"></span>
                 <button id="rResearchBtn" title="Gewählte Edition und Zeilen in ein Quellenblatt übernehmen">＋ Quellenblatt</button>
@@ -487,6 +488,12 @@
     <div id="tpBody"></div>
   </aside>
 
+  <aside id="anetPanel" hidden>
+    <div class="lhead"><b id="anTitle">ANET</b><button id="anWhole" class="wholeBtn" type="button" hidden></button><button id="anClose" title="Schließen">✕</button></div>
+    <input id="anFilter" placeholder="Filtern (z. B. Gilgamesch, Recht, 1.86) …">
+    <div id="anBody"></div>
+  </aside>
+
   <aside id="formsPanel" hidden>
     <div class="lhead"><b>Wortkarte</b><span class="fmTools"><button id="fmBack" type="button" title="Zurück" disabled>←</button><button id="fmFwd" type="button" title="Vor" disabled>→</button><button id="fmSm" type="button" title="Schrift kleiner">A−</button><button id="fmBg" type="button" title="Schrift größer">A+</button><button id="fmWide" type="button" title="Breiter / schmaler">⇔</button><button id="fmClose" type="button" title="Schließen (Esc)">✕</button></span><div id="fmFind" hidden><input id="fmFindIn" type="text" placeholder="In der Wortkarte suchen …" autocomplete="off" spellcheck="false"><span id="fmFindN" class="muted" aria-live="polite"></span><button id="fmFindPrev" type="button" title="Vorheriger Treffer">▲</button><button id="fmFindNext" type="button" title="Nächster Treffer">▼</button><button id="fmFindX" type="button" title="Suche schließen (Esc)">✕</button></div></div>
     <div id="fmHead"></div>
@@ -721,6 +728,7 @@
     </div>
   </template>
   <script src="library-outline.js"></script>
+  <script src="library-anet.js"></script>
   <script src="library-map.js"></script>
   <script src="notes-workspace-data.js"></script>
   <script src="notes-formatting.js"></script>

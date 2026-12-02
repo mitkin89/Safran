@@ -3,10 +3,10 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 module.exports=async({win,js,waitFor})=>{
  await js("document.querySelector('#studyBtn').click()");
  await waitFor("!document.querySelector('#dockTabs').hidden",'Studienwerkzeuge');
- assert.equal(await js("document.querySelectorAll('#dockTabs [data-panel]').length"),10);
+ assert.equal(await js("document.querySelectorAll('#dockTabs [data-panel]').length"),11);
  assert.equal(await js("document.querySelectorAll('#dockTabs .dock-pin').length"),1);
  assert(await js("[...document.querySelectorAll('.pinp .pinB')].every(b=>getComputedStyle(b).display==='none')"),'Einzelne Werkzeuge haben keinen eigenen sichtbaren Pin');
- assert.deepEqual(await js("[...document.querySelectorAll('#dockTabs [data-panel]')].map(b=>b.dataset.panel)"),['cmt','forms','all','outline','dict','topic','link','textcrit','masora','map']);
+ assert.deepEqual(await js("[...document.querySelectorAll('#dockTabs [data-panel]')].map(b=>b.dataset.panel)"),['cmt','forms','all','outline','dict','topic','link','textcrit','masora','map','anet']);
  assert(await js("getComputedStyle(document.querySelector('#cmtBtn')).display==='none'"));
  await waitFor("Math.abs(document.querySelector('#dockTabs').getBoundingClientRect().top-document.querySelector('header').getBoundingClientRect().bottom)<2",'Werkzeugleiste unter Buch-Tabs');
  await waitFor("document.querySelector('#dockTabs .icon-only')",'Beschriftungen weichen nur bei Platzmangel');

@@ -171,6 +171,7 @@ window.LibraryLinks = (() => {
   }
   async function loadLinks(s) {
     host.loadTopics(s).catch(() => {}); try { host.mapRefresh(); } catch { /* Karte noch nicht bereit */ }
+    try { host.anetRefresh(); } catch { /* ANET noch nicht bereit */ }
     secLinks = [];
     host.$('#lkBtn').hidden = true;
     if (!host.view) return;
