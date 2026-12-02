@@ -3512,3 +3512,5 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anG .anGH { font-size: .92em; margin-bottom: 2px; }
 .anE .anTuRef, .anCos, .anBib, .anBack { cursor: pointer; color: var(--accent, #6aa0ff); text-decoration: none; }
 .anE .anTuRef:hover, .anCos:hover, .anBib:hover { text-decoration: underline; }
+.anBackP { margin: 0 0 8px; }
+#anetPanel abbr[title], #allPanel .anE abbr[title] { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }

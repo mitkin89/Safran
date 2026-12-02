@@ -33,6 +33,23 @@ function create(host) {
   const LANG_DE = { Akkadian: 'Akkadisch', Sumerian: 'Sumerisch', 'West Semitic': 'Westsemitisch', Egyptian: 'Ägyptisch', Mari: 'Mari', Hittite: 'Hethitisch', Anatolian: 'Anatolisch' };
   const langName = l => (I18N.lang === 'de' ? LANG_DE[l] : '') || l;
   const VOL = ['', 'Canonical Compositions', 'Monumental Inscriptions', 'Archival Documents', 'Supplements'];
+  // Siglen von Editionen und Sammlungen (Katalog, Stellenangaben) – Erklärung beim Darüberfahren
+  const SIGLA = {
+    KTU: 'Keilalphabetische Texte aus Ugarit (Dietrich/Loretz/Sanmartín)', CTA: 'Corpus des tablettes en cunéiformes alphabétiques (Herdner)', RS: 'Ras Schamra (Ugarit), Fundnummer',
+    BM: 'British Museum, London, Inventarnummer', VAT: 'Vorderasiatisches Museum Berlin, Tontafel-Inventarnummer', AO: 'Louvre, Antiquités orientales, Inventarnummer',
+    YBC: 'Yale Babylonian Collection', NBC: 'Nies Babylonian Collection (Yale)', MLC: 'Morgan Library Collection (Yale)', CBS: 'University Museum Philadelphia, Babylonian Section', IM: 'Iraq Museum, Bagdad',
+    CTH: 'Catalogue des textes hittites (Laroche)', KUB: 'Keilschrifturkunden aus Boghazköi', KBo: 'Keilschrifttexte aus Boghazköi', HCCT: 'Hittite Cuneiform Tablets from Chicago',
+    EA: 'El-Amarna-Briefe (Zählung nach Knudtzon)', AlT: 'Alalach-Tafeln (Wiseman)', 'Emar VI': 'Arnaud, Recherches au pays d’Aštata. Emar VI', ARM: 'Archives royales de Mari', FM: 'Florilegium Marianum (Mari)', 'A.': 'Mari, Inventarnummer', 'M.': 'Mari, Inventarnummer',
+    KAI: 'Kanaanäische und aramäische Inschriften (Donner/Röllig)', CIS: 'Corpus Inscriptionum Semiticarum', RES: 'Répertoire d’épigraphie sémitique', Mur: 'Wadi Murabbaʿat (DJD II)',
+    'P. Oxy.': 'Papyri aus Oxyrhynchos', 'P. Oxy': 'Papyri aus Oxyrhynchos', 'P. Cair.': 'Papyrus im Ägyptischen Museum Kairo', 'P. Polit.': 'Papyri aus dem Politeuma der Juden von Herakleopolis', 'P. Tebt.': 'Tebtynis-Papyri',
+    'P. Ent.': 'Enteuxeis-Papyri (Guéraud)', 'P. Lond.': 'Greek Papyri in the British Museum', 'P. Mich.': 'Michigan-Papyri', 'P. Giss.': 'Gießener Papyri', 'P. Brem.': 'Bremer Papyri', 'P. Heid.': 'Heidelberger Papyri',
+    'P. Oslo': 'Papyri Osloenses', 'P. Gurob': 'Papyri aus Gurob', 'P. Hal.': 'Hallenser Papyri', 'P. Strasb.': 'Straßburger Papyri', 'P. Ryl.': 'Rylands-Papyri (Manchester)', 'P. Flor.': 'Papiri Fiorentini',
+    'P. Gen.': 'Genfer Papyri', 'P. Chic.': 'Chicago-Papyri', 'P. Hib.': 'Hibeh-Papyri', 'P. Petaus': 'Papyri aus dem Archiv des Petaus', 'P. Hamb.': 'Hamburger Papyri',
+    UPZ: 'Urkunden der Ptolemäerzeit (Wilcken)', BGU: 'Berliner Griechische Urkunden', CPR: 'Corpus Papyrorum Raineri (Wien)', PSI: 'Papiri della Società Italiana', SB: 'Sammelbuch griechischer Urkunden aus Ägypten',
+    'Cyl.': 'Zylinder', 'Col.': 'Kolumne', 'Rs.': 'Rückseite', 'Vs.': 'Vorderseite',
+  };
+  const SIG_RE = new RegExp('(^|[\\s(;,·])(' + Object.keys(SIGLA).sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?=[\\s\\d.,;)]|$)', 'g');
+  const abbrHtml = txt => esc(txt).replace(SIG_RE, (m0, pre, k) => `${pre}<abbr title="${esc(I18N.t(SIGLA[k]))}">${k}</abbr>`);
   const marke = m => !m || m === 'keine' ? '' : m; // „keine“ = der Randverweis nennt keine Stelle im Text
   const markeText = m => { m = marke(m); const n = /^\((\d+)\)$/.exec(m); return n ? I18N.t('Stelle {}', n[1]) : m; };
   // Fundstelle als Teile mit Erklärung beim Darüberfahren; where() liefert dieselbe Angabe als Text (zum Kopieren)
@@ -45,7 +62,7 @@ function create(host) {
     return out;
   }
   const where = e => whereParts(e).map(x => x[0]).join(' · ');
-  const whereHtml = e => whereParts(e).map(([t, tip]) => `<span title="${esc(tip)}">${esc(t)}</span>`).join(' · ');
+  const whereHtml = e => whereParts(e).map(([t, tip]) => `<span title="${esc(tip)}">${abbrHtml(t)}</span>`).join(' · ');
   // TUAT: Fundstelle eines Textes („TUAT III/4, S. 646“) und Link zur Hethitologie-Konkordanz bei CTH-Nummern
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
@@ -69,7 +86,7 @@ function create(host) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
-      + `<div class="anW muted">${esc([t[3], t[4], t[6]].filter(Boolean).join(' · '))}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
+      + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
   let rev = null;
@@ -79,10 +96,16 @@ function create(host) {
   function renderCosRefs(cos) {
     const d = docOf(cos), xs = revIndex().get(cos) || [];
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
-    $('#anBody').innerHTML = `<p><a class="anBack">← ${esc(I18N.t('Zurück'))}</a></p><div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
+    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
       + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(e[7] || '')}</span>${e[8] ? ` <span class="anA">${esc(e[8])}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
+  // Verlauf für „← Zurück“ (Kapitel → TUAT-Katalog → COS-Text → …)
+  const nav = [];
+  const pushNav = () => { nav.push({ catalog, cosView, qCat, scroll: $('#anetPanel').scrollTop }); if (nav.length > 30) nav.shift(); };
+  function popNav() { const st = nav.pop(); if (st) { catalog = st.catalog; cosView = st.cosView; qCat = st.qCat; } else { cosView = ''; catalog = false; } render(); if (st) $('#anetPanel').scrollTop = st.scroll; }
+  const backLabel = () => { const st = nav[nav.length - 1]; if (!st) return I18N.t('Zurück'); if (!st.catalog) { const k = chapterKey(); return k ? I18N.t('Zurück zu {}', bookDe(k.slice(0, k.lastIndexOf(' '))) + ' ' + k.split(' ').pop()) : I18N.t('Zurück'); } return st.cosView ? I18N.t('Zurück zu COS {}', st.cosView) : I18N.t('Zurück zum Katalog'); };
+  const backHtml = () => `<p class="anBackP"><a class="anBack">← ${esc(backLabel())}</a></p>`;
   // „Alle Texte“: Katalog von TUAT und TUAT.NF, nach Band gruppiert; mit Filter als Trefferliste
   function renderCatalog() {
     if (cosView) return renderCosRefs(cosView);
@@ -92,11 +115,11 @@ function create(host) {
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
       const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return [t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), tuWhere(t)].join(' ').toLowerCase().includes(q); });
-      body.innerHTML = `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', hit.length))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (hit.length ? hit.slice(0, 400).map(catItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
+      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', hit.length))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (hit.length ? hit.slice(0, 400).map(catItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
     const bands = []; for (const id of ids) { const b = tuText(id)[0]; if (!bands.length || bands[bands.length - 1][0] !== b) bands.push([b, []]); bands[bands.length - 1][1].push(id); }
-    body.innerHTML = `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length))}</p>`
+    body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length))}</p>`
       + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
     body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', bands[+d.dataset.i][1].map(catItem).join('')); } }));
   }
@@ -134,6 +157,7 @@ function create(host) {
     ['ANET', I18N.t('Pritchard, Ancient Near Eastern Texts, Seiten nach der Konkordanz')],
     ['TUAT, TUAT.NF, TUAT EL', I18N.t('Texte aus der Umwelt des Alten Testaments; Neue Folge; Ergänzungslieferung – wo der Text deutsch steht (Auszug = nur teilweise)')],
     [I18N.t('Motiv, Wort, …'), I18N.t('Art des Bezugs; Klick filtert')],
+    ['KTU, RS, EA, CTH, BM …', I18N.t('Siglen von Editionen und Sammlungen; Erklärung beim Darüberfahren (gepunktet unterstrichen)')],
   ].map(([k, t]) => `<div><b>${esc(k)}</b> – ${esc(t)}</div>`).join('')}</div>`;
   function available() { return !!chapterKey(); }
   function syncButton() { const b = $('#anBtn'); if (b) b.hidden = !available(); }
@@ -195,7 +219,7 @@ function create(host) {
   $('#anBtn').onclick = () => { if (!$('#anetPanel').hidden) { $('#anetPanel').hidden = true; return; } open(); };
   $('#anClose').onclick = () => { $('#anetPanel').hidden = true; };
   $('#anWhole').onclick = () => { whole = !whole; render(); };
-  $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; render(); };
+  $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
   $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
   $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });
   $('#anGrp').addEventListener('click', e => { const b = e.target.closest('button[data-grp]'); if (!b) return; grp = b.dataset.grp; try { localStorage.setItem('anGroup', grp); } catch { /* ohne Speicher */ } render(); });
@@ -218,9 +242,9 @@ function create(host) {
     const a = e.target.closest('.anV'); if (a) { gotoVerse(a.dataset.v); return; }
     const ar = e.target.closest('button.anA[data-art]'); if (ar) { art = art === ar.dataset.art ? '' : ar.dataset.art; render(); return; }
     const cp = e.target.closest('.anCp'); if (cp) { navigator.clipboard.writeText(cp.dataset.cp).then(() => { cp.textContent = '✓'; setTimeout(() => { cp.textContent = '⧉'; }, 1200); }, () => {}); return; }
-    const tu = e.target.closest('.anTuRef[data-tu]'); if (tu) { const t = tuText(tu.dataset.tu); if (t) { catalog = true; cosView = ''; qCat = tuWhere(t); render(); $('#anetPanel').scrollTop = 0; } return; }
-    const co = e.target.closest('.anCos'); if (co) { catalog = true; cosView = co.dataset.cos; render(); $('#anetPanel').scrollTop = 0; return; }
-    if (e.target.closest('.anBack')) { cosView = ''; render(); return; }
+    const tu = e.target.closest('.anTuRef[data-tu]'); if (tu) { const t = tuText(tu.dataset.tu); if (t) { pushNav(); catalog = true; cosView = ''; qCat = tuWhere(t); render(); $('#anetPanel').scrollTop = 0; } return; }
+    const co = e.target.closest('.anCos'); if (co) { pushNav(); catalog = true; cosView = co.dataset.cos; render(); $('#anetPanel').scrollTop = 0; return; }
+    if (e.target.closest('.anBack')) { popNav(); return; }
     const bi = e.target.closest('.anBib'); if (bi) { const key = bi.dataset.key, v = +bi.dataset.v; catalog = false; cosView = ''; Promise.resolve(host.jumpTo(key + (v ? ':' + v : ''), e.metaKey || e.ctrlKey)).then(() => setTimeout(() => render(), 200)); }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
