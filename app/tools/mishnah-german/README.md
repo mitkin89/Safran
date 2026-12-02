@@ -38,6 +38,17 @@ node --test app/tests/mishnah-german-interlinear.test.js
 
 Only Python's standard library and Node are needed. Temporary API snapshots, corpus exports and the model cache are ignored. The edition-specific API requests and retrieval date are preserved in the full bundled German documents. The model cache is bound to the corpus and seed hashes; remove it to train from scratch.
 
+## Reader verification
+
+With Electron and a display available, run the production reader check for all 88 Moed chapters:
+
+```sh
+cd app
+SAFRAN_SMOKE_MISHNAH_GERMAN=1 SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER=2 npm run test:smoke
+```
+
+Seder `1` selects the 75-chapter Zeraim check. Both checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
+
 ## Current coverage
 
 - hoffmann: 199,579/362,528 German words linked; 1,337 whole units context-reviewed; 91,731 German words in reviewed groups.
