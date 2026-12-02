@@ -10,6 +10,15 @@ const M=require(path.join(ROOT,'mishnah-morph.js'));
 const {VERSION,TRACTATES}=require('./build_kaufmann_image_pointing.cjs');
 const MG=require('../mishnah-morph/maagarim.cjs'),EVIDENCE=MG.loadEvidence(),LEX=MG.corpusLexicon(ROOT);
 const KR=require('../mishnah-morph/krauss-loanwords.cjs'),KRAUSS=KR.load(ROOT);
+const MLEM=MG.lemmaIndex(EVIDENCE.doc);let ENGINE=null;const engine=()=>ENGINE||(ENGINE=require('../mishnah-morph/complete-moed-nashim.cjs').buildEngine());
+const LEMMA_RULE='maagarim-lemma',LEMMA_INFO={label:'Form aus der Bildpunktierung abgeleitet; Grundform durch Ma’agarim an anderer Mischnastelle belegt',refs:['Flexionsregeln Safrans (Präfixe, Pronominalsuffixe, Verbformen) an der am Bild gelesenen Punktierung','Ma’agarim – Historisches Wörterbuch der hebräischen Sprache: Grundform als Verb bzw. Nomen in der Mischna nach Hs. Kaufmann belegt (vom Nutzer abgefragt)']};
+// Words still without analysis: Safran's inflection rules applied to the image-pointed form, kept only where
+// Ma'agarim attests the head lemma (as the same kind of word) elsewhere in the Mishnah.
+function lemmaCandidates(word,title){if(!/[\u05b0-\u05bb\u05c7]/.test(word)||/[׳'’]/.test(word))return [];const out=[];const cs=[...word.normalize('NFD').matchAll(/([א-ת])([\u0591-\u05c7]*)/g)],pre=cs.at(-2)?.[2]||'';
+ for(const a of engine().analyze(word,title)){if(a._genderOnly)continue;
+  // Proper names only from a reviewed source; a 3fs suffix on a noun needs qamats (or mappiq) at the end.
+  if(/(^H|\/)Np/.test(a.morph))continue;if(/N[^/]*\/Sp3fs$/.test(a.morph)&&!/[\u05b8]/.test(pre)&&!/\u05bc/.test(cs.at(-1)?.[2]||''))continue;const x=MG.confirmLemma(a,MLEM);if(!x)continue;const{_sourceWord,_scopeTitles,_priority,_genderOnly,dictionaryEvidence,note,...c}=a;out.push({...c,method:'image-pointing-inflection-maagarim-lemma',rules:[...new Set([...(c.rules||[]).filter(r=>!/^rabbinic|^moed|^nashim/.test(r)),LEMMA_RULE])],evidence:{source:'Ma’agarim',lemma:x.lemma,links:x.links,scope:'lemma'}});}
+ return [...new Map(out.map(a=>[a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph,a])).values()];}
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex'),clone=x=>JSON.parse(JSON.stringify(x));
 const FIN={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const cons=s=>String(s).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]);
@@ -61,7 +70,12 @@ function buildOne(root,slug){
    if(!r){
     // Krauss loanword whose article cites this passage, for words still without analysis.
     const k=!f.analyses.length&&kk,ka=k?KR.analyses(tk.word,k,LEX):[];
-    if(!ka.length)return add(f);
+    if(!ka.length){
+     const la=!f.analyses.length?lemmaCandidates(tk.word,title):[];
+     if(!la.length)return add(f);
+     stats['maagarim-lemma-filled']=(stats['maagarim-lemma-filled']||0)+1;
+     return add({...f,donor:'mlemma:'+sha(JSON.stringify(la)),status:la.length===1?'candidate':'ambiguous',analyses:la,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});
+    }
     stats['krauss-filled']=(stats['krauss-filled']||0)+1;
     return add({...f,donor:'krauss:'+sha(JSON.stringify(ka)),status:ka.length===1?'candidate':'ambiguous',analyses:ka,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});
    }
@@ -74,7 +88,7 @@ function buildOne(root,slug){
  }));
  const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
  const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
- const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,[KR.RULE]:KR.RULE_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,[KR.RULE]:KR.RULE_INFO,[LEMMA_RULE]:LEMMA_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
  const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
   // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
   interlinearFrom:'mishnah-textcrit',

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "method": "Dagesh and shin/sin dots read at the Kaufmann A50 page images. model: image classifier for the letter body (dagesh) and the area above ש (shin/sin dot), accepted only where the comparison edition has the same mark on the same letter (dagesh at classifier probability >= 0.8, shin/sin at >= 0.9); in the reviewer's blind sample of 60, all 20 accepted dagesh readings and 19 of 20 shin/sin readings were confirmed. A comparison edition supplies a mark only as follows. reviewer: decided at the image by Igor Mendel Itkin. texts: where no image reading was taken, a dagesh on which Accordance and AlHaTorah, two editions of this manuscript used only for comparison, agree (at the 8,970 letters where both have a dagesh and the reviewer decided at the image, the reviewer confirmed it 8,966 times); on a letter that already carries a shin/sin dot this is recorded as dagesh: true with dageshDecidedBy: texts.",
+ "method": "Dagesh and shin/sin dots read at the Kaufmann A50 page images. model: image classifier for the letter body (dagesh) and the area above ש (shin/sin dot), accepted only where the comparison edition has the same mark on the same letter (dagesh at classifier probability >= 0.8, shin/sin at >= 0.9); in the reviewer's blind sample of 60, all 20 accepted dagesh readings and 19 of 20 shin/sin readings were confirmed. A comparison edition supplies a mark only as follows. reviewer: decided at the image by Igor Mendel Itkin. texts: where no image reading was taken, a dagesh on which Accordance and AlHaTorah, two editions of this manuscript used only for comparison, agree (at the 8,970 letters where both have a dagesh and the reviewer decided at the image, the reviewer confirmed it 8,966 times); on a letter that already carries a shin/sin dot this is recorded as dagesh: true with dageshDecidedBy: texts. texts (shin/sin): where no image reading was taken, a shin or sin dot on which Accordance and AlHaTorah agree.",
  "marks": [
   {
    "ref": "1:1",
@@ -20872,9 +20872,11 @@
    "originalWord": "והשנייה",
    "letterIndex": 2,
    "letter": "ש",
-   "mark": "dagesh",
+   "mark": "shin",
    "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "method": "comparison-texts-consensus",
+   "dagesh": true,
+   "dageshDecidedBy": "texts"
   },
   {
    "ref": "7:5",
@@ -20949,9 +20951,11 @@
    "originalWord": "השנייה",
    "letterIndex": 1,
    "letter": "ש",
-   "mark": "dagesh",
+   "mark": "shin",
    "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "method": "comparison-texts-consensus",
+   "dagesh": true,
+   "dageshDecidedBy": "texts"
   },
   {
    "ref": "7:7",
@@ -21202,9 +21206,11 @@
    "originalWord": "שלשמן",
    "letterIndex": 2,
    "letter": "ש",
-   "mark": "dagesh",
+   "mark": "shin",
    "decidedBy": "texts",
-   "method": "comparison-texts-consensus"
+   "method": "comparison-texts-consensus",
+   "dagesh": true,
+   "dageshDecidedBy": "texts"
   },
   {
    "ref": "8:10",
@@ -21522,6 +21528,127 @@
    "letterIndex": 5,
    "letter": "ה",
    "mark": "dagesh",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:6",
+   "folio": "027v",
+   "wordIndex": 28,
+   "originalWord": "נפשות",
+   "letterIndex": 2,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:1",
+   "folio": "027r",
+   "wordIndex": 58,
+   "originalWord": "שהוא",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "4:9",
+   "folio": "025v",
+   "wordIndex": 8,
+   "originalWord": "שחורות",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:10",
+   "folio": "027v",
+   "wordIndex": 9,
+   "originalWord": "שאם",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "7:7",
+   "folio": "027r",
+   "wordIndex": 27,
+   "originalWord": "שזרעו",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:10",
+   "folio": "027v",
+   "wordIndex": 8,
+   "originalWord": "יהושע",
+   "letterIndex": 3,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:10",
+   "folio": "027v",
+   "wordIndex": 3,
+   "originalWord": "שנישפכה",
+   "letterIndex": 3,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "4:8",
+   "folio": "025v",
+   "wordIndex": 45,
+   "originalWord": "ובשאינו",
+   "letterIndex": 2,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:10",
+   "folio": "027v",
+   "wordIndex": 2,
+   "originalWord": "שלשמן",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:1",
+   "folio": "027r",
+   "wordIndex": 60,
+   "originalWord": "גרושה",
+   "letterIndex": 3,
+   "letter": "ש",
+   "mark": "shin",
+   "decidedBy": "texts",
+   "method": "comparison-texts-consensus"
+  },
+  {
+   "ref": "8:10",
+   "folio": "027v",
+   "wordIndex": 3,
+   "originalWord": "שנישפכה",
+   "letterIndex": 0,
+   "letter": "ש",
+   "mark": "shin",
    "decidedBy": "texts",
    "method": "comparison-texts-consensus"
   }

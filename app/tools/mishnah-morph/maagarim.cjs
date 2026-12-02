@@ -148,4 +148,10 @@ function apply(word,analyses,ev,lex){
  if(scope!=='passage')return null;
  return {analyses,hint:'Ma’agarim: '+evidence.analyses.join(' | '),change:'hint',scope};
 }
-module.exports={RULE,RULE_INFO,loadEvidence,corpusLexicon,apply,synthesize,agrees,head};
+
+// Lemma check beyond the passage: an analysis Safran derived from the image-pointed word form is kept only
+// where its head lemma is one Ma'agarim gives at some looked-up Mishnah passage, as the same kind of word
+// (verb with a stem, or noun/adjective/particle without). The form itself is not taken from Ma'agarim.
+function lemmaIndex(doc){const ix=new Map();for(const e of doc.entries)for(const m of e.analyses||[]){if(!m.lemmaConsonants)continue;const k=strip(m.lemmaConsonants);if(!k)continue;const x=ix.get(k)||{verb:false,other:false,links:[],lemma:m.lemma||m.lemmaConsonants};if(m.stem)x.verb=true;else x.other=true;if(x.links.length<2)x.links.push({wordId:e.wordId,url:e.url,title:e.title,ref:e.ref});ix.set(k,x);}return ix;}
+function confirmLemma(a,ix){const h=head(a);if(!h.code)return null;const x=ix.get(strip(h.lemma));if(!x)return null;const verb=/^V/.test(h.code);return (verb?x.verb:x.other)?x:null;}
+module.exports={RULE,RULE_INFO,loadEvidence,corpusLexicon,apply,synthesize,agrees,head,lemmaIndex,confirmLemma};
