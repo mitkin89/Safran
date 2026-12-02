@@ -84,7 +84,11 @@ function create(host) {
       const u = `https://archive.org/details/gtu_32400005669209_1/page/${von === 1 ? 'n14' : von}/mode/1up`;
       xs.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('Altorientalische Texte zum Alten Testament, 2. Aufl. 1926') + ' · ' + titel + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">AOT², ${esc(I18N.t('S. {}', von === bis ? von : von + '–' + bis))} ↗</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
     }
+    // Sachau 1911 (Elephantine, gemeinfrei): Textband mit Übersetzung bzw. Tafelband bei archive.org
+    const sa = (tuat().s || {})[cos] || {}, saUrl = (vol, n) => `https://archive.org/details/aramaischepapyru0${vol}sach/page/${n}/mode/1up`;
+    for (const [l, n] of sa.d || []) xs.push(`<a class="anExt" data-url="${esc(saUrl(1, n))}" title="${esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911 (Text und Übersetzung)') + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">${esc(l)} ↗</a>`);
     const seen = new Set(), ext = [];
+    for (const [l, n] of sa.e || []) { const u = saUrl(2, n); if (!seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911, Tafelband') + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">${esc(l)} ↗</a>`); } }
     for (const [t] of refs) for (const [l, u] of (t[8] || [])) if (EXT.test(u) && !seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`); }
     return (xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '')
       + (ext.length ? `<div class="anTu anOnl"><span class="muted">${esc(I18N.t('Edition online:'))}</span> ${ext.join(' · ')}</div>` : '');
