@@ -19,6 +19,7 @@ function displayPlan(unit){
     displayHe=before?[Math.max(...before.he)]:after?[Math.min(...after.he)]:unit.he?.length?[0]:[];
    }
   }
+  if(typeof g.de==='string'&&g.de.trim()&&!/[\p{L}\p{N}]/u.test(g.de))placement='punctuation';
   return {...g,index,displayHe,placement};
  });
 }
@@ -97,6 +98,7 @@ function create(host){
   const addIssue=(indices,issue,warning)=>{for(const i of new Set(indices)){const word=baseWords.get(i);if(!word)continue;if(!issues.has(word))issues.set(word,[]);issues.get(word).push(issue);if(warning)word.classList.add('mgi-conflict');}};
   for(const [k,v,u,groups]of plans){
    for(const g of groups){
+    if(g.placement==='punctuation')continue;
     if(g.he.length>1)addIssue(g.he,{kind:'grouped',label:v.label,version:k,de:g.de,note:g.note||'Gemeinsame Übersetzung dieser Quellwörter; die Verteilung auf einzelne Wörter ist noch nicht gesondert festgelegt.',originRef:g.originRef||ref,ref},false);
     if(g.status==='uncertain'||g.placement==='candidate'||g.placement==='unresolved')addIssue(g.candidateHe?.length?g.candidateHe:g.he.length?g.he:g.displayHe,{kind:'uncertain',label:v.label,version:k,de:g.de,note:(g.note||'Wortbezug offen.')+(!g.he.length&&!g.candidateHe?.length?' Die Inlineposition dient nur dem Leseanschluss und ist keine bestätigte Entsprechung.':''),originRef:g.originRef||ref,ref},Boolean(g.he.length||g.candidateHe?.length));
     else if(g.placement==='addition')addIssue(g.displayHe,{kind:'addition',label:v.label,version:k,de:g.de,note:g.note||'Übersetzerzusatz ohne einzelne hebräische Entsprechung; nur nach Quellfolge hier platziert.',originRef:g.originRef||ref,ref},false);
@@ -145,7 +147,7 @@ function create(host){
      line.style.gridColumn=first+' / '+(last+1);
      const button=document.createElement('button');button.type='button';button.className='mgi-piece mgi-'+g.status+' mgi-'+g.placement;button.textContent=g.de;
      if(g.he.length)button.dataset.mgiHe=g.he.join(',');button.dataset.mgiDisplayHe=g.displayHe.join(',');button.dataset.mgiRef=ref;button.dataset.mgiVersion=k;button.dataset.mgiGroup=String(g.index);button.dataset.mgiOriginRef=g.originRef||ref;button.dataset.mgiOriginGroup=String(g.originGroup??g.index);button.dataset.mgiPlacement=g.placement;
-     button.title=v.label+(g.originRef&&g.originRef!==ref?' · Quellabschnitt '+g.originRef+' → Kaufmann '+ref:'')+' · '+(g.status==='reviewed'?'Im Kontext geprüft':g.status==='uncertain'&&u.contextReview?'Im Kontext geprüft; Wortbezug offen':'Maschineller Vorschlag, noch nicht im Kontext geprüft')+(g.placement==='addition'?' · Übersetzerzusatz ohne einzelne hebräische Entsprechung':g.placement==='candidate'?' · Unsichere Entsprechung; keine bestätigte Wortzuordnung':g.placement==='unresolved'?' · Wortzuordnung offen; Position nach deutscher Quellfolge':'')+(g.note?' · '+g.note:'');
+     button.title=g.placement==='punctuation'?v.label+' · Zeichensetzung':v.label+(g.originRef&&g.originRef!==ref?' · Quellabschnitt '+g.originRef+' → Kaufmann '+ref:'')+' · '+(g.status==='reviewed'?'Im Kontext geprüft':g.status==='uncertain'&&u.contextReview?'Im Kontext geprüft; Wortbezug offen':'Maschineller Vorschlag, noch nicht im Kontext geprüft')+(g.placement==='addition'?' · Übersetzerzusatz ohne einzelne hebräische Entsprechung':g.placement==='candidate'?' · Unsichere Entsprechung; keine bestätigte Wortzuordnung':g.placement==='unresolved'?' · Wortzuordnung offen; Position nach deutscher Quellfolge':'')+(g.note?' · '+g.note:'');
      if(line.childNodes.length)line.append(' ');line.append(button);
     }
     if(!lines.length){const empty=document.createElement('span');empty.className='mgi-cell mgi-'+k;empty.dataset.mgiRow=String(vi+1);empty.style.gridRow=String(vi+2);empty.style.gridColumn='1 / -1';cluster.append(empty);}

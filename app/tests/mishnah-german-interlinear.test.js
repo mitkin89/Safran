@@ -140,3 +140,10 @@ test('Absent K sections show unresolved source text but no empty warning after e
   ui.decorate(txt,title,'14:5',null,data,'source');assert.equal(appended.length,1);assert.match(appended[0].textContent,/noch unaufgelöst/,'Unresolved text is retained, not hidden');
  }finally{global.MISHNAH_GERMAN_CATALOG=previousCatalog;global.document=previousDocument;}
 });
+
+test('standalone German punctuation stays inline without an addition or uncertainty marker',()=>{
+ const unit={he:['בערבים'],groups:[{de:'am Abend',he:[0],status:'reviewed'},{de:'–',he:[],status:'reviewed'},{de:'…',he:[],status:'uncertain'},{de:'(davon)',he:[],status:'reviewed'}]};
+ const saved=JSON.stringify(unit),groups=M.displayPlan(unit);
+ assert.equal(groups[1].placement,'punctuation');assert.equal(groups[2].placement,'punctuation');assert.equal(groups[3].placement,'addition');
+ assert.deepEqual(groups.map(g=>g.de),unit.groups.map(g=>g.de));assert.deepEqual(groups[1].he,[]);assert.deepEqual(groups[1].displayHe,[0]);assert.equal(JSON.stringify(unit),saved);
+});

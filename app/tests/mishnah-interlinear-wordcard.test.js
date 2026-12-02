@@ -34,3 +34,10 @@ test('morphology descendants read findings from their marked source word and met
  assert(preview.includes(section(source,esc)));
  assert(preview.includes('Deutscher Quellenabschnitt: 1:2'));
 });
+
+test('punctuation alone is not a translation finding in word cards',()=>{
+ for(const de of ['–','—','„–“','…','; ( )'])for(const kind of ['addition','uncertain','grouped'])assert.equal(section(word([{kind,de,note:'Übersetzerzusatz'}]),esc),'');
+ const html=section(word([{kind:'addition',de:'–'},{kind:'addition',de:'(davon)',note:'Echter Zusatz'}]),esc);
+ assert(html.includes('Echter Zusatz'));assert(!html.includes('„–“'));
+ assert(section(word([{kind:'unrendered',de:'',note:'Nicht ausdrücklich übersetzt'}]),esc).includes('Nicht ausdrücklich übersetzt'));
+});
