@@ -3459,7 +3459,10 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 .anE { padding: 6px 8px; margin: 0 -8px 2px; border-radius: 6px; line-height: 1.4; }
 .anE.cur { background: color-mix(in srgb, var(--accent, #6aa0ff) 16%, transparent); }
 .anE .anV { display: inline-block; min-width: 2.2em; font-variant-numeric: tabular-nums; color: var(--accent, #6aa0ff); cursor: pointer; }
-.anE .anS { margin-top: 1px; }
+.anE .anT { font-size: .88em; color: var(--muted, #9aa0a6); }
+.anE .anT b { color: var(--fg, inherit); font-weight: 600; }
+.anE .anT .anDoc { font-style: italic; }
+.anE .anS { margin: 3px 0 2px; padding-left: 8px; border-left: 2px solid var(--accent, #6aa0ff); font-weight: 500; }
 .anE .anA { font-size: .85em; padding: 0 5px; border: 1px solid var(--line); border-radius: 8px; opacity: .85; margin-left: 4px; white-space: nowrap; }
 .anE .anW { font-size: .85em; margin-top: 1px; }
 #allPanel .apBox[data-b="anet"] .anE { margin: 0 0 4px; padding: 2px 0; }

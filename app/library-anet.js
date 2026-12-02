@@ -31,7 +31,7 @@ function create(host) {
   // Ein Eintrag als HTML: COS-Nummer und Titel, Stichwort, Art, Fundstelle, ANET
   function item(e, { verse = true } = {}) {
     const d = docOf(e[2]), anet = d[3] ? `ANET ${d[3]}` : '';
-    return `<div class="anE" data-v="${e[0]}" data-b="${e[1]}"><div class="anT">${verse ? `<a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a> ` : ''}<b>COS ${esc(e[2])}</b> <span dir="auto">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(d[1])}</small>` : ''}</div>`
+    return `<div class="anE" data-v="${e[0]}" data-b="${e[1]}"><div class="anT">${verse ? `<a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a> ` : ''}<b>COS ${esc(e[2])}</b> <span class="anDoc" dir="auto">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(d[1])}</small>` : ''}</div>`
       + `<div class="anS">${esc(e[7] || '')}${e[8] ? ` <span class="anA">${esc(e[8])}</span>` : ''}</div>`
       + `<div class="anW muted">${esc(where(e))}${anet ? ` · <span title="${esc(d[4] || '')}">${esc(anet)}</span>` : ''}</div></div>`;
   }
