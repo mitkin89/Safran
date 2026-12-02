@@ -1492,12 +1492,14 @@ html.split #formsPanel { right: var(--p2w); }
 
 #apBody .apDic { margin: 4px 0 8px; }
 #apBody .apDicH { font-size: calc(12px * var(--ap-scale, 1)); color: var(--muted); }
-#apBody details.apDicAll { margin: 2px 0 4px; }
-#apBody details.apDicAll > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 6px; padding: 3px 0; color: var(--muted); font-size: calc(12.5px * var(--ap-scale, 1)); }
+#apBody details.apDicAll { margin: 6px 0 8px; }
+#apBody details.apDicAll > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid color-mix(in srgb, var(--accent, #6b9cf0) 55%, transparent); border-radius: 8px; background: color-mix(in srgb, var(--accent, #6b9cf0) 14%, transparent); color: var(--fg); font-weight: 600; font-size: calc(14px * var(--ap-scale, 1)); }
+#apBody details.apDicAll > summary small { font-weight: 400; color: var(--muted); }
+#apBody details.apDicAll > summary:hover { background: color-mix(in srgb, var(--accent, #6b9cf0) 24%, transparent); }
+#apBody details.apDicAll[open] > summary { background: transparent; border-color: color-mix(in srgb, currentColor 18%, transparent); font-weight: 500; font-size: calc(12.5px * var(--ap-scale, 1)); padding: 4px 10px; }
 #apBody details.apDicAll > summary::-webkit-details-marker { display: none; }
-#apBody details.apDicAll > summary::before { content: '▸'; display: inline-block; width: 1em; transition: transform .15s; }
+#apBody details.apDicAll > summary::before { content: '▸'; display: inline-block; width: 1em; color: var(--accent, #6b9cf0); font-size: 1.15em; transition: transform .15s; }
 #apBody details.apDicAll[open] > summary::before { transform: rotate(90deg); }
-#apBody details.apDicAll > summary:hover { color: var(--fg); }
 #apBody .apDicL { line-height: 2; }
 #apBody .apDE.wide { opacity: .65; }
 
