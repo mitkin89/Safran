@@ -45,6 +45,18 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Assur/.test(n))",'TUAT-only map selection');
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ // A specific TUAT witness must not inherit the representative COS findspot.
+ await js("{const f=document.querySelector('#anFilter');f.value='BM 47449';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0797\"] [data-an-site]')",'Specific Dilbat witness');
+ assert(await js("[...document.querySelectorAll('#anBody [data-tuat-id=\"T0797\"] [data-an-site]')].every(b=>JSON.parse(b.dataset.anSite).n.includes('Dilbat'))"),'Pin uses manuscript provenance rather than general COS locations');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Dilbat/.test(n))",'Dilbat on map');
+ assert(await js("Object.values(window.__MP.over.siteNames).every(n=>!/Nineveh|Ninive/.test(n))"),'TUAT-only filter does not include unrelated COS witnesses');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click();{const f=document.querySelector('#anFilter');f.value='EA 29559';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T2670\"]')",'Egyptian Antiquities inventory');
+ assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] [data-an-site]')"),'Egyptian inventory has no invented Amarna pin');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'No invented Amarna map for Egyptian inventory');
  await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE a.anExt')].some(a=>/etcsl\\.orinst\\.ox\\.ac\\.uk\\/section1\\/tr112\\.htm/.test(a.dataset.url))",'ETCSL-Link im Katalog');
  await js("document.querySelector('#anAll').click()");

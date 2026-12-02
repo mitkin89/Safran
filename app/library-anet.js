@@ -27,9 +27,9 @@ function create(host) {
     cosIds=new Set(cosIds);
     for(const id of cosIds)add(window.ANET_SITES?.[id],'COS '+id);
     for(const id of new Set(tuIds)){
-      const linked=tuText(id)?.[7]||[],mapped=linked.filter(c=>window.ANET_SITES?.[c]?.length);
-      if(mapped.length){for(const c of mapped)add(window.ANET_SITES[c],'COS '+c);}
-      else add(window.TUAT_SITES?.[id],'TUAT '+id);
+      const linked=tuText(id)?.[7]||[],direct=window.TUAT_SITES?.[id];
+      if(direct?.length)add(direct,linked.length===1?'COS '+linked[0]:'TUAT '+id);
+      else for(const c of linked)add(window.ANET_SITES?.[c],'COS '+c);
     }
     return [...by.values()];
   }
@@ -115,13 +115,13 @@ function create(host) {
   function tuEntries(key, v) { return (tuat().r[key] || []).filter(e => covers(e, v)); }
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
-    return `<div class="anE tuE${verse ? '' : ' nv'}" data-tuat-id="${esc(e[2])}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons(t[7],[e[2]])}</span></div>`
+    return `<div class="anE tuE${verse ? '' : ' nv'}" data-tuat-id="${esc(e[2])}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[e[2]])}</span></div>`
       + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
-    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons(t[7],[id])}</div>`
+    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
@@ -268,8 +268,8 @@ function create(host) {
       const ids=new Set(),tuIds=new Set();
       for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
         if(!row.getClientRects().length)continue;
+        if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
         for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
-        if(row.dataset.tuatId)tuIds.add(row.dataset.tuatId);
       }
       if(!window.TUAT_SITES)await script('tuat-sites.js',()=>window.TUAT_SITES);
       const by=textSites(ids,tuIds);

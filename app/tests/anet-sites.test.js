@@ -56,3 +56,12 @@ test('New COS sources distinguish excavation provenance from manuscript represen
  assert.match(sites['1.137'][0][1],/Sippar/);assert.equal(sites['1.137'][0][4],0);
  assert.match(sites['3.127'][0][1],/Kalhu/);
 });
+test('Egyptian Antiquities inventory numbers are never treated as Amarna letter numbers',()=>{
+ const T=ctx.window.TUAT_SITES,p=require('../tools/anet/tuat-sites-provenance.json');
+ for(const id of ['T2670','T2682','T2713','T2714','T2715','T2718','T2723','T3108']){
+  assert.equal(T[id],undefined,id+' has no justified findspot');assert(p.excluded[id].reason.includes('Egyptian Antiquities'));
+ }
+ assert.match(T.T0189[0][1],/Amarna/,'Actual EA 286 letter stays mapped to its archive');
+ assert(sites['1.133'].some(r=>r[1]==='Nineveh')&&sites['1.133'].some(r=>r[1]==='Dilbat'),'COS keeps its multiple manuscript proveniences');
+ assert.equal(T.T0797[0][1],'Dilbat','Specific TUAT witness BM 47449 stays in Dilbat');
+});

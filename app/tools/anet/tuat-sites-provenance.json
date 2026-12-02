@@ -2021,59 +2021,11 @@
       "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
-    "T2670": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 29559",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2682": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 50720",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2713": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 9999",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2714": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 10554",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2715": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 10299",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2718": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 1224",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
-    "T2723": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 10474; BM 10474",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
-    },
     "T2806": {
       "reason": "Ras Shamra excavation siglum",
       "evidence": "KTU 1.19; RS 3.322",
       "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
-    },
-    "T3108": {
-      "reason": "Amarna archive siglum; EA 333 excluded",
-      "evidence": "EA 10686",
-      "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
     },
     "T0797": {
       "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
@@ -4979,6 +4931,40 @@
         ],
         "decision": "mapped"
       }
+    }
+  },
+  "excluded": {
+    "T2670": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 29559"
+    },
+    "T2682": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 50720"
+    },
+    "T2713": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 9999"
+    },
+    "T2714": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10554"
+    },
+    "T2715": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10299"
+    },
+    "T2718": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 1224"
+    },
+    "T2723": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10474; BM 10474"
+    },
+    "T3108": {
+      "reason": "EA denotes the British Museum Egyptian Antiquities inventory, not an Amarna letter. No findspot inferred.",
+      "edition": "EA 10686"
     }
   }
 }

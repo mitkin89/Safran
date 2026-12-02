@@ -319,6 +319,13 @@ window.ANET_SITES = {
       43.153,
       36.359,
       0
+    ],
+    [
+      "Dilbat / Tell Deilam",
+      "Dilbat",
+      44.5,
+      32.15,
+      0
     ]
   ],
   "2.3": [

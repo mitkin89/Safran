@@ -814,9 +814,15 @@
     },
     "1.133": {
       "status": "representative/uncertain",
-      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
-      "reference": "https://oracc.museum.upenn.edu/asbp/",
-      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+      "reason": "Multiple manuscript proveniences: Nineveh witnesses and the independently attested Dilbat witness BM 47449; not a single exclusive origin.",
+      "reference": [
+        "https://univerlag.uni-goettingen.de/bitstream/3/isbn-978-3-941875-11-1/1/GBAO4_haul.pdf",
+        "https://cdli.earth/P365303"
+      ],
+      "coordinateSource": [
+        "app/map/places.js (OpenBible.info, CC BY 4.0)",
+        "https://www.wikidata.org/wiki/Q1193666"
+      ]
     },
     "2.3": {
       "status": "findspot",
