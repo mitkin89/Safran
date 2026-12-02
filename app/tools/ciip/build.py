@@ -819,6 +819,18 @@ PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandr
 DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
 from kw_more import KW2
 for _k,_v in KW2.items(): KW.setdefault(_k,_v)
+# Art des Bezugs (wie bei ANET „Name“, „Formel“, „Ort“): aus Stichwort und Art der Stellen abgeleitet
+def _art(k,v):
+  de=KW.get(k,('',''))[0]
+  if re.search(r'Amulett|\bFluch\b|Grabfluch|Flüche|Gegenzauber|Schutzformel',de): return 'magic'
+  if re.match(r'(?i)(?:seltene[rn]? )?(?:biblische[rn]? )?(?:personen|familien|frauen|bei)?namen?\b',de) or re.search(r'\bNamen? (?:aus|bei|im|in|Schabtai|Jakob)\b|\bName \w',de[:30]): return 'name'
+  if re.search(r'Priester|Hohepriest|Levit',de): return 'priest'
+  if re.match(r'(?:Griechisches |Seltenes )?(?:Wort|Begriff)\b',de) or re.search(r'Wendung|des Namens',de): return 'word' if 'Namens' not in de else 'name'
+  if '„' in de or re.search(r'Zitat|Psalm|Bibelvers|Septuaginta-(?:Rolle|Fragment)',de): return 'quote'
+  if any(r['ins']==k and not r.get('o') for r in REFS): return 'rabbinic'
+  if v.get('intro') or re.search(r'\b(?:in der Bibel|Ortsname|Ortsliste|Bezirk|Landschaft|Küste|Grenze)\b',de): return 'place'
+  if any(r['ins']==k and r['ref'] and re.search(r'Antiquities|War of the Jews|Apion|Philo',r['ref']) for r in REFS): return 'history'
+  return 'motif'
 ins={}
 _rab={r['ins'] for r in REFS if not r.get('o')}
 miss=[k for k in INS if k not in KW and k in _rab]
@@ -848,6 +860,7 @@ for k,v in INS.items():
   elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
+  ins[k]['a']=_art(k,v)
   g=GINS.get(k) or (_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None)
   if g: ins[k]['g']=[round(g[0],3),round(g[1],3)]
   if CROSS.get(k): ins[k]['x']=sorted(CROSS[k],key=lambda z:(z.split()[0],[int(t) if t.isdigit() else 0 for t in z.split()[1:]]))

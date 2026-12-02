@@ -120,21 +120,40 @@ function create(host) {
   function syncButton() { const b = $('#inBtn'); if (b) b.hidden = !available(); }
   // Zeile eines Eintrags: Stichwort, Inschrift, Zitat wie gedruckt, weitere Stellen
   const vsOf = p => (p && p.b != null ? p.b + (p.b2 > p.b ? '-' + p.b2 : '') : '');
+  // Art des Bezugs (wie bei ANET): Etikett hinter dem Stichwort, Klick filtert
+  const ART = { name: 'Name', quote: 'Zitat', rabbinic: 'Rabbinisch', history: 'Geschichte', place: 'Ort', priest: 'Priester', magic: 'Amulett/Fluch', word: 'Wort', motif: 'Motiv' };
+  let art = '';
+  const artBtn = x => x.a ? ` <button type="button" class="anA inArt${art === x.a ? ' on' : ''}" data-art="${esc(x.a)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[x.a] || x.a))}</button>` : '';
+  const siteBtn = x => x.g ? ` <button type="button" class="anSite" data-an-site="${esc(JSON.stringify({ n: tr(x, 'site') || x.site || '', lon: x.g[0], lat: x.g[1] }))}" title="${esc(t('Diesen Fundort auf der Karte zeigen'))}">📍 ${esc((tr(x, 'site') || x.site || '').split(/[(,;]/)[0].trim())}</button>` : '';
+  // Kopf: Sigle fett, Titel kursiv, Datierung, Fundort als Knopf zur Karte – wie die COS-Zeile bei ANET
+  function docLine(id) {
+    const x = insOf(id), o = desc(id);
+    const date = x.c !== 'CIIP' && !x.intro ? tr(x, 'date') : '';
+    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}${siteBtn(x)}`;
+  }
+  // grau: Band und Seite, wie gedruckt zitiert
+  function whereLine(id, here, pg) {
+    const x = insOf(id), o = desc(id);
+    const w = x.c === 'HLE' ? BOOK + (pg.length ? ', ' + t('S. {}', pg.join(', ')) : '') : x.intro ? `${x.c} ${x.vol}${pg.length ? ', ' + t('S. {}', pg.join(', ')) : ''}` : (o.w || '').split(' · ').filter(z => z !== (tr(x, 'site') || x.site)).join(' · ');
+    return [w, here && here.length ? t('zitiert:') + ' ' + here.map(r => r[2]).join(' · ') : ''].filter(Boolean).map(esc).join(' · ');
+  }
+  // weitere Stellen derselben Inschrift: zugeklappt, rabbinische zuerst
+  function moreHtml(id, here) {
+    const rest = data().refs.filter(r => r[1] === id && !(here || []).includes(r)); if (!rest.length) return '';
+    const rr = rest.filter(r => !r[4]), oo = rest.filter(r => r[4]);
+    return `<details class="inMore"><summary>${esc(t('Weitere Stellen'))} <small class="muted">${rest.length}</small></summary>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}</details>`;
+  }
   function entryHtml(id, here, { verse = true } = {}) {
-    const d = data(), x = insOf(id), p = here[0] && parse(here[0][0]);
+    const x = insOf(id), p = here[0] && parse(here[0][0]);
     const vs = verse && p && p.b != null ? `<a class="anV" data-v="${p.b}" title="${esc(t('Zum Vers springen'))}">${esc(vsOf(p).replace('-', '–'))}</a>` : '';
-    const o = desc(id), pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
-    const where = x.intro ? esc(o.d) + ` · ${esc(x.c)} ${esc(x.vol)}` + (pg.length ? ', ' + esc(t('S. {}', pg.join(', '))) : '')
-      : `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(x.c === 'HLE' && pg.length ? BOOK + ', ' + t('S. {}', pg.join(', ')) : o.w) : ''}`;
-    const allAlso = d.refs.filter(r => r[1] === id && !here.includes(r)).sort((x, y) => (x[4] || 0) - (y[4] || 0)), also = allAlso.slice(0, 15);
+    const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
-      + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span class="anS2">${esc(kw(x))}</span></div>`
-      + `<div class="anT">${where}</div>`
-      + `<div class="anW">${esc(t('zitiert:'))} ${here.map(r => esc(r[2])).join(' · ')}${also.length ? ` · ${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}${allAlso.length > also.length ? ' · ' + esc(t('und {} weitere', allAlso.length - also.length)) : ''}` : ''}</div>${xLine(id)}</div>`;
+      + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
+      + `<div class="anT">${docLine(id)}</div><div class="anW muted">${whereLine(id, here, pg)}</div>${moreHtml(id, here)}${xLine(id)}</div>`;
   }
   const xLine = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
     return `<div class="anW inX">${esc(t('Andere Corpora:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(' · ')}</div>`; };
-  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
+  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
     const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();
@@ -143,9 +162,13 @@ function create(host) {
     const hs = b && c != null ? hits(b, c, null) : [], d = data(), q = qSec.toLowerCase().trim();
     const by = new Map(); for (const { i } of hs) { const r = d.refs[i]; (by.get(r[1]) || by.set(r[1], []).get(r[1])).push(r); }
     const first = rs => { const p = parse(rs[0][0]); return p && p.b != null ? p.b : 0; };
-    const ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)) - first(by.get(z)) || (insOf(a).n || 0) - (insOf(z).n || 0));
+    let ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)) - first(by.get(z)) || (insOf(a).n || 0) - (insOf(z).n || 0));
     if (!hs.length) { body.innerHTML = `<p class="muted">${esc(t('Zu diesem Abschnitt ist hier nichts verzeichnet.'))}</p><p><button type="button" class="wholeBtn inCat">${esc(t('Alle Inschriften'))}</button></p>`; return; }
-    body.innerHTML = `<p class="muted anSum">${esc(t('{} Verweise · {} Einträge', hs.length, by.size))}</p>` + (ids.length ? ids.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
+    const arts = new Map(); for (const id of ids) { const a = insOf(id).a; if (a) arts.set(a, (arts.get(a) || 0) + 1); }
+    if (art && !arts.has(art)) art = '';
+    if (art) ids = ids.filter(id => insOf(id).a === art);
+    const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA inArt${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[k] || k))} <small>${c}</small></button>`).join('')}</div>` : '';
+    body.innerHTML = `<p class="muted anSum">${esc(t('{} Verweise · {} Einträge', hs.length, by.size))}</p>` + chips + (ids.length ? ids.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
     select(host.cmtRow);
   }
   const VOLS = [['I/1', 'Jerusalem'], ['I/2', 'Jerusalem'], ['II', 'Caesarea'], ['III', ''], ['IV/1', 'Iudaea/Idumaea'], ['IV/2', 'Iudaea/Idumaea'], ['V/1', 'Galilaea'], ['V/2', 'Galilaea']];
@@ -153,10 +176,8 @@ function create(host) {
     const body = $('#inBody'), d = data(), q = qCat.toLowerCase().trim();
     $('#inTitle').textContent = t('Alle Inschriften');
     const all = Object.keys(d.ins).filter(id => match(id, q));
-    const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
-      const o = desc(id), head = `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(o.w) : ''}`;
-      const rr = rs.filter(r => !r[4]), oo = rs.filter(r => r[4]);
-      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}${xLine(id)}</div>`; };
+    const card = id => { const x = insOf(id), pg = [...new Set(d.refs.filter(r => r[1] === id).map(r => r[3]).filter(Boolean))];
+      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${whereLine(id, null, pg)}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}${xLine(id)}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
@@ -203,6 +224,7 @@ function create(host) {
       const v = e.target.closest('.anV[data-v]'); if (v) { // Vers fehlt in der geöffneten Fassung: sagen statt stumm bleiben
         const ok = host.gotoVerse(+v.dataset.v); v.classList.toggle('dmiss', ok === false);
         if (ok === false) v.title = t('Diese Stelle gibt es in der geöffneten Fassung nicht.'); return; }
+      const ab = e.target.closest('.inArt[data-art]'); if (ab) { if (catalog) { qCat = t(ART[ab.dataset.art] || ab.dataset.art); } else art = art === ab.dataset.art ? '' : ab.dataset.art; render(); return; }
       if (e.target.closest('.inCat')) { catalog = true; render(); }
       const go = e.target.closest('.inGo[data-ins]'); if (go) { catalog = true; qCat = go.dataset.ins; render(); $('#inscrPanel').scrollTop = 0; }
     });
