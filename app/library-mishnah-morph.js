@@ -51,7 +51,7 @@ window.LibraryMishnahMorph=(()=>{
   const raw=owner?.dataset?.mgiIssues;if(typeof raw!=='string')return '';
   let issues;try{issues=JSON.parse(raw);}catch{return '';}
   if(!Array.isArray(issues))return '';
-  const statuses={uncertain:'Zuordnung unsicher',unrendered:'Nicht ausdrücklich wiedergegeben',addition:'Deutscher Zusatz an dieser Position',grouped:'Gemeinsame Übersetzung mehrerer Quellwörter'};
+  const statuses={wordNote:'Hinweis zur Wortübersetzung',uncertain:'Zuordnung unsicher',unrendered:'Nicht ausdrücklich wiedergegeben',addition:'Deutscher Zusatz an dieser Position',grouped:'Gemeinsame Übersetzung mehrerer Quellwörter'};
   const rows=issues.filter(issue=>issue&&typeof issue==='object'&&!Array.isArray(issue)&&typeof issue.kind==='string'&&Object.hasOwn(statuses,issue.kind)&&!(issue.kind!=='unrendered'&&typeof issue.de==='string'&&issue.de.trim()&&!/[\p{L}\p{N}]/u.test(issue.de))).map(issue=>{
    const text=key=>typeof issue[key]==='string'?issue[key].trim():'';
    const context=[text('label')||text('version'),text('ref')].filter(Boolean).join(' · '),origin=text('originRef'),de=text('de'),note=text('note');

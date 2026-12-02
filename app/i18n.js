@@ -1900,6 +1900,8 @@
     "Julius Hirsch, Jesaia und die zwölf kleinen Propheten": "Julius Hirsch, Isaiah and the Twelve Minor Prophets",
     "Martin Buber gemeinsam mit Franz Rosenzweig": "Martin Buber together with Franz Rosenzweig",
     "Samaritanus: Textfassung konnte nicht geprüft werden": "Samaritan Pentateuch: text version could not be checked",
+    "Hinweis zur Wortübersetzung": "Translation note",
+    "Wortweise geprüft": "Checked word by word",
     "Im Kontext geprüft": "Checked in context",
     "Geprüfter Übersetzerzusatz": "Checked translator's addition",
     "Maschineller Vorschlag · noch nicht im Kontext geprüft": "Machine proposal · not yet checked in context",

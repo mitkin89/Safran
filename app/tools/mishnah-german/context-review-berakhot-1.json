@@ -596,7 +596,694 @@
       "germanMainTextSha256": "f5dc8ffde0a5a49e36887c604450340062bc871cf534e0b22f482d36ffc47c49"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "4f27639999887642c94808dc913ed7644f9188228cbf7298fa65512a84581fc0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            37,
+            89
+          ],
+          "reason": "Akkusativpartikeln ohne eigene deutsche Wortwiedergabe."
+        },
+        {
+          "he": [
+            87
+          ],
+          "reason": "Die restriktive Rahmung אלא wird im deutschen Zweckschluss nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            26,
+            44,
+            61,
+            69,
+            78
+          ],
+          "reason": "עמוד (Säule) in עמוד השחר hat neben der Wiedergabe von שחר als Morgenröte kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das einleitende ו von וחכ׳ bleibt beim Sprecherwechsel unausgedrückt."
+        },
+        {
+          "he": [
+            58,
+            66,
+            75
+          ],
+          "reason": "Das rückverweisende Pluralsuffix ן an מצותן/מצוותן ist im Deutschen nicht als Possessiv ausgedrückt."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Zeitangabe בערבים ist ein Plural. Deutsch steht am Abend im Singular."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "מבית trägt mit מ die deutsche Herkunftsangabe. בית (Haus) bleibt in der Bezeichnung für das Gastmahl unausgesprochen."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "חלבים steht im Plural. Die Übersetzung verwendet den Stoffnamen Fett im Singular."
+        },
+        {
+          "he": [
+            90
+          ],
+          "reason": "האדם steht als generischer Singular, deutsch die Menschen im Plural."
+        },
+        {
+          "he": [
+            72
+          ],
+          "reason": "Das hebräische Pluralpartizip wird durch einen Relativsatz mit dem singularischen Subjekt Alles wiedergegeben."
+        }
+      ],
+      "note": "Bei מותרין (erlaubt) weicht verpflichtet im Sinn ab. Die Schreiberergänzung י zu דבר bleibt als eigener Index erhalten. Die Wendung עמוד השחר wird ohne ausdrückliches Gegenstück zu עמוד übersetzt.",
+      "groups": [
+        {
+          "de": "Von welcher Zeit ab",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "liest man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Schema",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "am Abend?",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Von der Zeit an,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "da die Priester",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "eintreten,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "von ihrer Hebe",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "zu essen,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "zu Ende",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "der ersten",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Nachtwache.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "(Dies sind die)",
+          "he": [],
+          "note": "Die Klammer ergänzt einen deutschen Einleitungssatz vor der Sprecherformel דברי."
+        },
+        {
+          "de": "Worte des",
+          "he": [
+            14,
+            15
+          ],
+          "note": "דבר und das als eigenes Quellwort geführte nachgetragene י bilden zusammen דברי, die Formel zur Angabe des Sprechers."
+        },
+        {
+          "de": "Rabbi",
+          "he": [],
+          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name."
+        },
+        {
+          "de": "Elieser.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Die Weisen",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "sagen:",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "Bis",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Mitternacht.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ],
+          "note": "Die deutsche Titelabkürzung gibt hier Kaufmanns רבן vor Gamliel wieder."
+        },
+        {
+          "de": "Gamliel",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Bis",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "die Morgenröte",
+          "he": [
+            27
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "aufsteigt.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "Es geschah einst,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "dass",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "seine Söhne",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "vom",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Gastmahle",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "zurückkamen,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "note": "Die Übersetzung verbindet Ankunft und Rede mit und. אמרו beginnt bei Kaufmann ohne ו."
+        },
+        {
+          "de": "zu ihm",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "sprachen:",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "Wir haben",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "das Schema",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "gelesen.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "Er erwiderte",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ihnen:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "die Morgenröte",
+          "he": [
+            45
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "noch",
+          "he": [],
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+        },
+        {
+          "de": "nicht",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "aufgestiegen,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "seid Ihr",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "verpflichtet",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            46
+          ],
+          "note": "Kaufmann מותרין bezeichnet Erlaubnis; die Übersetzung verpflichtet folgt hier einer anderen Lesart (חייבין). Keine sinngleiche Wortzuordnung."
+        },
+        {
+          "de": "zu lesen.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Und nicht",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "dies",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "allein,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "sondern",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "Alles,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "wobei",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "die Weisen",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "»bis",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Mitternacht«",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "gesagt haben,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "gilt gesetzlich",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "die Morgenröte",
+          "he": [
+            62
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "aufsteigt.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "Das Aufdampfen",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "des Fettes",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "und der Glieder",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "gilt gesetzlich",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "die Morgenröte",
+          "he": [
+            70
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "aufsteigt;",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "note": "Die Übersetzung verbindet die beiden Beispiele. Kaufmann beginnt das zweite mit כל ohne ו."
+        },
+        {
+          "de": "Alles",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "was",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "(von Opfern)",
+          "he": [],
+          "note": "Die Klammer bestimmt die im Kontext gemeinten Opfer ausdrücklich."
+        },
+        {
+          "de": "nur",
+          "he": [],
+          "note": "Die Übersetzung betont mit nur die Begrenzung auf einen Tag."
+        },
+        {
+          "de": "an",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "demselben",
+          "he": [
+            74
+          ],
+          "note": "אחד zählt einen Tag. Die Übersetzung deutet ihn als denselben Tag."
+        },
+        {
+          "de": "Tage",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "gegessen werden",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "darf,",
+          "he": [],
+          "note": "הנאכלים bezeichnet das Gegessene. Die Übersetzung ergänzt die rechtliche Modalität."
+        },
+        {
+          "de": "ist gesetzlich gestattet",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "bis",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "die Morgenröte",
+          "he": [
+            79
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "aufsteigt.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "dem",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "note": "Die deutsche Frage ist durch aber an die vorangehende Begründung angeschlossen."
+        },
+        {
+          "de": "so ist,",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "warum",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "sagten",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "die Weisen:",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "»Bis",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "Mitternacht?«",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "Um",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "die Menschen",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "von",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "der Übertretung",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "fern zu halten.",
+          "he": [
+            88
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -1192,7 +1879,702 @@
       "germanMainTextSha256": "2fa4ac3684a9e5d1cdb1ec5cc106004f8edbf8102f14fe559d766ddaee9281e2"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "0c2c9a8b98a7301b4dc49bf0fb5a2639d867717414743b4c5948df46aaa15745",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            37,
+            89
+          ],
+          "reason": "Akkusativpartikeln ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            87
+          ],
+          "reason": "אלא wird im Zweckschluss nicht gesondert ausgedrückt."
+        },
+        {
+          "he": [
+            71
+          ],
+          "reason": "כל wird in Goldschmidts generischem Relativsatz nicht durch ein eigenes ALLES wiedergegeben; UND ist kein Gegenstück zu כל."
+        },
+        {
+          "he": [
+            26,
+            44,
+            61,
+            69,
+            78
+          ],
+          "reason": "עמוד (Säule) in עמוד השחר hat neben der Wiedergabe von שחר als Morgenröte kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das einleitende ו von וחכ׳ bleibt beim Sprecherwechsel unausgedrückt."
+        },
+        {
+          "he": [
+            58,
+            66,
+            75
+          ],
+          "reason": "Das rückverweisende Pluralsuffix ן an מצותן/מצוותן ist im Deutschen nicht als Possessiv ausgedrückt."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Zeitangabe בערבים ist ein Plural. Deutsch steht am Abend im Singular."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "מבית trägt mit מ die deutsche Herkunftsangabe. בית (Haus) bleibt in der Bezeichnung für das Gastmahl unausgesprochen."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "חלבים steht im Plural. Die Übersetzung verwendet den Stoffnamen Fett im Singular."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Die Bedingung אם ist an der Verberststellung IST … AUFGESTIEGEN zu erkennen. Ein deutsches wenn steht hier nicht."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Das vorangestellte ש von שבאו bindet bei Kaufmann den Bericht an מעשה. Goldschmidt erzählt in einem Hauptsatz."
+        },
+        {
+          "he": [
+            72
+          ],
+          "reason": "Das hebräische Pluralpartizip steht in Goldschmidts singularischer Relativkonstruktion DESSEN, WAS."
+        }
+      ],
+      "note": "Die abweichende Pflichtlesart, die zwei Schreibteile von דברי und die verkürzte Wiedergabe von עמוד השחר sind an den jeweiligen Wörtern erläutert.",
+      "groups": [
+        {
+          "de": "VON WANN AN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "LIEST MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS ŠEMA͑",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AM A͑BEND?",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "VON DER STUNDE AN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DA DIE PRIESTER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINTRETEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON IHRER HEBE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZU ESSEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZUM SCHLUSS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER ERSTEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NACHTWACHE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das elliptische SO führt Eliesers Äußerung ein und gibt die Sprecherformel דברי als Ganzes wieder. Kaufmann führt דבר und das nachgetragene י getrennt."
+        },
+        {
+          "de": "R.",
+          "he": [],
+          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name."
+        },
+        {
+          "de": "ELIE͑ZER.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MITTERNACHT;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ],
+          "note": "Die deutsche Titelabkürzung gibt hier Kaufmanns רבן vor Gamliel wieder."
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE MORGENRÖTE",
+          "he": [
+            27
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "AUFSTEIGT.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINST",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "KAMEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SEINE SÖHNE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "GASTMAHL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "note": "אמרו beginnt bei Kaufmann ohne ו. Das deutsche Bindewort verknüpft die Erzählhandlungen."
+        },
+        {
+          "de": "SPRACHEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ZU IHM:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WIR HABEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "[NOCH]",
+          "he": [],
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+        },
+        {
+          "de": "DAS ŠEMA͑",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GELESEN.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [],
+          "note": "Das deutsche Erzähladverb ordnet die Antwort zeitlich ein."
+        },
+        {
+          "de": "SPRACH ER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ZU IHNEN:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            43
+          ],
+          "note": "IST bildet mit AUFGESTIEGEN das deutsche Perfekt. Die Verberststellung kennzeichnet den Bedingungssatz."
+        },
+        {
+          "de": "DIE MORGENRÖTE",
+          "he": [
+            45
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "AUFGESTIEGEN,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "note": "SO markiert im Deutschen den Nachsatz. אם eröffnet bei Kaufmann den Vordersatz."
+        },
+        {
+          "de": "SEID IHR",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ZU LESEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "VERPFLICHTET.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            46
+          ],
+          "note": "Kaufmann מותרין bezeichnet Erlaubnis; die Übersetzung verpflichtet folgt hier einer anderen Lesart (חייבין). Keine sinngleiche Wortzuordnung."
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DIESBEZÜGLICH",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SAGTEN SIE DIES,",
+          "he": [],
+          "note": "Goldschmidt wiederholt die Redeformel vor der Erweiterung auf alle Fälle. Hier stehen im Kaufmann-Text nur die Wörter für und nicht dies allein."
+        },
+        {
+          "de": "SONDERN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "VON ALLEM,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "WORÜBER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SAGTEN,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "[ES HABE ZEIT]",
+          "he": [],
+          "note": "Die eingeschobene Zeitangabe erläutert die Frist, zu der die Weisen bis Mitternacht sagen."
+        },
+        {
+          "de": "BIS",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MITTERNACHT,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "GILT DAS GEBOT,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "DIE MORGENRÖTE",
+          "he": [
+            62
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "AUFSTEIGT.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "DAS GEBOT",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "DER AUFRÄUCHERUNG",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DES FETTES",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "UND DER GLIEDER",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "REICHT,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "DIE MORGENRÖTE",
+          "he": [
+            70
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "AUFSTEIGT,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "note": "Das deutsche Bindewort reiht die zweite Vorschrift an. Kaufmann beginnt mit כל ohne ו."
+        },
+        {
+          "de": "DAS GEBOT",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "DESSEN, WAS",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "GEGESSEN WERDEN",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "SOLL,",
+          "he": [],
+          "note": "Die Übersetzung macht die Norm ausdrücklich. Das passive Partizip הנאכלים bezeichnet das Gegessene."
+        },
+        {
+          "de": "REICHT,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "DIE MORGENRÖTE",
+          "he": [
+            79
+          ],
+          "note": "שחר benennt die Morgenröte. Im Ausdruck עמוד השחר bleibt das Bild der Säule im Deutschen unausgesprochen."
+        },
+        {
+          "de": "AUFSTEIGT.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "WARUM",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "SAGTEN",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "DIE WEISEN,",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "DEM SO IST:",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "MITTERNACHT?",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "DEN MENSCHEN",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "DER ÜBERTRETUNG",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "FERNZUHALTEN.",
+          "he": [
+            88
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -1459,7 +2841,301 @@
       "germanMainTextSha256": "c6fe84cba252272b8e503b14663496372db4c7822a84e32f0ac62a6a15ed40a3"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "4f27639999887642c94808dc913ed7644f9188228cbf7298fa65512a84581fc0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Akkusativpartikel ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Zeitangabe בשחרים steht im Plural. Deutsch steht am Morgen im Singular."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "Das selbständige Pronomen הוא in שהוא hat neben dem deutschen Relativpronomen der keine gesonderte Wiedergabe."
+        }
+      ],
+      "note": "Der Titel und der Name in R.Josua sind im deutschen Quelltext zusammengeschrieben. Fürsten fasst die Königssöhne in einer deutschen Personenbezeichnung zusammen.",
+      "groups": [
+        {
+          "de": "Von welcher Zeit ab",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "liest man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "das Schema",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "am Morgen?",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Sobald man",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "zwischen",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "himmelblau",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und weiß",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "unterscheiden kann;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "Elieser",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der Eigenname Elieser besteht in der Kaufmann-Transkription aus אליע und ז׳. Der deutsche Name lässt sich an dieser Quellwortgrenze nicht teilen."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Zwischen",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "himmelblau",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "und lauchgrün;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(und beendet das Lesen)",
+          "he": [],
+          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht."
+        },
+        {
+          "de": "bis",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Sonne",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "hervorstrahlt.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.Josua",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Die Ausgabe schreibt Titel und Namen ohne Leerzeichen als R.Josua. Kaufmann hat für Titel und Namen zwei Wörter."
+        },
+        {
+          "de": "sagt:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Bis",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "drei",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "Stunden;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "denn so",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ist die Sitte",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "der Fürsten,",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Der Fürstentitel fasst בני מלכין (Königssöhne) in einem Substantiv zusammen. Die Abstammung ist im deutschen Titel nicht ausdrücklich benannt."
+        },
+        {
+          "de": "erst",
+          "he": [],
+          "note": "Erst akzentuiert die späte Aufstehzeit. Kaufmann nennt die Stunde ohne diese Einschränkung."
+        },
+        {
+          "de": "um drei",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Stunden",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "aufzustehen",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "wer",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "von der Zeit an",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "und weiter",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "(das Schema)",
+          "he": [],
+          "note": "Die Ausgabe nennt den im hebräischen Partizip vorausgesetzten Gegenstand des Lesens noch einmal."
+        },
+        {
+          "de": "liest,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "büsst",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "nichts",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ein,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "wie Jeder",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "der",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "im Gesetze",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "liest.",
+          "he": [
+            39
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -1724,7 +3400,315 @@
       "germanMainTextSha256": "f265bfe29c2239ea7255dfa4ed4c1ba594a06a40e9ea6e84ae6bc1056309503e"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "0c2c9a8b98a7301b4dc49bf0fb5a2639d867717414743b4c5948df46aaa15745",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Akkusativpartikel ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Kaufmann בני (Söhne) hat in Goldschmidts KÖNIGE keine eigene Wiedergabe. KÖNIGE ist nur an מלכין gebunden."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Die Zeitangabe בשחרים steht im Plural. Deutsch steht am Morgen im Singular."
+        },
+        {
+          "he": [
+            25
+          ],
+          "reason": "שכן wird kausal mit DENN wiedergegeben. Der deiktische Bestandteil כן hat kein eigenes SO."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Kaufmann hat den Plural שעות, Goldschmidt die Ordinalangabe mit STUNDE im Singular."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "הוא, das Pronomen des hebräischen Relativsatzes, erscheint nach der Umformung zum deutschen Vergleichssatz nicht als eigenes Pronomen."
+        }
+      ],
+      "note": "Der Eigenname Elieser ist in der Transkription geteilt. SONNENAUFGANG umfasst zwei Wörter. Zu KÖNIGE gehört מלכין, während בני ohne eigene Wiedergabe bleibt.",
+      "groups": [
+        {
+          "de": "VON WANN AN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "LIEST MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS ŠEMA͑",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AM MORGEN?",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SOBALD MAN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "PURPURBLAU",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND WEISS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNTERSCHEIDEN KANN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der Eigenname Elieser besteht in der Kaufmann-Transkription aus אליע und ז׳. Der deutsche Name lässt sich an dieser Quellwortgrenze nicht teilen."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "PURPURBLAU",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND LAUCHGRÜN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MAN BEENDE ES",
+          "he": [],
+          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht."
+        },
+        {
+          "de": "BIS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SONNENAUFGANG;",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Das Kompositum SONNENAUFGANG umfasst הנץ (das Hervortreten) und החמה (die Sonne)."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "STUNDEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "KÖNIGE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "PFLEGEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN DER DRITTEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "STUNDE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUFZUSTEHEN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VON DA",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            34
+          ],
+          "note": "ואילך bezeichnet die zeitliche Fortsetzung. AB vervollständigt hier die deutsche Wendung VON DA AB."
+        },
+        {
+          "de": "LIEST,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NICHTS",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "VERLOREN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            38
+          ],
+          "note": "Goldschmidt formt den hebräischen Vergleich mit Relativsatz zu einem Vergleichssatz um."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IN DER TORA",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "LIEST.",
+          "he": [
+            39
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -2162,7 +4146,520 @@
       "germanMainTextSha256": "727bd8f9807caa482978b0d55bd12f0b2ca02dddf64b716f24f9d4251ed603f9"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "4f27639999887642c94808dc913ed7644f9188228cbf7298fa65512a84581fc0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das ו von ויקרו verbindet die beiden Haltungen und das Lesen im Hebräischen syntaktisch. Im Deutschen sind Haltung und Lesehandlung ohne zweites Bindewort verbunden."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Das ו des Zitats ובלכתך bleibt im deutschen Zitatbeginn unübersetzt."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Das Pluralsuffix ן in כדרכן wird auf das singularische deutsche Subjekt bezogen (seiner beziehungsweise SEINE)."
+        },
+        {
+          "he": [
+            45
+          ],
+          "reason": "הייתי בא bezeichnet das Unterwegssein mit einer Form von sein und dem Bewegungspartizip בא. Die deutsche Zustandsbeschreibung drückt die Bewegung des Kommens nicht eigens aus."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "Die hebräische Verbfügung עבר על regiert die Präposition על. Deutsch übertreten regiert ein direktes Objekt und hat keine selbständige Präposition."
+        },
+        {
+          "he": [
+            5
+          ],
+          "reason": "אדם wird nach כל vom substantivierten Jeder mitgemeint. Mensch ist im Deutschen nicht eigens ausgedrückt."
+        }
+      ],
+      "note": "Die Schreibertrennung in וסיכנתי bleibt erhalten. Das deutsche Reflexivpronomen bezieht sich eigens auf בעצמי. Die Verbalfügung עבר על ist im Deutschen transitiv wiedergegeben.",
+      "groups": [
+        {
+          "de": "Die Schule des",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "Schammai",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "lehrt:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Am Abend",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "soll",
+          "he": [
+            6
+          ],
+          "note": "Die Modalform trägt den Vorschriftsinn von ייטו."
+        },
+        {
+          "de": "Jeder",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "liegend",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "lesen",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "und am Morgen",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "stehend,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "denn es heisst:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "»Wenn du dich niederlegst",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und wenn du aufstehst.«",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Die Schule des",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "Hillel",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [],
+          "note": "Die deutsche Konjunktion verdeutlicht die Gegenposition der Schule Hillels. בית steht hier ohne ו."
+        },
+        {
+          "de": "lehrt:",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "Jedermann",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Jedermann vereinigt den Quantor כל und die Personenbezeichnung אדם in einem Wort."
+        },
+        {
+          "de": "lese",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "nach seiner Weise",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "(nach Belieben)",
+          "he": [],
+          "note": "Der Klammerzusatz erklärt nach seiner Weise nochmals als Freiheit der Haltung."
+        },
+        {
+          "de": "denn es heisst",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "auch:",
+          "he": [],
+          "note": "Die additive Hervorhebung verweist auf den zweiten Schriftbeleg."
+        },
+        {
+          "de": "»Wenn du",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf dem Wege",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "gehst.«",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "Wenn",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "dem so ist,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "warum",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "heisst es",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "denn",
+          "he": [],
+          "note": "Denn ist hier eine deutsche Fragepartikel."
+        },
+        {
+          "de": "»und",
+          "he": [],
+          "note": "Der deutsche Zitatanfang enthält und. Bei Kaufmann steht hier בשכבך ohne ו."
+        },
+        {
+          "de": "wenn du dich niederlegst",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und wenn du aufstehst«?",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "Allein",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "(dies will sagen)",
+          "he": [],
+          "note": "Die Klammer führt die folgende Auslegung ausdrücklich als Erklärung ein."
+        },
+        {
+          "de": "»zur Zeit,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Menschen",
+          "he": [
+            32,
+            33
+          ],
+          "note": "בני אדם bezeichnet als feste Verbindung Menschen. Das deutsche Substantiv hat für בני und אדם keine zwei einzeln zuweisbaren Bestandteile."
+        },
+        {
+          "de": "zu liegen",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "pflegen",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "und zur Zeit",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "wenn",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "sie",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Das Pronomen sie nimmt die zuvor genannten Menschen auf. Kaufmann wiederholt die vollständige Menschenbezeichnung בני אדם."
+        },
+        {
+          "de": "aufzustehen",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "pflegen.«",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Tarphon",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "erzählte:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "Ich",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "befand mich",
+          "he": [
+            44
+          ],
+          "note": "Die deutsche Zustandsbeschreibung gibt הייתי wieder. Das folgende בא ist in der Übersetzung nicht als Bewegung ausgedrückt."
+        },
+        {
+          "de": "einst",
+          "he": [],
+          "note": "Die Übersetzung führt Tarphons Bericht mit einer Zeitangabe ein."
+        },
+        {
+          "de": "auf dem Wege,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "und legte mich nieder,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "um",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "nach dem Ausspruch",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "der Schule",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "Schammai’s",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "zu lesen,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "brachte",
+          "he": [
+            52,
+            53
+          ],
+          "note": "וס und יכנתי bilden eine einzige finite Verbform וסיכנתי (ich gefährdete). Die deutsche verbale Umschreibung gehört zu beiden überlieferten Teilen."
+        },
+        {
+          "de": "mich",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "aber",
+          "he": [
+            52
+          ],
+          "note": "Die adversative Verknüpfung gibt das ו am ersten Schreibteil der Verbform wieder."
+        },
+        {
+          "de": "in Lebensgefahr",
+          "he": [
+            52,
+            53
+          ],
+          "note": "וס und יכנתי bilden eine einzige finite Verbform וסיכנתי (ich gefährdete). Die deutsche verbale Umschreibung gehört zu beiden überlieferten Teilen."
+        },
+        {
+          "de": "durch",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "Räuber.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "Man erwiederte",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ihm:",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "Du warst",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "wert",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "dein Leben",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "zu verwirken,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "weil du",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "den Ausspruch",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "der Schule",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "Hillel’s",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "übertratest.",
+          "he": [
+            63
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -2594,7 +5091,512 @@
       "germanMainTextSha256": "158b783574733918c5ce99f5e962ff3804837105b3a92be8602eb27aadaed975"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "0c2c9a8b98a7301b4dc49bf0fb5a2639d867717414743b4c5948df46aaa15745",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            29
+          ],
+          "reason": "אלא ist in der deutschen Antwortstruktur enthalten, nicht als eigenes SONDERN ausgedrückt."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das ו von ויקרו verbindet die beiden Haltungen und das Lesen im Hebräischen syntaktisch. Im Deutschen sind Haltung und Lesehandlung ohne zweites Bindewort verbunden."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Das ו des Zitats ובלכתך bleibt im deutschen Zitatbeginn unübersetzt."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Das Pluralsuffix ן in כדרכן wird auf das singularische deutsche Subjekt bezogen (seiner beziehungsweise SEINE)."
+        },
+        {
+          "he": [
+            45
+          ],
+          "reason": "הייתי בא bezeichnet das Unterwegssein mit einer Form von sein und dem Bewegungspartizip בא. Die deutsche Zustandsbeschreibung drückt die Bewegung des Kommens nicht eigens aus."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "Die hebräische Verbfügung עבר על regiert die Präposition על. Deutsch übertreten regiert ein direktes Objekt und hat keine selbständige Präposition."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Der Quantor כל wird beim generischen MAN nicht als eigenes jeder oder alle ausgedrückt."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das deutsche substantivierte JEDER bezeichnet die Person mit. אדם erscheint daher ohne eigenes Wort."
+        },
+        {
+          "he": [
+            31,
+            36
+          ],
+          "reason": "In שדרך ist die Vorstellung einer Gewohnheit enthalten. Die beiden deutschen DA-Sätze bezeichnen die Zeit, ohne die Gewohnheit ausdrücklich zu nennen."
+        },
+        {
+          "he": [
+            52
+          ],
+          "reason": "Das an den ersten Schreibteil וס angeschlossene ו bleibt in Goldschmidts neuem Hauptsatz ohne eigenes Bindewort."
+        }
+      ],
+      "note": "Die Schreibertrennung in וסיכנתי bleibt erhalten. MICH im Gefahrensatz gehört zu בעצמי. Die feste Menschenbezeichnung בני אדם und das Folgerungsadverb DEMNACH sind an den jeweiligen Wortgruppen erklärt.",
+      "groups": [
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AM ABEND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "LESE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            5
+          ],
+          "note": "Das deutsche Indefinitpronomen steht für den allgemein bezeichneten Menschen in כל אדם."
+        },
+        {
+          "de": "[DAS ŠEMA͑]",
+          "he": [],
+          "note": "Das im Gebot vorausgesetzte Schema ist hier als Übersetzerzusatz in Klammern genannt."
+        },
+        {
+          "de": "ANGELEHNT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND AM MORGEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "STEHE MAN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DENN ES HEISST:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "wenn du dich niederlegst",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und wenn du aufstehst;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "LESE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF SEINE WEISE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DENN ES HEISST:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "wenn du",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "auf dem Wege",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "gehst.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WIESO",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "note": "Goldschmidt verdeutlicht mit ABER den Einwand in der Frage."
+        },
+        {
+          "de": "HEISST ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DEMNACH:",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Das Folgerungsadverb DEMNACH gibt die feste Rückfrage אם כן (wenn es so ist) in einem Wort wieder."
+        },
+        {
+          "de": "wenn du dich niederlegst",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "und wenn du aufstehst?",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "ZUR STUNDE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE MENSCHEN",
+          "he": [
+            32,
+            33
+          ],
+          "note": "בני אדם bezeichnet als feste Verbindung Menschen. Das deutsche Substantiv hat für בני und אדם keine zwei einzeln zuweisbaren Bestandteile."
+        },
+        {
+          "de": "SICH NIEDERLEGEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND ZUR STUNDE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIE MENSCHEN",
+          "he": [
+            37,
+            38
+          ],
+          "note": "בני אדם bezeichnet als feste Verbindung Menschen. Das deutsche Substantiv hat für בני und אדם keine zwei einzeln zuweisbaren Bestandteile."
+        },
+        {
+          "de": "AUFSTEHEN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "TRYPHON",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ERZÄHLTE:",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EINST",
+          "he": [],
+          "note": "EINST führt die Erzählung mit einer eigenen Zeitangabe ein."
+        },
+        {
+          "de": "BEFAND",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ICH",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "MICH",
+          "he": [
+            44
+          ],
+          "note": "MICH ist Reflexivteil von BEFAND MICH in der deutschen Umschreibung des Zustands."
+        },
+        {
+          "de": "UNTERWEGS",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UND LEHNTE MICH AN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "DAS ŠEMA͑",
+          "he": [],
+          "note": "Der Übersetzer nennt noch einmal den vorausgesetzten Gegenstand des Lesens."
+        },
+        {
+          "de": "NACH DER ANSICHT",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ZU LESEN;",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ICH SETZTE",
+          "he": [
+            52,
+            53
+          ],
+          "note": "וס und יכנתי bilden eine einzige finite Verbform וסיכנתי (ich gefährdete). Die deutsche verbale Umschreibung gehört zu beiden überlieferten Teilen."
+        },
+        {
+          "de": "MICH",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "DER GEFAHR AUS,",
+          "he": [
+            52,
+            53
+          ],
+          "note": "וס und יכנתי bilden eine einzige finite Verbform וסיכנתי (ich gefährdete). Die deutsche verbale Umschreibung gehört zu beiden überlieferten Teilen."
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DER RÄUBER.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MAN ERWIDERTE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "IHM:",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DU HAST",
+          "he": [
+            60
+          ],
+          "note": "Die Verbform הייתה liefert hier Präteritum und zweite Person des Prädikats."
+        },
+        {
+          "de": "ES VERDIENT,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "SELBER",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SCHULD",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ÜBER DICH",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ZU BRINGEN,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "WEIL DU",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "DIE WORTE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ÜBERTRETEN HAST.",
+          "he": [
+            63
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -2840,7 +5842,306 @@
       "germanMainTextSha256": "7cd738092da1d632907b3f4cbd45505062c6ede48a70b8f6fb9e0b9352286d4a"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "4f27639999887642c94808dc913ed7644f9188228cbf7298fa65512a84581fc0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            9,
+            11
+          ],
+          "reason": "Das feminine Suffix ה verweist jeweils auf die Lesung. Die deutschen Zeitadverbien lassen diesen Bezug unausgesprochen."
+        }
+      ],
+      "note": "In den Erlaubnissätzen trägt אינו die Negation, רשיי die Berechtigung. Die wiederholten Einleitungswörter der elliptischen Parallelglieder sind gesondert erläutert.",
+      "groups": [
+        {
+          "de": "Am Morgen",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "spricht man",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "Segenssprüche",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "voran",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "und einen",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "nachher;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "und Abends",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "spricht man",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "zwei",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "Segenssprüche",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "voran,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "und zwei",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "nachher:",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "Eine",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "lange",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "und eine",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "kurze",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "(Benediktion).",
+          "he": [],
+          "note": "Der Klammerzusatz ergänzt das zu lang und kurz gehörende Substantiv."
+        },
+        {
+          "de": "Wo",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "man festgesetzt hat",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "eine lange",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "(zu sprechen),",
+          "he": [
+            18
+          ],
+          "note": "Die geklammerte Verbalform entfaltet den im Infinitiv להאריך enthaltenen Handlungsbegriff."
+        },
+        {
+          "de": "ist keiner",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "befugt",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "abzukürzen,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "und",
+          "he": [],
+          "note": "Der deutsche Satz verbindet die beiden parallelen Vorschriften durch und."
+        },
+        {
+          "de": "wo",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "eine kurze",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "fest steht,",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "ist keiner",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "befugt",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "zu verlängern ;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "(wo festgesetzt ist)",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "eine Schlussformel zu beten,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ist keiner",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "befugt",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "die Schlussformel",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "auszulassen,",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Auslassen bezeichnet das Unterlassen der Handlung שלא לחתום (nicht mit der Formel abschließen). Das deutsche Verb trägt den negativen Handlungssinn der Verbindung, der Gegenstand die Schlussformel greift den Inhalt von לחתום eigens auf."
+        },
+        {
+          "de": "wo",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "aber",
+          "he": [
+            31
+          ],
+          "note": "Aber verbindet die Gegenregel und gibt das vorangestellte ו wieder."
+        },
+        {
+          "de": "keine",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "Schlussformel",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "sein soll,",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "ist keiner",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "befugt,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "eine Schlussformel anzubringen.",
+          "he": [
+            35
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -3068,7 +6369,321 @@
       "germanMainTextSha256": "9ddc6136bb7fafa130be98dbce067bc15f20244ce78d90a057dfc6c5e392428c"
     },
     "reviewer": "Codex",
-    "reviewedOn": "2026-12-02"
+    "reviewedOn": "2026-12-02",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "0c2c9a8b98a7301b4dc49bf0fb5a2639d867717414743b4c5948df46aaa15745",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            9,
+            11
+          ],
+          "reason": "Das feminine Suffix ה verweist jeweils auf die Lesung. Die deutschen Zeitadverbien lassen diesen Bezug unausgesprochen."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das ו von ובערב bleibt am Übergang von der Morgen- zur Abendregel unausgedrückt."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Das einleitende ו wird im neuen WO-Satz nicht eigens wiedergegeben."
+        }
+      ],
+      "note": "Bei DARF MAN NICHT gehört die Modalität zu רשיי und das negierte Subjekt zu אינו. FORTLASSEN gibt die unterlassene Schlussformel שלא לחתום in einem Verb wieder.",
+      "groups": [
+        {
+          "de": "AM MORGEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SPRECHE MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SEGENSSPRÜCHE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VORHER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND EINEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NACHHER;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AM ABEND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SPRECHE MAN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VORHER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND ZWEI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NACHHER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "LÄNGEREN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND EINEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KÜRZEREN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WO",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINEN LANGEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SEGENSSPRUGH",
+          "he": [],
+          "note": "Goldschmidt nennt den Segensspruch ausdrücklich. Kaufmann hat an dieser Stelle nur den Infinitiv להאריך (ausführlich sprechen). Die Schreibweise SEGENSSPRUGH steht so in der Quelle."
+        },
+        {
+          "de": "ANGEORDNET HABEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "MAN NICHT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "KÜRZEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "note": "Goldschmidt verbindet die beiden parallelen Fälle mit UND."
+        },
+        {
+          "de": "WO SIE",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "EINEN KURZEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ANGEORDNET HABEN,",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "DARF",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "MAN NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VERLÄNGERN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WO",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "DIE SCHLUSSFORMEL ZU SPRECHEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "note": "Das deutsche Objektpronomen verweist auf die zuvor genannte Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "FORTLASSEN,",
+          "he": [
+            29,
+            30
+          ],
+          "note": "Der negierte Infinitiv שלא לחתום bedeutet hier die Schlussformel nicht zu sprechen. FORTLASSEN drückt diese Unterlassung in einem Verb aus."
+        },
+        {
+          "de": "WO",
+          "he": [],
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+        },
+        {
+          "de": "DIE SCHLUSSFORMEL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ZU SPRECHEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "note": "Das deutsche Objektpronomen verweist auf die Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "HINZUFÜGEN.",
+          "he": [
+            35
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -3448,7 +7063,453 @@
         },
         "scope": "Digital Mishnah Kaufmann transcription; no new manuscript image review claimed"
       }
-    ]
+    ],
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "4f27639999887642c94808dc913ed7644f9188228cbf7298fa65512a84581fc0",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            27,
+            52
+          ],
+          "reason": "Akkusativpartikeln ohne eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            55,
+            56
+          ],
+          "reason": "Randnachtrag העולם הבא (Digital Mishnah: add, place=margin-right); in dieser deutschen Fassung nicht wiedergegeben. Nicht als unmarkierter Haupttext behandeln.",
+          "kind": "marginal-addition"
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "Die Herkunftspräposition מ wird übersetzt. ארץ (Land) in מארץ מצרים ist ohne eigenes deutsches Substantiv geblieben."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die hebräische Altersangabe ist mit בן gebildet. Im Deutschen entfällt die wörtliche Bezeichnung Sohn."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Der hebräische Plural בלילות ist im einleitenden Satz als Nachtzeit im Singular wiedergegeben."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Die passive Form שתאמר nennt die Rezitation unpersönlich. Der deutsche Infinitiv zu sagen führt das Passiv nicht eigens aus."
+        }
+      ],
+      "note": "Der deutsche Text erläutert die Pflicht zur nächtlichen Erwähnung. Der Landbegriff in מארץ ist in der Herkunftsangabe nicht ausgedrückt. Der Randnachtrag העולם הבא bleibt als solcher dokumentiert.",
+      "groups": [
+        {
+          "de": "Man gedenke",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "des Auszuges",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "aus Ägypten",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+        },
+        {
+          "de": "in der Nachtzeit.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "Elasar",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ben",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "Asarjah",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "sprach:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "Ich bin",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "jetzt",
+          "he": [
+            9
+          ],
+          "note": "Das Zeitadverb verdeutlicht die durch הרי hervorgehobene gegenwärtige Lage."
+        },
+        {
+          "de": "beinah",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "siebzig",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Jahre",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "alt",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "und",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "habe",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "nicht",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "beweisen können,",
+          "he": [
+            15
+          ],
+          "note": "Die Übersetzung deutet זכיתי (es gelang mir) im Zusammenhang mit der späteren Herleitung als beweisen können."
+        },
+        {
+          "de": "dass",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "die Stelle",
+          "he": [],
+          "note": "Die Übersetzung ergänzt den Gegenstand der Rezitation als Stelle."
+        },
+        {
+          "de": "vom Auszuge",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "aus Ägypten",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+        },
+        {
+          "de": "Nachts",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "zu sagen",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "Pflicht sei,",
+          "he": [],
+          "note": "Die Übersetzung bringt den im Streit vorausgesetzten Pflichtcharakter ausdrücklich zur Sprache."
+        },
+        {
+          "de": "bis",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "Ben",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "Soma",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "es aus der Schrift herleitete,",
+          "he": [
+            21
+          ],
+          "note": "דרש mit Objektsuffix drückt das Auslegen dieser Stelle aus. Die deutsche Wendung es aus der Schrift herleiten entfaltet den Midraschbegriff."
+        },
+        {
+          "de": "nämlich es heisst:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "(Deut. 16,3)",
+          "he": [],
+          "note": "Die Kapitel- und Versangabe benennt die Stelle des folgenden Zitats."
+        },
+        {
+          "de": "»Damit",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "du gedenkest",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "des Tages",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "deines Auszuges",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Ägypten",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "deines Lebens«;",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "»Die Tage",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "deines Lebens«,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "(würde bedeuten)",
+          "he": [],
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+        },
+        {
+          "de": "»die Tage,«",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "»alle",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "deines Lebens,«",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "—",
+          "he": []
+        },
+        {
+          "de": "auch",
+          "he": [],
+          "note": "Auch verdeutlicht die Ausweitung des Merksatzes durch כל. Bei הלילות steht keine weitere additive Partikel."
+        },
+        {
+          "de": "die Nächte.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "Die Weisen aber",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "erklären:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "»Die Tage",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "deines Lebens«,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "würde bedeuten:",
+          "he": [],
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+        },
+        {
+          "de": "Diese",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "Welt.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "»Alle",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "deines Lebens«,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "setze hinzu,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "auch",
+          "he": [
+            51
+          ],
+          "note": "Auch nimmt den einbeziehenden Sinn von להביא in setze hinzu wieder auf."
+        },
+        {
+          "de": "die Zeiten",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "des Messias.",
+          "he": [
+            54
+          ]
+        }
+      ]
+    }
   },
   {
     "title": "Mishnah Berakhot",
@@ -3842,6 +7903,442 @@
         },
         "scope": "Digital Mishnah Kaufmann transcription; no new manuscript image review claimed"
       }
-    ]
+    ],
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-02",
+      "editionTextHash": "0c2c9a8b98a7301b4dc49bf0fb5a2639d867717414743b4c5948df46aaa15745",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "unrenderedHebrew": [
+        {
+          "he": [
+            27,
+            52
+          ],
+          "reason": "Akkusativpartikeln ohne eigene deutsche Wortwiedergabe."
+        },
+        {
+          "he": [
+            55,
+            56
+          ],
+          "reason": "Randnachtrag העולם הבא (Digital Mishnah: add, place=margin-right); in dieser deutschen Fassung nicht wiedergegeben. Nicht als unmarkierter Haupttext behandeln.",
+          "kind": "marginal-addition"
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "Die Herkunftspräposition מ wird übersetzt. ארץ (Land) in מארץ מצרים ist ohne eigenes deutsches Substantiv geblieben."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die hebräische Altersangabe ist mit בן gebildet. Im Deutschen entfällt die wörtliche Bezeichnung Sohn."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Die passive Form שתאמר wird aktiv und unpersönlich mit DASS MAN … LESE umschrieben."
+        }
+      ],
+      "note": "Die Verbindung SIEBZIGJÄHRIGER schließt Zahl und Maßeinheit ein. DIE MESSIANISCHEN TAGE ist zwischen ימות und המשיח aufgeteilt. Der Randnachtrag העולם הבא bleibt als solcher dokumentiert.",
+      "groups": [
+        {
+          "de": "MAN ERWÄHNE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN AUSZUG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUS MIÇRAJIM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[AUCH]",
+          "he": [],
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+        },
+        {
+          "de": "NACHTS.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "A͑ZARJA",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ICH BIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BEREITS",
+          "he": [
+            9
+          ],
+          "note": "Das deutsche Adverb betont den durch הרי hervorgehobenen gegenwärtigen Stand."
+        },
+        {
+          "de": "WIE EIN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIEBZIGJÄHRIGER,",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das substantivierte Altersadjektiv SIEBZIGJÄHRIGER umfasst die hebräische Zahl שבעים und die Maßeinheit שנה in einem deutschen Wort."
+        },
+        {
+          "de": "DENNNOCH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KONNTE ICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "[MEINE ANSICHT]",
+          "he": [],
+          "note": "Der Übersetzer nennt das Objekt des Durchsetzens ausdrücklich."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DURCHSETZEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DASS MAN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEN [ABSCHNITT VOM]",
+          "he": [],
+          "note": "Der deutsche Ausdruck nennt den vorausgesetzten Schriftabschnitt, dessen Inhalt anschließend bezeichnet wird."
+        },
+        {
+          "de": "AUSZUG",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "AUS MIÇRAJIM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+        },
+        {
+          "de": "NACHTS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "LESE;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZOMA",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "KAM UND",
+          "he": [],
+          "note": "Die Übersetzung führt Ben Zomas Auftreten ausdrücklich als Kommen ein."
+        },
+        {
+          "de": "DIES AUS DER SCHRIFT DEUTETE.",
+          "he": [
+            21
+          ],
+          "note": "דרש mit Objektsuffix bezeichnet das Auslegen dieser Stelle. Goldschmidt entfaltet dies mit DIES AUS DER SCHRIFT DEUTETE."
+        },
+        {
+          "de": "ES HEISST:",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "damit",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "du",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "des Tages",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "deines Auszuges",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "aus",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "Miçrajim",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "alle",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "Tage",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "deines Lebens",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "gedenkest;",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE TAGE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DEINES LEBENS,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DAS SIND",
+          "he": [],
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+        },
+        {
+          "de": "DIE TAGE,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DEINES LEBENS,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DAS SIND",
+          "he": [],
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+        },
+        {
+          "de": "DIE NÄCHTE.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIE WEISEN ABER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SAGEN:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DIE TAGE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DEINES LEBENS,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DAS IST",
+          "he": [],
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "WELT;",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DEINES LEBENS,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DIES SCHLIESST",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "MESSIANISCHEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "EIN.",
+          "he": [
+            51
+          ]
+        }
+      ]
+    }
   }
 ]

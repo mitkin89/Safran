@@ -23,21 +23,26 @@ function displayPlan(unit){
   return {...g,index,displayHe,placement};
  });
 }
+function omissions(unit){
+ return unit.wordReview?.unrenderedHebrew||unit.contextReview?.unrenderedHebrew||[];
+}
 // Project explicit numbering differences without moving or copying source text.
 function project(version,ref,crossSources={}){
  const own=version?.units[ref],parts=[];
  for(const [originRef,u] of Object.entries(version?.units||{})){
-  const groups=u.groups.map((g,originGroup)=>({...g,originRef,originGroup})).filter(g=>(g.heRef||originRef)===ref);
-  if(groups.length||originRef===ref||(u.contextReview?.unrenderedHebrew||[]).some(x=>x.heRef===ref))parts.push({originRef,u,groups});
+  const groups=u.groups.map((g,originGroup)=>({...g,originRef,originGroup,wordReviewed:Boolean(u.wordReview)})).filter(g=>(g.heRef||originRef)===ref);
+  if(groups.length||originRef===ref||omissions(u).some(x=>x.heRef===ref))parts.push({originRef,u,groups});
  }
  if(!parts.length)return null;
  const he=own?.he||crossSources[ref]?.he;if(!he)return null;
  // Every foreign anchor must have an explicit source binding, even if an own unit exists.
  if(parts.some(p=>p.originRef!==ref)&&!compatible(crossSources[ref]?.he,he))return null;
  const reviewed=parts.every(p=>p.u.contextReview);
- return {he,text:parts.flatMap(p=>p.groups).map(g=>g.de).join(' '),groups:parts.flatMap(p=>p.groups),
+ return {he,wordReviewed:parts.every(p=>p.u.wordReview),
+  wordReviewNote:parts.map(p=>p.u.wordReview?.note).filter(Boolean).join(' '),
+  text:parts.flatMap(p=>p.groups).map(g=>g.de).join(' '),groups:parts.flatMap(p=>p.groups),
   reviewNote:parts.map(p=>(p.originRef!==ref?'Quellabschnitt '+p.originRef+' → Kaufmann '+ref+'. ':'')+(p.u.reviewNote||'')).filter(Boolean).join(' '),
-  contextReview:reviewed?{unrenderedHebrew:parts.flatMap(p=>(p.u.contextReview.unrenderedHebrew||[]).filter(x=>(x.heRef||p.originRef)===ref).map(x=>({...x,originRef:p.originRef})))}:null};
+  contextReview:reviewed?{unrenderedHebrew:parts.flatMap(p=>omissions(p.u).filter(x=>(x.heRef||p.originRef)===ref).map(x=>({...x,originRef:p.originRef})))}:null};
 }
 function create(host){
  const {$,esc,getView}=host,pending=new Map();let enabled=['hoffmann','goldschmidt'];
@@ -80,12 +85,18 @@ function create(host){
   if(versions.length)renderInline(grid,versions,ref);
 
   for(const [k,v,u]of versions)if(u.contextReview){
-   const details=document.createElement('details');details.className='mgi-open mgi-context-review';const summary=document.createElement('summary');summary.textContent=v.label+' · Kontextbefund';details.append(summary);
-   if(u.reviewNote){const p=document.createElement('p');p.textContent=u.reviewNote;details.append(p);}
+   const details=document.createElement('details');details.className='mgi-open mgi-context-review';const summary=document.createElement('summary');summary.textContent=v.label+(u.wordReviewed?' · Wortweise geprüft':' · Im Kontext geprüft');details.append(summary);
+   if(u.wordReviewNote){const p=document.createElement('p');p.textContent=u.wordReviewNote;details.append(p);}
+   if(u.reviewNote){const p=document.createElement('p');p.textContent=(u.wordReviewed?'Frühere Kontextprüfung: ':'Kontextbefund: ')+u.reviewNote;details.append(p);}
    for(const item of u.contextReview.unrenderedHebrew||[]){const p=document.createElement('p');p.textContent=item.he.map(i=>u.he[i]).join(' ')+' — '+item.reason;details.append(p);}
    txt.append(details);
   }
-  if(versions.length){grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;grid.dataset.mgiTitle=title;notice(versions.every(([,v,u])=>u.contextReview)?'Deutsch: im Kontext geprüft · abweichende Lesarten und Übersetzerzusätze sind gesondert ausgewiesen.':'Deutsch: vorläufige Wortzuordnung · Prüfstatus über den Wortgruppen.');}
+  if(versions.length){
+   grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;grid.dataset.mgiTitle=title;
+   if(versions.every(([,v,u])=>u.wordReviewed))notice('Deutsch: wortweise geprüft · offene Wortbezüge sind mit ? gekennzeichnet.');
+   else if(versions.every(([,v,u])=>u.contextReview))notice('Deutsch: im Kontext geprüft · abweichende Lesarten und Übersetzerzusätze sind gesondert ausgewiesen.');
+   else notice('Deutsch: vorläufige Wortzuordnung · Prüfstatus über den Wortgruppen.');
+  }
  }
  // Keep all original manuscript cells and word nodes; only their layout containers change.
  function renderInline(grid,versions,ref){
@@ -101,6 +112,7 @@ function create(host){
     if(g.placement==='punctuation')continue;
     if(g.he.length>1)addIssue(g.he,{kind:'grouped',label:v.label,version:k,de:g.de,note:g.note||'Gemeinsame Übersetzung dieser Quellwörter; die Verteilung auf einzelne Wörter ist noch nicht gesondert festgelegt.',originRef:g.originRef||ref,ref},false);
     if(g.status==='uncertain'||g.placement==='candidate'||g.placement==='unresolved')addIssue(g.candidateHe?.length?g.candidateHe:g.he.length?g.he:g.displayHe,{kind:'uncertain',label:v.label,version:k,de:g.de,note:(g.note||'Wortbezug offen.')+(!g.he.length&&!g.candidateHe?.length?' Die Inlineposition dient nur dem Leseanschluss und ist keine bestätigte Entsprechung.':''),originRef:g.originRef||ref,ref},Boolean(g.he.length||g.candidateHe?.length));
+    else if(g.wordReviewed&&g.he.length===1&&g.note)addIssue(g.he,{kind:'wordNote',label:v.label,version:k,de:g.de,note:g.note,originRef:g.originRef||ref,ref},false);
     else if(g.placement==='addition')addIssue(g.displayHe,{kind:'addition',label:v.label,version:k,de:g.de,note:g.note||'Übersetzerzusatz ohne einzelne hebräische Entsprechung; nur nach Quellfolge hier platziert.',originRef:g.originRef||ref,ref},false);
    }
    for(const item of u.contextReview?.unrenderedHebrew||[])addIssue(item.he,{kind:'unrendered',label:v.label,version:k,de:'',note:item.reason||'Ohne deutsche Entsprechung in dieser Übersetzung.',originRef:item.originRef||ref,ref},true);
@@ -147,7 +159,19 @@ function create(host){
      line.style.gridColumn=first+' / '+(last+1);
      const button=document.createElement('button');button.type='button';button.className='mgi-piece mgi-'+g.status+' mgi-'+g.placement;button.textContent=g.de;
      if(g.he.length)button.dataset.mgiHe=g.he.join(',');button.dataset.mgiDisplayHe=g.displayHe.join(',');button.dataset.mgiRef=ref;button.dataset.mgiVersion=k;button.dataset.mgiGroup=String(g.index);button.dataset.mgiOriginRef=g.originRef||ref;button.dataset.mgiOriginGroup=String(g.originGroup??g.index);button.dataset.mgiPlacement=g.placement;
-     button.title=g.placement==='punctuation'?v.label+' · Zeichensetzung':v.label+(g.originRef&&g.originRef!==ref?' · Quellabschnitt '+g.originRef+' → Kaufmann '+ref:'')+' · '+(g.status==='reviewed'?'Im Kontext geprüft':g.status==='uncertain'&&u.contextReview?'Im Kontext geprüft; Wortbezug offen':'Maschineller Vorschlag, noch nicht im Kontext geprüft')+(g.placement==='addition'?' · Übersetzerzusatz ohne einzelne hebräische Entsprechung':g.placement==='candidate'?' · Unsichere Entsprechung; keine bestätigte Wortzuordnung':g.placement==='unresolved'?' · Wortzuordnung offen; Position nach deutscher Quellfolge':'')+(g.note?' · '+g.note:'');
+     const title=[v.label];
+     if(g.originRef&&g.originRef!==ref)title.push('Quellabschnitt '+g.originRef+' → Kaufmann '+ref);
+     if(g.placement==='punctuation')title.push('Zeichensetzung');
+     else{
+      if(g.wordReviewed)title.push('Wortweise geprüft');
+      else if(g.status==='reviewed'||u.contextReview)title.push('Im Kontext geprüft');
+      else title.push('Maschineller Vorschlag, noch nicht im Kontext geprüft');
+      if(g.placement==='addition')title.push('Übersetzerzusatz ohne einzelne hebräische Entsprechung');
+      if(g.placement==='candidate')title.push('Unsichere Entsprechung; keine bestätigte Wortzuordnung');
+      if(g.placement==='unresolved')title.push('Wortzuordnung offen; Position nach deutscher Quellfolge');
+      if(g.note)title.push(g.note);
+     }
+     button.title=title.join(' · ');
      if(line.childNodes.length)line.append(' ');line.append(button);
     }
     if(!lines.length){const empty=document.createElement('span');empty.className='mgi-cell mgi-'+k;empty.dataset.mgiRow=String(vi+1);empty.style.gridRow=String(vi+2);empty.style.gridColumn='1 / -1';cluster.append(empty);}

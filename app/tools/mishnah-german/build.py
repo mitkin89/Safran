@@ -140,15 +140,20 @@ for r in records:
   hashes=review['sourceHashes']
   assert hashes['heWordsSha256']==hashlib.sha256(json.dumps(r['book']['units'].get(r['ref'],{}).get('words',[]),ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'Reviewed Hebrew source changed'
   assert hashes['germanMainTextSha256']==hashlib.sha256(r['text'].encode()).hexdigest(),'Reviewed German source changed'
-  prefix=' '.join(g['de'] for g in review['groups']);assert r['text']==prefix if review.get('fullUnit') else r['text'].startswith(prefix+' ')
+  words=review.get('wordReview')
+  alignment=words or review
+  if words:
+   assert review.get('fullUnit') and words['reviewer'] and words['reviewedOn'],'Unsigned word review'
+   assert words['editionTextHash']==r['book']['versions'][r['key']]['textHash'] and words['witnessSha256']==r['book']['witnessSha256'],'Stale word review'
+  prefix=' '.join(g['de'] for g in alignment['groups']);assert r['text']==prefix if review.get('fullUnit') else r['text'].startswith(prefix+' ')
   n=len(prefix.split());replacement=[]
   for ref,source in review.get('crossUnitSources',{}).items():
    actual=r['book']['units'][ref]['words']
    assert actual==source['he'] and hashlib.sha256(json.dumps(actual,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()==source['heWordsSha256'],'Cross-unit source changed'
-  for g in review['groups']+review.get('unrenderedHebrew',[]):
+  for g in alignment['groups']+alignment.get('unrenderedHebrew',[]):
    target=review['crossUnitSources'][g['heRef']]['he'] if g.get('heRef',r['ref'])!=r['ref'] else hs
    assert all(type(i) is int and 0<=i<len(target) for i in g['he']+g.get('candidateHe',[])),'Invalid review word index'
-  for g in review['groups']:
+  for g in alignment['groups']:
    assert not review.get('fullUnit') or g.get('status','reviewed') in ['reviewed','uncertain'],'Unchecked group in complete review'
    replacement.append({**g,'status':g.get('status','reviewed'),'confidence':0. if g.get('status')=='uncertain' else 1.})
   groups=replacement+groups[n:]
@@ -162,6 +167,9 @@ for r in records:
  unit={'text':r['text'],'he':r['book']['units'].get(r['ref'],{}).get('words',[]),'groups':merged,'status':'machine' if hs else 'missing-hebrew-unit','reviewNote':review.get('note','') if review else ''}
  if review and review.get('fullUnit'):
   unit['status']='context-reviewed';unit['contextReview']={k:review[k] for k in ['reviewer','reviewedOn','scope','sourceHashes']};unit['contextReview']['unrenderedHebrew']=review.get('unrenderedHebrew',[])
+  if words:
+   unit['status']='word-reviewed'
+   unit['wordReview']={**{k:v for k,v in words.items() if k!='groups'},'sourceHashes':review['sourceHashes']}
   if review.get('sourceEvidence'):unit['contextReview']['sourceEvidence']=review['sourceEvidence']
  bybook[r['book']['title']][r['key']][r['ref']]=unit
  stats['germanWords']+=len(groups);stats['mappedGermanWords']+=sum(bool(g['he']) for g in groups);stats['units']+=1
@@ -170,7 +178,7 @@ for b in corpus:
  versions={}
  for key,v in b['versions'].items():
   units=existing[b['title']]['versions'][key]['units'] if APPEND and key in existing[b['title']]['versions'] else bybook[b['title']][key];versions[key]={k:v[k] for k in ['rel','versionTitle','label','textHash']};versions[key]['units']=units
-  summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),contextReviewedUnits=sum(bool(u.get('contextReview')) for u in units.values()),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
+  summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),contextReviewedUnits=sum(bool(u.get('contextReview')) for u in units.values()),wordReviewedUnits=sum(bool(u.get('wordReview')) for u in units.values()),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
  data={'title':b['title'],'witnessSha256':b['witnessSha256'],'versions':versions,'method':'Position-aware lexical probabilities with Safran Mishnah gloss candidates and own lexical seeds; automatic candidates and explicitly source-bound context reviews; group status is authoritative.'}
  if APPEND:
   original=existing[b['title']]

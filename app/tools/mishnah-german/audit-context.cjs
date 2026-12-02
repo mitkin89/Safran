@@ -20,11 +20,16 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===sed
   if(JSON.stringify(k[ref]?.words.map(w=>w.text)||[])!==JSON.stringify(u.he))throw Error('Kaufmann source word order changed: '+key);
   if(!r){report.missing.push(key);continue;}
   if(sha(JSON.stringify(u.he))!==r.sourceHashes.heWordsSha256||sha(u.text)!==r.sourceHashes.germanMainTextSha256)throw Error('Stale review: '+key);
-  if(r.groups.map(g=>g.de).join(' ')!==u.text)throw Error('German source changed: '+key);
+  const alignment=r.wordReview||r;
+  if(alignment.groups.map(g=>g.de).join(' ')!==u.text)throw Error('German source changed: '+key);
   if(requireApplied){
-   if(u.status!=='context-reviewed'||!u.contextReview)throw Error('Review not applied: '+key);
+   if(u.status!==(r.wordReview?'word-reviewed':'context-reviewed')||!u.contextReview)throw Error('Review not applied: '+key);
    if(JSON.stringify(u.contextReview.unrenderedHebrew||[])!==JSON.stringify(r.unrenderedHebrew||[]))throw Error('Applied context findings differ from review: '+key);
-   const expected=r.groups.map(g=>({...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1}));
+   if(r.wordReview){
+    const {groups,...record}=r.wordReview;
+    if(JSON.stringify(u.wordReview)!==JSON.stringify({...record,sourceHashes:r.sourceHashes}))throw Error('Word review not applied: '+key);
+   }
+   const expected=alignment.groups.map(g=>({...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1}));
    if(JSON.stringify(expected)!==JSON.stringify(u.groups))throw Error('Applied groups differ from review: '+key);
   }
   for(const [target,source]of Object.entries(r.crossUnitSources||{})){
@@ -32,8 +37,8 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===sed
    if(!actual||JSON.stringify(actual)!==JSON.stringify(source.he)||sha(JSON.stringify(actual))!==source.heWordsSha256)throw Error('Invalid cross source: '+key);
    if(requireApplied&&JSON.stringify(b.crossUnitSources?.[target])!==JSON.stringify(source))throw Error('Cross source not applied: '+key);
   }
-  for(const g of r.unrenderedHebrew||[])if(typeof g?.reason!=='string'||!g.reason.trim())report.schemaIssues.push(key+' unrenderedHebrew needs an explicit reason');
-  for(const g of [...r.groups,...r.unrenderedHebrew||[]]){
+  for(const g of alignment.unrenderedHebrew||[])if(typeof g?.reason!=='string'||!g.reason.trim())report.schemaIssues.push(key+' unrenderedHebrew needs an explicit reason');
+  for(const g of [...alignment.groups,...alignment.unrenderedHebrew||[]]){
    if(!g||!Array.isArray(g.he)){report.schemaIssues.push(key+' unrenderedHebrew requires reason and indices');continue;}
    const target=g.heRef||ref,he=target===ref?u.he:r.crossUnitSources?.[target]?.he;
    if(!he||[...g.he,...g.candidateHe||[]].some(i=>!Number.isInteger(i)||i<0||i>=he.length))throw Error('Invalid anchor: '+key);
@@ -53,7 +58,8 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===sed
   for(const [ref]of Object.entries(v.units)){
    const r=records.get([title,version,ref].join('|'));if(!r)continue;
    for(const [target,source]of Object.entries(r.crossUnitSources||{}))targets.set(target,source.he);
-   for(const g of [...r.groups,...r.unrenderedHebrew||[]]){
+   const alignment=r.wordReview||r;
+   for(const g of [...alignment.groups,...alignment.unrenderedHebrew||[]]){
     if(!Array.isArray(g?.he))continue;
     const target=g.heRef||ref;if(!seen.has(target))seen.set(target,new Set());
     for(const i of [...g.he,...g.candidateHe||[]])seen.get(target).add(i);
