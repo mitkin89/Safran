@@ -3497,7 +3497,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anE .anH.nov { display: block; }
 .anE .anVs { font-variant-numeric: tabular-nums; }
 .anE .anVs .anV { min-width: 0; }
-.anE:not(.nv) > .anT, .anE:not(.nv) > .anW, .anE:not(.nv) > .anTu { padding-inline-start: calc(3.6em + .3em); }
+.anE:not(.nv) > .anT, .anE:not(.nv) > .anW, .anE:not(.nv) > .anTu, .anE:not(.nv) > details { padding-inline-start: calc(3.6em + .3em); }
 .anE .anS2 { font-weight: 600; }
 .anE .anH .anA, .anChips .anA { font: inherit; font-size: .8em; padding: 0 6px; border: 1px solid var(--line); border-radius: 8px; background: none; color: inherit; cursor: pointer; white-space: nowrap; }
 .anA.on { background: var(--accent, #6aa0ff); color: var(--bg, #111); border-color: transparent; }
@@ -3584,6 +3584,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anSourceGroup li { overflow-wrap:anywhere; }
 
 .inSources { margin:6px 0; font-size:.9em; }
+.anT .inSources.anInfo { font-size:1em; }
+.anT .inSources.anInfo[open] { font-size:.95em; }
 .inSources > summary, .inSources .inExt { cursor:pointer; color:var(--accent); }
 .inSources ul { margin:5px 0; padding-inline-start:22px; }
 .inSources li { margin:4px 0; overflow-wrap:anywhere; }

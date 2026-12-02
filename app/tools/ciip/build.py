@@ -831,6 +831,9 @@ def _art(k,v):
   if v.get('intro') or re.search(r'\b(?:in der Bibel|Ortsname|Ortsliste|Bezirk|Landschaft|Küste|Grenze)\b',de): return 'place'
   if any(r['ins']==k and r['ref'] and re.search(r'Antiquities|War of the Jews|Apion|Philo',r['ref']) for r in REFS): return 'history'
   return 'motif'
+# Titel, die beim Einlesen aus dem Literaturverweis statt der Überschrift kamen (CPJ II, Inhaltsverzeichnis)
+for _k,_t in {'CPJ 156':'Isidoros and Lampon before Claudius (Acta Isidori)'}.items():
+  if _k in INS: INS[_k]['title']=INS[_k]['title_en']=_t
 ins={}
 _rab={r['ins'] for r in REFS if not r.get('o')}
 miss=[k for k in INS if k not in KW and k in _rab]
