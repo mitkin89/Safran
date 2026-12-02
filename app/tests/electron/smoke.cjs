@@ -44,6 +44,7 @@ if(process.env.SAFRAN_SMOKE_BIBLE_DEFAULTS==='1'){add('Genesis','de',/Philippson
 if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1')add('Genesis','other',/^ETCBC Peshitta/);
 if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'){add('Genesis','other',/^ETCBC Peshitta/);add('Exodus','other',/^Targum Onkelos/);}
 if(process.env.SAFRAN_SMOKE_ANET==='1')add('II Kings','he',/^Westminster/);
+if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1')add('Mishnah Sukkah','he',/Kaufmann/);
 add('Genesis','he',/^Westminster/);add('Isaiah','he',/^Westminster/);add('Genesis','de',/Zunz/);add('Exodus','de',/Zunz/);add('Exodus','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_NOTES_WORKSPACE==='1')add('Job','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_PSALMNOTES==='1')add('Psalms','he',/^Westminster/);
@@ -128,6 +129,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
  if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){await require('./tosefta-jump-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
+ if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){await require('./inscription-source-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_ANET==='1'){await require('./anet-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1'){await require('./corpus-word-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1'){await require('./dictionary-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}

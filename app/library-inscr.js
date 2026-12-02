@@ -9,9 +9,16 @@ const TG_BOOK = /^(?:Onkelos |Targum Jonathan on |Aramaic Targum to |Targum of )
 let loading = null, idx = null;
 const data = () => window.INSCR_DATA || null;
 function load() {
-  if (data()) return Promise.resolve(data());
-  if (!loading) loading = new Promise((ok, fail) => { const s = document.createElement('script'); s.src = SRC; s.onload = () => ok(data()); s.onerror = fail; document.head.appendChild(s); });
+  if (data() && window.INSCR_SOURCES) return Promise.resolve(data());
+  const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
+  if (!loading) loading = Promise.all([script(SRC, data), script('inscr-sources.js', () => window.INSCR_SOURCES)]).then(data);
   return loading;
+}
+function onlineSources(id) {
+  const x = data()?.ins[id], sources = window.INSCR_SOURCES;
+  if (!x || !sources) return [];
+  const key = x.c + (x.vol ? ' ' + x.vol : ''), volume = sources.editions[key];
+  return [...(sources.entries[id] || []), ...(volume ? [volume] : [])];
 }
 // „Tosefta Kippurim (Lieberman)“ und „Tosefta Kippurim“ sind dasselbe Werk
 const normBook = t => String(t || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
@@ -136,6 +143,12 @@ function create(host) {
     const w = x.c === 'HLE' ? BOOK + (pg.length ? ', ' + t('S. {}', pg.join(', ')) : '') : x.intro ? `${x.c} ${x.vol}${pg.length ? ', ' + t('S. {}', pg.join(', ')) : ''}` : (o.w || '').split(' · ').filter(z => z !== (tr(x, 'site') || x.site)).join(' · ');
     return [w, here && here.length ? t('zitiert:') + ' ' + here.map(r => r[2]).join(' · ') : ''].filter(Boolean).map(esc).join(' · ');
   }
+  function onlineHtml(id) {
+    const labels = { volume:'Editionsband / Vorschau (Zugang ggf. erforderlich)', digital:'Digitale Edition / Datensatz', museum:'Museum / digitalisierte Sammlung', preview:'Verlagsleseprobe (Auszug)' };
+    const links = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
+    if (!links.length) return '';
+    return `<details class="inSources"><summary>${esc(t('Online-Quellen und Editionen'))}</summary><ul>${links.map(x => `<li><a class="inExt" href="${esc(x.url)}" data-in-url="${esc(x.url)}">${esc(x.label)} ↗</a> <small class="muted">· ${esc(t(labels[x.kind]))}</small></li>`).join('')}</ul></details>`;
+  }
   // weitere Stellen derselben Inschrift: zugeklappt, rabbinische zuerst
   function moreHtml(id, here) {
     const rest = data().refs.filter(r => r[1] === id && !(here || []).includes(r)); if (!rest.length) return '';
@@ -148,7 +161,7 @@ function create(host) {
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
-      + `<div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
+      + `<div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${onlineHtml(id)}${moreHtml(id, here)}</div>`;
   }
   const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
     return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(', ')}`; };
@@ -176,7 +189,7 @@ function create(host) {
     $('#inTitle').textContent = t('Alle Inschriften');
     const all = Object.keys(d.ins).filter(id => match(id, q));
     const card = id => { const x = insOf(id), pg = [...new Set(d.refs.filter(r => r[1] === id).map(r => r[3]).filter(Boolean))];
-      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
+      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${onlineHtml(id)}${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
@@ -192,7 +205,7 @@ function create(host) {
     $('#inAll').classList.toggle('on', catalog); $('#inAll').textContent = t(catalog ? 'Zum Abschnitt' : 'Alle Inschriften');
     fi.placeholder = t(catalog ? 'Alle Inschriften durchsuchen (z. B. Ossuar, Caesarea, Qorban, Taanit, CIIP 9) …' : 'Abschnitt filtern (z. B. Name, Priester, Synagoge) …');
     if (fi.value !== (catalog ? qCat : qSec)) fi.value = catalog ? qCat : qSec;
-    if (!data()) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
+    if (!data() || !window.INSCR_SOURCES) { body.innerHTML = `<p class="muted">${esc(t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
     if (catalog || !book()) renderCatalog(); else renderSection();
   }
   // gewählten Vers hervorheben
@@ -221,6 +234,8 @@ function create(host) {
     setFs(fs);
     $('#inFsM').onclick = () => setFs(fs - 0.1); $('#inFsP').onclick = () => setFs(fs + 0.1);
     $('#inBody').addEventListener('click', e => {
+      const external = e.target.closest('a.inExt[data-in-url]');
+      if (external) { e.preventDefault(); const url = external.dataset.inUrl; if (window.AnetExternal.allowed(url)) window.api?.openExternal?.(window.AnetExternal.current(url)); return; }
       const a = e.target.closest('a[data-ref]'); if (a) { // Targum ohne eigenes Buch in der Bibliothek: hilfsweise der Vers (mit den Targum-Spalten)
         e.preventDefault(); const r = a.dataset.ref, bg = e.metaKey || e.ctrlKey, base = r.replace(TG_BOOK, '');
         Promise.resolve(host.jumpTo(r, bg)).then(ok => ok || base === r ? ok : host.jumpTo(base, bg)); return; }
@@ -235,5 +250,5 @@ function create(host) {
   }
   return { overview, load, markRows, open, refresh, select, render, available };
 }
-return { create, parse, parseNode, nodeKey, hits, load, normBook };
+return { create, parse, parseNode, nodeKey, hits, load, normBook, onlineSources };
 })();

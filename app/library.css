@@ -3569,3 +3569,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anSourceGroup { margin:8px 0; }
 .anSourceGroup ul { margin:4px 0; padding-inline-start:22px; }
 .anSourceGroup li { overflow-wrap:anywhere; }
+
+.inSources { margin:6px 0; font-size:.9em; }
+.inSources > summary, .inSources .inExt { cursor:pointer; color:var(--accent); }
+.inSources ul { margin:5px 0; padding-inline-start:22px; }
+.inSources li { margin:4px 0; overflow-wrap:anywhere; }

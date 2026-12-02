@@ -41,3 +41,35 @@ Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`). Einträge, deren Edition nur Bibel-, Josephus-, Qumran- oder Philo-Stellen nennt, haben ihr Stichwort in `kw_more.py` (`KW2`). Bibelstellen, die es nicht gibt, fallen weg; ist eine Psalmstelle nur in griechischer Zählung möglich („Ps 120,8“), wird sie umgerechnet.
 
 Stand: 2516 Verweise (2487 verlinkt) zu 571 Einträgen.
+
+## Online-Quellen und Editionen
+
+`online-sources.json` ergänzt die generierten Inschriften unverändert um Links. Mit
+`python3 tools/ciip/build_online_sources.py` aus `app/` wird `inscr-sources.js` gebaut.
+Die Quellen werden im Fach sowohl im Abschnitt als auch im Katalog lazy geladen.
+
+Alle aktuell 553 Einträge (einschließlich Einleitungen und HLE-Beiträgen) erhalten
+den Link zum passenden Editionsband. DOI-, Verlags-, Google-Books- und
+Internet-Archive-Seiten sind **keine Zusage eines frei zugänglichen Volltexts**.
+Die Oberfläche kennzeichnet den möglichen Zugang und trennt Bandverweise von
+konkreten digitalen Editionen, Museumsdatensätzen und Verlagsauszügen.
+
+Zusätzlich sind neun Einträge über ihre konkrete Objektidentität geprüft. Die
+IIP-Zuordnungen und der geprüfte Git-Stand stehen in `online-source-checks.json`.
+Die früheren Brown-Viewer leiten auf eine Anmeldung um; der aktuelle Suchendpunkt
+lieferte beim Abruf HTTP 405. Deshalb verlinken wir direkt die öffentlichen
+EpiDoc-Dateien im offiziellen IIP-Repository. Bibliografische Querverweise unter
+„Andere Corpora“ sind nicht automatisch Gleichsetzungen und werden nie zur
+Übernahme einer Objektquelle benutzt. Der JIGRE-Verlagsauszug endet bei Nr. 6;
+weiteren Nummern wird dieser Auszug nicht als Einzelquelle zugeordnet.
+
+Es werden ausschließlich Links, Kennnummern und bibliografische Metadaten
+gespeichert, keine Inschriftentexte, Übersetzungen, Kommentare oder Bilder.
+
+Prüfungen:
+```
+node --test tests/inscr-sources.test.js
+node tests/integration/inscriptions.cjs
+node tests/integration/interface-languages.cjs
+SAFRAN_SMOKE_INSCRIPTIONS=1 ../node_modules/.bin/electron --no-sandbox --ozone-platform=headless tests/electron/smoke.cjs
+```

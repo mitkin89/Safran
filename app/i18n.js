@@ -15,6 +15,11 @@
 
   const EN = {
     "Quellen & Hinweise": "Sources & notes",
+    "Online-Quellen und Editionen": "Online sources and editions",
+    "Editionsband / Vorschau (Zugang ggf. erforderlich)": "Edition volume / preview (access may be required)",
+    "Digitale Edition / Datensatz": "Digital edition / record",
+    "Museum / digitalisierte Sammlung": "Museum / digitised collection",
+    "Verlagsleseprobe (Auszug)": "Publisher preview (excerpt)",
     "Quelle hinzufügen": "Add source",
     "＋ Quelle hinzufügen": "＋ Add source",
     "Weitere Inhalte": "More content",

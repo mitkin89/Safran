@@ -116,6 +116,8 @@ if (JSDOM) {
   const dom = new JSDOM('<button id="inBtn" hidden></button>' + aside + '<div id="rOut"><div class="row" data-l="5"><div class="lab"></div></div></div>', { runScripts: 'outside-only' });
   const w = dom.window, d = w.document;
   w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-sources.js'), 'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname, '../../anet-external.js'), 'utf8'));
   w.eval(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'));
   let jumped = '', went = 0;
   const host = { esc: s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {},
