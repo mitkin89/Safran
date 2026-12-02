@@ -41,12 +41,27 @@ function create(host) {
   // Lesetexte unter den Nachweisen: nur Links, die zu einem bestimmten Text führen (Übersetzung bzw. Umschrift), als eigener Knopf 📖
   const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/.*\/tr\d+\.htm/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
     [/^https:\/\/elephantine\.smb\.museum\/objects\/object\.php\?o=\d+/,'Elephantine','Umschrift und Übersetzung (Elephantine-Datenbank, Berlin)'],[/^https:\/\/cdli\.earth\/artifacts\/\d+/,'CDLI','Umschrift (CDLI), selten mit Übersetzung'],[/^https:\/\/tla\.digital\//,'TLA','Text im Thesaurus Linguae Aegyptiae']];
+  // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
+  const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
+  const CAL={'2.82':[['Sefire I',CAL_T(13200,222)],['Sefire II',CAL_T(13200,223)],['Sefire III',CAL_T(13200,224)]],'2.33':[['Bar-Hadad',CAL_T(13200,201)]],'2.35':[['Zakkur',CAL_T(13200,202)]],
+    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]]};
+  // Lesetexte aus den eigenen Daten: Greßmann, AOT² (1926, deutsche Übersetzung) und Sachau 1911 (Text und Übersetzung), beide bei archive.org
+  function ownReads(cos){
+    const out=[],t=tuat();
+    for(const [von,bis,titel] of (t.a||{})[cos]||[]){const u='https://archive.org/details/gtu_32400005669209_1/page/'+(von===1?'n14':von)+'/mode/1up';
+      out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('Deutsche Übersetzung: Greßmann, Altorientalische Texte zum Alten Testament, 2. Aufl. 1926')+' · '+titel+', '+I18N.t('S. {}',von===bis?von:von+'–'+bis))+'">📖 AOT²</a>');}
+    const sa=((t.s||{})[cos]||{}).d||[];if(sa.length){const [l,n]=sa[0];const u='https://archive.org/details/aramaischepapyru01sach/page/'+n+'/mode/1up';
+      out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911 (Text und Übersetzung)')+' · '+l)+'">📖 Sachau</a>');}
+    for(const [l,u] of CAL[cos]||[])out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('Aramäischer Text in Umschrift (Comprehensive Aramaic Lexicon)')+' · '+l)+'">📖 CAL'+((CAL[cos]||[]).length>1?' '+esc(l.split(' ').pop()):'')+'</a>');
+    return out;
+  }
   function readLinks(cosIds=[],tuIds=[]){
-    const data=window.ANET_SITE_SOURCES;if(!data)return '';
+    const data=window.ANET_SITE_SOURCES||{cos:{},tuat:{}};
     const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
     const seen=new Set(),out=[];
     for(const entry of entries)for(const link of entry.links){const r=READ.find(([re])=>re.test(link.url));if(!r||seen.has(link.url))continue;seen.add(link.url);
       const url=window.AnetExternal.current(link.url);out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+link.label)+'">📖 '+esc(r[1])+'</a>');}
+    for(const id of cosIds)out.push(...ownReads(id));
     return out.length?' '+out.join(' '):'';
   }
   function siteSources(cosIds=[],tuIds=[]){
@@ -137,6 +152,7 @@ function create(host) {
     const seen = new Set(), ext = [];
     for (const [l, n] of sa.e || []) { const u = saUrl(2, n); if (!seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911, Tafelband') + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">${esc(l)} ↗</a>`); } }
     for (const [t] of refs) for (const [l, u] of (t[8] || [])) if (EXT.test(u) && !seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`); }
+    if (inline) xs.splice(refs.length); // AOT² und Sachaus Übersetzung stehen als 📖 in der COS-Zeile
     if (inline) return [xs.length ? `${esc(I18N.t('dt.'))} ${xs.join('; ')}` : '', ext.length ? `${esc(I18N.t('online:'))} ${ext.join(' · ')}` : ''].filter(Boolean).join(' · ');
     return (xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '')
       + (ext.length ? `<div class="anTu anOnl"><span class="muted">${esc(I18N.t('Edition online:'))}</span> ${ext.join(' · ')}</div>` : '');
