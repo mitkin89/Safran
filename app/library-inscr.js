@@ -117,9 +117,11 @@ function create(host) {
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span class="anS2">${esc(kw(x))}</span></div>`
       + `<div class="anT">${where}</div>`
-      + `<div class="anW">${esc(t('zitiert:'))} ${here.map(r => esc(r[2])).join(' · ')}${also.length ? ` · ${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}${allAlso.length > also.length ? ' · ' + esc(t('und {} weitere', allAlso.length - also.length)) : ''}` : ''}</div></div>`;
+      + `<div class="anW">${esc(t('zitiert:'))} ${here.map(r => esc(r[2])).join(' · ')}${also.length ? ` · ${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}${allAlso.length > also.length ? ' · ' + esc(t('und {} weitere', allAlso.length - also.length)) : ''}` : ''}</div>${xLine(id)}</div>`;
   }
-  const hay = id => { const x = insOf(id); return [id, x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
+  const xLine = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
+    return `<div class="anW inX">${esc(t('Andere Corpora:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(' · ')}</div>`; };
+  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
     const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();
@@ -141,7 +143,7 @@ function create(host) {
     const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
       const o = desc(id), head = `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(o.w) : ''}`;
       const rr = rs.filter(r => !r[4]), oo = rs.filter(r => r[4]);
-      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}</div>`; };
+      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div>${rr.length ? `<div class="anW">${rr.map(refLink).join(' · ')}</div>` : ''}${oo.length ? `<div class="anW">${esc(t('Bibel, Josephus, Qumran:'))} ${oo.map(refLink).join(' · ')}</div>` : ''}${xLine(id)}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
@@ -185,6 +187,7 @@ function create(host) {
       const a = e.target.closest('a[data-ref]'); if (a) { e.preventDefault(); host.jumpTo(a.dataset.ref, e.metaKey || e.ctrlKey); return; }
       const v = e.target.closest('.anV[data-v]'); if (v) { host.gotoVerse(+v.dataset.v); return; }
       if (e.target.closest('.inCat')) { catalog = true; render(); }
+      const go = e.target.closest('.inGo[data-ins]'); if (go) { catalog = true; qCat = go.dataset.ins; render(); $('#inscrPanel').scrollTop = 0; }
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#inscrPanel').hidden && !$('#inscrPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#inscrPanel').hidden = true; e.stopPropagation(); } }, true);
   }

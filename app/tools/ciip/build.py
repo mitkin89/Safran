@@ -662,6 +662,19 @@ def _geo(site):
     if k2 in _GZ: return _GZ[k2][0]
     if k2 in GMAN: return GMAN[k2]
   return None
+# ---- Querverweise auf andere Corpora (CIJ, JIGRE, JIWE, IJO, CPJ, CIIP) in den Kommentaren ----
+XRX=re.compile(r'(?<![A-Za-z])(CIJ|JIGRE|JIWE|IJO|CPJ|CIIP)\s*(?:(I{1,3}|1|2|3)\s*[,.]?\s+)?(\d{1,4})(?![\d])')
+CROSS=collections.defaultdict(set)
+for iid,pg,x in LINES:
+  for m in XRX.finditer(x):
+    c,v,n=m.group(1),m.group(2),int(m.group(3))
+    if c in ('JIWE','IJO'):
+      if not v: continue
+      v={'1':'I','2':'II','3':'III'}.get(v,v); key=f'{c} {v} {n}'
+    elif c=='CIJ': key=f'CIJ {n}'
+    else: key=f'{c} {n}'
+    if key!=iid: CROSS[iid].add(key)
+print('Querverweise:',sum(len(v) for v in CROSS.values()),'bei',len(CROSS),'Einträgen')
 # ---- Ausgabe: inscriptions.json (lesbar) und app/inscr-data.js ----
 EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble column; votive',21:"Amphora with owner's name",28:'Plaque; honorific dedication of part of proseuche',32:'Stele; epitaph; metrical',34:'Stele; epitaph; metrical',36:'Stele; epitaph; metrical',126:'Stele; dedication of proseuche',129:'Plaque; honorific decree',133:'Mummy label; Hebrew',134:'Incense burner',153:'Ossuary; bilingual (Greek and Hebrew)'}
 PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
@@ -681,6 +694,7 @@ for k,v in INS.items():
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
   g=_geo(v.get('site_en') or v.get('site') or '') if v['c']!='HLE' else None
   if g: ins[k]['g']=[round(g[0],3),round(g[1],3)]
+  if CROSS.get(k): ins[k]['x']=sorted(CROSS[k],key=lambda z:(z.split()[0],[int(t) if t.isdigit() else 0 for t in z.split()[1:]]))
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
 refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')]+([1] if r.get('o') else []) for r in REFS]
 json.dump(dict(ins=ins,refs=refs),open(os.path.join(HERE,'inscriptions.json'),'w'),ensure_ascii=False,indent=1)

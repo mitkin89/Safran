@@ -3531,3 +3531,4 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #inAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
 #inscrPanel .anW a[data-ref] { cursor: pointer; color: var(--accent, #6aa0ff); }
 .apBox .ent.inscr .inKw { font-weight: 600; margin-top: .3em; }
+#inscrPanel .inX .inGo { cursor: pointer; color: var(--accent, #6aa0ff); }

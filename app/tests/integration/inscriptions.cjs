@@ -47,6 +47,10 @@ assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && /^Deuteronomy 6:4/.test(r[0] ||
 assert.ok(D.refs.some(r => r[0] === 'Damascus Document (CD) 12:11'));
 assert.strictEqual(JSON.parse(JSON.stringify(I.parse('The War of the Jews 5:5:2'))).a, '5:5');
 
+// Querverweise auf andere Corpora, Fundorte
+assert.ok(D.ins['CIIP 9'].x.includes('CIJ 1404'));
+assert.deepStrictEqual(JSON.parse(JSON.stringify(D.ins['CIIP 9'].g)), [35.234, 31.777]);
+
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Moed Katan 3:8-9'))), { book: 'Mishnah Moed Katan', a: '3', b: 8, b2: 9 });
@@ -141,6 +145,8 @@ if (JSDOM) {
   assert.ok(hitsQ.includes('CIIP 287') && hitsQ.includes('CIIP 466') && hitsQ.includes('CIIP 605') && hitsQ.length < 10, hitsQ.join());
   fi.value = 'priesterwachen'; fi.dispatchEvent(new w.Event('input'));
   assert.strictEqual(d.querySelectorAll('#inBody .inE').length, 4);                 // CIIP 1145, 2324, 2541, 7346
+  fi.value = 'CIJ 1404'; fi.dispatchEvent(new w.Event('input'));
+  assert.ok([...d.querySelectorAll('#inBody .inE')].some(e => /CIIP 9\b/.test(e.textContent)));
   fi.value = 'Tefillin'; fi.dispatchEvent(new w.Event('input'));
   assert.ok(/Halakhah in Light of Epigraphy/.test(d.querySelector('#inBody').textContent) && /Adler/.test(d.querySelector('#inBody').textContent));
   // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
