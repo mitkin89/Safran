@@ -6,6 +6,7 @@ const vm = require('vm');
 const ctx = { window: {}, console };
 vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'), ctx);
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../../josephus-niese.js'), 'utf8'), ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'), ctx);
 const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 
@@ -65,6 +66,16 @@ assert.strictEqual(I.normBook('Tosefta Megillah (Lieberman)'), 'Tosefta Megillah
 
 const ids = (t, c, v) => [...new Set(I.hits(t, c, v).map(h => D.refs[h.i][1]))];
 assert.ok(ids('The Antiquities of the Jews', '15:11', 5).includes('CIIP 2'));
+// Josephus can be one section per book, with chapter:paragraph row labels.
+assert.ok(ids('The Antiquities of the Jews', '20', null).includes('CIIP 495'));
+assert.ok(ids('The Antiquities of the Jews', '20', '8:5').includes('CIIP 495'));
+assert.ok(!ids('The Antiquities of the Jews', '20', '8:1').includes('CIIP 495'));
+assert.ok(ids('The Antiquities of the Jews', '20:8', 5).includes('CIIP 495'));
+assert.ok(!ids('The Antiquities of the Jews', '2', null).includes('CIIP 495'));
+// The same source in the Greek Niese paragraph layout.
+assert.ok(ids('The Antiquities of the Jews', '20', 163).includes('CIIP 495'));
+assert.ok(!ids('The Antiquities of the Jews', '20', 148).includes('CIIP 495'));
+
 // Trompetenblas-Inschrift: Mischna Sukka 5,5 und Schabbat 35b
 assert.ok(ids('Mishnah Sukkah', '5', 5).includes('CIIP 5'));
 assert.ok(!ids('Mishnah Sukkah', '5', 4).includes('CIIP 5'));

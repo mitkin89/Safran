@@ -44,7 +44,7 @@ if(process.env.SAFRAN_SMOKE_BIBLE_DEFAULTS==='1'){add('Genesis','de',/Philippson
 if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1')add('Genesis','other',/^ETCBC Peshitta/);
 if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'){add('Genesis','other',/^ETCBC Peshitta/);add('Exodus','other',/^Targum Onkelos/);}
 if(process.env.SAFRAN_SMOKE_ANET==='1')add('II Kings','he',/^Westminster/);
-if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1')add('Mishnah Sukkah','he',/Kaufmann/);
+if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){add('Mishnah Sukkah','he',/Kaufmann/);add('The Antiquities of the Jews','de',/Clementz/);}
 add('Genesis','he',/^Westminster/);add('Isaiah','he',/^Westminster/);add('Genesis','de',/Zunz/);add('Exodus','de',/Zunz/);add('Exodus','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_NOTES_WORKSPACE==='1')add('Job','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_PSALMNOTES==='1')add('Psalms','he',/^Westminster/);

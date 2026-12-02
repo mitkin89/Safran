@@ -1498,10 +1498,11 @@
     } else if (inNewTab === 'bg' && g) { openGroupBg(g, { jumpRef: q0 }); return true; }
     if (!g || !view) return false;
     if (tri) {
-      const i3 = view.sections.findIndex(s => s.path && s.path.length === 2 && s.path[0] === tri[0] - 1 && s.path[1] === tri[1] - 1);
+      const numericPath = s => (s.path || []).filter(x => x !== '');
+      const i3 = view.sections.findIndex(s => {const p=numericPath(s);return p.length===2 && p[0]===tri[0]-1 && p[1]===tri[1]-1;});
       if (i3 >= 0) { view.idx = i3; view.vf = null; renderSection(tri[2]); return true; }
       // Abschnitt = erste Stufe, Zeilen „Kapitel:Absatz“ (z. B. Josephus): Abschnitt [1] öffnen, Zeile „2:5“
-      const i1 = view.sections.findIndex(s => s.path && s.path.length === 1 && s.path[0] === tri[0] - 1);
+      const i1 = view.sections.findIndex(s => {const p=numericPath(s);return p.length===1 && p[0]===tri[0]-1;});
       if (i1 >= 0) { view.idx = i1; view.vf = null; renderSection(tri[1] + ':' + tri[2]); return true; }
     }
     if (nodeSel) { // Teil eines komplexen Werks: Abschnitt „Teil“ (Zeile n) oder „Teil › n“ (Zeile verse)
@@ -3586,9 +3587,9 @@
   }
   const AP_LKCATS = { parallels: ['tanakh', 'parallelstellen', 'second temple', 'targum'], rabbinic: ['talmud', 'midrash', 'mishnah', 'tosefta'], halakhah: ['halakhah', 'responsa'] };
   const apChap = s => { // Abschnitt als „3“, „2a“ oder „1:2“ (wie loadLinks)
-    if (!s) return null; const first = s.label.split(' › ')[0];
-    let m = s.path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
-    if (!m && s.path.length === 2 && s.path.every(x => typeof x === 'number')) m = [null, (s.path[0] + 1) + ':' + (s.path[1] + 1)];
+    if (!s) return null; const first = s.label.split(' › ')[0], path = s.path.filter(x => x !== '');
+    let m = path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
+    if (!m && path.length === 2 && path.every(x => typeof x === 'number')) m = [null, (path[0] + 1) + ':' + (path[1] + 1)];
     if (!m && linksUI.secNode(s)) m = [null, String(s.path[1] + 1)];
     return m ? m[1] : null;
   };
@@ -3816,7 +3817,7 @@
         .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
     }
     { const xs = anetUI.overview(title, chap, v); if (xs) boxes.anet = xs; } // Randverweise aus COS (lädt beim ersten Mal nach)
-    { const xs = inscrUI.overview(title, chap ?? window.LibraryInscr.nodeKey(s), whole ? null : v); if (xs) boxes.inscr = xs; } // Inschriften, deren Edition diese Stelle nennt (lädt beim ersten Mal nach)
+    { const xs = inscrUI.overview(title, chap ?? window.LibraryInscr.nodeKey(s), whole ? null : (/^\d+:\d+$/.test(String(label)) ? label : v)); if (xs) boxes.inscr = xs; } // Inschriften, deren Edition diese Stelle nennt (lädt beim ersten Mal nach)
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();

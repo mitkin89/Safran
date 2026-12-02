@@ -52,15 +52,27 @@ function index() {
   d.refs.forEach((r, i) => { if (!r[0]) return; const p = parse(r[0]); if (p) put(p, i); const q = /,/.test(r[0]) && parseNode(r[0]); if (q) put(q, i); }); // beide Lesarten: das Buch mit Komma im Titel oder Werk mit Abschnitt
   return idx;
 }
+// A Josephus book can be shown as one section with chapter:paragraph rows,
+// as chapter sections with numeric rows, or with Niese paragraph numbers.
+function viewPoint(title, chap, verse) {
+  let c=String(chap), v=verse;
+  if (/^\d+$/.test(c) && /^\d+:\d+$/.test(String(v))) {
+    const [chapter,paragraph]=String(v).split(':'); c+=':'+chapter; v=+paragraph;
+  } else if (v!=null && /^\d+$/.test(c)) {
+    const ref=window.JosephusNiese?.[normBook(title)]?.[c+'.'+v];
+    if(ref){const parts=ref.split(':');c=parts.slice(0,-1).join(':');v=+parts.at(-1);}
+  }
+  return {c,v};
+}
 // Treffer zu Buch/Abschnitt/Vers (v = null: ganzer Abschnitt)
 function hits(title, chap, v) {
   const xs = index().get(normBook(title)); if (!xs || chap == null) return [];
-  const c = String(chap);
+  const {c,v:verse} = viewPoint(title,chap,v);
   return xs.filter(({ p }) => {
     if (!p.node && /[ab]$/.test(p.a)) return p.a === c;                          // Talmud-Blatt
     if (p.jt) { const [pc, ph] = p.a.split(':'), [cc, ch] = c.split(':'); return pc === cc && (!ph || !ch || ph === ch); } // Jeruschalmi: Kapitel:Halacha bzw. nur Kapitel
-    if (p.a !== c) return false;
-    return v == null || p.b == null || (v >= p.b && v <= p.b2);
+    if (p.a !== c) return verse == null && /^\d+$/.test(c) && p.a.startsWith(c+':');
+    return verse == null || p.b == null || (verse >= p.b && verse <= p.b2);
   });
 }
 function create(host) {
@@ -110,7 +122,8 @@ function create(host) {
     if (!data()) { if (!loading) load().then(() => markRows()).catch(() => {}); else loading.then(() => markRows()).catch(() => {}); return; }
     if (!index().has(normBook(v.group.title))) return;
     for (const r of rows) {
-      const n = host.verseOf(r.dataset.l), hs = hits(v.group.title, chap, n).filter(h => isObj(data().refs[h.i][1])); if (!hs.length) continue; // nur Inschriften und Papyri, nicht Einleitungen und Aufsätze
+      const n = rowVerse(r.dataset.l); if(n==null)continue;
+      const hs = hits(v.group.title, chap, n).filter(h => isObj(data().refs[h.i][1])); if (!hs.length) continue; // nur Inschriften und Papyri
       const ids = [...new Set(hs.map(h => data().refs[h.i][1]))];
       const names = ids.map(id => { const x = insOf(id), o = desc(id), k = tr(x, 'k'); return o.b + ': ' + (x.c === 'HLE' ? BOOK : o.d) + (k ? ' – ' + k : ''); });
       const lab = r.querySelector('.lab'); if (!lab) continue;
@@ -129,6 +142,18 @@ function create(host) {
   function syncButton() { const b = $('#inBtn'); if (b) b.hidden = !available(); }
   // Zeile eines Eintrags: Stichwort, Inschrift, Zitat wie gedruckt, weitere Stellen
   const vsOf = p => (p && p.b != null ? p.b + (p.b2 > p.b ? '-' + p.b2 : '') : '');
+  const rowVerse = label => /^\d+(?::\d+)?$/.test(String(label)) ? String(label) : null;
+  function sectionVerse(p) {
+    if(!p||p.b==null)return '';
+    const chap=secChap();
+    for(const row of host.$$('#rOut .row[data-l]')){
+      const label=rowVerse(row.dataset.l);if(label==null)continue;
+      const point=viewPoint(book(),chap,label);
+      if(point.c===p.a && point.v>=p.b && point.v<=p.b2)return label;
+    }
+    return p.a===chap ? vsOf(p) : p.a.startsWith(chap+':') ? p.a.slice(chap.length+1)+':'+p.b : vsOf(p);
+  }
+
   // Art des Bezugs (wie bei ANET): Etikett hinter dem Stichwort, Klick filtert
   const ART = { name: 'Name', quote: 'Zitat', rabbinic: 'Rabbinisch', history: 'Geschichte', place: 'Ort', priest: 'Priester', magic: 'Amulett/Fluch', word: 'Wort', motif: 'Motiv' };
   let art = '';
@@ -159,7 +184,7 @@ function create(host) {
   }
   function entryHtml(id, here, { verse = true } = {}) {
     const x = insOf(id), p = here[0] && parse(here[0][0]);
-    const vs = verse && p && p.b != null ? `<a class="anV" data-v="${p.b}" title="${esc(t('Zum Vers springen'))}">${esc(vsOf(p).replace('-', '–'))}</a>` : '';
+    const vs = verse && p && p.b != null ? `<a class="anV" data-v="${esc(sectionVerse(p))}" title="${esc(t('Zum Vers springen'))}">${esc(sectionVerse(p).replace('-', '–'))}</a>` : '';
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
@@ -175,8 +200,8 @@ function create(host) {
     title.textContent = t('Inschriften') + (b ? ' · ' + name + (c ? ' ' + c : '') : '');
     const hs = b && c != null ? hits(b, c, null) : [], d = data(), q = qSec.toLowerCase().trim();
     const by = new Map(); for (const { i } of hs) { const r = d.refs[i]; (by.get(r[1]) || by.set(r[1], []).get(r[1])).push(r); }
-    const first = rs => { const p = parse(rs[0][0]); return p && p.b != null ? p.b : 0; };
-    let ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)) - first(by.get(z)) || (insOf(a).n || 0) - (insOf(z).n || 0));
+    const first = rs => sectionVerse(parse(rs[0][0])) || '0';
+    let ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)).localeCompare(first(by.get(z)),undefined,{numeric:true}) || (insOf(a).n || 0) - (insOf(z).n || 0));
     if (!hs.length) { body.innerHTML = `<p class="muted">${esc(t('Zu diesem Abschnitt ist hier nichts verzeichnet.'))}</p><p><button type="button" class="wholeBtn inCat">${esc(t('Alle Inschriften'))}</button></p>`; return; }
     const arts = new Map(); for (const id of ids) { const a = insOf(id).a; if (a) arts.set(a, (arts.get(a) || 0) + 1); }
     if (art && !arts.has(art)) art = '';
@@ -220,8 +245,8 @@ function create(host) {
   // gewählten Vers hervorheben
   function select(label) {
     if ($('#inscrPanel')?.hidden || catalog) return;
-    const v = host.verseOf(label);
-    host.$$('#inBody .inE').forEach(el => { const on = v != null && (el.dataset.vs || '').split(',').filter(Boolean).some(x => { const [a, b] = x.split('-').map(Number); return v >= a && v <= (b || a); }); el.classList.toggle('cur', on); });
+    const v = rowVerse(label), active=new Set(v==null?[]:hits(book(),secChap(),v).map(h=>data().refs[h.i][1]));
+    host.$$('#inBody .inE').forEach(el => el.classList.toggle('cur',active.has(el.dataset.id)));
   }
   function open() { syncButton(); if (!available() || !bookHas()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#inscrPanel').hidden) { if (!bookHas()) catalog = true; render(); } markRows(); }
@@ -250,6 +275,7 @@ function create(host) {
         e.preventDefault(); const r = a.dataset.ref, bg = e.metaKey || e.ctrlKey, base = r.replace(TG_BOOK, '');
         Promise.resolve(host.jumpTo(r, bg)).then(ok => ok || base === r ? ok : host.jumpTo(base, bg)); return; }
       const v = e.target.closest('.anV[data-v]'); if (v) { // Vers fehlt in der geöffneten Fassung: sagen statt stumm bleiben
+        if(v.dataset.v.includes(':')){host.jumpTo(book()+' '+secChap()+':'+v.dataset.v,e.metaKey||e.ctrlKey);return;}
         const ok = host.gotoVerse(+v.dataset.v); v.classList.toggle('dmiss', ok === false);
         if (ok === false) v.title = t('Diese Stelle gibt es in der geöffneten Fassung nicht.'); return; }
       const ab = e.target.closest('.inArt[data-art]'); if (ab) { if (catalog) { qCat = t(ART[ab.dataset.art] || ab.dataset.art); } else art = art === ab.dataset.art ? '' : ab.dataset.art; render(); return; }
