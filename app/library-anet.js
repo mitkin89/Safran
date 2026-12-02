@@ -122,6 +122,12 @@ function create(host) {
   $('#anWhole').onclick = () => { whole = !whole; render(); };
   $('#anAll').onclick = () => { catalog = !catalog; $('#anFilter').value = ''; render(); };
   $('#anFilter').addEventListener('input', render);
+  // Schriftgröße der Leiste (bleibt gespeichert)
+  let fs = 1; try { fs = +localStorage.getItem('anFontSize') || 1; } catch { /* ohne Speicher */ }
+  const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('anFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#anBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };
+  setFs(fs);
+  $('#anFsM').addEventListener('click', () => setFs(fs - 0.1));
+  $('#anFsP').addEventListener('click', () => setFs(fs + 0.1));
   // Zum Vers springen und ihn auswählen (aus dem Reiter und aus dem Überblick)
   function gotoVerse(v, before) {
     v = +v; if (!v) return false;
