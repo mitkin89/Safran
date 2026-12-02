@@ -76,7 +76,7 @@ const isSefaria = url => {
   try { const h = new URL(url).hostname; return h === 'sefaria.org' || h.endsWith('.sefaria.org'); } catch { return false; }
 };
 // Freie Editionen altorientalischer Texte (ANET-Reiter: Links aus dem TUAT-Katalog)
-const EDITION_HOSTS = new Set(['www.hethport.uni-wuerzburg.de', 'etcsl.orinst.ox.ac.uk', 'oracc.museum.upenn.edu', 'cdli.mpiwg-berlin.mpg.de', 'papyri.info', 'www.livius.org']);
+const EDITION_HOSTS = new Set(['www.hethport.uni-wuerzburg.de', 'etcsl.orinst.ox.ac.uk', 'oracc.museum.upenn.edu', 'cdli.mpiwg-berlin.mpg.de', 'papyri.info', 'www.livius.org', 'archive.org']);
 const isEdition = url => {
   try { const u = new URL(url); return u.protocol === 'https:' && EDITION_HOSTS.has(u.hostname); } catch { return false; }
 };

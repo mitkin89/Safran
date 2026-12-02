@@ -67,13 +67,18 @@ function create(host) {
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
   // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
-  const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org)\//;
+  const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org|archive\.org)\//;
   const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
   const tuSeries = b => /^TUAT\.NF/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Neue Folge') : /^TUAT EL/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Ergänzungslieferung') : I18N.t('Texte aus der Umwelt des Alten Testaments');
     const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
   function tuLine(cos) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog; darunter getrennt die freien Editionen
     const refs = tuRefs(cos);
     const xs = refs.map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2], t[3]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</a>`);
+    // AOT² (Greßmann 1926, gemeinfrei): Link auf die Seite im Digitalisat bei archive.org
+    for (const [von, bis, titel, part] of (tuat().a || {})[cos] || []) {
+      const u = `https://archive.org/details/gtu_32400005669209_1/page/${von === 1 ? 'n14' : von}/mode/1up`;
+      xs.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('Altorientalische Texte zum Alten Testament, 2. Aufl. 1926') + ' · ' + titel + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">AOT², ${esc(I18N.t('S. {}', von === bis ? von : von + '–' + bis))} ↗</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
+    }
     const seen = new Set(), ext = [];
     for (const [t] of refs) for (const [l, u] of (t[8] || [])) if (EXT.test(u) && !seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`); }
     return (xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '')
