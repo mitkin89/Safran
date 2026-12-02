@@ -19883,39 +19883,6 @@
   {
    "ref": "3:1",
    "folio": "223v",
-   "wordIndex": 3,
-   "originalWord": "לִטָּהֵר",
-   "letterIndex": 0,
-   "letter": "ל",
-   "vowel": "hiriq",
-   "decidedBy": "model",
-   "method": "test1-model-accordance"
-  },
-  {
-   "ref": "3:1",
-   "folio": "223v",
-   "wordIndex": 3,
-   "originalWord": "לִטָּהֵר",
-   "letterIndex": 1,
-   "letter": "ט",
-   "vowel": "qamats",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "3:1",
-   "folio": "223v",
-   "wordIndex": 3,
-   "originalWord": "לִטָּהֵר",
-   "letterIndex": 2,
-   "letter": "ה",
-   "vowel": "tsere",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "3:1",
-   "folio": "223v",
    "wordIndex": 4,
    "originalWord": "העשויי",
    "letterIndex": 0,
@@ -24068,28 +24035,6 @@
    "letterIndex": 1,
    "letter": "א",
    "vowel": "segol",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "3:5",
-   "folio": "224r",
-   "wordIndex": 16,
-   "originalWord": "הָרֹאוע",
-   "letterIndex": 0,
-   "letter": "ה",
-   "vowel": "qamats",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "3:5",
-   "folio": "224r",
-   "wordIndex": 16,
-   "originalWord": "הָרֹאוע",
-   "letterIndex": 1,
-   "letter": "ר",
-   "vowel": "holam",
    "decidedBy": "model",
    "method": "konsens-model-accordance"
   },
@@ -68147,28 +68092,6 @@
    "vowel": "hiriq",
    "decidedBy": "model",
    "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "9:5",
-   "folio": "226v",
-   "wordIndex": 27,
-   "originalWord": "לְאַחַר",
-   "letterIndex": 0,
-   "letter": "ל",
-   "vowel": "sheva",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "9:5",
-   "folio": "226v",
-   "wordIndex": 27,
-   "originalWord": "לְאַחַר",
-   "letterIndex": 1,
-   "letter": "א",
-   "vowel": "patah",
-   "decidedBy": "model",
-   "method": "test1-model-accordance"
   },
   {
    "ref": "9:5",
@@ -129887,61 +129810,6 @@
    "originalWord": "טבלה",
    "letterIndex": 2,
    "letter": "ל",
-   "vowel": "qamats",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "16:8",
-   "folio": "230v",
-   "wordIndex": 17,
-   "originalWord": "וּסֱקוֹרְטְיָיה",
-   "letterIndex": 1,
-   "letter": "ס",
-   "vowel": "sheva",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "16:8",
-   "folio": "230v",
-   "wordIndex": 17,
-   "originalWord": "וּסֱקוֹרְטְיָיה",
-   "letterIndex": 3,
-   "letter": "ו",
-   "vowel": "holam",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "16:8",
-   "folio": "230v",
-   "wordIndex": 17,
-   "originalWord": "וּסֱקוֹרְטְיָיה",
-   "letterIndex": 4,
-   "letter": "ר",
-   "vowel": "sheva",
-   "decidedBy": "model",
-   "method": "konsens-model-accordance"
-  },
-  {
-   "ref": "16:8",
-   "folio": "230v",
-   "wordIndex": 17,
-   "originalWord": "וּסֱקוֹרְטְיָיה",
-   "letterIndex": 5,
-   "letter": "ט",
-   "vowel": "sheva",
-   "decidedBy": "model",
-   "method": "test1-model-accordance"
-  },
-  {
-   "ref": "16:8",
-   "folio": "230v",
-   "wordIndex": 17,
-   "originalWord": "וּסֱקוֹרְטְיָיה",
-   "letterIndex": 6,
-   "letter": "י",
    "vowel": "qamats",
    "decidedBy": "model",
    "method": "konsens-model-accordance"

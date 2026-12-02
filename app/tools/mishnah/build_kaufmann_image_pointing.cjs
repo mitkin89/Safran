@@ -64,11 +64,14 @@ function build({root=ROOT,tractate='berakhot'}={}){
     u.words.forEach((w,wi)=>{
       out+=src.slice(pos,w.originalStart);
       let li=0,word='',any=false;
-      for(const ch of src.slice(w.originalStart,w.originalEnd)){
+      const seg=src.slice(w.originalStart,w.originalEnd);
+      for(let ci=0;ci<seg.length;ci++){const ch=seg[ci];
         word+=ch;
         if(!isLetter(ch))continue;
         stats.letters++;
-        const mk=marks.get(ref+'/'+wi+'/'+li),d=at.get(ref+'/'+wi+'/'+li);li++;
+        // The transcription itself points a few (mostly foreign) words; its own marks stand, none are added.
+        const own=/[\u05b0-\u05bc\u05c1\u05c2\u05c7]/.test(seg[ci+1]||'');
+        const mk=own?null:marks.get(ref+'/'+wi+'/'+li),d=own?null:at.get(ref+'/'+wi+'/'+li);li++;
         if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(mk.dagesh&&mk.mark!=='dagesh'){word+=MARK.dagesh;markStats.dagesh++;any=true;}if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);

@@ -380,17 +380,6 @@
   {
    "ref": "1:3",
    "folio": "166r",
-   "wordIndex": 8,
-   "originalWord": "גְּנֶיסְיָה",
-   "letterIndex": 0,
-   "letter": "ג",
-   "mark": "dagesh",
-   "decidedBy": "model",
-   "method": "two-of-three"
-  },
-  {
-   "ref": "1:3",
-   "folio": "166r",
    "wordIndex": 9,
    "originalWord": "שלמלכים",
    "letterIndex": 0,
@@ -1724,17 +1713,6 @@
   {
    "ref": "1:7",
    "folio": "166r",
-   "wordIndex": 15,
-   "originalWord": "בָסִילְקִי",
-   "letterIndex": 0,
-   "letter": "ב",
-   "mark": "dagesh",
-   "decidedBy": "model",
-   "method": "two-of-three"
-  },
-  {
-   "ref": "1:7",
-   "folio": "166r",
    "wordIndex": 20,
    "originalWord": "בונין",
    "letterIndex": 0,
@@ -1750,17 +1728,6 @@
    "originalWord": "עימהן",
    "letterIndex": 2,
    "letter": "מ",
-   "mark": "dagesh",
-   "decidedBy": "model",
-   "method": "two-of-three"
-  },
-  {
-   "ref": "1:7",
-   "folio": "166r",
-   "wordIndex": 22,
-   "originalWord": "דִימוֹסָיוֹת",
-   "letterIndex": 0,
-   "letter": "ד",
    "mark": "dagesh",
    "decidedBy": "model",
    "method": "two-of-three"
@@ -4742,28 +4709,6 @@
    "letterIndex": 3,
    "letter": "ש",
    "mark": "shin",
-   "decidedBy": "model",
-   "method": "two-of-three"
-  },
-  {
-   "ref": "2:7",
-   "folio": "166v",
-   "wordIndex": 9,
-   "originalWord": "וְהַדַּמְדְּמנִייּוֹת",
-   "letterIndex": 2,
-   "letter": "ד",
-   "mark": "dagesh",
-   "decidedBy": "model",
-   "method": "two-of-three"
-  },
-  {
-   "ref": "2:7",
-   "folio": "166v",
-   "wordIndex": 9,
-   "originalWord": "וְהַדַּמְדְּמנִייּוֹת",
-   "letterIndex": 4,
-   "letter": "ד",
-   "mark": "dagesh",
    "decidedBy": "model",
    "method": "two-of-three"
   },

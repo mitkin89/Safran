@@ -16,6 +16,20 @@ let POOL=null;const pool=()=>{if(POOL)return POOL;POOL=new Map();const fin=s=>s.
  for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js','mishnah-nashim-data.js']){const D=require(path.join(ROOT,f));for(const fo of D.forms||[]){if(!fo.analyses?.length||fo.status==='unresolved')continue;const k=fin(String(fo.word).normalize('NFD').replace(/[^א-ת]/g,''));const m=POOL.get(k)||new Map();for(const a of fo.analyses){const kk=a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph;if(!m.has(kk))m.set(kk,{lemma:a.lemma,morph:a.morph,rules:a.rules||[]});}POOL.set(k,m);}}
  return POOL;};
 const ABBR={'ר':['רבי'],'או':['אומר','אומרים'],'אומ':['אומר','אומרים'],'אמ':['אמר'],'שנ':['שנאמר'],'לומ':['לומר'],'חכמ':['חכמים'],'ישר':['ישראל'],'ישראל':['ישראל'],'דינ':['דינר'],'דב':['דברי'],'דבר':['דברי'],'וגו':['וגומר'],'מעש':['מעשה'],'ירוש':['ירושלים']};
+const LOAN_PRE=[['',[],[]],['ו',['C'],['ו']],['ה',['Td'],['ה']],['וה',['C','Td'],['ו','ה']],['ב',['R'],['ב']],['וב',['C','R'],['ו','ב']],['בה',['R','Td'],['ב','ה']],['ל',['R'],['ל']],['ול',['C','R'],['ו','ל']],['לה',['R','Td'],['ל','ה']],['מ',['R'],['מן']],['ומ',['C','R'],['ו','מן']],['מה',['R','Td'],['מן','ה']],['ש',['Tr'],['ש']],['וש',['C','Tr'],['ו','ש']],['שב',['Tr','R'],['ש','ב']],['שה',['Tr','Td'],['ש','ה']],['כ',['R'],['כ']],['כה',['R','Td'],['כ','ה']]];
+function skel(x){return x.replace(/[ךםןףץ]/g,c=>({ך:'כ',ם:'מ',ן:'נ',ף:'פ',ץ:'צ'})[c]).replace(/[אויהע]/g,'').replace(/[בפ]/g,'פ').replace(/[טתד]/g,'ת').replace(/[מנ]$/,'נ').replace(/[סצשזש]/g,'ס').replace(/[קכג]/g,'ק');}
+function lcsLen(a,b){const d=Array(b.length+1).fill(0);for(const x of a){let prev=0;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=x===b[j-1]?prev+1:Math.max(d[j],d[j-1]);prev=t;}}return d[b.length];}
+function foreignCandidates(word,ev){const ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants&&/לשון/.test(m.tag||'')&&!/שם פרטי|שם מקום/.test(m.tag||''));if(!ms.length)return [];
+ const c=word.normalize('NFD').replace(/[^א-ת]/g,'');const out=[];
+ for(const m of ms){const L=skel(m.lemmaConsonants.normalize('NFD').replace(/[^א-ת]/g,''));let best=null;
+  for(const[pre,codes,lems]of LOAN_PRE){if(!c.startsWith(pre))continue;let body=c.slice(pre.length);if(body.length<3)continue;
+   let num='s',gen=null;if(/ות$/.test(body)&&body.length>4){num='p';gen='f';}else if(/(ים|ין)$/.test(body)&&body.length>4){num='p';gen='m';}
+   const core=num==='p'?body.slice(0,-2):body,S=skel(core);if(!S.length)continue;const sim=2*lcsLen(S,L)/(S.length+L.length);
+   if(sim>=0.6&&(!best||sim>best.sim+0.04||(sim>=best.sim-0.04&&pre.length>best.pre.length)))best={pre,codes,lems,num,gen,sim};}
+  if(!best)continue;const known=LEX.get(m.lemmaConsonants.normalize('NFD').replace(/[^א-ת]/g,''));const kg=known&&[...known.keys()].find(k=>/^Nc[mf]/.test(k));
+  const g=best.gen||(kg?kg[2]:(/[הת]$/.test(c)?'f':'m'));
+  out.push({lemma:[...best.lems,m.lemma].join('/'),morph:'H'+[...best.codes,'Nc'+g+best.num+'a'].join('/'),rules:[MG.RULE],method:'loanword-maagarim-passage',loanword:{source:'Ma’agarim',headword:m.lemma,note:m.tag},evidence:{source:'Ma’agarim',wordId:ev.wordId,url:ev.url,scope:'passage'}});}
+ return [...new Map(out.map(a=>[a.lemma+'|'+a.morph,a])).values()];}
 function poolCandidates(word,ev){const ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants);if(!ms.length)return [];
  const fin=s=>s.replace(/ך/g,'כ').replace(/ם/g,'מ').replace(/ן/g,'נ').replace(/ף/g,'פ').replace(/ץ/g,'צ');
  const raw=word.normalize('NFD'),abbr=/[׳'’]\s*$/.test(raw),c=fin(raw.replace(/[^א-ת]/g,''));const P=pool();let keys=[c];
@@ -83,6 +97,12 @@ function buildOne(root,slug){
    // Krauss origin note on Safran's own analyses whose head lemma is the cited headword.
    const add=g=>{if(kk&&kk.greek&&g.analyses.some(a=>!a.loanword&&KR.sameLemma(a,kk))){g={...g,donor:(g.donor??'')+'|kr'+kk.entry,analyses:g.analyses.map(a=>!a.loanword&&KR.sameLemma(a,kk)?{...a,loanword:{language:'Griechisch',form:kk.greek,source:'Krauss'}}:a)};stats['krauss-origin']=(stats['krauss-origin']||0)+1;}return addForm(g);};
    const f=formAt(tk,i),r=MG.apply(tk.word,f.analyses,EVIDENCE.get(title,ref,tk.word),LEX);
+   // Loanwords: Ma'agarim's headword is a normalised spelling (אַפּוֹטְרוֹפּוּס) that the manuscript's spelling
+   // (אַפִּיטְרוֹפִּים) need not match letter by letter; accepted as noun of that headword when the consonant
+   // skeletons are close after the usual Greek/Latin letter equivalences.
+   if((!r||r.change==='hint')&&!f.analyses.length){const fa=foreignCandidates(tk.word,EVIDENCE.get(title,ref,tk.word));
+    if(fa.length){stats['maagarim-loanword-filled']=(stats['maagarim-loanword-filled']||0)+1;
+     return add({...f,donor:'mloan:'+sha(JSON.stringify(fa)),status:fa.length===1?'candidate':'ambiguous',analyses:fa,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});}}
    // Ma'agarim gives the analysis at this passage, but neither its tags nor the inflection rules yield the form
    // (irregular forms such as הָיָה, לִהְיוֹת; abbreviations such as אוֹמ׳, שנ׳, ר׳): take the analyses Safran's own
    // candidate data give for the same (or, for an abbreviation, the completed) spelling elsewhere, if they agree.
