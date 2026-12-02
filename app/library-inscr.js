@@ -66,6 +66,8 @@ function hits(title, chap, v) {
 function create(host) {
   const esc = s => host.esc(s), t = (s, ...a) => host.t(s, ...a), en = () => host.lang() !== 'de';
   const insOf = id => (data()?.ins[id]) || {};
+  // echte Inschrift bzw. Papyrus (nicht Einleitung einer Edition, nicht Aufsatz aus HLE)
+  const isObj = id => { const x = insOf(id); return x.c !== 'HLE' && !x.intro; };
   // kurze Form eines Verweises zum Anklicken (wie im Corpus zitiert)
   const refLink = r => r[0] ? `<a data-ref="${esc(r[0])}" title="${esc(r[0])}">${esc(r[2])}</a>` : `<span class="muted" title="${esc(t('nicht aufgelöst'))}">${esc(r[2])}</span>`;
   const tr = (x, k) => (en() && x[k + '_en'] ? x[k + '_en'] : x[k]) || '';
@@ -74,7 +76,7 @@ function create(host) {
   function desc(id) {
     const x = insOf(id);
     if (x.c === 'HLE') return { b: x.au, d: '„' + x.t + '“', w: BOOK + ', ' + t('S. {}', x.p), ic: '📚' };
-    if (x.intro) return { b: x.c + ' ' + x.vol, d: x.t ? tr(x, 'site') + ': ' + tr(x, 't') : t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: x.c === 'CPJ' ? '📜' : '🪨' };
+    if (x.intro) return { b: x.c + ' ' + x.vol, d: x.t ? tr(x, 'site') + ': ' + tr(x, 't') : t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: '📖' };
     const id2 = x.c === 'JIWE' || x.c === 'IJO' ? x.c + ' ' + x.vol + ' ' + x.n : x.c + ' ' + x.n;  // CPJ: fortlaufende Nummern über alle Bände
     if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
     return { b: id2, d: tr(x, 't'), w: [tr(x, 'site'), tr(x, 'date'), x.c === 'CPJ' ? t('Bd. {}', x.vol) : '', x.p ? t('S. {}', x.p) : ''].filter(Boolean).join(' · '), ic: x.c === 'CPJ' ? '📜' : '🪨' };
@@ -108,7 +110,7 @@ function create(host) {
     if (!data()) { if (!loading) load().then(() => markRows()).catch(() => {}); else loading.then(() => markRows()).catch(() => {}); return; }
     if (!index().has(normBook(v.group.title))) return;
     for (const r of rows) {
-      const n = host.verseOf(r.dataset.l), hs = hits(v.group.title, chap, n); if (!hs.length) continue;
+      const n = host.verseOf(r.dataset.l), hs = hits(v.group.title, chap, n).filter(h => isObj(data().refs[h.i][1])); if (!hs.length) continue; // nur Inschriften und Papyri, nicht Einleitungen und Aufsätze
       const ids = [...new Set(hs.map(h => data().refs[h.i][1]))];
       const names = ids.map(id => { const x = insOf(id), o = desc(id), k = tr(x, 'k'); return o.b + ': ' + (x.c === 'HLE' ? BOOK : o.d) + (k ? ' – ' + k : ''); });
       const lab = r.querySelector('.lab'); if (!lab) continue;
@@ -180,7 +182,14 @@ function create(host) {
     if (art && !arts.has(art)) art = '';
     if (art) ids = ids.filter(id => insOf(id).a === art);
     const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA inArt${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[k] || k))} <small>${c}</small></button>`).join('')}</div>` : '';
-    body.innerHTML = `<p class="muted anSum">${esc(t('{} Verweise · {} Einträge', hs.length, by.size))}</p>` + chips + (ids.length ? ids.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
+    // oben die Inschriften und Papyri; Einleitungen der Editionen und Forschungsliteratur getrennt und zugeklappt
+    const objs = ids.filter(isObj), intros = ids.filter(id => insOf(id).intro), lit = ids.filter(id => insOf(id).c === 'HLE');
+    const part = (xs, label, tip) => xs.length ? `<details class="tuBand inPart"${q || !objs.length ? ' open' : ''}><summary title="${esc(t(tip))}">${esc(t(label))} <small class="muted">${xs.length}</small></summary>${xs.map(id => entryHtml(id, by.get(id))).join('')}</details>` : '';
+    body.innerHTML = `<p class="muted anSum">${esc(t('{} Inschriften und Papyri · {} aus Einleitungen · {} Aufsätze', objs.length, intros.length, lit.length))}</p>` + chips
+      + (ids.length ? (objs.length ? objs.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Keine Inschrift und kein Papyrus nennt diesen Abschnitt.'))}</p>`)
+        + part(intros, '📖 Aus den Einleitungen der Editionen', 'Die Edition bespricht einen Ort, eine Landschaft oder einen Band und zitiert dabei diese Stelle')
+        + part(lit, '📚 Forschungsliteratur (Halakhah in Light of Epigraphy)', 'Aufsätze über Halacha im Licht von Inschriften und Papyri (Baumgarten u. a., 2011)')
+        : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
     select(host.cmtRow);
   }
   const VOLS = [['I/1', 'Jerusalem'], ['I/2', 'Jerusalem'], ['II', 'Caesarea'], ['III', ''], ['IV/1', 'Iudaea/Idumaea'], ['IV/2', 'Iudaea/Idumaea'], ['V/1', 'Galilaea'], ['V/2', 'Galilaea']];
@@ -190,8 +199,8 @@ function create(host) {
     const all = Object.keys(d.ins).filter(id => match(id, q));
     const card = id => { const x = insOf(id), pg = [...new Set(d.refs.filter(r => r[1] === id).map(r => r[3]).filter(Boolean))];
       return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${onlineHtml(id)}${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
-    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
-    const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
+    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], ['📚 ' + t('Literatur') + ': ' + BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
+    const order = id => (insOf(id).intro ? 1e6 : 0) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
       + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
   }

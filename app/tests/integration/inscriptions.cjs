@@ -169,6 +169,11 @@ if (JSDOM) {
   // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
   d.querySelector('#inAll').click(); host.view.group.title = 'Mishnah Kinnim'; host.view.sections[0].label = '3'; u.render();
   assert.ok(d.querySelector('#inBody .inCat'));
+  // nur Aufsätze zu Mischna Jadajim 4: Hinweis, Aufsätze als eigener Abschnitt
+  host.view.group.title = 'Mishnah Yadayim'; host.view.sections[0].label = '4'; if (d.querySelector('#inAll').classList.contains('on')) d.querySelector('#inAll').click();
+  u.render();
+  assert.ok(/Keine Inschrift und kein Papyrus/.test(d.querySelector('#inBody').textContent));
+  assert.ok([...d.querySelectorAll('#inBody details.inPart summary')].some(x => /Forschungsliteratur/.test(x.textContent)));
 }
 console.log('inscription tab ok');
 
@@ -197,6 +202,8 @@ console.log('inscription tab ok');
   assert.ok(I.hits('Sifra', 'kedoshim › chapter 11', 8).length && !I.hits('Sifra', 'kedoshim › chapter 11', 9).length);
   assert.ok(I.hits('Eikhah Rabbah', 'petichta', 17).length && !I.hits('Eikhah Rabbah', 'petichta', 16).length);
   assert.strictEqual(I.nodeKey({ path: ['Kedoshim', 'Chapter 11'], label: 'Kedoshim › Chapter 11' }), 'kedoshim › chapter 11');
+  // Einleitungen und Aufsätze (HLE) sind keine Inschriften: kein 🪨 unter dem Vers, im Reiter eigener zugeklappter Abschnitt
+  assert.ok(I.hits('Mishnah Yadayim', '4', 7).length && I.hits('Mishnah Yadayim', '4', 7).every(h => D.ins[D.refs[h.i][1]].c === 'HLE'));
   const L = I;
   assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');
