@@ -557,11 +557,11 @@ for iid,pg,x in LINES:
     addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; cnt['Josephus' if 'Jews' in ref or 'Apion' in ref else 'Qumran']+=1
 tmp=tempfile.mkdtemp(); json.dump([x for _,_,x in LINES],open(tmp+'/in.json','w'))
 subprocess.run(['node',os.path.join(HERE,'autoref_bible.cjs'),tmp+'/in.json',tmp+'/out.json'],check=True)
-for i,ref,raw in json.load(open(tmp+'/out.json')):
+for i,ref,raw,_oref in json.load(open(tmp+'/out.json')):
   iid,pg,_ln=LINES[i]; ref=re.sub(r'^(.* \d+:\d+)[-–]\d+:\d+$',r'\1',ref)
   _p=_ln.find(raw)
   if _p>=0 and re.match(r'^[^;]{0,12}\b(LXX|Septuaginta|G)\b',_ln[_p+len(raw):]) and 'LXX' in _ln[_p+len(raw):_p+len(raw)+15]: raw+=' (LXX)'
-  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; REFS[-1]['ar']=1; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
+  addref(iid,raw,ref,True); REFS[-1]['page']=pg; REFS[-1]['o']=1; REFS[-1]['ar']=1; REFS[-1]['oref']=_oref; cnt['Philo' if ref.startswith('Philo') else 'Bibel/Pseudepigraphen']+=1
 print('weitere Stellen (roh):',dict(cnt))
 # ---- CPJ IV: Register „Literary sources“ (Bibel, Apokryphen, Josephus) ----
 def _cpj4_items():
@@ -715,6 +715,12 @@ if _lx:
   for r,x in zip(_lx,json.loads(_o)):
     if x!=r['ref']: r['ref']=x; _n+=1
   print('Septuaginta-Zählung umgerechnet:',_n,'von',len(_lx))
+# dieselbe Psalmstelle ohne „LXX“ an anderer Stelle desselben Eintrags („LXX Ps 120,7 … Ps 120,7 and 8“): griechisch gemeint, nicht hebräisch Ps 120:7
+_gk=collections.defaultdict(set)
+for r in REFS:
+  if r.get('oref'): _gk[r['ins']].add(r['oref'])
+_n0=len(REFS); REFS=[r for r in REFS if r.get('oref') or r['ref'] not in _gk.get(r['ins'],())]
+print('griechisch gezählte Doppel entfernt:',_n0-len(REFS))
 # ---- von Hand aufgelöst: Stellen, die die Muster nicht treffen (Sifra nach Weiss: „parashah“ = Section, Kapitel = Chapter) ----
 HAND={'Sifre Deut Ki tetze 237':'Sifrei Devarim 237','Sifre Deut Ki tavo ’ 302':'Sifrei Devarim 302','Sifre Deut Shoftim 144':'Sifrei Devarim 144',
   'Sifre Num Korakh 219':'Sifrei Bamidbar 119',  # Druckfehler: Korach = Piska 116–119; Horovitz S. 142 f. = Piska 119

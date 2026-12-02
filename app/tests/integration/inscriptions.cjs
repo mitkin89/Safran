@@ -177,6 +177,9 @@ console.log('inscription tab ok');
   assert.deepStrictEqual(refs('Ps 21,5 (LXX); LXX Ps 22,1; Ps 28,3 LXX; Ps 28,3'), ['Psalms 22:5', 'Psalms 23:1', 'Psalms 29:3', 'Psalms 28:3']);
   assert.ok(D.refs.some(r => r[1] === 'CIIP 1174' && r[0] === 'Psalms 29:3'));                     // „Ps 28,3 (LXX)“ im Kommentar
   assert.ok(D.refs.some(r => r[0] === 'Sifra, Kedoshim, Chapter 11:8') && D.refs.some(r => r[0] === 'Sifrei Devarim 237'));
+  // Bücher der Septuaginta: eigene Texte, Königtümer/Paralipomena in griechischer Zählung, 2 Esdras, Zusätze zu Esther und Daniel
+  assert.deepStrictEqual(refs('3 Macc 2:4; Pss. Sol. 17:21; 1 Esdr 4:1; Sus 22; EpJer 5; 3 Kgdms 2:35; 2 Par 3:1; 2 Esdr 11:1; Add Esth 13:1; Add Esth A 3; Dan 3:52; Dan 3:26'),
+    ['Das dritte Buch der Makkabäer 2:4', 'Die Psalmen Salomos 17:21', 'Esdras I (Septuaginta) 4:1', 'Susanna (Septuaginta) 1:22', 'Der Brief Jeremias 1:5', 'I Kings 2:35', 'II Chronicles 3:1', 'Nehemiah 1:1', 'Zusätze zu Esther 2:1', 'Zusätze zu Esther 1:3', 'Zusätze zu Daniel 1:29', 'Daniel 3:26']);
   const L = I;
   assert.strictEqual(L.parse('Onkelos Genesis 24:2').book, L.parse('Genesis 24:2').book);       // 🪨 auch beim Bibelvers
   console.log('autoref josephus/qumran/philo ok');

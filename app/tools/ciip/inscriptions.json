@@ -3222,6 +3222,22 @@
     "CIIP 1154"
    ]
   },
+  "CIIP 3513": {
+   "c": "CIIP",
+   "n": 3513,
+   "vol": "IV/2",
+   "site": "Marisa (Maresha, mod. Tell Sandahannah)",
+   "t": "Honorary statue for Arsinoe III, 217-204 BC",
+   "find": "Under the foundations of Room G, at the corner of streets A and B, in the",
+   "p": 970,
+   "g": [
+    34.894,
+    31.608
+   ],
+   "x": [
+    "CIIP 2172"
+   ]
+  },
   "CIIP 3529": {
    "c": "CIIP",
    "n": 3529,
@@ -4990,6 +5006,15 @@
     32.7
    ]
   },
+  "CIIP 7390": {
+   "c": "CIIP",
+   "n": 7390,
+   "vol": "V/2",
+   "site": "Ḥammatha (Emmatha, Ḥammat Gader, el-Ḥamme)",
+   "t": "Greek prayer by the patricius Zeno",
+   "find": "Area E (see above, fig. 7376.A, no. 33).",
+   "p": 1497
+  },
   "CIIP 7517": {
    "c": "CIIP",
    "n": 7517,
@@ -6435,6 +6460,20 @@
    "t_en": "Introduction",
    "site_en": "Lydien"
   },
+  "IJO II 47": {
+   "c": "IJO",
+   "n": 47,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Die'Jüngeren Juden'",
+   "t_en": "",
+   "date": "",
+   "date_en": "",
+   "x": [
+    "CIJ 755"
+   ]
+  },
   "IJO II 48": {
    "c": "IJO",
    "n": 48,
@@ -6520,6 +6559,17 @@
    "site": "Lydien",
    "site_en": "Lydien",
    "t": "Stiftung",
+   "t_en": "",
+   "date": "",
+   "date_en": ""
+  },
+  "IJO II 92": {
+   "c": "IJO",
+   "n": 92,
+   "vol": "II",
+   "site": "Lydien",
+   "site_en": "Lydien",
+   "t": "Die Stiftung des Aur. Euphrosynos für seinen Sohn",
    "t_en": "",
    "date": "",
    "date_en": ""
@@ -15380,6 +15430,13 @@
    1
   ],
   [
+   "Das vierte Buch der Makkabäer 4:20",
+   "CIIP I/1 Einl. Jerusalem",
+   "4 Macc 4,20",
+   7,
+   1
+  ],
+  [
    "The Book of Maccabees I 13:52",
    "CIIP I/1 Einl. Jerusalem",
    "1 Macc 13,52",
@@ -16255,13 +16312,6 @@
    1
   ],
   [
-   "Psalms 28:3",
-   "CIIP 1174",
-   "Psalm 28,3",
-   99,
-   1
-  ],
-  [
    "Psalms 138:7",
    "CIIP 1175",
    "Ps 137,7 (LXX)",
@@ -17102,7 +17152,7 @@
    1
   ],
   [
-   "Daniel 3:42",
+   "Zusätze zu Daniel 1:19",
    "CIIP IV/1 Einl. Ḥadid (Adida, mod. el-Ḥaditha)",
    "Dan 3,42",
    37,
@@ -17816,13 +17866,6 @@
    1
   ],
   [
-   "Psalms 120:7",
-   "CIIP 3287",
-   "Ps 120,7",
-   706,
-   1
-  ],
-  [
    "Daniel 3:24",
    "CIIP 3294",
    "Dn 3,24",
@@ -17995,6 +18038,13 @@
    "CIIP 3510",
    "2 Macc 3,4-40",
    965,
+   1
+  ],
+  [
+   "Das dritte Buch der Makkabäer 1:4-2",
+   "CIIP 3513",
+   "3 Macc 1,4-2",
+   971,
    1
   ],
   [
@@ -18698,13 +18748,6 @@
    1
   ],
   [
-   "Psalms 32:6",
-   "CIIP 6107",
-   "Ps 32,6",
-   271,
-   1
-  ],
-  [
    "Isaiah 6:3",
    "CIIP 6107",
    "Is 6,3",
@@ -19125,6 +19168,13 @@
    1
   ],
   [
+   "Das dritte Buch der Makkabäer 2:3",
+   "CIIP 7390",
+   "3 Macc 2,3",
+   1498,
+   1
+  ],
+  [
    "II Kings 23:36",
    "CIIP 7526",
    "2 Kgs 23,36",
@@ -19161,13 +19211,6 @@
   ],
   [
    "Psalms 121:8",
-   "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
-   "Ps 120,8",
-   1726,
-   1
-  ],
-  [
-   "Psalms 120:8",
    "CIIP V/2 Einl. Beth Shean (Nysa, Scythopolis)",
    "Ps 120,8",
    1726,
@@ -20994,6 +21037,13 @@
    1
   ],
   [
+   "Nehemiah 1:5",
+   "IJO II Einl. Band",
+   "2 Esdr 11, 5",
+   null,
+   1
+  ],
+  [
    "The Book of Maccabees II 1:27",
    "IJO II Einl. Band",
    "2 Makk 1, 27",
@@ -21134,6 +21184,20 @@
    1
   ],
   [
+   "Ezra 10:26",
+   "IJO II 14",
+   "2 Esdr 10, 26",
+   null,
+   1
+  ],
+  [
+   "Esdras I (Septuaginta) 2:45",
+   "IJO II 14",
+   "1 Esdr 2, 45",
+   null,
+   1
+  ],
+  [
    "II Chronicles 26:22",
    "IJO II 14",
    "2 Chr 26, 22",
@@ -21260,6 +21324,13 @@
    1
   ],
   [
+   "Susanna (Septuaginta) 1:63",
+   "IJO II 47",
+   "Susanna 63",
+   null,
+   1
+  ],
+  [
    "Obadiah 5:20",
    "IJO II 52",
    "Obadiah 5, 20",
@@ -21298,6 +21369,20 @@
    "Daniel 6:9",
    "IJO II 71",
    "Dan 6, 9",
+   null,
+   1
+  ],
+  [
+   "Das dritte Buch der Makkabäer 5:30",
+   "IJO II 71",
+   "3 Makk 5, 30",
+   null,
+   1
+  ],
+  [
+   "Das vierte Buch der Makkabäer 17:7",
+   "IJO II 92",
+   "4 Macc 17, 7",
    null,
    1
   ],
@@ -21435,6 +21520,13 @@
    1
   ],
   [
+   "Esdras I (Septuaginta) 2:4",
+   "IJO II 170",
+   "1 Esdr 2, 4",
+   null,
+   1
+  ],
+  [
    "Deuteronomy 28:22",
    "IJO II 173",
    "Dtn 28, 22",
@@ -21484,6 +21576,13 @@
    1
   ],
   [
+   "Das vierte Buch der Makkabäer 6:3",
+   "IJO II 186",
+   "4 Macc 6, 3",
+   null,
+   1
+  ],
+  [
    "Die Sibyllinischen Orakel 4:321",
    "IJO II 191",
    "Sib. 5, 321",
@@ -21501,6 +21600,13 @@
    "Exodus 17:15",
    "IJO II 215",
    "Ex. 17, 15",
+   null,
+   1
+  ],
+  [
+   "Die Psalmen Salomos 5:2",
+   "IJO II 215",
+   "PsSal 5, 2",
    null,
    1
   ],
