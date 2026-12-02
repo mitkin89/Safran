@@ -51,6 +51,11 @@ assert.strictEqual(JSON.parse(JSON.stringify(I.parse('The War of the Jews 5:5:2'
 assert.ok(D.ins['CIIP 9'].x.includes('CIJ 1404'));
 assert.deepStrictEqual(JSON.parse(JSON.stringify(D.ins['CIIP 9'].g)), [35.234, 31.777]);
 
+// JIGRE-Register, IJO II, CPJ I–III, Philo
+assert.ok(D.refs.some(r => r[1] === 'JIGRE 114' && r[0] === 'The War of the Jews 5:5:2'));
+assert.ok(D.refs.some(r => /^Philo: /.test(r[0] || '') && r[1].startsWith('CPJ')));
+assert.ok(Object.keys(D.ins).filter(k => /^IJO II \d+$/.test(k)).length > 30);
+
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Moed Katan 3:8-9'))), { book: 'Mishnah Moed Katan', a: '3', b: 8, b2: 9 });
@@ -161,5 +166,8 @@ console.log('inscription tab ok');
   const refs = s => [...A.link(s, { last: '' }).matchAll(/data-sref="([^"]+)"/g)].map(m => m[1]);
   assert.deepStrictEqual(refs('AJ 15,417; BJ 5.194; Ant. XI, 8, 6; c. Ap. II, 24'), ['The Antiquities of the Jews 15:11:5', 'The War of the Jews 5:5:2', 'The Antiquities of the Jews 11:8:6', 'Against Apion 2:24']);
   assert.deepStrictEqual(refs('1QS vi 1; CD 19:33; 11QT 45:7'), ['Community Rule (1QS) 6', 'Damascus Document (CD) 17', 'Temple Scroll (11Q19) 44']);
-  console.log('autoref josephus/qumran ok');
+  assert.deepStrictEqual(refs('Philo, Flacc. 122; Legat. 132-8; spec. leg. 3, 67; Deus 151'), ['Philo: In Flaccum 122', 'Philo: Legatio Ad Gaium 132', 'Philo: De Specialibus Legibus (Lib. I-Iv) 3:67', 'Philo: Quod Deus Sit Immutabilis 151']);
+  assert.deepStrictEqual(refs('2. Mos. 21, 5; Mos. 2:216'), ['Exodus 21:5']);                          // „Mos.“ ohne Philo bleibt Mose
+  assert.deepStrictEqual(refs('Jub 49:1; Sib. Or. 3:192; Sib. Or. 1:5; Arist. 310'), ['Book of Jubilees 49:1', 'Die Sibyllinischen Orakel 2:192', 'Letter of Aristeas 310']);
+  console.log('autoref josephus/qumran/philo ok');
 }

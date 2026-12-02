@@ -24,6 +24,9 @@ Weitere Stellen (in den Daten mit 1 im fünften Feld markiert):
 - **Bibel und Apokryphen:** in CIIP und HLE über Safrans AutoRef (`autoref_bible.cjs`), in CPJ IV aus dem Register „Literary sources“.
 - **Josephus:** Niese-Paragraphen („AJ 15.417“) über `app/josephus-niese.js` (aus den Paragraphenzahlen im Clementz-Text) in Whistons
   Buch:Kapitel:Abschnitt; dreiteilige Angaben gelten als Whiston.
+- **Philo, Jubiläen, Henoch, Sibyllinen, Aristeas:** über AutoRef (jetzt mit Philo nach Cohn/Wendland und den Pseudepigraphen).
+- **Weitere Bände für diese Stellen:** JIGRE aus dem Register der Quellen (`jigre_index.py`), IJO II und CPJ I–III aus dem Text
+  (Zuordnung über die Nummernköpfe, sonst Einleitung des Kapitels bzw. Abschnitts).
 - **Qumran:** Kolumne bzw. Fragment über `app/qumran-cols.js` (aus den ETCBC-Daten, `tools/dss/cols.py`) in den Abschnitt des Safran-Buchs.
 
 Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
@@ -37,4 +40,4 @@ Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten a
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
 
-Stand: 1917 Verweise (1888 verlinkt) zu 469 Einträgen; davon 323 Einträge nur mit Bibel-, Josephus- oder Qumran-Stellen.
+Stand: 2516 Verweise (2487 verlinkt) zu 571 Einträgen.
