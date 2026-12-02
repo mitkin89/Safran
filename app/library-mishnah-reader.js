@@ -5,7 +5,8 @@ const prefix=title=>'digital-mishnah/'+(window.MISHNAH_TEXTCRIT_CATALOG?.[title]
 const available=title=>['K','P','C'].filter(sig=>!window.MISHNAH_TEXTCRIT_CATALOG?.[title]||window.MISHNAH_TEXTCRIT_CATALOG[title].witnesses[sig]>0);
 function entries(group){
  if(!window.LibraryMishnahTextCrit.supports(group.title))return [];
- return [['K','Kaufmann A50'],['P','Parma, de Rossi 138'],['C','Cambridge Add. 470.1']].filter(([sig])=>available(group.title).includes(sig)).map(([sig,name])=>({title:group.title,categories:group.cats,heTitle:group.heTitle,kind:'he',language:'Hebrew',rel:prefix(group.title)+sig,versionTitle:name+' · Digital Mishnah',mishnahWitness:sig,bytes:100000}));
+ // Kaufmann ohne Punktierung wird nicht mehr als eigene Spalte angeboten: die punktierte Lesefassung (Bildpunktierung bzw. Be’eri) ersetzt sie.
+ return [['P','Parma, de Rossi 138'],['C','Cambridge Add. 470.1']].filter(([sig])=>available(group.title).includes(sig)).map(([sig,name])=>({title:group.title,categories:group.cats,heTitle:group.heTitle,kind:'he',language:'Hebrew',rel:prefix(group.title)+sig,versionTitle:name+' · Digital Mishnah',mishnahWitness:sig,bytes:100000}));
 }
 function create(host){
  const {$,esc,getView}=host,adapter=window.LibraryMishnahTextCrit.create(host),tr=s=>window.I18N?.textCrit?.(s)??s;
@@ -113,8 +114,8 @@ function create(host){
  }
  async function choose(value,on){
   if(!active())return;const view=getView();
-  if(value==='K'){const e=reading(),rel=e?.rel||prefix(view.group.title)+'K';if(on){view.selected.add(rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}else if(view.selected.size>1)view.selected.delete(rel);}
-  else{if(value==='all')picks=comparisonAvailable(view.group.title);else if(value==='none')picks=[];else picks=on?[...new Set([...picks,value])]:picks.filter(s=>s!==value);if(picks.length){const e=reading();view.selected.add(e?.rel||prefix(view.group.title)+'K');if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}}
+  if(value==='K'){const e=reading(),rel=e?.rel;if(!rel)return;if(on){view.selected.add(rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}else if(view.selected.size>1)view.selected.delete(rel);}
+  else{if(value==='all')picks=comparisonAvailable(view.group.title);else if(value==='none')picks=[];else picks=on?[...new Set([...picks,value])]:picks.filter(s=>s!==value);if(picks.length){const e=reading();if(e)view.selected.add(e.rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}}
   try{localStorage.setItem('mishnahReaderWitnessesV2',JSON.stringify(picks));}catch{}
   host.remember();await host.reload(view);
   if(getView()===view&&!$('#ilPop').hidden)$('#ilPop').innerHTML=menu();
