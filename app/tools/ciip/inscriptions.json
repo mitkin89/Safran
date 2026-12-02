@@ -1100,6 +1100,187 @@
    "k": "Ehevertrag: Pflichten des Mannes, Haftung des Vermögens",
    "k_en": "Marriage contract: husband’s duties, lien on his property"
   },
+  "CPJ 138": {
+   "c": "CPJ",
+   "n": 138,
+   "vol": "I",
+   "site": "",
+   "site_en": "",
+   "t": "Urkunde einer Begräbnisgenossenschaft (Syntaphiastai)",
+   "t_en": "Document of a burial association (syntaphiastai)",
+   "date": "",
+   "date_en": "",
+   "k": "Gesellschaften in Jerusalem für Trauer und Begräbnis",
+   "k_en": "Associations in Jerusalem for mourning and burial"
+  },
+  "CPJ 143": {
+   "c": "CPJ",
+   "n": 143,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Testament des Theodoros im jüdischen Archiv Alexandrias",
+   "t_en": "Will of Theodoros kept in the Jewish archive of Alexandria",
+   "date": "",
+   "date_en": "",
+   "k": "Jüdisches Gericht und Archiv in Alexandria",
+   "k_en": "Jewish court and archive in Alexandria"
+  },
+  "CPJ 144": {
+   "c": "CPJ",
+   "n": 144,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Scheidungsurkunde",
+   "t_en": "Deed of divorce",
+   "date": "",
+   "date_en": "",
+   "k": "Scheidung vor einem nichtjüdischen Gericht",
+   "k_en": "Divorce before a non-Jewish court"
+  },
+  "CPJ 421": {
+   "c": "CPJ",
+   "n": 421,
+   "vol": "II",
+   "site": "",
+   "site_en": "",
+   "t": "Judensteuer in Arsinoe",
+   "t_en": "The Jewish tax in Arsinoe",
+   "date": "",
+   "date_en": "",
+   "k": "Findelkinder",
+   "k_en": "Foundlings"
+  },
+  "CPJ 473": {
+   "c": "CPJ",
+   "n": 473,
+   "vol": "III",
+   "site": "",
+   "site_en": "",
+   "t": "Freilassungsurkunde (jüdische Gemeinde von Oxyrhynchos)",
+   "t_en": "A deed of enfranchisement (Jewish community of Oxyrhynchos)",
+   "date": "",
+   "date_en": "",
+   "k": "Ort Ono in Palästina",
+   "k_en": "The town of Ono in Palestine"
+  },
+  "CPJ 479": {
+   "c": "CPJ",
+   "n": 479,
+   "vol": "III",
+   "site": "",
+   "site_en": "",
+   "t": "Geschäftsbrief an einen Bankier",
+   "t_en": "A business letter to a banker",
+   "date": "",
+   "date_en": "",
+   "k": "Josef – häufiger Name, auch Beispielname im Recht",
+   "k_en": "Joseph – common name, also a stock name in legal texts"
+  },
+  "CPJ 519": {
+   "c": "CPJ",
+   "n": 519,
+   "vol": "III",
+   "site": "",
+   "site_en": "",
+   "t": "Fragment einer Rede über Athletik",
+   "t_en": "A fragment of a discourse on athletics",
+   "date": "",
+   "date_en": "",
+   "k": "Juden als Spottfigur im Mimus",
+   "k_en": "Jews as figures of mockery in the mime"
+  },
+  "CPJ I Prol. A": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Gerichtsbarkeit der Juden in Alexandria",
+   "k": "Gerichtsbarkeit der Juden in Alexandria",
+   "k_en": "Jewish jurisdiction in Alexandria"
+  },
+  "CPJ I Prol. B": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Gerusia mit 71 Mitgliedern",
+   "k": "Gerusia der Alexandriner mit 71 Mitgliedern",
+   "k_en": "Alexandrian gerousia of 71 members"
+  },
+  "CPJ I Prol. C": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Große Synagoge Alexandrias und Krieg des Quietus",
+   "k": "Zerstörung der großen Synagoge; Krieg des Quietus",
+   "k_en": "Destruction of the great synagogue; war of Quietus"
+  },
+  "CPJ I Prol. D": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Aramäische Ketubbot der Alexandriner (Hillel)",
+   "k": "Aramäische Ketubbot der Alexandriner zur Zeit Hillels",
+   "k_en": "Aramaic ketubbot of the Alexandrians in Hillel’s time"
+  },
+  "CPJ I Prol. E": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "„Das Gesetz des Staates ist Gesetz“ (Mar Samuel)",
+   "k": "„Das Gesetz des Staates ist Gesetz“",
+   "k_en": "“The law of the state is law”"
+  },
+  "CPJ I Prol. F": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Alexandrinische Handwerker im Tempel",
+   "k": "Alexandrinische Handwerker im Tempel",
+   "k_en": "Alexandrian craftsmen in the Temple"
+  },
+  "CPJ I Prol. G": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "„Heilige Gemeinde Jerusalems“",
+   "k": "„Heilige Gemeinde Jerusalems“",
+   "k_en": "“Holy congregation of Jerusalem”"
+  },
+  "CPJ I Prol. H": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Hebräischer Papyrus zum Jom-Kippur-Ritual",
+   "k": "Hebräischer Papyrus zum Ritual des Versöhnungstags",
+   "k_en": "Hebrew papyrus on the Day of Atonement ritual"
+  },
+  "CPJ I Prol. I": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Alexandriner und palästinische Rabbinen",
+   "k": "Fragen der Alexandriner an palästinische Rabbinen",
+   "k_en": "Questions of the Alexandrians to Palestinian rabbis"
+  },
+  "CPJ I Prol. J": {
+   "c": "CPJ",
+   "intro": 1,
+   "vol": "I",
+   "site": "Prolegomena",
+   "t": "Dekalog im Tempel (Papyrus Nash)",
+   "k": "Dekalog im Tempel (Papyrus Nash)",
+   "k_en": "Decalogue in the Temple (Nash Papyrus)"
+  },
   "HLE Benovitz": {
    "c": "HLE",
    "au": "Moshe Benovitz",
@@ -2400,6 +2581,288 @@
    "Bava Kamma 46a",
    "CPJ 587",
    "bBava Qama 46a",
+   null
+  ],
+  [
+   "Tosefta Ketubot 3:1",
+   "CPJ I Prol. A",
+   "Thoseftha Kethuboth 3. 1",
+   10
+  ],
+  [
+   "Tosefta Peah 4:6",
+   "CPJ I Prol. A",
+   "Thoseftha Peah 4. 6",
+   10
+  ],
+  [
+   "Ketubot 25a",
+   "CPJ I Prol. A",
+   "b. Kethuboth 25a",
+   32
+  ],
+  [
+   "Jerusalem Talmud Ketubot 2",
+   "CPJ I Prol. A",
+   "j. Kethuboth 2.26d",
+   32
+  ],
+  [
+   "Tosefta Sukkah 4:6",
+   "CPJ I Prol. B",
+   "Thos. Sukkah 4.6",
+   10
+  ],
+  [
+   "Sukkah 51b",
+   "CPJ I Prol. B",
+   "b. Sukkah 51b",
+   10
+  ],
+  [
+   "Mishnah Sotah 9:14",
+   "CPJ I Prol. C",
+   "M. Sotah 9. 14",
+   87
+  ],
+  [
+   "Jerusalem Talmud Sukkah 5:1",
+   "CPJ I Prol. C",
+   "j. Sukkah 5.55b",
+   93
+  ],
+  [
+   "Tosefta Ketubot 4:9",
+   "CPJ I Prol. D",
+   "Thoseftha Kethuboth 4. 9",
+   30
+  ],
+  [
+   "Bava Metzia 104a",
+   "CPJ I Prol. D",
+   "b. Baba Mezi'a 104a",
+   30
+  ],
+  [
+   null,
+   "CPJ I Prol. D",
+   "j. Yebamoth 15a",
+   30
+  ],
+  [
+   "Mishnah Ketubot 4:12",
+   "CPJ I Prol. D",
+   "M. Kethuboth 4.12",
+   30
+  ],
+  [
+   "Gittin 10b",
+   "CPJ I Prol. E",
+   "b. Gittin 10b",
+   36
+  ],
+  [
+   "Nedarim 28a",
+   "CPJ I Prol. E",
+   "b. Nedarim 28a",
+   36
+  ],
+  [
+   "Bava Kamma 113a",
+   "CPJ I Prol. E",
+   "b. Baba Kamma 113a",
+   36
+  ],
+  [
+   "Bava Batra 55a",
+   "CPJ I Prol. E",
+   "b. Baba Bathra 55a",
+   36
+  ],
+  [
+   "Tosefta Kippurim 2:5",
+   "CPJ I Prol. F",
+   "Thoseftha Yoma 2. 5-6",
+   50
+  ],
+  [
+   "Arakhin 10b",
+   "CPJ I Prol. F",
+   "b. 'Arachin 10b",
+   50
+  ],
+  [
+   "Yoma 38a",
+   "CPJ I Prol. F",
+   "b. Yoma 38a",
+   50
+  ],
+  [
+   "Berakhot 9b",
+   "CPJ I Prol. G",
+   "b. Berakhoth 9b",
+   101
+  ],
+  [
+   "Beitzah 27a",
+   "CPJ I Prol. G",
+   "b. Bezah 27a",
+   101
+  ],
+  [
+   "Mishnah Yoma 3:8",
+   "CPJ I Prol. H",
+   "M. Yoma 3. 8",
+   105
+  ],
+  [
+   "Mishnah Yoma 4:1",
+   "CPJ I Prol. H",
+   "M. Yoma 4. 1",
+   105
+  ],
+  [
+   "Niddah 69b",
+   "CPJ I Prol. I",
+   "B. Niddah 69b",
+   105
+  ],
+  [
+   "Mishnah Negaim 14:13",
+   "CPJ I Prol. I",
+   "M. Nega'im 14.13",
+   105
+  ],
+  [
+   "Jerusalem Talmud Chagigah 3",
+   "CPJ I Prol. I",
+   "j. Hagigah 3. 78",
+   105
+  ],
+  [
+   "Sanhedrin 17b",
+   "CPJ I Prol. I",
+   "b. Sanhedrin 17b",
+   105
+  ],
+  [
+   "Jerusalem Talmud Yevamot 7",
+   "CPJ I Prol. I",
+   "j. Yebamoth 7. 8b",
+   105
+  ],
+  [
+   "Jerusalem Talmud Ketubot 4",
+   "CPJ I Prol. I",
+   "j. Kethuboth 4. 28d",
+   105
+  ],
+  [
+   "Jerusalem Talmud Avodah Zarah 2",
+   "CPJ I Prol. I",
+   "j. 'Abodah Zarah 2. 42a",
+   105
+  ],
+  [
+   "Jerusalem Talmud Eruvin 3",
+   "CPJ I Prol. I",
+   "J. 'Erubin 3. 21c",
+   105
+  ],
+  [
+   "Jerusalem Talmud Kiddushin 3",
+   "CPJ I Prol. I",
+   "j. Qiddushin 3. 64",
+   105
+  ],
+  [
+   "Jerusalem Talmud Berakhot 1",
+   "CPJ I Prol. J",
+   "J. Berakhoth 1. 3c",
+   107
+  ],
+  [
+   "Berakhot 12a",
+   "CPJ I Prol. J",
+   "b. Berakhoth 12a",
+   107
+  ],
+  [
+   "Tosefta Megillah 4:15",
+   "CPJ 138",
+   "Tos. Meg. iv. 15",
+   null
+  ],
+  [
+   "Semachot 12",
+   "CPJ 138",
+   "Semahoth xii",
+   null
+  ],
+  [
+   "Moed Katan 27b",
+   "CPJ 138",
+   "b. Mo'ed Qatan 27b",
+   null
+  ],
+  [
+   "Tosefta Peah 4:6",
+   "CPJ 143",
+   "Thoseftha (Peah 4. 6",
+   null
+  ],
+  [
+   "Tosefta Ketubot 3:1",
+   "CPJ 143",
+   "Kethuboth 3. 1)",
+   null
+  ],
+  [
+   "Mishnah Gittin 1:5",
+   "CPJ 144",
+   "m. Gittin, i. 5",
+   null
+  ],
+  [
+   "Mishnah Kiddushin 4:2",
+   "CPJ 421",
+   "M. Kiddushin 4. 2",
+   null
+  ],
+  [
+   "Mishnah Makhshirin 2:7",
+   "CPJ 421",
+   "M. Makhshirin 2. 7",
+   null
+  ],
+  [
+   "Mishnah Arakhin 9:6",
+   "CPJ 473",
+   "M. Arakhin ix. 6",
+   null
+  ],
+  [
+   null,
+   "CPJ 473",
+   "J. Megillah 70a",
+   null
+  ],
+  [
+   "Tosefta Kiddushin 2:2",
+   "CPJ 479",
+   "Tos. Kid. ii. 2",
+   null
+  ],
+  [
+   "Tosefta Bava Batra 11:13",
+   "CPJ 479",
+   "Tos. Baba Bathra xi. 13",
+   null
+  ],
+  [
+   null,
+   "CPJ 519",
+   "Midrash Echa Rabbati, Introduction no. 17",
    null
   ],
   [

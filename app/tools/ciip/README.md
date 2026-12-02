@@ -9,6 +9,8 @@ Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die di
   in den folgenden Zeilen), bzw. der Einleitung zu einem Ort (Kolumnentitel `Introduction`). Ort und Seite stammen aus
   den Kolumnentiteln.
 - **JIGRE** (Horbury/Noy): von Hand aus dem Register „Hebrew and Aramaic“ übernommen.
+- **CPJ I–III** (Tcherikover/Fuks): kein rabbinisches Register; die Stellen aus den Prolegomena (nach Thema, mit Seite) und aus
+  den Kommentaren zu CPJ 138, 143, 144, 421, 473, 479, 519 von Hand.
 - **CPJ IV** (Hacham/Ilan 2020): von Hand aus dem Register „Rabbinic literature“ (16 Stellen zu 12 Dokumenten).
 - **JIWE I–II** (Noy): kein Stellenregister; die fünf Stellen in den Kommentaren von Hand (JIWE I 7, 121; II 561, 588).
 - **Halakhah in Light of Epigraphy** (2011): Aufsatzband ohne Register; `build.py` liest `hle.txt` und ordnet jede
@@ -25,4 +27,4 @@ Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten a
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
 
-Stand: 427 Verweise (383 verlinkt) zu 115 Einträgen: CIIP (Inschriften und Orts-Einleitungen), 12 JIGRE-, 12 CPJ-, 4 JIWE-Nummern, 14 Beiträge aus HLE.
+Stand: 474 Verweise (427 verlinkt) zu 132 Einträgen: CIIP (Inschriften und Orts-Einleitungen), JIGRE, CPJ I–IV (Papyri und Prolegomena-Themen), JIWE, 14 Beiträge aus HLE.

@@ -271,6 +271,23 @@ KW={
 'CPJ 589':('Kauf einer Sklavin zur Ehe','Buying a slave woman for marriage'),
 'CPJ 609':('Dekalog und Schma in der Liturgie','Decalogue and Shema in the liturgy'),
 'CPJ 618':('Ehevertrag: Pflichten des Mannes, Haftung des Vermögens','Marriage contract: husband’s duties, lien on his property'),
+'CPJ 138':('Gesellschaften in Jerusalem für Trauer und Begräbnis','Associations in Jerusalem for mourning and burial'),
+'CPJ 143':('Jüdisches Gericht und Archiv in Alexandria','Jewish court and archive in Alexandria'),
+'CPJ 144':('Scheidung vor einem nichtjüdischen Gericht','Divorce before a non-Jewish court'),
+'CPJ 421':('Findelkinder','Foundlings'),
+'CPJ 473':('Ort Ono in Palästina','The town of Ono in Palestine'),
+'CPJ 479':('Josef – häufiger Name, auch Beispielname im Recht','Joseph – common name, also a stock name in legal texts'),
+'CPJ 519':('Juden als Spottfigur im Mimus','Jews as figures of mockery in the mime'),
+'CPJ I Prol. A':('Gerichtsbarkeit der Juden in Alexandria','Jewish jurisdiction in Alexandria'),
+'CPJ I Prol. B':('Gerusia der Alexandriner mit 71 Mitgliedern','Alexandrian gerousia of 71 members'),
+'CPJ I Prol. C':('Zerstörung der großen Synagoge; Krieg des Quietus','Destruction of the great synagogue; war of Quietus'),
+'CPJ I Prol. D':('Aramäische Ketubbot der Alexandriner zur Zeit Hillels','Aramaic ketubbot of the Alexandrians in Hillel’s time'),
+'CPJ I Prol. E':('„Das Gesetz des Staates ist Gesetz“','“The law of the state is law”'),
+'CPJ I Prol. F':('Alexandrinische Handwerker im Tempel','Alexandrian craftsmen in the Temple'),
+'CPJ I Prol. G':('„Heilige Gemeinde Jerusalems“','“Holy congregation of Jerusalem”'),
+'CPJ I Prol. H':('Hebräischer Papyrus zum Ritual des Versöhnungstags','Hebrew papyrus on the Day of Atonement ritual'),
+'CPJ I Prol. I':('Fragen der Alexandriner an palästinische Rabbinen','Questions of the Alexandrians to Palestinian rabbis'),
+'CPJ I Prol. J':('Dekalog im Tempel (Papyrus Nash)','Decalogue in the Temple (Nash Papyrus)'),
 }
 # ---- JIWE (Noy, Jewish Inscriptions of Western Europe I–II): kein Stellenregister, die wenigen Stellen von Hand ----
 JIWE={'JIWE I 7':dict(c='JIWE',vol='I',n=7,site='Aquileia',title='Grabinschrift (?), lateinisch',title_en='Epitaph (?); Latin',date='1. Jh. v. Chr.',date_en='1st c. BCE',page=11),
@@ -295,6 +312,37 @@ for raw,ref,n in [('mSheviit 10:6','Mishnah Sheviit 10:6',585),('mShabbat 24:5',
   ('mQiddushin 4:1-3','Mishnah Kiddushin 4:1-3',536),('mBava Qama 8:1','Mishnah Bava Kamma 8:1',557),('mBava Qama 8:6','Mishnah Bava Kamma 8:6',557),
   ('mBava Batra 10:7','Mishnah Bava Batra 10:7',578),('mSanhedrin 1:1','Mishnah Sanhedrin 1:1',562),('mTamid 5:1','Mishnah Tamid 5:1',609),('mParah 3:5','Mishnah Parah 3:5',542),
   ('tKetubbot 4:9','Tosefta Ketubot 4:9',560),('yBerakhot 6d',None,544),('yQiddushin 59c',None,589),('bKetubbot 47b','Ketubot 47b',618),('bQiddushin 19b','Kiddushin 19b',589),('bBava Qama 46a','Bava Kamma 46a',587)]:
+  addref(f'CPJ {n}',raw,ref,True)
+# ---- CPJ I–III (Tcherikover/Fuks 1957–64): kein rabbinisches Register; Stellen aus Prolegomena und Kommentaren von Hand ----
+OLD={138:('I','Urkunde einer Begräbnisgenossenschaft (Syntaphiastai)','Document of a burial association (syntaphiastai)'),
+ 143:('II','Testament des Theodoros im jüdischen Archiv Alexandrias','Will of Theodoros kept in the Jewish archive of Alexandria'),
+ 144:('II','Scheidungsurkunde','Deed of divorce'),421:('II','Judensteuer in Arsinoe','The Jewish tax in Arsinoe'),
+ 473:('III','Freilassungsurkunde (jüdische Gemeinde von Oxyrhynchos)','A deed of enfranchisement (Jewish community of Oxyrhynchos)'),
+ 479:('III','Geschäftsbrief an einen Bankier','A business letter to a banker'),519:('III','Fragment einer Rede über Athletik','A fragment of a discourse on athletics')}
+for n,(v,de,en) in OLD.items(): INS[f'CPJ {n}']=dict(c='CPJ',vol=v,n=n,site='',site_en='',title=de,title_en=en,date='',date_en='')
+PROL={'A':'Gerichtsbarkeit der Juden in Alexandria','B':'Gerusia mit 71 Mitgliedern','C':'Große Synagoge Alexandrias und Krieg des Quietus','D':'Aramäische Ketubbot der Alexandriner (Hillel)',
+ 'E':'„Das Gesetz des Staates ist Gesetz“ (Mar Samuel)','F':'Alexandrinische Handwerker im Tempel','G':'„Heilige Gemeinde Jerusalems“','H':'Hebräischer Papyrus zum Jom-Kippur-Ritual',
+ 'I':'Alexandriner und palästinische Rabbinen','J':'Dekalog im Tempel (Papyrus Nash)'}
+for k,tp in PROL.items(): INS[f'CPJ I Prol. {k}']=dict(c='CPJ',intro=True,vol='I',site='Prolegomena',title=tp)
+for raw,ref,iid,pg in [
+  ('Thoseftha Kethuboth 3. 1','Tosefta Ketubot 3:1','A',10),('Thoseftha Peah 4. 6','Tosefta Peah 4:6','A',10),('b. Kethuboth 25a','Ketubot 25a','A',32),('j. Kethuboth 2.26d','Jerusalem Talmud Ketubot 2','A',32),
+  ('Thos. Sukkah 4.6','Tosefta Sukkah 4:6','B',10),('b. Sukkah 51b','Sukkah 51b','B',10),
+  ('M. Sotah 9. 14','Mishnah Sotah 9:14','C',87),('j. Sukkah 5.55b','Jerusalem Talmud Sukkah 5:1','C',93),
+  ('Thoseftha Kethuboth 4. 9','Tosefta Ketubot 4:9','D',30),("b. Baba Mezi'a 104a",'Bava Metzia 104a','D',30),('j. Yebamoth 15a',None,'D',30),('M. Kethuboth 4.12','Mishnah Ketubot 4:12','D',30),
+  ('b. Gittin 10b','Gittin 10b','E',36),('b. Nedarim 28a','Nedarim 28a','E',36),('b. Baba Kamma 113a','Bava Kamma 113a','E',36),('b. Baba Bathra 55a','Bava Batra 55a','E',36),
+  ('Thoseftha Yoma 2. 5-6','Tosefta Kippurim 2:5','F',50),("b. 'Arachin 10b",'Arakhin 10b','F',50),('b. Yoma 38a','Yoma 38a','F',50),
+  ('b. Berakhoth 9b','Berakhot 9b','G',101),('b. Bezah 27a','Beitzah 27a','G',101),
+  ('M. Yoma 3. 8','Mishnah Yoma 3:8','H',105),('M. Yoma 4. 1','Mishnah Yoma 4:1','H',105),
+  ('B. Niddah 69b','Niddah 69b','I',105),("M. Nega'im 14.13",'Mishnah Negaim 14:13','I',105),('j. Hagigah 3. 78','Jerusalem Talmud Chagigah 3','I',105),('b. Sanhedrin 17b','Sanhedrin 17b','I',105),
+  ('j. Yebamoth 7. 8b','Jerusalem Talmud Yevamot 7','I',105),('j. Kethuboth 4. 28d','Jerusalem Talmud Ketubot 4','I',105),("j. 'Abodah Zarah 2. 42a",'Jerusalem Talmud Avodah Zarah 2','I',105),
+  ("J. 'Erubin 3. 21c",'Jerusalem Talmud Eruvin 3','I',105),('j. Qiddushin 3. 64','Jerusalem Talmud Kiddushin 3','I',105),
+  ('J. Berakhoth 1. 3c','Jerusalem Talmud Berakhot 1','J',107),('b. Berakhoth 12a','Berakhot 12a','J',107)]:
+  addref(f'CPJ I Prol. {iid}',raw,ref,True); REFS[-1]['page']=pg
+for raw,ref,n in [('Tos. Meg. iv. 15','Tosefta Megillah 4:15',138),('Semahoth xii','Semachot 12',138),("b. Mo'ed Qatan 27b",'Moed Katan 27b',138),
+  ('Thoseftha (Peah 4. 6','Tosefta Peah 4:6',143),('Kethuboth 3. 1)','Tosefta Ketubot 3:1',143),('m. Gittin, i. 5','Mishnah Gittin 1:5',144),
+  ('M. Kiddushin 4. 2','Mishnah Kiddushin 4:2',421),('M. Makhshirin 2. 7','Mishnah Makhshirin 2:7',421),
+  ('M. Arakhin ix. 6','Mishnah Arakhin 9:6',473),('J. Megillah 70a',None,473),('Tos. Kid. ii. 2','Tosefta Kiddushin 2:2',479),('Tos. Baba Bathra xi. 13','Tosefta Bava Batra 11:13',479),
+  ('Midrash Echa Rabbati, Introduction no. 17',None,519)]:
   addref(f'CPJ {n}',raw,ref,True)
 # ---- Halakhah in Light of Epigraphy (Baumgarten/Eshel/Katzoff/Tzoref 2011): rabbinische Stellen je Beitrag ----
 CH=[(17,'Benovitz'),(27,'Noam'),(43,'Regev'),(65,'Schiffman'),(81,'Shemesh'),(103,'Eshel'),(155,'Fraade'),(175,'Friedman'),(185,'Goodblatt'),(205,'Adler'),(231,'Ben David'),(241,'Ilan'),(255,'Safrai'),(283,'Stiebel'),(9999,'')]
@@ -374,9 +422,9 @@ if miss: print('ohne Stichwort:',miss)
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
-  elif v['c'] in ('JIWE','CPJ'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
+  elif v['c'] in ('JIWE','CPJ') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
   elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
-  elif v.get('intro'): ins[k]=dict(c='CIIP',intro=1,vol=v['vol'],site=v['site'] or '')
+  elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}

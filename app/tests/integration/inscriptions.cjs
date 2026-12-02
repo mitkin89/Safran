@@ -13,7 +13,7 @@ const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 assert.ok(D.refs.length > 150);
 for (const r of D.refs) assert.ok(D.ins[r[1]], 'Eintrag fehlt: ' + r[1]);
 for (const [id, x] of Object.entries(D.ins)) {
-  if (x.intro) { assert.ok(x.vol); continue; }
+  if (x.intro) { assert.ok(x.vol && x.k); continue; }
   assert.ok(x.t && x.k && x.k_en, 'ohne Titel oder Stichwort: ' + id);
   if (x.c !== 'HLE') assert.ok(x.n, 'ohne Nummer: ' + id);
   if (x.c === 'CIIP') assert.ok(/^(I\/[12]|II|III|IV\/[12]|V\/[12])$/.test(x.vol), id + ' ' + x.vol);
@@ -31,7 +31,9 @@ for (const id of hle) assert.ok(/^\d+–\d+$/.test(D.ins[id].p) && D.ins[id].au,
 
 // CPJ IV
 assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && r[0] === 'Mishnah Tamid 5:1'));
-assert.strictEqual(Object.values(D.ins).filter(x => x.c === 'CPJ').length, 12);
+assert.strictEqual(Object.values(D.ins).filter(x => x.c === 'CPJ' && !x.intro && x.vol === 'IV').length, 12);
+assert.ok(D.refs.some(r => r[1] === 'CPJ I Prol. D' && r[0] === 'Tosefta Ketubot 4:9' && r[3] === 30));
+assert.ok(D.refs.some(r => r[1] === 'CPJ 421' && r[0] === 'Mishnah Kiddushin 4:2'));
 
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
@@ -66,6 +68,7 @@ assert.strictEqual(html.length, 1);
 assert.ok(/CIIP 9<\/b> Synagogue building inscription of Theodotos/.test(html[0]));
 assert.ok(html[0].includes('data-ref="Tosefta Megillah 2:17"') && html[0].includes('data-ref="Jerusalem Talmud Megillah 3:1"'));
 assert.ok(!html[0].includes('data-ref="Megillah 26a"'));                  // die eigene Stelle nicht noch einmal
+assert.ok(ui.overview('Tosefta Ketubot', '4', 9).some(h => /CPJ I<\/b> Prolegomena: Aramäische Ketubbot/.test(h) && /Bd\. I, S\. 30/.test(h)));
 assert.ok(ui.overview('Mishnah Sukkah', '4', 4).some(h => /📚 <b>Moshe Benovitz<\/b>/.test(h) && /hier S\./.test(h)));
 assert.strictEqual(ui.overview('Genesis', '1', 1).length, 0);
 console.log('inscriptions ok');
