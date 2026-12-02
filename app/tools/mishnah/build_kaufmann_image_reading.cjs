@@ -10,7 +10,20 @@ const M=require(path.join(ROOT,'mishnah-morph.js'));
 const {VERSION,TRACTATES}=require('./build_kaufmann_image_pointing.cjs');
 const MG=require('../mishnah-morph/maagarim.cjs'),EVIDENCE=MG.loadEvidence(),LEX=MG.corpusLexicon(ROOT);
 const KR=require('../mishnah-morph/krauss-loanwords.cjs'),KRAUSS=KR.load(ROOT);
-const MLEM=MG.lemmaIndex(EVIDENCE.doc);let ENGINE=null;const engine=()=>ENGINE||(ENGINE=require('../mishnah-morph/complete-moed-nashim.cjs').buildEngine());
+const MLEM=MG.lemmaIndex(EVIDENCE.doc);
+// Spellings analysed in Safran's own candidate data (all orders that have them), for Ma'agarim-gated reuse.
+let POOL=null;const pool=()=>{if(POOL)return POOL;POOL=new Map();const fin=s=>s.replace(/ך/g,'כ').replace(/ם/g,'מ').replace(/ן/g,'נ').replace(/ף/g,'פ').replace(/ץ/g,'צ');
+ for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js','mishnah-nashim-data.js']){const D=require(path.join(ROOT,f));for(const fo of D.forms||[]){if(!fo.analyses?.length||fo.status==='unresolved')continue;const k=fin(String(fo.word).normalize('NFD').replace(/[^א-ת]/g,''));const m=POOL.get(k)||new Map();for(const a of fo.analyses){const kk=a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph;if(!m.has(kk))m.set(kk,{lemma:a.lemma,morph:a.morph,rules:a.rules||[]});}POOL.set(k,m);}}
+ return POOL;};
+const ABBR={'ר':['רבי'],'או':['אומר','אומרים'],'אומ':['אומר','אומרים'],'אמ':['אמר'],'שנ':['שנאמר'],'לומ':['לומר'],'חכמ':['חכמים'],'ישר':['ישראל'],'ישראל':['ישראל'],'דינ':['דינר'],'דב':['דברי'],'דבר':['דברי'],'וגו':['וגומר'],'מעש':['מעשה'],'ירוש':['ירושלים']};
+function poolCandidates(word,ev){const ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants);if(!ms.length)return [];
+ const fin=s=>s.replace(/ך/g,'כ').replace(/ם/g,'מ').replace(/ן/g,'נ').replace(/ף/g,'פ').replace(/ץ/g,'צ');
+ const raw=word.normalize('NFD'),abbr=/[׳'’]\s*$/.test(raw),c=fin(raw.replace(/[^א-ת]/g,''));const P=pool();let keys=[c];
+ if(abbr){keys=[];for(const pre of ['','ו','ש','ה','ב','ל','מ','כ','וש','שה','וה','ומ','מש'])if(c.startsWith(pre)){const x=ABBR[c.slice(pre.length)];if(x)for(const full of x)keys.push(fin(pre+full));}}
+ const isAbbrLemma=ms.some(m=>/קיצור/.test(m.tag||''));const out=new Map();
+ for(const k of keys){const m=P.get(k);if(!m)continue;for(const a of m.values()){if(/(^H|\/)Np/.test(a.morph))continue;if(isAbbrLemma?!abbr:!ms.some(mm=>MG.agrees(a,mm)))continue;
+  out.set(a.lemma+'|'+a.morph,{...a,method:'safran-form-maagarim-passage',rules:[...new Set([...(a.rules||[]),MG.RULE])],evidence:{source:'Ma’agarim',wordId:ev.wordId,url:ev.url,scope:'passage'}});}}
+ return out.size<=4?[...out.values()]:[];}let ENGINE=null;const engine=()=>ENGINE||(ENGINE=require('../mishnah-morph/complete-moed-nashim.cjs').buildEngine());
 const LEMMA_RULE='maagarim-lemma',LEMMA_INFO={label:'Form aus der Bildpunktierung abgeleitet; Grundform durch Ma’agarim an anderer Mischnastelle belegt',refs:['Flexionsregeln Safrans (Präfixe, Pronominalsuffixe, Verbformen) an der am Bild gelesenen Punktierung','Ma’agarim – Historisches Wörterbuch der hebräischen Sprache: Grundform als Verb bzw. Nomen in der Mischna nach Hs. Kaufmann belegt (vom Nutzer abgefragt)']};
 // Words still without analysis: Safran's inflection rules applied to the image-pointed form, kept only where
 // Ma'agarim attests the head lemma (as the same kind of word) elsewhere in the Mishnah.
@@ -70,6 +83,18 @@ function buildOne(root,slug){
    // Krauss origin note on Safran's own analyses whose head lemma is the cited headword.
    const add=g=>{if(kk&&kk.greek&&g.analyses.some(a=>!a.loanword&&KR.sameLemma(a,kk))){g={...g,donor:(g.donor??'')+'|kr'+kk.entry,analyses:g.analyses.map(a=>!a.loanword&&KR.sameLemma(a,kk)?{...a,loanword:{language:'Griechisch',form:kk.greek,source:'Krauss'}}:a)};stats['krauss-origin']=(stats['krauss-origin']||0)+1;}return addForm(g);};
    const f=formAt(tk,i),r=MG.apply(tk.word,f.analyses,EVIDENCE.get(title,ref,tk.word),LEX);
+   // Ma'agarim gives the analysis at this passage, but neither its tags nor the inflection rules yield the form
+   // (irregular forms such as הָיָה, לִהְיוֹת; abbreviations such as אוֹמ׳, שנ׳, ר׳): take the analyses Safran's own
+   // candidate data give for the same (or, for an abbreviation, the completed) spelling elsewhere, if they agree.
+   if((!r||r.change==='hint')&&!f.analyses.length&&EVIDENCE.get(title,ref,tk.word)){const ev=EVIDENCE.get(title,ref,tk.word),pa=poolCandidates(tk.word,ev);
+    if(pa.length){stats['maagarim-pool-filled']=(stats['maagarim-pool-filled']||0)+1;const next=analysesAt(i+1),an=pa.map(a=>toConstruct(a,next));
+     return add({...f,donor:'mpool:'+sha(JSON.stringify(an)),status:an.length===1?'candidate':'ambiguous',analyses:an,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});}}
+   // Ma'agarim gives the analysis at this passage but no form could be built from its tags (e.g. with a prefix):
+   // Safran's inflection rules on the image-pointed word, kept only where they agree with that analysis.
+   if((!r||r.change==='hint')&&!f.analyses.length&&EVIDENCE.get(title,ref,tk.word)){const ev=EVIDENCE.get(title,ref,tk.word),ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants);
+    const ra=ms.length&&/[\u05b0-\u05bb\u05c7]/.test(tk.word)?[...new Map(engine().analyze(tk.word,title).filter(a=>!a._genderOnly&&!/(^H|\/)Np/.test(a.morph)&&ms.some(m=>MG.agrees(a,m))).map(a=>{const{_sourceWord,_scopeTitles,_priority,_genderOnly,dictionaryEvidence,note,...c}=a;return {...c,method:'image-pointing-inflection-maagarim-passage',rules:[...new Set([...(c.rules||[]).filter(x=>!/^rabbinic|^moed|^nashim/.test(x)),MG.RULE])],evidence:{source:'Ma’agarim',wordId:ev.wordId,url:ev.url,scope:'passage'}};}).map(a=>[a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph,a])).values()]:[];
+    if(ra.length){stats['maagarim-rules-filled']=(stats['maagarim-rules-filled']||0)+1;const next=analysesAt(i+1),an=ra.map(a=>toConstruct(a,next));
+     return add({...f,donor:'mrules:'+sha(JSON.stringify(an)),status:an.length===1?'candidate':'ambiguous',analyses:an,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});}}
    if(!r){
     // Krauss loanword whose article cites this passage, for words still without analysis.
     const k=!f.analyses.length&&kk,ka=k?KR.analyses(tk.word,k,LEX):[];
@@ -82,12 +107,6 @@ function buildOne(root,slug){
     stats['krauss-filled']=(stats['krauss-filled']||0)+1;
     return add({...f,donor:'krauss:'+sha(JSON.stringify(ka)),status:ka.length===1?'candidate':'ambiguous',analyses:ka,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});
    }
-   // Ma'agarim gives the analysis at this passage but no form could be built from its tags (e.g. with a prefix):
-   // Safran's inflection rules on the image-pointed word, kept only where they agree with that analysis.
-   if(r.change==='hint'&&!f.analyses.length){const ev=EVIDENCE.get(title,ref,tk.word),ms=(ev?.analyses||[]).filter(m=>m.lemmaConsonants);
-    const ra=ms.length&&/[\u05b0-\u05bb\u05c7]/.test(tk.word)?[...new Map(engine().analyze(tk.word,title).filter(a=>!a._genderOnly&&!/(^H|\/)Np/.test(a.morph)&&ms.some(m=>MG.agrees(a,m))).map(a=>{const{_sourceWord,_scopeTitles,_priority,_genderOnly,dictionaryEvidence,note,...c}=a;return {...c,method:'image-pointing-inflection-maagarim-passage',rules:[...new Set([...(c.rules||[]).filter(x=>!/^rabbinic|^moed|^nashim/.test(x)),MG.RULE])],evidence:{source:'Ma’agarim',wordId:ev.wordId,url:ev.url,scope:'passage'}};}).map(a=>[a.lemma.normalize('NFD').replace(/[^א-ת/]/g,'')+'|'+a.morph,a])).values()]:[];
-    if(ra.length){stats['maagarim-rules-filled']=(stats['maagarim-rules-filled']||0)+1;const next=analysesAt(i+1),an=ra.map(a=>toConstruct(a,next));
-     return add({...f,donor:'mrules:'+sha(JSON.stringify(an)),status:an.length===1?'candidate':'ambiguous',analyses:an,hints:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h))});}}
    const sk='maagarim-'+r.change+(r.scope&&r.scope!=='passage'?'-'+r.scope:'');stats[sk]=(stats[sk]||0)+1;
    const next=analysesAt(i+1),analyses=r.change==='filled'||r.change==='replaced'?r.analyses.map(a=>toConstruct(a,next)):r.analyses;
    const hints=r.change==='hint'?[...f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h)),r.hint]:f.hints.filter(h=>!/^Noch keine Bestimmung/.test(h));
