@@ -900,6 +900,7 @@
     renderTabs();
     navigationUI.saveSession();
     notesUI.markNotes();
+    inscrUI.markRows();
     markAudio();
     if (!$('#outlinePanel').hidden) outlineUI.renderOutline();
     outlineUI.olInline();
@@ -1991,7 +1992,8 @@
   });
   // end-reader-module:anet
   // Inschriften (CIIP · JIGRE) zur rabbinischen Stelle – nur im Fenster „Alles zu dieser Stelle“
-  const inscrUI = window.LibraryInscr.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon() });
+  const inscrUI = window.LibraryInscr.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, $$: s => $$(s), apChap: s => apChap(s), verseOf: l => linksUI.verseOf(l) });
+  $('#rOut').addEventListener('click', e => { const b = e.target.closest('.inMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="inscr"]')?.scrollIntoView({ block: 'start' }), 120); });
   // end-reader-module:map
 
   // Höhe der festen Leiste messen, damit die Spaltenköpfe direkt darunter haften

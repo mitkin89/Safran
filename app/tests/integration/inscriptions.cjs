@@ -55,3 +55,17 @@ assert.ok(html[0].includes('data-ref="Tosefta Megillah 2:17"') && html[0].includ
 assert.ok(!html[0].includes('data-ref="Megillah 26a"'));                  // die eigene Stelle nicht noch einmal
 assert.strictEqual(ui.overview('Genesis', '1', 1).length, 0);
 console.log('inscriptions ok');
+
+// Zeichen unter der Versnummer (jsdom, falls vorhanden)
+let JSDOM; try { ({ JSDOM } = require('jsdom')); } catch { JSDOM = null; }
+if (JSDOM) {
+  const dom = new JSDOM('<div id="rOut">' + [1, 2, 3, 4, 5, 6].map(n => `<div class="row" data-l="${n}"><div class="lab"><button class="verse-tool">${n}</button></div></div>`).join('') + '</div>');
+  const d = dom.window.document;
+  const u = I.create({ esc: s => String(s), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {}, view: { group: { title: 'Mishnah Sukkah' }, sections: [{ label: '5' }], idx: 0 }, $$: s => [...d.querySelectorAll(s)], apChap: s => s.label, verseOf: l => +l });
+  u.markRows(); u.markRows();                                                   // zweimal: kein doppeltes Zeichen
+  const marked = [...d.querySelectorAll('.row')].filter(r => r.querySelector('.inMk')).map(r => r.dataset.l);
+  assert.deepStrictEqual(marked, ['5']);
+  assert.strictEqual(d.querySelectorAll('.inMk').length, 1);
+  assert.ok(/CIIP 5: Sign marking/.test(d.querySelector('.inMk').title));
+}
+console.log('inscription marks ok');

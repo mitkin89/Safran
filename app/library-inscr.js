@@ -69,7 +69,23 @@ function create(host) {
       return `<div class="ent inscr" title="${esc(tip)}">🪨 ${head(id)}${pages.length ? ` <small class="muted">${esc(t('Bd. {}, S. {}', x.vol, pages.join(', ')))}</small>` : ''}${also.length ? `<div class="inAlso"><small>${esc(t('weitere Stellen:'))} ${also.map(refLink).join(' · ')}</small></div>` : ''}</div>`;
     });
   }
-  return { overview, load };
+  // Zeichen 🪨 unter der Versnummer jeder Zeile, zu der eine Inschrift gehört (Klick: „Alles zu dieser Stelle“)
+  function markRows() {
+    const v = host.view; if (!v || !v.group || v.sres || !v.sections) return;
+    const s = v.sections[v.idx], chap = s && host.apChap(s), rows = host.$$('#rOut .row[data-l]');
+    rows.forEach(r => r.querySelectorAll('.inMk').forEach(x => x.remove()));
+    if (chap == null || !index().size && data()) return;
+    if (!data()) { if (!loading) load().then(() => markRows()).catch(() => {}); else loading.then(() => markRows()).catch(() => {}); return; }
+    if (!index().has(normBook(v.group.title))) return;
+    for (const r of rows) {
+      const n = host.verseOf(r.dataset.l), hs = hits(v.group.title, chap, n); if (!hs.length) continue;
+      const ids = [...new Set(hs.map(h => data().refs[h.i][1]))];
+      const names = ids.map(id => { const x = insOf(id); return x.intro ? 'CIIP ' + x.vol + ' (' + t('Einleitung zu {}', x.site || t('diesem Band')) + ')' : (x.c + ' ' + x.n + (x.t ? ': ' + (en() && x.t_en ? x.t_en : x.t) : '')); });
+      const lab = r.querySelector('.lab'); if (!lab) continue;
+      lab.insertAdjacentHTML('beforeend', `<button type="button" class="inMk" title="${esc(t('Inschriften zu dieser Stelle') + ':\n' + names.join('\n'))}" aria-label="${esc(t('Inschriften zu dieser Stelle') + ': ' + ids.length)}">🪨</button>`);
+    }
+  }
+  return { overview, load, markRows };
 }
 return { create, parse, hits, load, normBook };
 })();
