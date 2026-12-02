@@ -6,7 +6,7 @@ Vollständige manuelle Kontextlektüre der 69 vorhandenen deutschen Haupttexte i
 
 - `hoffmann`: 37 vollständige Abschnitte, 3519 deutsche Wörter.
 - `goldschmidt`: 32 vollständige Abschnitte, 2841 deutsche Wörter.
-- Insgesamt: 69 Abschnitte, 6360 deutsche Wörter, 1764 eigene Wort-/Idiomgruppen.
+- Insgesamt: 69 Abschnitte, 6360 deutsche Wörter, 1834 eigene Wort-/Idiomgruppen.
 
 ## Abschnittsgrenzen und Fehlbestand
 
@@ -19,7 +19,7 @@ Vollständige manuelle Kontextlektüre der 69 vorhandenen deutschen Haupttexte i
 
 ## Leseschichten und konkrete Abweichungen
 
-- K 1:1: umgestellte Tochter-/Sohnfolge deutsch mit den tatsächlichen Indizes verbunden; hinzugefügte Konjunktionen gelesen.
+- K 1:1: Die erste Tochter-/Sohnfolge [16–19] stimmt mit beiden deutschen Fassungen überein. Umgestellt ist allein die Folge der Nachkommen der Frau [22–25]: deutsch Sohn vor Tochter, K Tochter vor Sohn. Die frühere pauschale Behauptung einer vertauschten Tochter-/Sohnfolge ist berichtigt; die tatsächlichen Indizes bleiben unverändert.
 - K 2:4: tatsächliches עריות gegenüber deutscher Zweitgradigkeit nicht als sicherer Wortlink behandelt.
 - Mischnajot 2:7: Genitive bei den überkreuzten Chaluzot bleiben unsicher.
 - Mischnajot 3:1: Elieser gegenüber K אלעזר bleibt unsicher; Goldschmidt Eleazar stimmt mit K überein.
@@ -36,3 +36,16 @@ Vollständige manuelle Kontextlektüre der 69 vorhandenen deutschen Haupttexte i
 Lokal geprüft: exakte Inventarabdeckung aller 69 gelieferten Einheiten; unveränderte Quelltexte durch `groups.de.join(' ')`; beide SHA-256-Hashes je Review; sämtliche aktiven und Kandidaten-Indizes; begründete lokale und fremde unrendered-Indizes; vollständige Crosssource-Arrays und deren Hashes gegen K. Jeder lokale und fremde Quellenindex ist als Link, Kandidat oder konkreter nicht separat wiedergegebener Befund erfasst. Auch die gesamte K-Folge der Kapitel 1–4 ist pro Version vollständig dokumentiert.
 
 Alle Prüfungsaussagen beziehen sich auf die erhaltenen digitalen Quellen. JSON und dieser Bericht sind ausschließlich Review-Artefakte; keine Anwendung der Reviews, keine Änderung der Quellen, kein Commit und kein Push.
+
+
+## Wortweise Verfeinerung von 1:1
+
+Beide vollständigen Haupttexte sind in ihrer exakten deutschen Quellreihenfolge weiter unterteilt. Mischnajot: zuvor 47 Gruppen (13 mit einem, 31 mit mehreren und 3 ohne sicheren hebräischen Index), jetzt 84 Gruppen (75 mit einem, 3 mit mehreren und 6 ohne sicheren Index). Goldschmidt: zuvor 47 Gruppen (16/30/1), jetzt 80 Gruppen (74/2/4). Je eine Gruppe bleibt ausdrücklich unsicher: Mischnajot „sie aber“ gegenüber וכולם [58] und Goldschmidt „UND“ gegenüber או [81]. Sie haben ausschließlich Kandidatenindizes, keine bestätigten Anker.
+
+Alle trennbaren Genitivketten, Präpositionen und Alternativpartikeln sind nach den tatsächlichen hebräischen Wörtern verknüpft. Deutscher Artikel und Substantiv bleiben zusammen, wenn der Artikel zum hebräischen Wort gehört. Getrennte deutsche Quellstücke dürfen denselben hebräischen Index teilen: insbesondere Goldschmidts „SEINES … BRUDERS“ gehört vollständig zu אחיו [40], während „DIE FRAU“ zu ואשת [39] gehört; die deutsche Attributstellung bleibt erhalten. Mischnajot „dass sie … befunden worden“ realisiert die getrennten Teile von שנימצאו [79].
+
+Echte unteilbare Wiedergaben bleiben erklärt: „Fünfzehn/FÜNFZEHN“ umfasst חמש עשרה [0,1]. Mischnajot „bis“ ist an עד [11 bzw. 55] gebunden; „ins Unendliche“ bleibt als Idiom an סוף כל העולם [12–14] bzw. סוף העולם [56,57], ohne erfundene deutsche Wörter Ende oder Welt. Goldschmidt ist dagegen in „BIS“ → עד, „ANS ENDE“ → סוף und „DER WELT“ → העולם zerlegt; כל [13] hat keinen eigenen deutschen Ausdruck und bleibt als konkreter Kontextbefund erhalten. Goldschmidts einziges Wort „STERILITÄT“ kondensiert שנימצאו איילוניות [79,80] und bleibt ohne künstliche Wortteilung gemeinsam verankert.
+
+Nicht ausgedrückte hebräische Konjunktionen, Präpositionsanteile und Possessivsuffixe sind am jeweiligen unveränderten Quellenindex dokumentiert. Ein Kontextbefund kann einen weiterhin lexikalisch verknüpften Index betreffen, wenn lediglich sein Präfix oder Suffix ohne eigenen deutschen Ausdruck bleibt. הרי [45] ist nicht fälschlich mit „alle/ALLE“ verknüpft; diese deutschen Wörter bleiben Kontextzusätze. Goldschmidts ausgelassene Bedingungs-/Alternativwörter [61,63] sowie die im deutschen unpersönlichen Schlusssatz nicht eigens ausgedrückten את/יכול [71,72] sind gesondert sichtbar.
+
+Verifikation der begrenzten Verfeinerung: beide `groups.de.join(' ')` entsprechen exakt dem unveränderten gebündelten deutschen Haupttext; beide vorhandenen SHA-256-Hashpaare stimmen; die 83 hebräischen Wörter entsprechen positionsgetreu den tatsächlichen Kaufmann-Wörtern in `mishnah-textcrit/mishnah-yevamot.js`; alle bestätigten und Kandidatenindizes sind gültig; pro Version sind sämtliche 83 K-Indizes durch Link, Kandidat oder konkreten Kontextbefund abgedeckt. Ausschließlich die beiden Review-Datensätze für 1:1 und dieser Bericht wurden bearbeitet. Reviews wurden nicht angewendet; keine erzeugten Daten, Quelltexte oder IDs wurden geändert.

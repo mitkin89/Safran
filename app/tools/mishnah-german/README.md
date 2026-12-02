@@ -17,7 +17,7 @@ Context inspection preserves disagreements rather than overriding Kaufmann: Bera
 
 Run `node app/tools/mishnah-german/apply-context-reviews.cjs` to apply the pinned reviews without retraining. The command validates all review hashes before writing generated data. The main builder applies the same reviews during a full rebuild. Reviewed groups may still contain explicit unresolved variants; `context-reviewed` describes the examination of a unit, not blanket equivalence of every German and Hebrew word.
 
-German groups remain in German source order in the dataset and reconstruct the complete main text after removing footnote markers and footnotes. The original HTML including notes remains in the bundled translation. In the interlinear view groups are displayed at their first Kaufmann word; continuation markers indicate further words of a group. Unmapped words remain accessible under the comparison. Click highlighting links the two German lines to their shared Hebrew indices.
+German groups remain in German source order in the dataset and reconstruct the complete main text after removing footnote markers and footnotes. The original HTML including notes remains in the bundled translation. In the interlinear view the existing Torah layout is the model: compact colored German lines sit below the participating Kaufmann words, with preserved manuscript comparison rows. All German groups appear inline exactly once. Separable expressions are assigned to their actual individual words; indivisible German lexemes and phrases can span their recorded Hebrew targets. A shared phrase anchor is not automatically an independently established single-word mapping. Continuation arrows and leftover German-text footers are not used. Additions (+) and unresolved references (?) remain at an explicitly contextual reading boundary without acquiring invented confirmed anchors. Click highlighting links the two German lines to their shared Hebrew indices.
 
 The reader checks the German source's complete `textHash`, exact version title, Kaufmann witness hash, word count and consonants at each position. Changed translations or changed Hebrew tokenization do not inherit old alignments. Pointing alone may change without changing the anchored consonants. All German and Hebrew source text, word boundaries and manuscript evidence remain unchanged by context review. No Westminster or Strong indices are involved.
 
@@ -54,6 +54,14 @@ Targeted independent semantic audits for Nashim and a manifest of the final revi
 
 ## Current coverage
 
-- hoffmann: 231,602/362,528 German words linked; 1,916 whole units context-reviewed; 149,321 German words in reviewed groups.
-- goldschmidt: 123,287/186,226 German words linked; 1,174 whole units context-reviewed; 89,830 German words in reviewed groups.
+- hoffmann: 231,597/362,528 German words linked; 1,916 whole units context-reviewed; 149,319 German words in reviewed groups.
+- goldschmidt: 123,284/186,226 German words linked; 1,174 whole units context-reviewed; 89,829 German words in reviewed groups.
 - Zeraim, Moed and Nashim: all 3,088 existing source units examined. Explicit uncertainties and missing counterparts remain documented. Other sedarim retain automatic candidates except the bounded Avot 1:1 and 1:11 reviews.
+
+## Word placement and word-card findings
+
+Yevamot 1:1 in both editions has been refined against the actual K word sequence: Goldschmidt BIS / ANS ENDE / DER WELT and the family genitives now have separate anchors. The original German texts, word arrays, IDs and hashes remain unchanged. FÜNFZEHN still corresponds to the two Hebrew number words; no space is invented inside the German source word. The freer Mischnajot idiom ins Unendliche remains a documented shared equivalent.
+
+Uncertain readings and untranslated Hebrew components mark the affected source word. The existing morphology card and source metadata preview show a separate escaped German-interlinear section. Translation findings do not change morphology or source pointing. Known German additions and genuine shared equivalents are explained separately. Inline display placement never becomes a confirmed translation anchor. The morphology tokenizer excludes German lines and quoted interlinear notes from its Hebrew source projection.
+
+Context review and word granularity remain distinct: existing phrase-level anchors elsewhere in the corpus are not silently reclassified as individually verified word links by this UI change. Every German main-text group is retained, including additions and unresolved passages. The complete-seder Electron check compares every rendered German group and its source identity with the stored projection.

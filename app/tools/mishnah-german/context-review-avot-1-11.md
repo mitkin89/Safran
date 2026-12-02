@@ -2,7 +2,7 @@
 
 Am 2. Dezember 2026 wurde der im Leser gezeigte Mischnajot-Haupttext vollständig gegen die tatsächlichen 22 Kaufmann-Wörter und die lokale TEI-Transkription gelesen. Die Stelle gehört zu Nezikin; sie war bisher nur automatisch zugeordnet. Ihre offenen Wörter waren überwiegend noch ungeprüfte Modelllücken, keine festgestellten Textausfälle.
 
-Alle 43 deutschen Wörter sind in 23 kleine Wort-/Idiomgruppen gegliedert. 42 Wörter erhalten bestätigte Anker. Nur „(davon)“ bleibt als geprüfter erläuternder Rückbezug ohne eigenes hebräisches Wort außerhalb der Wortspalten. Es gibt keine ungeklärte deutsche Gruppe und keinen unberücksichtigten K-Index.
+Alle 43 deutschen Wörter sind in 23 kleine Wort-/Idiomgruppen gegliedert. 42 Wörter erhalten bestätigte Anker. Nur „(davon)“ bleibt als geprüfter erläuternder Rückbezug ohne eigenes hebräisches Wort gekennzeichnet direkt inline. Es gibt keine ungeklärte deutsche Gruppe und keinen unberücksichtigten K-Index.
 
 - Abtaljon → אבטליון; spricht → die Abkürzung או׳; Ihr Weisen → die Anrede חכמ׳.
 - Vorsicht und Besitzbezug sind in היזהרו und בדיבריכם enthalten. Das Deutsche benötigt dafür mehrere Wörter, aber keine erfundenen K-Tokens.

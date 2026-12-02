@@ -209,7 +209,7 @@ function create(host){
     h+=[...counts].map(([label,n])=>'<p>'+esc(label)+' · '+n+'</p>').join('');
    }
    return h;
-  }).join('')+'<small>Digital Mishnah · '+esc(source.license)+'</small>';
+  }).join('')+(window.LibraryMishnahMorph?.germanInterlinearSection(anchor,esc)||'')+'<small>Digital Mishnah · '+esc(source.license)+'</small>';
  }
  function preview(anchor){
   const [sig,refs]=anchor.dataset.tcMishnah.split('|'),w=data?.witnesses[sig];if(!w)return '';

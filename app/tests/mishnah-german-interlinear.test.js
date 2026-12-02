@@ -10,6 +10,22 @@ test('Shared German phrases have one leading cell and continuation cells',()=>{
  const u={groups:[{de:'Von welcher Zeit ab',he:[0,1],status:'reviewed'},{de:'offen',he:[],status:'uncertain'}]};
  assert.equal(M.plan(u,[0]).lead.length,1);assert.equal(M.plan(u,[1]).lead.length,0);assert.equal(M.plan(u,[1]).continuation.length,1);assert.equal(M.plan(u,[2]).lead.length,0);
 });
+
+test('Inline placement preserves all German words without turning additions or candidates into confirmed links',()=>{
+ const u={he:['א','ב','ג'],groups:[
+  {de:'Voranstellung',he:[],status:'reviewed'},
+  {de:'erste Entsprechung',he:[0],status:'reviewed',originRef:'1:2',originGroup:3},
+  {de:'erklärender Zusatz',he:[],status:'reviewed',note:'Nur Positionsanschluss'},
+  {de:'abweichendes Wort',he:[],candidateHe:[2],status:'uncertain',note:'Andere Lesart'},
+  {de:'Schluss',he:[1],status:'reviewed'}]};
+ const before=JSON.stringify(u),p=M.displayPlan(u);
+ assert.equal(p.length,u.groups.length);assert.equal(p.map(g=>g.de).join(' '),u.groups.map(g=>g.de).join(' '));
+ assert.deepEqual(p[0].displayHe,[0]);assert.equal(p[0].placement,'addition');assert.deepEqual(p[0].he,[]);
+ assert.deepEqual(p[2].displayHe,[0]);assert.equal(p[2].placement,'addition');assert.deepEqual(p[2].he,[]);
+ assert.deepEqual(p[3].displayHe,[2]);assert.equal(p[3].placement,'candidate');assert.deepEqual(p[3].he,[]);
+ assert.equal(p[1].originRef,'1:2');assert.equal(p[1].originGroup,3);
+ assert.equal(JSON.stringify(u),before,'Display positioning never changes source links or word boundaries');
+});
 test('All 63 tractates retain German wording, source hashes and valid Kaufmann anchors',()=>{
  let units=0,reviewed=0,gold=0;
  const reviewDir=path.join(ROOT,'tools/mishnah-german');

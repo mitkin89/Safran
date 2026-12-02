@@ -3527,13 +3527,22 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .row .lab .inMk { display: block; margin: .25em auto 0; padding: 0; border: 0; background: none; font-size: 13px; line-height: 1; cursor: pointer; opacity: .8; }
 .row .lab .inMk:hover, .row .lab .inMk:focus-visible { opacity: 1; transform: scale(1.15); }
 
-/* German Mishnah translations retain their own LTR phrases under Kaufmann. */
-#rOut .mgi-cell{font: max(12px,.65em)/1.55 system-ui,sans-serif;max-width:16em;padding:.2em .25em;box-sizing:border-box;overflow-wrap:anywhere;align-content:center}
-#rOut .mgi-label{font: max(12px,.65em)/1.55 system-ui,sans-serif;padding:.2em .25em;box-sizing:border-box;align-content:center;white-space:normal!important}
-.mgi-piece{font:inherit;color:var(--fg);padding:0 .1em;background:transparent;border:0;border-bottom:1px dotted var(--muted);border-radius:2px;cursor:pointer}
-.mgi-piece.mgi-reviewed{border-bottom-style:solid}.mgi-piece:focus-visible{outline:2px solid var(--accent)}
+/* Compact Torah-style German lines; source word nodes and manuscript rows stay intact. */
+#rOut .mgi-grid .mci-columns{gap:.65em .5em}
+#rOut .mgi-grid .mgi-cluster{display:grid;align-items:start;column-gap:.3em;row-gap:0;border:0;max-width:100%}
+#rOut .mgi-grid .mgi-hebrew{white-space:nowrap;line-height:1.55;min-height:1.55em}
+#rOut .mgi-grid .mgi-cell{font:.6em/1.25 var(--ui-font,system-ui,sans-serif);padding:.15em .05em .25em;box-sizing:border-box;min-width:1px;max-width:24em;white-space:normal;text-align:center;overflow-wrap:anywhere;align-content:start}
+#rOut .mgi-grid .mgi-label{font:.6em/1.25 var(--ui-font,system-ui,sans-serif);padding:.15em .05em .25em;box-sizing:border-box;white-space:normal!important}
+#rOut .mgi-hoffmann{color:var(--il1,#80bfff)}
+#rOut .mgi-goldschmidt{color:var(--il2,#e9b873)}
+#rOut .mgi-piece{font:inherit;line-height:inherit;color:inherit;padding:0;background:transparent;border:0;border-radius:2px;box-shadow:none;text-decoration:none;cursor:pointer}
+#rOut .mgi-piece:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#rOut .mgi-piece:hover{background:color-mix(in srgb,currentColor 12%,transparent)}
+.mgi-piece.mgi-addition::before{content:"+";font-size:.8em;opacity:.7;margin-inline-end:.15em}
+.mgi-piece.mgi-candidate::before,.mgi-piece.mgi-unresolved::before{content:"?";font-size:.8em;opacity:.7;margin-inline-end:.15em}
+#rOut .mgi-conflict{position:relative;background:color-mix(in srgb,var(--diff-color,#d78b55) 10%,transparent);border-radius:2px}
+#rOut .mgi-conflict::after{content:"·";color:var(--diff-color,#d78b55);font:700 .65em/1 system-ui,sans-serif;vertical-align:super;margin-inline-start:.08em}
 .mgi-hit{background:var(--accent)!important;color:var(--bg)!important;border-radius:3px}
-.mgi-cont{font-size:.8em;color:var(--muted)}
 .mgi-notice,.mgi-open{font:.55em/1.6 system-ui,sans-serif;margin:.4em 0;direction:ltr}
 .mgi-open p{white-space:normal}.mgi-open summary{cursor:pointer}
 #inscrPanel .lhead #inTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

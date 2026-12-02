@@ -16,9 +16,14 @@
     "context-review-nashim-nedarim-7-9.json": "b925acc60ba42271b0c70c6b9d8a88f52a114fb3aeffa17fd0641a7547afc9a9",
     "context-review-nashim-sotah-1-5.json": "10adadb34e2f052763ce2585c94b38f9610fe569b577056127ef7cadcd1c7b10",
     "context-review-nashim-sotah-6-9.json": "77ab687aad0e81ef51811f13fa879c019e48d14179c6ca15b93fe3e463b62f76",
-    "context-review-nashim-yevamot-1-4.json": "82f0264d7c42831bda08ce0441e0fdc5500ac9e1b3b1c49de67bd935fccbb771",
+    "context-review-nashim-yevamot-1-4.json": "4cabea428ef752906d1651c890f441282464cd900e35092666e484494f5f393c",
     "context-review-nashim-yevamot-13-16.json": "9df2bfabe52442aeb170ba5d8c7f7c8a84c49bb2a38c0bcbc8f919d9b1b7c023",
     "context-review-nashim-yevamot-5-8.json": "87b3fdb41a295b32281ec6d7f0f5ab7129ac6de387e432a38875d0cbcfba19ee",
     "context-review-nashim-yevamot-9-12.json": "f7d1f0b3434f99ed92ab2a38f5905e2ed35107a2ee3baad8498f88f057aca8df"
+  },
+  "wordGranularityRefinement": {
+    "date": "2026-12-02",
+    "file": "context-review-nashim-yevamot-1-4.json",
+    "scope": "Yevamot1:1, both supplied German versions; all other records and source hashes preserved. Original independent audit snapshots retain their earlier granularity."
   }
 }

@@ -4,7 +4,7 @@ module.exports=async({js,waitFor,book,win})=>{
  await book('Mishnah Berakhot');await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'German Mishnah word proposals');
  assert(await js("document.querySelector('#rOut .mgi-grid').textContent.includes('Schema')"));
  assert(await js("document.querySelectorAll('#rOut .mgi-context-review').length>=10"),'both German chapter-one reviews shown');
- assert(await js("![...document.querySelector('#rOut .mgi-grid').querySelectorAll('.mgi-piece')].some(g=>/verpflichtet/i.test(g.textContent))"),'permission is not linked as obligation');
+ assert(await js("![...document.querySelector('#rOut .mgi-grid').querySelectorAll('.mgi-piece[data-mgi-he]')].some(g=>/verpflichtet/i.test(g.textContent))"),'permission is not linked as obligation');
  assert(await js("document.querySelector('#rOut').textContent.includes('Erlaubnis')&&document.querySelector('#rOut').textContent.includes('Randnachtrag')"),'context reasons remain visible in details');
  // Keep one image-pointed Hebrew edition for the interlinear reading layout.
  for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
@@ -34,6 +34,15 @@ module.exports=async({js,waitFor,book,win})=>{
    await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
    assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' has no unchecked German candidates');
    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
+   assert(await js(`(()=>{for(const grid of document.querySelectorAll('#rOut .mgi-grid')){const b=window.MISHNAH_GERMAN_BOOKS[grid.dataset.mgiTitle];for(const [version,v]of Object.entries(b.versions)){if(!grid.querySelector('.mgi-cell.mgi-'+version))continue;const expected=window.MishnahGermanInterlinear.project(v,grid.dataset.mgiRef,b.crossUnitSources).groups,actual=[...grid.querySelectorAll('.mgi-piece[data-mgi-version="'+version+'"]')].sort((a,b)=>+a.dataset.mgiGroup-+b.dataset.mgiGroup);if(actual.length!==expected.length||actual.some((p,i)=>p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))return false;}}return true;})()`),title+' keeps every German group inline exactly once with its original source identity');
+   if(title==='Mishnah Yevamot'&&c===0){
+    for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
+    await waitFor("document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"] .mhw,.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"].mhw')",'Hebrew cards remain available beside German text and quoted context notes');
+    await js("{const w=document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"]');window.getSelection().removeAllRanges();(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}");
+    await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear')",'Interlinear issue in existing word card');
+    assert(await js("document.querySelector('#mishnahMorphPopup .mhm-interlinear').textContent.includes('כל')"),'Concrete translation discrepancy explained in word card');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
    if(title==='Mishnah Berakhot'&&c===3){
     assert(await js("!!document.querySelector('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')"),'Gold4:5 tail displays at Kaufmann4:6');
     assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')].some(g=>g.title.includes('Quellabschnitt 4:5'))"),'source numbering retained');

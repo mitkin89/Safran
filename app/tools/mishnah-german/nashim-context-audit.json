@@ -3,9 +3,9 @@
   "units": 1110,
   "germanWords": 105566,
   "contextReviewedUnits": 1110,
-  "reviewedGermanWords": 104036,
-  "mappedGermanWords": 99895,
-  "uncertainGermanWords": 1530,
+  "reviewedGermanWords": 104033,
+  "mappedGermanWords": 99887,
+  "uncertainGermanWords": 1533,
   "missing": [],
   "schemaIssues": [],
   "unaccountedHebrew": [],
@@ -85,7 +85,7 @@
       "units": 239,
       "reviewed": 239,
       "words": 25457,
-      "uncertainWords": 221
+      "uncertainWords": 224
     },
     {
       "title": "Mishnah Ketubot",

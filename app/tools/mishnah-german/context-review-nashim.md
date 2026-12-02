@@ -1,10 +1,10 @@
 # Kontextprüfung Seder Naschim
 
-Abgeschlossen am 2. Dezember 2026 durch Codex. **Alle sieben Traktate: 1.110/1.110 vorhandene deutsche Quellabschnitte, 105.566 deutsche Wörter, 31.412 Wort-/Idiomgruppen**. Davon 578 Quellabschnitte aus *Mischnajot mit deutscher Übersetzung und Erklärung* und 532 aus den vorhandenen Goldschmidt-Mischna-Auszügen. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, keine alleinige Autorschaft.
+Abgeschlossen am 2. Dezember 2026 durch Codex. **Alle sieben Traktate: 1.110/1.110 vorhandene deutsche Quellabschnitte, 105.566 deutsche Wörter, 31.482 Wort-/Idiomgruppen**. Davon 578 Quellabschnitte aus *Mischnajot mit deutscher Übersetzung und Erklärung* und 532 aus den vorhandenen Goldschmidt-Mischna-Auszügen. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, keine alleinige Autorschaft.
 
 | Traktat | Deutsche Quellabschnitte | Deutsche Wörter | Wörter in unsicheren Gruppen |
 |---|---:|---:|---:|
-| Yevamot | 239 | 25.457 | 221 |
+| Yevamot | 239 | 25.457 | 224 |
 | Ketubot | 215 | 18.405 | 287 |
 | Nedarim | 174 | 16.149 | 391 |
 | Nazir | 116 | 11.101 | 136 |
@@ -12,7 +12,7 @@ Abgeschlossen am 2. Dezember 2026 durch Codex. **Alle sieben Traktate: 1.110/1.1
 | Gittin | 147 | 13.262 | 242 |
 | Kiddushin | 91 | 8.006 | 149 |
 
-**99.895 deutsche Wörter** haben bestätigte Kaufmann-Anker. **1.530 Wörter in 395 Gruppen** bleiben ausdrücklich unsicher und erhalten keine normalen Wortverknüpfungen. Weitere **4.141 Wörter** sind geprüfte deutsche Ergänzungen oder Formulierungen ohne eigene hebräische Einzelentsprechung. Vollständig geprüft bedeutet nicht, dass jede Lesart aufgelöst oder jedes deutsche Wort mit einem isolierten hebräischen Wort gleichgesetzt ist.
+**99.887 deutsche Wörter** haben bestätigte Kaufmann-Anker. **1.533 Wörter in 397 Gruppen** bleiben ausdrücklich unsicher und erhalten keine normalen Wortverknüpfungen. Weitere **4.146 Wörter** sind geprüfte deutsche Ergänzungen oder Formulierungen ohne eigene hebräische Einzelentsprechung. Vollständig geprüft bedeutet nicht, dass jede Lesart aufgelöst oder jedes deutsche Wort mit einem isolierten hebräischen Wort gleichgesetzt ist.
 
 ## Abschnittsgrenzen und Quellenbindung
 
@@ -40,4 +40,6 @@ Kaufmann-Konsonanten, Wortgrenzen, Wort-IDs und deutsche Originaltexte einschlie
 
 `node app/tools/mishnah-german/audit-nashim-context.cjs --require-complete --require-applied` prüft alle 1.110 vorhandenen Quellabschnitte, tatsächliche K-Wortfolgen, Hashes, Rekonstruktion, Indexgrenzen, vollständige K-Referenz-/Worterfassung und die Übernahme in die erzeugten Buchdaten. `nashim-context-audit.json` enthält die Prüfübersicht. Zeraim und Moed werden weiterhin separat vollständig validiert. Die produktive Electron-Leseansicht bestand die Prüfung aller 71 Naschim-Kapitel, einschließlich der verschobenen Jewamot- und Sota-Fundstellen, gemeinsamer Hervorhebung, unabhängiger deutscher Auswahl und schmaler Darstellung.
 
-Abschließender Testlauf: `npm test` erfolgreich mit 720 bestandenen und 7 übersprungenen Tests, ohne Fehler. Alle 16 gezielten Quellen-/Kontext-/Lesertests und die produktive Leseprüfung aller 71 Naschim-Kapitel bestanden. Die angewandten vollständigen Audits aller drei bisher abgeschlossenen Ordnungen bestanden ebenfalls.
+Abschließender Testlauf: `npm test` erfolgreich mit 730 bestandenen und 7 übersprungenen Tests, ohne Fehler. Alle 17 gezielten Quellen-/Kontext-/Lesertests und die produktive Leseprüfung aller 71 Naschim-Kapitel bestanden. Die angewandten vollständigen Audits aller drei bisher abgeschlossenen Ordnungen bestanden ebenfalls.
+
+Wortgranularität und Oberfläche nachgeschärft: Jewamot 1:1 beider Ausgaben ist in einzeln verankerte Präpositionen, Verwandtschaftswörter und Genitive aufgeteilt. Deutsche Zusätze und offene Referenzen bleiben direkt inline (+ / ?) sichtbar. Abweichungen stehen am betreffenden Wort und in dessen bestehender Wortkarte. Die übrigen vorhandenen Gruppenanker werden durch die neue Oberfläche nicht automatisch zu gesondert geprüften Einzelwortbezügen erklärt.

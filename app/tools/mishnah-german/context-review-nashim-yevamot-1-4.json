@@ -11,15 +11,125 @@
       "heWordsSha256": "d4ce16beb81b96be17babfcc76e4831b7c4927d4e37d18beabda25d87a2a84e4",
       "germanMainTextSha256": "6c80dfa0d2b16c91390c63b4f334f0167249845a4c1c0ce4836dfbb80f530534"
     },
-    "note": "Verwandtschaftsliste einzeln geprüft; deutsche Reihenfolge von Tochter des Sohnes/der Tochter vertauscht gegenüber K. Mütterlicherseits erläutert אחותו, Leviratsehe den Rechtskontext. Die drei add-Konjunktionen sind berücksichtigt.",
-    "unrenderedHebrew": [],
+    "note": "Wortweise am tatsächlichen Kaufmann-Index verfeinert. Die erste Tochter-/Sohnfolge [16–19] stimmt mit K überein; nur die Nachkommen der Frau [22–25] sind deutsch Sohn vor Tochter statt K Tochter vor Sohn angeordnet. Deutsche Quellreihenfolge und sämtliche K-Wörter bleiben erhalten. Nicht trennbare Zahl-/Idiom- oder Nominalgruppen sind ausdrücklich markiert; nicht ausgedrückte Partikeln und Präfixe stehen im Kontextbefund. Keine Faksimileprüfung.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          16
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          18
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          20
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          22
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          24
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          27
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          29
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          31
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          32
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          34
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          36
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          39
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          75
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          44
+        ],
+        "reason": "כלתו ist mit seine Schwiegertochter verknüpft; das Präfix ו־ ist nicht eigens mit und wiedergegeben."
+      },
+      {
+        "he": [
+          9
+        ],
+        "reason": "ומן ist mit und/UND verknüpft; der präpositionale Bestandteil מן wird vor der folgenden deutschen Nominalgruppe nicht eigens wiederholt."
+      },
+      {
+        "he": [
+          53
+        ],
+        "reason": "ומן ist mit und/UND verknüpft; der präpositionale Bestandteil מן wird vor der folgenden deutschen Nominalgruppe nicht eigens wiederholt."
+      },
+      {
+        "he": [
+          45
+        ],
+        "reason": "Einleitendes הרי wird nicht als eigenes deutsches Wort wiedergegeben; alle/ALLE ist keine lexikalische Entsprechung. Der deutsche Satz-/Zeichensetzungskontext bleibt erhalten."
+      },
+      {
+        "he": [
+          58
+        ],
+        "reason": "וכולם (und sie alle) hat nur die unsichere Kontextannäherung sie aber; Allquantifikation und Konjunktion sind nicht eigens wiedergegeben."
+      }
+    ],
     "groups": [
       {
         "de": "Fünfzehn",
         "he": [
           0,
           1
-        ]
+        ],
+        "note": "Unteilbares deutsches Zahlwort für die beiden hebräischen Zahlwörter חמש עשרה; keine künstliche Trennung des deutschen Quellworts."
       },
       {
         "de": "Frauen",
@@ -40,39 +150,61 @@
         ]
       },
       {
-        "de": "und die Nebenfrauen ihrer Nebenfrauen",
+        "de": "und die Nebenfrauen",
         "he": [
-          5,
+          5
+        ]
+      },
+      {
+        "de": "ihrer Nebenfrauen",
+        "he": [
           6
         ]
       },
       {
-        "de": "von der Chaliza",
+        "de": "von",
         "he": [
-          7,
+          7
+        ]
+      },
+      {
+        "de": "der Chaliza",
+        "he": [
           8
         ]
       },
       {
-        "de": "und der Leviratsehe",
+        "de": "und",
         "he": [
-          9,
+          9
+        ],
+        "note": "ומן enthält und + von; von ist im deutschen Quelltext vor Leviratsehe nicht wiederholt."
+      },
+      {
+        "de": "der Leviratsehe",
+        "he": [
           10
         ]
       },
       {
-        "de": "bis ins Unendliche;",
+        "de": "bis",
         "he": [
-          11,
+          11
+        ]
+      },
+      {
+        "de": "ins Unendliche;",
+        "he": [
           12,
           13,
           14
-        ]
+        ],
+        "note": "Nicht wortweise zerlegbare deutsche Idiomwiedergabe von סוף כל העולם bzw. סוף העולם; kein erfundenes deutsches Ende/Welt. bis ist separat עד zugeordnet."
       },
       {
         "de": "und zwar sind dies folgende:",
         "he": [],
-        "note": "Deutscher Kontext-/Syntaxzusatz; Verwandtschaftsliste einzeln geprüft; deutsche Reihenfolge von Tochter des Sohnes/der Tochter vertauscht gegenüber K. Mütterlicherseits erläutert אחותו, Leviratsehe den Rechtskontext. Die drei add-Konjunktionen sind berücksichtigt."
+        "note": "Deutscher Einleitungs-/Syntaxzusatz ohne eigenes Kaufmann-Wort."
       },
       {
         "de": "Seine Tochter,",
@@ -81,37 +213,62 @@
         ]
       },
       {
-        "de": "die Tochter seiner Tochter,",
+        "de": "die Tochter",
         "he": [
-          16,
+          16
+        ]
+      },
+      {
+        "de": "seiner Tochter,",
+        "he": [
           17
         ]
       },
       {
-        "de": "die Tochter seines Sohnes;",
+        "de": "die Tochter",
         "he": [
-          18,
+          18
+        ]
+      },
+      {
+        "de": "seines Sohnes;",
+        "he": [
           19
         ]
       },
       {
-        "de": "die Tochter seiner Frau,",
+        "de": "die Tochter",
         "he": [
-          20,
+          20
+        ]
+      },
+      {
+        "de": "seiner Frau,",
+        "he": [
           21
         ]
       },
       {
-        "de": "die Tochter ihres Sohnes,",
+        "de": "die Tochter",
         "he": [
-          24,
+          24
+        ]
+      },
+      {
+        "de": "ihres Sohnes,",
+        "he": [
           25
         ]
       },
       {
-        "de": "die Tochter ihrer Tochter;",
+        "de": "die Tochter",
         "he": [
-          22,
+          22
+        ]
+      },
+      {
+        "de": "ihrer Tochter;",
+        "he": [
           23
         ]
       },
@@ -122,16 +279,26 @@
         ]
       },
       {
-        "de": "die Mutter seiner Schwiegermutter,",
+        "de": "die Mutter",
         "he": [
-          27,
+          27
+        ]
+      },
+      {
+        "de": "seiner Schwiegermutter,",
+        "he": [
           28
         ]
       },
       {
-        "de": "die Mutter seines Schwiegervaters;",
+        "de": "die Mutter",
         "he": [
-          29,
+          29
+        ]
+      },
+      {
+        "de": "seines Schwiegervaters;",
+        "he": [
           30
         ]
       },
@@ -144,43 +311,79 @@
       {
         "de": "mütterlicherseits,",
         "he": [],
-        "note": "Deutscher Kontext-/Syntaxzusatz; Verwandtschaftsliste einzeln geprüft; deutsche Reihenfolge von Tochter des Sohnes/der Tochter vertauscht gegenüber K. Mütterlicherseits erläutert אחותו, Leviratsehe den Rechtskontext. Die drei add-Konjunktionen sind berücksichtigt."
+        "note": "Deutsche Präzisierung bei ואחותו; dort kein eigenes מאמו."
       },
       {
-        "de": "die Schwester seiner Mutter,",
+        "de": "die Schwester",
         "he": [
-          32,
+          32
+        ]
+      },
+      {
+        "de": "seiner Mutter,",
+        "he": [
           33
         ]
       },
       {
-        "de": "die Schwester seiner Frau,",
+        "de": "die Schwester",
         "he": [
-          34,
+          34
+        ]
+      },
+      {
+        "de": "seiner Frau,",
+        "he": [
           35
         ]
       },
       {
-        "de": "die Frau seines Bruders mütterlicherseits,",
+        "de": "die Frau",
         "he": [
-          36,
-          37,
+          36
+        ]
+      },
+      {
+        "de": "seines Bruders",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "mütterlicherseits,",
+        "he": [
           38
         ]
       },
       {
-        "de": "die Frau seines Bruders,",
+        "de": "die Frau",
         "he": [
-          39,
+          39
+        ]
+      },
+      {
+        "de": "seines Bruders,",
+        "he": [
           40
         ]
       },
       {
-        "de": "der nicht mit ihm gleichzeitig gelebt hat,",
+        "de": "der nicht",
         "he": [
-          41,
-          42,
+          41
+        ]
+      },
+      {
+        "de": "mit ihm gleichzeitig",
+        "he": [
           43
+        ],
+        "note": "Kontextuelle Wiedergabe von בעולמו, wörtlich in seiner Welt/Lebenszeit; nicht nach deutschen Einzelwörtern weiter teilbar."
+      },
+      {
+        "de": "gelebt hat,",
+        "he": [
+          42
         ]
       },
       {
@@ -190,9 +393,13 @@
         ]
       },
       {
-        "de": "— alle diese",
+        "de": "— alle",
+        "he": [],
+        "note": "Gedankenstrich als Einleitung und alle als deutscher Kontextzusatz; kein eigenständiges alle in הרי אלו."
+      },
+      {
+        "de": "diese",
         "he": [
-          45,
           46
         ]
       },
@@ -209,39 +416,70 @@
         ]
       },
       {
-        "de": "und die Nebenfrauen ihrer Nebenfrauen",
+        "de": "und die Nebenfrauen",
         "he": [
-          49,
+          49
+        ]
+      },
+      {
+        "de": "ihrer Nebenfrauen",
+        "he": [
           50
         ]
       },
       {
-        "de": "von der Chaliza",
+        "de": "von",
         "he": [
-          51,
+          51
+        ]
+      },
+      {
+        "de": "der Chaliza",
+        "he": [
           52
         ]
       },
       {
-        "de": "und der Leviratsehe",
+        "de": "und",
         "he": [
-          53,
+          53
+        ],
+        "note": "ומן enthält und + von; von ist im Deutschen nicht wiederholt."
+      },
+      {
+        "de": "der Leviratsehe",
+        "he": [
           54
         ]
       },
       {
-        "de": "bis ins Unendliche.",
+        "de": "bis",
         "he": [
-          55,
-          56,
-          57
+          55
         ]
       },
       {
-        "de": "Sind sie aber",
+        "de": "ins Unendliche.",
         "he": [
-          58,
+          56,
+          57
+        ],
+        "note": "Nicht wortweise zerlegbare deutsche Idiomwiedergabe von סוף כל העולם bzw. סוף העולם; kein erfundenes deutsches Ende/Welt. bis ist separat עד zugeordnet."
+      },
+      {
+        "de": "Sind",
+        "he": [
           59
+        ],
+        "note": "Deutsche Verberststellung realisiert die Bedingung אם ohne eigenes wenn."
+      },
+      {
+        "de": "sie aber",
+        "he": [],
+        "note": "וכולם heißt und sie alle; sie aber gibt weder die Allquantifikation noch die Konjunktion genau wieder.",
+        "status": "uncertain",
+        "candidateHe": [
+          58
         ]
       },
       {
@@ -251,37 +489,59 @@
         ]
       },
       {
-        "de": "oder haben ihre Weigerung erklärt,",
+        "de": "oder",
         "he": [
-          61,
+          61
+        ],
+        "note": "ואם ist wörtlich und wenn; oder realisiert die alternative Bedingung der deutschen Fallliste."
+      },
+      {
+        "de": "haben ihre Weigerung erklärt,",
+        "he": [
           62
         ]
       },
       {
-        "de": "oder sind geschieden,",
+        "de": "oder",
         "he": [
-          63,
+          63
+        ]
+      },
+      {
+        "de": "sind geschieden,",
+        "he": [
           64
         ]
       },
       {
-        "de": "oder als unfruchtbar befunden,",
+        "de": "oder",
         "he": [
-          65,
-          66,
+          65
+        ]
+      },
+      {
+        "de": "als unfruchtbar",
+        "he": [
           67
+        ]
+      },
+      {
+        "de": "befunden,",
+        "he": [
+          66
         ]
       },
       {
         "de": "so sind ihre Nebenfrauen",
         "he": [
           68
-        ]
+        ],
+        "note": "so sind ist deutsche Satzstütze; ihre Nebenfrauen entspricht צרותיהם."
       },
       {
         "de": "(zur Leviratsehe)",
         "he": [],
-        "note": "Deutscher Kontext-/Syntaxzusatz; Verwandtschaftsliste einzeln geprüft; deutsche Reihenfolge von Tochter des Sohnes/der Tochter vertauscht gegenüber K. Mütterlicherseits erläutert אחותו, Leviratsehe den Rechtskontext. Die drei add-Konjunktionen sind berücksichtigt."
+        "note": "Deutscher Rechtskontextzusatz ohne eigenes Kaufmann-Wort."
       },
       {
         "de": "erlaubt.",
@@ -296,39 +556,86 @@
         ]
       },
       {
-        "de": "der Mutter seiner Schwiegermutter",
+        "de": "der Mutter",
         "he": [
-          75,
+          75
+        ]
+      },
+      {
+        "de": "seiner Schwiegermutter",
+        "he": [
           76
         ]
       },
       {
-        "de": "und der Mutter seines Schwiegervaters",
+        "de": "und der Mutter",
         "he": [
-          77,
+          77
+        ]
+      },
+      {
+        "de": "seines Schwiegervaters",
+        "he": [
           78
         ]
       },
       {
-        "de": "kann man jedoch nicht sagen,",
+        "de": "kann",
         "he": [
-          70,
-          71,
-          72,
+          72
+        ]
+      },
+      {
+        "de": "man",
+        "he": [
+          71
+        ]
+      },
+      {
+        "de": "jedoch",
+        "he": [],
+        "note": "Deutscher Diskurszusatz ohne eigenes Kaufmann-Wort."
+      },
+      {
+        "de": "nicht",
+        "he": [
+          70
+        ]
+      },
+      {
+        "de": "sagen,",
+        "he": [
           73
         ]
       },
       {
-        "de": "dass sie als unfruchtbar befunden worden",
+        "de": "dass sie",
         "he": [
-          79,
+          79
+        ],
+        "note": "Relativ-/Subordinationsanteil von שנימצאו; das Prädikat folgt deutsch nach unfruchtbar."
+      },
+      {
+        "de": "als unfruchtbar",
+        "he": [
           80
         ]
       },
       {
-        "de": "oder ihre Weigerung erklärt haben.",
+        "de": "befunden worden",
         "he": [
-          81,
+          79
+        ]
+      },
+      {
+        "de": "oder",
+        "he": [
+          81
+        ]
+      },
+      {
+        "de": "ihre Weigerung erklärt haben.",
+        "he": [
           82
         ]
       }
@@ -346,15 +653,185 @@
       "heWordsSha256": "d4ce16beb81b96be17babfcc76e4831b7c4927d4e37d18beabda25d87a2a84e4",
       "germanMainTextSha256": "4298c0fdb5a62c0f4a9adbce11d3c77db2a701f2b2037659870424910d730c76"
     },
-    "note": "Verwandtschaften und beiderseitige Entbindung geprüft; Sohn-/Tochter-Reihenfolge gegenüber K umgestellt. Mütterlicherseits ist deutsche Präzisierung ohne eigenes מאמו bei אחותו. K add-Schichten als Wortfolge erhalten.",
-    "unrenderedHebrew": [],
+    "note": "Wortweise am tatsächlichen Kaufmann-Index verfeinert. Die erste Tochter-/Sohnfolge [16–19] stimmt mit K überein; nur die Nachkommen der Frau [22–25] sind deutsch Sohn vor Tochter statt K Tochter vor Sohn angeordnet. Deutsche Quellreihenfolge und sämtliche K-Wörter bleiben erhalten. Nicht trennbare Zahl-/Idiom- oder Nominalgruppen sind ausdrücklich markiert; nicht ausgedrückte Partikeln und Präfixe stehen im Kontextbefund. Keine Faksimileprüfung.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          16
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          18
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          20
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          22
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          24
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          27
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          29
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          31
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          32
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          34
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          36
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          39
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          75
+        ],
+        "reason": "Wortstamm ist verknüpft; das konjunktionale Präfix ו־ bleibt in der asyndetischen deutschen Liste ohne eigenes und. Keine Ergänzung im deutschen Quelltext."
+      },
+      {
+        "he": [
+          9
+        ],
+        "reason": "ומן ist mit und/UND verknüpft; der präpositionale Bestandteil מן wird vor der folgenden deutschen Nominalgruppe nicht eigens wiederholt."
+      },
+      {
+        "he": [
+          53
+        ],
+        "reason": "ומן ist mit und/UND verknüpft; der präpositionale Bestandteil מן wird vor der folgenden deutschen Nominalgruppe nicht eigens wiederholt."
+      },
+      {
+        "he": [
+          45
+        ],
+        "reason": "Einleitendes הרי wird nicht als eigenes deutsches Wort wiedergegeben; alle/ALLE ist keine lexikalische Entsprechung. Der deutsche Satz-/Zeichensetzungskontext bleibt erhalten."
+      },
+      {
+        "he": [
+          13
+        ],
+        "reason": "כל (ganz/alle) ist in BIS ANS ENDE DER WELT nicht als eigenes deutsches Wort wiedergegeben; kein verborgenes Ersatzwort und keine Löschung des K-Wortes."
+      },
+      {
+        "he": [
+          61
+        ],
+        "reason": "ואם (und wenn) wird in der deutschen alternativen Fallliste vor DIE WEIGERUNG ERKLÄRT HAT nicht eigens wiedergegeben."
+      },
+      {
+        "he": [
+          63
+        ],
+        "reason": "או (oder) ist vor GESCHIEDEN im deutschen Quelltext nicht eigens wiedergegeben."
+      },
+      {
+        "he": [
+          71
+        ],
+        "reason": "את (du/man) wird in der deutschen unpersönlichen Konstruktion IST VON ... NICHT ZU SPRECHEN nicht eigens wiedergegeben."
+      },
+      {
+        "he": [
+          72
+        ],
+        "reason": "יכול (kann) wird in der deutschen Konstruktion IST VON ... NICHT ZU SPRECHEN nicht als eigenes Modalwort wiedergegeben."
+      },
+      {
+        "he": [
+          81
+        ],
+        "reason": "או bedeutet oder; deutsches UND bleibt als abweichende Verknüpfung unsicher mit candidateHe=[81], nicht als sicherer Wortlink."
+      },
+      {
+        "he": [
+          15
+        ],
+        "reason": "Der lexikalische Stamm ist verknüpft; das hebräische Possessivsuffix ist im deutschen DIE/DER ohne eigenes sein nicht ausdrücklich wiedergegeben."
+      },
+      {
+        "he": [
+          26
+        ],
+        "reason": "Der lexikalische Stamm ist verknüpft; das hebräische Possessivsuffix ist im deutschen DIE/DER ohne eigenes sein nicht ausdrücklich wiedergegeben."
+      },
+      {
+        "he": [
+          31
+        ],
+        "reason": "Der lexikalische Stamm ist verknüpft; das hebräische Possessivsuffix ist im deutschen DIE/DER ohne eigenes sein nicht ausdrücklich wiedergegeben."
+      },
+      {
+        "he": [
+          44
+        ],
+        "reason": "Der lexikalische Stamm ist verknüpft; das hebräische Possessivsuffix ist im deutschen DIE/DER ohne eigenes sein nicht ausdrücklich wiedergegeben."
+      },
+      {
+        "he": [
+          74
+        ],
+        "reason": "Der lexikalische Stamm ist verknüpft; das hebräische Possessivsuffix ist im deutschen DIE/DER ohne eigenes sein nicht ausdrücklich wiedergegeben."
+      },
+      {
+        "he": [
+          58
+        ],
+        "reason": "כולם ist mit VON ALL DIESEN verknüpft; das konjunktionale Präfix ו־ hat in dieser deutschen Bedingung keinen eigenen UND-Ausdruck."
+      }
+    ],
     "groups": [
       {
         "de": "FÜNFZEHN",
         "he": [
           0,
           1
-        ]
+        ],
+        "note": "Unteilbares deutsches Zahlwort für die beiden hebräischen Zahlwörter חמש עשרה; keine künstliche Trennung des deutschen Quellworts."
       },
       {
         "de": "FRAUEN",
@@ -375,32 +852,57 @@
         ]
       },
       {
-        "de": "UND DIE NEBENBUHLERINNEN IHRER NEBENBUHLERINNEN,",
+        "de": "UND DIE NEBENBUHLERINNEN",
         "he": [
-          5,
+          5
+        ]
+      },
+      {
+        "de": "IHRER NEBENBUHLERINNEN,",
+        "he": [
           6
         ]
       },
       {
-        "de": "BIS ANS ENDE DER WELT,",
+        "de": "BIS",
         "he": [
-          11,
-          12,
-          13,
+          11
+        ]
+      },
+      {
+        "de": "ANS ENDE",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "DER WELT,",
+        "he": [
           14
         ]
       },
       {
-        "de": "VON DER ḤALIÇA",
+        "de": "VON",
         "he": [
-          7,
+          7
+        ]
+      },
+      {
+        "de": "DER ḤALIÇA",
+        "he": [
           8
         ]
       },
       {
-        "de": "UND DER SCHWAGEREHE:",
+        "de": "UND",
         "he": [
-          9,
+          9
+        ],
+        "note": "ומן enthält und + von; VON wird vor SCHWAGEREHE nicht wiederholt."
+      },
+      {
+        "de": "DER SCHWAGEREHE:",
+        "he": [
           10
         ]
       },
@@ -411,37 +913,62 @@
         ]
       },
       {
-        "de": "DIE TOCHTER SEINER TOCHTER,",
+        "de": "DIE TOCHTER",
         "he": [
-          16,
+          16
+        ]
+      },
+      {
+        "de": "SEINER TOCHTER,",
+        "he": [
           17
         ]
       },
       {
-        "de": "DIE TOCHTER SEINES SOHNES,",
+        "de": "DIE TOCHTER",
         "he": [
-          18,
+          18
+        ]
+      },
+      {
+        "de": "SEINES SOHNES,",
+        "he": [
           19
         ]
       },
       {
-        "de": "DIE TOCHTER SEINER FRAU,",
+        "de": "DIE TOCHTER",
         "he": [
-          20,
+          20
+        ]
+      },
+      {
+        "de": "SEINER FRAU,",
+        "he": [
           21
         ]
       },
       {
-        "de": "DIE TOCHTER IHRES SOHNES,",
+        "de": "DIE TOCHTER",
         "he": [
-          24,
+          24
+        ]
+      },
+      {
+        "de": "IHRES SOHNES,",
+        "he": [
           25
         ]
       },
       {
-        "de": "DIE TOCHTER IHRER TOCHTER,",
+        "de": "DIE TOCHTER",
         "he": [
-          22,
+          22
+        ]
+      },
+      {
+        "de": "IHRER TOCHTER,",
+        "he": [
           23
         ]
       },
@@ -452,16 +979,26 @@
         ]
       },
       {
-        "de": "DIE MUTTER SEINER SCHWIEGERMUTTER,",
+        "de": "DIE MUTTER",
         "he": [
-          27,
+          27
+        ]
+      },
+      {
+        "de": "SEINER SCHWIEGERMUTTER,",
+        "he": [
           28
         ]
       },
       {
-        "de": "DIE MUTTER SEINES SCHWIEGERVATERS,",
+        "de": "DIE MUTTER",
         "he": [
-          29,
+          29
+        ]
+      },
+      {
+        "de": "SEINES SCHWIEGERVATERS,",
+        "he": [
           30
         ]
       },
@@ -474,42 +1011,81 @@
       {
         "de": "MÜTTERLICHERSEITS,",
         "he": [],
-        "note": "Deutscher Kontext-/Syntaxzusatz; Verwandtschaften und beiderseitige Entbindung geprüft; Sohn-/Tochter-Reihenfolge gegenüber K umgestellt. Mütterlicherseits ist deutsche Präzisierung ohne eigenes מאמו bei אחותו. K add-Schichten als Wortfolge erhalten."
+        "note": "Deutsche Präzisierung bei ואחותו; dort kein eigenes מאמו."
       },
       {
-        "de": "DIE SCHWESTER SEINER MUTTER,",
+        "de": "DIE SCHWESTER",
         "he": [
-          32,
+          32
+        ]
+      },
+      {
+        "de": "SEINER MUTTER,",
+        "he": [
           33
         ]
       },
       {
-        "de": "DIE SCHWESTER SEINER FRAU,",
+        "de": "DIE SCHWESTER",
         "he": [
-          34,
+          34
+        ]
+      },
+      {
+        "de": "SEINER FRAU,",
+        "he": [
           35
         ]
       },
       {
-        "de": "DIE FRAU SEINES BRUDERS MÜTTERLICHERSEITS,",
+        "de": "DIE FRAU",
         "he": [
-          36,
-          37,
+          36
+        ]
+      },
+      {
+        "de": "SEINES BRUDERS",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "MÜTTERLICHERSEITS,",
+        "he": [
           38
         ]
       },
       {
-        "de": "DIE FRAU SEINES",
+        "de": "DIE FRAU",
         "he": [
           39
         ]
       },
       {
-        "de": "NICHT GLEICHZEITIG MIT IHM GELEBT HABENDEN",
+        "de": "SEINES",
         "he": [
-          41,
-          42,
+          40
+        ],
+        "note": "Besitzsuffix von אחיו; BRUDERS folgt im deutschen Quelltext nach dem eingeschobenen Attribut und bleibt demselben Index zugeordnet."
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          41
+        ],
+        "note": "Negativer Anteil von שלא; deutscher attributiver Satzbau ohne eigenes der."
+      },
+      {
+        "de": "GLEICHZEITIG MIT IHM",
+        "he": [
           43
+        ],
+        "note": "Kontextuelle Wiedergabe von בעולמו; nicht nach deutschen Einzelwörtern weiter teilbar."
+      },
+      {
+        "de": "GELEBT HABENDEN",
+        "he": [
+          42
         ]
       },
       {
@@ -525,11 +1101,15 @@
         ]
       },
       {
-        "de": "DIESE ALLE",
+        "de": "DIESE",
         "he": [
-          45,
           46
         ]
+      },
+      {
+        "de": "ALLE",
+        "he": [],
+        "note": "Deutscher Kontextzusatz zu הרי אלו; הרי bedeutet nicht alle."
       },
       {
         "de": "ENTBINDEN",
@@ -544,40 +1124,77 @@
         ]
       },
       {
-        "de": "UND DIE NEBENBUHLERINNEN IHRER NEBENBUHLERINNEN",
+        "de": "UND DIE NEBENBUHLERINNEN",
         "he": [
-          49,
+          49
+        ]
+      },
+      {
+        "de": "IHRER NEBENBUHLERINNEN",
+        "he": [
           50
         ]
       },
       {
-        "de": "BIS ANS ENDE DER WELT",
+        "de": "BIS",
         "he": [
-          55,
-          56,
+          55
+        ]
+      },
+      {
+        "de": "ANS ENDE",
+        "he": [
+          56
+        ]
+      },
+      {
+        "de": "DER WELT",
+        "he": [
           57
         ]
       },
       {
-        "de": "VON DER ḤALIÇA",
+        "de": "VON",
         "he": [
-          51,
+          51
+        ]
+      },
+      {
+        "de": "DER ḤALIÇA",
+        "he": [
           52
         ]
       },
       {
-        "de": "UND DER SCHWAGEREHE.",
+        "de": "UND",
         "he": [
-          53,
+          53
+        ],
+        "note": "ומן enthält und + von; VON wird im Deutschen nicht wiederholt."
+      },
+      {
+        "de": "DER SCHWAGEREHE.",
+        "he": [
           54
         ]
       },
       {
-        "de": "WENN VON ALL DIESEN EINE",
+        "de": "WENN",
         "he": [
-          58,
           59
         ]
+      },
+      {
+        "de": "VON ALL DIESEN",
+        "he": [
+          58
+        ],
+        "note": "Allquantifikation von וכולם; VON ist deutsche partitive Syntaxstütze."
+      },
+      {
+        "de": "EINE",
+        "he": [],
+        "note": "Deutsche distributive Singularfassung ohne eigenes Kaufmann-Wort; die K-Folge bleibt pluralisch."
       },
       {
         "de": "GESTORBEN IST,",
@@ -588,30 +1205,39 @@
       {
         "de": "DIE WEIGERUNG ERKLÄRT HAT,",
         "he": [
-          61,
           62
         ]
       },
       {
         "de": "GESCHIEDEN",
         "he": [
-          63,
           64
         ]
       },
       {
-        "de": "ODER ALS STERIL BEFUNDEN WORDEN IST,",
+        "de": "ODER",
         "he": [
-          65,
-          66,
+          65
+        ]
+      },
+      {
+        "de": "ALS STERIL",
+        "he": [
           67
+        ]
+      },
+      {
+        "de": "BEFUNDEN WORDEN IST,",
+        "he": [
+          66
         ]
       },
       {
         "de": "SO SIND IHRE NEBENBUHLERINNEN",
         "he": [
           68
-        ]
+        ],
+        "note": "SO SIND ist deutsche Satzstütze zu צרותיהם."
       },
       {
         "de": "ERLAUBT.",
@@ -626,16 +1252,26 @@
         ]
       },
       {
-        "de": "DER MUTTER SEINER SCHWIEGERMUTTER",
+        "de": "DER MUTTER",
         "he": [
-          75,
+          75
+        ]
+      },
+      {
+        "de": "SEINER SCHWIEGERMUTTER",
+        "he": [
           76
         ]
       },
       {
-        "de": "UND DER MUTTER SEINES SCHWIEGERVATERS",
+        "de": "UND DER MUTTER",
         "he": [
-          77,
+          77
+        ]
+      },
+      {
+        "de": "SEINES SCHWIEGERVATERS",
+        "he": [
           78
         ]
       },
@@ -643,28 +1279,42 @@
         "de": "IST VON",
         "he": [
           73
-        ]
+        ],
+        "note": "Deutsche Rahmenkonstruktion IST VON ... ZU SPRECHEN; zusammen mit ZU SPRECHEN Wiedergabe von לומ׳, keine eigene zusätzliche hebräische Kopula/Präposition."
       },
       {
         "de": "STERILITÄT",
         "he": [
           79,
           80
+        ],
+        "note": "Unteilbares deutsches Substantiv kondensiert שנימצאו איילוניות (dass sie als unfruchtbar befunden wurden); kein künstlich erzeugtes deutsches Verb."
+      },
+      {
+        "de": "UND",
+        "he": [],
+        "note": "Deutsches UND gegenüber Kaufmann או (oder); keine sichere Gleichsetzung.",
+        "status": "uncertain",
+        "candidateHe": [
+          81
         ]
       },
       {
-        "de": "UND WEIGERUNGSERKLÄRUNG",
+        "de": "WEIGERUNGSERKLÄRUNG",
         "he": [
-          81,
           82
+        ],
+        "note": "Nominale deutsche Kondensation des verbalen שמיאנו; kein künstlicher Zusatz dass/verweigert."
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          70
         ]
       },
       {
-        "de": "NICHT ZU SPRECHEN.",
+        "de": "ZU SPRECHEN.",
         "he": [
-          70,
-          71,
-          72,
           73
         ]
       }
