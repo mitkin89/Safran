@@ -941,7 +941,11 @@ html.split #mapPanel { right: var(--p2w); }
 .pinB:hover { color: #6e6e73; }
 .pinB.on, .pinB.on:hover { background: var(--accent, #2f6df6); color: #fff; }
 html[data-tab=dict] #dictPanel.pinp:not(.docked) { box-shadow: none; }
-#tabbar .tab { flex: 0 0 auto; }
+/* Reiter: bei vielen offenen Tabs schrumpfen sie (bis 64px), statt aus dem Bild zu laufen */
+#tabbar .tab { flex: 0 1 auto; min-width: 64px; }
+#tabbar .tab span { min-width: 0; }
+#tabbar:has(.tab:nth-child(6)) .tab { padding-left: 7px; gap: 3px; }
+#splitBtn[aria-pressed=true] { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
 
 /* Stellenangaben im Text (automatisch erkannt) */
 .aref{color:var(--accent);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
