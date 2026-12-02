@@ -180,6 +180,12 @@ if (JSDOM) {
   // ohne Treffer im Abschnitt: Hinweis und Weg zum Katalog
   d.querySelector('#inAll').click(); host.view.group.title = 'Mishnah Kinnim'; host.view.sections[0].label = '3'; u.render();
   assert.ok(d.querySelector('#inBody .inCat'));
+  // Sigle mit Erklärung; Zurück aus dem Katalog zum Abschnitt
+  if (!d.querySelector('#inAll').classList.contains('on')) d.querySelector('#inAll').click();
+  fi.value = 'CIIP 9'; fi.dispatchEvent(new w.Event('input'));
+  assert.ok(/Corpus Inscriptionum Iudaeae/.test(d.querySelector('#inBody .anT abbr[title]')?.title || ''));
+  assert.ok(d.querySelector('#inBody .inBack')); const back0 = d.querySelector('#inBody .inBack').textContent;
+  d.querySelector('#inBody .inBack').click(); assert.ok(!d.querySelector('#inAll').classList.contains('on') && /Zurück/.test(back0));
   // nur Aufsätze zu Mischna Jadajim 4: Hinweis, Aufsätze als eigener Abschnitt
   host.view.group.title = 'Mishnah Yadayim'; host.view.sections[0].label = '4'; if (d.querySelector('#inAll').classList.contains('on')) d.querySelector('#inAll').click();
   u.render();

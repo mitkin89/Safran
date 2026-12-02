@@ -133,6 +133,13 @@ function create(host) {
   // ---------- Reiter „Inschriften“: Stellen des Abschnitts und Katalog aller Inschriften, beide durchsuchbar ----------
   const $ = q => (host.$ ? host.$(q) : null);
   let catalog = false, qSec = '', qCat = '';
+  // Verlauf für „← Zurück“ (Abschnitt → Katalog → Eintrag → …), wie im ANET-Reiter
+  const nav = [];
+  const pushNav = () => { nav.push({ catalog, qCat, qSec, art, title: $('#inTitle').textContent, scroll: $('#inscrPanel').scrollTop }); if (nav.length > 30) nav.shift(); };
+  function popNav() { const st = nav.pop(); if (!st) return; ({ catalog, qCat, qSec, art } = st); $('#inFilter').value = catalog ? qCat : qSec; render(); $('#inscrPanel').scrollTop = st.scroll; }
+  const backHtml = () => { if (!nav.length) return ''; const st = nav[nav.length - 1];
+    const lbl = st.catalog ? (st.qCat ? t('Zurück zur Suche „{}“', st.qCat) : t('Zurück zum Katalog')) : t('Zurück zu {}', (st.title || '').replace(/^[^·]*·\s*/, '') || t('diesem Abschnitt'));
+    return `<p class="anBackP"><a class="anBack inBack">← ${esc(lbl)}</a></p>`; };
   const kw = x => (en() ? x.k_en : x.k) || '';
   const book = () => { const v = host.view; return v && v.group && !v.sres && v.sections ? v.group.title : null; };
   const secChap = () => { const v = host.view; if (!book()) return null; const s = v.sections[v.idx]; return s ? host.apChap(s) ?? nodeKey(s) : null; };
@@ -158,11 +165,16 @@ function create(host) {
   const ART = { name: 'Name', quote: 'Zitat', rabbinic: 'Rabbinisch', history: 'Geschichte', place: 'Ort', priest: 'Priester', magic: 'Amulett/Fluch', word: 'Wort', motif: 'Motiv' };
   let art = '';
   const artBtn = x => x.a ? ` <button type="button" class="anA inArt${art === x.a ? ' on' : ''}" data-art="${esc(x.a)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[x.a] || x.a))}</button>` : '';
+  // Siglen der Corpora: Erklärung beim Darüberfahren
+  const CORP = { CIIP: 'Corpus Inscriptionum Iudaeae/Palaestinae (Cotton u. a., 2010–2023)', CPJ: 'Corpus Papyrorum Judaicarum (Tcherikover, Fuks, Stern 1957–1964; Bd. IV 2016)',
+    IJO: 'Inscriptiones Judaicae Orientis (Bd. II: Kleinasien, Ameling 2004)', JIGRE: 'Jewish Inscriptions of Graeco-Roman Egypt (Horbury, Noy 1992)',
+    JIWE: 'Jewish Inscriptions of Western Europe (Noy 1993–1995)', CIJ: 'Corpus Inscriptionum Judaicarum (Frey 1936–1952)', HLE: 'Halakhah in Light of Epigraphy (Baumgarten u. a., 2011)' };
+  const abbr = txt => esc(txt).replace(/\b(CIIP|CPJ|IJO|JIGRE|JIWE|CIJ|HLE)\b/g, k => `<abbr title="${esc(t(CORP[k]))}">${k}</abbr>`);
   // Kopf: Sigle fett, Titel kursiv, Datierung, Fundort als Knopf zur Karte – wie die COS-Zeile bei ANET
   function docLine(id) {
     const x = insOf(id), o = desc(id);
     const date = x.c !== 'CIIP' && !x.intro ? tr(x, 'date') : '';
-    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}`;
+    return `<b>${abbr(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}`;
   }
   // grau: Band und Seite, wie gedruckt zitiert
   function whereLine(id, here, pg) {
@@ -191,7 +203,7 @@ function create(host) {
       + `<div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
   }
   const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
-    return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(', ')}`; };
+    return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t(CORP[k.split(' ')[0]] || '') + ' – ' + t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : abbr(k)).join(', ')}`; };
   const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
@@ -202,7 +214,7 @@ function create(host) {
     const by = new Map(); for (const { i } of hs) { const r = d.refs[i]; (by.get(r[1]) || by.set(r[1], []).get(r[1])).push(r); }
     const first = rs => sectionVerse(parse(rs[0][0])) || '0';
     let ids = [...by.keys()].filter(id => match(id, q)).sort((a, z) => first(by.get(a)).localeCompare(first(by.get(z)),undefined,{numeric:true}) || (insOf(a).n || 0) - (insOf(z).n || 0));
-    if (!hs.length) { body.innerHTML = `<p class="muted">${esc(t('Zu diesem Abschnitt ist hier nichts verzeichnet.'))}</p><p><button type="button" class="wholeBtn inCat">${esc(t('Alle Inschriften'))}</button></p>`; return; }
+    if (!hs.length) { body.innerHTML = backHtml() + `<p class="muted">${esc(t('Zu diesem Abschnitt ist hier nichts verzeichnet.'))}</p><p><button type="button" class="wholeBtn inCat">${esc(t('Alle Inschriften'))}</button></p>`; return; }
     const arts = new Map(); for (const id of ids) { const a = insOf(id).a; if (a) arts.set(a, (arts.get(a) || 0) + 1); }
     if (art && !arts.has(art)) art = '';
     if (art) ids = ids.filter(id => insOf(id).a === art);
@@ -210,7 +222,7 @@ function create(host) {
     // oben die Inschriften und Papyri; Einleitungen der Editionen und Forschungsliteratur getrennt und zugeklappt
     const objs = ids.filter(isObj), intros = ids.filter(id => insOf(id).intro), lit = ids.filter(id => insOf(id).c === 'HLE');
     const part = (xs, label, tip) => xs.length ? `<details class="tuBand inPart"${q || !objs.length ? ' open' : ''}><summary title="${esc(t(tip))}">${esc(t(label))} <small class="muted">${xs.length}</small></summary>${xs.map(id => entryHtml(id, by.get(id))).join('')}</details>` : '';
-    body.innerHTML = `<p class="muted anSum">${esc(t('{} Inschriften und Papyri · {} aus Einleitungen · {} Aufsätze', objs.length, intros.length, lit.length))}</p>` + chips
+    body.innerHTML = backHtml() + `<p class="muted anSum">${esc(t('{} Inschriften und Papyri · {} aus Einleitungen · {} Aufsätze', objs.length, intros.length, lit.length))}</p>` + chips
       + (ids.length ? (objs.length ? objs.map(id => entryHtml(id, by.get(id))).join('') : `<p class="muted">${esc(t('Keine Inschrift und kein Papyrus nennt diesen Abschnitt.'))}</p>`)
         + part(intros, '📖 Aus den Einleitungen der Editionen', 'Die Edition bespricht einen Ort, eine Landschaft oder einen Band und zitiert dabei diese Stelle')
         + part(lit, '📚 Forschungsliteratur (Halakhah in Light of Epigraphy)', 'Aufsätze über Halacha im Licht von Inschriften und Papyri (Baumgarten u. a., 2011)')
@@ -226,8 +238,8 @@ function create(host) {
       return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], ['📚 ' + t('Literatur') + ': ' + BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 1e6 : 0) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
-    body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
-      + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
+    body.innerHTML = backHtml() + `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
+      + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${abbr(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
   }
   // roter Punkt am 🗺-Knopf, wenn ein angezeigter Eintrag einen Fundort hat (die Orte stehen nicht mehr an jedem Eintrag)
   function markMap() { const b = $('#inMap'); if (!b || !data()) return; const on = host.$$('#inBody .inE[data-id]').some(e => insOf(e.dataset.id).g);
@@ -253,7 +265,7 @@ function create(host) {
   if ($('#inscrPanel')) {
     $('#inBtn').onclick = () => { if (!$('#inscrPanel').hidden) { $('#inscrPanel').hidden = true; return; } open(); };
     $('#inClose').onclick = () => { $('#inscrPanel').hidden = true; };
-    $('#inAll').onclick = () => { catalog = !catalog; render(); $('#inscrPanel').scrollTop = 0; };
+    $('#inAll').onclick = () => { pushNav(); catalog = !catalog; $('#inFilter').value = catalog ? qCat : qSec; render(); $('#inscrPanel').scrollTop = 0; };
     // Fundorte der gerade angezeigten Einträge auf der Karte
     $('#inMap').onclick = () => {
       const d = data(); if (!d || !window.__mapOpenSites) return;
@@ -261,7 +273,7 @@ function create(host) {
       for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: x.intro ? o.d : o.d, note: kw(x) }); }
       if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
       for (const v of by.values()) v.n += ' · ' + (v.texts.length === 1 ? t('1 Eintrag') : t('{} Einträge', v.texts.length));
-      window.__mapOpenSites($('#inTitle').textContent, [...by.values()], id => { qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
+      window.__mapOpenSites($('#inTitle').textContent, [...by.values()], id => { pushNav(); qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
     };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
@@ -278,9 +290,10 @@ function create(host) {
         if(v.dataset.v.includes(':')){host.jumpTo(book()+' '+secChap()+':'+v.dataset.v,e.metaKey||e.ctrlKey);return;}
         const ok = host.gotoVerse(+v.dataset.v); v.classList.toggle('dmiss', ok === false);
         if (ok === false) v.title = t('Diese Stelle gibt es in der geöffneten Fassung nicht.'); return; }
-      const ab = e.target.closest('.inArt[data-art]'); if (ab) { if (catalog) { qCat = t(ART[ab.dataset.art] || ab.dataset.art); } else art = art === ab.dataset.art ? '' : ab.dataset.art; render(); return; }
-      if (e.target.closest('.inCat')) { catalog = true; render(); }
-      const go = e.target.closest('.inGo[data-ins]'); if (go) { catalog = true; qCat = go.dataset.ins; render(); $('#inscrPanel').scrollTop = 0; }
+      if (e.target.closest('.inBack')) { popNav(); return; }
+      const ab = e.target.closest('.inArt[data-art]'); if (ab) { if (catalog) { pushNav(); qCat = t(ART[ab.dataset.art] || ab.dataset.art); $('#inFilter').value = qCat; } else art = art === ab.dataset.art ? '' : ab.dataset.art; render(); return; }
+      if (e.target.closest('.inCat')) { pushNav(); catalog = true; render(); }
+      const go = e.target.closest('.inGo[data-ins]'); if (go) { pushNav(); catalog = true; qCat = go.dataset.ins; $('#inFilter').value = qCat; render(); $('#inscrPanel').scrollTop = 0; }
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#inscrPanel').hidden && !$('#inscrPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#inscrPanel').hidden = true; e.stopPropagation(); } }, true);
   }
