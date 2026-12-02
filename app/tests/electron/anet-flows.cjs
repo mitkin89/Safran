@@ -36,6 +36,8 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody .apBox[data-b=anet]:not([hidden]) .anE')",'ANET-Fach im Überblick');
  assert(await js("[...document.querySelectorAll('#apBody .apBox[data-b=anet] .anE')].every(e=>e.textContent.includes('COS'))"),'Einträge mit COS-Nummer');
  assert(await js("!document.querySelector('#anBtn').getClientRects().length"),'ANET-Knopf nicht doppelt in der Leiste');
+ await js("document.querySelector('#apBody .apBox[data-b=anet] .anV[data-v=\"7\"]')?.click()||document.querySelector('#apBody .apBox[data-b=anet] .anV').click()");
+ await waitFor("document.querySelector('#rOut .row.cmtrow')&&!/ganzes Kapitel/.test(document.querySelector('#apTitle').textContent)",'Versnummer im Überblick wählt den Vers');
  await js("document.querySelector('#apBody .apBox[data-b=anet] .apAll').click()");
  await waitFor("!document.querySelector('#anetPanel').hidden",'„alle anzeigen“ öffnet den ANET-Reiter');
  if(process.env.SAFRAN_ANET_CAPTURE){await js("document.querySelector('#rOut .row[data-l=\"7\"] .verse-tool').click()");await js("new Promise(r=>setTimeout(r,300))");fs.writeFileSync(process.env.SAFRAN_ANET_CAPTURE+'-tab.png',(await win.webContents.capturePage()).toPNG());}

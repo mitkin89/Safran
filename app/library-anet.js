@@ -74,15 +74,18 @@ function create(host) {
   $('#anClose').onclick = () => { $('#anetPanel').hidden = true; };
   $('#anWhole').onclick = () => { whole = !whole; render(); };
   $('#anFilter').addEventListener('input', render);
-  $('#anBody').addEventListener('click', e => {
-    const a = e.target.closest('.anV'); if (!a) return;
-    const v = +a.dataset.v; if (!v) return;
+  // Zum Vers springen und ihn auswählen (aus dem Reiter und aus dem Überblick)
+  function gotoVerse(v, before) {
+    v = +v; if (!v) return false;
     const row = host.$$('#rOut .row[data-l]').find(r => host.verseOf(r.dataset.l) === v);
-    if (row) { row.scrollIntoView({ block: 'center' }); row.classList.add('flash'); setTimeout(() => row.classList.remove('flash'), 1200); host.setCmtRow(row.dataset.l); }
-  });
+    if (!row) return false;
+    row.scrollIntoView({ block: 'center' }); row.classList.add('flash'); setTimeout(() => row.classList.remove('flash'), 1200);
+    if (before) before(); host.setCmtRow(row.dataset.l); return true;
+  }
+  $('#anBody').addEventListener('click', e => { const a = e.target.closest('.anV'); if (a) gotoVerse(a.dataset.v); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
   return {
-    open, render, available, overview, load,
+    open, render, available, overview, load, gotoVerse,
     refresh() { syncButton(); if (!$('#anetPanel').hidden) { if (!available()) $('#anetPanel').hidden = true; else render(); } },
     select() { if (!$('#anetPanel').hidden) { if (!whole) render(); else mark(host.verseOf(host.cmtRow)); } },
   };
