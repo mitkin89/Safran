@@ -21,6 +21,7 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("!/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'A verified manuscript no longer has the missing-evidence warning');
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].some(a=>a.dataset.url.includes('cdli.earth/artifacts/'))"),'Exact public catalogue records are linked');
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].every(a=>a.href.startsWith('https://'))"),'Source links are usable HTTPS URLs');
+ assert(await js("[...document.querySelectorAll('#anBody .anSourceGroup > b')].every(b=>!/Koordinatenquelle|Coordinate source/.test(b.textContent))"),'Coordinate source category is hidden while object sources remain available');
  // Individual pin opens just the entry’s findspot.
  await waitFor("document.querySelector('#anBody [data-an-site]')",'Individual findspot pin');
  const pin=await js("JSON.parse(document.querySelector('#anBody [data-an-site]').dataset.anSite)");
@@ -65,6 +66,7 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click();{const f=document.querySelector('#anFilter');f.value='EA 29559';f.dispatchEvent(new Event('input'))}");
  await waitFor("document.querySelector('#anBody [data-tuat-id=\"T2670\"]')",'Egyptian Antiquities inventory');
  assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] [data-an-site]')"),'Egyptian inventory has no invented Amarna pin');
+ assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] .anSources')"),'Entries without a site omit the entire geographic sources section');
  await js("document.querySelector('#anMap').click()");
  await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'No invented Amarna map for Egyptian inventory');
  await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");

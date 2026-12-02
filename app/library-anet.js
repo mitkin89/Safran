@@ -34,7 +34,9 @@ function create(host) {
     return [...by.values()];
   }
   function siteButtons(cosIds=[],tuIds=[]){
-    return textSites(cosIds,tuIds).map(p=>'<button type="button" class="anSite" data-an-site="'+esc(JSON.stringify({n:p.name+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}))+'" title="'+esc(I18N.t('Diesen Fundort auf der Karte zeigen'))+'">📍 '+esc(p.name)+(p.uncertain?' ?':'')+'</button>').join(' ')+siteSources(cosIds,tuIds);
+    const sites=textSites(cosIds,tuIds);
+    if(!sites.length)return '';
+    return sites.map(p=>'<button type="button" class="anSite" data-an-site="'+esc(JSON.stringify({n:p.name+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}))+'" title="'+esc(I18N.t('Diesen Fundort auf der Karte zeigen'))+'">📍 '+esc(p.name)+(p.uncertain?' ?':'')+'</button>').join(' ')+siteSources(cosIds,tuIds);
   }
   function siteSources(cosIds=[],tuIds=[]){
     const data=window.ANET_SITE_SOURCES;if(!data)return '';
@@ -46,9 +48,9 @@ function create(host) {
     if(!entries.length)return '';
     const links=new Map(),priority={findspot:0,edition:1,research:2,coordinates:3};let incomplete=false;
     for(const entry of entries){incomplete ||= !!entry.missing.length;for(const link of entry.links){const old=links.get(link.url);if(!old||priority[link.kind]<priority[old.kind])links.set(link.url,link);}}
-    const headings={findspot:'Fundortnachweis',edition:'Textedition / Katalog',research:'Weitere Literatur',coordinates:'Koordinatenquelle'};
+    const headings={findspot:'Fundortnachweis',edition:'Textedition / Katalog',research:'Weitere Literatur'};
     return '<details class="anSources"><summary>'+esc(I18N.t('Quellen zur Ortszuordnung'))+'</summary>'+(incomplete?'<p class="muted">'+esc(I18N.t('Für mindestens einen Fundort fehlt noch ein konkreter Objekt- oder Katalognachweis. Koordinatenquellen belegen nur den Ort.'))+'</p>':'')+Object.entries(headings).map(([kind,label])=>{
-      const rows=[...links.values()].filter(x=>x.kind===kind);if(!rows.length)return '';
+      const rows=[...links.values()].filter(x=>x.kind===kind).map(x=>({...x,url:window.AnetExternal.current(x.url)}));if(!rows.length)return '';
       return '<div class="anSourceGroup"><b>'+esc(I18N.t(label))+'</b><ul>'+rows.map(x=>'<li><a class="anExt" href="'+esc(x.url)+'" data-url="'+esc(x.url)+'">'+esc(x.label)+' ↗</a>'+(x.provenience?' <small>'+esc(x.provenience)+'</small>':'')+'</li>').join('')+'</ul></div>';
     }).join('')+'</details>';
   }

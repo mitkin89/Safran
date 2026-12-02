@@ -52,3 +52,14 @@ test('Every source opens through the shared main-process policy',()=>{
  for(const u of ['http://cdli.earth/artifacts/1','https://collections.louvre.fr.evil.test/','javascript:alert(1)','https://user:pass@cdli.earth/artifacts/1'])assert.equal(E.allowed(u),false,u);
  assert.equal(E.current('https://www.hethport.uni-wuerzburg.de/hetkonk/hetkonk_abfrage.php?c=321'),'https://hethport.net/hetkonk/hetkonk_abfrage.php?c=321');
 });
+
+
+test('ORACC text shortcuts resolve to their actual subprojects',()=>{
+ const E=require('../anet-external'),base='https://oracc.museum.upenn.edu';
+ for(const [id,project]of [['Q004613','riao/ria5'],['Q004693','riao/ria5'],['Q003455','rinap/rinap1'],['Q006482','rinap/rinap2'],['Q003496','rinap/rinap3'],['Q003710','rinap/rinap5']]){
+  const old=base+'/'+project.split('/')[0]+'/'+id+'/html?x=1#l2',expected=base+'/'+project+'/'+id+'/html?x=1#l2';
+  assert.equal(E.current(old),expected);assert.equal(E.current(expected),expected);
+ }
+ for(const path of ['/riao/Q999999/','/rinap/','/nimrud/','/riao/ria5/Q004613/'])assert.equal(E.current(base+path),base+path);
+ assert.equal(E.current('https://evil.test/riao/Q004613/'),'https://evil.test/riao/Q004613/');
+});
