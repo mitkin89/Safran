@@ -2,7 +2,7 @@
 // Läuft in Node (Tests: tests/integration/reference-parsing.cjs) und als <script> in der Oberfläche (window.Refs).
 (function () {
 'use strict';
-const normT = x => String(x).toLowerCase().replace(/[.\s]+/g, ' ').trim();
+const normT = x => String(x).toLowerCase().replace(/[.\s]+/g, ' ').trim().replace(/^bereishit rabbah\b/, 'bereshit rabbah'); // ältere Sefaria-Schreibung (Themen)
 const rowVerse = lab => { const m = String(lab || '').match(/^(\d+)/); return m ? +m[1] : null; };
 const noteId = (g, sk, row) => `${g.key}|${sk}|${row}`;
 // „1-5, 9“ -> { set: Set{1..5,9}, vs: "1–5, 9" }
