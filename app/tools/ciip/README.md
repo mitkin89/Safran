@@ -12,9 +12,13 @@ Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die di
 - **CPJ I–III** (Tcherikover/Fuks): kein rabbinisches Register; die Stellen aus den Prolegomena (nach Thema, mit Seite) und aus
   den Kommentaren zu CPJ 138, 143, 144, 421, 473, 479, 519 von Hand.
 - **CPJ IV** (Hacham/Ilan 2020): von Hand aus dem Register „Rabbinic literature“ (16 Stellen zu 12 Dokumenten).
+- **IJO II** (Ameling): kein rabbinisches Register; zwei Inschriften (II 14, 229) und elf Themen der Kapitel-Einleitungen von Hand.
+  IJO I nennt keine rabbinischen Stellen.
 - **JIWE I–II** (Noy): kein Stellenregister; die fünf Stellen in den Kommentaren von Hand (JIWE I 7, 121; II 561, 588).
 - **Halakhah in Light of Epigraphy** (2011): Aufsatzband ohne Register; `build.py` liest `hle.txt` und ordnet jede
   Stelle über die Seitenzahl dem Beitrag zu (Seitenanfänge aus dem Inhaltsverzeichnis), je Beitrag und Stelle einmal.
+
+Jeruschalmi-Stellen mit Blatt (Venedig = Krotoschin) werden über `app/yerushalmi-pages.js` in Kapitel:Halacha umgesetzt.
 
 Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
 Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Kapitel), Midrasch `Bereshit Rabbah a:b` usw.
@@ -27,4 +31,4 @@ Von Hand nachgebessert (in `build.py`, Abschnitt „Korrekturen“): Fußnoten a
 Inschrift zugeschlagen wurden, Inschriften, deren Kopf nicht erkannt wurde (CIIP 2779, 2807), und ein Literaturtitel.
 Zu jedem Eintrag ein eigenes Stichwort (deutsch und englisch), worum es bei der Parallele geht (`KW`).
 
-Stand: 474 Verweise (427 verlinkt) zu 132 Einträgen: CIIP (Inschriften und Orts-Einleitungen), JIGRE, CPJ I–IV (Papyri und Prolegomena-Themen), JIWE, 14 Beiträge aus HLE.
+Stand: 498 Verweise (469 verlinkt) zu 146 Einträgen: CIIP, JIGRE, CPJ I–IV, IJO II, JIWE, 14 Beiträge aus HLE.

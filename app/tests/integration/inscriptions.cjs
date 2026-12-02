@@ -35,6 +35,11 @@ assert.strictEqual(Object.values(D.ins).filter(x => x.c === 'CPJ' && !x.intro &&
 assert.ok(D.refs.some(r => r[1] === 'CPJ I Prol. D' && r[0] === 'Tosefta Ketubot 4:9' && r[3] === 30));
 assert.ok(D.refs.some(r => r[1] === 'CPJ 421' && r[0] === 'Mishnah Kiddushin 4:2'));
 
+// IJO II und Jeruschalmi nach Blatt (Venedig) über yerushalmi-pages.js
+assert.ok(D.refs.some(r => r[1] === 'IJO II 14' && r[0] === 'Pirkei Avot 6:2'));
+assert.ok(D.refs.some(r => r[2] === 'jSota 19a' && r[0] === 'Jerusalem Talmud Sotah 3:4'));
+assert.ok(D.refs.some(r => r[2] === 'j. Yebamoth 15a' && r[0] === 'Jerusalem Talmud Yevamot 15:3'));
+
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Moed Katan 3:8-9'))), { book: 'Mishnah Moed Katan', a: '3', b: 8, b2: 9 });

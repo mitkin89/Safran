@@ -20,7 +20,7 @@ def mk(col,t,l):
   a,b,fol=int(m.group(1)),int(m.group(2)),m.group(3)
   if col=='B': return None,True
   if col=='Y':
-    if a>12: return None,True
+    if a>24: return None,True
     if fol or b>20: return 'Jerusalem Talmud '+tr+' '+str(a),True   # nur Kapitel sicher
     return 'Jerusalem Talmud '+tr+' '+f'{a}:{b}',True
   if col=='M': return ('Pirkei Avot' if tr=='Pirkei Avot' else 'Mishnah '+tr)+f' {a}:{b}',True
@@ -212,6 +212,7 @@ KW={
 'CIIP IV/1 Einl. Gezer (Gazara)':('Land Gezer unter Johannes Hyrkanos','Land of Gezer under John Hyrcanus'),
 'CIIP IV/1 Einl. Emmaus (Nicopolis, mod. ῾Imwas)':('Emmaus in rabbinischen Erzählungen','Emmaus in rabbinic narratives'),
 'CIIP IV/1 Einl. Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)':('Bet Guvrin in der rabbinischen Literatur','Beth Guvrin in rabbinic literature'),
+'CIIP IV/1 Einl. Bethlehem (Bet Leḥem)':('Gruß mit dem Gottesnamen (Boas in Betlehem)','Greeting with the divine name (Boaz in Bethlehem)'),
 'CIIP IV/1 Einl. Hebron (Kiriath Arba, Mamre)':('Grab Adams in Hebron','Tomb of Adam at Hebron'),
 'CIIP V/1 Einl. Gischala (Gush Ḥalav)':('Gusch Chalav in der rabbinischen Literatur','Gush Ḥalav in rabbinic literature'),
 'CIIP 6141':('Name Peraḥja','Name Peraḥiah'),
@@ -288,6 +289,19 @@ KW={
 'CPJ I Prol. H':('Hebräischer Papyrus zum Ritual des Versöhnungstags','Hebrew papyrus on the Day of Atonement ritual'),
 'CPJ I Prol. I':('Fragen der Alexandriner an palästinische Rabbinen','Questions of the Alexandrians to Palestinian rabbis'),
 'CPJ I Prol. J':('Dekalog im Tempel (Papyrus Nash)','Decalogue in the Temple (Nash Papyrus)'),
+'IJO II 14':('Torastudium als Pflicht aller (philomathēs)','Torah study required of all (philomathēs)'),
+'IJO II 229':('Anteil an der kommenden Welt','A share in the world to come'),
+'IJO II Einl. A':('Exil, damit Proselyten hinzukommen','Exile so that proselytes may join'),
+'IJO II Einl. B':('Juden behielten in Ägypten ihre Namen','Jews kept their names in Egypt'),
+'IJO II Einl. C':('Synagoge der Alexandriner in Jerusalem','Synagogue of the Alexandrians in Jerusalem'),
+'IJO II Einl. D':('„Asia“ im Midrasch','“Asia” in the midrash'),
+'IJO II Einl. E':('Rabbi Meir in Asia','Rabbi Meir in Asia'),
+'IJO II Einl. F':('Der Archisynagogos','The archisynagogos'),
+'IJO II Einl. G':('Resch Lakisch bei den Lydern','Resh Lakish among the Lydians'),
+'IJO II Einl. H':('Aschkenas = Asia','Ashkenaz = Asia'),
+'IJO II Einl. I':('Galatien im Talmud','Galatia in the Talmud'),
+'IJO II Einl. J':('Wein und Wasser Phrygiens','Wine and waters of Phrygia'),
+'IJO II Einl. K':('Kalenden (Neujahrsfest)','Kalendae (New Year festival)'),
 }
 # ---- JIWE (Noy, Jewish Inscriptions of Western Europe I–II): kein Stellenregister, die wenigen Stellen von Hand ----
 JIWE={'JIWE I 7':dict(c='JIWE',vol='I',n=7,site='Aquileia',title='Grabinschrift (?), lateinisch',title_en='Epitaph (?); Latin',date='1. Jh. v. Chr.',date_en='1st c. BCE',page=11),
@@ -344,6 +358,29 @@ for raw,ref,n in [('Tos. Meg. iv. 15','Tosefta Megillah 4:15',138),('Semahoth xi
   ('M. Arakhin ix. 6','Mishnah Arakhin 9:6',473),('J. Megillah 70a',None,473),('Tos. Kid. ii. 2','Tosefta Kiddushin 2:2',479),('Tos. Baba Bathra xi. 13','Tosefta Bava Batra 11:13',479),
   ('Midrash Echa Rabbati, Introduction no. 17',None,519)]:
   addref(f'CPJ {n}',raw,ref,True)
+# ---- IJO I–III (Noy/Panayotov/Bloedhorn, Ameling, Noy/Bloedhorn 2004): kein rabbinisches Register; IJO I ohne Stellen, IJO II von Hand ----
+INS['IJO II 14']=dict(c='IJO',vol='II',n=14,site='Aphrodisias',site_en='Aphrodisias',title='Spenderliste mit Gottesfürchtigen',title_en='List of donors including God-fearers',date='',date_en='',page=88)
+INS['IJO II 229']=dict(c='IJO',vol='II',n=229,site='Kilikien',site_en='Cilicia',title='Sarkophag der Jüdin (?) Prokla',title_en='Sarcophagus of Prokla, a Jewess (?)',date='',date_en='',page=497)
+addref('IJO II 14','mAb. 6, 2','Pirkei Avot 6:2',True); REFS[-1]['page']=88
+addref('IJO II 229','Mischna Sanhedrin 10, 1','Mishnah Sanhedrin 10:1',True); REFS[-1]['page']=497
+IJOT={'A':('Einleitung','Introduction','Exil, damit Proselyten hinzukommen','Exile so that proselytes may join'),
+ 'B':('Einleitung','Introduction','Juden behielten in Ägypten ihre Namen','Jews kept their names in Egypt'),
+ 'C':('Jüdische Diaspora','Jewish diaspora','Synagoge der Alexandriner in Jerusalem','Synagogue of the Alexandrians in Jerusalem'),
+ 'D':('Jüdische Diaspora','Jewish diaspora','„Asia“ im Midrasch','“Asia” in the midrash'),
+ 'E':('Jüdische Diaspora','Jewish diaspora','Rabbi Meir in Asia','Rabbi Meir in Asia'),
+ 'F':('Asia','Asia','Der Archisynagogos','The archisynagogos'),
+ 'G':('Lydien','Lydia','Resch Lakisch verkauft sich an die Lyder','Resh Lakish sells himself to the Lydians'),
+ 'H':('Pontus und Bithynien','Pontus and Bithynia','Aschkenas = Asia (Askania)','Ashkenaz = Asia (Askania)'),
+ 'I':('Galatien','Galatia','Galatien im Talmud','Galatia in the Talmud'),
+ 'J':('Phrygien','Phrygia','Wein von Perugitha und Wasser von Diomsit','Wine of Perugitha and waters of Diomsit'),
+ 'K':('Phrygien','Phrygia','Kalenden (Neujahrsfest)','Kalendae (New Year festival)')}
+for k,(si,si_en,tp,tp_en) in IJOT.items(): INS[f'IJO II Einl. {k}']=dict(c='IJO',intro=True,vol='II',site=si,site_en=si_en,title=tp,title_en=tp_en)
+for raw,ref,k,pg in [('bT Pes 87 b','Pesachim 87b','A',27),('LevR 32, 5','Vayikra Rabbah 32:5','B',14),('pT Meg 3, 6','Jerusalem Talmud Megillah 3','C',35),
+  ('Midr Sifre Dtn 356','Sifrei Devarim 356','D',36),('Tos. Meg 2, 5','Tosefta Megillah 2:5','E',36),('bT Meg 18 b','Megillah 18b','E',36),('pT Meg 4, 1','Jerusalem Talmud Megillah 4:1','E',36),
+  ('GenR 36, 8','Bereshit Rabbah 36:8','E',36),('bT Sanh 26 a','Sanhedrin 26a','E',36),('M Joma 7, 1','Mishnah Yoma 7:1','F',39),('Tos. Meg 4, 21','Tosefta Megillah 4:21','F',39),
+  ('bT Git 47 a','Gittin 47a','G',198),('pT Meg 1, 1','Jerusalem Talmud Megillah 1:1','H',321),('bT Joma 10 a','Yoma 10a','H',321),
+  ('jT Kilaim 7, 1','Jerusalem Talmud Kilayim 7:1','I',335),('jT Hallah 3, 1','Jerusalem Talmud Challah 3:1','I',335),('bT Schab 147 b','Shabbat 147b','J',342),('mAZ 1, 3','Mishnah Avodah Zarah 1:3','K',421)]:
+  addref(f'IJO II Einl. {k}',raw,ref,True); REFS[-1]['page']=pg
 # ---- Halakhah in Light of Epigraphy (Baumgarten/Eshel/Katzoff/Tzoref 2011): rabbinische Stellen je Beitrag ----
 CH=[(17,'Benovitz'),(27,'Noam'),(43,'Regev'),(65,'Schiffman'),(81,'Shemesh'),(103,'Eshel'),(155,'Fraade'),(175,'Friedman'),(185,'Goodblatt'),(205,'Adler'),(231,'Ben David'),(241,'Ilan'),(255,'Safrai'),(283,'Stiebel'),(9999,'')]
 pages=open(os.path.join(SRC,'hle.txt'),encoding='utf8').read().split('\f')
@@ -408,6 +445,28 @@ for o in out:
   k=('HLE '+o['ch'],o['ref'] or o['raw'])
   if k in seenH: continue
   seenH.add(k); addref('HLE '+o['ch'],o['raw'],o['ref'],True); REFS[-1]['page']=o['page']
+# ---- Jeruschalmi nach Blatt (Venedig = Krotoschin): über yerushalmi-pages.js in Kapitel:Halacha (Guggenheimer/Sefaria) ----
+_yp=open(os.path.join(HERE,'../../yerushalmi-pages.js'),encoding='utf8').read()
+YP=json.loads(_yp[_yp.index('{',_yp.index('const D')):_yp.index('};',_yp.index('const D'))+1])
+YRX=re.compile(r"(?:\b[yjJ]\.?\s?|yT\s|J\.T\.\s|T\.J\.\s|Palestinian Talmud\s|Jerusalem Talmud\s|j\s|y\s)((?:Bava |Baba |Avodah |Abodah |Moed |Rosh |Ma.aser |['‘’ʿ])?[A-Z][A-Za-z‘’ʿ']{1,12})\.?,?\s?(?:([IVXivx]+|\d{1,2})[\s.,:]+(?:\d{1,2}[\s.,:]+)?)?(\d{1,3})\s?([a-d])\b")
+def jt_folio(raw):
+  m=YRX.search(raw)
+  if not m: return None
+  tr=TR.get(key(m.group(1)))
+  if not tr or tr not in YP: return None
+  ch=m.group(2); ch=ROM.get(ch.upper()) if ch and ch.upper() in ROM else (int(ch) if ch else None)
+  v=YP[tr].get(m.group(3)+m.group(4))
+  if not v: return None
+  starts=v.split()
+  st=next((x for x in starts if ch and int(x.split(':')[0])==ch),starts[0])
+  k,h=st.split(':')[:2]
+  return f'Jerusalem Talmud {tr} {k}:{h}'
+nf=0
+for r in REFS:
+  if r['ref'] and not (r['ref'].startswith('Jerusalem Talmud') and ':' not in r['ref'].split()[-1]): continue
+  x=jt_folio(r['raw'])
+  if x: r['ref']=x; nf+=1
+print('Jeruschalmi-Blätter aufgelöst:',nf)
 used={r['ins'] for r in REFS}
 INS={k:v for k,v in INS.items() if k in used}
 print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
@@ -422,9 +481,9 @@ if miss: print('ohne Stichwort:',miss)
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
-  elif v['c'] in ('JIWE','CPJ') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
+  elif v['c'] in ('JIWE','CPJ','IJO') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
   elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
-  elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}))
+  elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
   if k in KW: ins[k]['k'],ins[k]['k_en']=KW[k]
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}

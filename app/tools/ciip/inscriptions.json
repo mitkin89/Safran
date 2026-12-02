@@ -548,6 +548,14 @@
    "k": "Emmaus in rabbinischen Erzählungen",
    "k_en": "Emmaus in rabbinic narratives"
   },
+  "CIIP IV/1 Einl. Bethlehem (Bet Leḥem)": {
+   "c": "CIIP",
+   "intro": 1,
+   "vol": "IV/1",
+   "site": "Bethlehem (Bet Leḥem)",
+   "k": "Gruß mit dem Gottesnamen (Boas in Betlehem)",
+   "k_en": "Greeting with the divine name (Boaz in Bethlehem)"
+  },
   "CIIP IV/1 Einl. Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)": {
    "c": "CIIP",
    "intro": 1,
@@ -1281,6 +1289,155 @@
    "k": "Dekalog im Tempel (Papyrus Nash)",
    "k_en": "Decalogue in the Temple (Nash Papyrus)"
   },
+  "IJO II 14": {
+   "c": "IJO",
+   "n": 14,
+   "vol": "II",
+   "site": "Aphrodisias",
+   "site_en": "Aphrodisias",
+   "t": "Spenderliste mit Gottesfürchtigen",
+   "t_en": "List of donors including God-fearers",
+   "date": "",
+   "date_en": "",
+   "p": 88,
+   "k": "Torastudium als Pflicht aller (philomathēs)",
+   "k_en": "Torah study required of all (philomathēs)"
+  },
+  "IJO II 229": {
+   "c": "IJO",
+   "n": 229,
+   "vol": "II",
+   "site": "Kilikien",
+   "site_en": "Cilicia",
+   "t": "Sarkophag der Jüdin (?) Prokla",
+   "t_en": "Sarcophagus of Prokla, a Jewess (?)",
+   "date": "",
+   "date_en": "",
+   "p": 497,
+   "k": "Anteil an der kommenden Welt",
+   "k_en": "A share in the world to come"
+  },
+  "IJO II Einl. A": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Einleitung",
+   "t": "Exil, damit Proselyten hinzukommen",
+   "t_en": "Exile so that proselytes may join",
+   "site_en": "Introduction",
+   "k": "Exil, damit Proselyten hinzukommen",
+   "k_en": "Exile so that proselytes may join"
+  },
+  "IJO II Einl. B": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Einleitung",
+   "t": "Juden behielten in Ägypten ihre Namen",
+   "t_en": "Jews kept their names in Egypt",
+   "site_en": "Introduction",
+   "k": "Juden behielten in Ägypten ihre Namen",
+   "k_en": "Jews kept their names in Egypt"
+  },
+  "IJO II Einl. C": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Jüdische Diaspora",
+   "t": "Synagoge der Alexandriner in Jerusalem",
+   "t_en": "Synagogue of the Alexandrians in Jerusalem",
+   "site_en": "Jewish diaspora",
+   "k": "Synagoge der Alexandriner in Jerusalem",
+   "k_en": "Synagogue of the Alexandrians in Jerusalem"
+  },
+  "IJO II Einl. D": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Jüdische Diaspora",
+   "t": "„Asia“ im Midrasch",
+   "t_en": "“Asia” in the midrash",
+   "site_en": "Jewish diaspora",
+   "k": "„Asia“ im Midrasch",
+   "k_en": "“Asia” in the midrash"
+  },
+  "IJO II Einl. E": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Jüdische Diaspora",
+   "t": "Rabbi Meir in Asia",
+   "t_en": "Rabbi Meir in Asia",
+   "site_en": "Jewish diaspora",
+   "k": "Rabbi Meir in Asia",
+   "k_en": "Rabbi Meir in Asia"
+  },
+  "IJO II Einl. F": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Asia",
+   "t": "Der Archisynagogos",
+   "t_en": "The archisynagogos",
+   "site_en": "Asia",
+   "k": "Der Archisynagogos",
+   "k_en": "The archisynagogos"
+  },
+  "IJO II Einl. G": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Lydien",
+   "t": "Resch Lakisch verkauft sich an die Lyder",
+   "t_en": "Resh Lakish sells himself to the Lydians",
+   "site_en": "Lydia",
+   "k": "Resch Lakisch bei den Lydern",
+   "k_en": "Resh Lakish among the Lydians"
+  },
+  "IJO II Einl. H": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Pontus und Bithynien",
+   "t": "Aschkenas = Asia (Askania)",
+   "t_en": "Ashkenaz = Asia (Askania)",
+   "site_en": "Pontus and Bithynia",
+   "k": "Aschkenas = Asia",
+   "k_en": "Ashkenaz = Asia"
+  },
+  "IJO II Einl. I": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Galatien",
+   "t": "Galatien im Talmud",
+   "t_en": "Galatia in the Talmud",
+   "site_en": "Galatia",
+   "k": "Galatien im Talmud",
+   "k_en": "Galatia in the Talmud"
+  },
+  "IJO II Einl. J": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Phrygien",
+   "t": "Wein von Perugitha und Wasser von Diomsit",
+   "t_en": "Wine of Perugitha and waters of Diomsit",
+   "site_en": "Phrygia",
+   "k": "Wein und Wasser Phrygiens",
+   "k_en": "Wine and waters of Phrygia"
+  },
+  "IJO II Einl. K": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "II",
+   "site": "Phrygien",
+   "t": "Kalenden (Neujahrsfest)",
+   "t_en": "Kalendae (New Year festival)",
+   "site_en": "Phrygia",
+   "k": "Kalenden (Neujahrsfest)",
+   "k_en": "Kalendae (New Year festival)"
+  },
   "HLE Benovitz": {
    "c": "HLE",
    "au": "Moshe Benovitz",
@@ -1510,7 +1667,7 @@
    304
   ],
   [
-   null,
+   "Jerusalem Talmud Shabbat 16:2",
    "CIIP 282",
    "yShab. 16,2, 15d",
    304
@@ -1534,7 +1691,7 @@
    367
   ],
   [
-   null,
+   "Jerusalem Talmud Taanit 4:2",
    "CIIP 368",
    "yTaan 68a",
    389
@@ -1648,7 +1805,7 @@
    606
   ],
   [
-   null,
+   "Jerusalem Talmud Kiddushin 3:5",
    "CIIP 621",
    "yKidd. 64b",
    626
@@ -1852,13 +2009,13 @@
    108
   ],
   [
-   null,
+   "Jerusalem Talmud Sotah 3:4",
    "CIIP 2322",
    "jSota 19a",
    258
   ],
   [
-   null,
+   "Jerusalem Talmud Nedarim 3:9",
    "CIIP 2322",
    "jNed. 38b",
    258
@@ -1906,6 +2063,12 @@
    34
   ],
   [
+   "Jerusalem Talmud Berakhot 1:1",
+   "CIIP IV/1 Einl. Lydda (Diospolis, Georgioupolis, mod. Lod)",
+   "J.T. Berakhot I 3a",
+   80
+  ],
+  [
    "Nazir 52a",
    "CIIP IV/1 Einl. Lydda (Diospolis, Georgioupolis, mod. Lod)",
    "T. Nazir 52a",
@@ -1930,7 +2093,7 @@
    81
   ],
   [
-   "Jerusalem Talmud Beitzah 3",
+   "Jerusalem Talmud Beitzah 3:1",
    "CIIP IV/1 Einl. Lydda (Diospolis, Georgioupolis, mod. Lod)",
    "J.T. Betzah III 62a",
    81
@@ -2008,7 +2171,13 @@
    446
   ],
   [
-   null,
+   "Mishnah Berakhot 9:5",
+   "CIIP IV/1 Einl. Bethlehem (Bet Leḥem)",
+   "M.Berakhot 9,5",
+   637
+  ],
+  [
+   "Jerusalem Talmud Sheviit 8:5",
    "CIIP IV/1 Einl. Eleutheropolis (Beit Jibrin, mod. Beit Guvrin)",
    "y. Shebi’ith 38b",
    891
@@ -2032,13 +2201,13 @@
    1308
   ],
   [
-   null,
+   "Jerusalem Talmud Nedarim 6:8",
    "CIIP 3870",
    "yNed. 40a",
    1417
   ],
   [
-   null,
+   "Jerusalem Talmud Sanhedrin 1:2",
    "CIIP 3870",
    "ySan. 19a",
    1417
@@ -2146,6 +2315,12 @@
    709
   ],
   [
+   "Berakhot 8a",
+   "CIIP V/1 Einl. Tiberias",
+   "bBerakhot 8a",
+   711
+  ],
+  [
    "Jerusalem Talmud Eruvin 5:1",
    "CIIP 6671",
    "y.Erubin 5,1, 22b",
@@ -2164,7 +2339,7 @@
    860
   ],
   [
-   null,
+   "Jerusalem Talmud Shabbat 16:7",
    "CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)",
    "y.Shabbat 16,7",
    860
@@ -2174,6 +2349,12 @@
    "CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)",
    "b.Shabbat 16,121",
    860
+  ],
+  [
+   "Yevamot 159a",
+   "CIIP V/1 Einl. Sepphoris (Diocaesarea, mod. Zippori)",
+   "b.Yebamot 159a",
+   861
   ],
   [
    "Jerusalem Talmud Pesachim 4",
@@ -2212,7 +2393,7 @@
    866
   ],
   [
-   null,
+   "Jerusalem Talmud Megillah 1:1",
    "CIIP V/1 Einl. Beth Yeraḥ (Philoteria)",
    "y.Megilah 70a",
    1026
@@ -2236,13 +2417,13 @@
    1026
   ],
   [
-   null,
+   "Jerusalem Talmud Sotah 3:4",
    "CIIP 7105",
    "jSota 19a",
    1211
   ],
   [
-   null,
+   "Jerusalem Talmud Nedarim 3:9",
    "CIIP 7105",
    "jNed. 38b",
    1211
@@ -2392,7 +2573,7 @@
    null
   ],
   [
-   "Jerusalem Talmud Yoma 3",
+   "Jerusalem Talmud Yoma 3:9",
    "JIGRE 133",
    "Palestinian Talmud Yoma iii 41b",
    null
@@ -2554,13 +2735,13 @@
    null
   ],
   [
-   null,
+   "Jerusalem Talmud Berakhot 3:5",
    "CPJ 544",
    "yBerakhot 6d",
    null
   ],
   [
-   null,
+   "Jerusalem Talmud Kiddushin 1:2",
    "CPJ 589",
    "yQiddushin 59c",
    null
@@ -2602,7 +2783,7 @@
    32
   ],
   [
-   "Jerusalem Talmud Ketubot 2",
+   "Jerusalem Talmud Ketubot 2:6",
    "CPJ I Prol. A",
    "j. Kethuboth 2.26d",
    32
@@ -2644,7 +2825,7 @@
    30
   ],
   [
-   null,
+   "Jerusalem Talmud Yevamot 15:3",
    "CPJ I Prol. D",
    "j. Yebamoth 15a",
    30
@@ -2746,13 +2927,13 @@
    105
   ],
   [
-   "Jerusalem Talmud Yevamot 7",
+   "Jerusalem Talmud Yevamot 7:3",
    "CPJ I Prol. I",
    "j. Yebamoth 7. 8b",
    105
   ],
   [
-   "Jerusalem Talmud Ketubot 4",
+   "Jerusalem Talmud Ketubot 4:4",
    "CPJ I Prol. I",
    "j. Kethuboth 4. 28d",
    105
@@ -2764,7 +2945,7 @@
    105
   ],
   [
-   "Jerusalem Talmud Eruvin 3",
+   "Jerusalem Talmud Eruvin 3:8",
    "CPJ I Prol. I",
    "J. 'Erubin 3. 21c",
    105
@@ -2776,7 +2957,7 @@
    105
   ],
   [
-   "Jerusalem Talmud Berakhot 1",
+   "Jerusalem Talmud Berakhot 1:4",
    "CPJ I Prol. J",
    "J. Berakhoth 1. 3c",
    107
@@ -2842,7 +3023,7 @@
    null
   ],
   [
-   null,
+   "Jerusalem Talmud Megillah 1:1",
    "CPJ 473",
    "J. Megillah 70a",
    null
@@ -2864,6 +3045,126 @@
    "CPJ 519",
    "Midrash Echa Rabbati, Introduction no. 17",
    null
+  ],
+  [
+   "Pirkei Avot 6:2",
+   "IJO II 14",
+   "mAb. 6, 2",
+   88
+  ],
+  [
+   "Mishnah Sanhedrin 10:1",
+   "IJO II 229",
+   "Mischna Sanhedrin 10, 1",
+   497
+  ],
+  [
+   "Pesachim 87b",
+   "IJO II Einl. A",
+   "bT Pes 87 b",
+   27
+  ],
+  [
+   "Vayikra Rabbah 32:5",
+   "IJO II Einl. B",
+   "LevR 32, 5",
+   14
+  ],
+  [
+   "Jerusalem Talmud Megillah 3",
+   "IJO II Einl. C",
+   "pT Meg 3, 6",
+   35
+  ],
+  [
+   "Sifrei Devarim 356",
+   "IJO II Einl. D",
+   "Midr Sifre Dtn 356",
+   36
+  ],
+  [
+   "Tosefta Megillah 2:5",
+   "IJO II Einl. E",
+   "Tos. Meg 2, 5",
+   36
+  ],
+  [
+   "Megillah 18b",
+   "IJO II Einl. E",
+   "bT Meg 18 b",
+   36
+  ],
+  [
+   "Jerusalem Talmud Megillah 4:1",
+   "IJO II Einl. E",
+   "pT Meg 4, 1",
+   36
+  ],
+  [
+   "Bereshit Rabbah 36:8",
+   "IJO II Einl. E",
+   "GenR 36, 8",
+   36
+  ],
+  [
+   "Sanhedrin 26a",
+   "IJO II Einl. E",
+   "bT Sanh 26 a",
+   36
+  ],
+  [
+   "Mishnah Yoma 7:1",
+   "IJO II Einl. F",
+   "M Joma 7, 1",
+   39
+  ],
+  [
+   "Tosefta Megillah 4:21",
+   "IJO II Einl. F",
+   "Tos. Meg 4, 21",
+   39
+  ],
+  [
+   "Gittin 47a",
+   "IJO II Einl. G",
+   "bT Git 47 a",
+   198
+  ],
+  [
+   "Jerusalem Talmud Megillah 1:1",
+   "IJO II Einl. H",
+   "pT Meg 1, 1",
+   321
+  ],
+  [
+   "Yoma 10a",
+   "IJO II Einl. H",
+   "bT Joma 10 a",
+   321
+  ],
+  [
+   "Jerusalem Talmud Kilayim 7:1",
+   "IJO II Einl. I",
+   "jT Kilaim 7, 1",
+   335
+  ],
+  [
+   "Jerusalem Talmud Challah 3:1",
+   "IJO II Einl. I",
+   "jT Hallah 3, 1",
+   335
+  ],
+  [
+   "Shabbat 147b",
+   "IJO II Einl. J",
+   "bT Schab 147 b",
+   342
+  ],
+  [
+   "Mishnah Avodah Zarah 1:3",
+   "IJO II Einl. K",
+   "mAZ 1, 3",
+   421
   ],
   [
    "Sukkah 44b",
@@ -4150,7 +4451,7 @@
    286
   ],
   [
-   null,
+   "Jerusalem Talmud Challah 4:4",
    "HLE Stiebel",
    "yHallah 60b",
    286
@@ -4216,7 +4517,7 @@
    293
   ],
   [
-   null,
+   "Jerusalem Talmud Bava Batra 13:2",
    "HLE Stiebel",
    "yBB 13:2",
    293
