@@ -3465,7 +3465,8 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 #anetPanel .lhead #anTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .anSum { font-size: 12px; margin: 0 0 8px; }
 .anE { padding: 6px 8px; margin: 0 -8px 2px; border-radius: 6px; line-height: 1.4; }
-.anE.cur { background: color-mix(in srgb, var(--accent, #6aa0ff) 16%, transparent); }
+.anE.cur { background: color-mix(in srgb, var(--accent, #6aa0ff) 20%, transparent); box-shadow: inset 3px 0 0 var(--accent, #6aa0ff); }
+.anE.cur.wide { background: color-mix(in srgb, var(--accent, #6aa0ff) 7%, transparent); box-shadow: inset 2px 0 0 color-mix(in srgb, var(--accent, #6aa0ff) 50%, transparent); }
 .anE .anV { display: inline-block; min-width: 2.2em; font-variant-numeric: tabular-nums; color: var(--accent, #6aa0ff); cursor: pointer; }
 .anE .anT { font-size: .88em; color: var(--muted, #9aa0a6); }
 .anE .anT b { color: var(--fg, inherit); font-weight: 600; }
@@ -3486,3 +3487,28 @@ details.tuBand { margin: 0 0 4px; }
 details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #anAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
 #anetPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }
+
+/* ANET: Zeilenaufbau mit fester Versspalte, Stichwort oben */
+.anE .anH { display: grid; grid-template-columns: 3.6em 1fr; gap: 0 .3em; align-items: baseline; }
+.anE .anH.nov { display: block; }
+.anE .anVs { font-variant-numeric: tabular-nums; }
+.anE .anVs .anV { min-width: 0; }
+.anE:not(.nv) > .anT, .anE:not(.nv) > .anW, .anE:not(.nv) > .anTu { padding-inline-start: calc(3.6em + .3em); }
+.anE .anS2 { font-weight: 600; }
+.anE .anH .anA, .anChips .anA { font: inherit; font-size: .8em; padding: 0 6px; border: 1px solid var(--line); border-radius: 8px; background: none; color: inherit; cursor: pointer; white-space: nowrap; }
+.anA.on { background: var(--accent, #6aa0ff); color: var(--bg, #111); border-color: transparent; }
+.anChips { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 8px; }
+.anChips .anA small { opacity: .65; }
+.anCp { font-size: .8em; padding: 0 5px; background: none; border: 1px solid transparent; color: var(--muted, #9aa0a6); cursor: pointer; }
+.anCp:hover { border-color: var(--line); color: inherit; }
+.anGrp { display: flex; gap: 4px; align-items: center; margin: -2px 0 8px; font-size: .85em; }
+.anGrp[hidden] { display: none; }
+.anGrp button { padding: 1px 9px; border-radius: 999px; }
+.anGrp button.on, #anHelp.on { background: var(--accent, #6aa0ff); color: var(--bg, #111); border-color: transparent; }
+.anVline { font-size: .85em; margin: -4px 0 8px; }
+.anLeg { font-size: .82em; border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; margin: 0 0 10px; }
+.anLeg div + div { margin-top: 3px; }
+.anG { border-top: 1px solid var(--line); padding-top: 6px; margin-top: 6px; }
+.anG .anGH { font-size: .92em; margin-bottom: 2px; }
+.anE .anTuRef, .anCos, .anBib, .anBack { cursor: pointer; color: var(--accent, #6aa0ff); text-decoration: none; }
+.anE .anTuRef:hover, .anCos:hover, .anBib:hover { text-decoration: underline; }

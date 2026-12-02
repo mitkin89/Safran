@@ -6,8 +6,9 @@ window.LibraryAnet = (() => {
 'use strict';
 const ROMAN = ['', 'I', 'II', 'III', 'IV'];
 function create(host) {
-  const $ = s => host.$(s), esc = s => host.esc(s);
-  let loading = null, cur = { key: '', verse: null }, whole = true, scrolled = '', catalog = false;
+  const $ = s => host.$(s), $$ = s => host.$$(s), esc = s => host.esc(s);
+  let loading = null, cur = { key: '', verse: null }, whole = true, scrolled = '', catalog = false, cosView = '', art = '', qChap = '', qCat = '', legend = false, grp = 'vers';
+  try { grp = localStorage.getItem('anGroup') === 'text' ? 'text' : 'vers'; } catch { /* ohne Speicher */ }
   const TANAKH = new Set('Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,I Samuel,II Samuel,I Kings,II Kings,Isaiah,Jeremiah,Ezekiel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Psalms,Proverbs,Job,Song of Songs,Ruth,Lamentations,Ecclesiastes,Esther,Daniel,Ezra,Nehemiah,I Chronicles,II Chronicles'.split(','));
   const data = () => (window.ANET_DATA && window.TUAT_DATA) ? window.ANET_DATA : null;
   const tuat = () => window.TUAT_DATA || { t: {}, c: {}, r: {} };
@@ -28,83 +29,157 @@ function create(host) {
   function entries(key, v) { const d = data(); if (!d) return null; return (d.refs[key] || []).filter(e => covers(e, v)); }
   const docOf = id => (data()?.docs[id]) || ['', '', '', '', '', 0];
   const verseLabel = e => e[0] === 0 ? I18N.t('ganzes Kapitel') : e[1] === 999 ? I18N.t('ab V. {}', e[0]) : e[1] > e[0] ? `${e[0]}–${e[1]}` : String(e[0]);
-  function where(e) { // „COS I, S. 243 · Rand b (rechts) · CTA 1 (ii ?-13)“
-    const d = docOf(e[2]);
-    return [`COS ${ROMAN[d[5]] || ''}, ${I18N.t('S. {}', e[3])}`, e[4] ? I18N.t('Rand {}', e[4]) + (e[5] && e[5] !== 'Einleitung' ? ` (${I18N.t(e[5])})` : '') : '', e[5] === 'Einleitung' ? I18N.t('Einleitung') : '', e[6]].filter(Boolean).join(' · ');
+  // Sprachen und Bände verständlich machen
+  const LANG_DE = { Akkadian: 'Akkadisch', Sumerian: 'Sumerisch', 'West Semitic': 'Westsemitisch', Egyptian: 'Ägyptisch', Mari: 'Mari', Hittite: 'Hethitisch', Anatolian: 'Anatolisch' };
+  const langName = l => (I18N.lang === 'de' ? LANG_DE[l] : '') || l;
+  const VOL = ['', 'Canonical Compositions', 'Monumental Inscriptions', 'Archival Documents', 'Supplements'];
+  const marke = m => !m || m === 'keine' ? '' : m; // „keine“ = der Randverweis nennt keine Stelle im Text
+  const markeText = m => { m = marke(m); const n = /^\((\d+)\)$/.exec(m); return n ? I18N.t('Stelle {}', n[1]) : m; };
+  // Fundstelle als Teile mit Erklärung beim Darüberfahren; where() liefert dieselbe Angabe als Text (zum Kopieren)
+  function whereParts(e) {
+    const d = docOf(e[2]), out = [];
+    out.push([`COS ${ROMAN[d[5]] || ''}, ${I18N.t('S. {}', e[3])}`, I18N.t('The Context of Scripture, Bd. {}: {}', ROMAN[d[5]] || '?', VOL[d[5]] || '')]);
+    if (e[4]) out.push([I18N.t('Rand {}', e[4]) + (e[5] && e[5] !== 'Einleitung' ? ` (${I18N.t(e[5])})` : ''), I18N.t('Randverweis „{}“ auf dieser COS-Seite', e[4]) + (e[5] === 'rechts' ? ', ' + I18N.t('rechte Randspalte') : e[5] === 'links' ? ', ' + I18N.t('linke Randspalte') : '')]);
+    if (e[5] === 'Einleitung') out.push([I18N.t('Einleitung'), I18N.t('Verweis in der Einleitung zum Text')]);
+    if (marke(e[6])) out.push([markeText(e[6]), /^\(\d+\)$/.test(e[6]) ? I18N.t('Abschnitt bzw. Zeile im COS-Text') : I18N.t('Stelle im Originaltext (Tafel, Kolumne, Zeile)')]);
+    return out;
   }
+  const where = e => whereParts(e).map(x => x[0]).join(' · ');
+  const whereHtml = e => whereParts(e).map(([t, tip]) => `<span title="${esc(tip)}">${esc(t)}</span>`).join(' · ');
   // TUAT: Fundstelle eines Textes („TUAT III/4, S. 646“) und Link zur Hethitologie-Konkordanz bei CTH-Nummern
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
   // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
   const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de)\//;
   const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
-  function tuLine(cos) { // „deutsch: TUAT III/4, S. 646 (Das akkadische Gilgamesch-Epos)“
-    const xs = (tuat().c[cos] || []).map(([id, part]) => { const t = tuText(id); return t ? `<span class="anTuRef" title="${esc(t[2])}${t[3] ? ' · ' + esc(t[3]) : ''}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</span>${extLinks(t) ? ' ' + extLinks(t) : ''}` : ''; }).filter(Boolean);
+  const tuSeries = b => /^TUAT\.NF/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Neue Folge') : /^TUAT EL/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Ergänzungslieferung') : I18N.t('Texte aus der Umwelt des Alten Testaments');
+    const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
+  function tuLine(cos) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog
+    const xs = tuRefs(cos).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2], t[3]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</a>${extLinks(t) ? ' ' + extLinks(t) : ''}`);
     return xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '';
   }
   // TUAT-Erwähnungen eines Kapitels: [v1, v2, Text-ID, Seite, Anm.]
   function tuEntries(key, v) { return (tuat().r[key] || []).filter(e => covers(e, v)); }
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
-    return `<div class="anE tuE" data-v="${e[0]}" data-b="${e[1]}"><div class="anT">${verse ? `<a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a> ` : ''}<b>${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></div>`
-      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}</div>${extLinks(t) ? `<div class="anW tuExt">${extLinks(t)}</div>` : ''}</div>`;
+    return `<div class="anE tuE${verse ? '' : ' nv'}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></span></div>`
+      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
-    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b>${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
-      + `<div class="anW muted">${esc([t[3], t[4], t[6], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
+    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
+      + `<div class="anW muted">${esc([t[3], t[4], t[6]].filter(Boolean).join(' · '))}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
+  }
+  // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
+  let rev = null;
+  const revIndex = () => { if (rev) return rev; rev = new Map(); for (const [key, arr] of Object.entries(data().refs)) for (const e of arr) (rev.get(e[2]) || rev.set(e[2], []).get(e[2])).push([key, e]); return rev; };
+  const bookDe = title => I18N.lang === 'de' && host.deNames ? (host.deNames(title).split(' / ')[0] || title) : title;
+  const refLabel = (key, e) => { const sp = key.lastIndexOf(' '); return `${bookDe(key.slice(0, sp))} ${key.slice(sp + 1)}${e[0] ? (I18N.lang === 'de' ? ',' : ':') + verseLabel(e) : ''}`; };
+  function renderCosRefs(cos) {
+    const d = docOf(cos), xs = revIndex().get(cos) || [];
+    $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
+    $('#anBody').innerHTML = `<p><a class="anBack">← ${esc(I18N.t('Zurück'))}</a></p><div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
+      + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
+      + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(e[7] || '')}</span>${e[8] ? ` <span class="anA">${esc(e[8])}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
   // „Alle Texte“: Katalog von TUAT und TUAT.NF, nach Band gruppiert; mit Filter als Trefferliste
   function renderCatalog() {
-    const body = $('#anBody'), q = ($('#anFilter').value || '').trim().toLowerCase();
+    if (cosView) return renderCosRefs(cosView);
+    const body = $('#anBody'), q = qCat.toLowerCase();
     $('#anTitle').textContent = I18N.t('TUAT · Alle Texte'); $('#anWhole').hidden = true;
     const ids = Object.keys(tuat().t);
     if (q) {
-      const hit = ids.filter(id => { const t = tuText(id); return [t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' ')].join(' ').toLowerCase().includes(q); });
+      const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return [t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), tuWhere(t)].join(' ').toLowerCase().includes(q); });
       body.innerHTML = `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', hit.length))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (hit.length ? hit.slice(0, 400).map(catItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
     const bands = []; for (const id of ids) { const b = tuText(id)[0]; if (!bands.length || bands[bands.length - 1][0] !== b) bands.push([b, []]); bands[bands.length - 1][1].push(id); }
     body.innerHTML = `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length))}</p>`
-      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b>${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
+      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
     body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', bands[+d.dataset.i][1].map(catItem).join('')); } }));
   }
-  // Ein Eintrag als HTML: COS-Nummer und Titel, Stichwort, Art, Fundstelle, ANET
-  function item(e, { verse = true } = {}) {
-    const d = docOf(e[2]), anet = d[3] ? `ANET ${d[3]}` : '';
-    return `<div class="anE" data-v="${e[0]}" data-b="${e[1]}"><div class="anT">${verse ? `<a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a> ` : ''}<b>COS ${esc(e[2])}</b> <span class="anDoc" dir="auto">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(d[1])}</small>` : ''}</div>`
-      + `<div class="anS">${esc(e[7] || '')}${e[8] ? ` <span class="anA">${esc(e[8])}</span>` : ''}</div>`
-      + `<div class="anW muted">${esc(where(e))}${anet ? ` · <span title="${esc(d[4] || '')}">${esc(anet)}</span>` : ''}</div>${tuLine(e[2])}</div>`;
+  // Gleiche Einträge mit verschiedenen Versen zusammenfassen: { e, vs: [[v1, v2], …] }
+  function merge(list) { const m = new Map(); for (const e of list) { const k = e.slice(2).join('|'); const g = m.get(k); if (g) g.vs.push([e[0], e[1]]); else m.set(k, { e, vs: [[e[0], e[1]]] }); } return [...m.values()]; }
+  const vsAttr = vs => vs.map(r => r[0] + '-' + r[1]).join(',');
+  const vsHtml = vs => vs.map(r => `<a class="anV" data-v="${r[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(r))}</a>`).join('<span class="muted">. </span>');
+  // Zitat zum Kopieren: „1 Mose 41,8 – COS 2.155 (The Cylinders of Gudea), COS II, S. 420, Rand f; ANET 268-269; TUAT.NF 7, S. 9“
+  function cite(key, m) {
+    const d = docOf(m.e[2]), sp = key.lastIndexOf(' ');
+    const vs = m.vs.map(r => r[0] ? verseLabel(r) : '').filter(Boolean).join('. ');
+    const bib = `${bookDe(key.slice(0, sp))} ${key.slice(sp + 1)}${vs ? (I18N.lang === 'de' ? ',' : ':') + vs : ''}`;
+    return `${bib} – COS ${m.e[2]} (${d[0]}), ${where(m.e).replace(/ · /g, ', ')}${d[3] ? '; ANET ' + d[3] : ''}${tuRefs(m.e[2]).map(([t]) => '; ' + tuWhere(t)).join('')}`;
   }
+  const head = (m, cp) => `<span class="anS2">${esc(m.e[7] || '')}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(m.e[8])}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
+  const docLine = (id) => { const d = docOf(id); return `<b>COS ${esc(id)}</b> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
+  const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
+  // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
+  function itemM(m, { verse = true, key = '' } = {}) {
+    const an = anetHtml(m.e[2]);
+    return `<div class="anE${verse ? '' : ' nv'}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
+      + `<div class="anT">${docLine(m.e[2])}</div><div class="anW muted">${whereHtml(m.e)}${an ? ' · ' + an : ''}</div>${tuLine(m.e[2])}</div>`;
+  }
+  const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
+  // Nach Text: Kopf je COS-Text, darunter seine Verse
+  function groupHtml(ms, key) {
+    const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
+    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG"><div class="anT anGH">${docLine(id)}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
+      + xs.map(m => `<div class="anE anSub" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
+  }
+  const LEGEND = () => `<div class="anLeg muted">${[
+    ['COS I–IV', I18N.t('The Context of Scripture (Hallo/Younger), Bd. I Canonical Compositions, II Monumental Inscriptions, III Archival Documents, IV Supplements')],
+    [I18N.t('Rand b (rechts)'), I18N.t('Randverweis b in der rechten Randspalte der COS-Seite; COS druckt dort die Bibelstellen')],
+    [I18N.t('Stelle 4'), I18N.t('Abschnitt bzw. Zeile im COS-Text; „Cyl. A i.15-21“ u. ä. = Stelle im Originaltext (Zylinder/Tafel, Kolumne, Zeile)')],
+    ['ANET', I18N.t('Pritchard, Ancient Near Eastern Texts, Seiten nach der Konkordanz')],
+    ['TUAT, TUAT.NF, TUAT EL', I18N.t('Texte aus der Umwelt des Alten Testaments; Neue Folge; Ergänzungslieferung – wo der Text deutsch steht (Auszug = nur teilweise)')],
+    [I18N.t('Motiv, Wort, …'), I18N.t('Art des Bezugs; Klick filtert')],
+  ].map(([k, t]) => `<div><b>${esc(k)}</b> – ${esc(t)}</div>`).join('')}</div>`;
   function available() { return !!chapterKey(); }
   function syncButton() { const b = $('#anBtn'); if (b) b.hidden = !available(); }
   function render() {
     const panel = $('#anetPanel'); if (!panel || panel.hidden) return;
-    const key = chapterKey(), body = $('#anBody'), title = $('#anTitle');
+    const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
     $('#anAll').classList.toggle('on', catalog); $('#anAll').textContent = I18N.t(catalog ? 'Zum Kapitel' : 'Alle Texte');
+    fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, TUAT III/4, Römer, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
+    if (fi.value !== (catalog ? qCat : qChap)) fi.value = catalog ? qCat : qChap;
+    $('#anGrp').hidden = catalog;
+    $$('#anGrp button').forEach(b => b.classList.toggle('on', b.dataset.grp === grp));
     if (catalog) { if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; } renderCatalog(); return; }
     if (!key) { title.textContent = 'ANET'; body.innerHTML = `<p class="muted">${esc(I18N.t('Öffne ein Buch des Tanach.'))}</p>`; return; }
     if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
-    const q = ($('#anFilter').value || '').trim().toLowerCase();
+    const q = qChap.toLowerCase();
     let list = entries(key, only ? v : null), tlist = tuEntries(key, only ? v : null);
-    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], e[6], d[0], d[1], d[2], d[3], d[4], ...(tuat().c[e[2]] || []).map(([id]) => (tuText(id) || []).slice(0, 4).join(' '))].join(' ').toLowerCase().includes(q); });
+    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
     if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], t[3], t[4], 'tuat'].join(' ').toLowerCase().includes(q); });
-    const bookName = I18N.lang === 'de' && host.deNames ? (host.deNames(host.view.group.title).split(' / ')[0] || host.view.group.title) : host.view.group.title;
-    title.textContent = `ANET · ${bookName} ${key.split(' ').pop()}${only ? (I18N.lang === 'de' ? ',' : ':') + v : ''}`;
+    const arts = new Map(); for (const e of list) if (e[8]) arts.set(e[8], (arts.get(e[8]) || 0) + 1);
+    if (art && !arts.has(art)) art = '';
+    if (art) list = list.filter(e => e[8] === art);
+    title.textContent = `ANET · ${bookDe(host.view.group.title)} ${key.split(' ').pop()}${only ? (I18N.lang === 'de' ? ',' : ':') + v : ''}`;
     const wb = $('#anWhole'); wb.hidden = v == null; wb.textContent = I18N.t(only ? 'Ganzes Kapitel' : 'Nur V. {}', v ?? ''); wb.title = I18N.t(only ? 'Alle Parallelen des Kapitels zeigen' : 'Nur die Parallelen dieses Verses zeigen');
-    const tuHtml = tlist.length ? `<h4 class="tuHead">${esc(I18N.t('Erwähnungen in TUAT'))} <small class="muted">${esc(I18N.t('Bibelstellen, die TUAT/TUAT.NF in Einleitung oder Anmerkung nennt'))}</small></h4>` + tlist.map(e => tuItem(e)).join('') : '';
-    if (!list.length && !tlist.length) { body.innerHTML = `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; return; }
-    const n = list.length, docsN = new Set(list.map(e => e[2])).size;
-    body.innerHTML = (list.length ? `<p class="muted anSum">${esc(I18N.t('{} Verweise auf {} Texte · Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz', n, docsN))}</p>`
-      + list.map(e => item(e)).join('') : `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
+    const tuHtml = tlist.length && !art ? `<h4 class="tuHead">${esc(I18N.t('Erwähnungen in TUAT'))} <small class="muted">${esc(I18N.t('Bibelstellen, die TUAT/TUAT.NF in Einleitung oder Anmerkung nennt'))}</small></h4>` + tlist.map(e => tuItem(e)).join('') : '';
+    const ms = merge(list), docsN = new Set(list.map(e => e[2])).size;
+    const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(k)} <small>${c}</small></button>`).join('')}${art ? `<button type="button" class="anA" data-art="" title="${esc(I18N.t('Filter aufheben'))}">✕</button>` : ''}</div>` : '';
+    const sum = `<p class="muted anSum" title="${esc(I18N.t('Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz, deutsche Fundstellen in TUAT/TUAT.NF'))}">${esc(I18N.t(docsN === 1 ? '{} Verweise · {} Text' : '{} Verweise · {} Texte', ms.length, docsN))}</p>`;
+    const vline = `<p class="anVline muted" id="anVline"></p>`;
+    if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; return; }
+    body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : ms.map(m => itemM(m, { key })).join('')) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
     mark(v);
   }
-  // Einträge des gewählten Verses hervorheben und (einmal pro Vers) in den Blick holen
+  // Einträge des gewählten Verses hervorheben (weite Bereiche schwächer) und (einmal pro Vers) in den Blick holen
+  const ranges = el => (el.dataset.vs || '').split(',').filter(Boolean).map(x => x.split('-').map(Number));
   function mark(v) {
-    let first = null;
-    for (const el of document.querySelectorAll('#anBody .anE')) { const a = +el.dataset.v, b = +el.dataset.b, hit = v != null && a > 0 && a <= v && v <= b; el.classList.toggle('cur', hit); if (hit && !first) first = el; }
+    let first = null, n = 0, exact = 0;
+    for (const el of document.querySelectorAll('#anBody .anE[data-vs]')) {
+      const rs = ranges(el), hits = v == null ? [] : rs.filter(([a, b]) => a > 0 && a <= v && v <= b), hit = hits.length > 0;
+      const wide = hit && hits.every(([a, b]) => b - a > 5);
+      el.classList.toggle('cur', hit); el.classList.toggle('wide', wide);
+      if (hit && !el.classList.contains('tuE')) { n++; if (!wide) exact++; }
+      if (hit && !wide && !first) first = el;
+    }
+    const vl = $('#anVline');
+    if (vl) vl.textContent = v == null ? I18N.t('Vers im Text anklicken, um seine Parallelen hervorzuheben.') : !n ? I18N.t('V. {}: keine Parallele', v) : exact === n ? I18N.t('V. {}: {} Parallelen', v, n) : I18N.t('V. {}: {} Parallelen, davon {} in weiten Bereichen', v, n, n - exact);
     const sig = chapterKey() + '|' + v;
     if (first && scrolled !== sig) { scrolled = sig; first.scrollIntoView({ block: 'nearest' }); }
   }
@@ -120,8 +195,10 @@ function create(host) {
   $('#anBtn').onclick = () => { if (!$('#anetPanel').hidden) { $('#anetPanel').hidden = true; return; } open(); };
   $('#anClose').onclick = () => { $('#anetPanel').hidden = true; };
   $('#anWhole').onclick = () => { whole = !whole; render(); };
-  $('#anAll').onclick = () => { catalog = !catalog; $('#anFilter').value = ''; render(); };
-  $('#anFilter').addEventListener('input', render);
+  $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; render(); };
+  $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
+  $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });
+  $('#anGrp').addEventListener('click', e => { const b = e.target.closest('button[data-grp]'); if (!b) return; grp = b.dataset.grp; try { localStorage.setItem('anGroup', grp); } catch { /* ohne Speicher */ } render(); });
   // Schriftgröße der Leiste (bleibt gespeichert)
   let fs = 1; try { fs = +localStorage.getItem('anFontSize') || 1; } catch { /* ohne Speicher */ }
   const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('anFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#anBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };
@@ -138,7 +215,13 @@ function create(host) {
   }
   $('#anBody').addEventListener('click', e => {
     const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(x.dataset.url); return; }
-    const a = e.target.closest('.anV'); if (a) gotoVerse(a.dataset.v);
+    const a = e.target.closest('.anV'); if (a) { gotoVerse(a.dataset.v); return; }
+    const ar = e.target.closest('button.anA[data-art]'); if (ar) { art = art === ar.dataset.art ? '' : ar.dataset.art; render(); return; }
+    const cp = e.target.closest('.anCp'); if (cp) { navigator.clipboard.writeText(cp.dataset.cp).then(() => { cp.textContent = '✓'; setTimeout(() => { cp.textContent = '⧉'; }, 1200); }, () => {}); return; }
+    const tu = e.target.closest('.anTuRef[data-tu]'); if (tu) { const t = tuText(tu.dataset.tu); if (t) { catalog = true; cosView = ''; qCat = tuWhere(t); render(); $('#anetPanel').scrollTop = 0; } return; }
+    const co = e.target.closest('.anCos'); if (co) { catalog = true; cosView = co.dataset.cos; render(); $('#anetPanel').scrollTop = 0; return; }
+    if (e.target.closest('.anBack')) { cosView = ''; render(); return; }
+    const bi = e.target.closest('.anBib'); if (bi) { const key = bi.dataset.key, v = +bi.dataset.v; catalog = false; cosView = ''; Promise.resolve(host.jumpTo(key + (v ? ':' + v : ''), e.metaKey || e.ctrlKey)).then(() => setTimeout(() => render(), 200)); }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
   return {

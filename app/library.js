@@ -1987,6 +1987,7 @@
     verseOf: l => linksUI.verseOf(l),
     setCmtRow: l => setCmtRow(l),
     apSoon: () => apSoon(),
+    jumpTo: (r, nt) => jumpTo(r, nt),
   });
   // end-reader-module:anet
   // end-reader-module:map

@@ -489,8 +489,9 @@
   </aside>
 
   <aside id="anetPanel" hidden>
-    <div class="lhead"><b id="anTitle">ANET</b><button id="anWhole" class="wholeBtn" type="button" hidden></button><button id="anAll" class="wholeBtn" type="button" title="Katalog aller Texte aus TUAT und TUAT.NF">Alle Texte</button><button id="anFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="anFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="anClose" title="Schließen">✕</button></div>
-    <input id="anFilter" placeholder="Filtern (z. B. Gilgamesch, Recht, 1.86, TUAT III/4) …">
+    <div class="lhead"><b id="anTitle">ANET</b><button id="anWhole" class="wholeBtn" type="button" hidden></button><button id="anAll" class="wholeBtn" type="button" title="Katalog aller Texte aus TUAT und TUAT.NF">Alle Texte</button><button id="anHelp" class="anFs" type="button" title="Abkürzungen erklären">?</button><button id="anFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="anFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="anClose" title="Schließen">✕</button></div>
+    <input id="anFilter" type="search" placeholder="Filtern (z. B. Gilgamesch, Recht, 1.86, TUAT III/4) …">
+    <div id="anGrp" class="anGrp"><span class="muted">Ordnen:</span> <button type="button" data-grp="vers" title="Ein Eintrag je Vers in der Reihenfolge des Kapitels">nach Vers</button><button type="button" data-grp="text" title="Jeder COS-Text einmal, darunter seine Verse">nach Text</button></div>
     <div id="anBody"></div>
   </aside>
 
