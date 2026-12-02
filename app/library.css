@@ -3541,13 +3541,25 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #inAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
 #inscrPanel .anW a[data-ref] { cursor: pointer; color: var(--accent, #6aa0ff); }
 .apBox .ent.inscr .inKw { font-weight: 600; margin-top: .3em; }
-#inscrPanel .inX .inGo { cursor: pointer; color: var(--accent, #6aa0ff); }
+#inscrPanel .inGo { cursor: pointer; color: var(--accent, #6aa0ff); }
 
 .anSite { font:inherit; font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; }
 .anSite:hover { background:var(--card); }
 
 .anSources { margin:6px 0; font-size:.9em; }
 .anSources > summary { cursor:pointer; color:var(--accent); }
+/* kompakter: Ortsnachweise hinter ⓘ, Lesetexte als 📖-Knopf, Kopieren nur beim Darüberfahren */
+.anInfo { display:inline; margin:0; }
+.anInfo > summary { display:inline-block; list-style:none; cursor:pointer; color:var(--muted, #9aa0a6); padding:0 3px; border-radius:6px; }
+.anInfo > summary::-webkit-details-marker { display:none; }
+.anInfo > summary:hover, .anInfo[open] > summary { color:var(--accent); }
+.anInfo[open] { display:block; margin:4px 0 2px; padding:4px 8px; border-left:2px solid var(--line); }
+.anRead { font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; white-space:nowrap; text-decoration:none; }
+.anRead:hover { background:var(--card); }
+.anE .anCp { opacity:0; transition:opacity .1s; }
+.anE:hover .anCp, .anE .anCp:focus-visible { opacity:1; }
+.anE .anT { margin-top:1px; }
+.anE .anW { margin-top:0; }
 .inE .inMore { margin:4px 0 2px; font-size:.88em; }
 .inE .inMore > summary { cursor:pointer; color:var(--accent); }
 .inE .inMore .anW a { cursor:pointer; }
