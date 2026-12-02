@@ -9,7 +9,7 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 This is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
-`reviewed-prefixes.json` records the initial bounded pilots. The source-bound `context-review-*.json` records now cover all **711 existing German source units in Seder Zeraim** (655 Mischnajot and 56 Goldschmidt units), totaling **47,387 German source words** across its eleven tractates. Avot 1:1 remains a separate pilot. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal source reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md` for scope, findings and exact status totals.
+`reviewed-prefixes.json` records the initial bounded pilots. Source-bound `context-review-*.json` records now cover all existing German source units in **Zeraim (711 units, 47,387 words)** and **Moed (1,267 units, 90,013 words)**: 23 tractates, 1,978 source units and 137,400 words altogether. Avot 1:1 remains a separate pilot. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md` and `context-review-moed.md` for precise scope and findings.
 
 An explicit `heRef` handles established differences in section numbering. Groups stay in their original German source unit and reconstruct that source verbatim, but are displayed only at their intended Kaufmann reference. Every foreign target requires `crossUnitSources`, exact target word arrays and a SHA-256 binding checked against the authoritative Kaufmann witness. For example, Goldschmidt's final ship/raft passage in 4:5 is displayed at Kaufmann Berakhot 4:6; it is not falsely reported missing and is not copied into a new German source unit. UI highlighting uses the target unit's own word indices.
 
@@ -32,6 +32,7 @@ node app/tools/mishnah-german/lexical-starts.cjs
 python3 app/tools/mishnah-german/build.py
 node app/tools/mishnah-german/apply-context-reviews.cjs
 node app/tools/mishnah-german/audit-zeraim-context.cjs --require-complete --require-applied
+node app/tools/mishnah-german/audit-moed-context.cjs --require-complete --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
 ```
 
@@ -39,6 +40,6 @@ Only Python's standard library and Node are needed. Temporary API snapshots, cor
 
 ## Current coverage
 
-- hoffmann: 173,264/362,528 German words linked; 656 whole units context-reviewed (655 Zeraim plus Avot1:1); 43,190 German words in reviewed groups.
-- goldschmidt: 73,308/186,226 German words linked; all56 existing Berakhot units context-reviewed; 3,643 German words in reviewed groups.
-- Zeraim specifically: 711/711 source units,47,387 German words examined. Explicit uncertainties remain open. Other sedarim retain automatic candidates.
+- hoffmann: 199,579/362,528 German words linked; 1,337 whole units context-reviewed; 91,731 German words in reviewed groups.
+- goldschmidt: 95,981/186,226 German words linked; 642 whole units context-reviewed; 43,341 German words in reviewed groups.
+- Zeraim and Moed: all 1,978 existing source units examined. Explicit uncertainties and missing counterparts remain documented. Other sedarim retain automatic candidates except the bounded Avot 1:1 pilot.

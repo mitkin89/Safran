@@ -81,7 +81,7 @@ function create(host){
    for(const item of u.contextReview.unrenderedHebrew||[]){const p=document.createElement('p');p.textContent=item.he.map(i=>u.he[i]).join(' ')+' — '+item.reason;details.append(p);}
    txt.append(details);
   }
-  if(versions.length){grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;notice(versions.every(([,v,u])=>u.contextReview)?'Deutsch: im Kontext geprüft · abweichende Lesarten und Übersetzerzusätze sind gesondert ausgewiesen.':'Deutsch: vorläufige Wortzuordnung · punktierte Unterstreichung = maschineller Vorschlag.');}
+  if(versions.length){grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;grid.dataset.mgiTitle=title;notice(versions.every(([,v,u])=>u.contextReview)?'Deutsch: im Kontext geprüft · abweichende Lesarten und Übersetzerzusätze sind gesondert ausgewiesen.':'Deutsch: vorläufige Wortzuordnung · punktierte Unterstreichung = maschineller Vorschlag.');}
  }
  function syncRows(grid){
   if(!grid.classList.contains('mgi-grid'))return;

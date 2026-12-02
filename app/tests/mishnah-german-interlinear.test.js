@@ -69,17 +69,18 @@ test('Numbering differences project only explicitly bound groups and preserve th
  assert.equal(JSON.stringify(v),before,'Projection never rewrites German or Kaufmann source');
 });
 
-test('The whole existing Zeraim German scope has source-bound context reviews',()=>{
+for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')))test('The whole existing '+scope.name+' German scope has source-bound context reviews',()=>{
  const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-catalog.js'),'utf8'),raw);
  const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
  for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
  let units=0,words=0,tractates=0;
- for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===1)){
+ for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===Number(seder))){
   tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
+  const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const k=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K.units;
   for(const v of Object.values(b.versions)){
-   const seen=new Set(),targets=new Set([...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
+   const seen=new Set(),targets=new Set([...Object.keys(k),...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
    for(const target of targets){
-    const projected=M.project(v,target,b.crossUnitSources);if(!projected)continue;
+    const projected=M.project(v,target,b.crossUnitSources);assert(projected,title+' '+target+' Kaufmann unit needs a source review binding');
     for(const g of projected.groups){const id=g.originRef+'|'+g.originGroup;assert(!seen.has(id),'Duplicate German source group');seen.add(id);}
     const accounted=new Set([...projected.groups,...projected.contextReview?.unrenderedHebrew||[]].flatMap(g=>[...g.he,...g.candidateHe||[]]));
     projected.he.forEach((_,i)=>assert(accounted.has(i),title+' '+target+' Kaufmann word '+i+' needs a link, candidate or explicit context finding'));
@@ -94,7 +95,7 @@ test('The whole existing Zeraim German scope has source-bound context reviews',(
    units++;words+=u.text.split(/\s+/).length;
   }
  }
- assert.equal(tractates,11);assert.equal(units,711);assert.equal(words,47387);
+ assert.equal(tractates,scope.titles.length);assert.equal(units,scope.units);assert.equal(words,scope.words);
 });
 
 test('Cross-unit omissions remain visible even without a German word group',()=>{

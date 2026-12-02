@@ -1,0 +1,99 @@
+{
+  "scope": "All existing German main-text units in Seder Moed",
+  "units": 1267,
+  "germanWords": 90013,
+  "contextReviewedUnits": 1267,
+  "reviewedGermanWords": 88239,
+  "mappedGermanWords": 84590,
+  "uncertainGermanWords": 1774,
+  "missing": [],
+  "schemaIssues": [],
+  "unaccountedHebrew": [],
+  "unreviewedHebrewUnits": [],
+  "tractates": [
+    {
+      "title": "Mishnah Shabbat",
+      "units": 271,
+      "reviewed": 271,
+      "words": 18232,
+      "uncertainWords": 292
+    },
+    {
+      "title": "Mishnah Eruvin",
+      "units": 186,
+      "reviewed": 186,
+      "words": 12885,
+      "uncertainWords": 204
+    },
+    {
+      "title": "Mishnah Pesachim",
+      "units": 176,
+      "reviewed": 176,
+      "words": 13045,
+      "uncertainWords": 302
+    },
+    {
+      "title": "Mishnah Shekalim",
+      "units": 52,
+      "reviewed": 52,
+      "words": 4258,
+      "uncertainWords": 39
+    },
+    {
+      "title": "Mishnah Yoma",
+      "units": 116,
+      "reviewed": 116,
+      "words": 9725,
+      "uncertainWords": 431
+    },
+    {
+      "title": "Mishnah Sukkah",
+      "units": 100,
+      "reviewed": 100,
+      "words": 6550,
+      "uncertainWords": 117
+    },
+    {
+      "title": "Mishnah Beitzah",
+      "units": 81,
+      "reviewed": 81,
+      "words": 4714,
+      "uncertainWords": 105
+    },
+    {
+      "title": "Mishnah Rosh Hashanah",
+      "units": 68,
+      "reviewed": 68,
+      "words": 4748,
+      "uncertainWords": 31
+    },
+    {
+      "title": "Mishnah Ta'anit",
+      "units": 66,
+      "reviewed": 66,
+      "words": 5934,
+      "uncertainWords": 184
+    },
+    {
+      "title": "Mishnah Megillah",
+      "units": 64,
+      "reviewed": 64,
+      "words": 4460,
+      "uncertainWords": 23
+    },
+    {
+      "title": "Mishnah Moed Katan",
+      "units": 44,
+      "reviewed": 44,
+      "words": 2458,
+      "uncertainWords": 29
+    },
+    {
+      "title": "Mishnah Chagigah",
+      "units": 43,
+      "reviewed": 43,
+      "words": 3004,
+      "uncertainWords": 17
+    }
+  ]
+}
