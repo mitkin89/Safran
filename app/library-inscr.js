@@ -124,12 +124,11 @@ function create(host) {
   const ART = { name: 'Name', quote: 'Zitat', rabbinic: 'Rabbinisch', history: 'Geschichte', place: 'Ort', priest: 'Priester', magic: 'Amulett/Fluch', word: 'Wort', motif: 'Motiv' };
   let art = '';
   const artBtn = x => x.a ? ` <button type="button" class="anA inArt${art === x.a ? ' on' : ''}" data-art="${esc(x.a)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[x.a] || x.a))}</button>` : '';
-  const siteBtn = x => x.g ? ` <button type="button" class="anSite" data-an-site="${esc(JSON.stringify({ n: tr(x, 'site') || x.site || '', lon: x.g[0], lat: x.g[1] }))}" title="${esc(t('Diesen Fundort auf der Karte zeigen'))}">📍 ${esc((tr(x, 'site') || x.site || '').split(/[(,;]/)[0].trim())}</button>` : '';
   // Kopf: Sigle fett, Titel kursiv, Datierung, Fundort als Knopf zur Karte – wie die COS-Zeile bei ANET
   function docLine(id) {
     const x = insOf(id), o = desc(id);
     const date = x.c !== 'CIIP' && !x.intro ? tr(x, 'date') : '';
-    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}${siteBtn(x)}`;
+    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}`;
   }
   // grau: Band und Seite, wie gedruckt zitiert
   function whereLine(id, here, pg) {
@@ -183,7 +182,11 @@ function create(host) {
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
       + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
   }
-  function render() {
+  // roter Punkt am 🗺-Knopf, wenn ein angezeigter Eintrag einen Fundort hat (die Orte stehen nicht mehr an jedem Eintrag)
+  function markMap() { const b = $('#inMap'); if (!b || !data()) return; const on = host.$$('#inBody .inE[data-id]').some(e => insOf(e.dataset.id).g);
+    b.classList.toggle('hasSites', on); b.title = t(on ? 'Fundorte der angezeigten Einträge auf der Karte zeigen' : 'Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); }
+  function render() { renderBody(); markMap(); }
+  function renderBody() {
     const panel = $('#inscrPanel'); if (!panel || panel.hidden) return;
     const fi = $('#inFilter'), body = $('#inBody');
     $('#inAll').classList.toggle('on', catalog); $('#inAll').textContent = t(catalog ? 'Zum Abschnitt' : 'Alle Inschriften');

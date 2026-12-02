@@ -136,7 +136,8 @@ if (JSDOM) {
   assert.ok(/Synagogen in Jerusalem vor 70/.test(theo.textContent));                 // Stichwort
   assert.ok(/zitiert: bMeg\. 26a/.test(theo.textContent));
   // Aufbau wie bei ANET: Art-Etikett, Fundort-Knopf zur Karte, weitere Stellen zugeklappt, Filter nach Art
-  assert.ok(theo.querySelector('.inArt') && theo.querySelector('.anT .anSite[data-an-site]'));
+  assert.ok(theo.querySelector('.inArt') && !theo.querySelector('.anSite'));                 // Fundort nicht am Eintrag …
+  assert.ok(d.querySelector('#inMap').classList.contains('hasSites'));                       // … sondern als Punkt am Kartenknopf
   assert.ok(!d.querySelector('#inBody .inMore[open]'));
   const chip = d.querySelector('#inBody .anChips .inArt');
   if (chip) { const a = chip.dataset.art; chip.click(); assert.ok([...d.querySelectorAll('#inBody .inE')].every(e => e.querySelector('.inArt')?.dataset.art === a)); d.querySelector('#inBody .anChips .inArt.on').click(); }

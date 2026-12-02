@@ -22,13 +22,9 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].some(a=>a.dataset.url.includes('cdli.earth/artifacts/'))"),'Exact public catalogue records are linked');
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].every(a=>a.href.startsWith('https://'))"),'Source links are usable HTTPS URLs');
  assert(await js("[...document.querySelectorAll('#anBody .anSourceGroup > b')].every(b=>!/Koordinatenquelle|Coordinate source/.test(b.textContent))"),'Coordinate source category is hidden while object sources remain available');
- // Individual pin opens just the entry’s findspot.
- await waitFor("document.querySelector('#anBody [data-an-site]')",'Individual findspot pin');
- const pin=await js("JSON.parse(document.querySelector('#anBody [data-an-site]').dataset.anSite)");
- await js("document.querySelector('#anBody [data-an-site]').click()");
- await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.cur.length===1",'Single entry findspot');
- assert.equal(await js("Object.values(window.__MP.over.siteNames)[0]"),pin.n);
- await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ // Findspots are not repeated on every entry; a red dot on the map button signals that there are places.
+ assert(await js("!document.querySelector('#anBody [data-an-site]')"),'No per-entry findspot chips');
+ await waitFor("document.querySelector('#anMap').classList.contains('hasSites')",'Red dot on the map button');
  // The map uses only rendered entries, de-duplicates COS identities and preserves uncertainty.
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.over?.siteNames",'ANET findspots on map');
@@ -51,21 +47,20 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
  // Museum-number provenance for an independent TUAT text.
  await js("{const f=document.querySelector('#anFilter');f.value='VAT 13719';f.dispatchEvent(new Event('input'))}");
- await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0570\"] [data-an-site]')",'TUAT-only findspot pin');
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0570\"]')&&document.querySelector('#anMap').classList.contains('hasSites')",'TUAT-only findspot: red dot on the map button');
  assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T0570\"]').dataset.cosIds"),'Test text has no COS link');
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Assur/.test(n))",'TUAT-only map selection');
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
  // A specific TUAT witness must not inherit the representative COS findspot.
  await js("{const f=document.querySelector('#anFilter');f.value='BM 47449';f.dispatchEvent(new Event('input'))}");
- await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0797\"] [data-an-site]')",'Specific Dilbat witness');
- assert(await js("[...document.querySelectorAll('#anBody [data-tuat-id=\"T0797\"] [data-an-site]')].every(b=>JSON.parse(b.dataset.anSite).n.includes('Dilbat'))"),'Pin uses manuscript provenance rather than general COS locations');
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0797\"]')&&document.querySelector('#anMap').classList.contains('hasSites')",'Specific Dilbat witness');
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Dilbat/.test(n))",'Dilbat on map');
  assert(await js("Object.values(window.__MP.over.siteNames).every(n=>!/Nineveh|Ninive/.test(n))"),'TUAT-only filter does not include unrelated COS witnesses');
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click();{const f=document.querySelector('#anFilter');f.value='EA 29559';f.dispatchEvent(new Event('input'))}");
  await waitFor("document.querySelector('#anBody [data-tuat-id=\"T2670\"]')",'Egyptian Antiquities inventory');
- assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] [data-an-site]')"),'Egyptian inventory has no invented Amarna pin');
+ await waitFor("!document.querySelector('#anMap').classList.contains('hasSites')",'Egyptian inventory has no invented Amarna site (no red dot)');
  assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] .anSources')"),'Entries without a site omit the entire geographic sources section');
  await js("document.querySelector('#anMap').click()");
  await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'No invented Amarna map for Egyptian inventory');

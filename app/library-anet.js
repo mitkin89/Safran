@@ -33,10 +33,10 @@ function create(host) {
     }
     return [...by.values()];
   }
+  // Fundorte stehen nicht mehr an jedem Eintrag: ein roter Punkt am Kartenknopf oben zeigt, dass es Orte gibt (markMap); hier nur ⓘ und 📖
   function siteButtons(cosIds=[],tuIds=[]){
     const sites=textSites(cosIds,tuIds);
-    if(!sites.length)return readLinks(cosIds,tuIds).trim(); // ohne Fundort: keine Ortsnachweise, Lesetexte bleiben
-    return sites.map(p=>'<button type="button" class="anSite" data-an-site="'+esc(JSON.stringify({n:p.name+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}))+'" title="'+esc(I18N.t('Diesen Fundort auf der Karte zeigen'))+'">📍 '+esc(p.name)+(p.uncertain?' ?':'')+'</button>').join(' ')+siteSources(cosIds,tuIds)+readLinks(cosIds,tuIds);
+    return (sites.length?siteSources(cosIds,tuIds):'')+readLinks(cosIds,tuIds);
   }
   // Lesetexte unter den Nachweisen: nur Links, die zu einem bestimmten Text führen (Übersetzung bzw. Umschrift), als eigener Knopf 📖
   const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/.*\/tr\d+\.htm/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
@@ -228,7 +228,8 @@ function create(host) {
   // Reiter in jedem geöffneten Buch: ohne Bibelkapitel bzw. ohne Verweise im Kapitel öffnet er den Katalog (gezielte Suche)
   function available() { const v = host.view; return !!(v && v.group && !v.sres && v.sections); }
   function syncButton() { const b = $('#anBtn'); if (b) b.hidden = !available(); }
-  function render() {
+  function render() { renderBody(); markMap(); }
+  function renderBody() {
     const panel = $('#anetPanel'); if (!panel || panel.hidden) return;
     const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
     $('#anAll').hidden = !key; // ohne Bibelkapitel gibt es nur den Katalog
@@ -298,6 +299,21 @@ function create(host) {
   $('#anWhole').onclick = () => { whole = !whole; render(); };
   // Fundorte der gerade angezeigten Einträge; TUAT and AOT² share COS identities.
   let sitesLoading=null;
+  // roter Punkt am 🗺-Knopf, wenn ein angezeigter Eintrag einen Fundort hat
+  function visibleIds(){
+    const ids=new Set(),tuIds=new Set();
+    for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
+      if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
+      for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
+    }
+    return [ids,tuIds];
+  }
+  function markMap(){
+    const b=$('#anMap');if(!b||$('#anetPanel').hidden)return;
+    const set=()=>{const [ids,tuIds]=visibleIds(),on=textSites(ids,tuIds).length>0;b.classList.toggle('hasSites',on);b.title=I18N.t(on?'Fundorte der angezeigten Texte auf der Karte zeigen':'Für die angezeigten Texte ist kein Fundort verzeichnet');};
+    if(window.ANET_SITES&&window.TUAT_SITES)return set();
+    Promise.all([window.ANET_SITES||(sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(e=>{sitesLoading=null;throw e;})),window.TUAT_SITES||script('tuat-sites.js',()=>window.TUAT_SITES)]).then(set).catch(()=>{});
+  }
   $('#anMap').onclick=async()=>{
     const button=$('#anMap');if(!data()||!window.__mapOpenSites)return;
     try{
