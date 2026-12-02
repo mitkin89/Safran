@@ -1,0 +1,54 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+module.exports=async({js,waitFor,book,win})=>{
+ await book('Mishnah Berakhot');await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'German Mishnah word proposals');
+ assert(await js("document.querySelector('#rOut .mgi-grid').textContent.includes('Schema')"));
+ assert(await js("document.querySelectorAll('#rOut .mgi-context-review').length>=10"),'both German chapter-one reviews shown');
+ assert(await js("![...document.querySelector('#rOut .mgi-grid').querySelectorAll('.mgi-piece')].some(g=>/verpflichtet/i.test(g.textContent))"),'permission is not linked as obligation');
+ assert(await js("document.querySelector('#rOut').textContent.includes('Erlaubnis')&&document.querySelector('#rOut').textContent.includes('Randnachtrag')"),'context reasons remain visible in details');
+ // Keep one image-pointed Hebrew edition for the interlinear reading layout.
+ for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
+ assert(await js("document.querySelectorAll('#rOut .mgi-grid .mgi-label').length>=2"));
+ await js("document.querySelector('#rOut .mgi-piece').click()");
+ assert(await js("document.querySelector('#rOut .mgi-hit[data-vocalized-word],#rOut .mgi-hit[data-tc-mishnah-word]')"));
+ await js("document.querySelector('#ilBtn').click()");await waitFor("document.querySelector('#ilPop input[value=\"de:goldschmidt\"]')",'German interlinear choices');
+ await js("{const c=document.querySelector('#ilPop input[value=\"de:goldschmidt\"]');c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}));}");
+ await waitFor("!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')",'Goldschmidt disabled independently');
+ assert(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')"));
+ await js("{const c=document.querySelector('#ilPop input[value=\"de:goldschmidt\"]');c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}));}");
+ await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')",'Goldschmidt re-enabled');
+ await js("document.querySelector('#ilBtn').click()");
+ await win.setSize(750,900);await new Promise(r=>setTimeout(r,200));
+ assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.scrollWidth<=g.clientWidth+2)"),'narrow German comparison does not overflow');
+ await win.setSize(1250,900);await new Promise(r=>setTimeout(r,200));
+ fs.writeFileSync('/workspace/exports/mishnah-german-interlinear-preview.png',(await win.webContents.capturePage()).toPNG());
+ await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Hoffmann in a tractate without Goldschmidt');
+ assert.equal(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')"),false);
+ let chapters=0;
+ const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];
+ for(const title of scope.titles){
+  await book(title);await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)})`,title+' German rows');
+  const count=await js("document.querySelectorAll('#rSection option').length");
+  for(let c=0;c<count;c++){
+   await js(`{const s=document.querySelector('#rSection');s.value='${c}';s.dispatchEvent(new Event('change',{bubbles:true}));}`);
+   await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
+   assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' has no unchecked German candidates');
+   assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
+   if(title==='Mishnah Berakhot'&&c===3){
+    assert(await js("!!document.querySelector('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')"),'Gold4:5 tail displays at Kaufmann4:6');
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')].some(g=>g.title.includes('Quellabschnitt 4:5'))"),'source numbering retained');
+   }
+   if(title==='Mishnah Yevamot'&&c===13){
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"14:4\"] .mgi-piece')].some(g=>g.title.includes('Quellabschnitt 14:5'))"),'Yevamot German14:5 displays at real K14:4');
+   }
+   if(title==='Mishnah Sotah'&&c===8){
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"9:2\"] .mgi-piece[data-mgi-version=hoffmann]')].some(g=>g.title.includes('Quellabschnitt 9:4'))"),'Sotah source9:4 displays at actual K9:2');
+    assert(await js("![...document.querySelectorAll('#rOut p.mgi-open')].some(p=>/Kein Kaufmann-Wortbezug.*:\\s*$/.test(p.textContent))"),'No misleading empty missing-K notices');
+   }
+   chapters++;
+  }
+ }
+ assert.equal(chapters,scope.chapters);
+ console.log(scope.name+' German context UI: '+chapters+' chapters in '+scope.titles.length+' tractates passed.');
+ console.log('German Mishnah: both translations, paired highlighting, independent selection, narrow layout and missing-version handling passed.');
+};

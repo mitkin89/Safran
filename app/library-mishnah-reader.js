@@ -9,7 +9,7 @@ function entries(group){
  return [['P','Parma, de Rossi 138'],['C','Cambridge Add. 470.1']].filter(([sig])=>available(group.title).includes(sig)).map(([sig,name])=>({title:group.title,categories:group.cats,heTitle:group.heTitle,kind:'he',language:'Hebrew',rel:prefix(group.title)+sig,versionTitle:name+' · Digital Mishnah',mishnahWitness:sig,bytes:100000}));
 }
 function create(host){
- const {$,esc,getView}=host,adapter=window.LibraryMishnahTextCrit.create(host),tr=s=>window.I18N?.textCrit?.(s)??s;
+ const {$,esc,getView}=host,adapter=window.LibraryMishnahTextCrit.create(host),german=window.MishnahGermanInterlinear?.create(host),tr=s=>window.I18N?.textCrit?.(s)??s;
  let picks=['D','P','C'],generation=0,hover=null,anchor=null,timer=null;
  try{const saved=localStorage.getItem('mishnahReaderWitnessesV2'),p=JSON.parse(saved||localStorage.getItem('mishnahReaderWitnesses')||'null');if(Array.isArray(p))picks=['D','P','C'].filter(s=>p.includes(s)||s==='D'&&!saved);}catch{}
  const comparisonAvailable=title=>[...(available(title).includes('K')?['D']:[]),...available(title).filter(s=>s!=='K')];
@@ -50,6 +50,7 @@ function create(host){
  function labelLines(){
   layoutFrame=null;
   for(const grid of $('#rOut').querySelectorAll('.mci-grid')){
+   german?.syncRows(grid);
    const labels=grid.querySelector('.mci-labels'),columns=grid.querySelector('.mci-columns');if(!labels||!columns||!grid.getBoundingClientRect().width)continue;
    let base=labels.querySelector('.mci-label-set');
    if(!base){base=document.createElement('div');base.className='mci-label-set';base.append(...labels.children);labels.append(base);}
@@ -69,14 +70,14 @@ function create(host){
   const view=getView(),chapter=view.sections[view.idx]?.path?.[0];if(!Number.isInteger(chapter))return;
   if(!preferredViews.has(view)){preferredViews.add(view);const work=readings().find(e=>workingVersion(e.versionTitle));if(work&&!view.selected.has(work.rel)){view.selected.add(work.rel);host.remember();await host.reload(view);return;}}
   const preferred=reading();if(preferred&&hasK()&&!workingVersion(preferred.versionTitle)){view.selected.delete(prefix(view.group.title)+'K');view.selected.add(preferred.rel);host.remember();await host.reload(view);return;}
-  $('#ilBtn').hidden=false;$('#ilBtn').classList.toggle('on',(hasReading()||hasK())&&picks.length>0);$('#bavliIlBtn').hidden=true;
-  const data=await adapter.load(view.group.title),vocalized=new Map();
+  $('#ilBtn').hidden=false;$('#ilBtn').classList.toggle('on',(hasReading()||hasK())&&(picks.length>0||german?.enabled(view.group.title)));$('#bavliIlBtn').hidden=true;
+  const data=await adapter.load(view.group.title),vocalized=new Map(),germanData=await german?.load(view.group.title);
   for(const doc of view.loaded.filter(d=>isReadingEntry(d.entry))){const v=await adapter.loadVocalized(view.group.title,doc.entry.versionTitle);if(v)vocalized.set(doc.entry.rel,v);}
   if(token!==generation||getView()!==view||view.sections[view.idx]?.path?.[0]!==chapter)return;
   for(const cell of $('#rOut').querySelectorAll('.cell[data-rel]')){
    const doc=view.loaded.find(d=>d.entry.rel===cell.dataset.rel),v=vocalized.get(doc?.entry.rel),isReading=!!v&&isReadingEntry(doc?.entry)&&doc.textHash===v.source.textHash&&doc.entry.rel===v.source.rel,sig=isReading?'K':doc?.mishnahWitness;if(!sig)continue;
    const row=cell.closest('.row'),ref=(chapter+1)+':'+row.dataset.l,u=isReading?v.base[ref]:data.witnesses[sig].units[ref],txt=cell.querySelector('.txt');if(!txt||!u&&!(sig==='K'&&data.verses[ref]?.missingBase))continue;
-   if(isReading&&!picks.length){
+   if(isReading&&!picks.length&&!german?.enabled(view.group.title)){
     // The general text sanitizer deliberately removes source-specific wrappers.
     // Rebuild only this labelled source note from validated offsets and escaped
     // text, keeping commentary words bound without broadening that sanitizer.
@@ -104,18 +105,20 @@ function create(host){
    }else{
     txt.innerHTML=adapter.sourceUnit(sig,ref);
    }
+   if(sig==='K')german?.decorate(txt,view.group.title,ref,u,germanData,data.witnesses.K.sha256);
   }
   for(const word of $('#rOut').querySelectorAll('[data-tc-mishnah]')){word.removeAttribute('title');word.setAttribute('aria-label',tr('Wortdetails und Quelle anzeigen'));}
   await host.refreshMorph?.();if(token!==generation)return;
   labelLines();for(const grid of $('#rOut').querySelectorAll('.mci-grid'))observer?.observe(grid);
  }
  function menu(){
-  return '<div class="ilpH">'+esc(tr('Handschriften'))+'</div><label class="ilpR"><input type="checkbox" value="K" '+((hasReading()||hasK())?'checked':'')+'> '+esc(readingLabel(reading()?.versionTitle))+'</label>'+comparisonAvailable(getView()?.group?.title).map(s=>'<label class="ilpR"><input type="checkbox" value="'+s+'" '+(picks.includes(s)?'checked':'')+'> '+name(s)+'</label>').join('')+'<div class="ilpB"><button type="button" data-a="all">'+esc(tr('Alle'))+'</button> <button type="button" data-a="none">'+esc(tr('Keine'))+'</button></div><p class="muted">'+esc(tr(derivedVersion(reading()?.versionTitle)?readingLabel(reading()?.versionTitle)+' · Die Handschriften stehen wortweise darunter. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.':'Die verfügbaren Handschriften stehen wortweise unter der vokalisierten Kaufmann-Lesefassung. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.'))+'</p>';
+  return (german?.menu(getView()?.group?.title)||'')+'<div class="ilpH">'+esc(tr('Handschriften'))+'</div><label class="ilpR"><input type="checkbox" value="K" '+((hasReading()||hasK())?'checked':'')+'> '+esc(readingLabel(reading()?.versionTitle))+'</label>'+comparisonAvailable(getView()?.group?.title).map(s=>'<label class="ilpR"><input type="checkbox" value="'+s+'" '+(picks.includes(s)?'checked':'')+'> '+name(s)+'</label>').join('')+'<div class="ilpB"><button type="button" data-a="all">'+esc(tr('Alle'))+'</button> <button type="button" data-a="none">'+esc(tr('Keine'))+'</button></div><p class="muted">'+esc(tr(derivedVersion(reading()?.versionTitle)?readingLabel(reading()?.versionTitle)+' · Die Handschriften stehen wortweise darunter. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.':'Die verfügbaren Handschriften stehen wortweise unter der vokalisierten Kaufmann-Lesefassung. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.'))+'</p>';
  }
  async function choose(value,on){
   if(!active())return;const view=getView();
-  if(value==='K'){const e=reading(),rel=e?.rel;if(!rel)return;if(on){view.selected.add(rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}else if(view.selected.size>1)view.selected.delete(rel);}
-  else{if(value==='all')picks=comparisonAvailable(view.group.title);else if(value==='none')picks=[];else picks=on?[...new Set([...picks,value])]:picks.filter(s=>s!==value);if(picks.length){const e=reading();if(e)view.selected.add(e.rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}}
+  if(value.startsWith('de:'))german?.choose(value,on,view.group.title);
+  else if(value==='K'){const e=reading(),rel=e?.rel;if(!rel)return;if(on){view.selected.add(rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}else if(view.selected.size>1)view.selected.delete(rel);}
+  else{if(value==='all'||value==='none')german?.choose(value,on,view.group.title);if(value==='all')picks=comparisonAvailable(view.group.title);else if(value==='none')picks=[];else picks=on?[...new Set([...picks,value])]:picks.filter(s=>s!==value);if(picks.length){const e=reading();if(e)view.selected.add(e.rel);if(e&&!workingVersion(e.versionTitle))view.selected.delete(prefix(view.group.title)+'K');}}
   try{localStorage.setItem('mishnahReaderWitnessesV2',JSON.stringify(picks));}catch{}
   host.remember();await host.reload(view);
   if(getView()===view&&!$('#ilPop').hidden)$('#ilPop').innerHTML=menu();

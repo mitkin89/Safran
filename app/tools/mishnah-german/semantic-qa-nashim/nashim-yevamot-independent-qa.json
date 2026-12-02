@@ -1,0 +1,518 @@
+{
+  "reviewer": "Codex",
+  "reviewedOn": "2026-12-02",
+  "mode": "read-only independent semantic QA; only this QA artifact written",
+  "inputs": {
+    "reviewFile": "/workspace/work/Safran-mishnah-german-interlinear/app/tools/mishnah-german/context-review-nashim-yevamot-13-16.json",
+    "reviewFileSha256": "9df2bfabe52442aeb170ba5d8c7f7c8a84c49bb2a38c0bcbc8f919d9b1b7c023",
+    "germanSource": "/workspace/work/Safran-mishnah-german-interlinear/app/mishnah-german/mishnah-yevamot.js",
+    "kSource": "/workspace/work/Safran-mishnah-german-interlinear/app/mishnah-textcrit/mishnah-yevamot.js"
+  },
+  "scope": {
+    "fullSemanticChecks": "Both German versions of 14:4–9 against actual K14:4, six configurations and both death/outcome branches per configuration",
+    "spotchecks": "All14 uncertain groups in the13–16 review; relevant actual K words, German context, and local TEI annotation state",
+    "limits": "Digital sources and TEI only, no facsimile or biblical dictionary; not a fresh full review of every13–16 group"
+  },
+  "caseAlignment": [
+    {
+      "germanRef": "14:4",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        0,
+        39
+      ],
+      "configuration": "one deaf and one hearing brother; both wives hearing sisters",
+      "outcomes": [
+        "deaf brother dies: widow exempt as wife’s sister",
+        "hearing brother dies: surviving deaf brother divorces own wife by get; widow prohibited permanently"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": false,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 11
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": false,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 10
+        }
+      ]
+    },
+    {
+      "germanRef": "14:5",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        40,
+        79
+      ],
+      "configuration": "two hearing brothers; one deaf and one hearing sister-wife",
+      "outcomes": [
+        "husband of deaf wife dies: widow exempt as wife’s sister",
+        "husband of hearing wife dies: survivor divorces own wife by get and releases widow by chaliza"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 11
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 11
+        }
+      ]
+    },
+    {
+      "germanRef": "14:6",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        80,
+        122
+      ],
+      "configuration": "one deaf and one hearing brother; sister-wives respectively deaf and hearing",
+      "outcomes": [
+        "deaf brother/husband of deaf wife dies: widow exempt as wife’s sister",
+        "hearing brother/husband of hearing wife dies: deaf survivor divorces own wife by get; widow prohibited permanently"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 12
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 12
+        }
+      ]
+    },
+    {
+      "germanRef": "14:7",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        123,
+        158
+      ],
+      "configuration": "one deaf and one hearing brother; two unrelated hearing wives",
+      "outcomes": [
+        "deaf brother dies: hearing survivor may perform chaliza or levirate marriage",
+        "hearing brother dies: deaf survivor takes widow and may never divorce her"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 12
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 11
+        }
+      ]
+    },
+    {
+      "germanRef": "14:8",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        159,
+        195
+      ],
+      "configuration": "two hearing brothers; unrelated wives, one deaf and one hearing",
+      "outcomes": [
+        "husband of deaf wife dies: hearing survivor takes widow and may divorce if he wishes",
+        "husband of hearing wife dies: hearing survivor may perform chaliza or levirate marriage"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 13
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 13
+        }
+      ]
+    },
+    {
+      "germanRef": "14:9",
+      "actualKRef": "14:4",
+      "kIndexRangeInclusive": [
+        196,
+        235
+      ],
+      "configuration": "one deaf and one hearing brother; unrelated wives respectively deaf and hearing",
+      "outcomes": [
+        "deaf brother/husband of deaf wife dies: hearing survivor takes widow and may divorce if he wishes",
+        "hearing brother/husband of hearing wife dies: deaf survivor takes widow and may never divorce her"
+      ],
+      "versions": [
+        {
+          "version": "hoffmann",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 13
+        },
+        {
+          "version": "goldschmidt",
+          "verdict": "pass",
+          "exactGermanJoin": true,
+          "allGroupsRetained": true,
+          "explicitCorrectForeignHeRef": true,
+          "allAnchorsWithinCase": true,
+          "entireCaseActivelyCovered": true,
+          "groupCount": 13
+        }
+      ]
+    }
+  ],
+  "teiChecks": {
+    "status": "pass",
+    "details": [
+      "Case2 duplicated תצא משום אחות אשה and repeated death clause are explicitly deleted; active get/chaliza outcome retained.",
+      "Case3 marginal בעל החרשת and overwritten חרש control the spouses and surviving brother correctly.",
+      "Cases4/5 delete אחיות before active נכריות; neither German case is anchored as sisters.",
+      "Individual letter corrections and split אח/יות do not delete active case statements.",
+      "Both never-divorce outcomes retain explicit ואינו מוציא לעולם; optional divorce outcomes retain their distinct positive conditions."
+    ]
+  },
+  "uncertainGroupSpotchecks": [
+    {
+      "version": "hoffmann",
+      "ref": "13:1",
+      "de": "oder sie erklärt die Weigerung und heiratet [sogleich einen Andren].",
+      "candidateHe": [
+        69,
+        70
+      ],
+      "actualKWords": [
+        "ותמאן",
+        "ותינשא"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "literal_source_difference",
+      "reason": "The German introduces an alternative immediate marriage route with oder and [sogleich einen Andren]; K continues after the waiting clause with ותמאן ותינשא. This is more than ordinary clause reordering."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "13:2",
+      "de": "R. Chanina,",
+      "candidateHe": [
+        19,
+        20
+      ],
+      "actualKWords": [
+        "ר'",
+        "חנניה"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K consonants are חנניה, German Chanina/Hanina. This documents the exact name form, without asserting a different historical person."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "13:2",
+      "de": "R. ḤANINA",
+      "candidateHe": [
+        19,
+        20
+      ],
+      "actualKWords": [
+        "ר'",
+        "חנניה"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K consonants are חנניה, German Chanina/Hanina. This documents the exact name form, without asserting a different historical person."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "13:6",
+      "de": "R. Elieser",
+      "candidateHe": [
+        6,
+        7
+      ],
+      "actualKWords": [
+        "ר'",
+        "אלעזר"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K has אלעזר/אלעז׳, whereas German has Elieser/Eliezer. The consonantal name difference remains; no identity conclusion is needed."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "13:6",
+      "de": "R. Elieser",
+      "candidateHe": [
+        16,
+        17
+      ],
+      "actualKWords": [
+        "ר'",
+        "אלעז'"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K has אלעזר/אלעז׳, whereas German has Elieser/Eliezer. The consonantal name difference remains; no identity conclusion is needed."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "13:9",
+      "de": "SO HAT ER DIE MINDERJÄHRIGE UNTAUGLICH GEMACHT;",
+      "candidateHe": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "actualKWords": [
+        "לא",
+        "פסל",
+        "את",
+        "הקטנה"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "literal_source_difference",
+      "reason": "K has explicit לא פסל את הקטנה; Goldschmidt says positively UNTAUGLICH GEMACHT. No correcting add/del affects the negative."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "15:3",
+      "de": "WIE SOLLTEN WIR DEN LEICHTEREN GELDBETRAG NICHT FREIGEBEN!?",
+      "candidateHe": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "actualKWords": [
+        "ולא",
+        "תתירו",
+        "את",
+        "הממון",
+        "הקל"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "grammatical_person_difference_without_legal_reversal",
+      "reason": "German WIR differs from K תתירו addressed to the other school, but both rhetorical questions support release of the lesser monetary claim after release of the graver marriage prohibition. Keeping candidate-only is defensible for exact person alignment; do not describe this as a reversed legal conclusion."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "15:10",
+      "de": "„mein Schwager ist gestorben“,",
+      "candidateHe": [
+        46,
+        47
+      ],
+      "actualKWords": [
+        "מתה",
+        "אחותי"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "literal_source_difference",
+      "reason": "K מתה אחותי says my sister died, while this German occurrence repeats my brother-in-law died. Kinship relation and feminine death form differ explicitly, beyond paraphrase."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "16:2",
+      "de": "R. Elieser",
+      "candidateHe": [
+        55,
+        56
+      ],
+      "actualKWords": [
+        "ר'",
+        "אלעזר"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K has אלעזר/אלעז׳, whereas German has Elieser/Eliezer. The consonantal name difference remains; no identity conclusion is needed."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "16:2",
+      "de": "R. ELIE͑ZER",
+      "candidateHe": [
+        55,
+        56
+      ],
+      "actualKWords": [
+        "ר'",
+        "אלעזר"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "name_form_difference",
+      "reason": "K has אלעזר/אלעז׳, whereas German has Elieser/Eliezer. The consonantal name difference remains; no identity conclusion is needed."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "16:5",
+      "de": "„wir gingen [soeben],",
+      "candidateHe": [
+        17,
+        18,
+        19
+      ],
+      "actualKWords": [
+        "הרי",
+        "אנו",
+        "הולכין"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "temporal_perspective_difference",
+      "reason": "German wir gingen [soeben] is retrospective; הרי אנו הולכין presents the speakers as going. Retaining uncertainty is reasonable, while avoiding an absolute tense claim based on an unvocalized participle alone."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "16:5",
+      "de": "obgleich (nur wenn) er jene Absicht hat,",
+      "candidateHe": [
+        36,
+        37,
+        38
+      ],
+      "actualKWords": [
+        "עד",
+        "שיהא",
+        "מתכוון"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "restriction_difference",
+      "reason": "K עד שיהא מתכוון restricts acceptance to intended testimony. Hoffmann prints competing obgleich (nur wenn) readings; Goldschmidt [AUCH] WENN does not unambiguously preserve the only-if restriction. Retaining uncertainty is warranted."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "16:5",
+      "de": "[AUCH] WENN ER ES BEABSICHTIGT HAT;",
+      "candidateHe": [
+        36,
+        37,
+        38
+      ],
+      "actualKWords": [
+        "עד",
+        "שיהא",
+        "מתכוון"
+      ],
+      "verdict": "retain_uncertainty",
+      "category": "restriction_difference",
+      "reason": "K עד שיהא מתכוון restricts acceptance to intended testimony. Hoffmann prints competing obgleich (nur wenn) readings; Goldschmidt [AUCH] WENN does not unambiguously preserve the only-if restriction. Retaining uncertainty is warranted."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "14:3",
+      "de": "von der Chaliza oder der Leviratsehe.",
+      "initialCandidateHe": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "actualKWords": [
+        "מן",
+        "החליצה",
+        "ומן",
+        "הייבום"
+      ],
+      "verdict": "resolved_in_current_review",
+      "category": "false_positive_from_idiomatic_coordination",
+      "reason": "Initial review made ordinary German oder versus K ומן uncertain. In context both mean exemption from either alternative act. Parent review now has active he=[40,41,42,43]; verified current state. This QA agent made no review edit."
+    }
+  ],
+  "summary": {
+    "caseConfigurationsCheckedPerVersion": 6,
+    "outcomeBranchesCheckedPerVersion": 12,
+    "germanUnitsChecked": 12,
+    "actualK14_4WordCount": 236,
+    "all236KIndicesActivelyCoveredOnceByCorrectCasePerVersion": true,
+    "crossCaseAnchorShifts": 0,
+    "lostGermanText": false,
+    "uncertainGroupsChecked": 14,
+    "currentUncertainGroupCount": 13,
+    "recommendedUncertaintyRemovals": 1,
+    "recommendationAlreadyResolvedInCurrentReview": true,
+    "recommendations": [
+      {
+        "version": "hoffmann",
+        "ref": "14:3",
+        "de": "von der Chaliza oder der Leviratsehe.",
+        "suggestedActiveHe": [
+          40,
+          41,
+          42,
+          43
+        ],
+        "reason": "Ordinary idiomatic coordination of two alternative exempted acts; no legal disagreement. Already resolved in current live review."
+      }
+    ],
+    "otherCautions": [
+      "Goldschmidt15:3 has a real grammatical person shift, with the same legal inference; uncertainty should not be called a legal reversal.",
+      "Name-form notes distinguish consonants without asserting different historical identities.",
+      "Hoffmann16:5 temporal note should rest on retrospective German wording versus the K presentation, without overstating tense morphology."
+    ]
+  },
+  "sourceOrReviewEdits": false,
+  "applyCommitPush": false
+}

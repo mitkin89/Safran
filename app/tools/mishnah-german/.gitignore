@@ -1,0 +1,3 @@
+sources/*
+!sources/tractates.json
+__pycache__/

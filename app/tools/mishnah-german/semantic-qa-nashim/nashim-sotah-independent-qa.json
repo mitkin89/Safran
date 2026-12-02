@@ -1,0 +1,112 @@
+{
+  "reviewedOn": "2026-12-02",
+  "reviewer": "Codex independent semantic QA",
+  "target": "app/tools/mishnah-german/context-review-nashim-sotah-6-9.json",
+  "scope": "Read all 108 uncertain groups. Compared principal alleged legal/numerical oppositions and selected safe anchors against full German units, actual K word arrays and raw S07326 XML add/del layers. No biblical dictionaries or new image reading. No edits to review/source files.",
+  "sources": [
+    "app/mishnah-german/mishnah-sotah.js",
+    "app/mishnah-textcrit/mishnah-sotah.js",
+    "app/tools/mishnah/sources/S07326.xml.gz"
+  ],
+  "findings": [
+    {
+      "severity": "correction",
+      "version": "goldschmidt",
+      "ref": "8:6",
+      "groups": ["DENN DIE NIEDERLAGE", "IST DER BEGINN", "DER FLUCHT,"],
+      "indices": [23, 24, 25],
+      "evidence": "Actual K and raw TEI S07326.3.5.8.6, lines 22–23: שתחילת ניסה נפילה, with no deletion affecting the clause. תחילת ניסה is the construct phrase beginning of flight, and נפילה defeat is its predicate. German DIE NIEDERLAGE IST DER BEGINN DER FLUCHT reverses the two sides of the copula but keeps exactly that identification. The note's paraphrase K die Flucht zum Beginn der Niederlage instead describes תחילת נפילה ניסה, which is not the actual K order.",
+      "recommendation": "Remove alleged reversal/variant and restore safe lexical anchors: NIEDERLAGE→[25], BEGINN→[23], FLUCHT→[24]. This does not require modifying K or German text."
+    },
+    {
+      "severity": "correction",
+      "version": "goldschmidt",
+      "ref": "8:2",
+      "groups": ["ETWAS VON DEN FÜNF ARTEN;"],
+      "indices": [55, 56],
+      "evidence": "K 51–56: חמישה אילני מאכל אפילו מחמשת המינים. Raw TEI S07326.3.5.8.2, lines 9–10 confirms the five fruit trees followed by even from five kinds. German preceding group already says FÜNF OBSTBÄUME and this group says FÜNF ARTEN. No numerical disagreement occurs. The ETWAS wording is loose/elliptical translation, not a different fixed count.",
+      "recommendation": "At minimum replace note claiming numerical contrast. Prefer split ETWAS as explained German elaboration with he:[], and VON DEN FÜNF ARTEN→[55,56]. Retain source spelling."
+    },
+    {
+      "severity": "anchor_quality",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "8:6",
+      "groups": ["usw..", "&"],
+      "indices": [46, 47],
+      "evidence": "These confirmed groups currently link the German quotation-abbreviation markers to actual K בהר הגלבוע, on Mount Gilboa. Raw TEI S07326.3.5.8.6 line 26 writes the place in full, without an abbreviation or deletion.",
+      "recommendation": "Use he:[] with note that German abbreviates the remainder, and document K [46,47] as not spelled out. These are not lexical equivalents of usw./&."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "9:15",
+      "groups": ["die Alten", "GREISE"],
+      "indices": [215],
+      "evidence": "Raw TEI lines 15–16: נערים ילבינו זקנים יעמדו מן הקטנים. K has one זקנים at the boundary between the two predications. German repeats elders as object of shame and as subject of rise. A shared object/subject interpretation or ordinary contextual supplementation is possible; the note's categorical exclusion of an elders object is stronger than the unpunctuated K licenses.",
+      "recommendation": "Do not describe this as a secure textual/syntactic disagreement. Either allow a shared [215] anchor or leave first occurrence he:[] as explicit contextual supplementation, with note that K names elders once."
+    },
+    {
+      "severity": "interpretation_caution",
+      "version": "goldschmidt",
+      "refs": ["9:9", "9:12", "9:15"],
+      "groups": ["R.", "DES R."],
+      "evidence": "The marked K titles are רבן. German supplies only the conventional abbreviation R., not the written-out competing title Rabbi. A shorter German title abbreviation does not establish a variant honorific.",
+      "recommendation": "Prefer ordinary title anchor plus note about abbreviation, or explicitly call it title-expansion uncertainty rather than an actual title variant."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "9:15",
+      "groups": ["groß sein.", "SCHWINDEN."],
+      "indices": [178],
+      "evidence": "Raw TEI S07326.3.5.9.15 line 8 writes ויקר יאמר with no correction, and actual K [177,178] retains that spelling. Retaining uncertainty around this difficult form is reasonable. However the note calls יאמר an active form and simultaneously glosses it passively as wird gesagt. The consonantal transcript alone does not justify that morphological certainty.",
+      "recommendation": "Keep unresolved candidates if desired, but replace active-form assertion with exact transmitted spelling and the competing contextual German renderings. No dictionary-based or silent emendation proposed."
+    },
+    {
+      "severity": "classification_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "refs": ["7:4", "7:5", "7:8", "8:1", "8:4", "8:6", "9:6", "9:9"],
+      "evidence": "Many empty-candidate uncertain groups are explicitly expanded quotations after K וגו׳, or contextual explanation such as without food/escort in 9:6. Their he:[] is appropriate. These do not by themselves establish divergent source readings or uncertain German semantics.",
+      "recommendation": "Keep explanatory notes but distinguish explained expansion from actual uncertain word identification when reporting the total uncertain groups. Do not manufacture K anchors."
+    }
+  ],
+  "confirmed_significant_differences": [
+    {
+      "ref": "6:4",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [23, 24, 25],
+      "evidence": "Actual K לא היתה שותה, raw TEI S07326.3.5.6.4 line 24. The only nearby deletion להן is in the following case at line 26 and does not delete this לא. Both German renderings require drinking here. Existing uncertainty is justified. Safe first-case [14,15] drinking and final-case [34,35,36] no drinking anchors were also checked."
+    },
+    {
+      "ref": "7:8",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [6],
+      "evidence": "Actual K האחרון last, raw TEI S07326.3.5.7.8 lines 9–10; no deletion or correction affects האחרון. German first is a real datum difference. Raw TEI also confirms two brother acclamations, not Hoffmann's three, and no king-section reading between כי תכלה לעשר and וברכות וקללות."
+    },
+    {
+      "ref": "9:8",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [15],
+      "evidence": "Women's counterstatement is לא ראיתי in actual K and raw TEI S07326.3.5.9.8 line 27: first person, versus German second person. The overwritten ראינו→ראיתה at lines 28–29 is in the later two-witness case and must not be transferred to the women's case. Existing uncertainty is justified."
+    },
+    {
+      "ref": "9:2",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [40, 41, 42],
+      "evidence": "Actual K/raw TEI lines 16–17 has לא היו מודדין אלא לעיר שיש בה בית דין, no measuring except toward a court-city. German says no neck-breaking in the previous sentence, followed by the measuring qualification. Lexical action mismatch is real; it may be contextual legal paraphrase rather than opposite legal outcome. Existing no-active-link treatment is defensible, but it should not be reported as an opposite rule."
+    },
+    {
+      "ref": "9:15",
+      "version": "hoffmann",
+      "indices": [252, 253, 254, 255, 256, 257],
+      "evidence": "Raw TEI line 22 includes margin-added פרישות פרישות לידי before טהרה. Actual K ladder is נקיות→פרישות→טהרה→קדושה, while German has Unschuld→Reinheit→Enthaltsamkeit→Heiligkeit. Existing two-stage order difference is supported by the actual add-layer."
+    }
+  ],
+  "other_checked_raw_evidence": [
+    "7:5 וסדום / עליהן are plural in raw TEI, though altar/stones metonymy can explain German singular; keep lexical caution without legal-variant claims.",
+    "8:1 overwritten לפני plus כם gives actual לפניכם, not עמכם; the later quotation in the same unit separately has עמ׳. Do not conflate the two.",
+    "8:3 actual אלעזר, 9:9 actual אלעזר / corrected בית הרוצחן / בן יוחנן, and 9:14 שלקיטס survive raw TEI checks. Existing name differences have concrete source support.",
+    "9:5 actual ולנקות שם אבנים is unchanged in raw TEI; the deletion of ועורפים קשה earlier in the unit does not affect the stone-work clause. Lexical caution is supported."
+  ],
+  "limitations": "Semantic focused audit, not exhaustive second alignment of every confirmed group. No claim of manuscript image verification. Only this audit artifact was written; no apply, commit or push."
+}
