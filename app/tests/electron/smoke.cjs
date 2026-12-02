@@ -26,7 +26,7 @@ if(process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
   docs.set(rel,{...d,entry,textHash:hash(d.text)});
  }
 }
-if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){for(const title of ['Mishnah Berakhot','Mishnah Peah'])for(const kind of ['he','de'])for(const e of manifest.items.filter(e=>e.title===title&&e.kind===kind))add(title,kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));}
+if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){for(const title of ['Mishnah Berakhot','Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim'])for(const kind of ['he','de'])for(const e of manifest.items.filter(e=>e.title===title&&e.kind===kind))add(title,kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));}
 if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){for(const title of require('../../mishnah-morph').titles)add(title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_KAUFMANN_BERAKHOT==='1'||process.env.SAFRAN_SMOKE_KAUFMANN_IMAGES==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/);add('Mishnah Berakhot','he',/^Mishnah based on/);}

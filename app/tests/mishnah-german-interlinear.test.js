@@ -12,6 +12,8 @@ test('Shared German phrases have one leading cell and continuation cells',()=>{
 });
 test('All 63 tractates retain German wording, source hashes and valid Kaufmann anchors',()=>{
  let units=0,reviewed=0,gold=0;
+ const reviewDir=path.join(ROOT,'tools/mishnah-german');
+ const approved=new Set(['reviewed-prefixes.json',...fs.readdirSync(reviewDir).filter(f=>/^context-review-.*\.json$/.test(f))].flatMap(f=>JSON.parse(fs.readFileSync(path.join(reviewDir,f),'utf8'))).map(r=>[r.title,r.version,r.ref].join('|')));
  assert.equal(Object.keys(catalog).length,63);
  for(const [title,item] of Object.entries(catalog)){
   const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,item.file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
@@ -21,7 +23,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),v.textHash);
    for(const [ref,u] of Object.entries(v.units)){
     assert.equal(u.groups.map(g=>g.de).join(' '),u.text,title+' '+key+' '+ref);
-    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<u.he.length));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(['Mishnah Berakhot','Mishnah Peah','Pirkei Avot'].includes(title));assert(title==='Mishnah Berakhot'?/^1:[1-5]$/.test(ref):ref==='1:1');}}
+    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<(g.heRef&&g.heRef!==ref?b.crossUnitSources?.[g.heRef]?.he.length:u.he.length)));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(approved.has([title,key,ref].join('|')),'Reviewed group needs a source review record');}}
     units++;
    }
   }
@@ -55,4 +57,42 @@ test('Berakhot chapter 1 context review is source-bound and does not erase legal
  const kings=b.versions.goldschmidt.units['1:2'];assert.equal(kings.groups.find(g=>g.de==='KÖNIGE').he.join(','),'28');assert(kings.contextReview.unrenderedHebrew.some(x=>x.he.join(',')==='27'));
  const negative=b.versions.goldschmidt.units['1:4'].groups.find(g=>g.de==='DARF MAN SIE NICHT FORTLASSEN,');assert.equal(negative.he.join(','),'27,28,29,30');
  const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-data.js'),'utf8'),raw);const original=raw.window.MISHNAH_TEXTCRIT.witnesses.K.units['1:5'];assert(original.annotations.some(a=>a.tag==='add'&&a.attrs.place==='margin-right'&&a.text==='העולם הבא'));
+});
+
+test('Numbering differences project only explicitly bound groups and preserve the original source unit',()=>{
+ const v={units:{'4:5':{he:['א'],text:'eigener Text nächste Passage',groups:[{de:'eigener Text',he:[0]},{de:'nächste Passage',heRef:'4:6',he:[1]}],contextReview:{unrenderedHebrew:[]}}}};
+ const before=JSON.stringify(v);
+ assert.equal(M.project(v,'4:6'),null,'No inferred foreign anchors');
+ const sources={'4:6':{he:['ב','ג']}};
+ assert.equal(M.project(v,'4:5',sources).groups.map(g=>g.de).join(' '),'eigener Text');
+ const projected=M.project(v,'4:6',sources);assert.equal(projected.groups[0].de,'nächste Passage');assert.equal(projected.text,'nächste Passage');assert.equal(projected.groups[0].originRef,'4:5');assert.equal(projected.he[1],'ג');assert(projected.contextReview);
+ assert.equal(JSON.stringify(v),before,'Projection never rewrites German or Kaufmann source');
+});
+
+test('The whole existing Zeraim German scope has source-bound context reviews',()=>{
+ const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-catalog.js'),'utf8'),raw);
+ const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
+ for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
+ let units=0,words=0,tractates=0;
+ for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===1)){
+  tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
+  for(const v of Object.values(b.versions)){
+   const seen=new Set(),targets=new Set([...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
+   for(const target of targets)for(const g of M.project(v,target,b.crossUnitSources)?.groups||[]){const id=g.originRef+'|'+g.originGroup;assert(!seen.has(id),'Duplicate German source group');seen.add(id);}
+   assert.equal(seen.size,Object.values(v.units).reduce((n,u)=>n+u.groups.length,0),'Every German group displayed exactly once');
+  }
+  for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){
+   const key=[title,version,ref].join('|'),r=reviews.get(key);assert(r,'Missing source review '+key);assert(u.contextReview,'Review not applied '+key);assert.equal(u.status,'context-reviewed');
+   assert.equal(u.groups.length,r.groups.length,key+' keeps reviewed phrase boundaries');
+   u.groups.forEach((g,i)=>{const expected=r.groups[i];assert.equal(g.de,expected.de);assert.equal(g.status,expected.status||'reviewed');assert.equal(g.he.join(','),expected.he.join(','));assert.equal(g.heRef,expected.heRef);});
+   const projected=M.project(v,ref,b.crossUnitSources);assert(projected?.contextReview,key+' remains reviewed after display projection');
+   units++;words+=u.text.split(/\s+/).length;
+  }
+ }
+ assert.equal(tractates,11);assert.equal(units,711);assert.equal(words,47387);
+});
+
+test('Cross-unit omissions remain visible even without a German word group',()=>{
+ const v={units:{'1:1':{he:['א'],groups:[],contextReview:{unrenderedHebrew:[{heRef:'1:2',he:[0],reason:'Zusatz nur im Kaufmann-Text'}]}}}};
+ const u=M.project(v,'1:2',{'1:2':{he:['ב']}});assert(u.contextReview);assert.equal(u.contextReview.unrenderedHebrew[0].reason,'Zusatz nur im Kaufmann-Text');assert.equal(u.text,'');
 });

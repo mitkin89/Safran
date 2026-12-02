@@ -134,19 +134,27 @@ for r in records:
   assert hashes['germanMainTextSha256']==hashlib.sha256(r['text'].encode()).hexdigest(),'Reviewed German source changed'
   prefix=' '.join(g['de'] for g in review['groups']);assert r['text']==prefix if review.get('fullUnit') else r['text'].startswith(prefix+' ')
   n=len(prefix.split());replacement=[]
+  for ref,source in review.get('crossUnitSources',{}).items():
+   actual=r['book']['units'][ref]['words']
+   assert actual==source['he'] and hashlib.sha256(json.dumps(actual,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()==source['heWordsSha256'],'Cross-unit source changed'
+  for g in review['groups']+review.get('unrenderedHebrew',[]):
+   target=review['crossUnitSources'][g['heRef']]['he'] if g.get('heRef',r['ref'])!=r['ref'] else hs
+   assert all(type(i) is int and 0<=i<len(target) for i in g['he']+g.get('candidateHe',[])),'Invalid review word index'
   for g in review['groups']:
-   assert all(0<=i<len(hs) for i in g['he']);replacement.append({**g,'status':g.get('status','reviewed'),'confidence':0. if g.get('status')=='uncertain' else 1.})
+   assert not review.get('fullUnit') or g.get('status','reviewed') in ['reviewed','uncertain'],'Unchecked group in complete review'
+   replacement.append({**g,'status':g.get('status','reviewed'),'confidence':0. if g.get('status')=='uncertain' else 1.})
   groups=replacement+groups[n:]
  # Adjacent German words with one shared anchor form a single displayed phrase.
  merged=[]
  for g in groups:
-  if merged and g['he'] and merged[-1]['he']==g['he'] and merged[-1]['status']==g['status']:
+  if not (review and review.get('fullUnit')) and merged and g['he'] and merged[-1]['he']==g['he'] and merged[-1]['status']==g['status'] and merged[-1].get('heRef')==g.get('heRef') and merged[-1].get('note')==g.get('note'):
    merged[-1]['de']+=' '+g['de'];merged[-1]['confidence']=min(g['confidence'],merged[-1]['confidence'])
   else:merged.append(g)
  assert ' '.join(x['de'] for x in merged)==r['text']
  unit={'text':r['text'],'he':r['book']['units'].get(r['ref'],{}).get('words',[]),'groups':merged,'status':'machine' if hs else 'missing-hebrew-unit','reviewNote':review.get('note','') if review else ''}
  if review and review.get('fullUnit'):
   unit['status']='context-reviewed';unit['contextReview']={k:review[k] for k in ['reviewer','reviewedOn','scope','sourceHashes']};unit['contextReview']['unrenderedHebrew']=review.get('unrenderedHebrew',[])
+  if review.get('sourceEvidence'):unit['contextReview']['sourceEvidence']=review['sourceEvidence']
  bybook[r['book']['title']][r['key']][r['ref']]=unit
  stats['germanWords']+=len(groups);stats['mappedGermanWords']+=sum(bool(g['he']) for g in groups);stats['units']+=1
 OUT=ROOT/'mishnah-german';OUT.mkdir(exist_ok=True);catalog={};summary={}
@@ -156,6 +164,9 @@ for b in corpus:
   units=bybook[b['title']][key];versions[key]={k:v[k] for k in ['rel','versionTitle','label','textHash']};versions[key]['units']=units
   summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),contextReviewedUnits=sum(bool(u.get('contextReview')) for u in units.values()),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
  data={'title':b['title'],'witnessSha256':b['witnessSha256'],'versions':versions,'method':'Position-aware lexical probabilities with Safran Mishnah gloss candidates and own lexical seeds; automatic candidates and explicitly source-bound context reviews; group status is authoritative.'}
+ for (title,version,ref),review in reviews.items():
+  if title==b['title']:
+   for target,source in review.get('crossUnitSources',{}).items():data.setdefault('crossUnitSources',{})[target]=source
  (OUT/(b['slug']+'.js')).write_text('window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+json.dumps(b['title'])+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
  catalog[b['title']]={'file':'mishnah-german/'+b['slug']+'.js','versions':{k:{kk:vv for kk,vv in v.items() if kk!='units'} for k,v in versions.items()}}
 (ROOT/'mishnah-german-catalog.js').write_text('window.MISHNAH_GERMAN_CATALOG='+json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+';\n')

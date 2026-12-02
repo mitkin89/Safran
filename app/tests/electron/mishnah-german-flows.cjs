@@ -24,5 +24,22 @@ module.exports=async({js,waitFor,book,win})=>{
  fs.writeFileSync('/workspace/exports/mishnah-german-interlinear-preview.png',(await win.webContents.capturePage()).toPNG());
  await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Hoffmann in a tractate without Goldschmidt');
  assert.equal(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')"),false);
+ let chapters=0;
+ for(const title of ['Mishnah Berakhot','Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim']){
+  await book(title);await waitFor("document.querySelector('#rOut .mgi-grid')",title+' German rows');
+  const count=await js("document.querySelectorAll('#rSection option').length");
+  for(let c=0;c<count;c++){
+   await js(`{const s=document.querySelector('#rSection');s.value='${c}';s.dispatchEvent(new Event('change',{bubbles:true}));}`);
+   await waitFor(`document.querySelector('#rOut .mgi-grid[data-mgi-ref^="${c+1}:"] .mgi-label')`,title+' chapter '+(c+1));
+   assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' has no unchecked German candidates');
+   assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
+   if(title==='Mishnah Berakhot'&&c===3){
+    assert(await js("!!document.querySelector('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')"),'Gold4:5 tail displays at Kaufmann4:6');
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')].some(g=>g.title.includes('Quellabschnitt 4:5'))"),'source numbering retained');
+   }
+   chapters++;
+  }
+ }
+ console.log('Zeraim German context UI: '+chapters+' chapters in 11 tractates passed.');
  console.log('German Mishnah: both translations, paired highlighting, independent selection, narrow layout and missing-version handling passed.');
 };

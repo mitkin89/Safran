@@ -9,7 +9,9 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 This is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
-`reviewed-prefixes.json` records the initial bounded pilots. `context-review-berakhot-1.json` now checks **the entire first chapter of Berakhot in both German editions**, with exact Hebrew-word and German-main-text hashes. The Mischnajot units Peah 1:1 and Avot 1:1 are also reviewed. Every other mapped group remains `machine`; unmapped words remain `uncertain`. Formal source reconstruction and anchor tests do not establish semantic correctness.
+`reviewed-prefixes.json` records the initial bounded pilots. The source-bound `context-review-*.json` records now cover all **711 existing German source units in Seder Zeraim** (655 Mischnajot and 56 Goldschmidt units), totaling **47,387 German source words** across its eleven tractates. Avot 1:1 remains a separate pilot. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal source reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md` for scope, findings and exact status totals.
+
+An explicit `heRef` handles established differences in section numbering. Groups stay in their original German source unit and reconstruct that source verbatim, but are displayed only at their intended Kaufmann reference. Every foreign target requires `crossUnitSources`, exact target word arrays and a SHA-256 binding checked against the authoritative Kaufmann witness. For example, Goldschmidt's final ship/raft passage in 4:5 is displayed at Kaufmann Berakhot 4:6; it is not falsely reported missing and is not copied into a new German source unit. UI highlighting uses the target unit's own word indices.
 
 Context inspection preserves disagreements rather than overriding Kaufmann: Berakhot 1:1 has Kaufmann מותרין (permission) against German verpflichtet (obligation), so the German word remains explicitly unresolved with candidate context, never a normal Hebrew word link. The title Rabbi before Eliezer has no independent Kaufmann token here. Goldschmidt’s KÖNIGE in 1:2 is linked only to מלכין; בני is separately reported. The final העולם הבא in 1:5 is a **marginal addition** (`add`, `margin-right`) in the Digital Mishnah transcription, not silently treated as an untranslated main-text word. These are translation/context checks of the transcription, not a new inspection of manuscript images or their pointing.
 
@@ -17,7 +19,7 @@ Run `node app/tools/mishnah-german/apply-context-reviews.cjs` to apply the pinne
 
 German groups remain in German source order in the dataset and reconstruct the complete main text after removing footnote markers and footnotes. The original HTML including notes remains in the bundled translation. In the interlinear view groups are displayed at their first Kaufmann word; continuation markers indicate further words of a group. Unmapped words remain accessible under the comparison. Click highlighting links the two German lines to their shared Hebrew indices.
 
-The reader checks the German source's complete `textHash`, exact version title, Kaufmann witness hash, word count and consonants at each position. Changed translations or changed Hebrew tokenization do not inherit old alignments. Pointing alone may change without changing the anchored consonants. No Westminster or Strong indices are involved.
+The reader checks the German source's complete `textHash`, exact version title, Kaufmann witness hash, word count and consonants at each position. Changed translations or changed Hebrew tokenization do not inherit old alignments. Pointing alone may change without changing the anchored consonants. All German and Hebrew source text, word boundaries and manuscript evidence remain unchanged by context review. No Westminster or Strong indices are involved.
 
 ## Rebuild
 
@@ -28,6 +30,8 @@ python3 app/tools/mishnah-german/fetch.py
 node app/tools/mishnah-german/extract.cjs
 node app/tools/mishnah-german/lexical-starts.cjs
 python3 app/tools/mishnah-german/build.py
+node app/tools/mishnah-german/apply-context-reviews.cjs
+node app/tools/mishnah-german/audit-zeraim-context.cjs --require-complete --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
 ```
 
@@ -35,5 +39,6 @@ Only Python's standard library and Node are needed. Temporary API snapshots, cor
 
 ## Current coverage
 
-- hoffmann: 149,189/362,528 German words linked; 7 whole units context-reviewed and 651 words in reviewed groups. Other links remain automatic candidates.
-- goldschmidt: 71,776/186,226 German words linked; 5 whole units context-reviewed and 504 words in reviewed groups. Other links remain automatic candidates.
+- hoffmann: 173,237/362,528 German words linked; 656 whole units context-reviewed (655 Zeraim plus Avot1:1); 43,190 German words in reviewed groups.
+- goldschmidt: 73,308/186,226 German words linked; all56 existing Berakhot units context-reviewed; 3,643 German words in reviewed groups.
+- Zeraim specifically: 711/711 source units,47,387 German words examined. Explicit uncertainties remain open. Other sedarim retain automatic candidates.

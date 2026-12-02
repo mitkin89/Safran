@@ -5,16 +5,28 @@ const ROOT=path.resolve(__dirname,'../..'),sha=s=>crypto.createHash('sha256').up
 const load=f=>{const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,f),'utf8'),s);return s.window;};
 const catalog=load('mishnah-german-catalog.js').MISHNAH_GERMAN_CATALOG,books=new Map();
 const files=['reviewed-prefixes.json',...fs.readdirSync(__dirname).filter(n=>/^context-review-.*\.json$/.test(n)).sort()];
+const tcCatalog=load('mishnah-textcrit-catalog.js').MISHNAH_TEXTCRIT_CATALOG,sourceBooks=new Map();
 let count=0;
 for(const file of files)for(const review of JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8'))){
  if(!books.has(review.title))books.set(review.title,load(catalog[review.title].file).MISHNAH_GERMAN_BOOKS[review.title]);
  const book=books.get(review.title),unit=book.versions[review.version].units[review.ref];
  if(sha(JSON.stringify(unit.he))!==review.sourceHashes.heWordsSha256||sha(unit.text)!==review.sourceHashes.germanMainTextSha256)throw Error('Stale context review: '+file+' '+review.title+' '+review.ref);
  if(!review.fullUnit)continue;
+ for(const [ref,source]of Object.entries(review.crossUnitSources||{})){
+  if(!sourceBooks.has(review.title)){const w=load(tcCatalog[review.title].file);sourceBooks.set(review.title,w.MISHNAH_TEXTCRIT||w.MISHNAH_TEXTCRIT_BOOKS[review.title]);}
+  const actual=sourceBooks.get(review.title).witnesses.K.units[ref]?.words.map(w=>w.text);
+  if(!actual||JSON.stringify(actual)!==JSON.stringify(source.he)||sha(JSON.stringify(actual))!==source.heWordsSha256)throw Error('Stale cross-unit source: '+review.title+' '+ref);
+  book.crossUnitSources??={};if(book.crossUnitSources[ref]&&book.crossUnitSources[ref].heWordsSha256!==source.heWordsSha256)throw Error('Conflicting cross-unit source');book.crossUnitSources[ref]=source;
+ }
+ if(review.groups.some(g=>g.status&&!['reviewed','uncertain'].includes(g.status)))throw Error('Unchecked group in complete review');
  const groups=review.groups.map(g=>({...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1}));
  if(groups.map(g=>g.de).join(' ')!==unit.text)throw Error('Review changes German text: '+review.ref);
- for(const g of groups){for(const i of [...g.he,...g.candidateHe||[]])if(!Number.isInteger(i)||i<0||i>=unit.he.length)throw Error('Invalid review word index');}
- unit.groups=groups;unit.status='context-reviewed';unit.reviewNote=review.note||'';unit.contextReview={reviewer:review.reviewer,reviewedOn:review.reviewedOn,scope:review.scope,sourceHashes:review.sourceHashes,unrenderedHebrew:review.unrenderedHebrew||[]};count++;
+ for(const g of [...groups,...review.unrenderedHebrew||[]]){
+  const he=g.heRef&&g.heRef!==review.ref?review.crossUnitSources?.[g.heRef]?.he:unit.he;
+  if(!he)throw Error('Unbound cross-unit anchor');
+  for(const i of [...g.he,...g.candidateHe||[]])if(!Number.isInteger(i)||i<0||i>=he.length)throw Error('Invalid review word index: '+review.title+' '+review.ref);
+ }
+ unit.groups=groups;unit.status='context-reviewed';unit.reviewNote=review.note||'';unit.contextReview={reviewer:review.reviewer,reviewedOn:review.reviewedOn,scope:review.scope,sourceHashes:review.sourceHashes,unrenderedHebrew:review.unrenderedHebrew||[],...(review.sourceEvidence?{sourceEvidence:review.sourceEvidence}:{})};count++;
 }
 for(const [title,book] of books){book.method='Position-aware lexical candidates with explicitly source-bound context reviews; group status is authoritative.';fs.writeFileSync(path.join(ROOT,catalog[title].file),'window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+JSON.stringify(title)+']='+JSON.stringify(book)+';\n');}
 const summary={};

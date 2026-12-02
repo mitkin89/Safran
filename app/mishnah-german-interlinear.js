@@ -7,6 +7,22 @@ function plan(unit,indices){
  const set=new Set(indices),groups=unit.groups.map((g,i)=>({...g,index:i})).filter(g=>g.he.some(i=>set.has(i)));
  return {lead:groups.filter(g=>set.has(Math.min(...g.he))),continuation:groups.filter(g=>!set.has(Math.min(...g.he)))};
 }
+// Project explicit numbering differences without moving or copying source text.
+function project(version,ref,crossSources={}){
+ const own=version?.units[ref],parts=[];
+ for(const [originRef,u] of Object.entries(version?.units||{})){
+  const groups=u.groups.map((g,originGroup)=>({...g,originRef,originGroup})).filter(g=>(g.heRef||originRef)===ref);
+  if(groups.length||originRef===ref||(u.contextReview?.unrenderedHebrew||[]).some(x=>x.heRef===ref))parts.push({originRef,u,groups});
+ }
+ if(!parts.length)return null;
+ const he=own?.he||crossSources[ref]?.he;if(!he)return null;
+ // Every foreign anchor must have an explicit source binding, even if an own unit exists.
+ if(parts.some(p=>p.originRef!==ref)&&!compatible(crossSources[ref]?.he,he))return null;
+ const reviewed=parts.every(p=>p.u.contextReview);
+ return {he,text:parts.flatMap(p=>p.groups).map(g=>g.de).join(' '),groups:parts.flatMap(p=>p.groups),
+  reviewNote:parts.map(p=>(p.originRef!==ref?'Quellabschnitt '+p.originRef+' → Kaufmann '+ref+'. ':'')+(p.u.reviewNote||'')).filter(Boolean).join(' '),
+  contextReview:reviewed?{unrenderedHebrew:parts.flatMap(p=>(p.u.contextReview.unrenderedHebrew||[]).filter(x=>(x.heRef||p.originRef)===ref))}:null};
+}
 function create(host){
  const {$,esc,getView}=host,pending=new Map();let enabled=['hoffmann','goldschmidt'];
  try{const p=JSON.parse(localStorage.getItem('mishnahGermanInterlinear')||'null');if(Array.isArray(p))enabled=p.filter(k=>['hoffmann','goldschmidt'].includes(k));}catch{}
@@ -24,7 +40,7 @@ function create(host){
   }
   return {...data,versions};
  }
- function menu(title){return !catalog(title)?'':'<div class="ilpH">'+esc('Deutsche Übersetzungen')+'</div>'+Object.entries(catalog(title).versions).map(([k,v])=>'<label class="ilpR"><input type="checkbox" value="de:'+k+'" '+(enabled.includes(k)?'checked':'')+'> '+esc(v.label)+'</label>').join('')+'<p class="muted">'+esc('Wortzuordnung: maschineller Vorschlag. Offene deutsche Wörter stehen unter dem Vergleich.')+'</p>';}
+ function menu(title){return !catalog(title)?'':'<div class="ilpH">'+esc('Deutsche Übersetzungen')+'</div>'+Object.entries(catalog(title).versions).map(([k,v])=>'<label class="ilpR"><input type="checkbox" value="de:'+k+'" '+(enabled.includes(k)?'checked':'')+'> '+esc(v.label)+'</label>').join('')+'<p class="muted">'+esc('Prüfstatus und Kontextbefunde stehen beim jeweiligen Abschnitt. Offene deutsche Wörter stehen unter dem Vergleich.')+'</p>';}
  function choose(value,on,title){
   if(value==='all')enabled=Object.keys(catalog(title)?.versions||{});
   else if(value==='none')enabled=[];
@@ -34,12 +50,12 @@ function create(host){
  }
  function decorate(txt,title,ref,unit,data,witnessSha256){
   if(!data||data.witnessSha256!==witnessSha256)return;
-  if(!unit){for(const k of selected(title)){const v=data.versions[k],u=v?.units[ref];if(!u)continue;const p=document.createElement('p');p.className='mgi-open';p.dir='ltr';p.lang='de';p.textContent=v.label+' · Kein Kaufmann-Wortbezug für diesen Abschnitt: '+u.text;txt.append(p);}return;}
+  if(!unit){for(const k of selected(title)){const v=data.versions[k],u=project(v,ref,data.crossUnitSources);if(!u)continue;const p=document.createElement('p');p.className='mgi-open';p.dir='ltr';p.lang='de';p.textContent=v.label+' · Kein Kaufmann-Wortbezug für diesen Abschnitt: '+u.text;txt.append(p);}return;}
   const grid=txt.querySelector('.mci-grid');if(!grid)return;
   const labels=grid.querySelector('.mci-labels'),columns=[...grid.querySelector('.mci-columns').children],versions=[];
   const notice=text=>{const p=document.createElement('p');p.className='mgi-notice muted';p.textContent=text;txt.prepend(p);};
   for(const k of selected(title)){
-   const v=data.versions[k],u=v?.units[ref];
+   const v=data.versions[k],u=project(v,ref,data.crossUnitSources);
    if(!v){notice((catalog(title).versions[k]?.label||k)+': Übersetzung fehlt oder wurde geändert; Wortzuordnung wird nicht übernommen.');continue;}
    if(!u)continue;
    if(!compatible(u.he,unit.words)){notice(v.label+': anderer hebräischer Wortstand; keine Wortzuordnung übernommen.');continue;}
@@ -50,7 +66,7 @@ function create(host){
     const row=document.createElement('div');row.className='mci-cell mgi-cell';row.lang='de';row.dir='ltr';
     const p=plan(u,indices);
     for(const g of p.lead){
-     const button=document.createElement('button');button.type='button';button.className='mgi-piece mgi-'+g.status;button.textContent=g.de;button.dataset.mgiHe=g.he.join(',');button.dataset.mgiRef=ref;button.dataset.mgiVersion=k;button.dataset.mgiGroup=String(g.index);button.title=v.label+' · '+(g.status==='reviewed'?'Im Kontext geprüft':'Maschineller Wortzuordnungsvorschlag, noch nicht im Kontext geprüft');row.append(button,' ');
+     const button=document.createElement('button');button.type='button';button.className='mgi-piece mgi-'+g.status;button.textContent=g.de;button.dataset.mgiHe=g.he.join(',');button.dataset.mgiRef=ref;button.dataset.mgiVersion=k;button.dataset.mgiGroup=String(g.index);button.title=v.label+(g.originRef!==ref?' · Quellabschnitt '+g.originRef+' → Kaufmann '+ref:'')+' · '+(g.status==='reviewed'?'Im Kontext geprüft':'Maschineller Wortzuordnungsvorschlag, noch nicht im Kontext geprüft')+(g.note?' · '+g.note:'');row.append(button,' ');
     }
     if(p.continuation.length&&!p.lead.length){const marker=document.createElement('span');marker.className='mgi-cont';marker.textContent='↖';marker.title='Teil einer gemeinsamen deutschen Wortgruppe';row.append(marker);}
     column.append(row);
@@ -89,5 +105,5 @@ function create(host){
  });
  return {load,menu,choose,decorate,syncRows,enabled:title=>selected(title).length>0};
 }
-const api={compatible,plan,create};if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.MishnahGermanInterlinear=api;
+const api={compatible,plan,project,create};if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.MishnahGermanInterlinear=api;
 })(typeof window!=='undefined'?window:globalThis);

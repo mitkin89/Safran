@@ -1,0 +1,48 @@
+'use strict';
+// Verify the complete, existing German source scope, independently of display numbering.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../..'),load=file=>{const x={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),x);return x.window;};
+const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
+const catalog=load('mishnah-german-catalog.js').MISHNAH_GERMAN_CATALOG;
+const tc=load('mishnah-textcrit-catalog.js').MISHNAH_TEXTCRIT_CATALOG;
+const records=new Map();
+for(const file of ['reviewed-prefixes.json',...fs.readdirSync(__dirname).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8')))if(r.fullUnit)records.set([r.title,r.version,r.ref].join('|'),r);
+const report={scope:'All existing German main-text units in Seder Zeraim',units:0,germanWords:0,contextReviewedUnits:0,reviewedGermanWords:0,mappedGermanWords:0,uncertainGermanWords:0,missing:[],schemaIssues:[],tractates:[]};
+for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===1)){
+ const b=load(catalog[title].file).MISHNAH_GERMAN_BOOKS[title];
+ const raw=load(item.file),k=(raw.MISHNAH_TEXTCRIT||raw.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K.units;
+ const stats={title,units:0,reviewed:0,words:0,uncertainWords:0};
+ for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){
+  const key=[title,version,ref].join('|'),r=records.get(key),n=u.text.split(/\s+/).length;
+  report.units++;report.germanWords+=n;stats.units++;stats.words+=n;
+  if(JSON.stringify(k[ref]?.words.map(w=>w.text))!==JSON.stringify(u.he))throw Error('Kaufmann source word order changed: '+key);
+  if(!r){report.missing.push(key);continue;}
+  if(sha(JSON.stringify(u.he))!==r.sourceHashes.heWordsSha256||sha(u.text)!==r.sourceHashes.germanMainTextSha256)throw Error('Stale review: '+key);
+  if(r.groups.map(g=>g.de).join(' ')!==u.text)throw Error('German source changed: '+key);
+  if(process.argv.includes('--require-applied')){
+   if(u.status!=='context-reviewed'||!u.contextReview)throw Error('Review not applied: '+key);
+   const expected=r.groups.map(g=>({...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1}));
+   if(JSON.stringify(expected)!==JSON.stringify(u.groups))throw Error('Applied groups differ from review: '+key);
+  }
+  for(const [target,source]of Object.entries(r.crossUnitSources||{})){
+   const actual=k[target]?.words.map(w=>w.text);
+   if(!actual||JSON.stringify(actual)!==JSON.stringify(source.he)||sha(JSON.stringify(actual))!==source.heWordsSha256)throw Error('Invalid cross source: '+key);
+  }
+  for(const g of [...r.groups,...r.unrenderedHebrew||[]]){
+   if(!g||!Array.isArray(g.he)){report.schemaIssues.push(key+' unrenderedHebrew requires reason and indices');continue;}
+   const target=g.heRef||ref,he=target===ref?u.he:r.crossUnitSources?.[target]?.he;
+   if(!he||[...g.he,...g.candidateHe||[]].some(i=>!Number.isInteger(i)||i<0||i>=he.length))throw Error('Invalid anchor: '+key);
+   if(g.de){
+    const words=g.de.split(/\s+/).length,status=g.status||'reviewed';
+    if(!['reviewed','uncertain'].includes(status))throw Error('Unchecked group in full review: '+key);
+    if(status==='uncertain'){report.uncertainGermanWords+=words;stats.uncertainWords+=words;if(!g.note)throw Error('Unexplained uncertainty: '+key);}
+    else report.reviewedGermanWords+=words;
+    if(g.he.length)report.mappedGermanWords+=words;
+   }
+  }
+  report.contextReviewedUnits++;stats.reviewed++;
+ }
+ report.tractates.push(stats);
+}
+console.log(JSON.stringify(report,null,2));
+if(process.argv.includes('--require-complete')&&(report.missing.length||report.schemaIssues.length))process.exitCode=1;
