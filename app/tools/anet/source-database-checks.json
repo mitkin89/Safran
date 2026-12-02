@@ -304,5 +304,77 @@
     "hattusaFindspot": true,
     "sha256": "65494cff8510667ca172e6987a70805f4e8850e3f114b9ecc33d3e122b91e4d4",
     "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=1": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "304fc0dca24a2996d78b0631d36394a7b0edf2fa0653785d657f1544fb2bf807",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=40": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "fc37339fb2a8e7885d0e175619c58710fdc8940b22962ccc04553aacb4757e60",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=49": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "dd54c2ca5656e09311e72dfebd53f9dbc11d68b52c83530bbedcfb47a7a9ac2b",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=62": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "4feebd838b9dd0273ef0e7cae6bcc9ba3ea66dcdadac59acf5b94493a25e2b18",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=81": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "f8432d88e0b1c3aad387d9fc697859407e52734c6621a733f2374a9292a3bbde",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=106": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "8480b2b12ca0738c12a1e02e0e5e11eea4331c6a0e5a0cbe29701e95939432db",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=172": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": false,
+    "sha256": "a26d2f4a10da4514927ccb71d6fc643c9abb164f20f1f353ba8b90df0f7c22a0",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=262": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "d9781766aac5f7acd6a9c09de05e4747ca5d086aaed07c23af72e56f105a392a",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=291": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "46edd81d3127b2e5358e39198abbc356ce8a7fa98dfe37609be712007a61be4f",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=292": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "7ca0b38cb3d4bbcb5a4d2d14b4840e858f994f773a1a0090baab151ef94bad87",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=427": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "df3460cf928c3e66adcfabf7a3080ae60d6f121f23d7709aa5a17ccc380b89a8",
+    "status": "checked"
+  },
+  "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=716": {
+    "checked": "2026-12-02",
+    "hattusaFindspot": true,
+    "sha256": "990fe62da81eb47157e99b43575251343310f2383d10413aa053393c25fca6a8",
+    "status": "checked"
   }
 }

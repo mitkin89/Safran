@@ -5,6 +5,19 @@ window.ANET_SITE_SOURCES = {
     "1.111": {
       "links": [
         {
+          "label": "CDLI · P365278 · BM —",
+          "url": "https://cdli.earth/artifacts/365278",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/asbp/",
           "kind": "research"
@@ -21,12 +34,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "1.112": {
       "links": [],
@@ -34,6 +42,19 @@ window.ANET_SITE_SOURCES = {
     },
     "1.159": {
       "links": [
+        {
+          "label": "CDLI · P259234 · CBS 02168 + CBS 02202 + CBS 11327 + CBS 12738 + CBS 13386 + N 1889",
+          "url": "https://cdli.earth/artifacts/259234",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "ETCSL 1.1.2",
           "url": "https://etcsl.orinst.ox.ac.uk/section1/tr112.htm",
@@ -51,15 +72,61 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.103": {
       "links": [
+        {
+          "label": "Louvre · AO 17323 (KTU 1.19)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010142076",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.17 · RS 2.[004]",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B004%5D",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.18 · RS 3.340",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.340",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.19 · RS 3.322 + 3.349 + 3.366",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.322",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
         {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
@@ -77,12 +144,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.6": {
       "links": [],
@@ -146,6 +208,19 @@ window.ANET_SITE_SOURCES = {
     "1.180": {
       "links": [
         {
+          "label": "CDLI · P255414 · UM 29-13-464",
+          "url": "https://cdli.earth/artifacts/255414",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -157,15 +232,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.88": {
       "links": [
+        {
+          "label": "EUPT · KTU 1.119 · RS 24.266",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.266",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
         {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
@@ -183,12 +266,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.9": {
       "links": [],
@@ -228,6 +306,19 @@ window.ANET_SITE_SOURCES = {
     "1.94": {
       "links": [
         {
+          "label": "EUPT · KTU 1.100 · RS 24.244",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.244",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -244,12 +335,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.14": {
       "links": [],
@@ -299,6 +385,19 @@ window.ANET_SITE_SOURCES = {
     "4.91": {
       "links": [
         {
+          "label": "CDLI · P255892 · UM 29-15-038b",
+          "url": "https://cdli.earth/artifacts/255892",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "ETCSL 1.1.3",
           "url": "https://etcsl.orinst.ox.ac.uk/section1/tr113.htm",
           "kind": "edition"
@@ -315,12 +414,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.129": {
       "links": [
@@ -351,15 +445,22 @@ window.ANET_SITE_SOURCES = {
     "1.132": {
       "links": [
         {
-          "label": "CDLI · P273210 (Gilgamesh manuscript)",
-          "url": "https://cdli.earth/artifacts/273210",
+          "label": "British Museum · K.3375 (Gilgamesh XI)",
+          "url": "https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA",
           "kind": "findspot",
           "sites": [
             [
               43.153,
               36.359
             ]
-          ]
+          ],
+          "provenience": "Kouyunjik / Nineveh",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "CDLI · P273210 (Gilgamesh manuscript)",
+          "url": "https://cdli.earth/artifacts/273210",
+          "kind": "research"
         },
         {
           "label": "oracc.museum.upenn.edu",
@@ -387,31 +488,65 @@ window.ANET_SITE_SOURCES = {
     "1.96": {
       "links": [
         {
-          "label": "oracc.museum.upenn.edu",
-          "url": "https://oracc.museum.upenn.edu/ugarit/",
+          "label": "RSTI · RIH 78/20 · DO 8507",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=493e08e2-832f-4b7e-9d9b-0f879f50f14e",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ],
+          "provenience": "Palais Nord E 86 SE, L. VII (27 VII)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "eupt.uni-goettingen.de",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html",
           "kind": "research"
         },
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
           "kind": "coordinates",
           "sites": [
             [
-              35.785556,
-              35.601944
+              35.746,
+              35.585
             ]
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "3.87J": {
       "links": [
+        {
+          "label": "SMB · Ostr. Cairo EM JdE 49624",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308109",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Cairo EM JdE 49624",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308109.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -424,15 +559,49 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.102": {
       "links": [
+        {
+          "label": "EUPT · KTU 1.14 · RS 2.[003] + RS 2.[003] + 3.324 + 3.344 + 3.414",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B003%5D",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.15 · RS 3.343 + 3.345",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.343",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.16 · RS 3.325 + 3.342 + 3.408",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.325",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
         {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
@@ -450,12 +619,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.26": {
       "links": [],
@@ -464,6 +628,83 @@ window.ANET_SITE_SOURCES = {
     "1.86": {
       "links": [
         {
+          "label": "Louvre · AO 16640 (KTU 1.2)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010141442",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.1 · RS 3.361",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.361",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.2 · RS 3.367 (+) 3.346",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.367%20%28%2B%29%203.346",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High PriestRS 3.367RS 3.346",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.4 · RS 2.[008] + 3.341 + 3.347",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B008%5D",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.5 · RS 2.[022] + 3.[565]",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B022%5D",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.6 · RS 2.[009] + 5.155",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B009%5D",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -480,12 +721,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "2.51D": {
       "links": [],
@@ -620,6 +856,19 @@ window.ANET_SITE_SOURCES = {
     "1.179": {
       "links": [
         {
+          "label": "CDLI · P255346 · UM 29-13-376",
+          "url": "https://cdli.earth/artifacts/255346",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "ETCSL 5.2.4",
           "url": "https://etcsl.orinst.ox.ac.uk/section5/tr524.htm",
           "kind": "edition"
@@ -636,12 +885,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.24": {
       "links": [
@@ -734,6 +978,32 @@ window.ANET_SITE_SOURCES = {
     "1.90": {
       "links": [
         {
+          "label": "RSTI · RS 24.247+ · DO 6589 + 6657",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=d8c12a51-b3f7-4358-a1fa-185adf935e95",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3732 à 1,95",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.302 · DO 6633",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=fabb6661-533a-44a5-a4df-b24be954ae22",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3745 à 0,75",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -750,16 +1020,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.97": {
       "links": [
         {
+          "label": "EUPT · KTU 1.114 · RS 24.258",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.258",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -776,12 +1054,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "2.118A": {
       "links": [
@@ -796,6 +1069,19 @@ window.ANET_SITE_SOURCES = {
     "1.74": {
       "links": [
         {
+          "label": "HPM · CTH 40",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=40",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -807,12 +1093,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "1.76": {
       "links": [
@@ -1122,6 +1403,19 @@ window.ANET_SITE_SOURCES = {
     "1.170": {
       "links": [
         {
+          "label": "CDLI · P255183 · N 3623 + N 7457 + Ist Ni 09601 + UM 29-13-194",
+          "url": "https://cdli.earth/artifacts/255183",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "ETCSL 1.8.2.3",
           "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm",
           "kind": "edition"
@@ -1138,12 +1432,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "4.6E": {
       "links": [
@@ -1212,6 +1501,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 18.031 · DO 4775",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=06837c2d-6b8e-4951-a203-841dd2185813",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
         },
         {
           "label": "oracc.museum.upenn.edu",
@@ -1305,6 +1607,31 @@ window.ANET_SITE_SOURCES = {
     "1.87": {
       "links": [
         {
+          "label": "Louvre · AO 17189 (KTU 1.23)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010141954",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.23 · RS 2.002",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.002",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -1321,12 +1648,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "3.45FF": {
       "links": [
@@ -1473,9 +1795,16 @@ window.ANET_SITE_SOURCES = {
     "1.53": {
       "links": [
         {
-          "label": "egymonuments.gov.eg",
+          "label": "Egyptian Ministry of Tourism and Antiquities · Sehel",
           "url": "https://egymonuments.gov.eg/monuments/rock-inscriptions-of-sehel-island/",
-          "kind": "research"
+          "kind": "findspot",
+          "sites": [
+            [
+              32.871111111111,
+              24.06
+            ]
+          ],
+          "checked": "2026-12-02"
         },
         {
           "label": "Sehel / Sehel",
@@ -1489,12 +1818,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.871111111111,
-          24.06
-        ]
-      ]
+      "missing": []
     },
     "3.33": {
       "links": [
@@ -1636,6 +1960,32 @@ window.ANET_SITE_SOURCES = {
     "3.51": {
       "links": [
         {
+          "label": "SMB · Pap. Berlin P. 13495",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=100282",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Berlin P. 13495",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100282.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -1647,15 +1997,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.61": {
       "links": [
+        {
+          "label": "HPM · c=426",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=426",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
@@ -1668,12 +2026,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.115B": {
       "links": [],
@@ -1804,6 +2157,19 @@ window.ANET_SITE_SOURCES = {
     "3.1B": {
       "links": [
         {
+          "label": "Metropolitan Museum · Heqanakht Letter I, 22.3.516",
+          "url": "https://www.metmuseum.org/art/collection/search/545445",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ],
+          "provenience": "Thebes, Deir el-Bahri, Tomb of Meseh",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Theben / Thebes",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -1815,33 +2181,49 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.61,
-          25.721
-        ]
-      ]
+      "missing": []
     },
     "3.61": {
       "links": [
         {
-          "label": "Elephantine / Elephantine",
-          "url": "https://www.wikidata.org/wiki/Q284009",
+          "label": "SMB · Pap. Cairo EM JdE 37114",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=309598",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 37114",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309598.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Assuan / Aswan",
+          "url": "https://www.wikidata.org/wiki/Q29888",
           "kind": "coordinates",
           "sites": [
             [
-              32.89,
-              24.09
+              32.899730555556,
+              24.088919444444
             ]
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.134": {
       "links": [],
@@ -1854,6 +2236,19 @@ window.ANET_SITE_SOURCES = {
     "2.7": {
       "links": [
         {
+          "label": "Global Egyptian Museum · Cairo JE 48862 (Piye)",
+          "url": "https://globalegyptianmuseum.org/record.aspx?id=15806",
+          "kind": "findspot",
+          "sites": [
+            [
+              31.8276,
+              18.5368
+            ]
+          ],
+          "provenience": "Gebel Barkal",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Gebel Barkal / Gebel Barkal",
           "url": "https://www.wikidata.org/wiki/Q499019",
           "kind": "coordinates",
@@ -1865,12 +2260,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          31.8276,
-          18.5368
-        ]
-      ]
+      "missing": []
     },
     "2.34": {
       "links": [
@@ -1900,26 +2290,31 @@ window.ANET_SITE_SOURCES = {
     "3.87A": {
       "links": [
         {
-          "label": "Elephantine / Elephantine",
-          "url": "https://www.wikidata.org/wiki/Q284009",
-          "kind": "coordinates",
+          "label": "SMB · Ostr. Oxford Bodl. Aram. Inscr. 7",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=307816",
+          "kind": "findspot",
           "sites": [
             [
               32.89,
               24.09
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
-    },
-    "3.48": {
-      "links": [
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Oxford Bodl. Aram. Inscr. 7",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307816.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -1932,12 +2327,49 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
+    },
+    "3.48": {
+      "links": [
+        {
+          "label": "SMB · Pap. Cairo EM JdE 43472",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308139",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 43472",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308139.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Elephantine / Elephantine",
+          "url": "https://www.wikidata.org/wiki/Q284009",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "2.132": {
       "links": [
@@ -1989,6 +2421,32 @@ window.ANET_SITE_SOURCES = {
     "2.19": {
       "links": [
         {
+          "label": "HPM · CTH 291",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=291",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "HPM · CTH 292",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=292",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -2000,12 +2458,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.41": {
       "links": [
@@ -2108,6 +2561,19 @@ window.ANET_SITE_SOURCES = {
     "2.2C": {
       "links": [
         {
+          "label": "TLA · Cairo JE 67377 (Armant)",
+          "url": "https://tla.digital/object/K4IMEZP5WNFMTLY6VVPYT3TX2Q",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.5333,
+              25.6167
+            ]
+          ],
+          "provenience": "Armant, Montu temple",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "scholarlyeditions.brill.com",
           "url": "https://scholarlyeditions.brill.com/cso/list-of-texts/",
           "kind": "research"
@@ -2124,15 +2590,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.5333,
-          25.6167
-        ]
-      ]
+      "missing": []
     },
     "3.87G": {
       "links": [
+        {
+          "label": "SMB · Ostr. Paris, AIBL Clermont-Ganneau no. 152",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=313036",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Paris, AIBL Clermont-Ganneau no. 152",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313036.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -2145,12 +2632,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.117C": {
       "links": [
@@ -2165,9 +2647,16 @@ window.ANET_SITE_SOURCES = {
     "1.38": {
       "links": [
         {
-          "label": "www.ucl.ac.uk",
+          "label": "UCL Digital Egypt · Sinuhe manuscript sources",
           "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/sources.html",
-          "kind": "research"
+          "kind": "findspot",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ],
+          "checked": "2026-12-02"
         },
         {
           "label": "Theben / Thebes",
@@ -2181,12 +2670,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.61,
-          25.721
-        ]
-      ]
+      "missing": []
     },
     "2.117B": {
       "links": [],
@@ -2228,6 +2712,32 @@ window.ANET_SITE_SOURCES = {
     "3.63": {
       "links": [
         {
+          "label": "SMB · Pap. Cairo EM JdE 37110",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308130",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 37110",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308130.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -2239,15 +2749,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.73": {
       "links": [
+        {
+          "label": "HPM · c=16",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=16",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
@@ -2260,15 +2778,22 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.32": {
       "links": [
+        {
+          "label": "Louvre · AO 22368 (Yehawmilk)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010120347",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.646,
+              34.119
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
         {
           "label": "Byblos / Byblos",
           "url": "https://www.openbible.info/geo/",
@@ -2281,12 +2806,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.646,
-          34.119
-        ]
-      ]
+      "missing": []
     },
     "2.47B": {
       "links": [
@@ -2312,6 +2832,18 @@ window.ANET_SITE_SOURCES = {
     "2.35": {
       "links": [
         {
+          "label": "Louvre · AO 8185 (Zakkur)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010120353",
+          "kind": "findspot",
+          "sites": [
+            [
+              36.79861111,
+              35.905
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Tell Afis / Tell Afis",
           "url": "https://www.wikidata.org/wiki/Q7697374",
           "kind": "coordinates",
@@ -2323,12 +2855,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          36.79861111,
-          35.905
-        ]
-      ]
+      "missing": []
     },
     "1.147": {
       "links": [
@@ -2375,6 +2902,19 @@ window.ANET_SITE_SOURCES = {
     "1.93": {
       "links": [
         {
+          "label": "RSTI · RS 18.041 · DO 4784",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=a11581cd-77c7-437f-8dea-af10d234f892",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -2391,15 +2931,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "3.87B": {
       "links": [
+        {
+          "label": "SMB · Ostr. Cairo EM JdE 43464 b",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308106",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Cairo EM JdE 43464 b",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308106.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -2412,12 +2973,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.40": {
       "links": [],
@@ -2425,6 +2981,19 @@ window.ANET_SITE_SOURCES = {
     },
     "1.69": {
       "links": [
+        {
+          "label": "HPM · c=331",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=331",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
@@ -2437,12 +3006,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "4.81": {
       "links": [
@@ -2485,6 +3049,32 @@ window.ANET_SITE_SOURCES = {
     "3.47": {
       "links": [
         {
+          "label": "SMB · Pap. Cairo EM JdE 43471",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308138",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 43471",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308138.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -2496,12 +3086,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "3.42B": {
       "links": [
@@ -2680,6 +3265,32 @@ window.ANET_SITE_SOURCES = {
     "3.87C": {
       "links": [
         {
+          "label": "SMB · Ostr. Paris, AIBL CIS, Clermont-Ganneau no. 70",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=312954",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Paris, AIBL CIS, Clermont-Ganneau no. 70",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_312954.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -2691,12 +3302,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "3.84": {
       "links": [
@@ -2722,6 +3328,19 @@ window.ANET_SITE_SOURCES = {
     "1.105": {
       "links": [
         {
+          "label": "EUPT · KTU 1.161 · RS 34.126",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2034.126",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Rubble pile",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -2738,12 +3357,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "2.87": {
       "links": [
@@ -3002,6 +3616,19 @@ window.ANET_SITE_SOURCES = {
     "2.39": {
       "links": [
         {
+          "label": "Jewish Museum / Israel Museum · Tel Dan stele",
+          "url": "https://thejewishmuseum.org/exhibitions/tel-dan-stele/",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.652,
+              33.249
+            ]
+          ],
+          "provenience": "Tel Dan",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Tell Dan / Tell Dan",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -3013,12 +3640,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.652,
-          33.249
-        ]
-      ]
+      "missing": []
     },
     "3.5": {
       "links": [],
@@ -3243,28 +3865,31 @@ window.ANET_SITE_SOURCES = {
     "1.91": {
       "links": [
         {
-          "label": "oracc.museum.upenn.edu",
-          "url": "https://oracc.museum.upenn.edu/ugarit/",
-          "kind": "research"
+          "label": "RSTI · RIH 78/14 · DO 8387",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=f9f687fc-0c08-4c72-b4aa-aa0da11b6a90",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ],
+          "provenience": "Palais Nord E 86 SE, L. VII (24 VII)",
+          "checked": "2026-12-02"
         },
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
           "kind": "coordinates",
           "sites": [
             [
-              35.785556,
-              35.601944
+              35.746,
+              35.585
             ]
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "3.45BB": {
       "links": [
@@ -3302,6 +3927,19 @@ window.ANET_SITE_SOURCES = {
     "1.95": {
       "links": [
         {
+          "label": "RSTI · RS 18.056 · DO 4799",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=535308ef-ef6b-4de7-8a64-5af997b9e8a0",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V, p.t. 1326 à 3,30",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -3318,16 +3956,89 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.92": {
       "links": [
         {
+          "label": "RSTI · RS 24.277 · DO 6613",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=b5e1b261-f53b-4f17-9448-0c2df01514ad",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3681 à 1,50",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.312 · DO 6641",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=d58d3b0e-a204-4700-8668-467655344a04",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3781 à 3,30",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.323 · DO 6652",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=8eb0770b-80a5-42a8-a87a-9292e0986f5f",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3781 à 3,30",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.326 · DO 6655",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=9b6fd443-f280-4b0a-be11-f9f7214a179e",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3743 à 2,30",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.327 · DO 6656",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=5e57c592-21ff-437d-9d0c-52293555a7cc",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3751 à 3,0",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.654 · DO 6676",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=77b74785-1f8e-4751-acd2-9acd546eeb9d",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3760 à 1,0",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -3344,12 +4055,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "1.126": {
       "links": [
@@ -3471,6 +4177,19 @@ window.ANET_SITE_SOURCES = {
     "1.182": {
       "links": [
         {
+          "label": "CDLI · P261111 · CBS 04915 + N 1317 (+) N 3736",
+          "url": "https://cdli.earth/artifacts/261111",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -3482,15 +4201,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.106": {
       "links": [
+        {
+          "label": "RSTI · RS 17.120 · DO 4585",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=45cb881e-e313-4d04-b7e7-da8b87b27d21",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 1086 à 2,00",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -3503,12 +4230,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "2.93": {
       "links": [],
@@ -3516,6 +4238,19 @@ window.ANET_SITE_SOURCES = {
     },
     "1.75": {
       "links": [
+        {
+          "label": "CDLI · P435307 · 548/t",
+          "url": "https://cdli.earth/artifacts/435307",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattusa (mod. Boğazkale)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
@@ -3528,12 +4263,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "3.45D": {
       "links": [
@@ -3548,6 +4278,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 34.124 · M 847",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=65a936fd-9b45-45b1-8103-cc7b7dc12206",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
         },
         {
           "label": "oracc.museum.upenn.edu",
@@ -3571,6 +4314,19 @@ window.ANET_SITE_SOURCES = {
     "1.153": {
       "links": [
         {
+          "label": "CDLI · P286080 · BM 123392",
+          "url": "https://cdli.earth/artifacts/286080",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/asbp/",
           "kind": "research"
@@ -3587,12 +4343,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "3.45O": {
       "links": [
@@ -3630,6 +4381,19 @@ window.ANET_SITE_SOURCES = {
     "2.153": {
       "links": [
         {
+          "label": "CDLI · P226580 · Ist Ni 03191",
+          "url": "https://cdli.earth/artifacts/226580",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -3641,12 +4405,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "3.45M": {
       "links": [
@@ -3709,6 +4468,19 @@ window.ANET_SITE_SOURCES = {
     "2.17A": {
       "links": [
         {
+          "label": "HPM · CTH 49",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=49",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -3720,15 +4492,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.154": {
       "links": [
+        {
+          "label": "CDLI · P263166 · CBS 08326",
+          "url": "https://cdli.earth/artifacts/263166",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
@@ -3741,12 +4521,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "2.130": {
       "links": [],
@@ -3855,6 +4630,19 @@ window.ANET_SITE_SOURCES = {
     "1.181": {
       "links": [
         {
+          "label": "CDLI · P256067 · UM 29-15-239",
+          "url": "https://cdli.earth/artifacts/256067",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -3866,12 +4654,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "4.83": {
       "links": [
@@ -4039,6 +4822,19 @@ window.ANET_SITE_SOURCES = {
     "2.17B": {
       "links": [
         {
+          "label": "HPM · CTH 62",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=62",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -4050,12 +4846,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "4.51": {
       "links": [
@@ -4171,6 +4962,32 @@ window.ANET_SITE_SOURCES = {
     "3.80": {
       "links": [
         {
+          "label": "SMB · Pap. New York, Brooklyn Museum 47.218.94",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=307766",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. New York, Brooklyn Museum 47.218.94",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307766.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -4182,15 +4999,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.135": {
       "links": [
+        {
+          "label": "CDLI · P472680 · BM 091000",
+          "url": "https://cdli.earth/artifacts/472680",
+          "kind": "findspot",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ],
+          "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Sippar / Sippar",
           "url": "https://www.wikidata.org/wiki/Q619707",
@@ -4203,12 +5028,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          44.252153,
-          33.058829
-        ]
-      ]
+      "missing": []
     },
     "2.101B": {
       "links": [],
@@ -4266,6 +5086,19 @@ window.ANET_SITE_SOURCES = {
     "1.78": {
       "links": [
         {
+          "label": "HPM · p=KUB+22.70",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?p=KUB+22.70",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -4277,15 +5110,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "4.42": {
       "links": [
+        {
+          "label": "Louvre · AO 5372 (Sargon II, eighth campaign)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010166028",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ],
+          "provenience": "Assur",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Assur / Assur",
           "url": "https://www.openbible.info/geo/",
@@ -4298,15 +5139,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.263,
-          35.457
-        ]
-      ]
+      "missing": []
     },
     "3.59": {
       "links": [
+        {
+          "label": "SMB · Pap. Oxford Bodl. Gr. Inscr. Ms. Heb. b. 19 (P) (b)",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308180",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Oxford Bodl. Gr. Inscr. Ms. Heb. b. 19 (P) (b)",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308180.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -4319,12 +5181,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.122B": {
       "links": [
@@ -4418,6 +5275,32 @@ window.ANET_SITE_SOURCES = {
     "3.50": {
       "links": [
         {
+          "label": "SMB · Pap. Strasbourg, BibNat O. gr.-dem. P. aram. 2",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308314",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Strasbourg, BibNat O. gr.-dem. P. aram. 2",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308314.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -4429,12 +5312,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.116": {
       "links": [
@@ -4465,6 +5343,32 @@ window.ANET_SITE_SOURCES = {
     "3.53": {
       "links": [
         {
+          "label": "SMB · Pap. Cairo EM JdE 43467",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308135",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 43467",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308135.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -4476,12 +5380,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.45": {
       "links": [
@@ -4624,6 +5523,32 @@ window.ANET_SITE_SOURCES = {
     "3.46": {
       "links": [
         {
+          "label": "SMB · Pap. Berlin P. 13464",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=100463",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Berlin P. 13464",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100463.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -4635,12 +5560,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "3.89": {
       "links": [],
@@ -4786,6 +5706,19 @@ window.ANET_SITE_SOURCES = {
     "1.66": {
       "links": [
         {
+          "label": "HPM · CTH 427",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=427",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -4797,12 +5730,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.42": {
       "links": [
@@ -4828,6 +5756,19 @@ window.ANET_SITE_SOURCES = {
     "2.83": {
       "links": [
         {
+          "label": "Israel Museum · Ketef Hinnom amulets",
+          "url": "https://artsandculture.google.com/asset/priestly-benediction-on-amulets-unknown/WgGs7fls-QiYdw",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.234,
+              31.777
+            ]
+          ],
+          "provenience": "Ketef Hinnom, Jerusalem",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Jerusalem / Jerusalem",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -4839,12 +5780,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.234,
-          31.777
-        ]
-      ]
+      "missing": []
     },
     "3.44": {
       "links": [],
@@ -4860,6 +5796,19 @@ window.ANET_SITE_SOURCES = {
     },
     "1.171": {
       "links": [
+        {
+          "label": "CDLI · P260878 · CBS 04564 + HS 1515",
+          "url": "https://cdli.earth/artifacts/260878",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "ETCSL 1.8.1.1",
           "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1811.htm",
@@ -4877,12 +5826,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.32": {
       "links": [],
@@ -4928,6 +5872,19 @@ window.ANET_SITE_SOURCES = {
     "2.16": {
       "links": [
         {
+          "label": "HPM · CTH 61",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=61",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -4939,12 +5896,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.23": {
       "links": [
@@ -5052,26 +6004,18 @@ window.ANET_SITE_SOURCES = {
     "4.60": {
       "links": [
         {
-          "label": "Mari / Tell Hariri / Mari / Tell Hariri",
-          "url": "https://www.wikidata.org/wiki/Q244762",
-          "kind": "coordinates",
+          "label": "CDLI · P479523",
+          "url": "https://cdli.earth/artifacts/479523",
+          "kind": "findspot",
           "sites": [
             [
               40.89,
               34.549444444444
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          40.89,
-          34.549444444444
-        ]
-      ]
-    },
-    "4.54": {
-      "links": [
+          ],
+          "provenience": "Mari (mod. Tell Hariri)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Mari / Tell Hariri / Mari / Tell Hariri",
           "url": "https://www.wikidata.org/wiki/Q244762",
@@ -5084,12 +6028,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          40.89,
-          34.549444444444
-        ]
-      ]
+      "missing": []
+    },
+    "4.54": {
+      "links": [
+        {
+          "label": "CDLI · P496624",
+          "url": "https://cdli.earth/artifacts/496624",
+          "kind": "findspot",
+          "sites": [
+            [
+              40.89,
+              34.549444444444
+            ]
+          ],
+          "provenience": "Mari (mod. Tell Hariri)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Mari / Tell Hariri / Mari / Tell Hariri",
+          "url": "https://www.wikidata.org/wiki/Q244762",
+          "kind": "coordinates",
+          "sites": [
+            [
+              40.89,
+              34.549444444444
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "3.86": {
       "links": [
@@ -5115,6 +6083,19 @@ window.ANET_SITE_SOURCES = {
     "1.100": {
       "links": [
         {
+          "label": "EUPT · KTU 1.178 · RS 92.2014",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2092.2014",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Ugarit > South Center",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/ugarit/",
           "kind": "research"
@@ -5131,12 +6112,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "2.113C": {
       "links": [
@@ -5207,6 +6183,19 @@ window.ANET_SITE_SOURCES = {
     "2.18": {
       "links": [
         {
+          "label": "HPM · CTH 106",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=106",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -5218,12 +6207,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.99A": {
       "links": [],
@@ -5273,30 +6257,18 @@ window.ANET_SITE_SOURCES = {
     "1.72": {
       "links": [
         {
-          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
-          "url": "https://www.wikidata.org/wiki/Q181007",
-          "kind": "coordinates",
+          "label": "HPM · CTH 1",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=1",
+          "kind": "findspot",
           "sites": [
             [
               34.615277777778,
               40.019722222222
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
-    },
-    "2.64": {
-      "links": [],
-      "missing": []
-    },
-    "1.65": {
-      "links": [
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
@@ -5309,12 +6281,40 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
+    },
+    "2.64": {
+      "links": [],
+      "missing": []
+    },
+    "1.65": {
+      "links": [
+        {
+          "label": "HPM · CTH 716",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=716",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "2.128": {
       "links": [
@@ -5387,6 +6387,19 @@ window.ANET_SITE_SOURCES = {
     "1.85": {
       "links": [
         {
+          "label": "HPM · CTH 262",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=262",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -5398,12 +6411,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "1.125": {
       "links": [
@@ -5429,6 +6437,19 @@ window.ANET_SITE_SOURCES = {
     "1.183": {
       "links": [
         {
+          "label": "CDLI · P256802 · UM 29-16-232",
+          "url": "https://cdli.earth/artifacts/256802",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -5440,12 +6461,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "3.45X": {
       "links": [
@@ -5483,6 +6499,19 @@ window.ANET_SITE_SOURCES = {
     "1.154": {
       "links": [
         {
+          "label": "CDLI · P395025 · Theodicy G",
+          "url": "https://cdli.earth/artifacts/395025",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/asbp/",
           "kind": "research"
@@ -5499,12 +6528,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "2.25": {
       "links": [],
@@ -5643,6 +6667,19 @@ window.ANET_SITE_SOURCES = {
     "3.43A": {
       "links": [
         {
+          "label": "Israel Museum · Arad 1",
+          "url": "https://artsandculture.google.com/asset/administrative-letter-0009/aQEtRIz7qGGeBw",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.125,
+              31.281
+            ]
+          ],
+          "provenience": "Arad",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Arad / Arad",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -5654,12 +6691,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.125,
-          31.281
-        ]
-      ]
+      "missing": []
     },
     "4.86": {
       "links": [
@@ -5773,6 +6805,19 @@ window.ANET_SITE_SOURCES = {
     "1.77": {
       "links": [
         {
+          "label": "HPM · CTH 81",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=81",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ],
+          "provenience": "Ḫattuša (HPM Fundort)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
           "url": "https://www.wikidata.org/wiki/Q181007",
           "kind": "coordinates",
@@ -5784,12 +6829,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.615277777778,
-          40.019722222222
-        ]
-      ]
+      "missing": []
     },
     "2.84": {
       "links": [],
@@ -5848,6 +6888,19 @@ window.ANET_SITE_SOURCES = {
     "1.178": {
       "links": [
         {
+          "label": "CDLI · P257266 · UM 55-21-375",
+          "url": "https://cdli.earth/artifacts/257266",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Nippur / Nippur",
           "url": "https://www.wikidata.org/wiki/Q188395",
           "kind": "coordinates",
@@ -5859,12 +6912,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "2.123A": {
       "links": [
@@ -5990,6 +7038,32 @@ window.ANET_SITE_SOURCES = {
     "3.74": {
       "links": [
         {
+          "label": "SMB · Pap. New York, Brooklyn Museum 47.218.90a-b",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=307764",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. New York, Brooklyn Museum 47.218.90a-b",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307764.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -6001,12 +7075,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.46": {
       "links": [],
@@ -6056,6 +7125,19 @@ window.ANET_SITE_SOURCES = {
     "3.42A": {
       "links": [
         {
+          "label": "British Museum · Lachish Letter II, 1959,0711.2",
+          "url": "https://artsandculture.google.com/asset/lachish-letter-ii/4QFvFeRkdihmAw",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.849,
+              31.565
+            ]
+          ],
+          "provenience": "Lachish",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Lachisch / Lachish",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -6067,12 +7149,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.849,
-          31.565
-        ]
-      ]
+      "missing": []
     },
     "1.151": {
       "links": [
@@ -6552,6 +7629,32 @@ window.ANET_SITE_SOURCES = {
     "3.87H": {
       "links": [
         {
+          "label": "SMB · Ostr. Paris, AIBL Clermont-Ganneau no. 169",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=313053",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Paris, AIBL Clermont-Ganneau no. 169",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313053.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -6563,12 +7666,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.137": {
       "links": [
@@ -6678,6 +7776,19 @@ window.ANET_SITE_SOURCES = {
     "2.57": {
       "links": [
         {
+          "label": "Louvre · AO 4806 (Eshmunazor)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010120357",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.372,
+              33.561
+            ]
+          ],
+          "provenience": "Sidon, Magharat Tabloun necropolis",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Sidon / Sidon",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -6689,12 +7800,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.372,
-          33.561
-        ]
-      ]
+      "missing": []
     },
     "1.167": {
       "links": [],
@@ -7159,6 +8265,32 @@ window.ANET_SITE_SOURCES = {
     "3.87E": {
       "links": [
         {
+          "label": "SMB · Ostr. Paris, AIBL CIS Clermont-Ganneau no. 277",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=313161",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Ostr. Paris, AIBL CIS Clermont-Ganneau no. 277",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313161.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -7170,15 +8302,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.119B": {
       "links": [
+        {
+          "label": "CDLI · P313081 · OIM A02793",
+          "url": "https://cdli.earth/artifacts/313081",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "ORACC · Sennacherib 22",
           "url": "https://oracc.museum.upenn.edu/rinap/Q003496/",
@@ -7201,12 +8341,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "2.115A": {
       "links": [
@@ -7253,6 +8388,19 @@ window.ANET_SITE_SOURCES = {
     "2.119C": {
       "links": [
         {
+          "label": "CDLI · P466677 · BM 124911",
+          "url": "https://cdli.earth/artifacts/466677",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "oracc.museum.upenn.edu",
           "url": "https://oracc.museum.upenn.edu/rinap/",
           "kind": "research"
@@ -7269,15 +8417,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "4.41": {
       "links": [
+        {
+          "label": "CDLI · P421807 · BM 091026 (was BM 012168)",
+          "url": "https://cdli.earth/artifacts/421807",
+          "kind": "findspot",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ],
+          "provenience": "Nineveh (mod. Kuyunjik)",
+          "checked": "2026-12-02"
+        },
         {
           "label": "ORACC · Ashurbanipal 11",
           "url": "https://oracc.museum.upenn.edu/rinap/Q003710/",
@@ -7300,12 +8456,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          43.153,
-          36.359
-        ]
-      ]
+      "missing": []
     },
     "3.95": {
       "links": [],
@@ -7332,6 +8483,32 @@ window.ANET_SITE_SOURCES = {
     "3.52": {
       "links": [
         {
+          "label": "SMB · Pap. Berlin P. 13497",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=100735",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Berlin P. 13497",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100735.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -7343,12 +8520,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.28": {
       "links": [
@@ -7457,6 +8629,32 @@ window.ANET_SITE_SOURCES = {
     "3.66": {
       "links": [
         {
+          "label": "SMB · Pap. Cairo EM JdE 37111",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308131",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 37111",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308131.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -7468,12 +8666,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.51B": {
       "links": [],
@@ -7486,26 +8679,73 @@ window.ANET_SITE_SOURCES = {
     "3.77": {
       "links": [
         {
-          "label": "Elephantine / Elephantine",
-          "url": "https://www.wikidata.org/wiki/Q284009",
+          "label": "SMB · Pap. New York, Brooklyn Museum 47.218.96a-b",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=309572",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. New York, Brooklyn Museum 47.218.96a-b",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309572.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Assuan / Aswan",
+          "url": "https://www.wikidata.org/wiki/Q29888",
           "kind": "coordinates",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ]
+        }
+      ],
+      "missing": []
+    },
+    "3.70": {
+      "links": [
+        {
+          "label": "SMB · Pap. New York, Brooklyn Museum 47.218.152",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308118",
+          "kind": "findspot",
           "sites": [
             [
               32.89,
               24.09
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
-    },
-    "3.70": {
-      "links": [
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. New York, Brooklyn Museum 47.218.152",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308118.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
@@ -7518,12 +8758,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "3.45CC": {
       "links": [
@@ -7826,6 +9061,19 @@ window.ANET_SITE_SOURCES = {
     "1.176": {
       "links": [
         {
+          "label": "CDLI · P255300 · UM 29-13-326 (+) UM 29-16-240",
+          "url": "https://cdli.earth/artifacts/255300",
+          "kind": "findspot",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ],
+          "provenience": "Nippur (mod. Nuffar)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "ETCSL 5.6.1",
           "url": "https://etcsl.orinst.ox.ac.uk/section5/tr561.htm",
           "kind": "edition"
@@ -7842,12 +9090,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          45.230833333333,
-          32.126111111111
-        ]
-      ]
+      "missing": []
     },
     "1.169C": {
       "links": [],
@@ -7907,23 +9150,44 @@ window.ANET_SITE_SOURCES = {
     "3.60": {
       "links": [
         {
-          "label": "Elephantine / Elephantine",
-          "url": "https://www.wikidata.org/wiki/Q284009",
+          "label": "SMB · Pap. Cairo EM JdE 37107",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=309596",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 37107",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309596.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Assuan / Aswan",
+          "url": "https://www.wikidata.org/wiki/Q29888",
           "kind": "coordinates",
           "sites": [
             [
-              32.89,
-              24.09
+              32.899730555556,
+              24.088919444444
             ]
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "2.94": {
       "links": [],
@@ -8128,23 +9392,44 @@ window.ANET_SITE_SOURCES = {
     "3.62": {
       "links": [
         {
-          "label": "Elephantine / Elephantine",
-          "url": "https://www.wikidata.org/wiki/Q284009",
+          "label": "SMB · Pap. Cairo EM JdE 37106",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=309595",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "SMB · TEI · Pap. Cairo EM JdE 37106",
+          "url": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309595.tei.xml",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.899730555556,
+              24.088919444444
+            ]
+          ],
+          "provenience": "Aswan / Syene",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Assuan / Aswan",
+          "url": "https://www.wikidata.org/wiki/Q29888",
           "kind": "coordinates",
           "sites": [
             [
-              32.89,
-              24.09
+              32.899730555556,
+              24.088919444444
             ]
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "1.80": {
       "links": [
@@ -8191,6 +9476,19 @@ window.ANET_SITE_SOURCES = {
     "3.42E": {
       "links": [
         {
+          "label": "Israel Museum · Lachish 6",
+          "url": "https://artsandculture.google.com/asset/hebrew-letter-unknown/dQEZRgsHNTOJnw",
+          "kind": "findspot",
+          "sites": [
+            [
+              34.849,
+              31.565
+            ]
+          ],
+          "provenience": "Lachish",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Lachisch / Lachish",
           "url": "https://www.openbible.info/geo/",
           "kind": "coordinates",
@@ -8202,12 +9500,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          34.849,
-          31.565
-        ]
-      ]
+      "missing": []
     },
     "3.118": {
       "links": [],
@@ -8471,6 +9764,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 18.035 · DO 4778",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=d01ed363-4ad2-4ac3-a2c3-8398ba1b4385",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -8497,6 +9803,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 18.046 · DO 4789",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=0cd4f95b-71d5-4d36-b85a-ad1ed247e9db",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -8555,6 +9874,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 18.078 · DO 4808",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=ab4d5e67-f9d7-432c-9241-95882dc97c13",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -8609,6 +9941,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.392 · DO 4725",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=a636be7b-ca1a-4921-addf-b475f52e1487",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 3,40",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -8809,6 +10154,19 @@ window.ANET_SITE_SOURCES = {
     "T0084": {
       "links": [
         {
+          "label": "SMB · Pap. Cairo EM JdE 37109",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308129",
+          "kind": "findspot",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ],
+          "provenience": "Elephantine",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Elephantine / Elephantine",
           "url": "https://www.wikidata.org/wiki/Q284009",
           "kind": "coordinates",
@@ -8820,12 +10178,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          32.89,
-          24.09
-        ]
-      ]
+      "missing": []
     },
     "T0119": {
       "links": [
@@ -8863,6 +10216,32 @@ window.ANET_SITE_SOURCES = {
     "T0176": {
       "links": [
         {
+          "label": "EUPT · KTU 1.113 · RS 24.257",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.257",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.257 · DO 6599",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=34f37f5f-c12e-4898-be0d-98da7e7e08f0",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3771 à 1,10",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -8874,12 +10253,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0180": {
       "links": [
@@ -8912,6 +10286,19 @@ window.ANET_SITE_SOURCES = {
     "T0181": {
       "links": [
         {
+          "label": "RSTI · RS 34.124 · M 847",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=65a936fd-9b45-45b1-8103-cc7b7dc12206",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -8923,36 +10310,23 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0182": {
       "links": [
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
-          "kind": "coordinates",
+          "label": "RSTI · RS 18.031 · DO 4775",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=06837c2d-6b8e-4951-a203-841dd2185813",
+          "kind": "findspot",
           "sites": [
             [
               35.785556,
               35.601944
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
-    },
-    "T0183": {
-      "links": [
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -8965,12 +10339,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
+    },
+    "T0183": {
+      "links": [
+        {
+          "label": "RSTI · RS 34.129 · M 856",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=e713c1db-485f-4476-9d90-7884ad4471df",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "T0187": {
       "links": [
@@ -9155,6 +10553,19 @@ window.ANET_SITE_SOURCES = {
     "T0323": {
       "links": [
         {
+          "label": "RSTI · RS 24.246 · DO 6585",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=c1682003-a402-485b-ab70-935e0294afef",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3701 à 1,50",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -9166,16 +10577,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0328": {
       "links": [
         {
+          "label": "RSTI · RS 24.253 · DO 6595",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=29d52a9f-2ed8-47cd-9bc3-281f8b8871fe",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3772 à 3,10",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -9187,16 +10606,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0332": {
       "links": [
         {
+          "label": "RSTI · RS 19.013 · DO 5000",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=36233953-ec35-4038-8621-141912c6d0c4",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 84 (Archives Sud-Ouest)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -9208,16 +10635,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0336": {
       "links": [
         {
+          "label": "RSTI · RS 24.291 · DO 6622",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=8feafe69-7a17-40e2-bc7a-9393abd86704",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3681 à 1,25",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -9229,16 +10664,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0340": {
       "links": [
         {
+          "label": "Louvre · AO 11995 (RS 1.005)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010136716",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 1.005 · AO 11.995",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=7e561c79-f82f-4c34-8ee6-94caee3b97d9",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Acropole, Maison du Gr. Prêtre «nid de tablettes» (= p.t. 300)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -9250,36 +10705,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T0349": {
       "links": [
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
-          "kind": "coordinates",
+          "label": "EUPT · KTU 1.100 · RS 24.244",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.244",
+          "kind": "findspot",
           "sites": [
             [
               35.785556,
               35.601944
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
-    },
-    "T0430": {
-      "links": [
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.244 · DO 6587",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=6c5ebe96-278e-48f4-9284-e3aae5bdeda2",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3687 à 1,25",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -9292,12 +10747,48 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
+    },
+    "T0430": {
+      "links": [
+        {
+          "label": "Louvre · AO 19931 (RS 6.021)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010144640",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 6.021 · AO 19.931",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=53d560a1-87fe-48e2-9738-03c045422f47",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Acropole Cour du Temple de Dagan «p.t. 5 à 1,20» (= p.t. 715)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "T0570": {
       "links": [
@@ -10432,6 +11923,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.086+ · DO 4564",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=b06fdeaa-9818-40d3-829e-e7c7d60e8a1e",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 66 (Archives Centrales), p.t. 857 à 3,20",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -10458,6 +11962,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.149 · DO 4610",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=8a51d89b-560d-4cf1-916a-3e8010dbcd77",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 904 à 1,80",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -10612,6 +12129,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 34.147 · M 878",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=2016a128-2bd0-45f1-8547-41baa746690a",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -10666,6 +12196,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.312 · DO 4656",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=81c7fb1c-e113-43ff-a63d-c9d55ba7bc79",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 69 (mur W) (Archives Sud), p.t. 1192 à 0,85",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -10864,6 +12407,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 19.068 · DO 5053",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=0b602048-3503-4d56-bd40-ce5636f72d1d",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Entre Palais Royal et Palais Sud, p.t. 1549 à 0,35",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -10890,6 +12446,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.338 · DO 4679",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=94834964-3be1-44da-a634-e087b71f74ea",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1203 à 3,0",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -10920,6 +12489,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.380+ · DO 4716",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=98b3e957-c2c6-4830-9fb6-926e223307aa",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 69 (Archives Sud), p.t. 1219 à 3,40",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -10946,6 +12528,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.159 · DO 3566",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=becd42f2-a074-4952-a733-ab42ef49f59d",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1006 à 0,55",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -10976,6 +12571,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.396 · DO 4729",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=0cad1337-e580-44f8-a423-538a0a9b3995",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1201 à 3,0",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -11004,6 +12612,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.228 · DO 4621",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=45bdc69b-292c-4614-98b7-73b762bc01f9",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1167 à 2,0",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -11030,6 +12651,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.082 · DO 4561",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=6669b36e-2142-4ce4-b176-d693270f61de",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 799 à 0,60",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -12856,6 +14490,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.132 · DO 4594",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=fbb8ab15-5c71-4f5c-b212-5a72ed30ec8c",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V, p.t. 1037 à 3,70",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -12882,6 +14529,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.116 · DO 4582",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=78cd3290-6351-4339-9ad4-fd5747ac48e6",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V, p.t. 879 à 2,10",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -12940,6 +14600,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.247 · DO 4638",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=0e7b05c3-7d32-4872-b75b-bf9d4292ded2",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 0,30",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -12966,6 +14639,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 34.165 · M 889",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=bad24648-8f5f-4867-b1e8-cd876e57a147",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -13132,6 +14818,45 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 17.434 [A] · Damas s.n.",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=e07d6970-79e3-4e0b-b5e0-bb73b826af69",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 17.434 [B] · Damas s.n.",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=d92707e9-73d2-41ea-a413-d843ebe043cc",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 17.434+ · DO 7413",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=2352d1cd-5386-4c4e-ab3d-db3dc00519ef",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -13160,6 +14885,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 18.038 · DO 4781",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=240268e8-82f3-4204-99c9-15444a6e8c3c",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -13186,6 +14924,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 18.147 · DO 4855",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=f8ef3b18-715a-40a8-a89e-110a80f0848d",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -13244,6 +14995,19 @@ window.ANET_SITE_SOURCES = {
           "provenience": "Ugarit (mod. Ras Shamra)"
         },
         {
+          "label": "RSTI · RS 34.356 · Lattaquié 60",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=8aeb2700-26dd-482e-9d5d-a934b5bed532",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Surface",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -13298,6 +15062,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.383 · DO 4717",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=c704ea5a-f7ad-4852-8a9b-c0249c87499d",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 3,40",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -13410,6 +15187,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "RSTI · RS 17.139 · DO 4600",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=a21452e5-142a-4f5c-b7cb-a8355e93b672",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 1,10",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -13820,6 +15610,32 @@ window.ANET_SITE_SOURCES = {
     "T1829": {
       "links": [
         {
+          "label": "EUPT · KTU 1.161 · RS 34.126",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2034.126",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Rubble pile",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 34.126 · M 849",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=0d5fd44c-e692-4dbf-9201-624726ac031e",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Tas de déblais",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -13831,12 +15647,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T1831": {
       "links": [
@@ -13851,6 +15662,19 @@ window.ANET_SITE_SOURCES = {
             ]
           ],
           "provenience": "Ugarit (mod. Ras Shamra)"
+        },
+        {
+          "label": "EUPT · KTU 1.96 · RS 22.225",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2022.225",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > City South > Other Spots",
+          "checked": "2026-12-02"
         },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
@@ -13869,26 +15693,31 @@ window.ANET_SITE_SOURCES = {
     "T1832": {
       "links": [
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
-          "kind": "coordinates",
+          "label": "EUPT · KTU 1.107 · RS 24.251 + RS 24.251 + 24.262 + 24.265 A + 24.267 + 24.275",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.251",
+          "kind": "findspot",
           "sites": [
             [
               35.785556,
               35.601944
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
-    },
-    "T1833": {
-      "links": [
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.251+ · DO 6593",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=07515ad9-679e-476b-b061-354637568fa2",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tabl. (fosse), p.t. 3751 à 2,70; 3784 à 3,45",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -13901,12 +15730,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
+    },
+    "T1833": {
+      "links": [
+        {
+          "label": "EUPT · KTU 1.178 · RS 92.2014",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2092.2014",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Ugarit > South Center",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "T1956": {
       "links": [
@@ -14899,26 +16752,31 @@ window.ANET_SITE_SOURCES = {
     "T2108": {
       "links": [
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
-          "kind": "coordinates",
+          "label": "EUPT · KTU 1.124 · RS 24.272",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.272",
+          "kind": "findspot",
           "sites": [
             [
               35.785556,
               35.601944
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
-    },
-    "T2109": {
-      "links": [
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.272 · DO 6609",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=5729c74e-1e68-4ab3-82e7-b61f667bda1a",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3745 à 0,75",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -14931,12 +16789,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
+    },
+    "T2109": {
+      "links": [
+        {
+          "label": "RSTI · RS 17.120 · DO 4585",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=45cb881e-e313-4d04-b7e7-da8b87b27d21",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 1086 à 2,00",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "T2285": {
       "links": [
@@ -14969,6 +16851,44 @@ window.ANET_SITE_SOURCES = {
     "T2326": {
       "links": [
         {
+          "label": "Louvre · AO 19931 (RS 6.021)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010144640",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 6.021 · AO 19.931",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=53d560a1-87fe-48e2-9738-03c045422f47",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Acropole Cour du Temple de Dagan «p.t. 5 à 1,20» (= p.t. 715)",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 6.028 · M8388 = A4623",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=e50ab417-89f2-4eca-97e4-765f07c7cc75",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Acropole Cour du Temple de Dagan «p.t. 6 à 2,0» (= p.t. 716)",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -14980,12 +16900,7 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2327": {
       "links": [
@@ -15018,6 +16933,18 @@ window.ANET_SITE_SOURCES = {
     "T2328": {
       "links": [
         {
+          "label": "Louvre · AO 13176 (RS 1.089)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010137899",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -15029,16 +16956,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2640": {
       "links": [
         {
+          "label": "EUPT · KTU 1.65 · RS 4.474",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%204.474",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -15050,16 +16985,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2641": {
       "links": [
         {
+          "label": "RSTI · RS 24.246 · DO 6585",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=c1682003-a402-485b-ab70-935e0294afef",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3701 à 1,50",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -15071,16 +17014,24 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2642": {
       "links": [
         {
+          "label": "RSTI · RS 24.271 · DO 6608",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=994661e5-df74-4b8d-a94e-196b77b86184",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3769",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -15092,16 +17043,37 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2643": {
       "links": [
         {
+          "label": "EUPT · KTU 1.119 · RS 24.266",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.266",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.266 · DO 6605",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=c03ae71e-4a4a-4ea0-85da-5797db345488",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3759 à 1,10",
+          "checked": "2026-12-02"
+        },
+        {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
           "kind": "coordinates",
@@ -15113,36 +17085,36 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
     },
     "T2644": {
       "links": [
         {
-          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
-          "url": "https://www.wikidata.org/wiki/Q191369",
-          "kind": "coordinates",
+          "label": "EUPT · KTU 1.108 · RS 24.252",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.252",
+          "kind": "findspot",
           "sites": [
             [
               35.785556,
               35.601944
             ]
-          ]
-        }
-      ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
-    },
-    "T2806": {
-      "links": [
+          ],
+          "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "RSTI · RS 24.252 · DO 6594",
+          "url": "https://ochre.lib.uchicago.edu/ochre?uuid=53998024-0ed0-4f23-8f9d-7f1f99852dc2",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3769 à 0,90",
+          "checked": "2026-12-02"
+        },
         {
           "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
           "url": "https://www.wikidata.org/wiki/Q191369",
@@ -15155,12 +17127,48 @@ window.ANET_SITE_SOURCES = {
           ]
         }
       ],
-      "missing": [
-        [
-          35.785556,
-          35.601944
-        ]
-      ]
+      "missing": []
+    },
+    "T2806": {
+      "links": [
+        {
+          "label": "Louvre · AO 17323 (KTU 1.19)",
+          "url": "https://collections.louvre.fr/ark:/53355/cl010142076",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "EUPT · KTU 1.19 · RS 3.322 + 3.349 + 3.366",
+          "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.322",
+          "kind": "findspot",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ],
+          "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+          "checked": "2026-12-02"
+        },
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": []
     },
     "T2891": {
       "links": [

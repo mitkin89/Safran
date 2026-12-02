@@ -17,7 +17,8 @@ module.exports=async({win,js,waitFor,book})=>{
  // The UI separates provenance evidence from coordinate references and discloses gaps.
  await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
  await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
- assert(await js("/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'Missing object-level provenance is disclosed');
+ assert(await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources a[data-url=\"https://cdli.earth/artifacts/365278\"]')!==null"),'Enuma elish now has a specific manuscript record');
+ assert(await js("!/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'A verified manuscript no longer has the missing-evidence warning');
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].some(a=>a.dataset.url.includes('cdli.earth/artifacts/'))"),'Exact public catalogue records are linked');
  assert(await js("[...document.querySelectorAll('#anBody .anSources a')].every(a=>a.href.startsWith('https://'))"),'Source links are usable HTTPS URLs');
  // Individual pin opens just the entry’s findspot.
@@ -39,6 +40,9 @@ module.exports=async({win,js,waitFor,book})=>{
  // Katalog „Alle Texte“
  await js("document.querySelector('#anAll').click()");
  await waitFor("document.querySelectorAll('#anBody details.tuBand').length>=28",'TUAT-Katalog nach Bänden');
+ await js("{const f=document.querySelector('#anFilter');f.value='Feldkauf in Ugarit';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0046\"] .anSources')",'TUAT identity with unresolved object evidence');
+ assert(await js("/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-tuat-id=\"T0046\"] .anSources').textContent)"),'Remaining missing object-level provenance is disclosed');
  await js("{const f=document.querySelector('#anFilter');f.value='Gilgamesch-Epos';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
  await js("document.querySelector('#anMap').click()");

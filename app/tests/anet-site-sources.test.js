@@ -16,10 +16,34 @@ test('Every displayed geographic claim has a source record and explicit missing 
 test('Specific museum records and source categories remain separate',()=>{
  assert(S.cos['2.155'].links.some(x=>x.kind==='findspot'&&x.url.includes('cl010124631')));
  assert(S.cos['2.23'].links.some(x=>x.url.includes('cl010120339')));
- assert(S.cos['1.111'].missing.length,'A corpus edition alone does not prove a specific manuscript findspot');
+ assert(S.cos['1.120'].missing.length,'A corpus edition alone does not prove a specific manuscript findspot');
+ assert(S.cos['1.111'].links.some(x=>x.kind==='findspot'&&x.url==='https://cdli.earth/artifacts/365278'),'A physical Enuma elish witness now proves the representative archive');
  assert(S.tuat.T0797.links.some(x=>x.kind==='findspot'&&x.provenience.includes('Dilbat')));
  const dilbat=S.cos['1.133'].links.find(x=>x.url==='https://cdli.earth/artifacts/365303');
  assert.deepEqual(JSON.parse(JSON.stringify(dilbat.sites)),[[44.5,32.15]],'A Dilbat record does not also prove Nineveh');
+});
+
+test('Exact museum witnesses and provenance corrections survive the source build',()=>{
+ const C=ctx.window.ANET_SITES;
+ for(const id of ['1.91','1.96']){
+  assert.equal(C[id][0][1],'Ras Ibn Hani');
+  assert(S.cos[id].links.some(x=>x.kind==='findspot'&&x.url.startsWith('https://ochre.lib.uchicago.edu/ochre?uuid=')));
+ }
+ for(const id of ['3.60','3.61','3.62','3.77']){assert.equal(C[id][0][1],'Aswan');assert.equal(C[id][0][4],0);}
+ assert(S.cos['3.66'].links.some(x=>x.kind==='findspot'&&x.url.endsWith('o=308131')),'COS 3.66 is TAD B2.9');
+ assert(!S.cos['3.66'].links.some(x=>x.kind==='findspot'&&x.url.endsWith('o=309597')),'TAD B2.8 is a different withdrawal');
+ assert.equal(C['3.66'].length,1);assert.equal(C['3.66'][0][1],'Elephantine');
+ assert.equal(C['3.74'][0][4],0,'A purchase is not a secure excavation');
+ assert(S.cos['1.132'].links.some(x=>x.kind==='findspot'&&x.label.includes('K.3375')),'The Flood Tablet witness is specifically Gilgamesh XI');
+ for(const id of ['T0176','T0181','T0183','T0323','T2109'])assert.equal(S.tuat[id].missing.length,0,id+' has an exact RS catalogue source');
+});
+
+test('Reviewed evidence never silently covers a different mapped location',()=>{
+ const reviewed=require('../tools/anet/reviewed-site-sources.json');
+ for(const [kind,entries]of Object.entries(reviewed))for(const [id,links]of Object.entries(entries)){
+  const sites=(kind==='cos'?ctx.window.ANET_SITES:ctx.window.TUAT_SITES)[id];assert(sites,id);
+  for(const link of links)for(const pos of link.sites||[])assert(sites.some(s=>JSON.stringify(s.slice(2,4))===JSON.stringify(pos)),id+' '+link.url);
+ }
 });
 
 test('Every source opens through the shared main-process policy',()=>{

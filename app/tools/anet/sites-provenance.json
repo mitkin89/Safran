@@ -650,13 +650,13 @@
     },
     "1.96": {
       "status": "findspot",
-      "reason": "Ras Shamra archive / Ugaritic text corpus.",
-      "reference": "https://oracc.museum.upenn.edu/ugarit/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+      "reason": "Exact RIH tablet and northern palace findspot in RSTI; Ugaritic language does not imply Ras Shamra.",
+      "reference": "https://eupt.uni-goettingen.de/Korpus.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1438447"
     },
     "3.87J": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1041,10 +1041,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.61": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
-      "reference": "https://elephantine.smb.museum/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance: Aswan / Syene; not an archaeologically secure Elephantine find. Excavation/purchase context unresolved.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309598",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
     },
     "2.134": {
       "status": "unresolved",
@@ -1071,8 +1071,8 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "3.87A": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; archaeological discovery context is unspecified.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1169,8 +1169,8 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "3.63": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1217,8 +1217,8 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
     "3.87B": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1448,9 +1448,9 @@
     },
     "1.91": {
       "status": "findspot",
-      "reason": "Ras Shamra archive / Ugaritic text corpus.",
-      "reference": "https://oracc.museum.upenn.edu/ugarit/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+      "reason": "Exact RIH tablet and northern palace findspot in RSTI; Ugaritic language does not imply Ras Shamra.",
+      "reference": "https://ochre.lib.uchicago.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1438447"
     },
     "3.45BB": {
       "status": "findspot",
@@ -1687,8 +1687,8 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
     "3.80": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1727,8 +1727,8 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.59": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -1757,8 +1757,8 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q4132286"
     },
     "3.50": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; archaeological discovery context is unspecified.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -2223,8 +2223,8 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "3.74": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -2655,9 +2655,9 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q223399"
     },
     "3.66": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
-      "reference": "https://elephantine.smb.museum/",
+      "status": "representative/uncertain",
+      "reason": "Exact witness TAD B2.9, Cairo JE 37111; museum ancient provenance Elephantine, acquisition context unspecified.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=308131",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "2.51B": {
@@ -2669,14 +2669,14 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "3.77": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
-      "reference": "https://elephantine.smb.museum/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Aswan / Syene; acquisition does not establish a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309572",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
     },
     "3.70": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
       "reference": "https://elephantine.smb.museum/",
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
@@ -2791,10 +2791,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "3.60": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
-      "reference": "https://elephantine.smb.museum/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance: Aswan / Syene; not an archaeologically secure Elephantine find. Excavation/purchase context unresolved.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309596",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
     },
     "2.94": {
       "status": "unresolved",
@@ -2875,10 +2875,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "3.62": {
-      "status": "findspot",
-      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
-      "reference": "https://elephantine.smb.museum/",
-      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Aswan / Syene; acquisition does not establish a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309595",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
     },
     "1.80": {
       "status": "representative/uncertain",

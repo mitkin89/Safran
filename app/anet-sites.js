@@ -123,10 +123,10 @@ window.ANET_SITES = {
   "1.22": [],
   "1.96": [
     [
-      "Ugarit / Ras Schamra",
-      "Ugarit / Ras Shamra",
-      35.785556,
-      35.601944,
+      "Ras Ibn Hani",
+      "Ras Ibn Hani",
+      35.746,
+      35.585,
       1
     ]
   ],
@@ -136,7 +136,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "1.102": [
@@ -608,11 +608,11 @@ window.ANET_SITES = {
   ],
   "3.61": [
     [
-      "Elephantine",
-      "Elephantine",
-      32.89,
-      24.09,
-      1
+      "Assuan",
+      "Aswan",
+      32.899730555556,
+      24.088919444444,
+      0
     ]
   ],
   "2.134": [],
@@ -642,7 +642,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "3.48": [
@@ -764,7 +764,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "1.73": [
@@ -836,7 +836,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "2.40": [],
@@ -1122,10 +1122,10 @@ window.ANET_SITES = {
   "1.42": [],
   "1.91": [
     [
-      "Ugarit / Ras Schamra",
-      "Ugarit / Ras Shamra",
-      35.785556,
-      35.601944,
+      "Ras Ibn Hani",
+      "Ras Ibn Hani",
+      35.746,
+      35.585,
       1
     ]
   ],
@@ -1441,7 +1441,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "2.135": [
@@ -1496,7 +1496,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "2.122B": [
@@ -1541,7 +1541,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "1.116": [
@@ -2107,7 +2107,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "1.46": [],
@@ -2605,18 +2605,18 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "2.51B": [],
   "2.51C": [],
   "3.77": [
     [
-      "Elephantine",
-      "Elephantine",
-      32.89,
-      24.09,
-      1
+      "Assuan",
+      "Aswan",
+      32.899730555556,
+      24.088919444444,
+      0
     ]
   ],
   "3.70": [
@@ -2625,7 +2625,7 @@ window.ANET_SITES = {
       "Elephantine",
       32.89,
       24.09,
-      1
+      0
     ]
   ],
   "3.45CC": [
@@ -2755,11 +2755,11 @@ window.ANET_SITES = {
   ],
   "3.60": [
     [
-      "Elephantine",
-      "Elephantine",
-      32.89,
-      24.09,
-      1
+      "Assuan",
+      "Aswan",
+      32.899730555556,
+      24.088919444444,
+      0
     ]
   ],
   "2.94": [],
@@ -2836,11 +2836,11 @@ window.ANET_SITES = {
   ],
   "3.62": [
     [
-      "Elephantine",
-      "Elephantine",
-      32.89,
-      24.09,
-      1
+      "Assuan",
+      "Aswan",
+      32.899730555556,
+      24.088919444444,
+      0
     ]
   ],
   "1.80": [

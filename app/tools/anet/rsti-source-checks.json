@@ -1,0 +1,765 @@
+{
+  "checked": "2026-12-02",
+  "policy": "Factual excavation identifiers, inventory numbers and Full TEO Findspot fields only. No editions, descriptions or translations copied. RSTI, University of Chicago, CC BY-NC-SA 4.0; exact RS/RIH identities.",
+  "records": [
+    {
+      "id": "d01ed363-4ad2-4ac3-a2c3-8398ba1b4385",
+      "rs": "RS 18.035",
+      "alias": "(KTU 3.20, KTU 4.347, UT 2079)",
+      "inventory": "DO 4778",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=d01ed363-4ad2-4ac3-a2c3-8398ba1b4385",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T0055"
+      ]
+    },
+    {
+      "id": "0cd4f95b-71d5-4d36-b85a-ad1ed247e9db",
+      "rs": "RS 18.046",
+      "alias": "(KTU 4.356, UT 2090)",
+      "inventory": "DO 4789",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=0cd4f95b-71d5-4d36-b85a-ad1ed247e9db",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T0056"
+      ]
+    },
+    {
+      "id": "ab4d5e67-f9d7-432c-9241-95882dc97c13",
+      "rs": "RS 18.078",
+      "alias": "(KTU 4.369, UT 2107)",
+      "inventory": "DO 4808",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=ab4d5e67-f9d7-432c-9241-95882dc97c13",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T0058"
+      ]
+    },
+    {
+      "id": "a636be7b-ca1a-4921-addf-b475f52e1487",
+      "rs": "RS 17.392",
+      "alias": "(KTU 3.18, KTU 4.310, UT 1064)",
+      "inventory": "DO 4725",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 3,40",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=a636be7b-ca1a-4921-addf-b475f52e1487",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T0060"
+      ]
+    },
+    {
+      "id": "34f37f5f-c12e-4898-be0d-98da7e7e08f0",
+      "rs": "RS 24.257",
+      "alias": "(KTU 1.113, RSO IV 5, Ug 5 V: 5)",
+      "inventory": "DO 6599",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3771 à 1,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=34f37f5f-c12e-4898-be0d-98da7e7e08f0",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T0176"
+      ]
+    },
+    {
+      "id": "65a936fd-9b45-45b1-8103-cc7b7dc12206",
+      "rs": "RS 34.124",
+      "alias": "(KTU 2.72, RSO VII 88)",
+      "inventory": "M 847",
+      "provenience": "Tas de déblais",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=65a936fd-9b45-45b1-8103-cc7b7dc12206",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T0181",
+        "cos 3.45D"
+      ]
+    },
+    {
+      "id": "06837c2d-6b8e-4951-a203-841dd2185813",
+      "rs": "RS 18.031",
+      "alias": "(KTU 2.38, UT 2059)",
+      "inventory": "DO 4775",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=06837c2d-6b8e-4951-a203-841dd2185813",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T0182",
+        "cos 3.45H"
+      ]
+    },
+    {
+      "id": "e713c1db-485f-4476-9d90-7884ad4471df",
+      "rs": "RS 34.129",
+      "alias": "(RSO VII 12)",
+      "inventory": "M 856",
+      "provenience": "Tas de déblais",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=e713c1db-485f-4476-9d90-7884ad4471df",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T0183"
+      ]
+    },
+    {
+      "id": "c1682003-a402-485b-ab70-935e0294afef",
+      "rs": "RS 24.246",
+      "alias": "(KTU 1.102, RSO XII 34, Ug 5 V: 14)",
+      "inventory": "DO 6585",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3701 à 1,50",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=c1682003-a402-485b-ab70-935e0294afef",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T0323",
+        "tuat T2641"
+      ]
+    },
+    {
+      "id": "29d52a9f-2ed8-47cd-9bc3-281f8b8871fe",
+      "rs": "RS 24.253",
+      "alias": "(KTU 1.109, RSO XII 39, Ug 5 V: 13, Ug 7, p. 16-21)",
+      "inventory": "DO 6595",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3772 à 3,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=29d52a9f-2ed8-47cd-9bc3-281f8b8871fe",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T0328"
+      ]
+    },
+    {
+      "id": "36233953-ec35-4038-8621-141912c6d0c4",
+      "rs": "RS 19.013",
+      "alias": "(KTU 1.90)",
+      "inventory": "DO 5000",
+      "provenience": "Palais Royal, pièce 84 (Archives Sud-Ouest)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=36233953-ec35-4038-8621-141912c6d0c4",
+      "season": "Season 19",
+      "sourceSHA256": "e201c798fa367c8741216ea64ee50c112ab20973b6a0fa2a9b9641f38f95efdc",
+      "identities": [
+        "tuat T0332"
+      ]
+    },
+    {
+      "id": "8feafe69-7a17-40e2-bc7a-9393abd86704",
+      "rs": "RS 24.291",
+      "alias": "(KTU 1.132, RSO XII 54, Ug 5 L, p. 509-10, Ug 7, p. 41)",
+      "inventory": "DO 6622",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3681 à 1,25",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=8feafe69-7a17-40e2-bc7a-9393abd86704",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T0336"
+      ]
+    },
+    {
+      "id": "7e561c79-f82f-4c34-8ee6-94caee3b97d9",
+      "rs": "RS 1.005",
+      "alias": "(CTA 33, KTU 1.43, RSO XII 4, UT 5)",
+      "inventory": "AO 11.995",
+      "provenience": "Acropole, Maison du Gr. Prêtre «nid de tablettes» (= p.t. 300)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=7e561c79-f82f-4c34-8ee6-94caee3b97d9",
+      "season": "Season 01",
+      "sourceSHA256": "97291519c317ee11ec0e3958d3b3dc397a237340ff34b17541966a92c2aed3b3",
+      "identities": [
+        "tuat T0340"
+      ]
+    },
+    {
+      "id": "6c5ebe96-278e-48f4-9284-e3aae5bdeda2",
+      "rs": "RS 24.244",
+      "alias": "(KTU 1.100, RSO IV 7, Ug 5 V: 7)",
+      "inventory": "DO 6587",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3687 à 1,25",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=6c5ebe96-278e-48f4-9284-e3aae5bdeda2",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T0349"
+      ]
+    },
+    {
+      "id": "53d560a1-87fe-48e2-9738-03c045422f47",
+      "rs": "RS 6.021",
+      "alias": "(KTU 6.13, RSO XII 17, UT 69)",
+      "inventory": "AO 19.931",
+      "provenience": "Acropole Cour du Temple de Dagan «p.t. 5 à 1,20» (= p.t. 715)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=53d560a1-87fe-48e2-9738-03c045422f47",
+      "season": "Season 06",
+      "sourceSHA256": "4119853ac18d4d3a3c73a7d376181bda85abf982ebb07f79d51603fb78b99b4a",
+      "identities": [
+        "tuat T0430",
+        "tuat T2326"
+      ]
+    },
+    {
+      "id": "b06fdeaa-9818-40d3-829e-e7c7d60e8a1e",
+      "rs": "RS 17.086+",
+      "alias": "(Ug 5 N: 159)",
+      "inventory": "DO 4564",
+      "provenience": "Palais Royal, pièce 66 (Archives Centrales), p.t. 857 à 3,20",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=b06fdeaa-9818-40d3-829e-e7c7d60e8a1e",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T0990"
+      ]
+    },
+    {
+      "id": "8a51d89b-560d-4cf1-916a-3e8010dbcd77",
+      "rs": "RS 17.149",
+      "alias": "",
+      "inventory": "DO 4610",
+      "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 904 à 1,80",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=8a51d89b-560d-4cf1-916a-3e8010dbcd77",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T0991"
+      ]
+    },
+    {
+      "id": "2016a128-2bd0-45f1-8547-41baa746690a",
+      "rs": "RS 34.147",
+      "alias": "(RSO VII 5)",
+      "inventory": "M 878",
+      "provenience": "Tas de déblais",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=2016a128-2bd0-45f1-8547-41baa746690a",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T0998"
+      ]
+    },
+    {
+      "id": "81c7fb1c-e113-43ff-a63d-c9d55ba7bc79",
+      "rs": "RS 17.312",
+      "alias": "(KTU 4.295, UT 1080)",
+      "inventory": "DO 4656",
+      "provenience": "Palais Royal, pièce 69 (mur W) (Archives Sud), p.t. 1192 à 0,85",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=81c7fb1c-e113-43ff-a63d-c9d55ba7bc79",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1000"
+      ]
+    },
+    {
+      "id": "0b602048-3503-4d56-bd40-ce5636f72d1d",
+      "rs": "RS 19.068",
+      "alias": "",
+      "inventory": "DO 5053",
+      "provenience": "Entre Palais Royal et Palais Sud, p.t. 1549 à 0,35",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=0b602048-3503-4d56-bd40-ce5636f72d1d",
+      "season": "Season 19",
+      "sourceSHA256": "e201c798fa367c8741216ea64ee50c112ab20973b6a0fa2a9b9641f38f95efdc",
+      "identities": [
+        "tuat T1196"
+      ]
+    },
+    {
+      "id": "94834964-3be1-44da-a634-e087b71f74ea",
+      "rs": "RS 17.338",
+      "alias": "",
+      "inventory": "DO 4679",
+      "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1203 à 3,0",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=94834964-3be1-44da-a634-e087b71f74ea",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1197"
+      ]
+    },
+    {
+      "id": "98b3e957-c2c6-4830-9fb6-926e223307aa",
+      "rs": "RS 17.380+",
+      "alias": "",
+      "inventory": "DO 4716",
+      "provenience": "Palais Royal, pièce 69 (Archives Sud), p.t. 1219 à 3,40",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=98b3e957-c2c6-4830-9fb6-926e223307aa",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1198"
+      ]
+    },
+    {
+      "id": "becd42f2-a074-4952-a733-ab42ef49f59d",
+      "rs": "RS 17.159",
+      "alias": "(Ug 3, p. 111-19 (le sceau))",
+      "inventory": "DO 3566",
+      "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1006 à 0,55",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=becd42f2-a074-4952-a733-ab42ef49f59d",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1200"
+      ]
+    },
+    {
+      "id": "0cad1337-e580-44f8-a423-538a0a9b3995",
+      "rs": "RS 17.396",
+      "alias": "",
+      "inventory": "DO 4729",
+      "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1201 à 3,0",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=0cad1337-e580-44f8-a423-538a0a9b3995",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1201"
+      ]
+    },
+    {
+      "id": "45bdc69b-292c-4614-98b7-73b762bc01f9",
+      "rs": "RS 17.228",
+      "alias": "(Ug 3. p. 131-33 (le sceau))",
+      "inventory": "DO 4621",
+      "provenience": "Palais Royal, pièce 68 (Archives Sud), p.t. 1167 à 2,0",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=45bdc69b-292c-4614-98b7-73b762bc01f9",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1203"
+      ]
+    },
+    {
+      "id": "6669b36e-2142-4ce4-b176-d693270f61de",
+      "rs": "RS 17.082",
+      "alias": "",
+      "inventory": "DO 4561",
+      "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 799 à 0,60",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=6669b36e-2142-4ce4-b176-d693270f61de",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1204"
+      ]
+    },
+    {
+      "id": "fbb8ab15-5c71-4f5c-b212-5a72ed30ec8c",
+      "rs": "RS 17.132",
+      "alias": "",
+      "inventory": "DO 4594",
+      "provenience": "Palais Royal, cour V, p.t. 1037 à 3,70",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=fbb8ab15-5c71-4f5c-b212-5a72ed30ec8c",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1579"
+      ]
+    },
+    {
+      "id": "78cd3290-6351-4339-9ad4-fd5747ac48e6",
+      "rs": "RS 17.116",
+      "alias": "",
+      "inventory": "DO 4582",
+      "provenience": "Palais Royal, cour V, p.t. 879 à 2,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=78cd3290-6351-4339-9ad4-fd5747ac48e6",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1580"
+      ]
+    },
+    {
+      "id": "0e7b05c3-7d32-4872-b75b-bf9d4292ded2",
+      "rs": "RS 17.247",
+      "alias": "",
+      "inventory": "DO 4638",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 0,30",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=0e7b05c3-7d32-4872-b75b-bf9d4292ded2",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1582"
+      ]
+    },
+    {
+      "id": "bad24648-8f5f-4867-b1e8-cd876e57a147",
+      "rs": "RS 34.165",
+      "alias": "(RSO VII 46)",
+      "inventory": "M 889",
+      "provenience": "Tas de déblais",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=bad24648-8f5f-4867-b1e8-cd876e57a147",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T1583"
+      ]
+    },
+    {
+      "id": "e07d6970-79e3-4e0b-b5e0-bb73b826af69",
+      "rs": "RS 17.434 [A]",
+      "alias": "(KTU 2.74, KTU 2.74  (voir UF 10 [1978], p. 420), UT 1082 : 1-26, verso 8-10)",
+      "inventory": "Damas s.n.",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=e07d6970-79e3-4e0b-b5e0-bb73b826af69",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1589"
+      ]
+    },
+    {
+      "id": "d92707e9-73d2-41ea-a413-d843ebe043cc",
+      "rs": "RS 17.434 [B]",
+      "alias": "(KTU 2.73  (voir UF 10 [1978], p. 420), Ug 7, p. 134)",
+      "inventory": "Damas s.n.",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=d92707e9-73d2-41ea-a413-d843ebe043cc",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1589"
+      ]
+    },
+    {
+      "id": "2352d1cd-5386-4c4e-ab3d-db3dc00519ef",
+      "rs": "RS 17.434+",
+      "alias": "(KTU 2.73, Ug 7, p.129)",
+      "inventory": "DO 7413",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 2,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=2352d1cd-5386-4c4e-ab3d-db3dc00519ef",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1589"
+      ]
+    },
+    {
+      "id": "240268e8-82f3-4204-99c9-15444a6e8c3c",
+      "rs": "RS 18.038",
+      "alias": "(KTU 2.39, UT 2060)",
+      "inventory": "DO 4781",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=240268e8-82f3-4204-99c9-15444a6e8c3c",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T1590"
+      ]
+    },
+    {
+      "id": "f8ef3b18-715a-40a8-a89e-110a80f0848d",
+      "rs": "RS 18.147",
+      "alias": "(KTU 2.46, UT 2061)",
+      "inventory": "DO 4855",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=f8ef3b18-715a-40a8-a89e-110a80f0848d",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "tuat T1591"
+      ]
+    },
+    {
+      "id": "8aeb2700-26dd-482e-9d5d-a934b5bed532",
+      "rs": "RS 34.356",
+      "alias": "(KTU 2.76)",
+      "inventory": "Lattaquié 60",
+      "provenience": "Surface",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=8aeb2700-26dd-482e-9d5d-a934b5bed532",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T1594"
+      ]
+    },
+    {
+      "id": "c704ea5a-f7ad-4852-8a9b-c0249c87499d",
+      "rs": "RS 17.383",
+      "alias": "",
+      "inventory": "DO 4717",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 3,40",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=c704ea5a-f7ad-4852-8a9b-c0249c87499d",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1598"
+      ]
+    },
+    {
+      "id": "a21452e5-142a-4f5c-b7cb-a8355e93b672",
+      "rs": "RS 17.139",
+      "alias": "(KTU 2.34, UT 2009)",
+      "inventory": "DO 4600",
+      "provenience": "Palais Royal, pièce 56 (Archives Est), p.t. 901 à 1,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=a21452e5-142a-4f5c-b7cb-a8355e93b672",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T1603"
+      ]
+    },
+    {
+      "id": "0d5fd44c-e692-4dbf-9201-624726ac031e",
+      "rs": "RS 34.126",
+      "alias": "(KTU 1.161, RSO VII 90, RSO XII 71)",
+      "inventory": "M 849",
+      "provenience": "Tas de déblais",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=0d5fd44c-e692-4dbf-9201-624726ac031e",
+      "season": "Season 34",
+      "sourceSHA256": "8dc392971d1dc13f077c3975f16de8e8c684782ac71f75914e54fd54a81245fa",
+      "identities": [
+        "tuat T1829"
+      ]
+    },
+    {
+      "id": "07515ad9-679e-476b-b061-354637568fa2",
+      "rs": "RS 24.251+",
+      "alias": "(KTU 1.107, RSO IV 8, Ug 5 V: 8)",
+      "inventory": "DO 6593",
+      "provenience": "Sud Acropole, Cella aux Tabl. (fosse), p.t. 3751 à 2,70; 3784 à 3,45",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=07515ad9-679e-476b-b061-354637568fa2",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T1832"
+      ]
+    },
+    {
+      "id": "5729c74e-1e68-4ab3-82e7-b61f667bda1a",
+      "rs": "RS 24.272",
+      "alias": "(KTU 1.124, RSO IV 6, Ug 5 V: 6)",
+      "inventory": "DO 6609",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3745 à 0,75",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=5729c74e-1e68-4ab3-82e7-b61f667bda1a",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T2108"
+      ]
+    },
+    {
+      "id": "45cb881e-e313-4d04-b7e7-da8b87b27d21",
+      "rs": "RS 17.120",
+      "alias": "(KTU 1.85)",
+      "inventory": "DO 4585",
+      "provenience": "Quartier Résidentiel, Maison de Rashapabu, p.t. 1086 à 2,00",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=45cb881e-e313-4d04-b7e7-da8b87b27d21",
+      "season": "Season 17",
+      "sourceSHA256": "85ed3165e2f444d7e8a5e235571fd6b23b6a4ad5284edf6b396812b286ffe589",
+      "identities": [
+        "tuat T2109",
+        "cos 1.106"
+      ]
+    },
+    {
+      "id": "e50ab417-89f2-4eca-97e4-765f07c7cc75",
+      "rs": "RS 6.028",
+      "alias": "(KTU 6.14, RSO XII 18, UT 70)",
+      "inventory": "M8388 = A4623",
+      "provenience": "Acropole Cour du Temple de Dagan «p.t. 6 à 2,0» (= p.t. 716)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=e50ab417-89f2-4eca-97e4-765f07c7cc75",
+      "season": "Season 06",
+      "sourceSHA256": "4119853ac18d4d3a3c73a7d376181bda85abf982ebb07f79d51603fb78b99b4a",
+      "identities": [
+        "tuat T2326"
+      ]
+    },
+    {
+      "id": "994661e5-df74-4b8d-a94e-196b77b86184",
+      "rs": "RS 24.271",
+      "alias": "(KTU 1.123, RSO XII 49, Ug 5 V: 10)",
+      "inventory": "DO 6608",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3769",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=994661e5-df74-4b8d-a94e-196b77b86184",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T2642"
+      ]
+    },
+    {
+      "id": "c03ae71e-4a4a-4ea0-85da-5797db345488",
+      "rs": "RS 24.266",
+      "alias": "(KTU 1.119, RSO XII 46, Ug 7, p. 31)",
+      "inventory": "DO 6605",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3759 à 1,10",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=c03ae71e-4a4a-4ea0-85da-5797db345488",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T2643"
+      ]
+    },
+    {
+      "id": "53998024-0ed0-4f23-8f9d-7f1f99852dc2",
+      "rs": "RS 24.252",
+      "alias": "(KTU 1.108, RSO IV 2, Ug 5 V: 2)",
+      "inventory": "DO 6594",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3769 à 0,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=53998024-0ed0-4f23-8f9d-7f1f99852dc2",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "tuat T2644"
+      ]
+    },
+    {
+      "id": "d8c12a51-b3f7-4358-a1fa-185adf935e95",
+      "rs": "RS 24.247+",
+      "alias": "(KTU 1.103, KTU 1.103+145, RSO XII 35, Ug 7, p. 44)",
+      "inventory": "DO 6589 + 6657",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3732 à 1,95",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=d8c12a51-b3f7-4358-a1fa-185adf935e95",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.90"
+      ]
+    },
+    {
+      "id": "fabb6661-533a-44a5-a4df-b24be954ae22",
+      "rs": "RS 24.302",
+      "alias": "(KTU 1.140, RSO XII 60, Ug 7, p. 60)",
+      "inventory": "DO 6633",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3745 à 0,75",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=fabb6661-533a-44a5-a4df-b24be954ae22",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.90"
+      ]
+    },
+    {
+      "id": "f9f687fc-0c08-4c72-b4aa-aa0da11b6a90",
+      "rs": "RIH 78/14",
+      "alias": "(KTU 1.163)",
+      "inventory": "DO 8387",
+      "provenience": "Palais Nord E 86 SE, L. VII (24 VII)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=f9f687fc-0c08-4c72-b4aa-aa0da11b6a90",
+      "season": "Ras Ibn Hani",
+      "sourceSHA256": "f16b652800ad36083c2567265df6b4e7855bb5ca09ee26642b0e00d116528da8",
+      "identities": [
+        "cos 1.91"
+      ]
+    },
+    {
+      "id": "b5e1b261-f53b-4f17-9448-0c2df01514ad",
+      "rs": "RS 24.277",
+      "alias": "(KTU 1.127, RSO XII 51, Ug 6, p. 165)",
+      "inventory": "DO 6613",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3681 à 1,50",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=b5e1b261-f53b-4f17-9448-0c2df01514ad",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "d58d3b0e-a204-4700-8668-467655344a04",
+      "rs": "RS 24.312",
+      "alias": "(KTU 1.141, RSO XII 61, Ug 6, p. 173)",
+      "inventory": "DO 6641",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3781 à 3,30",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=d58d3b0e-a204-4700-8668-467655344a04",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "8eb0770b-80a5-42a8-a87a-9292e0986f5f",
+      "rs": "RS 24.323",
+      "alias": "(KTU 1.142, RSO XII 62, Ug 6, p. 172)",
+      "inventory": "DO 6652",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3781 à 3,30",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=8eb0770b-80a5-42a8-a87a-9292e0986f5f",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "9b6fd443-f280-4b0a-be11-f9f7214a179e",
+      "rs": "RS 24.326",
+      "alias": "(KTU 1.143, RSO XII 63, Ug 6, p. 174)",
+      "inventory": "DO 6655",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3743 à 2,30",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=9b6fd443-f280-4b0a-be11-f9f7214a179e",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "5e57c592-21ff-437d-9d0c-52293555a7cc",
+      "rs": "RS 24.327",
+      "alias": "(KTU 1.144, RSO XII 64, Ug 6, p. 175)",
+      "inventory": "DO 6656",
+      "provenience": "Sud Acropole, Cella aux Tablettes (fosse), p.t. 3751 à 3,0",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=5e57c592-21ff-437d-9d0c-52293555a7cc",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "77b74785-1f8e-4751-acd2-9acd546eeb9d",
+      "rs": "RS 24.654",
+      "alias": "(KTU 1.155, RSO XII 69)",
+      "inventory": "DO 6676",
+      "provenience": "Sud Acropole, Cella aux Tablettes, p.t. 3760 à 1,0",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=77b74785-1f8e-4751-acd2-9acd546eeb9d",
+      "season": "Season 24",
+      "sourceSHA256": "842475139aa8e749268f2217bf83ff8439332e9838d162b9ae4ebb47991dd79d",
+      "identities": [
+        "cos 1.92"
+      ]
+    },
+    {
+      "id": "a11581cd-77c7-437f-8dea-af10d234f892",
+      "rs": "RS 18.041",
+      "alias": "(KTU 1.86)",
+      "inventory": "DO 4784",
+      "provenience": "Palais Royal, cour V (four), p.t. 1331 à 2,90",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=a11581cd-77c7-437f-8dea-af10d234f892",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "cos 1.93"
+      ]
+    },
+    {
+      "id": "535308ef-ef6b-4de7-8a64-5af997b9e8a0",
+      "rs": "RS 18.056",
+      "alias": "(CTA App. II (p. 136-38), KTU 1.87, UT 173)",
+      "inventory": "DO 4799",
+      "provenience": "Palais Royal, cour V, p.t. 1326 à 3,30",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=535308ef-ef6b-4de7-8a64-5af997b9e8a0",
+      "season": "Season 18",
+      "sourceSHA256": "708d736f5e052913562b0e17ac486267cc735511d9d23507ec0e0ac171a01431",
+      "identities": [
+        "cos 1.95"
+      ]
+    },
+    {
+      "id": "493e08e2-832f-4b7e-9d9b-0f879f50f14e",
+      "rs": "RIH 78/20",
+      "alias": "(KTU 1.169)",
+      "inventory": "DO 8507",
+      "provenience": "Palais Nord E 86 SE, L. VII (27 VII)",
+      "source": "https://ochre.lib.uchicago.edu/ochre?uuid=493e08e2-832f-4b7e-9d9b-0f879f50f14e",
+      "season": "Ras Ibn Hani",
+      "sourceSHA256": "f16b652800ad36083c2567265df6b4e7855bb5ca09ee26642b0e00d116528da8",
+      "identities": [
+        "cos 1.96"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ def data(name,var):return json.JSONDecoder().raw_decode((ROOT/name).read_text().
 D={'cos':data('anet-data.js','ANET_DATA')['docs'],'tuat':data('tuat-data.js','TUAT_DATA')['t']}
 candidates=json.load(open(args.candidates))
 CTH=json.loads((ROOT/'tools/anet/source-database-checks.json').read_text())
+reviewed=json.loads((ROOT/'tools/anet/reviewed-site-sources.json').read_text())
 a=json.loads((ROOT/'tools/anet/sites-provenance.json').read_text());b=json.loads((ROOT/'tools/anet/tuat-sites-provenance.json').read_text())
 CS=data('anet-sites.js','ANET_SITES');TS=data('tuat-sites.js','TUAT_SITES')
 # CDLI’s provenience field uses ancient names plus modern excavation names.
@@ -21,7 +22,7 @@ def matching(prov,site):
   if p and p['lon']==site[2]and p['lat']==site[3]:return any(n in norm(prov)for n in ns)
  return False
 manual={
- '1.132':[dict(label='CDLI · P273210 (Gilgamesh manuscript)',url='https://cdli.earth/artifacts/273210',kind='findspot',sites=[[43.153,36.359]])],
+ '1.132':[dict(label='CDLI · P273210 (Gilgamesh manuscript)',url='https://cdli.earth/artifacts/273210',kind='research')],
  '1.133':[dict(label='CDLI · P365306 (K.3401)',url='https://cdli.earth/artifacts/365306',kind='findspot',sites=[[43.153,36.359]]),dict(label='CDLI · P365303 (BM 47449)',url='https://cdli.earth/artifacts/365303',kind='findspot',sites=[[44.5,32.15]])],
  '2.155':[dict(label='Louvre · MNB 1512 (Gudea A)',url='https://collections.louvre.fr/ark:/53355/cl010124631',kind='findspot',sites=[[46.18964,31.56526]]),dict(label='Louvre · MNB 1511 (Gudea B)',url='https://collections.louvre.fr/ark:/53355/cl010124630',kind='findspot',sites=[[46.18964,31.56526]])],
  '2.23':[dict(label='Louvre · AO 5066 (Mesha)',url='https://collections.louvre.fr/ark:/53355/cl010120339',kind='findspot',sites=[[35.777,31.502]])],
@@ -53,6 +54,11 @@ def make(identity,sites,meta,refs,records):
     else:x['kind']='research'
    links.append(x)
  links+=manual.get(identity,[])
+ table,key=('tuat',identity[5:])if identity.startswith('TUAT ')else ('cos',identity)
+ for x in reviewed[table].get(key,[]):
+  if any(s not in [site[2:4]for site in sites]for s in x.get('sites',[])):
+   raise ValueError('Reviewed evidence does not match mapped coordinates: '+identity)
+  links.append(x)
  for t in meta:
   for label,url in t[8]:
    url=url.replace('www.hethport.uni-wuerzburg.de','hethport.net')
@@ -69,8 +75,9 @@ def make(identity,sites,meta,refs,records):
    url=p['source']if p['source'].startswith('https://')else 'https://www.openbible.info/geo/'
    links.append(dict(label=site[0]+' / '+site[1],url=url,kind='coordinates',sites=[site[2:4]]))
  unique={}
+ priority={'findspot':0,'edition':1,'research':2,'coordinates':3}
  for x in links:
-  if x['url']not in unique or unique[x['url']]['kind']=='edition'and x['kind']=='findspot':unique[x['url']]=x
+  if x['url']not in unique or priority[x['kind']]<priority[unique[x['url']]['kind']]:unique[x['url']]=x
  links=sorted(unique.values(),key=lambda x:({'findspot':0,'edition':1,'research':2,'coordinates':3}[x['kind']],0 if 'louvre'in x['url']or 'britishmuseum'in x['url']else 1,x['label'],x['url']))
  missing=[s[2:4]for s in sites if not any(s[2:4]in l.get('sites',[])for l in links if l['kind']=='findspot')]
  return dict(links=links,missing=missing)

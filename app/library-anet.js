@@ -44,8 +44,8 @@ function create(host) {
       else for(const cos of tuText(id)?.[7]||[])if(data.cos[cos])entries.push(data.cos[cos]);
     }
     if(!entries.length)return '';
-    const links=new Map();let incomplete=false;
-    for(const entry of entries){incomplete ||= !!entry.missing.length;for(const link of entry.links){const old=links.get(link.url);if(!old||old.kind==='edition'&&link.kind==='findspot')links.set(link.url,link);}}
+    const links=new Map(),priority={findspot:0,edition:1,research:2,coordinates:3};let incomplete=false;
+    for(const entry of entries){incomplete ||= !!entry.missing.length;for(const link of entry.links){const old=links.get(link.url);if(!old||priority[link.kind]<priority[old.kind])links.set(link.url,link);}}
     const headings={findspot:'Fundortnachweis',edition:'Textedition / Katalog',research:'Weitere Literatur',coordinates:'Koordinatenquelle'};
     return '<details class="anSources"><summary>'+esc(I18N.t('Quellen zur Ortszuordnung'))+'</summary>'+(incomplete?'<p class="muted">'+esc(I18N.t('Für mindestens einen Fundort fehlt noch ein konkreter Objekt- oder Katalognachweis. Koordinatenquellen belegen nur den Ort.'))+'</p>':'')+Object.entries(headings).map(([kind,label])=>{
       const rows=[...links.values()].filter(x=>x.kind===kind);if(!rows.length)return '';
