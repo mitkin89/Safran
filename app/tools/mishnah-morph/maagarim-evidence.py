@@ -81,6 +81,6 @@ def main(xlsxs,out,scope):
     return len(entries)
 if __name__=='__main__':
     import os,argparse
-    ap=argparse.ArgumentParser();ap.add_argument('xlsx',nargs='+');ap.add_argument('--seder',default='moed',choices=['zeraim','moed','nashim','nezikin','kodashim','toharot'])
+    ap=argparse.ArgumentParser();ap.add_argument('xlsx',nargs='+');ap.add_argument('--seder',default='moed',choices=['zeraim','moed','nashim','nezikin','kodashim','toharot','nachfrage'])
     a=ap.parse_args();here=os.path.dirname(os.path.abspath(__file__))
     print(main(a.xlsx,os.path.join(here,'maagarim-%s-evidence.json'%a.seder),'Seder %s, words queued by Safran'%a.seder.capitalize()))

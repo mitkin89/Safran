@@ -12,7 +12,7 @@ const fin=s=>s.replace(/ך/g,'כ').replace(/ם/g,'מ').replace(/ן/g,'נ').repla
 const strip=s=>fin(cons(s)).replace(/[וי]/g,'');
 const uniq=a=>[...new Map(a.map(x=>[JSON.stringify([x.lemma,x.morph]),x])).values()];
 
-function loadEvidence(files=['moed','zeraim','nashim','nezikin','kodashim','toharot'].map(x=>'maagarim-'+x+'-evidence.json').map(f=>path.join(__dirname,f))){
+function loadEvidence(files=['moed','zeraim','nashim','nezikin','kodashim','toharot','nachfrage'].map(x=>'maagarim-'+x+'-evidence.json').map(f=>path.join(__dirname,f))){
  const docs=(Array.isArray(files)?files:[files]).filter(f=>fs.existsSync(f)).map(f=>JSON.parse(fs.readFileSync(f,'utf8')));
  // One word position may appear in both sheets; the first file's entry counts.
  const seenIds=new Set(),doc={...docs[0],entries:docs.flatMap(d=>d.entries).filter(e=>{const k=e.wordId+'|'+e.word;if(seenIds.has(k))return false;seenIds.add(k);return true;})},by=new Map();
