@@ -97,13 +97,13 @@ function create(host) {
   function tuEntries(key, v) { return (tuat().r[key] || []).filter(e => covers(e, v)); }
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
-    return `<div class="anE tuE${verse ? '' : ' nv'}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></span></div>`
+    return `<div class="anE tuE${verse ? '' : ' nv'}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></span></div>`
       + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
-    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
+    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
@@ -116,7 +116,7 @@ function create(host) {
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
     $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
-      + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
+      + xs.map(([key, e]) => `<div class="anE" data-cos-id="${esc(cos)}"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
   // Verlauf für „← Zurück“ (Kapitel → TUAT-Katalog → COS-Text → …)
   const nav = [];
@@ -158,15 +158,15 @@ function create(host) {
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
   function itemM(m, { verse = true, key = '' } = {}) {
     const an = anetHtml(m.e[2]);
-    return `<div class="anE${verse ? '' : ' nv'}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
+    return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
       + `<div class="anT">${docLine(m.e[2])}</div><div class="anW muted">${whereHtml(m.e)}${an ? ' · ' + an : ''}</div>${tuLine(m.e[2])}</div>`;
   }
   const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
   // Nach Text: Kopf je COS-Text, darunter seine Verse
   function groupHtml(ms, key) {
     const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
-    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG"><div class="anT anGH">${docLine(id)}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
-      + xs.map(m => `<div class="anE anSub" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
+    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
+      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
   }
   const LEGEND = () => `<div class="anLeg muted">${[
     ['COS I–IV', I18N.t('The Context of Scripture (Hallo/Younger), Bd. I Canonical Compositions, II Monumental Inscriptions, III Archival Documents, IV Supplements')],
@@ -237,6 +237,28 @@ function create(host) {
   $('#anBtn').onclick = () => { if (!$('#anetPanel').hidden) { $('#anetPanel').hidden = true; return; } open(); };
   $('#anClose').onclick = () => { $('#anetPanel').hidden = true; };
   $('#anWhole').onclick = () => { whole = !whole; render(); };
+  // Fundorte der gerade angezeigten Einträge; TUAT and AOT² share COS identities.
+  let sitesLoading=null;
+  $('#anMap').onclick=async()=>{
+    const button=$('#anMap');if(!data()||!window.__mapOpenSites)return;
+    try{
+      if(!window.ANET_SITES)await (sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(error=>{sitesLoading=null;throw error;}));
+      const ids=new Set();
+      for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids]')){
+        if(!row.getClientRects().length)continue;
+        for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
+      }
+      const by=new Map();
+      for(const id of ids)for(const [de,en,lon,lat,sure] of window.ANET_SITES[id]||[]){
+        const key=lon+','+lat,place=by.get(key)||{name:I18N.lang==='de'?de:en,lon,lat,ids:new Set(),uncertain:false};
+        place.ids.add(id);place.uncertain ||= !sure;by.set(key,place);
+      }
+      if(!by.size){button.title=I18N.t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.');return;}
+      button.title=I18N.t('Fundorte der angezeigten Texte auf der Karte zeigen');
+      const sites=[...by.values()].map(p=>({n:p.name+' · '+I18N.t('{} Texte',p.ids.size)+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat}));
+      window.__mapOpenSites($('#anTitle').textContent,sites);
+    }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}
+  };
   $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
   $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
   $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });

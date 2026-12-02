@@ -14,11 +14,23 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu a.anExt')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org');
  assert(await js("window.TUAT_DATA.s['3.46'].d[0][1]==='n69'"),'Sachau 1911: Passahbrief S. 36');
+ // The map uses only rendered entries, de-duplicates COS identities and preserves uncertainty.
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.over?.siteNames",'ANET findspots on map');
+ assert(await js("Object.values(window.__MP.over.siteNames).some(n=>/Nineveh|Ninive/.test(n)&&/uncertain|unsicher/.test(n))"),'Representative literary sites visibly marked uncertain');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ const count=await js("window.__MP.cur.length");assert(count>0,'Map has findspots');
+ await js("{const f=document.querySelector('#anFilter');f.value='no-such-cos-entry-xyz';f.dispatchEvent(new Event('input'));document.querySelector('#anMap').click()}");
+ await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'Empty results explain missing sites');
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");
  // Katalog „Alle Texte“
  await js("document.querySelector('#anAll').click()");
  await waitFor("document.querySelectorAll('#anBody details.tuBand').length>=28",'TUAT-Katalog nach Bänden');
  await js("{const f=document.querySelector('#anFilter');f.value='Gilgamesch-Epos';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Nineveh|Ninive/.test(n))",'TUAT catalogue shares COS geography');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
  await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE a.anExt')].some(a=>/etcsl\\.orinst\\.ox\\.ac\\.uk\\/section1\\/tr112\\.htm/.test(a.dataset.url))",'ETCSL-Link im Katalog');
  await js("document.querySelector('#anAll').click()");
@@ -53,4 +65,13 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#apBody .apBox[data-b=anet] .apAll').click()");
  await waitFor("!document.querySelector('#anetPanel').hidden",'„alle anzeigen“ öffnet den ANET-Reiter');
  if(process.env.SAFRAN_ANET_CAPTURE){await js("document.querySelector('#rOut .row[data-l=\"7\"] .verse-tool').click()");await js("new Promise(r=>setTimeout(r,300))");fs.writeFileSync(process.env.SAFRAN_ANET_CAPTURE+'-tab.png',(await win.webContents.capturePage()).toPNG());}
+ await book('II Kings');
+ await js("document.querySelector('#rSection').value='17';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
+ await waitFor("document.querySelector('#rOut .row[data-l=\"1\"]')",'II Kings 18 reader');
+ await js("if(document.querySelector('#anetPanel').hidden)document.querySelector('#anBtn').click()");
+ await waitFor("document.querySelector('#anTitle').textContent.includes('18')&&document.querySelector('#anBody [data-cos-id=\"2.119B\"]')",'II Kings 18 Assyrian texts');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over?.siteNames||{}).some(n=>/Nineveh|Ninive/.test(n))",'II Kings 18 findspots include Nineveh');
+ console.log('ANET findspots: chapter, catalogue, missing sites and Nineveh map passed.');
+
 };
