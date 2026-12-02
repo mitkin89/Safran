@@ -1,0 +1,20 @@
+# Inschriften → rabbinische Stellen
+
+Erzeugt `app/inscr-data.js` und `inscriptions.json`: rabbinische Stellen, die die Inschrifteneditionen selbst nennen.
+
+- **CIIP I–V** (*Corpus Inscriptionum Iudaeae/Palaestinae*): Die Bände haben kein Stellenregister. `build.py` liest den
+  Text (`pdftotext -layout`) und sucht in den Kommentaren und Einleitungen nach Zitaten wie `m.Sukk. 5,5`, `bMeg. 26a`,
+  `yYoma 8,7, 45b`, `T.Meg. 2,17`, `Mishna, Ḥalla 4,10`, `Gen.R. 19,7`, `Sifrei Devarim 51`, `J.T. Betzah III 62a`.
+  Jede Fundstelle wird der Inschrift zugeordnet, in deren Kommentar sie steht (Nummernkopf `9. …` mit `Meas.`/`Findspot`
+  in den folgenden Zeilen), bzw. der Einleitung zu einem Ort (Kolumnentitel `Introduction`). Ort und Seite stammen aus
+  den Kolumnentiteln.
+- **JIGRE** (Horbury/Noy): von Hand aus dem Register „Hebrew and Aramaic“ übernommen.
+
+Umsetzung in Sefaria-Stellen: Mischna `Mishnah X a:b` (Avot: `Pirkei Avot`), Tosefta `Tosefta X a:b` (Joma: `Kippurim`),
+Bavli `X 12a`, Jeruschalmi `Jerusalem Talmud X a:b` (bei Blattangaben nur das Kapitel), Midrasch `Bereshit Rabbah a:b` usw.
+`T. Nazir 52a` (mit Blatt) ist Bavli. Jeruschalmi-Stellen nur mit Blatt (`jSota 19a`) bleiben unverlinkt.
+
+Aufruf: `python3 build.py <Ordner>` mit den Textdateien `jerusalem1.txt jerusalem2.txt middlecoast.txt southcoast.txt
+idumea1.txt idumea2.txt galil1.txt galil2.txt` (die PDFs sind nicht im Repository).
+
+Stand: 178 Verweise (162 verlinkt) zu 72 Inschriften, 16 Orts-Einleitungen und 12 JIGRE-Nummern.

@@ -1,0 +1,162 @@
+# Rabbinische Stellen aus CIIP I–V (Kommentare und Einleitungen) und JIGRE (Register) -> app/inscr-data.js
+# Aufruf: python3 build.py <Ordner mit pdftotext -layout-Ausgaben: jerusalem1.txt … galil2.txt>
+import re,json,collections,sys,os
+HERE=os.path.dirname(os.path.abspath(__file__)); SRC=sys.argv[1] if len(sys.argv)>1 else '/tmp/ciip'
+exec(open(os.path.join(HERE,'patterns.py'),encoding='utf8').read())  # TR, key, rx1, rx2, mid, MID, head, chain
+ROM={'I':1,'II':2,'III':3,'IV':4,'V':5,'VI':6,'VII':7,'VIII':8,'IX':9,'X':10,'XI':11,'XII':12}
+rx3=re.compile(r'(?P<p>Tos\.|J\.T\.|B\.T\.|T\.B\.|T\.J\.|Tosefta|Mishnah?)\s(?P<t>[A-Z][a-z]+)\s(?P<r>[IVX]+)\s(?P<l>\d+[ab]?)')
+rx4=re.compile(r'Mishnah?,?\s\((?P<t>(?:Ma.aser\s)?[A-Z][A-Za-z‘’ʿ]+)\.?\s(?P<l>\d+\s?[,:]\s?\d+)')
+PREX={'tos.':'T','tosefta':'T','j.t.':'Y','t.j.':'Y','b.t.':'B','t.b.':'B','mishna':'M','mishnah':'M'}
+TOSFIX={'Yoma':'Kippurim'}
+def mk(col,t,l):
+  tr=TR.get(key(t))
+  if not tr: return None,False
+  l=re.sub(r'\s','',l)
+  if re.fullmatch(r'\d+[ab]',l):
+    if col in('B','T'): return tr+' '+l,True     # "T. Nazir 52a" = Talmud
+    return None,True                              # Yerushalmi-Blatt: nicht auflösbar
+  m=re.match(r'(\d+)[,:.](\d+)([a-d])?',l)
+  if not m: return None,True
+  a,b,fol=int(m.group(1)),int(m.group(2)),m.group(3)
+  if col=='B': return None,True
+  if col=='Y':
+    if a>12: return None,True
+    if fol or b>20: return 'Jerusalem Talmud '+tr+' '+str(a),True   # nur Kapitel sicher
+    return 'Jerusalem Talmud '+tr+' '+f'{a}:{b}',True
+  if col=='M': return ('Pirkei Avot' if tr=='Pirkei Avot' else 'Mishnah '+tr)+f' {a}:{b}',True
+  if col=='T': return 'Tosefta '+TOSFIX.get(tr,tr)+f' {a}:{b}',True
+  return None,True
+VOL={'jerusalem1':'I/1','jerusalem2':'I/2','middlecoast':'II','southcoast':'III','idumea1':'IV/1','idumea2':'IV/2','galil1':'V/1','galil2':'V/2'}
+hdrE=re.compile(r'^\s*(\d{1,4})\s{2,}| +')
+INS={};REFS=[]
+def addref(iid,raw,ref,ok):
+  REFS.append(dict(ins=iid,raw=raw.strip(),ref=ref,ok=ok))
+seenI=set()
+for vk in VOL:
+  L=open(os.path.join(SRC,f'{vk}.txt'),encoding='utf8').read().split('\n')
+  cands=[(i,int(m.group(1))) for i,x in enumerate(L) if (m:=head.match(x))]
+  cands=[(i,n) for i,n in cands if any(re.match(r'^\s*(Meas\.|Findspot|Pres\. ?loc)',L[k]) for k in range(i+1,min(i+30,len(L))))]
+  keep=chain(cands)
+  # Seiten: Kopfzeile (erste nichtleere Zeile nach \f)
+  page=0;pp={};site='';siteAt={};intro={};pr={}
+  cur_head=None
+  for i,x in enumerate(L):
+    if '\f' in x or i==0:
+      page+=1; j=i
+      hl=''
+      while j<len(L) and j<i+4:
+        s=L[j].replace('\f','').strip()
+        if s: hl=s;break
+        j+=1
+      m=re.match(r'^(\d+)\s+([IVXLC]+)\.\s+(.+)$',re.sub(r'[ \s]+',' ',hl))
+      if m: site=m.group(3).strip()
+      m2=re.match(r'^(.+?)\s+(\d+)$',re.sub(r'[ \s]+',' ',hl))
+      cur_head=hl; num=None
+      mm=re.search(r'(?:^(\d+)\s)|(?:\s(\d+)$)',re.sub(r'[ \s]+',' ',hl))
+      if mm: num=int(mm.group(1) or mm.group(2))
+      if num is None and pr.get(page-1): num=pr[page-1]+1
+      pr[page]=num; intro[page]=bool(re.match(r'Introduction\b',re.sub(r'[ \s]+',' ',hl))) or 'Introduction' in hl
+    pp[i]=page; siteAt[i]=site
+  cur=None;num={};inI={};flag=False;lastp=0
+  for i,x in enumerate(L):
+    if pp[i]!=lastp:
+      lastp=pp[i]
+      if intro.get(lastp): flag=True
+    if i in keep: flag=False
+    inI[i]=flag
+    if i in keep:
+      n=int(head.match(x).group(1)); cur=n
+      vol=VOL[vk]
+      if vk=='idumea1' and n>=3325: vol='IV/2'
+      iid=f'CIIP {n}'
+      if iid not in INS:
+        t=x.strip(); t=re.sub(r'^\d+\.\s*','',t); k=i+1
+        while k<len(L) and L[k].strip() and k<i+4 and not re.match(r'^\s*(Findspot|Pres\.|Meas\.)',L[k]):
+          s=L[k].strip(); t=(t+s) if len(t)==1 and t!='A' else (t+' '+s); k+=1
+        fs=''
+        for k2 in range(i,min(i+40,len(L))):
+          mf=re.match(r'^\s*Findspot:\s*(.+)',L[k2])
+          if mf: fs=mf.group(1).strip();break
+        t=t.replace('\x07','\x07').lstrip('\x07'); t=re.sub(r'^([A-Z])[\x07\s]+(?=[a-z])',lambda m:m.group(1) if m.group(1)!='A' or '\x07' in m.group(0) else m.group(0),t)
+        INS[iid]=dict(c='CIIP',n=n,vol=vol,site=siteAt[i] or ('Jerusalem' if vol.startswith('I/') else ''),title=re.sub(r'\s+',' ',t),find=fs[:140],page=pr.get(pp[i]))
+    num[i]=cur
+  for i,x in enumerate(L):
+    p=pp[i]
+    if inI[i] or num[i] is None:
+      vol=VOL[vk]; iid=f'CIIP {vol} Einl. {siteAt[i] or ("Jerusalem" if vol.startswith("I/") else "Band")}'
+      INS.setdefault(iid,dict(c='CIIP',intro=True,vol=vol,site=siteAt[i],title='Einleitung zu '+(siteAt[i] or ('Jerusalem' if vol.startswith('I/') else 'Bandeinleitung'))))
+    else: iid=f'CIIP {num[i]}'
+    found=[]
+    for m in rx1.finditer(x):
+      col=PRE.get(m['p'].rstrip('.').lower())
+      if not col: continue
+      r,ok=mk(col,m['t'],m['l'])
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in rx2.finditer(x):
+      r,ok=mk('B',m['t'],m['l'])
+      if r: found.append((m.start(),m.group(0),r))
+    for m in rx3.finditer(x):
+      col=PREX[m['p'].lower()]; l=f"{ROM.get(m['r'],0)},{m['l']}" if not m['l'].endswith(('a','b')) or col=='B' else m['l']
+      if col=='B': l=m['l']
+      if col=='Y': l=f"{ROM.get(m['r'],0)},99a"
+      r,ok=mk(col,m['t'],l)
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in rx4.finditer(x):
+      r,ok=mk('M',m['t'],m['l'])
+      if ok: found.append((m.start(),m.group(0),r))
+    for m in mid.finditer(x):
+      if m['b']:
+        b=key(m['b']); w=MID.get(b[:4]) or MID.get(b[:3]); l=re.sub(r'\s','',m['l']).replace(',',':').replace('.',':').strip(':')
+        r=f'{w} {l}'
+      else:
+        w=m['w'].strip(); l=m['l2'].strip()
+        mm=re.match(r'^(\d+)',l)
+        W='Sifrei Devarim' if re.search(r'Deut|Devarim',w) else 'Sifrei Bamidbar' if re.search(r'Num|Bamidbar',w) else None
+        r=f'{W} {mm.group(1)}' if W and mm else None
+      found.append((m.start(),m.group(0),r))
+    seen=set()
+    for s,raw,r in sorted(found):
+      if any(abs(s-q)<3 for q in seen): continue
+      seen.add(s); addref(iid,raw,r,True); REFS[-1]['page']=pr.get(p)
+# JIGRE (Register „Hebrew and Aramaic“)
+JIG={3:('El-Ibrahimiya, Alexandria (Nekropole)','Epitaph auf bemaltem Stuck, aramäisch mit hebräisch','frühptolemäisch'),
+ 19:('Alexandria (?)','Fragment einer Marmorsäule; Weihinschrift','römisch'),21:('Alexandria','Amphore mit Besitzername','römisch'),
+ 28:('Athribis (Benha)','Platte; Ehrenweihung eines Teils der Proseuche','2./1. Jh. v. Chr.'),34:('Leontopolis (Tell el-Yehoudieh)','Stele; metrisches Epitaph','Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.'),
+ 36:('Leontopolis (Tell el-Yehoudieh)','Stele; metrisches Epitaph','Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.'),126:('Herkunft unbekannt','Stele; Weihung einer Proseuche','1./Anf. 2. Jh. n. Chr.'),
+ 32:('Leontopolis (Tell el-Yehoudieh)','Stele; metrisches Epitaph','Mitte 2. Jh. v. Chr. – Anf. 2. Jh. n. Chr.'),129:('Herkunft unbekannt (in Kairo gekauft)','Platte; Ehrendekret','ptolemäisch (?)'),133:('Herkunft unbekannt','Mumienetikett; hebräisch','2. Jh. n. Chr. oder später (?)'),
+ 134:('Herkunft unbekannt (in Kairo gekauft)','Räuchergefäß','4.–5. Jh. n. Chr.'),153:('Jerusalem','Ossuar; zweisprachig (griechisch und hebräisch)','1. Jh. n. Chr. (?)')}
+for n,(pl,t,d) in JIG.items(): INS[f'JIGRE {n}']=dict(c='JIGRE',n=n,site=pl,title=t,date=d)
+for raw,ref,ns in [('Mishnah Berakhoth iv 3','Mishnah Berakhot 4:3',[3]),('Mishnah Eduyoth v 6-7','Mishnah Eduyot 5:6',[3]),('Mishnah M.K. iii 8-9','Mishnah Moed Katan 3:8',[34]),
+  ('Mishnah Oholoth vi 2','Mishnah Oholot 6:2',[28]),('Mishnah Parah iii 5','Mishnah Parah 3:5',[3]),('Mishnah Sotah viii 3','Mishnah Sotah 8:3',[28]),
+  ('Aboth de-Rabbi Nathan A vi',"Avot D'Rabbi Natan 6",[36]),('Babylonian Talmud Yoma 10a','Yoma 10a',[19]),('Babylonian Talmud Yoma 38a','Yoma 38a',[153]),
+  ('Palestinian Talmud Yoma iii 41b','Jerusalem Talmud Yoma 3',[133]),('Sifra on Lev. xxvi 19 (Behuqqotay, pereq v 2)','Sifra, Bechukotai, Chapter 5:2',[21,126]),
+  ('Sifre Deut. 194','Sifrei Devarim 194',[28]),('Gen.R. lxiv 10','Bereshit Rabbah 64:10',[126]),('Lev.R. xxxii 4','Vayikra Rabbah 32:4',[21]),('Cant.R. iv 12','Shir HaShirim Rabbah 4:12',[21]),
+  ('Amidah, Benediction VI',None,[134]),('Targum Judg. iii 24','Targum Jonathan on Judges 3:24',[28]),('Targum I Sam. xxxi 12','Targum Jonathan on I Samuel 31:12',[32]),('1QS vi 1-2',None,[129])]:
+  for n in ns:
+    if f'JIGRE {n}' not in INS: INS[f'JIGRE {n}']=dict(c='JIGRE',n=n,site='',title='',date='')
+    addref(f'JIGRE {n}',raw,ref,True)
+# Duplikate (zwei Idumäa-Dateien) entfernen
+u=[];s=set()
+for r in REFS:
+  k=(r['ins'].replace('IV/1','IV').replace('IV/2','IV'),r['raw'])
+  if k in s: continue
+  s.add(k);u.append(r)
+REFS=u
+used={r['ins'] for r in REFS}
+INS={k:v for k,v in INS.items() if k in used}
+print(len(REFS),'refs',sum(1 for r in REFS if r['ref']),'mapped',len(INS),'entries',sum(1 for v in INS.values() if v.get('intro')),'intros')
+
+# ---- Ausgabe: inscriptions.json (lesbar) und app/inscr-data.js ----
+EN={3:'Painted stucco; epitaph; Aramaic with Hebrew',19:'Fragment of marble column; votive',21:"Amphora with owner's name",28:'Plaque; honorific dedication of part of proseuche',32:'Stele; epitaph; metrical',34:'Stele; epitaph; metrical',36:'Stele; epitaph; metrical',126:'Stele; dedication of proseuche',129:'Plaque; honorific decree',133:'Mummy label; Hebrew',134:'Incense burner',153:'Ossuary; bilingual (Greek and Hebrew)'}
+PEN={3:'El-Ibrahimiya, Alexandria (necropolis)',19:'Alexandria (?)',21:'Alexandria',28:'Athribis (Benha)',32:'Leontopolis (Tell el-Yehoudieh)',34:'Leontopolis (Tell el-Yehoudieh)',36:'Leontopolis (Tell el-Yehoudieh)',126:'Uncertain origin',129:'Uncertain origin (bought at Cairo)',133:'Uncertain origin',134:'Uncertain origin (bought at Cairo)',153:'Jerusalem'}
+DEN={3:'early Ptolemaic',19:'Roman',21:'Roman',28:'2nd or 1st c. BCE',32:'mid-2nd c. BCE – early 2nd c. CE',34:'mid-2nd c. BCE – early 2nd c. CE',36:'mid-2nd c. BCE – early 2nd c. CE',126:'1st or early 2nd c. CE',129:'Ptolemaic (?)',133:'2nd c. CE or later (?)',134:'4th–5th c. CE',153:'1st c. CE (?)'}
+ins={}
+for k,v in INS.items():
+  if v['c']=='JIGRE':
+    n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
+  elif v.get('intro'): ins[k]=dict(c='CIIP',intro=1,vol=v['vol'],site=v['site'] or '')
+  else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
+fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
+refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')] for r in REFS]
+json.dump(dict(ins=ins,refs=refs),open(os.path.join(HERE,'inscriptions.json'),'w'),ensure_ascii=False,indent=1)
+open(os.path.join(HERE,'../../inscr-data.js'),'w').write('// Generated by tools/ciip/build.py – rabbinische Stellen in den Kommentaren von CIIP I–V und im Register von JIGRE (nur Verweisdaten).\nwindow.INSCR_DATA='+json.dumps(dict(ins=ins,refs=refs),ensure_ascii=False,separators=(',',':'))+';\n')
