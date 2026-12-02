@@ -198,6 +198,7 @@ Vieles, was für Safran aufbereitet wurde, ist als offener, zitierfähiger Daten
 | [krauss-works](https://github.com/mitkin89/krauss-works) | Krauss: griechische und lateinische Lehnwörter; *Talmudische Archäologie* mit Register | [10.5281/zenodo.24465261](https://doi.org/10.5281/zenodo.24465261) |
 | [hamburger-realencyclopaedie](https://github.com/mitkin89/hamburger-realencyclopaedie) | Hamburgers *Real-Encyclopädie für Bibel und Talmud* | [10.5281/zenodo.24465434](https://doi.org/10.5281/zenodo.24465434) |
 | [lxx-peshitta-apparatus](https://github.com/mitkin89/lxx-peshitta-apparatus) | Eingeordnete LXX- und Peschitta-Lesarten gegenüber dem masoretischen Text; Wortzuordnung MT–Peschitta | [10.5281/zenodo.24465785](https://doi.org/10.5281/zenodo.24465785) |
+| [cos-anet-tuat-index](https://github.com/mitkin89/cos-anet-tuat-index) | Verweisindex von Bibelversen zu altorientalischen Texten in COS, ANET, TUAT und AOT² (ohne Übersetzungen), deutsch und englisch | [10.5281/zenodo.24748776](https://doi.org/10.5281/zenodo.24748776) |
 | [german-talmud-translations](https://github.com/mitkin89/german-talmud-translations) | Goldschmidts vollständiger Talmud und deutsche Talmudübersetzungen des 19. Jahrhunderts | [10.5281/zenodo.24466136](https://doi.org/10.5281/zenodo.24466136) |
 | [mendelssohn-pentateuch](https://github.com/mitkin89/mendelssohn-pentateuch) | Mendelssohns Pentateuch: Biur, Taitsch und die Dessauer Übersetzung von 1815 | [10.5281/zenodo.24466528](https://doi.org/10.5281/zenodo.24466528) |
 
