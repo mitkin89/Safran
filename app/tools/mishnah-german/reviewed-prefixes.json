@@ -1,0 +1,592 @@
+[
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "scope": "Opening question and first time limit only; not a review of the entire unit.",
+    "groups": [
+      {
+        "de": "Von welcher Zeit ab",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "liest man",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "das Schema",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "am Abend?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "Von der Zeit an,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "da die Priester",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "eintreten,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "um",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "von ihrer Hebe",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "zu essen,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "bis",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "zu Ende",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "der ersten",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "Nachtwache.",
+        "he": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "scope": "Opening question and first time limit only; not a review of the entire unit.",
+    "groups": [
+      {
+        "de": "VON WANN AN",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "LIEST MAN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DAS ŠEMA͑",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "AM A͑BEND?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      },
+      {
+        "de": "VON DER STUNDE AN,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DA DIE PRIESTER",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "EINTRETEN,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "VON IHRER HEBE",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "ZU ESSEN,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "ZUM SCHLUSS",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "DER ERSTEN",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "NACHTWACHE",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Peah",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Entire source unit reviewed in context; preserves the German wording and its interpretive choices.",
+    "note": "The edition renders כנגד as übertrifft. This interpretive wording is retained, not silently replaced by an editorial literal gloss.",
+    "groups": [
+      {
+        "de": "Folgendes sind",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "die Dinge,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "die",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "(von der Tora)",
+        "he": []
+      },
+      {
+        "de": "kein gesetzlichesMaass haben.",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "Die Ecke des Feldes,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "die Erstlinge,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "das Erscheinen,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "die Wohltätigkeit",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "und das Studium",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "des Gesetzes.",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "Folgende",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Dinge sind es,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "deren Früchte",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "der Mensch",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "bereits",
+        "he": []
+      },
+      {
+        "de": "in diesem Leben",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "geniesst,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "deren Stammgut jedoch",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "ihm",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "für das künftige Leben",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "verbleibt:",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "Ehrerbietung gegen",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "Eltern,",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "Wohltätigkeit,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "Friedenstiften",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "unter Nebenmenschen,",
+        "he": [
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "de": "aber das Studium",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "des Gesetzes",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "übertrifft",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "alle.",
+        "he": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Pirkei Avot",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Entire source unit reviewed in context; preserves the German wording and its interpretive choices.",
+    "note": "",
+    "groups": [
+      {
+        "de": "Moses",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "hat",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "die Tora",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "auf dem Sinai",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "empfangen",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "und sie",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "dem Josua",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "überliefert,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "und Josua",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "den Ältesten,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und die Ältesten",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "den Propheten,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und die Propheten",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "haben sie",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "den Männern",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "der großen",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "Versammlung",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "überliefert.",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "Diese",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "sprachen",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "drei",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "Dinge aus:",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "Seid",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "vorsichtig",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "beim Richtspruche,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "stellet",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "viele",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "Schüler",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "aus,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "und machet",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "einen Zaun",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "um die Tora.",
+        "he": [
+          27
+        ]
+      }
+    ]
+  }
+]

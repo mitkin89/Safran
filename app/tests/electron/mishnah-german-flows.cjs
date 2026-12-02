@@ -1,0 +1,25 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+module.exports=async({js,waitFor,book,win})=>{
+ await book('Mishnah Berakhot');await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'German Mishnah word proposals');
+ assert(await js("document.querySelector('#rOut .mgi-grid').textContent.includes('Schema')"));
+ // Keep one image-pointed Hebrew edition for the interlinear reading layout.
+ for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
+ assert(await js("document.querySelectorAll('#rOut .mgi-grid .mgi-label').length>=2"));
+ await js("document.querySelector('#rOut .mgi-piece').click()");
+ assert(await js("document.querySelector('#rOut .mgi-hit[data-vocalized-word],#rOut .mgi-hit[data-tc-mishnah-word]')"));
+ await js("document.querySelector('#ilBtn').click()");await waitFor("document.querySelector('#ilPop input[value=\"de:goldschmidt\"]')",'German interlinear choices');
+ await js("{const c=document.querySelector('#ilPop input[value=\"de:goldschmidt\"]');c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}));}");
+ await waitFor("!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')",'Goldschmidt disabled independently');
+ assert(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')"));
+ await js("{const c=document.querySelector('#ilPop input[value=\"de:goldschmidt\"]');c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}));}");
+ await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')",'Goldschmidt re-enabled');
+ await js("document.querySelector('#ilBtn').click()");
+ await win.setSize(750,900);await new Promise(r=>setTimeout(r,200));
+ assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.scrollWidth<=g.clientWidth+2)"),'narrow German comparison does not overflow');
+ await win.setSize(1250,900);await new Promise(r=>setTimeout(r,200));
+ fs.writeFileSync('/workspace/exports/mishnah-german-interlinear-preview.png',(await win.webContents.capturePage()).toPNG());
+ await book('Mishnah Peah');await waitFor("document.querySelector('#rOut .mgi-piece[data-mgi-version=hoffmann]')",'Hoffmann in a tractate without Goldschmidt');
+ assert.equal(await js("!!document.querySelector('#rOut .mgi-piece[data-mgi-version=goldschmidt]')"),false);
+ console.log('German Mishnah: both translations, paired highlighting, independent selection, narrow layout and missing-version handling passed.');
+};

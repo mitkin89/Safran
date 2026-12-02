@@ -3522,3 +3522,13 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 /* Zeichen unter der Versnummer: zu dieser Stelle gibt es Inschriften (CIIP · JIGRE) */
 .row .lab .inMk { display: block; margin: .25em auto 0; padding: 0; border: 0; background: none; font-size: 13px; line-height: 1; cursor: pointer; opacity: .8; }
 .row .lab .inMk:hover, .row .lab .inMk:focus-visible { opacity: 1; transform: scale(1.15); }
+
+/* German Mishnah translations retain their own LTR phrases under Kaufmann. */
+#rOut .mgi-cell{font: max(12px,.65em)/1.55 system-ui,sans-serif;max-width:16em;padding:.2em .25em;box-sizing:border-box;overflow-wrap:anywhere;align-content:center}
+#rOut .mgi-label{font: max(12px,.65em)/1.55 system-ui,sans-serif;padding:.2em .25em;box-sizing:border-box;align-content:center;white-space:normal!important}
+.mgi-piece{font:inherit;color:var(--fg);padding:0 .1em;background:transparent;border:0;border-bottom:1px dotted var(--muted);border-radius:2px;cursor:pointer}
+.mgi-piece.mgi-reviewed{border-bottom-style:solid}.mgi-piece:focus-visible{outline:2px solid var(--accent)}
+.mgi-hit{background:var(--accent)!important;color:var(--bg)!important;border-radius:3px}
+.mgi-cont{font-size:.8em;color:var(--muted)}
+.mgi-notice,.mgi-open{font:.55em/1.6 system-ui,sans-serif;margin:.4em 0;direction:ltr}
+.mgi-open p{white-space:normal}.mgi-open summary{cursor:pointer}

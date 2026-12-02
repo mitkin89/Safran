@@ -26,6 +26,7 @@ if(process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
   docs.set(rel,{...d,entry,textHash:hash(d.text)});
  }
 }
+if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){for(const title of ['Mishnah Berakhot','Mishnah Peah'])for(const kind of ['he','de'])for(const e of manifest.items.filter(e=>e.title===title&&e.kind===kind))add(title,kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));}
 if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){for(const title of require('../../mishnah-morph').titles)add(title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_KAUFMANN_BERAKHOT==='1'||process.env.SAFRAN_SMOKE_KAUFMANN_IMAGES==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/);add('Mishnah Berakhot','he',/^Mishnah based on/);}
@@ -194,6 +195,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   await require('./passage-statistics-flows.cjs')({win,js,waitFor,book});
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
+ if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){await require('./mishnah-german-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){await require('./mishnah-corpus-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){await require('./mishnah-zeraim-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_ACCORDANCE_CARDS==='1'){await require('./accordance-card-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
