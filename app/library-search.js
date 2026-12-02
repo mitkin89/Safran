@@ -31,7 +31,7 @@ window.LibrarySearch = (() => {
       $('#sCatPanel').hidden = !['text', 'links'].includes(mode);
       if (['text', 'links'].includes(mode)) setTimeout(() => renderSCats(true), 0); // Wörterbücher nur bei „Verlinkungen“
       if ($('#sTools')) $('#sTools').hidden = mode === 'links'; // „Treffer sammeln“ & Co. gehören zur Textsuche
-      { const hint = $('#sCatHint'); if (hint) hint.textContent = I18N.t(mode === 'links' ? 'Angekreuzte Bücher werden als Quelle durchsucht (zusätzlich zum Feld „Quelle“). Ohne Häkchen gilt nur das Feld.' : 'Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.'); }
+      { const hint = $('#sCatHint'); if (hint) hint.textContent = I18N.t(mode === 'links' ? 'Angekreuzte Kategorien und Bücher schränken die Ziele ein („verlinkt auf“). Ohne Häkchen: alle Ziele.' : 'Ohne Häkchen wird überall gesucht. Mit Häkchen nur in den gewählten Kategorien; ein Häkchen bei einer Hauptkategorie gilt für alles darunter.'); }
       for (const tab of $$('#sModes [role="tab"]')) {
         const active = tab.dataset.mode === mode;
         tab.setAttribute('aria-selected', String(active));
@@ -154,7 +154,7 @@ window.LibrarySearch = (() => {
         return `<details data-p="${esc(n.path)}" ${f || sOpen.has(n.path) ? 'open' : ''}><summary>${cb}<span class="catname">${esc(I18N.t(n.name))}</span> <small>(${n.count})</small></summary>${kids}${books}</details>`;
       };
       let dictNode = '';
-      if (searchMode === 'links' && dictNamesV.length) {
+      if (false && searchMode === 'links' && dictNamesV.length) { // Wörterbücher sind Quellen: Feld „Quelle“
         const dn = dictNamesV.filter(n => !f || n.toLowerCase().includes(f) || I18N.t('Wörterbücher').toLowerCase().includes(f));
         if (dn.length) dictNode = `<details data-p="__dicts" ${f || sOpen.has('__dicts') ? 'open' : ''}><summary><span class="catname">${esc(I18N.t('Wörterbücher'))}</span> <small>(${dn.length})</small></summary>${dn.map(n => `<label class="t book"><input type="checkbox" data-sd="${esc(n)}" ${sDicts.has(n) ? 'checked' : ''}> ${esc(n)}</label>`).join('')}</details>`;
       }
@@ -610,7 +610,8 @@ window.LibrarySearch = (() => {
         return [...out];
       },
       selectBook(g) {
-        if (searchMode !== 'links') setSearchMode('text'); // im Reiter „Verlinkungen“ bleiben und das Buch dort ankreuzen
+        if (searchMode === 'links') { $('#lkSrc').value = g.title; $('#lkSrc').focus(); return; } // im Reiter „Verlinkungen“: das Buch ist die Quelle
+        setSearchMode('text');
         sCats.clear(); sTitles.clear(); sTitles.add(g.title);
         let p = ''; for (const c of window.SearchCategories.path(g.cats).slice(0, 3)) { p = p ? p + '/' + c : c; sOpen.add(p); }
         renderSCats();

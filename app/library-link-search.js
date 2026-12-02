@@ -56,10 +56,10 @@ window.LibraryLinkSearch = (() => {
     const dictExtra = q => dictNames.filter(n => n.toLowerCase().split(/[\s,.()–-]+/).some(w => w.startsWith(q))).map(n => ({ x: n, sub: t('Wörterbuch') }));
     if (attachSuggest) { attachSuggest($('#lkSrc'), { extra: dictExtra }); attachSuggest($('#lkTgt')); }
     async function run() {
-      const source = $('#lkSrc').value.trim(), target = $('#lkTgt').value.trim(), sources = selectedTitles ? selectedTitles() : [], dicts = selectedDicts ? selectedDicts() : [], id = ++busy;
-      if (!source && !target && !sources.length && !dicts.length) { $('#lkSInfo').textContent = t('Bitte eine Quelle oder ein Ziel angeben.'); return; }
+      const source = $('#lkSrc').value.trim(), target = $('#lkTgt').value.trim(), targets = selectedTitles ? selectedTitles() : [], id = ++busy;
+      if (!source && !target && !targets.length) { $('#lkSInfo').textContent = t('Bitte eine Quelle oder ein Ziel angeben.'); return; }
       $('#lkSInfo').textContent = t('Suche …'); $('#sOut').replaceChildren();
-      const r = await LK.search({ source, target, sources, dicts });
+      const r = await LK.search({ source, target, targets });
       if (id !== busy) return;
       if (r.error) { $('#lkSInfo').textContent = r.error; return; }
       const n = r.links.total + r.dict.total;
@@ -156,7 +156,7 @@ window.LibraryLinkSearch = (() => {
       build(busy);
     });
     // Angekreuzte Bücher der rechten Spalte beim Feld „Quelle“ anzeigen
-    const showTicked = () => { const el = $('#lkTicked'); if (!el) return; const s = [...(selectedTitles ? selectedTitles() : []), ...(selectedDicts ? selectedDicts() : [])]; el.hidden = !s.length; el.innerHTML = s.length ? `${esc(t('Dazu angekreuzt'))}${s.length > 1 ? ` (${s.length})` : ''}: ${s.slice(0, 4).map(x => `<b>${esc(x)}</b>`).join(' · ')}${s.length > 4 ? ` ${esc(t('und {} weitere', s.length - 4))}` : ''} <button type="button" id="lkClearSel" title="${esc(t('Häkchen in der Bücherspalte entfernen'))}">✕ ${esc(t('Auswahl aufheben'))}</button>` : ''; };
+    const showTicked = () => { const el = $('#lkTicked'); if (!el) return; const s = selectedTitles ? selectedTitles() : []; el.hidden = !s.length; el.innerHTML = s.length ? `${esc(t('Ziele nur in'))}${s.length > 1 ? ` (${s.length})` : ''}: ${s.slice(0, 4).map(x => `<b>${esc(x)}</b>`).join(' · ')}${s.length > 4 ? ` ${esc(t('und {} weitere', s.length - 4))}` : ''} <button type="button" id="lkClearSel" title="${esc(t('Häkchen in der Bücherspalte entfernen'))}">✕ ${esc(t('Auswahl aufheben'))}</button>` : ''; };
     document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#lkClearSel')) { e.preventDefault(); if (clearSelection) clearSelection(); showTicked(); } });
     document.addEventListener('change', e => { if (e.target.closest && e.target.closest('#sCatTree')) setTimeout(showTicked, 0); });
     document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#sCatAll, #sLinksTab, #sCatTree')) setTimeout(showTicked, 0); });

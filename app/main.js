@@ -913,27 +913,32 @@ async function getLinks() {
 ipcMain.handle('links:search', async (_e, o) => {
   try {
     const q = { source: String(o && o.source || '').slice(0, 200), target: String(o && o.target || '').slice(0, 200) };
-    const ticked = Array.isArray(o && o.sources) ? o.sources.slice(0, 300).map(x => String(x).slice(0, 200)).filter(Boolean) : []; // in der Bücherspalte angekreuzte Quellen
-    const dicts = Array.isArray(o && o.dicts) ? o.dicts.slice(0, 50).map(x => String(x).slice(0, 200)).filter(Boolean) : []; // angekreuzte Wörterbücher
-    const srcList = [...new Set([q.source.trim(), ...ticked].filter(Boolean))];
-    const onlyDicts = !srcList.length && dicts.length; // nur Wörterbücher gewählt: keine Buchverlinkungen
-    if (!srcList.length) srcList.push('');
+    // rechte Spalte: angekreuzte Bücher schränken die Ziele ein („verlinkt auf“)
+    const tgtList = Array.isArray(o && o.targets) ? o.targets.slice(0, 3000).map(x => String(x).slice(0, 200)).filter(Boolean) : [];
+    const tgtSet = new Set(tgtList.map(x => x.toLowerCase()));
+    const okT = ref => !tgtSet.size || tgtSet.has(LK.splitRef(ref).book.toLowerCase());
     const store = await getLinks(), links = { rows: [], total: 0, byBook: [] }, by = new Map();
-    if (!onlyDicts) for (const source of srcList) {
-      const r = await store.search({ source, target: q.target, limit: 500 });
-      links.total += r.total;
-      for (const row of r.rows) if (links.rows.length < 2000) links.rows.push(row); // je Quelle höchstens 500, insgesamt 2000
-      for (const [b, c] of r.byBook) by.set(b, (by.get(b) || 0) + c);
+    const take = r => { for (const row of r.rows) { if (!okT(row.other)) continue; links.total++; if (links.rows.length < 2000) links.rows.push(row); const b = LK.splitRef(q.source.trim() ? row.other : row.ref).book; by.set(b, (by.get(b) || 0) + 1); } };
+    if (q.source.trim() || q.target.trim()) {
+      let r = { rows: [] }; try { r = await store.search({ source: q.source, target: q.target, limit: 100000 }); } catch { /* Quelle ist kein Buch (z. B. ein Wörterbuch) */ }
+      take(r);
+    } else { // nur Häkchen: alle Stellen, die auf die angekreuzten Bücher verweisen
+      for (const book of tgtList.slice(0, 300)) { if (links.rows.length >= 2000) break; try { take(await store.search({ source: '', target: book, limit: 500 })); } catch { /* Buch ohne Verknüpfungen */ } }
     }
     links.byBook = [...by].sort((a, b) => b[1] - a[1]).slice(0, 40);
     const out = { links, dict: { rows: [], total: 0 } };
-    // Wörterbücher: Quelle als Wörterbuchname oder angekreuzte Wörterbücher, Ziel als Buch/Kapitel/Vers; angekreuzte Bücher allein schließen Wörterbuchartikel aus
-    const dq = [...new Set([...(q.source.trim() || (!ticked.length && !dicts.length) ? [q.source] : []), ...dicts])];
-    if (dq.length) {
+    // Wörterbücher: Quelle als Wörterbuchname (oder ohne Quelle alle), Ziel als Buch/Kapitel/Vers bzw. angekreuzte Bücher
+    {
       const sp = LK.splitRef(q.target), tp = q.target ? LK.parseTail(sp.tail) : null;
       try {
         const D = await getDicts();
-        for (const dict of dq) { const r = await D.citesList({ book: q.target ? sp.book : '', chap: tp ? tp.chap : '', verse: tp ? tp.v1 : 0, dict, limit: 500 }); out.dict.total += r.total; for (const row of r.rows) if (out.dict.rows.length < 500) out.dict.rows.push(row); }
+        const books = q.target ? [sp.book] : (tgtList.length ? tgtList.slice(0, 300) : ['']);
+        for (const book of books) {
+          if (!book && !q.source.trim()) break; // weder Quelle noch Ziel: keine Wörterbuchliste
+          const r = await D.citesList({ book, chap: tp ? tp.chap : '', verse: tp ? tp.v1 : 0, dict: q.source, limit: 500 });
+          out.dict.total += r.total; for (const row of r.rows) if (out.dict.rows.length < 500) out.dict.rows.push(row);
+          if (out.dict.rows.length >= 500) break;
+        }
       } catch { /* keine Wörterbücher */ }
     }
     return out;
