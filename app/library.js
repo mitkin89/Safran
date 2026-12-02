@@ -1738,6 +1738,7 @@
     get loadTgIL() { return loadTgIL; },
     get loadTopics() { return outlineUI.loadTopics; },
     get mapRefresh() { return mapUI.mapRefresh; },
+    get anetRefresh() { return () => anetUI.refresh(); },
     get O() { return O; },
     get olOwn() { return outlineUI.olOwn; },
     get pvVer() { return pvVer; },
@@ -1974,6 +1975,21 @@
     get topOrder() { return notesUI.topOrder; },
     get view() { return view; }, set view(value) { view = value; },
   });
+  // reader-module:anet
+  const anetUI = window.LibraryAnet.create({
+    get $() { return $; },
+    get $$() { return $$; },
+    get esc() { return esc; },
+    get view() { return view; },
+    get cmtRow() { return cmtRow; },
+    get deNames() { return deNames; },
+    apChap: s => apChap(s),
+    verseOf: l => linksUI.verseOf(l),
+    setCmtRow: l => setCmtRow(l),
+    apSoon: () => apSoon(),
+    jumpTo: (r, nt) => jumpTo(r, nt),
+  });
+  // end-reader-module:anet
   // end-reader-module:map
 
   // Höhe der festen Leiste messen, damit die Spaltenköpfe direkt darunter haften
@@ -3289,6 +3305,7 @@
     if (cmtOpen && !cmtWhole) renderCmt(); // ganzes Kapitel: die Markierung wechselt, der Inhalt bleibt
     apSoon();
     textcritUI.select(label);
+    anetUI.select(label);
     masoraUI.refresh();
     if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
   }
@@ -3348,8 +3365,8 @@
       return true;
     },
   });
-  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
-  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, cmt: true, dict: true };
+  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
+  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, cmt: true, dict: true };
   try { const o = JSON.parse(localStorage.getItem('pins') || '{}'); for (const k in pins) if (typeof o[k] === 'boolean') pins[k] = o[k]; } catch { /* egal */ }
   const panelSide=k=>$(PINS[k][0]).dataset.studySide==='left'?'left':'right';
   let savedSides={};try{savedSides=JSON.parse(localStorage.getItem('studySides')||'{}')||{};}catch{}
@@ -3378,20 +3395,20 @@
     $,panels:PINS,pins,automatic:()=>pinBusy,afterOpen:key=>pinSync(undefined,key),
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
-    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn'}[key]).hidden),
+    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]).hidden),
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
       link:()=>linksUI.renderLinkPanel(),topic:()=>{if($('#topicPanel').hidden)$('#tpBtn').click();},
-      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();}}
+      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open()}
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
-  const verseTools=['cmt','all','textcrit','masora','link'];
+  const verseTools=['cmt','all','textcrit','masora','link','anet'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};
-  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
   { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
@@ -3531,11 +3548,11 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
-  const AP_ALL = { commentary: 1, parallels: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
+  const AP_ALL = { commentary: 1, parallels: 1, anet: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
   let krOl, krIdx = null; // Gliederung von Krauss (wird beim ersten Bedarf geladen)
   function krLabel(ref) { // „Talmudische Archäologie 12:3“ -> { t: '12. Bett (S. 64)', head: 'I. Wohnung und Hausgerät', par: 3 }
     if (!krOl) return null;
@@ -3785,6 +3802,7 @@
       boxes.loew = cl.loew.slice().sort((a, b) => { const p = pos(a.other), q = pos(b.other); return p[0] - q[0] || p[1] - q[1]; })
         .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
     }
+    { const xs = anetUI.overview(title, chap, v); if (xs) boxes.anet = xs; } // Randverweise aus COS (lädt beim ersten Mal nach)
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();
@@ -3839,8 +3857,13 @@
         const list = (res && res.list) || [], by = new Map();
         for (const x of list) { if (!by.has(x.dictId)) by.set(x.dictId, { name: x.dict, xs: [] }); by.get(x.dictId).xs.push(x); }
         const CAP = 24;
-        const html = [...by.values()].map(d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`);
-        apSet('dicts', list.length, html.join(''));
+        const block = d => `<div class="apDic"><div class="apDicH">${apPic(d.name)}${esc(d.name)} <small>${d.xs.length.toLocaleString(I18N.loc)}</small></div><div class="apDicL" dir="auto">${d.xs.slice(0, CAP).map(x => `<button type="button" class="apChip apDE${x.exact ? '' : ' wide'}" data-q="${esc(x.head)}" data-did="${esc(x.dictId)}" data-dn="${esc(d.name)}" title="${esc(I18N.t(x.exact ? 'zitiert genau diese Stelle' : 'zitiert das ganze Kapitel oder Blatt'))}">${esc(x.head)}</button>`).join(' ')}${d.xs.length > CAP ? ` <span class="muted">… ${esc(I18N.t('{} weitere', (d.xs.length - CAP).toLocaleString(I18N.loc)))}</span>` : ''}</div></div>`;
+        // Wörterbücher als ein gemeinsamer, aufklappbarer Block; Hamburgers Real-Encyclopädie und Löws Flora bleiben immer sichtbar
+        const ds = [...by.values()], keep = ds.filter(d => /^(Hamburger|Löw)\b/i.test(d.name)), fold = ds.filter(d => !keep.includes(d));
+        let open = false; try { open = localStorage.getItem('apDictsOpen') === '1'; } catch { /* egal */ }
+        const nFold = fold.reduce((n, d) => n + d.xs.length, 0);
+        const html = keep.map(block).join('') + (fold.length ? `<details class="apDicAll"${open ? ' open' : ''}><summary>${esc(I18N.t('Wörterbücher'))} <small>${esc(I18N.t('{} Stichwörter in {} Wörterbüchern', nFold.toLocaleString(I18N.loc), fold.length))}</small></summary>${fold.map(block).join('')}</details>` : '');
+        apSet('dicts', list.length, html);
       }).catch(() => { if (token === AP.token) apSet('dicts', 0, ''); });
     }
     // ----- Gliederung / Mizwa -----
@@ -3866,6 +3889,7 @@
     if (b === 'places') { if (v != null) mapUI.mapVerseShow(v); else if ($('#mapPanel').hidden) mapUI.mapOpen(); return; }
     if (b === 'topics') { $('#tpBtn').click(); return; }
     if (b === 'outline') { if ($('#outlinePanel').hidden) $('#olBtn').click(); return; }
+    if (b === 'anet') { if (!dockTabs.activate('anet')) anetUI.open(); return; }
     if (b === 'notes') { showTab('notes'); return; }
     if (b === 'krauss') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.KRAUSS; linksUI.renderLinkPanel(); return; }
     if (b === 'loew') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.LOEW; linksUI.renderLinkPanel(); return; } // Löw: Verknüpfungs-Fenster nach dem Titel gefiltert
@@ -3917,7 +3941,9 @@
       const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);apMarkRefresh();if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }
     const w = e.target.closest('.apW'); if (w) { apRemember();wordCardsUI.openForms(w.dataset.lemma, { lemma: w.dataset.lemma, word: w.dataset.word, m: w.dataset.m, l: w.dataset.l }, 'card'); return; }
-    const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did || null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
+    const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); if (/^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org|archive\.org)\//.test(ax.dataset.url)) window.api.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
+    const av = e.target.closest('.anV'); if (av) { anetUI.gotoVerse(av.dataset.v, () => { AP.whole = false; }); return; } // ANET-Fach: Versnummer -> Vers wählen
+    const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did ? { id: de.dataset.did, name: de.dataset.dn || '' } : null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
     const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }
     const tp = e.target.closest('[data-slug]'); if (tp) { outlineUI.openTopic(tp.dataset.slug, false); return; }
     const nt = e.target.closest('.apNote'); if (nt) { const n = notesUI.notesAll.find(x => x.id === nt.dataset.id); if (n) notesUI.openNoteDlg(n, { canDelete: true }); return; }
@@ -3933,6 +3959,7 @@
       if (b.isConnected && b.textContent === '▾') b.parentElement.insertAdjacentHTML('afterend', `<div class="pv">${html}</div>`);
     }
   });
+  $('#apBody').addEventListener('toggle', e => { if (!e.target.matches || !e.target.matches('details.apDicAll')) return; try { localStorage.setItem('apDictsOpen', e.target.open ? '1' : '0'); } catch { /* egal */ } }, true); // Wörterbücher auf/zu merken
   $('#apBody').addEventListener('mouseover', e => { const a = e.target.closest('a[data-ref]'); if (!a || !linksUI.hovApi || a.parentElement.classList.contains('off') || a.dataset.ref === linksUI.hovApi.current()) return; linksUI.hovApi.start(a, a.dataset.ref.replace(/-.*$/, ''), true, false); });
   $('#apBody').addEventListener('mouseout', e => { const a = e.target.closest('a[data-ref]'); if (a && linksUI.hovApi && !a.contains(e.relatedTarget)) linksUI.hovApi.hide(); });
   $('#allPanel').addEventListener('scroll', () => linksUI.hovApi && linksUI.hovApi.hide(), { passive: true });

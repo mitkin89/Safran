@@ -169,7 +169,7 @@ window.LibraryLinkSearch = (() => {
       if (ob) { e.preventDefault(); const to = ob.dataset.to.split('|'); Promise.resolve(jumpTo(ob.dataset.ref.replace(/-.*$/, ''), true)).then(() => setTimeout(() => flash(ob.dataset.ref, to), 300)); return; }
       const a = e.target.closest('a.lkRef, a.lkDict'); if (!a) return;
       e.preventDefault();
-      if (a.classList.contains('lkDict')) { openDict(a.dataset.q, a.dataset.did); return; }
+      if (a.classList.contains('lkDict')) { openDict(a.dataset.q, a.dataset.did ? { id: a.dataset.did, name: a.dataset.dn || a.title || '' } : null); return; }
       const nt = e.metaKey || e.ctrlKey, to = a.dataset.to ? a.dataset.to.split('|') : null;
       Promise.resolve(jumpTo(a.dataset.ref.replace(/-.*$/, ''), nt)).then(() => { if (to) setTimeout(() => flash(a.dataset.ref, to), 250); });
     });

@@ -6,7 +6,7 @@
   const Morph = typeof module !== 'undefined' && module.exports ? require('./morph') : window.Morph;
 
   // feste Reihenfolge der Fächer
-  const BOXES = ['stats', 'commentary', 'parallels', 'legends', 'krauss', 'loew', 'rabbinic', 'halakhah', 'words', 'dicts', 'places', 'topics', 'mishtal', 'outline', 'notes', 'other'];
+  const BOXES = ['stats', 'commentary', 'parallels', 'anet', 'legends', 'krauss', 'loew', 'rabbinic', 'halakhah', 'words', 'dicts', 'places', 'topics', 'mishtal', 'outline', 'notes', 'other'];
   const LEG = 'Legends of the Jews';
   const KRAUSS = 'Talmudische Archäologie'; // Krauss: eigenes Fach wie Ginzbergs Legenden
   const LOEW = 'Flora der Juden'; // Löw: eigenes Fach wie Krauss

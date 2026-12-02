@@ -25,9 +25,13 @@ function parseTail(tail) {
 }
 
 // "Mishnah Peah 6:6" -> { book: 'Mishnah Peah', tail: '6:6' }
+// Ältere Sefaria-Schreibungen, die in Themen- und Linkdaten noch vorkommen („Bereishit Rabbah“ statt „Bereshit Rabbah“)
+const BOOK_FIX = { 'Bereishit Rabbah': 'Bereshit Rabbah' };
 function splitRef(ref) {
   const m = String(ref).trim().match(/^(.*?)\s+(\d+[ab]?(?::\d+)*(?:-\d+[ab]?(?::\d+)*)?)$/i);
-  return m ? { book: m[1], tail: m[2] } : { book: String(ref).trim(), tail: '' };
+  const r = m ? { book: m[1], tail: m[2] } : { book: String(ref).trim(), tail: '' };
+  if (BOOK_FIX[r.book]) r.book = BOOK_FIX[r.book];
+  return r;
 }
 
 class LinkStore {
