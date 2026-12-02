@@ -3532,3 +3532,6 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #inscrPanel .anW a[data-ref] { cursor: pointer; color: var(--accent, #6aa0ff); }
 .apBox .ent.inscr .inKw { font-weight: 600; margin-top: .3em; }
 #inscrPanel .inX .inGo { cursor: pointer; color: var(--accent, #6aa0ff); }
+
+.anSite { font:inherit; font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; }
+.anSite:hover { background:var(--card); }

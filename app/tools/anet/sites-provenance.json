@@ -315,6 +315,132 @@
       "lon": 35.746,
       "lat": 35.585,
       "source": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    "Elkab": {
+      "de": "Elkab",
+      "en": "Elkab",
+      "lon": 32.8,
+      "lat": 25.116666666667,
+      "source": "https://www.wikidata.org/wiki/Q287705"
+    },
+    "Gebel Barkal": {
+      "de": "Gebel Barkal",
+      "en": "Gebel Barkal",
+      "lon": 31.8276,
+      "lat": 18.5368,
+      "source": "https://www.wikidata.org/wiki/Q499019"
+    },
+    "Karatepe": {
+      "de": "Karatepe",
+      "en": "Karatepe",
+      "lon": 36.25361111,
+      "lat": 37.29555556,
+      "source": "https://www.wikidata.org/wiki/Q1729026"
+    },
+    "Arslan Tash": {
+      "de": "Arslan Tash",
+      "en": "Arslan Tash",
+      "lon": 38.4092763,
+      "lat": 36.8489956,
+      "source": "https://www.wikidata.org/wiki/Q1254502"
+    },
+    "Mada in Salih": {
+      "de": "Hegra / Madaʾin Salih",
+      "en": "Mada in Salih",
+      "lon": 37.9475,
+      "lat": 26.814166666667,
+      "source": "https://www.wikidata.org/wiki/Q27356"
+    },
+    "Khirbet el Qom": {
+      "de": "Chirbet el-Qom",
+      "en": "Khirbet el Qom",
+      "lon": 34.966564,
+      "lat": 31.534716,
+      "source": "https://www.wikidata.org/wiki/Q4132286"
+    },
+    "Khirbet Beit Lei": {
+      "de": "Chirbet Bet Lei",
+      "en": "Khirbet Beit Lei",
+      "lon": 34.928056,
+      "lat": 31.563611,
+      "source": "https://www.wikidata.org/wiki/Q1740641"
+    },
+    "Pyrgi": {
+      "de": "Pyrgi",
+      "en": "Pyrgi",
+      "lon": 11.963414,
+      "lat": 42.015226,
+      "source": "https://www.wikidata.org/wiki/Q1724661"
+    },
+    "Aswan": {
+      "de": "Assuan",
+      "en": "Aswan",
+      "lon": 32.899730555556,
+      "lat": 24.088919444444,
+      "source": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "Petra": {
+      "de": "Petra",
+      "en": "Petra",
+      "lon": 35.440277777778,
+      "lat": 30.328888888889,
+      "source": "https://www.wikidata.org/wiki/Q5788"
+    },
+    "Kurkh": {
+      "de": "Kurkh / Üçtepe",
+      "en": "Kurkh",
+      "lon": 40.54402,
+      "lat": 37.8257,
+      "source": "https://www.wikidata.org/wiki/Q3675124"
+    },
+    "Tell al Rimah": {
+      "de": "Tell al-Rimah",
+      "en": "Tell al Rimah",
+      "lon": 42.5167,
+      "lat": 36.1333,
+      "source": "https://www.wikidata.org/wiki/Q195286"
+    },
+    "Avdat": {
+      "de": "Avdat",
+      "en": "Avdat",
+      "lon": 34.775,
+      "lat": 30.795,
+      "source": "https://www.wikidata.org/wiki/Q791665"
+    },
+    "Tell Afis": {
+      "de": "Tell Afis",
+      "en": "Tell Afis",
+      "lon": 36.79861111,
+      "lat": 35.905,
+      "source": "https://www.wikidata.org/wiki/Q7697374"
+    },
+    "Til Barsip": {
+      "de": "Til Barsip",
+      "en": "Til Barsip",
+      "lon": 38.12099799999993,
+      "lat": 36.674042592704666,
+      "source": "https://www.wikidata.org/wiki/Q176458"
+    },
+    "Abu Simbel": {
+      "de": "Abu Simbel",
+      "en": "Abu Simbel",
+      "lon": 31.625555555556,
+      "lat": 22.336944444444,
+      "source": "https://www.wikidata.org/wiki/Q134140"
+    },
+    "Larsa": {
+      "de": "Larsa",
+      "en": "Larsa",
+      "lon": 45.853611111111,
+      "lat": 31.285833333333,
+      "source": "https://www.wikidata.org/wiki/Q244746"
+    },
+    "Tell Amman": {
+      "de": "Zitadelle von Amman",
+      "en": "Tell Amman",
+      "lon": 35.9343,
+      "lat": 31.9547,
+      "source": "https://www.wikidata.org/wiki/Q3157009"
     }
   },
   "texts": {
@@ -497,12 +623,16 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "2.86": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Arslan_Tash",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1254502"
     },
     "2.31": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Karatepe",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1729026"
     },
     "1.179": {
       "status": "representative/uncertain",
@@ -511,8 +641,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "1.24": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Book of the Heavenly Cow witness in Seti I’s tomb KV17; other royal tomb witnesses exist.",
+      "reference": "https://thebanmappingproject.com/tombs/kv-17-sety-i",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.45Q": {
       "status": "findspot",
@@ -569,12 +701,16 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
     },
     "2.1": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Elkab",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q287705"
     },
     "2.2B": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q499019"
     },
     "3.93": {
       "status": "unresolved",
@@ -599,8 +735,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.3": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Two stelae explicitly named Memphis and Karnak in COS metadata.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/amenhotepii.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
     },
     "2.95": {
       "status": "unresolved",
@@ -619,8 +757,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.113A": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/%C3%9C%C3%A7tepe%2C_Bismil",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q3675124"
     },
     "2.2A": {
       "status": "findspot",
@@ -785,8 +925,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
     },
     "2.5A": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative surviving temple versions of the Qadesh poem / bulletin; not the battlefield.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/qadesh.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q134140"
     },
     "2.137": {
       "status": "findspot",
@@ -821,8 +963,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.7": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q499019"
     },
     "2.34": {
       "status": "findspot",
@@ -865,8 +1009,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
     },
     "2.41": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Aswan",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
     },
     "1.148": {
       "status": "findspot",
@@ -951,8 +1097,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
     },
     "2.35": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Tell_Afis",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7697374"
     },
     "1.147": {
       "status": "findspot",
@@ -961,8 +1109,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.68": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Hegra",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q27356"
     },
     "1.93": {
       "status": "findspot",
@@ -1119,8 +1269,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.21": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Karatepe",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1729026"
     },
     "2.39": {
       "status": "findspot",
@@ -1287,8 +1439,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
     "2.153": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school copies of law collections; not the seat of the named king.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "3.45M": {
       "status": "findspot",
@@ -1313,8 +1467,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
     },
     "2.154": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school copies of law collections; not the seat of the named king.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "2.130": {
       "status": "unresolved",
@@ -1479,8 +1635,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.53": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Khirbet_Beit_Lei",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1740641"
     },
     "2.47A": {
       "status": "findspot",
@@ -1489,8 +1647,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
     },
     "2.52": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Khirbet_el-Qom",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q4132286"
     },
     "3.50": {
       "status": "findspot",
@@ -1511,8 +1671,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "2.45": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Petra",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5788"
     },
     "1.19": {
       "status": "unresolved",
@@ -1667,8 +1829,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "4.32A": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Explicit Nineveh ritual tablet provenance.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.87I": {
       "status": "findspot",
@@ -1751,8 +1915,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "1.65": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Hittite ritual manuscript tradition; Ishtar of Nineveh in the title is not the tablet findspot.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
     },
     "2.128": {
       "status": "findspot",
@@ -1867,8 +2033,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.5B": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative surviving temple versions of the Qadesh poem / bulletin; not the battlefield.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/qadesh.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q134140"
     },
     "4.79A": {
       "status": "findspot",
@@ -2071,8 +2239,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
     "2.58": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Pyrgi",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1724661"
     },
     "1.136": {
       "status": "unresolved",
@@ -2171,8 +2341,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.24": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Amman_Citadel",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q3157009"
     },
     "2.116": {
       "status": "unresolved",
@@ -2225,8 +2397,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.114F": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Tell_al-Rimah",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q195286"
     },
     "1.138": {
       "status": "unresolved",
@@ -2293,8 +2467,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.115A": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Til_Barsip",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q176458"
     },
     "2.114B": {
       "status": "unresolved",
@@ -2575,8 +2751,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.43": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Avdat",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q791665"
     },
     "3.87D": {
       "status": "findspot",

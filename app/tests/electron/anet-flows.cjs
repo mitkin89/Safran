@@ -14,6 +14,13 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
  assert(await js("[...document.querySelectorAll('#anBody .anE .anTu a.anExt')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org');
  assert(await js("window.TUAT_DATA.s['3.46'].d[0][1]==='n69'"),'Sachau 1911: Passahbrief S. 36');
+ // Individual pin opens just the entry’s findspot.
+ await waitFor("document.querySelector('#anBody [data-an-site]')",'Individual findspot pin');
+ const pin=await js("JSON.parse(document.querySelector('#anBody [data-an-site]').dataset.anSite)");
+ await js("document.querySelector('#anBody [data-an-site]').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.cur.length===1",'Single entry findspot');
+ assert.equal(await js("Object.values(window.__MP.over.siteNames)[0]"),pin.n);
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
  // The map uses only rendered entries, de-duplicates COS identities and preserves uncertainty.
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.over?.siteNames",'ANET findspots on map');
@@ -30,6 +37,13 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
  await js("document.querySelector('#anMap').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Nineveh|Ninive/.test(n))",'TUAT catalogue shares COS geography');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ // Museum-number provenance for an independent TUAT text.
+ await js("{const f=document.querySelector('#anFilter');f.value='VAT 13719';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0570\"] [data-an-site]')",'TUAT-only findspot pin');
+ assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T0570\"]').dataset.cosIds"),'Test text has no COS link');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Assur/.test(n))",'TUAT-only map selection');
  await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
  await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE a.anExt')].some(a=>/etcsl\\.orinst\\.ox\\.ac\\.uk\\/section1\\/tr112\\.htm/.test(a.dataset.url))",'ETCSL-Link im Katalog');

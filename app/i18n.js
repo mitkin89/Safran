@@ -1485,6 +1485,7 @@
     'Kommentare zum gewählten Vers (Cmd+K)': 'Commentaries on the selected verse (Cmd+K)', 'Verknüpfungen zu diesem Abschnitt anzeigen': 'Show links for this section',
     'Anzeige, Fußnoten, Schrift, Export': 'Display, footnotes, font, export', 'Hinweis ausblenden': 'Dismiss',
     'Neue Wortkarte': 'New word card', 'Fundorte der angezeigten Texte auf der Karte zeigen': 'Show findspots of the displayed texts on the map',
+    'Diesen Fundort auf der Karte zeigen': 'Show this findspot on the map',
     'Hauptfundort / unsichere Zuordnung': 'Main findspot / uncertain attribution',
     '{} Texte': '{} texts',
     'Neuer Tab': 'New tab', 'Neuer Tab (Cmd+T)': 'New tab (Cmd+T)', 'Tab schließen': 'Close tab',
