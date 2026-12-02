@@ -66,7 +66,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
         if(!isLetter(ch))continue;
         stats.letters++;
         const mk=marks.get(ref+'/'+wi+'/'+li),d=at.get(ref+'/'+wi+'/'+li);li++;
-        if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
+        if(mk){if(mk.letter&&mk.letter!==ch)throw new Error('Mark letter drift '+ref);markStats[mk.mark]++;if(mk.dagesh&&mk.mark!=='dagesh'){word+=MARK.dagesh;markStats.dagesh++;any=true;}if(MARK[mk.mark]){word+=MARK[mk.mark];any=true;}}
         if(!d)continue;
         if(d.letter&&d.letter!==ch)throw new Error('Letter drift '+d.reviewId);
         any=true;stats.decided++;stats[{reviewer:'byReviewer',claude:'byClaude',auto:'byAuto',rule:'byRule',model:'byModel',texts:'byTexts'}[d.decidedBy]]++;
@@ -83,7 +83,7 @@ function build({root=ROOT,tractate='berakhot'}={}){
     language:'he',actualLanguage:'he',title:TITLE,heTitle:T.heTitle,versionTitle:VERSION,
     versionSource:'https://github.com/umd-mith/mishnah-data/blob/39389be30e93032d722e8dd3b7bcdfe15e76a421/mishnah/S07326.xml',
     license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',
-    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; where no image reading was taken, the vowel on which two comparison editions agree (confirmed at the page images in a blind sample, 152 of 153).',
+    attribution:'Kaufmann transcription: Digital Mishnah / Hayim Lapin and the Joseph and Rebecca Meyerhoff Center, CC BY 4.0. Vowel signs read from the Kaufmann A50 page images: decided letter by letter by Igor Mendel Itkin and Claude (AI), plus automatic readings (a letter classifier and line models trained in eScriptorium, one of them on lines where two comparison editions agree) accepted only where they agree with each other or with the comparison editions; where no image reading was taken, the vowel or dagesh on which two comparison editions agree (vowels confirmed at the page images in a blind sample, 152 of 153; dagesh confirmed at 8,966 of 8,970 letters the reviewer decided).',
     categories:T.categories,sectionNames:['Chapter','Mishnah'],direction:'rtl',isSource:true,isPrimary:false,
     pointingStatus:`Partial: ${stats.pointed} vowel signs, ${markStats.dagesh} dagesh and ${markStats.shin+markStats.sin} shin/sin dots on ${stats.letters} letters; undecided letters stay unpointed`,
     sourcePreservation:'Digital Mishnah characters unchanged; only decided vowel signs inserted; whitespace normalised',
