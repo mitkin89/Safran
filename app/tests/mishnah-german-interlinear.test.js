@@ -21,7 +21,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),v.textHash);
    for(const [ref,u] of Object.entries(v.units)){
     assert.equal(u.groups.map(g=>g.de).join(' '),u.text,title+' '+key+' '+ref);
-    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<u.he.length));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(['Mishnah Berakhot','Mishnah Peah','Pirkei Avot'].includes(title));assert.equal(ref,'1:1');}}
+    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<u.he.length));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(['Mishnah Berakhot','Mishnah Peah','Pirkei Avot'].includes(title));assert(title==='Mishnah Berakhot'?/^1:[1-5]$/.test(ref):ref==='1:1');}}
     units++;
    }
   }
@@ -38,4 +38,21 @@ test('Changed or unavailable local German text never inherits the saved word lin
   current={versionTitle:'German source',textHash:'expected'};assert.equal((await ui.load(title)).versions.hoffmann.rel,'own/test.json');
   current=null;assert.deepEqual((await ui.load(title)).versions,{});
  }finally{global.MISHNAH_GERMAN_CATALOG=old;}
+});
+
+test('Berakhot chapter 1 context review is source-bound and does not erase legal/textual variants',()=>{
+ const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog['Mishnah Berakhot'].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS['Mishnah Berakhot'];
+ const reviews=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/context-review-berakhot-1.json'),'utf8'));assert.equal(reviews.length,10);
+ const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
+ for(const r of reviews){const u=b.versions[r.version].units[r.ref];assert(u.contextReview);assert.equal(hash(JSON.stringify(u.he)),r.sourceHashes.heWordsSha256);assert.equal(hash(u.text),r.sourceHashes.germanMainTextSha256);assert.equal(u.groups.map(g=>g.de).join(' '),u.text);assert(u.groups.every(g=>g.status==='reviewed'||g.status==='uncertain'));}
+ for(const version of ['hoffmann','goldschmidt']){
+  const u=b.versions[version].units['1:1'];assert.equal(u.he[46],'מותרין');
+  const conflict=u.groups.find(g=>g.de.toLowerCase().startsWith('verpflichtet'));assert(conflict);assert.equal(conflict.status,'uncertain');assert.equal(conflict.he.length,0);assert.deepEqual(Array.from(conflict.candidateHe),[46]);assert.match(conflict.note,/Erlaubnis/);
+  const end=b.versions[version].units['1:5'];assert.deepEqual(Array.from(end.he.slice(55)),['העולם','הבא']);assert(end.contextReview.unrenderedHebrew.some(x=>x.he.join(',')==='55,56'&&x.kind==='marginal-addition'));
+  assert(!end.groups.some(g=>g.he.includes(55)||g.he.includes(56)),'No invented German counterpart for Kaufmann addition');
+ }
+ const split=b.versions.hoffmann.units['1:2'];assert(split.groups.some(g=>g.de==='Elieser'&&g.he.join(',')==='10,11'));
+ const kings=b.versions.goldschmidt.units['1:2'];assert.equal(kings.groups.find(g=>g.de==='KÖNIGE').he.join(','),'28');assert(kings.contextReview.unrenderedHebrew.some(x=>x.he.join(',')==='27'));
+ const negative=b.versions.goldschmidt.units['1:4'].groups.find(g=>g.de==='DARF MAN SIE NICHT FORTLASSEN,');assert.equal(negative.he.join(','),'27,28,29,30');
+ const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-data.js'),'utf8'),raw);const original=raw.window.MISHNAH_TEXTCRIT.witnesses.K.units['1:5'];assert(original.annotations.some(a=>a.tag==='add'&&a.attrs.place==='margin-right'&&a.text==='העולם הבא'));
 });

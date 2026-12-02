@@ -1,0 +1,3847 @@
+[
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "מותרין (Kaufmann, Erlaubnis) gegenüber verpflichtet (Übersetzung, Pflicht) bleibt offen. Der Titel Rabbi vor Elieser hat hier kein eigenes Kaufmann-Wort; דבר + hinzugefügtes י ergeben דברי. Die deutschen erklärenden Zusätze bleiben ohne erfundenen Wortanker.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          2,
+          37,
+          89
+        ],
+        "reason": "Akkusativpartikeln ohne eigene deutsche Wortwiedergabe."
+      },
+      {
+        "he": [
+          87
+        ],
+        "reason": "Die restriktive Rahmung אלא wird im deutschen Zweckschluss nicht eigens wiedergegeben."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Von welcher Zeit ab",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "liest man",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "das Schema",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "am Abend?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "Von der Zeit an,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "da die Priester",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "eintreten,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "um",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "von ihrer Hebe",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "zu essen,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "bis",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "zu Ende",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "der ersten",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "Nachtwache.",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "(Dies sind die)",
+        "he": []
+      },
+      {
+        "de": "Worte des",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "Rabbi",
+        "he": []
+      },
+      {
+        "de": "Elieser.",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "Die Weisen",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "sagen:",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "Bis",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "Mitternacht.",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "Gamliel",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "Bis",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "die Morgenröte",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "aufsteigt.",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "Es geschah einst,",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "dass",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "seine Söhne",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "vom Gastmahle",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "zurückkamen,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "und",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "zu ihm",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "sprachen:",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "Wir haben",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "das Schema",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "noch",
+        "he": []
+      },
+      {
+        "de": "nicht",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "gelesen.",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "Er erwiderte",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "ihnen:",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "Wenn",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "die Morgenröte",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "noch",
+        "he": []
+      },
+      {
+        "de": "nicht",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "aufgestiegen,",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "seid Ihr",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "verpflichtet",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          46
+        ],
+        "note": "Kaufmann מותרין bezeichnet Erlaubnis; die Übersetzung verpflichtet folgt hier einer anderen Lesart (חייבין). Keine sinngleiche Wortzuordnung."
+      },
+      {
+        "de": "zu lesen.",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "Und nicht",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "dies",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "allein,",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "sondern",
+        "he": [
+          52
+        ]
+      },
+      {
+        "de": "Alles,",
+        "he": [
+          53
+        ]
+      },
+      {
+        "de": "wobei",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "die Weisen",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "»bis",
+        "he": [
+          56
+        ]
+      },
+      {
+        "de": "Mitternacht«",
+        "he": [
+          57
+        ]
+      },
+      {
+        "de": "gesagt haben,",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "gilt gesetzlich",
+        "he": [
+          58
+        ]
+      },
+      {
+        "de": "bis",
+        "he": [
+          59
+        ]
+      },
+      {
+        "de": "die Morgenröte",
+        "he": [
+          61,
+          62
+        ]
+      },
+      {
+        "de": "aufsteigt.",
+        "he": [
+          60
+        ]
+      },
+      {
+        "de": "Das Aufdampfen",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "des Fettes",
+        "he": [
+          64
+        ]
+      },
+      {
+        "de": "und der Glieder",
+        "he": [
+          65
+        ]
+      },
+      {
+        "de": "gilt gesetzlich",
+        "he": [
+          66
+        ]
+      },
+      {
+        "de": "bis",
+        "he": [
+          67
+        ]
+      },
+      {
+        "de": "die Morgenröte",
+        "he": [
+          69,
+          70
+        ]
+      },
+      {
+        "de": "aufsteigt;",
+        "he": [
+          68
+        ]
+      },
+      {
+        "de": "und Alles",
+        "he": [
+          71
+        ]
+      },
+      {
+        "de": "was",
+        "he": [
+          72
+        ]
+      },
+      {
+        "de": "(von Opfern)",
+        "he": []
+      },
+      {
+        "de": "nur",
+        "he": []
+      },
+      {
+        "de": "an demselben Tage",
+        "he": [
+          73,
+          74
+        ]
+      },
+      {
+        "de": "gegessen werden darf,",
+        "he": [
+          72
+        ]
+      },
+      {
+        "de": "ist gesetzlich gestattet",
+        "he": [
+          75
+        ]
+      },
+      {
+        "de": "bis",
+        "he": [
+          76
+        ]
+      },
+      {
+        "de": "die Morgenröte",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "aufsteigt.",
+        "he": [
+          77
+        ]
+      },
+      {
+        "de": "Wenn",
+        "he": [
+          80
+        ]
+      },
+      {
+        "de": "dem aber",
+        "he": []
+      },
+      {
+        "de": "so ist,",
+        "he": [
+          81
+        ]
+      },
+      {
+        "de": "warum",
+        "he": [
+          82
+        ]
+      },
+      {
+        "de": "sagten",
+        "he": [
+          83
+        ]
+      },
+      {
+        "de": "die Weisen:",
+        "he": [
+          84
+        ]
+      },
+      {
+        "de": "»Bis",
+        "he": [
+          85
+        ]
+      },
+      {
+        "de": "Mitternacht?«",
+        "he": [
+          86
+        ]
+      },
+      {
+        "de": "Um",
+        "he": [
+          88
+        ]
+      },
+      {
+        "de": "die Menschen",
+        "he": [
+          90
+        ]
+      },
+      {
+        "de": "von",
+        "he": [
+          91
+        ]
+      },
+      {
+        "de": "der Übertretung",
+        "he": [
+          92
+        ]
+      },
+      {
+        "de": "fern zu halten.",
+        "he": [
+          88
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "8858492e6232bdc90e86bff5a15139e0f27d63274bbe6025cf2d8983ef626e20",
+      "germanMainTextSha256": "f5dc8ffde0a5a49e36887c604450340062bc871cf534e0b22f482d36ffc47c49"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "Verpflichtet hat gegenüber Kaufmann מותרין keine sinngleiche Entsprechung und bleibt ausdrücklich offen. R. vor Eliezer und das zusätzliche SAGTEN SIE DIES sind im Kaufmann-Wortlaut nicht eigens vorhanden. Die deutsche uneingeleitete Bedingung IST … SO entspricht der אם-Konstruktion; UND ist nicht mit כל gleichgesetzt.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          2,
+          37,
+          89
+        ],
+        "reason": "Akkusativpartikeln ohne eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          87
+        ],
+        "reason": "אלא wird im Zweckschluss nicht gesondert ausgedrückt."
+      },
+      {
+        "he": [
+          71
+        ],
+        "reason": "כל wird in Goldschmidts generischem Relativsatz nicht durch ein eigenes ALLES wiedergegeben; UND ist kein Gegenstück zu כל."
+      }
+    ],
+    "groups": [
+      {
+        "de": "VON WANN AN",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "LIEST MAN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DAS ŠEMA͑",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "AM A͑BEND?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      },
+      {
+        "de": "VON DER STUNDE AN,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DA DIE PRIESTER",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "EINTRETEN,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "VON IHRER HEBE",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "ZU ESSEN,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "ZUM SCHLUSS",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "DER ERSTEN",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "NACHTWACHE",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      },
+      {
+        "de": "SO",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "R.",
+        "he": []
+      },
+      {
+        "de": "ELIE͑ZER.",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DIE WEISEN",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "SAGEN,",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "MITTERNACHT;",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "GAMLIÉL",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "DIE MORGENRÖTE",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "AUFSTEIGT.",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "EINST",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "KAMEN",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "SEINE SÖHNE",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "VOM GASTMAHL",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "UND SPRACHEN",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "ZU IHM:",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "WIR HABEN",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "[NOCH]",
+        "he": []
+      },
+      {
+        "de": "DAS ŠEMA͑",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "GELESEN.",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "DA SPRACH ER",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "ZU IHNEN:",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "IST",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "DIE MORGENRÖTE",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "NOCH",
+        "he": []
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "AUFGESTIEGEN,",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "SO",
+        "he": []
+      },
+      {
+        "de": "SEID IHR",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "ZU LESEN",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "VERPFLICHTET.",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          46
+        ],
+        "note": "Kaufmann מותרין bezeichnet Erlaubnis; die Übersetzung verpflichtet folgt hier einer anderen Lesart (חייבין). Keine sinngleiche Wortzuordnung."
+      },
+      {
+        "de": "UND NICHT",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "NUR",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "DIESBEZÜGLICH",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "SAGTEN SIE DIES,",
+        "he": []
+      },
+      {
+        "de": "SONDERN",
+        "he": [
+          52
+        ]
+      },
+      {
+        "de": "VON ALLEM,",
+        "he": [
+          53
+        ]
+      },
+      {
+        "de": "WORÜBER",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "DIE WEISEN",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "SAGTEN,",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "[ES HABE ZEIT]",
+        "he": []
+      },
+      {
+        "de": "BIS",
+        "he": [
+          56
+        ]
+      },
+      {
+        "de": "MITTERNACHT,",
+        "he": [
+          57
+        ]
+      },
+      {
+        "de": "GILT DAS GEBOT,",
+        "he": [
+          58
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          59
+        ]
+      },
+      {
+        "de": "DIE MORGENRÖTE",
+        "he": [
+          61,
+          62
+        ]
+      },
+      {
+        "de": "AUFSTEIGT.",
+        "he": [
+          60
+        ]
+      },
+      {
+        "de": "DAS GEBOT",
+        "he": [
+          66
+        ]
+      },
+      {
+        "de": "DER AUFRÄUCHERUNG",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "DES FETTES",
+        "he": [
+          64
+        ]
+      },
+      {
+        "de": "UND DER GLIEDER",
+        "he": [
+          65
+        ]
+      },
+      {
+        "de": "REICHT,",
+        "he": [
+          66
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          67
+        ]
+      },
+      {
+        "de": "DIE MORGENRÖTE",
+        "he": [
+          69,
+          70
+        ]
+      },
+      {
+        "de": "AUFSTEIGT,",
+        "he": [
+          68
+        ]
+      },
+      {
+        "de": "UND",
+        "he": []
+      },
+      {
+        "de": "DAS GEBOT",
+        "he": [
+          75
+        ]
+      },
+      {
+        "de": "DESSEN, WAS",
+        "he": [
+          72
+        ]
+      },
+      {
+        "de": "AN EINEM TAGE",
+        "he": [
+          73,
+          74
+        ]
+      },
+      {
+        "de": "GEGESSEN WERDEN SOLL,",
+        "he": [
+          72
+        ]
+      },
+      {
+        "de": "REICHT,",
+        "he": [
+          75
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          76
+        ]
+      },
+      {
+        "de": "DIE MORGENRÖTE",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "AUFSTEIGT.",
+        "he": [
+          77
+        ]
+      },
+      {
+        "de": "WARUM",
+        "he": [
+          82
+        ]
+      },
+      {
+        "de": "SAGTEN",
+        "he": [
+          83
+        ]
+      },
+      {
+        "de": "DIE WEISEN,",
+        "he": [
+          84
+        ]
+      },
+      {
+        "de": "WENN DEM SO IST:",
+        "he": [
+          80,
+          81
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          85
+        ]
+      },
+      {
+        "de": "MITTERNACHT?",
+        "he": [
+          86
+        ]
+      },
+      {
+        "de": "UM",
+        "he": [
+          88
+        ]
+      },
+      {
+        "de": "DEN MENSCHEN",
+        "he": [
+          90
+        ]
+      },
+      {
+        "de": "VON",
+        "he": [
+          91
+        ]
+      },
+      {
+        "de": "DER ÜBERTRETUNG",
+        "he": [
+          92
+        ]
+      },
+      {
+        "de": "FERNZUHALTEN.",
+        "he": [
+          88
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "8858492e6232bdc90e86bff5a15139e0f27d63274bbe6025cf2d8983ef626e20",
+      "germanMainTextSha256": "2fa4ac3684a9e5d1cdb1ec5cc106004f8edbf8102f14fe559d766ddaee9281e2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "כרתן entspricht lauchgrün. Der Eigenname אליע + ז׳ bleibt als geteiltes Kaufmann-Quellwort mit beiden Indizes erhalten. Die erläuternden Leseanweisungen sind deutsche Ergänzungen.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          2
+        ],
+        "reason": "Akkusativpartikel ohne eigenes deutsches Wort."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Von welcher Zeit ab",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "liest man",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "das Schema",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "am Morgen?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "Sobald man",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "zwischen",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "himmelblau",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und weiß",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "unterscheiden kann;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "Elieser",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Zwischen",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "himmelblau",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "und lauchgrün;",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "(und beendet das Lesen)",
+        "he": []
+      },
+      {
+        "de": "bis",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "die Sonne",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "hervorstrahlt.",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "R.Josua",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "Bis",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "drei",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "Stunden;",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "denn so",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "ist die Sitte",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "der Fürsten,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "erst",
+        "he": []
+      },
+      {
+        "de": "um drei",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "Stunden",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "aufzustehen",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "—",
+        "he": []
+      },
+      {
+        "de": "wer",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "von der Zeit an und weiter",
+        "he": [
+          33,
+          34
+        ]
+      },
+      {
+        "de": "(das Schema)",
+        "he": []
+      },
+      {
+        "de": "liest,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "büsst nichts ein,",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "wie Jeder",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "der",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "im Gesetze",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "liest.",
+        "he": [
+          39
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "cfa061824ece54bdb63fbaed4531efc8d3ee9b0670bbd7e34294c15e0afeae8f",
+      "germanMainTextSha256": "c6fe84cba252272b8e503b14663496372db4c7822a84e32f0ac62a6a15ed40a3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "Die deutschen Sammelwörter SONNENAUFGANG (הנץ החמה) und KÖNIGE (בני מלכין) erhalten mehrere Quellwortanker. Die hinzugefügte Schlussanweisung MAN BEENDE ES steht ohne behauptetes Einzelwortgegenstück. KÖNIGE ist keine vollständige Wiedergabe von בני מלכין (Königssöhne); בני bleibt gesondert sichtbar.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          2
+        ],
+        "reason": "Akkusativpartikel ohne eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          27
+        ],
+        "reason": "Kaufmann בני (Söhne) hat in Goldschmidts KÖNIGE keine eigene Wiedergabe. KÖNIGE ist nur an מלכין gebunden."
+      }
+    ],
+    "groups": [
+      {
+        "de": "VON WANN AN",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "LIEST MAN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DAS ŠEMA͑",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "AM MORGEN?",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      },
+      {
+        "de": "SOBALD MAN",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "ZWISCHEN",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "PURPURBLAU",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "UND WEISS",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "UNTERSCHEIDEN KANN;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "ELIE͑ZER",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ZWISCHEN",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "PURPURBLAU",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "UND LAUCHGRÜN.",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "MAN BEENDE ES",
+        "he": []
+      },
+      {
+        "de": "BIS",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "SONNENAUFGANG;",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "JEHOŠUA͑",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "DREI",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "STUNDEN,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "DENN",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "KÖNIGE",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "PFLEGEN",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "IN DER DRITTEN STUNDE",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "AUFZUSTEHEN.",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "WER",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "VON DA AB",
+        "he": [
+          33,
+          34
+        ]
+      },
+      {
+        "de": "LIEST,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "HAT",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "NICHTS",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "VERLOREN,",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "ALS WENN JEMAND",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "IN DER TORA",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "LIEST.",
+        "he": [
+          39
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "cfa061824ece54bdb63fbaed4531efc8d3ee9b0670bbd7e34294c15e0afeae8f",
+      "germanMainTextSha256": "f265bfe29c2239ea7255dfa4ed4c1ba594a06a40e9ea6e84ae6bc1056309503e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "וס + יכנתי bilden die geteilte Form וסיכנתי; das deutsche Idiom brachte mich in Lebensgefahr wird mit beiden Teilen und בעצמי verbunden. Niederlegen/stehen sind hier Positionen beim Schema, nicht Gebetszeiten für andere Gebete.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Die Schule des",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "Schammai",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "lehrt:",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "Am Abend",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "soll Jeder",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "liegend",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "lesen",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und am Morgen",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "stehend,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "denn es heisst:",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "»Wenn du dich niederlegst",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "und wenn du aufstehst.«",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Die Schule des",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "Hillel",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "aber",
+        "he": []
+      },
+      {
+        "de": "lehrt:",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "Jedermann",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "lese",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "nach seiner Weise",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "(nach Belieben)",
+        "he": []
+      },
+      {
+        "de": "denn es heisst",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "auch:",
+        "he": []
+      },
+      {
+        "de": "»Wenn du",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "auf dem Wege",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "gehst.«",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "Wenn dem so ist,",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "warum",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "heisst es",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "denn",
+        "he": []
+      },
+      {
+        "de": "»und wenn du dich niederlegst",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "und wenn du aufstehst«?",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "Allein",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "(dies will sagen)",
+        "he": []
+      },
+      {
+        "de": "»zur Zeit,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "wenn",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "Menschen",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "zu liegen",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "pflegen",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "und zur Zeit",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "wenn",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "sie",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "aufzustehen",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "pflegen.«",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "—",
+        "he": []
+      },
+      {
+        "de": "R.",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "Tarphon",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "erzählte:",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "Ich",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "befand mich",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "einst",
+        "he": []
+      },
+      {
+        "de": "auf dem Wege,",
+        "he": [
+          46
+        ]
+      },
+      {
+        "de": "und legte mich nieder,",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "um",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "nach dem Ausspruch",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "der Schule",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "Schammai’s",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "zu lesen,",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "brachte mich aber in Lebensgefahr",
+        "he": [
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "de": "durch",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "Räuber.",
+        "he": [
+          56
+        ]
+      },
+      {
+        "de": "Man erwiederte",
+        "he": [
+          57
+        ]
+      },
+      {
+        "de": "ihm:",
+        "he": [
+          58
+        ]
+      },
+      {
+        "de": "Du warst",
+        "he": [
+          60
+        ]
+      },
+      {
+        "de": "wert",
+        "he": [
+          59
+        ]
+      },
+      {
+        "de": "dein Leben",
+        "he": [
+          62
+        ]
+      },
+      {
+        "de": "zu verwirken,",
+        "he": [
+          61
+        ]
+      },
+      {
+        "de": "weil du",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "den Ausspruch",
+        "he": [
+          65
+        ]
+      },
+      {
+        "de": "der Schule",
+        "he": [
+          66
+        ]
+      },
+      {
+        "de": "Hillel’s",
+        "he": [
+          67
+        ]
+      },
+      {
+        "de": "übertratest.",
+        "he": [
+          63,
+          64
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "eeca7a3e369a6347071c37da316994b1a3e05844ce7abd1b8e776c1c377df77a",
+      "germanMainTextSha256": "727bd8f9807caa482978b0d55bd12f0b2ca02dddf64b716f24f9d4251ed603f9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "Goldschmidt paraphrasiert כדאי היתה לחוב בעצמך mit verdient, selber Schuld über dich zu bringen. Das ergänzte DAS ŠEMA wird nicht an eine im Kaufmann-Abschnitt fehlende Zeichenfolge gebunden.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          4,
+          5
+        ],
+        "reason": "כל אדם steckt sinngemäß im generischen MAN; keine zweite eigenständige deutsche Wortgruppe."
+      },
+      {
+        "he": [
+          29
+        ],
+        "reason": "אלא ist in der deutschen Antwortstruktur enthalten, nicht als eigenes SONDERN ausgedrückt."
+      }
+    ],
+    "groups": [
+      {
+        "de": "DIE SCHULE",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "ŠAMMAJS",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "AM ABEND",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "LESE MAN",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "[DAS ŠEMA͑]",
+        "he": []
+      },
+      {
+        "de": "ANGELEHNT,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND AM MORGEN",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "STEHE MAN,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "DENN ES HEISST:",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "wenn du dich niederlegst",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "und wenn du aufstehst;",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "DIE SCHULE",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "HILLELS",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "JEDER",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "LESE",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "AUF SEINE WEISE,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "DENN ES HEISST:",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "wenn du",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "auf dem Wege",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "gehst.",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "WIESO",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "ABER",
+        "he": []
+      },
+      {
+        "de": "HEISST ES",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DEMNACH:",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "wenn du dich niederlegst",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "und wenn du aufstehst?",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "–",
+        "he": []
+      },
+      {
+        "de": "ZUR STUNDE,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "DA",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "DIE MENSCHEN",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "SICH NIEDERLEGEN,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "UND ZUR STUNDE,",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "DA",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "DIE MENSCHEN",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "AUFSTEHEN.",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "TRYPHON",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "ERZÄHLTE:",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "EINST",
+        "he": []
+      },
+      {
+        "de": "BEFAND",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "ICH",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "MICH",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "UNTERWEGS",
+        "he": [
+          46
+        ]
+      },
+      {
+        "de": "UND LEHNTE MICH AN,",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "UM",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "DAS ŠEMA͑",
+        "he": []
+      },
+      {
+        "de": "NACH DER ANSICHT",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "DER SCHULE",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "ŠAMMAJS",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "ZU LESEN;",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "ICH SETZTE MICH DER GEFAHR AUS,",
+        "he": [
+          52,
+          53,
+          54
+        ]
+      },
+      {
+        "de": "WEGEN",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "DER RÄUBER.",
+        "he": [
+          56
+        ]
+      },
+      {
+        "de": "MAN ERWIDERTE",
+        "he": [
+          57
+        ]
+      },
+      {
+        "de": "IHM:",
+        "he": [
+          58
+        ]
+      },
+      {
+        "de": "DU HAST ES VERDIENT,",
+        "he": [
+          59,
+          60
+        ]
+      },
+      {
+        "de": "SELBER",
+        "he": [
+          62
+        ]
+      },
+      {
+        "de": "SCHULD",
+        "he": [
+          61
+        ]
+      },
+      {
+        "de": "ÜBER DICH",
+        "he": [
+          62
+        ]
+      },
+      {
+        "de": "ZU BRINGEN,",
+        "he": [
+          61
+        ]
+      },
+      {
+        "de": "WEIL DU",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "DIE WORTE",
+        "he": [
+          65
+        ]
+      },
+      {
+        "de": "DER SCHULE",
+        "he": [
+          66
+        ]
+      },
+      {
+        "de": "HILLELS",
+        "he": [
+          67
+        ]
+      },
+      {
+        "de": "ÜBERTRETEN HAST.",
+        "he": [
+          63,
+          64
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "eeca7a3e369a6347071c37da316994b1a3e05844ce7abd1b8e776c1c377df77a",
+      "germanMainTextSha256": "158b783574733918c5ce99f5e962ff3804837105b3a92be8602eb27aadaed975"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "לחתום meint die abschließende Segensformel, nicht eine Unterschrift. Die zweite deutsche Wo-Konstruktion entfaltet die elliptische hebräische Folge לקצר אינו רשיי להאריך. Die dabei ergänzten Einleitungswörter sind nicht zusätzliche Kaufmann-Wörter.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Am Morgen",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "spricht man",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "zwei",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "Segenssprüche",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "voran",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "und einen",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "nachher;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "und Abends",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "spricht man",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "zwei",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "Segenssprüche",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "voran,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und zwei",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "nachher:",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "Eine",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "lange",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "und eine",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "kurze",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "(Benediktion).",
+        "he": []
+      },
+      {
+        "de": "Wo",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "man festgesetzt hat",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "eine lange",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "(zu sprechen),",
+        "he": []
+      },
+      {
+        "de": "ist keiner befugt",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "abzukürzen,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "und",
+        "he": []
+      },
+      {
+        "de": "wo",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "eine kurze",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "fest steht,",
+        "he": []
+      },
+      {
+        "de": "ist keiner befugt",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "zu verlängern ;",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "(wo festgesetzt ist)",
+        "he": []
+      },
+      {
+        "de": "eine Schlussformel zu beten,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "ist keiner befugt",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "die Schlussformel auszulassen,",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "wo aber",
+        "he": []
+      },
+      {
+        "de": "keine Schlussformel sein soll,",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "ist keiner befugt,",
+        "he": [
+          33,
+          34
+        ]
+      },
+      {
+        "de": "eine Schlussformel anzubringen.",
+        "he": [
+          35
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "f783ce7d6229a599f461a310f708ad8a07e74a85986ac4152e64b6af745d01cf",
+      "germanMainTextSha256": "7cd738092da1d632907b3f4cbd45505062c6ede48a70b8f6fb9e0b9352286d4a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "Der Quellfehler SEGENSSPRUGH bleibt erhalten. Die deutschen Wiederholungen WO/ANGEORDNET HABEN ergänzen die Ellipse des Kaufmann-Wortlauts; keine neuen hebräischen Tokens werden erzeugt. Die negierten Erlaubniskonstruktionen bleiben als ganze Wortgruppen verbunden, damit DARF MAN nicht isoliert dem negativen אינו רשיי gleichgesetzt wird.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "AM MORGEN",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "SPRECHE MAN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "ZWEI",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "SEGENSSPRÜCHE",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "VORHER",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "UND EINEN",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "NACHHER;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "AM ABEND",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "SPRECHE MAN",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "ZWEI",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "VORHER",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UND ZWEI",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "NACHHER,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "EINEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "LÄNGEREN",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "UND EINEN",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "KÜRZEREN.",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "WO",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "SIE",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "EINEN LANGEN SEGENSSPRUGH",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "ANGEORDNET HABEN,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "DARF MAN NICHT",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "KÜRZEN,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "UND",
+        "he": []
+      },
+      {
+        "de": "WO SIE",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "EINEN KURZEN",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "ANGEORDNET HABEN,",
+        "he": []
+      },
+      {
+        "de": "DARF MAN NICHT",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "VERLÄNGERN;",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "WO",
+        "he": []
+      },
+      {
+        "de": "DIE SCHLUSSFORMEL ZU SPRECHEN,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DARF MAN SIE NICHT FORTLASSEN,",
+        "he": [
+          27,
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "de": "WO",
+        "he": []
+      },
+      {
+        "de": "DIE SCHLUSSFORMEL NICHT ZU SPRECHEN,",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "DARF MAN SIE NICHT HINZUFÜGEN.",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "f783ce7d6229a599f461a310f708ad8a07e74a85986ac4152e64b6af745d01cf",
+      "germanMainTextSha256": "9ddc6136bb7fafa130be98dbce067bc15f20244ce78d90a057dfc6c5e392428c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "Die Übersetzung deutet זכיתי mit beweisen können und כבן mit beinah … alt; diese historischen Deutungen bleiben Wortzuordnungen zu ihrer tatsächlichen Quelle. Die Kaufmann-Transkription kennzeichnet העולם הבא am Schluss als Randnachtrag (add, margin-right); beide deutschen Fassungen haben dafür kein Gegenstück.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          27,
+          52
+        ],
+        "reason": "Akkusativpartikeln ohne eigenes deutsches Wort."
+      },
+      {
+        "he": [
+          55,
+          56
+        ],
+        "reason": "Randnachtrag העולם הבא (Digital Mishnah: add, place=margin-right); in dieser deutschen Fassung nicht wiedergegeben. Nicht als unmarkierter Haupttext behandeln.",
+        "kind": "marginal-addition"
+      }
+    ],
+    "groups": [
+      {
+        "de": "Man gedenke",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "des Auszuges",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "aus Ägypten",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "auch in der Nachtzeit.",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Elasar",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ben",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "Asarjah",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "sprach:",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "Ich bin jetzt",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "beinah",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "siebzig",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Jahre",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "alt",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "und habe nicht",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "beweisen können,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "dass die Stelle",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "vom Auszuge",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "aus Ägypten",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "auch Nachts",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "zu sagen",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "Pflicht sei,",
+        "he": []
+      },
+      {
+        "de": "bis",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "Ben Soma",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "es aus der Schrift herleitete,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "nämlich es heisst:",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "(Deut. 16,3)",
+        "he": []
+      },
+      {
+        "de": "»Damit",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "du gedenkest",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "des Tages",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "deines Auszuges",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "aus Ägypten",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "alle",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "Tage",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "deines Lebens«;",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "»Die Tage",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "deines Lebens«,",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "(würde bedeuten)",
+        "he": []
+      },
+      {
+        "de": "»die Tage,«",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "»alle",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "Tage",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "deines Lebens,«",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "—",
+        "he": []
+      },
+      {
+        "de": "auch die Nächte.",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "Die Weisen aber",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "erklären:",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "»Die Tage",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "deines Lebens«,",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "würde bedeuten:",
+        "he": []
+      },
+      {
+        "de": "Diese Welt.",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "»Alle",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "Tage",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "deines Lebens«,",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "setze hinzu,",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "auch die Zeiten",
+        "he": [
+          53
+        ]
+      },
+      {
+        "de": "des Messias.",
+        "he": [
+          54
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "de6f803821c00f1aa30fa59dd235b5a5a87bea4ce44b42d9aea08b669e329cf5",
+      "germanMainTextSha256": "379ec9f30d0171573d4f6aaf78ffc8e5e5d3f7a213f15afb19238e731a39c570"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceEvidence": [
+      {
+        "he": [
+          55,
+          56
+        ],
+        "annotation": {
+          "tag": "add",
+          "attrs": {
+            "type": "add",
+            "rend": "notSpecified",
+            "place": "margin-right"
+          }
+        },
+        "scope": "Digital Mishnah Kaufmann transcription; no new manuscript image review claimed"
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Berakhot",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Entire German main text checked against the unchanged Kaufmann word sequence; translation differences and additions retained.",
+    "note": "זכיתי wird mit durchsetzen, שתאמר mit lese wiedergegeben. Der zweimalige Beweisgang bleibt an den jeweiligen Wiederholungen von ימי חייך gebunden. העולם הבא steht in der Kaufmann-Transkription als Randnachtrag (add, margin-right), ohne deutsche Wiedergabe in Goldschmidt.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          27,
+          52
+        ],
+        "reason": "Akkusativpartikeln ohne eigene deutsche Wortwiedergabe."
+      },
+      {
+        "he": [
+          55,
+          56
+        ],
+        "reason": "Randnachtrag העולם הבא (Digital Mishnah: add, place=margin-right); in dieser deutschen Fassung nicht wiedergegeben. Nicht als unmarkierter Haupttext behandeln.",
+        "kind": "marginal-addition"
+      }
+    ],
+    "groups": [
+      {
+        "de": "MAN ERWÄHNE",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DEN AUSZUG",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "AUS MIÇRAJIM",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "[AUCH]",
+        "he": []
+      },
+      {
+        "de": "NACHTS.",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "R.",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "ELEA͑ZAR",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "B.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "A͑ZARJA",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "SPRACH:",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "ICH BIN BEREITS",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "WIE EIN",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "SIEBZIGJÄHRIGER,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "DENNNOCH",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "KONNTE ICH",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "[MEINE ANSICHT]",
+        "he": []
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "DURCHSETZEN,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "DASS MAN",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DEN [ABSCHNITT VOM]",
+        "he": []
+      },
+      {
+        "de": "AUSZUG",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "AUS MIÇRAJIM",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "AUCH",
+        "he": []
+      },
+      {
+        "de": "NACHTS",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "LESE;",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "BIS",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "BEN ZOMA",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "KAM UND",
+        "he": []
+      },
+      {
+        "de": "DIES AUS DER SCHRIFT DEUTETE.",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "ES HEISST:",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "damit du",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "des Tages",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "deines Auszuges",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "aus Miçrajim",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "alle",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "Tage",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "deines Lebens",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "gedenkest;",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DIE TAGE",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "DEINES LEBENS,",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "DAS SIND",
+        "he": []
+      },
+      {
+        "de": "DIE TAGE,",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "ALLE",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "TAGE",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "DEINES LEBENS,",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "DAS SIND",
+        "he": []
+      },
+      {
+        "de": "DIE NÄCHTE.",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "DIE WEISEN ABER",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "SAGEN:",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "DIE TAGE",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "DEINES LEBENS,",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "DAS IST",
+        "he": []
+      },
+      {
+        "de": "DIESE WELT;",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "ALLE",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "TAGE",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "DEINES LEBENS,",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "DIES SCHLIESST",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "DIE MESSIANISCHEN TAGE",
+        "he": [
+          53,
+          54
+        ]
+      },
+      {
+        "de": "EIN.",
+        "he": [
+          51
+        ]
+      }
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "de6f803821c00f1aa30fa59dd235b5a5a87bea4ce44b42d9aea08b669e329cf5",
+      "germanMainTextSha256": "1073933b1d2d7c99d8946acb24ef5128cd4a5fa8ed2d0f1ceec2da91fdaebc33"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceEvidence": [
+      {
+        "he": [
+          55,
+          56
+        ],
+        "annotation": {
+          "tag": "add",
+          "attrs": {
+            "type": "add",
+            "rend": "notSpecified",
+            "place": "margin-right"
+          }
+        },
+        "scope": "Digital Mishnah Kaufmann transcription; no new manuscript image review claimed"
+      }
+    ]
+  }
+]

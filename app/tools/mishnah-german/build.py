@@ -93,7 +93,8 @@ for h,words in SEEDS.items():seed[he(h)]={d for w in words.split() for d in stem
 seed.setdefault(he('גמליאל'),set()).update(stems.get(stem('gamliel'),set()))
 # Context-distinct anchors; no sequential one-to-one pairing to fill gaps.
 bybook=collections.defaultdict(lambda:collections.defaultdict(dict));stats=collections.Counter()
-reviews={(x['title'],x['version'],x['ref']):x for x in json.load(open(P/'reviewed-prefixes.json'))}
+reviewFiles=[P/'reviewed-prefixes.json',*sorted(P.glob('context-review-*.json'))]
+reviews={(x['title'],x['version'],x['ref']):x for f in reviewFiles for x in json.load(open(f))}
 hCounts=collections.Counter(h for hs,_,_,_ in samples for h in hs)
 for r in records:
  hs,ds=r['hs'],r['ds'];groups=[]
@@ -128,10 +129,13 @@ for r in records:
     g['he']=groups[k]['he'][:];g['status']='machine';g['confidence']=groups[k]['confidence'];break
  review=reviews.get((r['book']['title'],r['key'],r['ref']))
  if review:
+  hashes=review['sourceHashes']
+  assert hashes['heWordsSha256']==hashlib.sha256(json.dumps(r['book']['units'][r['ref']]['words'],ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'Reviewed Hebrew source changed'
+  assert hashes['germanMainTextSha256']==hashlib.sha256(r['text'].encode()).hexdigest(),'Reviewed German source changed'
   prefix=' '.join(g['de'] for g in review['groups']);assert r['text']==prefix if review.get('fullUnit') else r['text'].startswith(prefix+' ')
   n=len(prefix.split());replacement=[]
   for g in review['groups']:
-   assert all(0<=i<len(hs) for i in g['he']);replacement.append({**g,'status':'reviewed','confidence':1.})
+   assert all(0<=i<len(hs) for i in g['he']);replacement.append({**g,'status':g.get('status','reviewed'),'confidence':0. if g.get('status')=='uncertain' else 1.})
   groups=replacement+groups[n:]
  # Adjacent German words with one shared anchor form a single displayed phrase.
  merged=[]
@@ -141,6 +145,8 @@ for r in records:
   else:merged.append(g)
  assert ' '.join(x['de'] for x in merged)==r['text']
  unit={'text':r['text'],'he':r['book']['units'].get(r['ref'],{}).get('words',[]),'groups':merged,'status':'machine' if hs else 'missing-hebrew-unit','reviewNote':review.get('note','') if review else ''}
+ if review and review.get('fullUnit'):
+  unit['status']='context-reviewed';unit['contextReview']={k:review[k] for k in ['reviewer','reviewedOn','scope','sourceHashes']};unit['contextReview']['unrenderedHebrew']=review.get('unrenderedHebrew',[])
  bybook[r['book']['title']][r['key']][r['ref']]=unit
  stats['germanWords']+=len(groups);stats['mappedGermanWords']+=sum(bool(g['he']) for g in groups);stats['units']+=1
 OUT=ROOT/'mishnah-german';OUT.mkdir(exist_ok=True);catalog={};summary={}
@@ -148,8 +154,8 @@ for b in corpus:
  versions={}
  for key,v in b['versions'].items():
   units=bybook[b['title']][key];versions[key]={k:v[k] for k in ['rel','versionTitle','label','textHash']};versions[key]['units']=units
-  summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
- data={'title':b['title'],'witnessSha256':b['witnessSha256'],'versions':versions,'method':'Position-aware lexical probabilities with Safran Mishnah gloss candidates and own lexical seeds; all automatic, not context-reviewed.'}
+  summary.setdefault(key,collections.Counter()).update(books=1,units=len(units),contextReviewedUnits=sum(bool(u.get('contextReview')) for u in units.values()),reviewedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['status']=='reviewed') for u in units.values()),germanWords=sum(len(u['text'].split()) for u in units.values()),mappedGermanWords=sum(sum(len(g['de'].split()) for g in u['groups'] if g['he']) for u in units.values()))
+ data={'title':b['title'],'witnessSha256':b['witnessSha256'],'versions':versions,'method':'Position-aware lexical probabilities with Safran Mishnah gloss candidates and own lexical seeds; automatic candidates and explicitly source-bound context reviews; group status is authoritative.'}
  (OUT/(b['slug']+'.js')).write_text('window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+json.dumps(b['title'])+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
  catalog[b['title']]={'file':'mishnah-german/'+b['slug']+'.js','versions':{k:{kk:vv for kk,vv in v.items() if kk!='units'} for k,v in versions.items()}}
 (ROOT/'mishnah-german-catalog.js').write_text('window.MISHNAH_GERMAN_CATALOG='+json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+';\n')

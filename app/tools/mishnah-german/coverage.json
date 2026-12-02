@@ -2,15 +2,17 @@
   "hoffmann": {
     "books": 63,
     "units": 4181,
-    "reviewedGermanWords": 145,
+    "contextReviewedUnits": 7,
     "germanWords": 362528,
-    "mappedGermanWords": 148948
+    "mappedGermanWords": 149189,
+    "reviewedGermanWords": 651
   },
   "goldschmidt": {
     "books": 37,
     "units": 2220,
-    "reviewedGermanWords": 30,
+    "contextReviewedUnits": 5,
     "germanWords": 186226,
-    "mappedGermanWords": 71578
+    "mappedGermanWords": 71776,
+    "reviewedGermanWords": 504
   }
 }

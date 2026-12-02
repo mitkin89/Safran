@@ -3,6 +3,9 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 module.exports=async({js,waitFor,book,win})=>{
  await book('Mishnah Berakhot');await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'German Mishnah word proposals');
  assert(await js("document.querySelector('#rOut .mgi-grid').textContent.includes('Schema')"));
+ assert(await js("document.querySelectorAll('#rOut .mgi-context-review').length>=10"),'both German chapter-one reviews shown');
+ assert(await js("![...document.querySelector('#rOut .mgi-grid').querySelectorAll('.mgi-piece')].some(g=>/verpflichtet/i.test(g.textContent))"),'permission is not linked as obligation');
+ assert(await js("document.querySelector('#rOut').textContent.includes('Erlaubnis')&&document.querySelector('#rOut').textContent.includes('Randnachtrag')"),'context reasons remain visible in details');
  // Keep one image-pointed Hebrew edition for the interlinear reading layout.
  for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
  assert(await js("document.querySelectorAll('#rOut .mgi-grid .mgi-label').length>=2"));

@@ -44,7 +44,7 @@ function create(host){
    if(!u)continue;
    if(!compatible(u.he,unit.words)){notice(v.label+': anderer hebräischer Wortstand; keine Wortzuordnung übernommen.');continue;}
    versions.push([k,v,u]);
-   const label=document.createElement('div');label.className='mci-cell mgi-label';label.textContent=v.label;label.title=v.versionTitle;labels.append(label);
+   const label=document.createElement('div');label.className='mci-cell mgi-label';label.textContent=v.label;label.title=v.versionTitle+(u.contextReview?' · Im Kontext geprüft; abweichende Lesarten gesondert ausgewiesen':'');labels.append(label);
    for(const column of columns){
     const base=column.firstElementChild,indices=[...base.querySelectorAll('[data-vocalized-word],[data-tc-mishnah-word]')].map(w=>Number((w.dataset.vocalizedWord||w.dataset.tcMishnahWord).split('|')[1]));
     const row=document.createElement('div');row.className='mci-cell mgi-cell';row.lang='de';row.dir='ltr';
@@ -57,9 +57,15 @@ function create(host){
    }
    const open=u.groups.filter(g=>!g.he.length&&g.status!=='reviewed');const additions=u.groups.filter(g=>!g.he.length&&g.status==='reviewed');
    if(additions.length){const p=document.createElement('p');p.className='mgi-open';p.dir='ltr';p.lang='de';p.textContent=v.label+' · Ohne einzelne hebräische Entsprechung: '+additions.map(g=>g.de).join(' … ');txt.append(p);}
-   if(open.length){const details=document.createElement('details');details.className='mgi-open';const summary=document.createElement('summary');summary.textContent=v.label+' · Noch nicht zugeordnete Wörter ('+open.reduce((n,g)=>n+g.de.split(/\s+/).length,0)+')';const text=document.createElement('p');text.lang='de';text.dir='ltr';text.textContent=open.map(g=>g.de).join(' … ');details.append(summary,text);txt.append(details);}
+   if(open.length){const details=document.createElement('details');details.className='mgi-open';const summary=document.createElement('summary');summary.textContent=v.label+' · Noch nicht zugeordnete Wörter ('+open.reduce((n,g)=>n+g.de.split(/\s+/).length,0)+')';const text=document.createElement('p');text.lang='de';text.dir='ltr';text.textContent=open.map(g=>g.de+(g.note?' — '+g.note:'')).join(' … ');details.append(summary,text);txt.append(details);}
   }
-  if(versions.length){grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;notice('Deutsch: vorläufige Wortzuordnung · punktierte Unterstreichung = maschineller Vorschlag.');}
+  for(const [k,v,u]of versions)if(u.contextReview){
+   const details=document.createElement('details');details.className='mgi-open mgi-context-review';const summary=document.createElement('summary');summary.textContent=v.label+' · Kontextbefund';details.append(summary);
+   if(u.reviewNote){const p=document.createElement('p');p.textContent=u.reviewNote;details.append(p);}
+   for(const item of u.contextReview.unrenderedHebrew||[]){const p=document.createElement('p');p.textContent=item.he.map(i=>u.he[i]).join(' ')+' — '+item.reason;details.append(p);}
+   txt.append(details);
+  }
+  if(versions.length){grid.classList.add('mgi-grid');grid.dataset.mgiRef=ref;notice(versions.every(([,v,u])=>u.contextReview)?'Deutsch: im Kontext geprüft · abweichende Lesarten und Übersetzerzusätze sind gesondert ausgewiesen.':'Deutsch: vorläufige Wortzuordnung · punktierte Unterstreichung = maschineller Vorschlag.');}
  }
  function syncRows(grid){
   if(!grid.classList.contains('mgi-grid'))return;

@@ -89,7 +89,13 @@
           12
         ]
       }
-    ]
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "8858492e6232bdc90e86bff5a15139e0f27d63274bbe6025cf2d8983ef626e20",
+      "germanMainTextSha256": "f5dc8ffde0a5a49e36887c604450340062bc871cf534e0b22f482d36ffc47c49"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
   },
   {
     "title": "Mishnah Berakhot",
@@ -183,7 +189,13 @@
         "de": "–",
         "he": []
       }
-    ]
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "8858492e6232bdc90e86bff5a15139e0f27d63274bbe6025cf2d8983ef626e20",
+      "germanMainTextSha256": "2fa4ac3684a9e5d1cdb1ec5cc106004f8edbf8102f14fe559d766ddaee9281e2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
   },
   {
     "title": "Mishnah Peah",
@@ -385,7 +397,13 @@
           37
         ]
       }
-    ]
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "6a9bed736aac9cf9c216ed3699e0d4f1582e48b4f428924e489cffeedaf5b6f2",
+      "germanMainTextSha256": "998e8610698a6ed1986cde9b4227d361b8b229cdba57ee502fc8146f8ef170b9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
   },
   {
     "title": "Pirkei Avot",
@@ -587,6 +605,12 @@
           27
         ]
       }
-    ]
+    ],
+    "sourceHashes": {
+      "heWordsSha256": "13c44d47a4e84afc6cb8fe5143f0c0ccd354368f709b8be93ab8dcc603e01f7b",
+      "germanMainTextSha256": "df242542dc9a190c58f68148978f1d3bd395debe9b68f8dbe6182fbf6736e462"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02"
   }
 ]
