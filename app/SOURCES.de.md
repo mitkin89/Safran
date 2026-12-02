@@ -87,8 +87,10 @@ Kaufmann, Parma und Cambridge. Aufbau: `tools/mishnah/build_kaufmann_notes.cjs`.
 
 ## Kaufmann A50: Interlinear-Lesefassung und Wortkarten in Seraim und Moed
 
-Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 23 Traktaten von
-Seraim und Moed die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
+Seder Naschim (Jevamot bis Kidduschin, fol. 84v–126v, insgesamt 30 Traktate mit Bild-Punktierung): Die Seitenbilder wurden mit zwei in eScriptorium an Zeraim und Moed trainierten Kraken-Zeilenmodellen gelesen (Kaufmann_Konsens und Kaufmann_Vokale_Test1); ein Vokal, Dagesch oder Schin/Sin-Punkt wird nur übernommen, wo eine Modelllesung mit AlHaTorahs Ausgabe der Hs. Kaufmann übereinstimmt (nur zum Vergleich, nicht angezeigt). 57.349 Vokalzeichen, 9.097 Dagesch und 5.341 Schin/Sin-Punkte; Buchstaben ohne solche Übereinstimmung bleiben unpunktiert. An den Entscheidungen des Bearbeiters in Zeraim und Moed stimmten Konsens-Modell und AlHaTorah gemeinsam 9.702 von 10.222 Mal mit ihm überein (Buchstaben, die als schwierig zur Prüfung ausgewählt waren). In Naschim noch nicht am Bild geprüft. Die Wortbestimmungen stammen aus Safrans Naschim-Kandidaten und, wo keiner passt, aus den Flexionsregeln an der Bild-Punktierung mit Bestätigung der Grundform durch Ma’agarim; eine Ma’agarim-Abfrage für Naschim steht aus.
+
+Die Kaufmann-Fassung mit der Punktierung nach den Handschriftenbildern ist in allen 30 Traktaten von
+Seraim, Moed und Naschim die Lesezeile der Interlinear-Ansicht: Kaufmann (Digital Mishnah), Parma und Cambridge
 stehen Wort für Wort darunter. Ihre Wörter haben Wortkarten mit Safrans eigenen Bestimmungsvorschlägen
 an 39.570 von 50.884 Wortpositionen (78 %); die Moed-Bestimmungen wurden mit Safrans Regel- und
 Wörterbuch-Engine erweitert (4.395 weitere Formen). Nur Vorschläge, nicht geprüft. Aufbau:

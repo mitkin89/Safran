@@ -32,7 +32,7 @@ function loadBook(root,title){
  const item=cat.window.MISHNAH_TEXTCRIT_CATALOG[title],c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,item.file),'utf8'),c);
  return {item,data:title==='Mishnah Berakhot'?c.window.MISHNAH_TEXTCRIT:c.window.MISHNAH_TEXTCRIT_BOOKS[title]};
 }
-function donorFor(root,title){for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js']){const D=require(path.join(root,f));if(D.sources?.[title])return D;}throw new Error('No candidate analyses for '+title);}
+function donorFor(root,title){for(const f of['mishnah-morph-data.js','mishnah-zeraim-data.js','mishnah-moed-data.js','mishnah-nashim-data.js']){const D=require(path.join(root,f));if(D.sources?.[title])return D;}throw new Error('No candidate analyses for '+title);}
 function buildOne(root,slug){
  const T=TRACTATES[slug],title=T.title,rel=`own/${title}/he/${VERSION}.json`;
  const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',rel),'utf8')),textHash=sha(JSON.stringify(doc.text));
@@ -40,6 +40,7 @@ function buildOne(root,slug){
  const units={},forms=[],chapters=[],index=new Map(),stats={words:0,tokens:0,carried:0,unaligned:0,noAnalysis:0,unitsWithoutPointing:0};
  const addForm=f=>{const k=f.key+'\u0000'+(f.donor??'');if(!index.has(k)){index.set(k,forms.length);const{donor,...g}=f;forms.push(g);}return index.get(k);};
  doc.text.forEach((chapter,ci)=>chapter.forEach((seg,mi)=>{
+  if(seg==null)return; // a mishnah the manuscript does not have as a unit of its own (e.g. Sotah 9:4)
   const ref=(ci+1)+':'+(mi+1),u=K.units[ref];if(!u)throw new Error('No Digital Mishnah unit '+title+' '+ref);
   const pointed=[...String(seg).matchAll(/[א-ת□][א-ת\u0591-\u05c7□'’׳"]*/gu)].map(m=>m[0]);
   if(pointed.length!==u.words.length||pointed.some((w,i)=>w.replace(POINTS,'')!==u.words[i].text.replace(POINTS,'')))throw new Error('Image text differs from Digital Mishnah words '+title+' '+ref);

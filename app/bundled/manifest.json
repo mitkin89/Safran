@@ -12858,6 +12858,97 @@
    ],
    "kind": "he",
    "hash": "4cdb0523150ef6660c6fdef2b448c71f87c7f450"
+  },
+  {
+   "rel": "own/Mishnah Yevamot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Yevamot",
+   "heTitle": "משנה יבמות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "4c46ef114157d8907183bb83f6ce67c85f8b88a5"
+  },
+  {
+   "rel": "own/Mishnah Ketubot/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Ketubot",
+   "heTitle": "משנה כתובות",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "7f2a23efb3e18e21fc0b839ee40a01b92c4aa3aa"
+  },
+  {
+   "rel": "own/Mishnah Nedarim/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Nedarim",
+   "heTitle": "משנה נדרים",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "7b5c7768f206c600140e37e7ba6180e881023766"
+  },
+  {
+   "rel": "own/Mishnah Nazir/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Nazir",
+   "heTitle": "משנה נזיר",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "af4849e06243dc83c81bc9849af615976894a572"
+  },
+  {
+   "rel": "own/Mishnah Sotah/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Sotah",
+   "heTitle": "משנה סוטה",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "c5da274712408e7d00cd71aa8d19ee239f010734"
+  },
+  {
+   "rel": "own/Mishnah Gittin/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Gittin",
+   "heTitle": "משנה גיטין",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "1d5d1085a592dfc245cb5df795ff4e18a7cd1deb"
+  },
+  {
+   "rel": "own/Mishnah Kiddushin/he/Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images.json",
+   "title": "Mishnah Kiddushin",
+   "heTitle": "משנה קידושין",
+   "language": "Hebrew",
+   "versionTitle": "Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "kind": "he",
+   "hash": "97a05e11c59ae758ca526f3a4d3d746abcc8dbe7"
   }
  ]
 }

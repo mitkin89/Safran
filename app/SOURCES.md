@@ -80,7 +80,9 @@ Cambridge comparison rows. Builder: `tools/mishnah/build_kaufmann_notes.cjs`.
 
 ## Kaufmann A50: interlinear reading and word cards in Zeraim and Moed
 
-The image-pointing Kaufmann edition is the reading line of the interlinear view in all 23 Zeraim and Moed
+Seder Nashim (Yevamot to Kiddushin, fol. 84v–126v, 30 image-pointing tractates in all): the page images were run through two Kraken line models trained in eScriptorium on Zeraim and Moed (Kaufmann_Konsens and Kaufmann_Vokale_Test1); a vowel, dagesh or shin/sin dot is taken only where a model reading agrees with AlHaTorah’s edition of MS Kaufmann (comparison only, not shown). 57,349 vowel signs, 9,097 dagesh and 5,341 shin/sin dots; letters without such agreement stay unpointed. On the reviewer’s decisions in Zeraim and Moed, the Konsens model and AlHaTorah together agreed with the reviewer 9,702 of 10,222 times (letters chosen for review because they were hard). Not yet reviewed at the images in Nashim. Word analyses come from Safran’s Nashim candidates and, where none fit, from the inflection rules on the image pointing confirmed by a Ma’agarim lemma; a Ma’agarim lookup for Nashim is pending.
+
+The image-pointing Kaufmann edition is the reading line of the interlinear view in all 30 Zeraim, Moed and Nashim
 tractates: Kaufmann (Digital Mishnah), Parma and Cambridge stand word by word beneath it. Its words
 carry word cards with Safran’s own candidate analyses at 39,570 of 50,884 word positions (78 %),
 carried to each aligned position; the Moed analyses were extended with Safran’s rule and dictionary
