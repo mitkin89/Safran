@@ -124,12 +124,11 @@ function create(host) {
   const ART = { name: 'Name', quote: 'Zitat', rabbinic: 'Rabbinisch', history: 'Geschichte', place: 'Ort', priest: 'Priester', magic: 'Amulett/Fluch', word: 'Wort', motif: 'Motiv' };
   let art = '';
   const artBtn = x => x.a ? ` <button type="button" class="anA inArt${art === x.a ? ' on' : ''}" data-art="${esc(x.a)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[x.a] || x.a))}</button>` : '';
-  const siteBtn = x => x.g ? ` <button type="button" class="anSite" data-an-site="${esc(JSON.stringify({ n: tr(x, 'site') || x.site || '', lon: x.g[0], lat: x.g[1] }))}" title="${esc(t('Diesen Fundort auf der Karte zeigen'))}">📍 ${esc((tr(x, 'site') || x.site || '').split(/[(,;]/)[0].trim())}</button>` : '';
   // Kopf: Sigle fett, Titel kursiv, Datierung, Fundort als Knopf zur Karte – wie die COS-Zeile bei ANET
   function docLine(id) {
     const x = insOf(id), o = desc(id);
     const date = x.c !== 'CIIP' && !x.intro ? tr(x, 'date') : '';
-    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}${siteBtn(x)}`;
+    return `<b>${esc(o.b)}</b> <span class="anDoc">${esc(o.d)}</span>${date ? ` <small class="muted">${esc(date)}</small>` : ''}`;
   }
   // grau: Band und Seite, wie gedruckt zitiert
   function whereLine(id, here, pg) {
@@ -149,10 +148,10 @@ function create(host) {
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
-      + `<div class="anT">${docLine(id)}</div><div class="anW muted">${whereLine(id, here, pg)}</div>${moreHtml(id, here)}${xLine(id)}</div>`;
+      + `<div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
   }
-  const xLine = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
-    return `<div class="anW inX">${esc(t('Andere Corpora:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(' · ')}</div>`; };
+  const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
+    return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : esc(k)).join(', ')}`; };
   const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
@@ -177,13 +176,17 @@ function create(host) {
     $('#inTitle').textContent = t('Alle Inschriften');
     const all = Object.keys(d.ins).filter(id => match(id, q));
     const card = id => { const x = insOf(id), pg = [...new Set(d.refs.filter(r => r[1] === id).map(r => r[3]).filter(Boolean))];
-      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${whereLine(id, null, pg)}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}${xLine(id)}</div>`; };
+      return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
     const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
       + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
   }
-  function render() {
+  // roter Punkt am 🗺-Knopf, wenn ein angezeigter Eintrag einen Fundort hat (die Orte stehen nicht mehr an jedem Eintrag)
+  function markMap() { const b = $('#inMap'); if (!b || !data()) return; const on = host.$$('#inBody .inE[data-id]').some(e => insOf(e.dataset.id).g);
+    b.classList.toggle('hasSites', on); b.title = t(on ? 'Fundorte der angezeigten Einträge auf der Karte zeigen' : 'Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); }
+  function render() { renderBody(); markMap(); }
+  function renderBody() {
     const panel = $('#inscrPanel'); if (!panel || panel.hidden) return;
     const fi = $('#inFilter'), body = $('#inBody');
     $('#inAll').classList.toggle('on', catalog); $('#inAll').textContent = t(catalog ? 'Zum Abschnitt' : 'Alle Inschriften');
