@@ -259,6 +259,18 @@ KW={
 'HLE Ilan':('Kever Israel: getrennte jüdische Bestattung','Kever Israel: separate Jewish burial'),
 'HLE Safrai':('Papyrus Oxyrhynchus 840: Reinheit im Tempel','Papyrus Oxyrhynchus 840: purity in the Temple'),
 'HLE Stiebel':('Speisen in Masada','Food at Masada'),
+'CPJ 536':('Findelkind (asufi) – unbekannte Abstammung','Foundling (asufi) – unknown descent'),
+'CPJ 542':('Name Phabi – Hohepriesterhaus Phiabi','Name Phabi – high-priestly house of Phiabi'),
+'CPJ 544':('Name Japhet','Name Japheth'),
+'CPJ 557':('Strafe für öffentliche Beschämung','Penalty for public humiliation'),
+'CPJ 560':('Verlobte von einem anderen weggeheiratet – Alexandria zur Zeit Hillels','Betrothed woman snatched by another man – Alexandria in Hillel’s time'),
+'CPJ 562':('Gericht aus drei Richtern','Court of three judges'),
+'CPJ 578':('Bürgschaft: wen der Gläubiger zuerst belangt','Surety: whom the creditor must sue first'),
+'CPJ 585':('Frauennamen auf -it','Women’s names ending in -it'),
+'CPJ 587':('Tiere „zum Schlachten“','Animals “for slaughter”'),
+'CPJ 589':('Kauf einer Sklavin zur Ehe','Buying a slave woman for marriage'),
+'CPJ 609':('Dekalog und Schma in der Liturgie','Decalogue and Shema in the liturgy'),
+'CPJ 618':('Ehevertrag: Pflichten des Mannes, Haftung des Vermögens','Marriage contract: husband’s duties, lien on his property'),
 }
 # ---- JIWE (Noy, Jewish Inscriptions of Western Europe I–II): kein Stellenregister, die wenigen Stellen von Hand ----
 JIWE={'JIWE I 7':dict(c='JIWE',vol='I',n=7,site='Aquileia',title='Grabinschrift (?), lateinisch',title_en='Epitaph (?); Latin',date='1. Jh. v. Chr.',date_en='1st c. BCE',page=11),
@@ -269,6 +281,21 @@ INS.update(JIWE)
 for raw,ref,iid in [('Tosefta Hullin ii 22','Tosefta Chullin 2:22','JIWE I 7'),('y Ket. 104a','Ketubot 104a','JIWE I 121'),
   ('y. Bikkurim III.3 65d','Jerusalem Talmud Bikkurim 3:3','JIWE II 561'),('(y.) Baba Mezia II.3 8c','Jerusalem Talmud Bava Metzia 2:3','JIWE II 561'),('m. Yoma III 10','Mishnah Yoma 3:10','JIWE II 588')]:
   addref(iid,raw,ref,True)
+# ---- CPJ IV (Hacham/Ilan 2020): aus dem Register „Rabbinic literature“ ----
+CPJ={536:('Edfu','Quittung über Wein (?)','A receipt for wine?'),542:('Hierakonpolis','Abrechnung in Silbergeld','An account in silver currency'),
+ 544:('Theben','Demotische Quittung über eine Vermessung','A Demotic receipt of measurement'),557:('Herakleopolis','Eingabe an den Politarchen Alexandros und das Politeuma der Juden','Petition to Alexandros politarches and the politeuma of the Jews'),
+ 560:('Herakleopolis','Eingabe an die Archonten des jüdischen Politeuma wegen Auflösung einer Verlobung','Petition to the archontes of the Jewish politeuma regarding dissolution of a betrothal'),
+ 562:('Herakleopolis','Eingabe an die Archonten wegen einer unvollendeten Untersuchung','Petition to the archontes regarding an unfinished investigation'),
+ 578:('Herakleopolis','Bestätigung eines Bürgen über eine bezahlte Schuld','Acknowledgement of a paid debt by a guarantor'),585:('Philadelphia (Fayum)','Liste von Waren aus Palästina','A list of products from Palestine'),
+ 587:('Philadelphia (Fayum)','Abrechnung des Hermias an Zenon','An account submitted by Hermias to Zenon'),589:('Trikomia (Fayum)','Griechisches Steuerregister für Trikomia und andere Dörfer','Greek composite tax-register for Trikomia and other villages'),
+ 609:('Fayum (?)','Papyrus Nash: Dekalog und Schma','The Nash Papyrus: Decalogue and Shema'),618:('Nord-Fayum','Demotischer Ehevertrag','Demotic marriage contract')}
+CPJ_EN_SITE={544:'Thebes',618:'North Fayum'}
+for n,(site,de,en) in CPJ.items(): INS[f'CPJ {n}']=dict(c='CPJ',vol='IV',n=n,site=site,site_en=CPJ_EN_SITE.get(n,site),title=de,title_en=en,date='',date_en='')
+for raw,ref,n in [('mSheviit 10:6','Mishnah Sheviit 10:6',585),('mShabbat 24:5','Mishnah Shabbat 24:5',585),('mKetubbot 4:7','Mishnah Ketubot 4:7',618),
+  ('mQiddushin 4:1-3','Mishnah Kiddushin 4:1-3',536),('mBava Qama 8:1','Mishnah Bava Kamma 8:1',557),('mBava Qama 8:6','Mishnah Bava Kamma 8:6',557),
+  ('mBava Batra 10:7','Mishnah Bava Batra 10:7',578),('mSanhedrin 1:1','Mishnah Sanhedrin 1:1',562),('mTamid 5:1','Mishnah Tamid 5:1',609),('mParah 3:5','Mishnah Parah 3:5',542),
+  ('tKetubbot 4:9','Tosefta Ketubot 4:9',560),('yBerakhot 6d',None,544),('yQiddushin 59c',None,589),('bKetubbot 47b','Ketubot 47b',618),('bQiddushin 19b','Kiddushin 19b',589),('bBava Qama 46a','Bava Kamma 46a',587)]:
+  addref(f'CPJ {n}',raw,ref,True)
 # ---- Halakhah in Light of Epigraphy (Baumgarten/Eshel/Katzoff/Tzoref 2011): rabbinische Stellen je Beitrag ----
 CH=[(17,'Benovitz'),(27,'Noam'),(43,'Regev'),(65,'Schiffman'),(81,'Shemesh'),(103,'Eshel'),(155,'Fraade'),(175,'Friedman'),(185,'Goodblatt'),(205,'Adler'),(231,'Ben David'),(241,'Ilan'),(255,'Safrai'),(283,'Stiebel'),(9999,'')]
 pages=open(os.path.join(SRC,'hle.txt'),encoding='utf8').read().split('\f')
@@ -347,7 +374,7 @@ if miss: print('ohne Stichwort:',miss)
 for k,v in INS.items():
   if v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
-  elif v['c']=='JIWE': ins[k]=dict(c='JIWE',n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
+  elif v['c'] in ('JIWE','CPJ'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
   elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
   elif v.get('intro'): ins[k]=dict(c='CIIP',intro=1,vol=v['vol'],site=v['site'] or '')
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))

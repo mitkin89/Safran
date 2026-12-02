@@ -55,7 +55,7 @@ function create(host) {
     const x = insOf(id);
     if (x.c === 'HLE') return { b: x.au, d: '„' + x.t + '“', w: BOOK + ', ' + t('S. {}', x.p), ic: '📚' };
     if (x.intro) return { b: 'CIIP ' + x.vol, d: t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: '🪨' };
-    const id2 = x.c === 'JIWE' ? 'JIWE ' + x.vol + ' ' + x.n : x.c + ' ' + x.n;
+    const id2 = x.c === 'JIWE' ? 'JIWE ' + x.vol + ' ' + x.n : x.c + ' ' + x.n;  // CPJ: fortlaufende Nummern über alle Bände
     if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
     return { b: id2, d: tr(x, 't'), w: [tr(x, 'site'), tr(x, 'date'), x.p ? t('S. {}', x.p) : ''].filter(Boolean).join(' · '), ic: '🪨' };
   }
@@ -69,7 +69,7 @@ function create(host) {
     const d = data(), hs = hits(title, chap, v); if (!hs.length) return [];
     const byIns = new Map();
     for (const { i } of hs) { const r = d.refs[i]; (byIns.get(r[1]) || byIns.set(r[1], []).get(r[1])).push(r); }
-    const order = id => { const x = insOf(id); return ({ CIIP: 0, JIGRE: 1e6, JIWE: 2e6, HLE: 3e6 }[x.c] || 0) + (x.intro ? 5e5 : 0) + (x.n || 0); };
+    const order = id => { const x = insOf(id); return ({ CIIP: 0, JIGRE: 1e6, CPJ: 1.5e6, JIWE: 2e6, HLE: 3e6 }[x.c] || 0) + (x.intro ? 5e5 : 0) + (x.n || 0); };
     return [...byIns.keys()].sort((a, b) => order(a) - order(b)).map(id => {
       const here = byIns.get(id), x = insOf(id);
       const pages = x.intro || x.c === 'HLE' ? [...new Set(here.map(r => r[3]).filter(Boolean))] : [];
@@ -139,7 +139,7 @@ function create(host) {
     const card = id => { const rs = d.refs.filter(r => r[1] === id), x = insOf(id);
       const o = desc(id), head = `<b>${esc(o.b)}</b> ${esc(o.d)}${o.w ? ' · ' + esc(o.w) : ''}`;
       return `<div class="anE inE nv"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span class="anS2">${esc(kw(x))}</span></div><div class="anT">${head}</div><div class="anW">${rs.map(refLink).join(' · ')}</div></div>`; };
-    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
+    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], [BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 0 : 1e5) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
       + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${esc(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);

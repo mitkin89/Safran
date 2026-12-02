@@ -944,6 +944,162 @@
    "k": "Leuchter der Helena von Adiabene über dem Tempeltor",
    "k_en": "Helena of Adiabene’s lamp over the Temple gate"
   },
+  "CPJ 536": {
+   "c": "CPJ",
+   "n": 536,
+   "vol": "IV",
+   "site": "Edfu",
+   "site_en": "Edfu",
+   "t": "Quittung über Wein (?)",
+   "t_en": "A receipt for wine?",
+   "date": "",
+   "date_en": "",
+   "k": "Findelkind (asufi) – unbekannte Abstammung",
+   "k_en": "Foundling (asufi) – unknown descent"
+  },
+  "CPJ 542": {
+   "c": "CPJ",
+   "n": 542,
+   "vol": "IV",
+   "site": "Hierakonpolis",
+   "site_en": "Hierakonpolis",
+   "t": "Abrechnung in Silbergeld",
+   "t_en": "An account in silver currency",
+   "date": "",
+   "date_en": "",
+   "k": "Name Phabi – Hohepriesterhaus Phiabi",
+   "k_en": "Name Phabi – high-priestly house of Phiabi"
+  },
+  "CPJ 544": {
+   "c": "CPJ",
+   "n": 544,
+   "vol": "IV",
+   "site": "Theben",
+   "site_en": "Thebes",
+   "t": "Demotische Quittung über eine Vermessung",
+   "t_en": "A Demotic receipt of measurement",
+   "date": "",
+   "date_en": "",
+   "k": "Name Japhet",
+   "k_en": "Name Japheth"
+  },
+  "CPJ 557": {
+   "c": "CPJ",
+   "n": 557,
+   "vol": "IV",
+   "site": "Herakleopolis",
+   "site_en": "Herakleopolis",
+   "t": "Eingabe an den Politarchen Alexandros und das Politeuma der Juden",
+   "t_en": "Petition to Alexandros politarches and the politeuma of the Jews",
+   "date": "",
+   "date_en": "",
+   "k": "Strafe für öffentliche Beschämung",
+   "k_en": "Penalty for public humiliation"
+  },
+  "CPJ 560": {
+   "c": "CPJ",
+   "n": 560,
+   "vol": "IV",
+   "site": "Herakleopolis",
+   "site_en": "Herakleopolis",
+   "t": "Eingabe an die Archonten des jüdischen Politeuma wegen Auflösung einer Verlobung",
+   "t_en": "Petition to the archontes of the Jewish politeuma regarding dissolution of a betrothal",
+   "date": "",
+   "date_en": "",
+   "k": "Verlobte von einem anderen weggeheiratet – Alexandria zur Zeit Hillels",
+   "k_en": "Betrothed woman snatched by another man – Alexandria in Hillel’s time"
+  },
+  "CPJ 562": {
+   "c": "CPJ",
+   "n": 562,
+   "vol": "IV",
+   "site": "Herakleopolis",
+   "site_en": "Herakleopolis",
+   "t": "Eingabe an die Archonten wegen einer unvollendeten Untersuchung",
+   "t_en": "Petition to the archontes regarding an unfinished investigation",
+   "date": "",
+   "date_en": "",
+   "k": "Gericht aus drei Richtern",
+   "k_en": "Court of three judges"
+  },
+  "CPJ 578": {
+   "c": "CPJ",
+   "n": 578,
+   "vol": "IV",
+   "site": "Herakleopolis",
+   "site_en": "Herakleopolis",
+   "t": "Bestätigung eines Bürgen über eine bezahlte Schuld",
+   "t_en": "Acknowledgement of a paid debt by a guarantor",
+   "date": "",
+   "date_en": "",
+   "k": "Bürgschaft: wen der Gläubiger zuerst belangt",
+   "k_en": "Surety: whom the creditor must sue first"
+  },
+  "CPJ 585": {
+   "c": "CPJ",
+   "n": 585,
+   "vol": "IV",
+   "site": "Philadelphia (Fayum)",
+   "site_en": "Philadelphia (Fayum)",
+   "t": "Liste von Waren aus Palästina",
+   "t_en": "A list of products from Palestine",
+   "date": "",
+   "date_en": "",
+   "k": "Frauennamen auf -it",
+   "k_en": "Women’s names ending in -it"
+  },
+  "CPJ 587": {
+   "c": "CPJ",
+   "n": 587,
+   "vol": "IV",
+   "site": "Philadelphia (Fayum)",
+   "site_en": "Philadelphia (Fayum)",
+   "t": "Abrechnung des Hermias an Zenon",
+   "t_en": "An account submitted by Hermias to Zenon",
+   "date": "",
+   "date_en": "",
+   "k": "Tiere „zum Schlachten“",
+   "k_en": "Animals “for slaughter”"
+  },
+  "CPJ 589": {
+   "c": "CPJ",
+   "n": 589,
+   "vol": "IV",
+   "site": "Trikomia (Fayum)",
+   "site_en": "Trikomia (Fayum)",
+   "t": "Griechisches Steuerregister für Trikomia und andere Dörfer",
+   "t_en": "Greek composite tax-register for Trikomia and other villages",
+   "date": "",
+   "date_en": "",
+   "k": "Kauf einer Sklavin zur Ehe",
+   "k_en": "Buying a slave woman for marriage"
+  },
+  "CPJ 609": {
+   "c": "CPJ",
+   "n": 609,
+   "vol": "IV",
+   "site": "Fayum (?)",
+   "site_en": "Fayum (?)",
+   "t": "Papyrus Nash: Dekalog und Schma",
+   "t_en": "The Nash Papyrus: Decalogue and Shema",
+   "date": "",
+   "date_en": "",
+   "k": "Dekalog und Schma in der Liturgie",
+   "k_en": "Decalogue and Shema in the liturgy"
+  },
+  "CPJ 618": {
+   "c": "CPJ",
+   "n": 618,
+   "vol": "IV",
+   "site": "Nord-Fayum",
+   "site_en": "North Fayum",
+   "t": "Demotischer Ehevertrag",
+   "t_en": "Demotic marriage contract",
+   "date": "",
+   "date_en": "",
+   "k": "Ehevertrag: Pflichten des Mannes, Haftung des Vermögens",
+   "k_en": "Marriage contract: husband’s duties, lien on his property"
+  },
   "HLE Benovitz": {
    "c": "HLE",
    "au": "Moshe Benovitz",
@@ -2148,6 +2304,102 @@
    "Mishnah Yoma 3:10",
    "JIWE II 588",
    "m. Yoma III 10",
+   null
+  ],
+  [
+   "Mishnah Sheviit 10:6",
+   "CPJ 585",
+   "mSheviit 10:6",
+   null
+  ],
+  [
+   "Mishnah Shabbat 24:5",
+   "CPJ 585",
+   "mShabbat 24:5",
+   null
+  ],
+  [
+   "Mishnah Ketubot 4:7",
+   "CPJ 618",
+   "mKetubbot 4:7",
+   null
+  ],
+  [
+   "Mishnah Kiddushin 4:1-3",
+   "CPJ 536",
+   "mQiddushin 4:1-3",
+   null
+  ],
+  [
+   "Mishnah Bava Kamma 8:1",
+   "CPJ 557",
+   "mBava Qama 8:1",
+   null
+  ],
+  [
+   "Mishnah Bava Kamma 8:6",
+   "CPJ 557",
+   "mBava Qama 8:6",
+   null
+  ],
+  [
+   "Mishnah Bava Batra 10:7",
+   "CPJ 578",
+   "mBava Batra 10:7",
+   null
+  ],
+  [
+   "Mishnah Sanhedrin 1:1",
+   "CPJ 562",
+   "mSanhedrin 1:1",
+   null
+  ],
+  [
+   "Mishnah Tamid 5:1",
+   "CPJ 609",
+   "mTamid 5:1",
+   null
+  ],
+  [
+   "Mishnah Parah 3:5",
+   "CPJ 542",
+   "mParah 3:5",
+   null
+  ],
+  [
+   "Tosefta Ketubot 4:9",
+   "CPJ 560",
+   "tKetubbot 4:9",
+   null
+  ],
+  [
+   null,
+   "CPJ 544",
+   "yBerakhot 6d",
+   null
+  ],
+  [
+   null,
+   "CPJ 589",
+   "yQiddushin 59c",
+   null
+  ],
+  [
+   "Ketubot 47b",
+   "CPJ 618",
+   "bKetubbot 47b",
+   null
+  ],
+  [
+   "Kiddushin 19b",
+   "CPJ 589",
+   "bQiddushin 19b",
+   null
+  ],
+  [
+   "Bava Kamma 46a",
+   "CPJ 587",
+   "bBava Qama 46a",
    null
   ],
   [

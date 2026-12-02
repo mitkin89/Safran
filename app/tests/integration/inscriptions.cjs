@@ -29,6 +29,10 @@ assert.strictEqual(hle.length, 14);
 assert.ok(D.refs.filter(r => r[1] === 'HLE Benovitz' && /^Mishnah Sukkah /.test(r[0] || '')).length >= 2);
 for (const id of hle) assert.ok(/^\d+–\d+$/.test(D.ins[id].p) && D.ins[id].au, id);
 
+// CPJ IV
+assert.ok(D.refs.some(r => r[1] === 'CPJ 609' && r[0] === 'Mishnah Tamid 5:1'));
+assert.strictEqual(Object.values(D.ins).filter(x => x.c === 'CPJ').length, 12);
+
 // Verweise zerlegen
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Sukkah 5:5'))), { book: 'Mishnah Sukkah', a: '5', b: 5, b2: 5 });
 assert.deepStrictEqual(JSON.parse(JSON.stringify(I.parse('Mishnah Moed Katan 3:8-9'))), { book: 'Mishnah Moed Katan', a: '3', b: 8, b2: 9 });
