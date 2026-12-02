@@ -2074,6 +2074,182 @@
       "evidence": "EA 10686",
       "reference": "tuat-data.js catalogue metadata; excavation siglum / explicit provenance only",
       "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "T0797": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1193666",
+      "records": [
+        {
+          "url": "https://cdli.earth/P365303",
+          "museum_no": "BM 047449",
+          "provenience": "Dilbat (mod. Deilam)"
+        }
+      ]
+    },
+    "T0883": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q108153301",
+      "records": [
+        {
+          "url": "https://cdli.earth/P498213",
+          "museum_no": "BM 033214",
+          "provenience": "Kutalla (mod. Tell Sifr) "
+        }
+      ]
+    },
+    "T0891": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P464392",
+          "museum_no": "BM 013912",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T0903": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P260367",
+          "museum_no": "CBS 04051",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1149": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1758030",
+      "records": [
+        {
+          "url": "https://cdli.earth/P216389",
+          "museum_no": "AO 19938",
+          "provenience": "Urkesh (mod. Tell Mozan)"
+        }
+      ]
+    },
+    "T1284": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q740952",
+      "records": [
+        {
+          "url": "https://cdli.earth/P142181",
+          "museum_no": "YBC 01317",
+          "provenience": "Umma (mod. Tell Jokha)"
+        }
+      ]
+    },
+    "T1285": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q740952",
+      "records": [
+        {
+          "url": "https://cdli.earth/P142181",
+          "museum_no": "YBC 01317",
+          "provenience": "Umma (mod. Tell Jokha)"
+        }
+      ]
+    },
+    "T1300": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P510726",
+          "museum_no": "BM 093749",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T1301": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P510726",
+          "museum_no": "BM 093749",
+          "provenience": "Larsa (mod. Tell as-Senkereh)"
+        }
+      ]
+    },
+    "T1307": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q132272",
+      "records": [
+        {
+          "url": "https://cdli.earth/P345051",
+          "museum_no": "AO 10796",
+          "provenience": "Kish (mod. Tell Uhaimir)"
+        }
+      ]
+    },
+    "T1314": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q910253",
+      "records": [
+        {
+          "url": "https://cdli.earth/P479902",
+          "museum_no": "BM 028447",
+          "provenience": "Kisurra (mod. Abu Hatab)"
+        }
+      ]
+    },
+    "T1404": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P357568",
+          "museum_no": "AO 12130",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1406": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q538605",
+      "records": [
+        {
+          "url": "https://cdli.earth/P357591",
+          "museum_no": "AO 09289",
+          "provenience": "Kanesh (mod. Kültepe)"
+        }
+      ]
+    },
+    "T1729": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q392725",
+      "records": [
+        {
+          "url": "https://cdli.earth/P010644",
+          "museum_no": "VAT 12597",
+          "provenience": "Šuruppak (mod. Fara)"
+        }
+      ]
+    },
+    "T2909": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244746",
+      "records": [
+        {
+          "url": "https://cdli.earth/P275089",
+          "museum_no": "BM 012835",
+          "provenience": "Larsa (mod. Tell as-Senkereh) ?"
+        }
+      ]
+    },
+    "T2965": {
+      "reason": "Exact museum-number match; unanimous non-empty CDLI provenance. Question marks remain uncertain.",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q625134",
+      "records": [
+        {
+          "url": "https://cdli.earth/P521565",
+          "museum_no": "BM 029400",
+          "provenience": "Borsippa (mod. Birs Nimrud)"
+        }
+      ]
     }
   },
   "cdli": {
@@ -2303,7 +2479,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T0848": {
         "edition": "CBS 8372",
@@ -2429,7 +2605,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T0884": {
         "edition": "VAT 815",
@@ -2499,7 +2675,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T0903": {
         "edition": "CBS 4051",
@@ -2513,7 +2689,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T0940": {
         "edition": "VAT 9359",
@@ -2759,7 +2935,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1153": {
         "edition": "BM 35603",
@@ -2885,7 +3061,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1285": {
         "edition": "YBC 1317",
@@ -2899,7 +3075,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1290": {
         "edition": "BM 87135",
@@ -2997,7 +3173,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1301": {
         "edition": "BM 93749",
@@ -3011,7 +3187,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1302": {
         "edition": "BM 23120",
@@ -3103,7 +3279,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1308": {
         "edition": "BM 16887",
@@ -3187,7 +3363,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1315": {
         "edition": "BM 40037",
@@ -3229,7 +3405,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1406": {
         "edition": "AO 9289",
@@ -3243,7 +3419,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1419": {
         "edition": "VAT 8032",
@@ -3837,7 +4013,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       },
       "T1732": {
         "edition": "AO 3866",
@@ -4717,7 +4893,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped (uncertain/partial witnesses)"
       },
       "T2925": {
         "edition": "CBS 1862",
@@ -4801,7 +4977,7 @@
             "provenience_remarks": ""
           }
         ],
-        "decision": "known provenance; coordinates not yet curated"
+        "decision": "mapped"
       }
     }
   }

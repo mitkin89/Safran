@@ -441,6 +441,90 @@
       "lon": 35.9343,
       "lat": 31.9547,
       "source": "https://www.wikidata.org/wiki/Q3157009"
+    },
+    "Dilbat": {
+      "de": "Dilbat / Tell Deilam",
+      "en": "Dilbat",
+      "lon": 44.5,
+      "lat": 32.15,
+      "source": "https://www.wikidata.org/wiki/Q1193666"
+    },
+    "Kutalla": {
+      "de": "Kutalla / Tell Sifr",
+      "en": "Kutalla",
+      "lon": 45.966016487,
+      "lat": 31.292620737,
+      "source": "https://www.wikidata.org/wiki/Q108153301"
+    },
+    "Kanesh": {
+      "de": "Kaneš / Kültepe",
+      "en": "Kanesh",
+      "lon": 35.633333333333,
+      "lat": 38.85,
+      "source": "https://www.wikidata.org/wiki/Q538605"
+    },
+    "Urkesh": {
+      "de": "Urkeš / Tell Mozan",
+      "en": "Urkesh",
+      "lon": 40.997222222222,
+      "lat": 37.056944444444,
+      "source": "https://www.wikidata.org/wiki/Q1758030"
+    },
+    "Umma": {
+      "de": "Umma / Tell Jokha",
+      "en": "Umma",
+      "lon": 45.8877,
+      "lat": 31.6674,
+      "source": "https://www.wikidata.org/wiki/Q740952"
+    },
+    "Kish": {
+      "de": "Kiš / Tell Uhaimir",
+      "en": "Kish",
+      "lon": 44.60472222222222,
+      "lat": 32.540277777777774,
+      "source": "https://www.wikidata.org/wiki/Q132272"
+    },
+    "Kisurra": {
+      "de": "Kisurra / Abu Hatab",
+      "en": "Kisurra",
+      "lon": 45.480555555556,
+      "lat": 31.838055555556,
+      "source": "https://www.wikidata.org/wiki/Q910253"
+    },
+    "Shuruppak": {
+      "de": "Šuruppak / Fara",
+      "en": "Shuruppak",
+      "lon": 45.509761111111,
+      "lat": 31.777363888889,
+      "source": "https://www.wikidata.org/wiki/Q392725"
+    },
+    "Borsippa": {
+      "de": "Borsippa",
+      "en": "Borsippa",
+      "lon": 44.341688888889,
+      "lat": 32.391997222222,
+      "source": "https://www.wikidata.org/wiki/Q625134"
+    },
+    "Armant": {
+      "de": "Armant / Hermonthis",
+      "en": "Armant",
+      "lon": 32.5333,
+      "lat": 25.6167,
+      "source": "https://www.wikidata.org/wiki/Q679056"
+    },
+    "Sehel": {
+      "de": "Sehel",
+      "en": "Sehel",
+      "lon": 32.871111111111,
+      "lat": 24.06,
+      "source": "https://www.wikidata.org/wiki/Q1476222"
+    },
+    "Pazarcik": {
+      "de": "Pazarcık",
+      "en": "Pazarcik",
+      "lon": 37.2907753,
+      "lat": 37.4243698,
+      "source": "https://www.wikidata.org/wiki/Q7156958"
     }
   },
   "texts": {
@@ -869,8 +953,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "1.53": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Famine stela carved in situ on Sehel Island.",
+      "reference": "https://egymonuments.gov.eg/monuments/rock-inscriptions-of-sehel-island/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1476222"
     },
     "3.33": {
       "status": "unresolved",
@@ -1041,8 +1127,10 @@
       "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.2C": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Armant stela of Thutmose III; geographic identity explicitly in title.",
+      "reference": "https://scholarlyeditions.brill.com/cso/list-of-texts/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q679056"
     },
     "3.87G": {
       "status": "findspot",
@@ -1055,8 +1143,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "1.38": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Sinuhe witness Berlin 10499 excavated beneath the Ramesseum; other witnesses exist.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/sources.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "2.117B": {
       "status": "unresolved",
@@ -1391,8 +1481,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "3.127": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Nimrud wine ration records from Fort Shalmaneser.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/fortshalmaneser/index.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.92D": {
       "status": "findspot",
@@ -1407,8 +1499,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
     },
     "1.106": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Hippiatric tablets RS 17.120 / KTU 1.85; independently indexed as TUAT T2109.",
+      "reference": "app/tools/anet/tuat-sites-provenance.json#T2109",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
     },
     "2.93": {
       "status": "unresolved",
@@ -1529,8 +1623,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
     },
     "1.43": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Eloquent Peasant witness Berlin 10499 from the Ramesseum; not exclusive origin of composition.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/library/mk.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "4.6C": {
       "status": "representative/uncertain",
@@ -1631,8 +1727,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "2.122B": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Borsippa ziggurat building inscription; representative monument provenance, not royal origin.",
+      "reference": "https://oracc.museum.upenn.edu/babcity/bibliographybysite/borsippa/index.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q625134"
     },
     "2.53": {
       "status": "findspot",
@@ -2279,8 +2377,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
     },
     "1.137": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative BM 92502 chronicle; CDLI says Sippar with a question mark (TUAT T1156).",
+      "reference": "https://cdli.earth/P479383",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707"
     },
     "3.45NN": {
       "status": "findspot",
@@ -2347,8 +2447,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q3157009"
     },
     "2.116": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Pazarcik boundary stela; place of the monument, not Assyrian royal residence.",
+      "reference": "https://en.wikipedia.org/wiki/Pazarc%C4%B1k_Stele",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7156958"
     },
     "3.101A": {
       "status": "findspot",
@@ -2407,8 +2509,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "1.134": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "Representative Seleucid king-list witness BM 35603 from Babylon (CDLI record linked by TUAT T1153); not all witnesses.",
+      "reference": "https://cdli.earth/P257548",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "1.135": {
       "status": "unresolved",
@@ -2473,8 +2577,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q176458"
     },
     "2.114B": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Pazarcik boundary stela; place of the monument, not Assyrian royal residence.",
+      "reference": "https://en.wikipedia.org/wiki/Pazarc%C4%B1k_Stele",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7156958"
     },
     "2.119C": {
       "status": "findspot",
@@ -2775,8 +2881,10 @@
       "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
     },
     "2.119D": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "representative/uncertain",
+      "reason": "RINAP Sennacherib 1015 (Azekah inscription): catalogue gives probably Nineveh/Kuyunjik.",
+      "reference": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     },
     "3.42E": {
       "status": "findspot",
@@ -2799,8 +2907,10 @@
       "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
     },
     "2.123B": {
-      "status": "unresolved",
-      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+      "status": "findspot",
+      "reason": "Elugalgalgasisa cylinder inscription, including BM 91128, excavated at Ur; RINBE Nabonidus 32 ex.4.",
+      "reference": "https://cdli.earth/artifacts/386348",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
     }
   }
 }

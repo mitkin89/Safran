@@ -38,3 +38,21 @@ test('New monuments have real findspots rather than the cities mentioned in them
  assert(sites['2.58'][0][2]<24,'Pyrgi uses an off-map coordinate for the edge arrow');
  assert(sites['2.2B'][0][3]<24,'Gebel Barkal is south of the map extent');
 });
+test('Completed CDLI coordinates keep known and explicitly doubtful proveniences distinct',()=>{
+ const T=ctx.window.TUAT_SITES,p=require('../tools/anet/tuat-sites-provenance.json');
+ assert.match(T.T0903[0][1],/Kanesh/);
+ assert.match(T.T1149[0][1],/Urkesh/);
+ assert.match(T.T2965[0][1],/Borsippa/);
+ assert.equal(T.T0891[0][4],1,'Known Larsa provenance');
+ assert.equal(T.T2909[0][4],0,'CDLI question mark retained for Larsa');
+ assert.equal(p.cdli.matches.T2909.decision,'mapped (uncertain/partial witnesses)');
+ assert.equal(T.T1303,undefined,'Conflicting museum-number identities remain unresolved');
+});
+test('New COS sources distinguish excavation provenance from manuscript representatives',()=>{
+ assert.match(sites['1.53'][0][1],/Sehel/);assert.equal(sites['1.53'][0][4],1);
+ assert.match(sites['2.123B'][0][1],/Ur/);assert.equal(sites['2.123B'][0][4],1);
+ assert.match(sites['1.38'][0][1],/Thebes/);assert.equal(sites['1.38'][0][4],0);
+ assert.match(sites['2.119D'][0][1],/Nineveh/);assert.equal(sites['2.119D'][0][4],0);
+ assert.match(sites['1.137'][0][1],/Sippar/);assert.equal(sites['1.137'][0][4],0);
+ assert.match(sites['3.127'][0][1],/Kalhu/);
+});
