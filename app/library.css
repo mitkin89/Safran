@@ -2369,7 +2369,7 @@ body.il .cell[data-k="he"] .ilt.il-ps { direction: rtl; font-family: "Safran Syr
 #wpop.greek-corpus-word .corpus-gloss-source { display: block; font-size: .75em; color: var(--muted); }
 
 /* One study toolbar, aligned directly below the book tabs. */
-#stick :is(#cmtBtn,#tcBtn,#apBtn,#lkBtn,#olBtn,#tpBtn,#anBtn,#mapBtn) { display: none; }
+#stick :is(#cmtBtn,#tcBtn,#apBtn,#lkBtn,#olBtn,#tpBtn,#anBtn,#inBtn,#mapBtn) { display: none; }
 :is(#dockTabs,#leftDockTabs) { top: var(--study-top, 40px); height: 38px; min-height: 38px; gap: 4px; padding: 4px 8px; container: study-tools / inline-size; box-shadow: 0 1px 5px #0002; }
 :is(#dockTabs,#leftDockTabs) button { border: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 28px; padding: 3px 8px; font-size: 12px; border-radius: 7px; }
 :is(#dockTabs,#leftDockTabs) button:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 9%, transparent); }

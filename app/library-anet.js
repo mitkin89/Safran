@@ -211,18 +211,20 @@ function create(host) {
     [I18N.t('Motiv, Wort, …'), I18N.t('Art des Bezugs; Klick filtert')],
     ['KTU, RS, EA, CTH, BM …', I18N.t('Siglen von Editionen und Sammlungen; Erklärung beim Darüberfahren (gepunktet unterstrichen)')],
   ].map(([k, t]) => `<div><b>${esc(k)}</b> – ${esc(t)}</div>`).join('')}</div>`;
-  function available() { return !!chapterKey(); }
+  // Reiter in jedem geöffneten Buch: ohne Bibelkapitel bzw. ohne Verweise im Kapitel öffnet er den Katalog (gezielte Suche)
+  function available() { const v = host.view; return !!(v && v.group && !v.sres && v.sections); }
   function syncButton() { const b = $('#anBtn'); if (b) b.hidden = !available(); }
   function render() {
     const panel = $('#anetPanel'); if (!panel || panel.hidden) return;
     const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
+    $('#anAll').hidden = !key; // ohne Bibelkapitel gibt es nur den Katalog
     $('#anAll').classList.toggle('on', catalog); $('#anAll').textContent = I18N.t(catalog ? 'Zum Kapitel' : 'Alle Texte');
     fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, TUAT III/4, Römer, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
     if (fi.value !== (catalog ? qCat : qChap)) fi.value = catalog ? qCat : qChap;
     $('#anGrp').hidden = catalog;
     $$('#anGrp button').forEach(b => b.classList.toggle('on', b.dataset.grp === grp));
     if (catalog) { if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; } renderCatalog(); return; }
-    if (!key) { title.textContent = 'ANET'; body.innerHTML = `<p class="muted">${esc(I18N.t('Öffne ein Buch des Tanach.'))}</p>`; return; }
+    if (!key) { catalog = true; render(); return; } // kein Bibelkapitel: Katalog
     if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
     const q = qChap.toLowerCase();
@@ -259,7 +261,12 @@ function create(host) {
     const sig = chapterKey() + '|' + v;
     if (first && scrolled !== sig) { scrolled = sig; first.scrollIntoView({ block: 'nearest' }); }
   }
-  function open() { syncButton(); if (!available()) return false; $('#anetPanel').hidden = false; render(); return true; }
+  function open() {
+    syncButton(); if (!available()) return false;
+    const key = chapterKey(), es = key && entries(key, null), ts = key && data() ? tuEntries(key, null) : null;
+    if (!key || (es && !es.length && ts && !ts.length)) catalog = true; // nichts im Kapitel: gleich der durchsuchbare Katalog
+    $('#anetPanel').hidden = false; render(); return true;
+  }
   // Überblick: Einträge zu Vers bzw. Kapitel als fertige Zeilen; null, solange die Daten laden (lädt nach und meldet sich über apSoon)
   function overview(title, chap, v) {
     if (!TANAKH.has(title) || !/^\d+$/.test(chap || '')) return [];

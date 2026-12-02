@@ -125,6 +125,10 @@ if (JSDOM) {
   u.open();
   assert.strictEqual(d.querySelector('#inBtn').hidden, false);
   assert.ok(/Inschriften · Megillah 26a/.test(d.querySelector('#inTitle').textContent));
+  // Buch ohne Verweise (z. B. Mechilta-Traktat): Reiter bleibt, zeigt aber gleich den Katalog (gezielte Suche)
+  host.view.group.title = 'Mekhilta DeRabbi Yishmael, Tractate Kaspa'; u.refresh();
+  assert.strictEqual(d.querySelector('#inBtn').hidden, false); assert.ok(d.querySelector('#inAll').classList.contains('on'));
+  host.view.group.title = 'Megillah'; d.querySelector('#inAll').click(); assert.ok(/Inschriften · Megillah 26a/.test(d.querySelector('#inTitle').textContent));
   const es = d.querySelectorAll('#inBody .inE');
   const theo = [...es].find(e => /CIIP 9/.test(e.textContent));
   assert.ok(theo && [...es].every(e => /CIIP|HLE|Halakhah|JIGRE|JIWE|„/.test(e.textContent)));

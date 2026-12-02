@@ -114,7 +114,9 @@ function create(host) {
   const kw = x => (en() ? x.k_en : x.k) || '';
   const book = () => { const v = host.view; return v && v.group && !v.sres && v.sections ? v.group.title : null; };
   const secChap = () => { const v = host.view; if (!book()) return null; const s = v.sections[v.idx]; return s ? host.apChap(s) ?? nodeKey(s) : null; };
+  // Reiter in jedem Buch; nennt keine Edition dieses Buch, öffnet er gleich den durchsuchbaren Katalog
   const available = () => !!book();
+  const bookHas = () => { const b = book(); return !b || !data() || index().has(normBook(b)); };
   function syncButton() { const b = $('#inBtn'); if (b) b.hidden = !available(); }
   // Zeile eines Eintrags: Stichwort, Inschrift, Zitat wie gedruckt, weitere Stellen
   const vsOf = p => (p && p.b != null ? p.b + (p.b2 > p.b ? '-' + p.b2 : '') : '');
@@ -175,8 +177,8 @@ function create(host) {
     const v = host.verseOf(label);
     host.$$('#inBody .inE').forEach(el => { const on = v != null && (el.dataset.vs || '').split(',').filter(Boolean).some(x => { const [a, b] = x.split('-').map(Number); return v >= a && v <= (b || a); }); el.classList.toggle('cur', on); });
   }
-  function open() { syncButton(); if (!available()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
-  function refresh() { syncButton(); if (!$('#inscrPanel').hidden) render(); markRows(); }
+  function open() { syncButton(); if (!available() || !bookHas()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
+  function refresh() { syncButton(); if (!$('#inscrPanel').hidden) { if (!bookHas()) catalog = true; render(); } markRows(); }
   if ($('#inscrPanel')) {
     $('#inBtn').onclick = () => { if (!$('#inscrPanel').hidden) { $('#inscrPanel').hidden = true; return; } open(); };
     $('#inClose').onclick = () => { $('#inscrPanel').hidden = true; };
