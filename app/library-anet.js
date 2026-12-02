@@ -35,9 +35,11 @@ function create(host) {
   // TUAT: Fundstelle eines Textes („TUAT III/4, S. 646“) und Link zur Hethitologie-Konkordanz bei CTH-Nummern
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
-  const cthUrl = ed => { const m = /CTH\s?(\d+)/.exec(ed || ''); return m ? `https://www.hethport.uni-wuerzburg.de/hetkonk/hetkonk_abfrage.php?c=${m[1]}` : ''; };
+  // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
+  const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de)\//;
+  const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
   function tuLine(cos) { // „deutsch: TUAT III/4, S. 646 (Das akkadische Gilgamesch-Epos)“
-    const xs = (tuat().c[cos] || []).map(([id, part]) => { const t = tuText(id); return t ? `<span class="anTuRef" title="${esc(t[2])}${t[3] ? ' · ' + esc(t[3]) : ''}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</span>` : ''; }).filter(Boolean);
+    const xs = (tuat().c[cos] || []).map(([id, part]) => { const t = tuText(id); return t ? `<span class="anTuRef" title="${esc(t[2])}${t[3] ? ' · ' + esc(t[3]) : ''}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</span>${extLinks(t) ? ' ' + extLinks(t) : ''}` : ''; }).filter(Boolean);
     return xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '';
   }
   // TUAT-Erwähnungen eines Kapitels: [v1, v2, Text-ID, Seite, Anm.]
@@ -45,13 +47,13 @@ function create(host) {
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
     return `<div class="anE tuE" data-v="${e[0]}" data-b="${e[1]}"><div class="anT">${verse ? `<a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a> ` : ''}<b>${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></div>`
-      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}</div></div>`;
+      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}</div>${extLinks(t) ? `<div class="anW tuExt">${extLinks(t)}</div>` : ''}</div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
-    const url = cthUrl(t[6]);
+    const ext = extLinks(t);
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b>${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
-      + `<div class="anW muted">${esc([t[3], t[4], t[6], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}${url ? ` · <a class="anExt" data-url="${esc(url)}" title="${esc(I18N.t('Konkordanz der hethitischen Keilschrifttafeln (hethiter.net)'))}">hethiter.net ↗</a>` : ''}</div></div>`;
+      + `<div class="anW muted">${esc([t[3], t[4], t[6], t[7].length ? 'COS ' + t[7].join(', ') : ''].filter(Boolean).join(' · '))}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // „Alle Texte“: Katalog von TUAT und TUAT.NF, nach Band gruppiert; mit Filter als Trefferliste
   function renderCatalog() {
@@ -129,7 +131,7 @@ function create(host) {
     if (before) before(); host.setCmtRow(row.dataset.l); return true;
   }
   $('#anBody').addEventListener('click', e => {
-    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (/^https:\/\/www\.hethport\.uni-wuerzburg\.de\//.test(x.dataset.url)) window.api?.openExternal?.(x.dataset.url); return; }
+    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(x.dataset.url); return; }
     const a = e.target.closest('.anV'); if (a) gotoVerse(a.dataset.v);
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);

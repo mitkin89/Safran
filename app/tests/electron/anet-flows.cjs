@@ -17,6 +17,8 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("document.querySelectorAll('#anBody details.tuBand').length>=28",'TUAT-Katalog nach Bänden');
  await js("{const f=document.querySelector('#anFilter');f.value='Gilgamesch-Epos';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
+ await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .tuE a.anExt')].some(a=>/etcsl\\.orinst\\.ox\\.ac\\.uk\\/section1\\/tr112\\.htm/.test(a.dataset.url))",'ETCSL-Link im Katalog');
  await js("document.querySelector('#anAll').click()");
  await waitFor("document.querySelector('#anBody .anE:not(.tuE)')&&!document.querySelector('#anBody details.tuBand')",'zurück zum Kapitel');
  // anpinnen -> Reiter in der Werkzeugleiste

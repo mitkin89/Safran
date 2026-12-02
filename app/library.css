@@ -3478,7 +3478,8 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 .anE .anTu .anTuRef { white-space: nowrap; }
 .anE.tuE .anT b { font-weight: 600; }
 .anE.tuE.tuSec { opacity: .75; }
-.anE .anExt { cursor: pointer; color: var(--accent, #6aa0ff); }
+.anE .anExt { cursor: pointer; color: var(--accent, #6aa0ff); white-space: nowrap; }
+.anE .tuExt { font-size: .82em; margin-top: 1px; }
 .tuHead { margin: 12px 0 4px; font-size: .95em; }
 .tuHead small { font-weight: normal; }
 details.tuBand { margin: 0 0 4px; }
