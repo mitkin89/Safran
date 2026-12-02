@@ -1,0 +1,8274 @@
+[
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "cd185a8bc668787c9445786f355f17ec651ed4b7e6f019a87ecebb2a5c7dba52",
+      "germanMainTextSha256": "3400e055a95375a1f129433b3998b9d0cf7d3429778c13fed5aa8640f64d13de"
+    },
+    "note": "Erwerbsarten, Geldbeträge, Freigabe und Levirat bleiben jeweils getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Eine Frau",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "wird",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "auf drei Arten",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "erworben",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "und erwirbt sich selbst",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "auf zwei Arten.",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "Sie wird erworben",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "Urkunde",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "und Beischlaf.",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Durch Geld,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "und zwar,",
+        "he": [],
+        "note": "Deutscher Verknüpfungsrahmen."
+      },
+      {
+        "de": "so sagen",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "Bet-Schammai,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "durch einen Denar",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "oder den Wert",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "eines Denars.",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "Bet-Hillel aber",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "sagen:",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "Durch eine Peruta",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "oder den Wert",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "einer Peruta.",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "Wieviel ist",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "eine Peruta?",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "Ein Achtel",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "eines italischen Issar.",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "Sie erwirbt sich selbst",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "durch Scheidebrief",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "und Tod",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "des Gatten.",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "Eine Schwägerin",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "wird erworben",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "durch Beischlaf",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "und erwirbt sich selbst",
+        "he": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "de": "durch Chaliza",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "und Tod",
+        "he": [
+          46
+        ]
+      },
+      {
+        "de": "des Schwagers.",
+        "he": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "cd185a8bc668787c9445786f355f17ec651ed4b7e6f019a87ecebb2a5c7dba52",
+      "germanMainTextSha256": "c3e2771af0d8ac476605d97a0ddb87bb3911c423e247ec3386dab8ec55947c22"
+    },
+    "note": "Die additive Geldformulierung folgt dem vorhandenen Deutsch; die Erwerbsarten sind einzeln gelesen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DIE FRAU",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "WIRD",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "AUF DREI ARTEN",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "ANGEEIGNET",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "UND EIGNET SICH SELBST AN",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "AUF ZWEI ARTEN!",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "SIE WIRD ANGEEIGNET",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "URKUNDE",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "UND BEISCHLAF.",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "WIE DIE SCHULE ŠAMMAJS",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "MIT EINEM DENAR",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "UND DEM WERTE",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "EINES DENARS,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "UND WIE DIE SCHULE HILLELS",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "MIT EINER PERUṬA",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "UND DEM WERTE",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "EINER PERUṬA.",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "WIEVIEL IST",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "EINE PERUṬA?",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "EIN ACHTEL",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "EINES ITALISCHEN ASSARS.",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "SIE EIGNET SICH SELBST AN",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "DURCH SCHEIDEBRIEF",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "UND TOD",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "IHRES EHEMANNES.",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "DIE EHESCHWÄGERIN",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "WIRD ANGEEIGNET",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "DURCH BEISCHLAF",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "UND EIGNET SICH SELBST AN",
+        "he": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "de": "DURCH ḤALIÇA",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "UND TOD",
+        "he": [
+          46
+        ]
+      },
+      {
+        "de": "DES EHESCHWAGERS.",
+        "he": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e562294618fa107ba484f3f013baba9e5b2168caf42bb887a6e6bc2c6b0c9981",
+      "germanMainTextSha256": "1ead23ec6e91ba57773c49998d4f1b7319bc7eec719bccb461d61322f190dd95"
+    },
+    "note": "Dienstjahre, Jobeljahr und Ablösung sowie Pubertätszeichen und Ohrdurchstechung bleiben getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Ein hebräischer Knecht",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "wird erworben",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "durch Geld",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "und Urkunde",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "und erwirbt sich selbst",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "durch die Jahre,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "durch das Jobeljahr",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und durch Verminderung",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "des (Kauf) geldes.",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "Ihm überlegen",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "ist eine hebräische Magd,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "die",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "(auch) durch die Pubertätszeichen",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "sich selbst erwirbt.",
+        "he": [
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "Der (am Ohr) durchstochene (Knecht)",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "wird erworben",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "durch das Durchstechen",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "und erwirbt sich selbst",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "durch das Jobeljahr",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "und durch den Tod",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "des Herrn.",
+        "he": [
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e562294618fa107ba484f3f013baba9e5b2168caf42bb887a6e6bc2c6b0c9981",
+      "germanMainTextSha256": "02d731b4dd6d712645685fd9bef0d6e79b21979a001aae20f264ad1cd27aeb99"
+    },
+    "note": "ANGEBOHRTE ist die erhaltene deutsche Quellform der Ohrdurchbohrung; keine Glättung.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DER HEBRÄISCHE SKLAVE",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "WIRD ANGEEIGNET",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "DURCH GELD",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "UND URKUNDE,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "UND EIGNET SICH SELBST AN",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "DURCH DIE JAHRE,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "DURCH DAS JOBELJAHR",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UND DURCH REDUKTION",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "DES KAUFGELDES.",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "IHM ÜBERLEGEN",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "IST DIE HEBRÄISCHE MAGD,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "DIE SICH",
+        "he": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "[AUCH] DURCH PUBERTÄTSZEICHEN",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "ANEIGNET.",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "DER ANGEBOHRTE",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "WIRD",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "DURCH DAS ANBOHREN",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "ANGEEIGNET,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "UND EIGNET SICH SELBST AN",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "DURCH DAS JOBELJAHR",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "UND DURCH DEN TOD",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "DES HERRN.",
+        "he": [
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "3c2e3c100cb5f6e5bbb63ada1f7d7eedf7084904d8a7eb3ea6aaab840b14eade",
+      "germanMainTextSha256": "e24cb011b2344d0a2c312500b1557b48d38cd54cfee1f8139ed4a1667b7e8270"
+    },
+    "note": "Zahlung und Empfang sind deutsche kontextuelle Ausführungen von durch andere/durch sich selbst; die Meinungen bleiben getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Ein kanaanitischer Knecht",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "wird erworben",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "Urkunde",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "und Besitznahme",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "und erwirbt sich selbst",
+        "he": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "das durch andere (gezahlt wird),",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "und durch Urkunde,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "die von ihm selbst (in Empfang genommen wird);",
+        "he": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "de": "so sagt",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "R. Meïr.",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "Die Weisen aber",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "sagen:",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "Durch Geld,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "(auch) wenn es durch ihn selbst (gezahlt wird),",
+        "he": [
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "de": "und durch Urkunde,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "(auch) wenn sie von anderen (in Empfang genommen wird,",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "nur",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "muß",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "das Geld",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "von anderen sein.",
+        "he": [
+          33,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "3c2e3c100cb5f6e5bbb63ada1f7d7eedf7084904d8a7eb3ea6aaab840b14eade",
+      "germanMainTextSha256": "b53ebb260be39ea77807e00d27ca83446d616f91d5afeab5a36d77d78fa64252"
+    },
+    "note": "Die zahlende und die empfangende Seite sind anhand der örtlichen Parallelismen unterschieden.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DER KENAA͑NITISCHE SKLAVE",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "WIRD ANGEEIGNET",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "URKUNDE",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "UND BESITZNAHME,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "UND EIGNET SICH SELBST AN",
+        "he": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "DAS ANDERE [ZAHLEN],",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "UND DURCH URKUNDE,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "DIE ER SELBER [EMPFÄNGT]",
+        "he": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "de": "– SO",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "R. MEÍR;",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "DIE WEISEN",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "SAGEN,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "DAS ER SELBER [ZAHLT],",
+        "he": [
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "de": "UND DURCH URKUNDE,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DIE ANDERE [EMPFANGEN],",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "NUR",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "MUSS ES",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "DAS GELD",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "ANDERER SEIN.",
+        "he": [
+          33,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b34eb963b082c317021c2f8a63425e03da72bd5c0a7684ef166c2745a81957c2",
+      "germanMainTextSha256": "6ea3d3e2967ea6b6b72d2cb6d3cb33b2921a1c13952c3d486e94027f467bbe20"
+    },
+    "note": "Eliëser gegenüber K אלעז׳ bleibt als Namensunterschied offen; die drei Erwerbshandlungen sind getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Großvieh",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "wird erworben",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "durch Übergabe",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "und Kleinvieh",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "durch Hochheben;",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "so sagen",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "R. Meïr",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "und R.",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "Eliëser.",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          11
+        ],
+        "note": "K אלעז׳ ist Eleasar, deutsch Eliëser."
+      },
+      {
+        "de": "Die Weisen aber",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "sagen:",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "Kleinvieh",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "wird",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "durch Ansichziehen",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "erworben.",
+        "he": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b34eb963b082c317021c2f8a63425e03da72bd5c0a7684ef166c2745a81957c2",
+      "germanMainTextSha256": "bb04503794e792b828d71d4317cb10035c7967073c4f68e6acd298f78db77941"
+    },
+    "note": "ELIE͑ZER gegenüber K אלעז׳ bleibt unsicher; die vorhandene abgekürzte Namensform wird nicht erweitert.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "EIN GROSSVIEH",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "WIRD",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "DURCH ÜBERGABE",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "UND EIN KLEINVIEH",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "DURCH DAS HOCHHEBEN",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ANGEEIGNET",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "– SO",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "R. MEÍR",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "UND R.",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "ELIE͑ZER;",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          11
+        ],
+        "note": "K אלעז׳ Eleasar gegenüber deutschem Eliezer."
+      },
+      {
+        "de": "DIE WEISEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "SAGEN,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "DAS KLEINVIEH",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "WERDE",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DURCH DAS ANSICHZIEHEN",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "ANGEEIGNET.",
+        "he": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "3cc3e64e1cf3a4050d717e03839a320ea36c55b7d8f6c88c3203362d53af2506",
+      "germanMainTextSha256": "118a029529886d27d103dc7624e6931f830e29a2f9437a060031d4d9034f416c"
+    },
+    "note": "Haftende und nicht haftende Güter sowie der abschließende Eidesbezug sind je einzeln gelesen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Güter,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "die Sicherheit gewähren,",
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "de": "werden erworben",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Urkunde",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "und Besitznahme",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und solche,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "die keine Sicherheit gewähren,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "werden nur",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "durch Ansichziehen",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "erworben.",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "Güter,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "die keine Sicherheit gewähren,",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "werden",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "mit Gütern,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "die Sicherheit gewähren,",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "erworben",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "Urkunde",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "und Besitznahme.",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "Güter, die keine Sicherheit gewähren,",
+        "he": [
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "de": "verbinden",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "Güter,",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "die Sicherheit gewähren,",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "daß man",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "ihretwegen",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "schwöre.",
+        "he": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "3cc3e64e1cf3a4050d717e03839a320ea36c55b7d8f6c88c3203362d53af2506",
+      "germanMainTextSha256": "713caaa8bc1bb218fcc1bd5f3b266fd949397e65ff354da79b4ab23f65e29df8"
+    },
+    "note": "Goldschmidts letzte Passivform beschreibt die Verknüpfung der Güter im Eidesverfahren; die Eidesfolge bleibt von der Eigentumsübertragung getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "GÜTER,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DIE SICHERHEIT GEWÄHREN,",
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "de": "WERDEN",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "URKUNDE",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND BESITZNAHME",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "ANGEEIGNET,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "UND DIE KEINE SICHERHEIT GEWÄHREN,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "WERDEN NUR",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "DURCH DAS ANSICHZIEHEN",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "ANGEEIGNET.",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "GÜTER,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "DIE KEINE SICHERHEIT GEWÄHREN,",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "WERDEN",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "MIT GÜTERN,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "DIE SICHERHEIT GEWÄHREN,",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "ANGEEIGNET",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "DURCH GELD,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "URKUNDE",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "UND BESITZNAHME;",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "FERNER WERDEN SIE",
+        "he": [
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "de": "MIT GÜTERN,",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "DIE EINE SICHERHEIT GEWÄHREN,",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "VERBUNDEN,",
+        "he": [
+          31
+        ],
+        "note": "Deutsch formuliert die Verbindung passiv; K זוקקים beschreibt die Bindung der haftenden Güter an den Eidesfall."
+      },
+      {
+        "de": "UM AUCH WEGEN DIESER",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "SCHWÖREN ZU MÜSSEN.",
+        "he": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e56f210d85fae9876f8d2447223ea0d36c48c0a3a7374ef543285fdc77042d59",
+      "germanMainTextSha256": "f4f4ea37c38975703c48df2a174dc02008dd6277638e9fbd35f761e46ef7cb87"
+    },
+    "note": "Der Tauschfall unterscheidet Erwerb und Haftung; Heiligtum und Laie folgen als eigener Vergleich.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Bei allem,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "was",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "als Gegenwert",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "für ein anderes",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "dient,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "ist der eine,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "sobald",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "der andere",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "es erworben hat,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "für das Eingetauschte",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "haftbar.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "Wie ist dies?",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "Wenn jemand",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "einen Ochsen",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "gegen eine Kuh",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "getauscht hat,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "oder einen Esel",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "gegen einen Ochsen,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "so ist er,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "wenn",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "der andere",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "es erworben hat,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "für das Eingetauschte",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "haftbar.",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "Das Heiligtum",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "erwirbt",
+        "he": [],
+        "note": "Deutsche Ausführung von רשות Herrschaft/Besitz."
+      },
+      {
+        "de": "durch Geld,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "der Laie",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "durch Besitznahme.",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "Dem Höchsten gegenüber",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "gilt das Sprechen",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "so viel wie die Übergabe",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "bei einem Laien.",
+        "he": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e56f210d85fae9876f8d2447223ea0d36c48c0a3a7374ef543285fdc77042d59",
+      "germanMainTextSha256": "8a7d4fe2c9e5378714c48aa0f1921bddef1d907023ae00ddad48e43f7b8cfc14"
+    },
+    "note": "Der deutsche Tauschfall endet vor dem K-Vergleich Heiligtum/Laie; dieser ist im vorhandenen deutschen Folgeabschnitt nicht fortgesetzt.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "reason": "Der abschließende Vergleich Heiligtum/Laie und Sprechen/Übergabe fehlt im gelieferten deutschen Auszug; der Folgeabschnitt beginnt bei den Geboten."
+      }
+    ],
+    "groups": [
+      {
+        "de": "WENN JEMAND",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "DAS, WAS ZAHLUNGSMITTEL IST,",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "[IN TAUSCH GEGEBEN HAT],",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "SO IST ER,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "SOBALD",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "DER ANDERE",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ES ERWORBEN HAT,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "FÜR DAS EINGETAUSCHTE",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "HAFTBAR.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "ZUM BEISPIEL:",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "WENN ER",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "EIN RIND",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "AUF eine KUH",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ODER EINEN ESEL",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "AUF EIN RIND",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "GETAUSCHT HAT,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "SO IST ER,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "SOBALD",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DER ANDERE",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "SEINES GEEIGNET HAT,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "FÜR DAS EINGETAUSCHTE",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "HAFTBAR.",
+        "he": [
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "78e7791594bc92def2ca16cd804013c3507e895def6521693111886cd0246106",
+      "germanMainTextSha256": "144492879cfedbddb2a8ef7a2e0d490ca101a3af5236cdd4c2aa29d313e0c6c6"
+    },
+    "note": "Die örtliche K-Folge nennt zuerst Pflichten des Vaters am Sohn und dann des Sohns am Vater. Die letzten Verbote stehen deutsch in umgekehrter Reihenfolge.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Zu allen Pflichten",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "dem Sohne gegenüber,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "die dem Vater obliegen,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "sind Männer",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "verpflichtet,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "Frauen aber",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "davon befreit.",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "Zu allen Pflichten",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "dem Vater gegenüber,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "die dem Sohne obliegen,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "sind sowohl Männer",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "als auch Frauen",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "verpflichtet.",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "Zu allen Geboten,",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "die an eine bestimmte Zeit gebunden sind,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "sind Männer",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "verpflichtet,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "Frauen aber",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "davon befreit.",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "Zu allen Geboten,",
+        "he": [
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "de": "die nicht",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "an eine bestimmte Zeit gebunden sind,",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "sind sowohl Männer",
+        "he": [
+          34,
+          35
+        ]
+      },
+      {
+        "de": "als auch Frauen",
+        "he": [
+          36,
+          37
+        ]
+      },
+      {
+        "de": "verpflichtet.",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "Zur (Einhaltung) aller Verbote,",
+        "he": [
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "einerlei ob sie",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "an eine bestimmte Zeit gebunden",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "oder nicht",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "gebunden sind,",
+        "he": [
+          48,
+          49
+        ]
+      },
+      {
+        "de": "sind sowohl Männer",
+        "he": [
+          50,
+          51
+        ]
+      },
+      {
+        "de": "als auch Frauen",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "verpflichtet,",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "ausgenommen",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "das Verbot des Zerstörens,",
+        "he": [
+          58,
+          59
+        ]
+      },
+      {
+        "de": "des Rundscherens",
+        "he": [
+          56,
+          57
+        ]
+      },
+      {
+        "de": "und der Verunreinigung an Toten.",
+        "he": [
+          60,
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "78e7791594bc92def2ca16cd804013c3507e895def6521693111886cd0246106",
+      "germanMainTextSha256": "e7b9125d28a80f8a294c242c72d770527c7783ee25618cc41d88209870d8725e"
+    },
+    "note": "Die ungewöhnliche deutsche Genitivformel wird im Kontext als Gebote betreffend Sohn für Vater und betreffend Vater für Sohn gelesen; tatsächliche Personenwörter bleiben quer zur deutschen Reihenfolge verknüpft, ohne gegensätzliche Rechtspflichten zu behaupten.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "ZU ALLEN GEBOTEN",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "DES SOHNES",
+        "he": [
+          4
+        ],
+        "note": "Gebote betreffend den Sohn; K nennt den Sohn nach על."
+      },
+      {
+        "de": "FÜR DEN VATER",
+        "he": [
+          2,
+          3
+        ],
+        "note": "Der Vater ist im K das vorangehende האב; deutsche Formel benennt den Verpflichteten nach für."
+      },
+      {
+        "de": "SIND MÄNNER",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "VERPFLICHTET",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND FRAUEN",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "DAVON FREI,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "UND ZU ALLEN GEBOTEN",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "DES VATERS",
+        "he": [
+          13
+        ],
+        "note": "Gebote betreffend den Vater; K nennt den Vater nach על."
+      },
+      {
+        "de": "FÜR DEN SOHN",
+        "he": [
+          11,
+          12
+        ],
+        "note": "Der Sohn steht im K als vorangehendes הבן; deutsche Formel benennt den Verpflichteten nach für."
+      },
+      {
+        "de": "SIND SOWOHL MÄNNER",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "ALS AUCH FRAUEN",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "VERPFLICHTET.",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "ZU ALLEN",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "VON EINER FESTGESETZTEN ZEIT BEDINGTEN",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "GEBOTEN",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "SIND MÄNNER",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "VERPFLICHTET",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "UND FRAUEN",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DAVON FREI,",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "UND ZU ALLEN",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "VON EINER FESTGESETZTEN ZEIT",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "NICHT BEDINGTEN",
+        "he": [
+          31,
+          33
+        ]
+      },
+      {
+        "de": "GEBOTEN",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "SIND SOWOHL MÄNNER",
+        "he": [
+          34,
+          35
+        ]
+      },
+      {
+        "de": "ALS AUCH FRAUEN",
+        "he": [
+          36,
+          37
+        ]
+      },
+      {
+        "de": "VERPFLICHTET.",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "ALLE VERBOTE ABER,",
+        "he": [
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "EINERLEI OB",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "VON EINER FESTGESETZTEN ZEIT BEDINGT",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "ODER NICHT",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "VON EINER FESTGESETZTEN ZEIT BEDINGT,",
+        "he": [
+          48,
+          49
+        ]
+      },
+      {
+        "de": "GELTEN",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "SOWOHL FÜR MÄNNER",
+        "he": [
+          50,
+          51
+        ]
+      },
+      {
+        "de": "ALS AUCH FÜR FRAUEN,",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "AUSGENOMMEN",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "DAS VERBOT DES RUNDSCHERENS,",
+        "he": [
+          56,
+          57
+        ]
+      },
+      {
+        "de": "DES ZERSTÖRENS",
+        "he": [
+          58,
+          59
+        ]
+      },
+      {
+        "de": "UND DER VERUNREINIGUNG AN TOTEN.",
+        "he": [
+          60,
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "326d379a6178e290783bc26879f8d6283b0d9b70e5bece5b8ba2ed32561e618d",
+      "germanMainTextSha256": "b5eceffbaac035ab6413ed7a4fa99adb362ba7dbe0e2df4aa72aec4a0685f0a3"
+    },
+    "note": "Sprengen und Auffangen sind deutsch gegenüber K vertauscht; der Ausnahmesatz betrifft ausdrücklich das Schwingen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Das Stützen,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "Schwingen,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "Heranbringen,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "Abheben des Komez,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "Aufräuchern,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "Abkneipen,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Sprengen",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und Auffangen",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "erfolgt",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "durch Männer",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und nicht",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "durch Frauen,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ausgenommen",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "das Speiseopfer",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "einer Sota",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "und einer Nasiräerin,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "bei denen sie",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "schwingen.",
+        "he": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "326d379a6178e290783bc26879f8d6283b0d9b70e5bece5b8ba2ed32561e618d",
+      "germanMainTextSha256": "3f52db755a0235f6fd7d7e828fe43cd1837b60cdf8422c5d1683d7c83641612f"
+    },
+    "note": "Die acht Opferhandlungen bleiben einzeln verbunden; der Ausnahmefall wird nicht auf andere Handlungen ausgedehnt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DAS STÜTZEN,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DAS SCHWINGEN,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DAS HERANBRINGEN,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "DAS ABHEBEN,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "DAS AUFRÄUCHERN,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "DAS ABKNEIFEN,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DIE AUFNAHME",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND DAS SPRENGEN",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "ERFOLGT NUR",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "DURCH MÄNNER",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UND NICHT",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "DURCH FRAUEN,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "AUSGENOMMEN",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "DAS SPEISOPFER",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "DER EHEBRUCHSVERDÄCHTIGTEN",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "UND DER NEZIRA,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "BEI DENEN DIESE",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "ZU SCHWINGEN HABEN.",
+        "he": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "7ab2c38f0043c9f52cfd1253608b75151519df77e21dd7381af3b709cf2aee50",
+      "germanMainTextSha256": "cd8af036a24f4435524079a4c564f14496f9677adf04c5fe85f32f6bc4fef7d1"
+    },
+    "note": "Die beiden Regelglieder stehen deutsch in umgekehrter Reihenfolge; die Ausnahme Orla/Kilajim bleibt an derselben Liste.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Jedes Gebot,",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "das an das Land gebunden ist,",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "gilt nur",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "im Land;",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "(jedes aber),",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "das nicht",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "an das Land gebunden ist,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "gilt",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "sowohl im Land",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "als auch außerhalb des Landes,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "ausgenommen",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "Orla",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "und Kilajim.",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R. Eliëser",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "Auch ausgenommen",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "das Neue.",
+        "he": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "7ab2c38f0043c9f52cfd1253608b75151519df77e21dd7381af3b709cf2aee50",
+      "germanMainTextSha256": "4a1998939f95dcb32159a780ab6d59bc0a597362c41e853ec729672d78a9415b"
+    },
+    "note": "Regelglieder folgen umgekehrter K-Reihenfolge; JISRAÉLITISCHEN erläutert das Land.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "JEDES GESETZ,",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "DAS",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "MIT DEM [JISRAÉLITISCHEN] LANDE",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ZUSAMMENHÄNGT,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "GILT NUR",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "IM LANDE",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "UND DAS NICHT",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "MIT DEM LANDE",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "ZUSAMMENHÄNGT,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "GILT",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "SOWOHL IM LANDE",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ALS AUCH AUSSERHALB DES LANDES,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "AUSGENOMMEN [DIE GESETZE]",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "VOM UNGEWEIHTEN",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "UND VON DER MISCHFRUCHT;",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R. ELIE͑ZER",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "AUCH DAS",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "VOM NEUEN.",
+        "he": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "1:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "d148042f9987432a9419bcfeda7ec9425c3b2d6ffa9b815e8ef0aac4bc5dfe19",
+      "germanMainTextSha256": "e3c4ac89717a0096cb8b670e93d64472b433229488fa513a04412ce1d57c2c43"
+    },
+    "note": "Deutsch versetzt den positiven Dreier-Fall vor den negativen; sündigt nicht so schnell ist zusätzliche Auslegung, nicht K-Haupttext.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wer auch nur",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "ein Gebot",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "erfüllt,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "dem wird",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Gutes zuteil;",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "sein Leben",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "wird verlängert,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "und er erbt",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "das Land.",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "Wer aber",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ein Gebot",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "nicht erfüllt,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "dem wird",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "Gutes",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "nicht",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "zuteil;",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "sein Leben",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "wird nicht verlängert,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "und er erbt",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "das Land",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "nicht.",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "Wer",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "in Schriftwort, Mischna und Lebensart",
+        "he": [
+          42
+        ],
+        "note": "K בשלשתן in den dreien; die drei Gebiete sind deutsch ausdrücklich wiederholt."
+      },
+      {
+        "de": "bewandert ist,",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "sündigt nicht so schnell,",
+        "he": [],
+        "note": "Deutscher Auslegungssatz ohne K-Entsprechung zwischen מחזיק und עליו הכתוב אומר."
+      },
+      {
+        "de": "wie es heißt",
+        "he": [
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "de": "(Koh. 4, 12):",
+        "he": [],
+        "note": "Stellenangabe."
+      },
+      {
+        "de": "„Und der dreifache Faden",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "reißt",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "nicht so schnell",
+        "he": [
+          48,
+          49
+        ]
+      },
+      {
+        "de": "ab.“",
+        "he": [
+          50
+        ]
+      },
+      {
+        "de": "Wer aber",
+        "he": [
+          28,
+          29
+        ]
+      },
+      {
+        "de": "weder in Schriftwort,",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "noch in Mischna,",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "noch in Lebensart",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "bewandert ist,",
+        "he": [],
+        "note": "Deutsche Ergänzung des elliptischen K שאינו."
+      },
+      {
+        "de": "gehört nicht",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "zur Kulturwelt.",
+        "he": [
+          39,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "1:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "d148042f9987432a9419bcfeda7ec9425c3b2d6ffa9b815e8ef0aac4bc5dfe19",
+      "germanMainTextSha256": "3237a8799007ab3bb572380b17a31c4727b5dcbbffc307a08ebaf1a5de07b54f"
+    },
+    "note": "Der gelieferte Auszug endet nach dem Erbfall; die Schrift/Mischna/Lebensart-Regeln mit dem dreifachen Faden folgen hier nicht.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "reason": "Regeln zu Schrift, Mischna und Lebensart mit Beleg vom dreifachen Faden fehlen im gelieferten Goldschmidt-Auszug."
+      }
+    ],
+    "groups": [
+      {
+        "de": "WER AUCH NUR",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "EIN GEBOT",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "AUSÜBT,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DEM",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "ERWEIST MAN GUTES,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "MAN VERLÄNGERT",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "IHM",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DAS LEBEN",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "UND ER ERBT",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "DAS LAND;",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "WER",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "EIN GEBOT",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "NICHT AUSÜBT,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "DEM",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "ERWEIST MAN",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "GUTES,",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "MAN VERLÄNGERT",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "IHM",
+        "he": [],
+        "note": "Deutscher Dativ parallel zum vorhergehenden Glied; kein eigenes K-Suffix am Verb."
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "DAS LEBEN",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "UND ER ERBT",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "NICHT",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "DAS LAND.",
+        "he": [
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "377f18821cd2d9d63e7c6ee7996e4686a39f30e28845720e3b1e16a3b86b5c7f",
+      "germanMainTextSha256": "2d6092cbddd541a09d856ec7c0d7942b92d48a4219988826d2a8ae45cb667c9a"
+    },
+    "note": "Dattel-Einzelangebote und gemeinsam summiertes Angebot sind getrennt; Deutsch hat nur zwei der drei K-Einzelformeln.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          25,
+          26,
+          27
+        ],
+        "reason": "Dritte vollständige Einzelanrede התקדשי לי בזו wird deutsch nicht wiederholt; nicht mit dem anschließenden gemeinsamen Angebot verwechseln."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Der Mann",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "kann sich (eine Frau) antrauen",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "sowohl persönlich",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "als auch durch seinen Beauftragten.",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "Die Frau",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "kann angetraut werden",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "sowohl persönlich",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "als auch durch ihren Beauftragten.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "Ein Mann",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "kann",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "seine Tochter,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "wenn sie noch ein Mädchen ist,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "antrauen",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "sowohl persönlich",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "als auch durch seinen Beauftragten.",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "Wenn jemand",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "zu einer Frau",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "„Sei",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "mir",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "angetraut",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "mit dieser Dattel;",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "sei",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "mir",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "angetraut",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "mit dieser!“,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "so ist sie,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "wenn eine von ihnen",
+        "he": [
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "de": "eine Peruta",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "wert ist,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "angetraut,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "wenn aber nicht,",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "nicht angetraut.",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "(Wenn er sagt):",
+        "he": [],
+        "note": "Deutsche Wiederaufnahme des Redeeinsatzes."
+      },
+      {
+        "de": "„(Sei mir angetraut)",
+        "he": [],
+        "note": "Ergänzte Wiederaufnahme der Antrauungsformel."
+      },
+      {
+        "de": "mit dieser",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "und mit dieser",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "und mit dieser!“,",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "so ist sie,",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "wenn alle zusammen",
+        "he": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "de": "eine Peruta",
+        "he": [
+          46
+        ]
+      },
+      {
+        "de": "wert sind,",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "angetraut,",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "wenn aber nicht,",
+        "he": [
+          48,
+          49
+        ]
+      },
+      {
+        "de": "nicht angetraut.",
+        "he": [
+          50,
+          51
+        ]
+      },
+      {
+        "de": "Wenn sie",
+        "he": [
+          52
+        ]
+      },
+      {
+        "de": "eine nach der anderen",
+        "he": [
+          54,
+          55
+        ]
+      },
+      {
+        "de": "aufgegessen hat,",
+        "he": [
+          53
+        ]
+      },
+      {
+        "de": "so ist sie nur angetraut,",
+        "he": [
+          56,
+          57,
+          58
+        ]
+      },
+      {
+        "de": "wenn",
+        "he": [
+          59
+        ]
+      },
+      {
+        "de": "eine von ihnen",
+        "he": [
+          60,
+          61
+        ]
+      },
+      {
+        "de": "eine Peruta",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "wert ist.",
+        "he": [
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "377f18821cd2d9d63e7c6ee7996e4686a39f30e28845720e3b1e16a3b86b5c7f",
+      "germanMainTextSha256": "4892f0f1c6d5667f13b3c58c870023a81a5e46a5078a14b5b0402660bf350e20"
+    },
+    "note": "Der gelieferte deutsche Abschnitt endet nach der Stellvertretungsregel; die gesamte Dattelfallreihe fehlt im vorhandenen Auszug.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "reason": "Dattelfälle mit wiederholten Einzelangeboten, Summierung und aufeinanderfolgendem Essen fehlen im gelieferten Auszug; der folgende Abschnitt beginnt bei Wein/Honig. Eine Suche im vorhandenen Goldschmidt-Traktat ergab keine verschobene Dattelfallreihe."
+      }
+    ],
+    "groups": [
+      {
+        "de": "DER MANN",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "KANN SICH [EINE FRAU] ANTRAUEN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "PERSÖNLICH",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "UND DURCH EINEN BEAUFTRAGTEN,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "DIE FRAU",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "KANN ANGETRAUT WERDEN",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "PERSÖNLICH",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND DURCH EINEN BEAUFTRAGTEN.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "EIN MANN",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "KANN",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "SEINE TOCHTER",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "IM MÄDCHENALTER",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "ANTRAUEN",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "PERSÖNLICH",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "UND DURCH SEINEN BEAUFTRAGTEN.",
+        "he": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "112aad87f97b13882bbe3f5d2f88e3d2734b5ad706b9aa3082a8397a4616df9f",
+      "germanMainTextSha256": "e2e5b57d7cae4269994372885c1d18cd6c896d787b2cdc0e842b4e51cbf5304d"
+    },
+    "note": "Wein/Honig und Silber/Gold werden paarweise gelesen; Arm/Reich steht deutsch in umgekehrter K-Reihenfolge.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "(Wenn jemand zu einer Frau sagt):",
+        "he": [],
+        "note": "Ergänzter deutscher Redeeinsatz."
+      },
+      {
+        "de": "„Sei",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "mir",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "angetraut",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "mit diesem Becher",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "Wein!“,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "daß es Honig ist;",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… mit diesem Becher)",
+        "he": [],
+        "note": "Deutsche Wiederaufnahme des vorherigen Gegenstands."
+      },
+      {
+        "de": "Honig!“,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "daß es Wein ist;",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… mit diesem Silberdenar!",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "“,",
+        "he": [],
+        "note": "Quellinterpunktion."
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "daß es ein Golddenar ist;",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… mit diesem Golddenar!“,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "daß es ein Silberdenar ist;",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(Sei mir angetraut)",
+        "he": [],
+        "note": "Deutsche wiederholte Antrauungsformel."
+      },
+      {
+        "de": "unter der Bedingung,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "daß ich",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "reich bin!“,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "daß er arm ist;",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich)",
+        "he": [],
+        "note": "Deutsche Wiederaufnahme der Bedingungsformel."
+      },
+      {
+        "de": "arm bin!“,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "daß er reich ist,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "R. Simon",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "Wenn er sie",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "zu ihrem Vorteil",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "getäuscht hat,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "ist sie angetraut.",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "112aad87f97b13882bbe3f5d2f88e3d2734b5ad706b9aa3082a8397a4616df9f",
+      "germanMainTextSha256": "4d98c789c0de9f878dce175e6e9a8623701ca269534312a80c89c79ed1690e42"
+    },
+    "note": "Die alternierenden Gegenstände sind einzeln zugeordnet; Reich/Arm folgt umgekehrter Reihenfolge.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN ER ZU IHR GESAGT HAT:]",
+        "he": [],
+        "note": "Ergänzter deutscher Redeeinsatz."
+      },
+      {
+        "de": "SEI",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "MIR",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "MIT DIESEM BECHER",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "WEIN",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "ANGETRAUT,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DASS ES HONIG IST,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ODER:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "MIT DIESEM BECHER",
+        "he": [],
+        "note": "Deutsche Gegenstandswiederaufnahme."
+      },
+      {
+        "de": "HONIG,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "DASS ES WEIN IST,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "ODER:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "MIT DIESEM SILBERNEN DENAR,",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "DASS ER GOLD IST,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "ODER:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "GOLDENEN,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DASS ER SILBER IST,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "ODER:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "MIT DER ZUSICHERUNG,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "DASS ICH",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "REICH BIN,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "DASS ER ARM IST,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "ODER:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "ARM BIN,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "DASS ER REICH IST,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT.",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "R. ŠIMÓN",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "HAT ER SIE",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "ZU [IHREM] VORTEIL",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "GETÄUSCHT,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "SEI SIE IHM ANGETRAUT.",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "c38ddc136ee5799e790b451e07f7a3508743da6eef2eac466ac7c555abe82182",
+      "germanMainTextSha256": "3c56aef1893b889c2f377c40eb34af698e83698526586f758ae91dad7571c21f"
+    },
+    "note": "Die Berufsbezeichnung גדלת wird örtlich beim Haarflechten gelesen; die beiden Kinderfälle stehen deutsch in umgekehrter Reihenfolge.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "(Wenn jemand zu einer Frau sagt:",
+        "he": [],
+        "note": "Deutscher ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Sei mir angetraut)",
+        "he": [],
+        "note": "Wiederholte Antrauungsformel ohne K-Wörter hier."
+      },
+      {
+        "de": "unter der Bedingung,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "daß ich",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "ein Priester bin!“,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "daß er ein Levite ist;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich ein)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "Levite bin!“,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "daß er ein Priester ist;",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich ein)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "Nathin bin!“,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "daß er ein Bastard ist;",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich ein)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "Bastard bin!“,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "daß er ein Nathin ist;",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "in einer Stadt wohne!“,",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "daß er in einer Großstadt wohnt;",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß ich)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "in einer Großstadt wohne!“,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "daß er in einer Stadt wohnt;",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… unter der Bedingung,",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "daß mein Haus",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "nahe",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "dem Badehaus ist!“,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "daß es fern ist;",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„(… unter der Bedingung, daß es)",
+        "he": [],
+        "note": "Wiederholte Bedingungsformel."
+      },
+      {
+        "de": "fern ist!“,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "und es stellt sich heraus,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "daß es nahe ist;",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… unter der Bedingung,",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "daß ich",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "eine Tochter habe,",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "oder eine Magd habe,",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "die Haare flechten kann",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "!“,",
+        "he": [],
+        "note": "Quellinterpunktion."
+      },
+      {
+        "de": "und er hat keine;",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… unter der Bedingung,",
+        "he": [
+          45,
+          46
+        ]
+      },
+      {
+        "de": "daß ich keine habe!“,",
+        "he": [
+          47,
+          48
+        ]
+      },
+      {
+        "de": "und er hat eine;",
+        "he": [
+          49,
+          50
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… unter der Bedingung,",
+        "he": [
+          58,
+          59
+        ]
+      },
+      {
+        "de": "daß ich keine Kinder habe!“,",
+        "he": [
+          60,
+          61
+        ],
+        "note": "Kinder aus dem vorhergehenden K-Glied ausdrücklich wiederholt; Rede wird in erste Person umgesetzt."
+      },
+      {
+        "de": "und er hat (Kinder);",
+        "he": [
+          62,
+          63
+        ]
+      },
+      {
+        "de": "oder:",
+        "he": [],
+        "note": "Deutscher Listenrahmen."
+      },
+      {
+        "de": "„… unter der Bedingung,",
+        "he": [
+          51,
+          52
+        ]
+      },
+      {
+        "de": "daß ich",
+        "he": [
+          53,
+          54
+        ]
+      },
+      {
+        "de": "(Kinder) habe!“,",
+        "he": [
+          55
+        ]
+      },
+      {
+        "de": "und er hat keine;",
+        "he": [
+          56,
+          57
+        ]
+      },
+      {
+        "de": "in allen diesen Fällen",
+        "he": [
+          64,
+          65
+        ]
+      },
+      {
+        "de": "ist sie,",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "auch wenn sie dann gesagt hat:",
+        "he": [
+          66,
+          67,
+          68,
+          69
+        ]
+      },
+      {
+        "de": "„Ich hatte den Willen,",
+        "he": [
+          70,
+          71,
+          72
+        ]
+      },
+      {
+        "de": "ihm",
+        "he": [
+          74
+        ]
+      },
+      {
+        "de": "trotzdem",
+        "he": [
+          75,
+          76,
+          77
+        ]
+      },
+      {
+        "de": "angetraut zu werden.“,",
+        "he": [
+          73
+        ]
+      },
+      {
+        "de": "nicht angetraut.",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "Ebenso ist es,",
+        "he": [
+          80
+        ]
+      },
+      {
+        "de": "wenn sie ihn getäuscht hat.",
+        "he": [
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "c38ddc136ee5799e790b451e07f7a3508743da6eef2eac466ac7c555abe82182",
+      "germanMainTextSha256": "367b323a404ec8e8183ae184e57a19431f5596ac50a79c9af085bc070429e5a3"
+    },
+    "note": "GROSSE gegenüber K גדלת Haarflechterin bleibt unsicher; Kinderbedingungen stehen deutsch in umgekehrter Reihenfolge.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "SAGTE ER:]",
+        "he": [],
+        "note": "Deutscher ergänzter Redeeinsatz."
+      },
+      {
+        "de": "MIT DER ZUSICHERUNG,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "DASS ICH",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "PRIESTER BIN,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "DASS ER LEVITE IST,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "LEVITE,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "DASS ER PRIESTER IST,",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "NATHIN,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "DASS ER HURENKIND IST,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "HURENKIND,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "DASS ER NATHIN IST,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "KLEINSTÄDTER,",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "DASS ER GROSSTÄDTER IST,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "GROSSTÄDTER,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "DASS ER KLEINSTÄDTER IST;",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "MIT DER ZUSICHERUNG,",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "DASS MEIN HAUS",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "NAHE",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "DEM BADEHAUSE IST,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "DASS ES FERN IST,",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "DASS ES FERN IST,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "DASS ES NAHE IST;",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "MIT DER ZUSICHERUNG,",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "DASS ICH",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "EINE GROSSE",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          42
+        ],
+        "note": "K גדלת ist im lokalen Berufskontext Haarflechterin, deutsch große Tochter/Magd."
+      },
+      {
+        "de": "TOCHTER",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "ODER MAGD",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "HABE,",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "UND ER KEINE HAT,",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "ODER MIT DER ZUSICHERUNG,",
+        "he": [
+          45,
+          46
+        ]
+      },
+      {
+        "de": "DASS ER EINE SOLCHE NICHT HAT,",
+        "he": [
+          47,
+          48
+        ],
+        "note": "Redewechsel in indirekte dritte Person; solche ist deutsche Objektwiederaufnahme."
+      },
+      {
+        "de": "UND EINE HAT;",
+        "he": [
+          49,
+          50
+        ]
+      },
+      {
+        "de": "MIT DER ZUSICHERUNG,",
+        "he": [
+          58,
+          59
+        ]
+      },
+      {
+        "de": "DASS ER KEINE SÖHNE HAT,",
+        "he": [
+          60,
+          61
+        ],
+        "note": "Söhne ist deutsche Wiederaufnahme von בנים im anderen Fall."
+      },
+      {
+        "de": "UND SOLCHE HAT,",
+        "he": [
+          62,
+          63
+        ]
+      },
+      {
+        "de": "ODER MIT DER ZUSICHERUNG,",
+        "he": [
+          51,
+          52
+        ]
+      },
+      {
+        "de": "DASS ER SOLCHE HAT,",
+        "he": [
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "de": "UND KEINE HAT,",
+        "he": [
+          56,
+          57
+        ]
+      },
+      {
+        "de": "SO IST SIE",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "IN ALL DIESEN FÄLLEN,",
+        "he": [
+          64,
+          65
+        ]
+      },
+      {
+        "de": "SELBST WENN SIE SAGT,",
+        "he": [
+          66,
+          67,
+          68,
+          69
+        ]
+      },
+      {
+        "de": "SIE HABE IM HERZEN GEDACHT,",
+        "he": [
+          70,
+          71,
+          72
+        ]
+      },
+      {
+        "de": "IHM",
+        "he": [
+          74
+        ]
+      },
+      {
+        "de": "DENNOCH",
+        "he": [
+          75,
+          76,
+          77
+        ]
+      },
+      {
+        "de": "ANGETRAUT ZU SEIN,",
+        "he": [
+          73
+        ]
+      },
+      {
+        "de": "IHM NICHT ANGETRAUT.",
+        "he": [
+          78,
+          79
+        ]
+      },
+      {
+        "de": "DASSELBE GILT AUCH,",
+        "he": [
+          80
+        ]
+      },
+      {
+        "de": "WENN SIE IHN GETÄUSCHT HAT.",
+        "he": [
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "bfdf3314df365e07b7e0b19a59441d8a9a0733c407e942d320a7ebdecadaa44e",
+      "germanMainTextSha256": "fa9f5850d5895dd11c9b4f051c25cbd7ddbea6dfd91c0f3843ee8e78b60402e4"
+    },
+    "note": "Eine verbindliche Ortsanweisung und eine bloße Ortsangabe haben verschiedene Folgen; Ortswörter bleiben bei ihrem jeweiligen Satz.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          19
+        ],
+        "reason": "והלך und ging wird im zweiten deutschen Fall nur verkürzt durch und er sie fortgesetzt."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Wenn jemand",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "zu seinem Beauftragten",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "gesagt hat:",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "„Geh",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "und traue",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "mir",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "die N. N.",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "im Orte N. N.",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "an!“,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "und er gegangen ist",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "und sie",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "in einem anderen Orte",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "angetraut hat,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "(Wenn er aber gesagt hat):",
+        "he": [],
+        "note": "Deutscher ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Sie befindet sich",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "im Orte N. N.“,",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "und er sie",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "in einem anderen Orte",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "angetraut hat,",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "so ist sie angetraut.",
+        "he": [
+          23,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "bfdf3314df365e07b7e0b19a59441d8a9a0733c407e942d320a7ebdecadaa44e",
+      "germanMainTextSha256": "194d11f6052b4d0251b3fc768774d758f58fdeb759f5d989fec38f6e51882f2c"
+    },
+    "note": "Vorgeschriebener Ort und mitgeteilter Aufenthaltsort werden getrennt zugeordnet.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          19
+        ],
+        "reason": "והלך wird im zweiten deutschen Fall nicht ausdrücklich wiederholt."
+      }
+    ],
+    "groups": [
+      {
+        "de": "WENN JEMAND",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "ZU SEINEM BEAUFTRAGTEN",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "GESAGT HAT:",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "GEH,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "TRAUE",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "MIR",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "JENE FRAU",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "IN JENEM ORTE",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "AN,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "UND ER GEGANGEN IST",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UND SIE IHM",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "IN EINEM ANDEREN ORTE",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "ANGETRAUT HAT,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT;",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "WENN ABER:",
+        "he": [],
+        "note": "Deutscher ergänzter Bedingungsrahmen."
+      },
+      {
+        "de": "SIE BEFINDET SICH",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "IN JENEM ORTE,",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "UND ER SIE IHM",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "IN EINEM ANDEREN ORTE",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "ANGETRAUT HAT,",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM ANGETRAUT.",
+        "he": [
+          23,
+          24,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "271a7785ba88a027db8657048f65211a756faa6c37c26482a5d017d12a41ccb6",
+      "germanMainTextSha256": "7dbfe5ab61e38fa0cdfec32b8cdcab387d4d7551f91b79ce2bb6bf3aeb7b73ca"
+    },
+    "note": "Gelübde und Leibesfehler sowie Antrauung und spätere Heimführung werden je getrennt. Der K-Zusatz ו bleibt im tatsächlichen separaten Token.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn sich jemand",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "eine Frau",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "antraut",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "unter der Bedingung,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "daß sie keine",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Gelübde",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "auf sich hat,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "und es sich dann herausstellt,",
+        "he": [
+          8,
+          9
+        ],
+        "note": "Das ergänzte ו steht als eigener K-Token im aktiven Array."
+      },
+      {
+        "de": "daß sie wohl Gelübde",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "auf sich hat,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "Wenn er sie",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "ohne bestimmte Bedingung",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "heimgeführt hat,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "und es sich dann herausstellt,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "daß sie Gelübde",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "auf sich hat,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "so wird sie",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "ohne (Anspruch auf die) Ketuba",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "entlassen.",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "(Wenn er sie sich antraut)",
+        "he": [],
+        "note": "Deutsche wiederholte Verfahrensformel."
+      },
+      {
+        "de": "unter der Bedingung,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "daß sie keine",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "Leibesfehler",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "hat,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "und sich dann doch",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "Leibesfehler",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "an ihr",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "finden,",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "Wenn er sie",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "ohne bestimmte Bedingung",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "heimgeführt hat,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "und sich dann",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "Leibesfehler",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "an ihr",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "finden,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "so wird sie",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "ohne (Anspruch auf die) Ketuba",
+        "he": [
+          38,
+          39
+        ]
+      },
+      {
+        "de": "entlassen.",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "Alle Leibesfehler,",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "die",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "die Priester",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "ungeeignet machen,",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "machen auch",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "die Frauen",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "ungeeignet.",
+        "he": [
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "271a7785ba88a027db8657048f65211a756faa6c37c26482a5d017d12a41ccb6",
+      "germanMainTextSha256": "8e28e79ec9f6a6b39884f1d164505e08f8711ffc3ce0d4943e60044ef521d631"
+    },
+    "note": "Die vier Bedingungsfälle bleiben voneinander getrennt; die Rechtsfolge ohne Morgengabe wird nicht mit Ungültigkeit der Antrauung vermischt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN JEMAND SICH",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "EINE FRAU",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "ANGETRAUT HAT",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "UNTER DER BEDINGUNG,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "DASS SIE KEINE",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "GELÜBDE",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "AUF SICH HAT,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          8,
+          9
+        ],
+        "note": "Aktive ergänzte Endung ו ist eigener K-Token."
+      },
+      {
+        "de": "DASS SIE GELÜBDE",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "AUF SICH HAT,",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT.",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "WENN ER SIE",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "OHNE BEDINGUNG",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "GENOMMEN,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DASS SIE GELÜBDE",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "AUF SICH HAT,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "SO IST SIE",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "OHNE MORGENGABE",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "ZU ENTLASSEN.",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "WENN",
+        "he": [],
+        "note": "Deutsche Bedingungswiederaufnahme."
+      },
+      {
+        "de": "UNTER DER BEDINGUNG,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "DASS SIE KEINE",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "LEIBESFEHLER",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "HAT,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "DASS SIE LEIBESFEHLER",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "HAT,",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT.",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "WENN ER SIE",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "OHNE BEDINGUNG",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "GENOMMEN,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "UND ES SICH HERAUSSTELLT,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "DASS SIE LEIBESFEHLER",
+        "he": [
+          36
+        ]
+      },
+      {
+        "de": "HAT,",
+        "he": [
+          35
+        ]
+      },
+      {
+        "de": "SO IST SIE",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "OHNE MORGENGABE",
+        "he": [
+          38,
+          39
+        ]
+      },
+      {
+        "de": "ZU ENTLASSEN.",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "ALLE LEIBESFEHLER,",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "DIE",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "PRIESTER",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "UNTAUGLICH MACHEN,",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "MACHEN AUCH",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "FRAUEN",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "UNTAUGLICH.",
+        "he": [
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "dedb30407064beced31c4a7cade0105058342549bf4cc4b72c38ba58d1405d09",
+      "germanMainTextSha256": "fb67fbbd9159f29d8eece82c78738746f4dd9efd19b7d442564e9e081be37a6e"
+    },
+    "note": "Unzureichender Geldwert wird durch spätere Brautgeschenke nicht geheilt; Minderjähriger als eigener Vergleich.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn jemand sich",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "zwei Frauen",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "mit dem Wert",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "einer Peruta,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "oder eine Frau",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "mit weniger",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "als dem Wert",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "einer Peruta",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "angetraut hat,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "so ist sie,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "obwohl er",
+        "he": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "nachher",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "Brautgeschenke",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "geschickt hat,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "nicht angetraut,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "da er sie nur auf Grund",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "der ersten Antrauung",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "geschickt hat.",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "Ebenso ist es,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "wenn ein Minderjähriger",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "sich (eine Frau) angetraut hat.",
+        "he": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "dedb30407064beced31c4a7cade0105058342549bf4cc4b72c38ba58d1405d09",
+      "germanMainTextSha256": "870bf0524319a5cf9149334c5771f715aa02ebdf12c1ffc518a730f48c032caa"
+    },
+    "note": "Die deutsche Pluralform greift den Zwei-Frauen-Fall auf; K formuliert den allgemeinen Ausgang singularisch auch nach der Ein-Frau-Alternative.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN JEMAND SICH",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "ZWEI FRAUEN",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "MIT DEM WERTE",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "EINER PERUṬA",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "ODER EINE FRAU",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "MIT DEM WERTE",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "UNTER",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "EINER PERUṬA",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "ANGETRAUT HAT,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "SO SIND SIE IHM,",
+        "he": [
+          18,
+          19
+        ],
+        "note": "Deutscher Plural greift die erste Alternative zwei Frauen auf, K formuliert singularisch nach der Ein-Frau-Alternative."
+      },
+      {
+        "de": "SELBST WENN ER",
+        "he": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "IHNEN",
+        "he": [],
+        "note": "Deutsch ergänzt pluralischen Empfängerdativ; kein eigenes K-Suffix."
+      },
+      {
+        "de": "NACHHER",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "BRAUTGESCHENKE",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "GESCHICKT HAT,",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "NICHT ANGETRAUT,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "DENN ER",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "SCHICKTE SIE",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "AUF GRUND",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "DER VORANGEHENDEN ANTRAUUNG.",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "EBENSO AUCH,",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "WENN EIN MINDERJÄHRIGER",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "SICH [EINE FRAU] ANGETRAUT HAT.",
+        "he": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "02ec0252526450564834f58b076cbd975ba8caac14d06a7da68c6e58a14df022",
+      "germanMainTextSha256": "54f52c496a57341e8d5996c85882e1d2373bfdcd117d730714cfba7cb743c1a4"
+    },
+    "note": "Gleichzeitige verwandte Frauen und der Fünf-Frauen-Fall sind getrennt; K-Singular מקודשת bei pluralischem Subjekt wird nicht korrigiert.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn jemand sich",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "eine Frau",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "und deren Tochter,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "oder eine Frau",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "und deren Schwester",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "gleichzeitig",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "antraut,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "so sind sie",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "nicht angetraut.",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "Es ereignete sich",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "bei fünf Frauen,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "unter denen",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "zwei Schwestern waren,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "daß einer",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "einen Korb Feigen",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "sammelte",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "—",
+        "he": [],
+        "note": "Quellinterpunktion."
+      },
+      {
+        "de": "diese gehörten ihnen",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "und waren vom Siebentjahr",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "—",
+        "he": [],
+        "note": "Quellinterpunktion."
+      },
+      {
+        "de": "und zu ihnen",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "sprach:",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "„Ihr alle",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "seiet mir",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "mit diesem Korbe",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "angetraut!“",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "Hierauf nahm ihn",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "eine von ihnen",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "für alle",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "in Empfang.",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "Da sagten",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "die Weisen:",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "Die Schwestern",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "sind nicht angetraut.",
+        "he": [
+          39,
+          41
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "02ec0252526450564834f58b076cbd975ba8caac14d06a7da68c6e58a14df022",
+      "germanMainTextSha256": "c51ef8b4383abebdbe06317225f01722ee20c9ac6e94627182c297e9c506bd83"
+    },
+    "note": "Die Schwesternregel und gemeinsame Empfangsvollmacht werden anhand der lokalen Indizes getrennt gelesen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN JEMAND SICH",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "EINE FRAU",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "UND IHRE TOCHTER",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "ODER EINE FRAU",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "UND IHRE SCHWESTER",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "GLEICHZEITIG",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "ANTRAUT,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "SO SIND SIE IHM",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "NICHT ANGETRAUT.",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "EINST EREIGNETE SICH EIN FALL",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "MIT FÜNF FRAUEN,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "UNTER DENEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ZWEI SCHWESTERN WAREN,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "DASS JEMAND",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "EINEN KORB FEIGEN",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "SAMMELTE,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "SIE GEHÖRTEN IHNEN",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "UND WAREN VOM SIEBENTJAHRE,",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "UND ZU IHNEN",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "SPRACH:",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "SEID MIR",
+        "he": [
+          25,
+          28
+        ]
+      },
+      {
+        "de": "ALLE",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "MIT DIESEM KORBE",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "ANGETRAUT,",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "WORAUF EINE VON IHNEN",
+        "he": [
+          32,
+          33
+        ]
+      },
+      {
+        "de": "IHN",
+        "he": [],
+        "note": "Deutsches ausdrückliches Objekt des Empfangs."
+      },
+      {
+        "de": "FÜR ALLE",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "IN EMPFANG NAHM;",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "HIERAUF ENTSCHIEDEN",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "DIE WEISEN,",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "DIE SCHWESTERN",
+        "he": [
+          40
+        ]
+      },
+      {
+        "de": "SEIEN NICHT ANGETRAUT.",
+        "he": [
+          39,
+          41
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "606e76cd67e9e2217e3f851be707ca0bc5955d8236cf15bb84853e8558dda43c",
+      "germanMainTextSha256": "71bbed930b522c3cc19e02b8760472ee2b0bf9dd82442b9bebce9a7a1217b20b"
+    },
+    "note": "Bei Jehudas zweitem Zehnten widerspricht Deutsch der aktiven K-Leseschicht: K מזיד לא קידש שוגג קידש mit marginalem לא und gestrichenem späteren לא. Die Reihenfolge Deutsch versehentlich/vorsätzlich wird nicht als K-Reihenfolge ausgegeben.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          3,
+          4
+        ],
+        "reason": "נ׳א׳ מקדשי ist marginaler Variantenansatz zur ersten Heiligkeitsbezeichnung; nicht zusätzlich im deutschen Haupttext ausgeschrieben."
+      },
+      {
+        "he": [
+          7,
+          8
+        ],
+        "reason": "נ׳א׳ מקדשים ist marginaler Variantenansatz zur zweiten Heiligkeitsbezeichnung; Deutsch wiederholt keine alternative Form."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Wenn jemand sich (eine Frau)",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "mit seinem Anteil,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "sei es von Hochheiligem,",
+        "he": [
+          2,
+          5
+        ]
+      },
+      {
+        "de": "sei es von Minderheiligem",
+        "he": [
+          6,
+          9
+        ]
+      },
+      {
+        "de": "antraut,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "(Wenn jemand)",
+        "he": [],
+        "note": "Deutscher ergänzter Verfahrensrahmen."
+      },
+      {
+        "de": "mit dem zweiten Zehnten",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "sei es versehentlich,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "sei es vorsätzlich",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "(sich eine Frau antraut),",
+        "he": [],
+        "note": "Wiederholte Antrauungsformel."
+      },
+      {
+        "de": "so hat er sie sich nicht angetraut;",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "so sagt",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R. Meïr.",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "R. Jehuda",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "Wenn (er es) versehentlich (tut),",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "hat er sie sich nicht angetraut;",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          30
+        ],
+        "note": "K שוגג קידש versehentlich wirksam; das vor קידש gestrichene לא ist nicht aktiv. Deutsch verneint."
+      },
+      {
+        "de": "wenn (er es) aber vorsätzlich (tut),",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "hat er sie sich angetraut.",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          27,
+          28
+        ],
+        "note": "K מזיד לא קידש vorsätzlich nicht wirksam; marginales לא ist aktiv. Deutsch bejaht."
+      },
+      {
+        "de": "(Wenn jemand)",
+        "he": [],
+        "note": "Deutscher ergänzter Verfahrensrahmen."
+      },
+      {
+        "de": "mit Geheiligtem,",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "(sich eine Frau antraut),",
+        "he": [],
+        "note": "Deutsche wiederholte Antrauungsformel."
+      },
+      {
+        "de": "so hat er sie sich,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "wenn (er es) vorsätzlich (tut),",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "angetraut,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "wenn aber versehentlich,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "nicht angetraut;",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "so sagt",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "R. Meïr.",
+        "he": [
+          38,
+          39
+        ]
+      },
+      {
+        "de": "R. Jehuda",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "sagt:",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "Wenn (er es) versehentlich (tut),",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "hat er sie sich angetraut;",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "wenn (er es) aber vorsätzlich (tut),",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "hat er sie sich nicht angetraut.",
+        "he": [
+          46,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "606e76cd67e9e2217e3f851be707ca0bc5955d8236cf15bb84853e8558dda43c",
+      "germanMainTextSha256": "9c7a5eab48738e4f693762de9a11b5a3a88aaeef99701328f3ca433e22d25efe"
+    },
+    "note": "Jehudas Zweit-Zehnt-Regel folgt deutsch der gegenüber der aktiven K-Korrekturschicht gegensätzlichen Negationsverteilung. Die tatsächliche Marginalergänzung und Streichung bleiben erhalten.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          3,
+          4
+        ],
+        "reason": "Marginaler Variantenansatz נ׳א׳ מקדשי wird deutsch nicht als zusätzliche Textfolge wiederholt."
+      },
+      {
+        "he": [
+          7,
+          8
+        ],
+        "reason": "Marginaler Variantenansatz נ׳א׳ מקדשים wird deutsch nicht als zusätzliche Textfolge wiederholt."
+      }
+    ],
+    "groups": [
+      {
+        "de": "WENN [EIN PRIESTER SICH EINE FRAU]",
+        "he": [
+          0
+        ],
+        "note": "Priester ist erklärende deutsche Personenergänzung zum Anteilskontext."
+      },
+      {
+        "de": "MIT SEINEM ANTEILE",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "ANTRAUT,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "EINERLEI OB VON HOCHHEILIGEM",
+        "he": [
+          2,
+          5
+        ]
+      },
+      {
+        "de": "ODER MINDERHEILIGEM,",
+        "he": [
+          6,
+          9
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT.",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "WENN [EIN GEMEINER]",
+        "he": [],
+        "note": "Deutsche erklärende Subjektfortführung."
+      },
+      {
+        "de": "MIT DEM ZWEITEN ZEHNTEN,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "EINERLEI OB VERSEHENTLICH",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "ODER VORSÄTZLICH,",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "SO HAT ER SIE SICH NICHT ANGETRAUT",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "— SO",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "R. MEÍR;",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "R. JEHUDA",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "VERSEHENTLICH",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "HABE ER SIE SICH NICHT ANGETRAUT,",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          30
+        ],
+        "note": "K שוגג קידש bejaht; das hier gestrichene לא gehört nicht zur aktiven Folge. Deutsch verneint."
+      },
+      {
+        "de": "VORSÄTZLICH",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "HABE ER SIE SICH ANGETRAUT.",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          27,
+          28
+        ],
+        "note": "K מזיד לא קידש verneint mit aktivem marginalem לא. Deutsch bejaht."
+      },
+      {
+        "de": "WENN MIT GEHEILIGTEM,",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "SO HAT ER SIE SICH,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "FALLS VORSÄTZLICH,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "ANGETRAUT,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "FALLS VERSEHENTLICH,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "NICHT ANGETRAUT",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "— SO",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "R. MEÍR;",
+        "he": [
+          38,
+          39
+        ]
+      },
+      {
+        "de": "R. JEHUDA",
+        "he": [
+          40,
+          41
+        ]
+      },
+      {
+        "de": "SAGT,",
+        "he": [
+          42
+        ]
+      },
+      {
+        "de": "VERSEHENTLICH",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "HABE ER SIE SICH ANGETRAUT,",
+        "he": [
+          44
+        ]
+      },
+      {
+        "de": "VORSÄTZLICH",
+        "he": [
+          45
+        ]
+      },
+      {
+        "de": "HABE ER SIE SICH NICHT ANGETRAUT.",
+        "he": [
+          46,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "d360e3ff371aa936a94c3747ccd4d199db360cf8bbfa18dd5485ecbd64daf50a",
+      "germanMainTextSha256": "446c0e4eb85eebf9b56881a268d43e15e787959a7d5606b5ab4072d432c72540"
+    },
+    "note": "Die neun verbotenen Gegenstände und der Verkaufserlös sind getrennt; geteiltes וב בשר bleibt unvereinigt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn sich jemand (eine Frau) antraut",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "mit Orla,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "Kilajim des Weinberges,",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "einem Ochsen,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "der gesteinigt wird,",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "dem Kalb,",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "dem das Genick gebrochen wird,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "den Vögeln",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "des Aussätzigen,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "dem Haar",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "des Nasir,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "der Erstgeburt",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "des Esels,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "Fleisch",
+        "he": [
+          14,
+          15
+        ],
+        "note": "K hat Präposition/Konjunktion וב und בשר als separate Tokens."
+      },
+      {
+        "de": "mit Milch",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "oder",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "im Tempelhof",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "geschlachteten",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "profanen Tieren,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "so ist sie nicht angetraut.",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "Wenn er aber diese verkauft",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "und",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "mit ihrem Erlös",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "sie sich angetraut hat,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "so ist sie angetraut.",
+        "he": [
+          25,
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "d360e3ff371aa936a94c3747ccd4d199db360cf8bbfa18dd5485ecbd64daf50a",
+      "germanMainTextSha256": "08bc172e201b785fdf3a43b34b52d96951236115162f79d27e0fccf767da2687"
+    },
+    "note": "Gegenstandsliste und Erlösfall bleiben getrennt; die erhaltene Form וב / בשר wird nicht verändert.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN JEMAND SICH [EINE FRAU] ANTRAUT",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "MIT UNGEWEIHTEM,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "MISCHFRUCHT",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "(DES WEINBERGS),",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "EINEM ZU STEINIGENDEN RINDE,",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "DEM GENICKBROCHENEN KALBE,",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "DEN VÖGELN",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "DES AUSSÄTZIGEN,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "DEM HAARE",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "DES NAZIRS,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "DEM ERSTGEBORENEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "DES ESELS,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "FLEISCH",
+        "he": [
+          14,
+          15
+        ],
+        "note": "Präposition/Konjunktion und Fleisch sind in K getrennte Tokens."
+      },
+      {
+        "de": "MIT MILCH",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "ODER",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "IM TEMPELHOFE",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "GESCHLACHTETEM",
+        "he": [
+          18
+        ]
+      },
+      {
+        "de": "PROFANEM,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM NICHT ANGETRAUT;",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "HAT ER DIESE VERKAUFT",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "UND SIE SICH",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "MIT DEM ERLÖSE",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "ANGETRAUT,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM ANGETRAUT.",
+        "he": [
+          25,
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "hoffmann",
+    "ref": "2:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "dfe1478cf0a791c2fe8d5dae5917e3342982cb4c75d8700eeb852194a414493d",
+      "germanMainTextSha256": "bec4f78fb57b802d3acc57a3985265998706342dbc3237e54bc9b155b05472ce"
+    },
+    "note": "Die fünf erlaubten Gaben und Entsündigungsmittel sind einzeln gelesen; Israelit ist die abschließende Subjektausnahme.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn sich jemand (eine Frau) antraut",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "mit Priesterhebe,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "Zehntem,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "Priestergaben,",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "Entsündigungswasser",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "oder Entsündigungsasche,",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "so ist sie angetraut,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "selbst (wenn dies)",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "ein Israelit",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "(tut).",
+        "he": [],
+        "note": "Deutsche ergänzte Wiederaufnahme des Verbs."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Kiddushin",
+    "version": "goldschmidt",
+    "ref": "2:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell mit den tatsächlichen indizierten Kaufmann-Wörtern und der lokalen TEI-Leseschicht geprüft.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "dfe1478cf0a791c2fe8d5dae5917e3342982cb4c75d8700eeb852194a414493d",
+      "germanMainTextSha256": "7a91398e103238a848debd57bd65052b5bc450431c3c7978c1b9f96b8a35720c"
+    },
+    "note": "Hebegabe, Zehnt, Priestergaben, Wasser und Asche bleiben getrennt; die einzelne Quellinterpunktion bleibt erhalten.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN JEMAND SICH [EINE FRAU]",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "MIT DER HEBE,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DEM ZEHNTEN,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "DEN PRIESTERGABEN",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": ",",
+        "he": [],
+        "note": "Quellinterpunktion."
+      },
+      {
+        "de": "DEM ENTSÜNDIGUNGSWASSER",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "ODER DER ENTSÜNDIGUNGSASCHE",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "ANTRAUT,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "SO IST SIE IHM ANGETRAUT,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "SELBST",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "EINEM JISRAÉLITEN.",
+        "he": [
+          14
+        ]
+      }
+    ]
+  }
+]

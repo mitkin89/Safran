@@ -9,7 +9,7 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 This is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
-`reviewed-prefixes.json` records the initial bounded pilots. Source-bound `context-review-*.json` records now cover all existing German source units in **Zeraim (711 units, 47,387 words)** and **Moed (1,267 units, 90,013 words)**: 23 tractates, 1,978 source units and 137,400 words altogether. Avot 1:1 remains a separate pilot. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md` and `context-review-moed.md` for precise scope and findings.
+`reviewed-prefixes.json` records the initial bounded pilots. Source-bound `context-review-*.json` records now cover all existing German source units in **Zeraim (711 units, 47,387 words)**, **Moed (1,267 units, 90,013 words)** and **Nashim (1,110 units, 105,566 words)**: 30 tractates, 3,088 source units and 242,966 words altogether. Avot 1:1 remains a separate pilot. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md`, `context-review-moed.md` and `context-review-nashim.md` for precise scope and findings.
 
 An explicit `heRef` handles established differences in section numbering. Groups stay in their original German source unit and reconstruct that source verbatim, but are displayed only at their intended Kaufmann reference. Every foreign target requires `crossUnitSources`, exact target word arrays and a SHA-256 binding checked against the authoritative Kaufmann witness. For example, Goldschmidt's final ship/raft passage in 4:5 is displayed at Kaufmann Berakhot 4:6; it is not falsely reported missing and is not copied into a new German source unit. UI highlighting uses the target unit's own word indices.
 
@@ -33,6 +33,7 @@ python3 app/tools/mishnah-german/build.py
 node app/tools/mishnah-german/apply-context-reviews.cjs
 node app/tools/mishnah-german/audit-zeraim-context.cjs --require-complete --require-applied
 node app/tools/mishnah-german/audit-moed-context.cjs --require-complete --require-applied
+node app/tools/mishnah-german/audit-nashim-context.cjs --require-complete --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
 ```
 
@@ -47,10 +48,12 @@ cd app
 SAFRAN_SMOKE_MISHNAH_GERMAN=1 SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER=2 npm run test:smoke
 ```
 
-Seder `1` selects the 75-chapter Zeraim check. Both checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
+Seder `1` selects the 75-chapter Zeraim check. Seder `3` selects the 71-chapter Nashim check, including source sections without an identically numbered Kaufmann unit. All checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
+
+Targeted independent semantic audits for Nashim and a manifest of the final review hashes are preserved in [semantic-qa-nashim](semantic-qa-nashim/README.md). They record pre-correction findings as well as their resolution; they are not an exhaustive second review of every confirmed link.
 
 ## Current coverage
 
-- hoffmann: 199,579/362,528 German words linked; 1,337 whole units context-reviewed; 91,731 German words in reviewed groups.
-- goldschmidt: 95,981/186,226 German words linked; 642 whole units context-reviewed; 43,341 German words in reviewed groups.
-- Zeraim and Moed: all 1,978 existing source units examined. Explicit uncertainties and missing counterparts remain documented. Other sedarim retain automatic candidates except the bounded Avot 1:1 pilot.
+- hoffmann: 231,569/362,528 German words linked; 1,915 whole units context-reviewed; 149,278 German words in reviewed groups.
+- goldschmidt: 123,287/186,226 German words linked; 1,174 whole units context-reviewed; 89,830 German words in reviewed groups.
+- Zeraim, Moed and Nashim: all 3,088 existing source units examined. Explicit uncertainties and missing counterparts remain documented. Other sedarim retain automatic candidates except the bounded Avot 1:1 pilot.

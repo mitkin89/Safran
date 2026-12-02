@@ -38,6 +38,13 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js("!!document.querySelector('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')"),'Gold4:5 tail displays at Kaufmann4:6');
     assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')].some(g=>g.title.includes('Quellabschnitt 4:5'))"),'source numbering retained');
    }
+   if(title==='Mishnah Yevamot'&&c===13){
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"14:4\"] .mgi-piece')].some(g=>g.title.includes('Quellabschnitt 14:5'))"),'Yevamot German14:5 displays at real K14:4');
+   }
+   if(title==='Mishnah Sotah'&&c===8){
+    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"9:2\"] .mgi-piece[data-mgi-version=hoffmann]')].some(g=>g.title.includes('Quellabschnitt 9:4'))"),'Sotah source9:4 displays at actual K9:2');
+    assert(await js("![...document.querySelectorAll('#rOut p.mgi-open')].some(p=>/Kein Kaufmann-Wortbezug.*:\\s*$/.test(p.textContent))"),'No misleading empty missing-K notices');
+   }
    chapters++;
   }
  }

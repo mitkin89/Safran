@@ -1,0 +1,103 @@
+{
+  "reviewedOn": "2026-12-02",
+  "reviewer": "Codex independent semantic QA",
+  "target": "app/tools/mishnah-german/context-review-nashim-kiddushin-3-4.json",
+  "scope": "Read all 41 uncertain groups against complete German clauses, actual K arrays and relevant raw TEI. Also checked six cross-source relationships, principal numerical clauses, locatives and selected confirmed predicates. No review or source files edited.",
+  "sources": ["app/mishnah-german/mishnah-kiddushin.js", "app/mishnah-textcrit/mishnah-kiddushin.js"],
+  "findings": [
+    {
+      "severity": "anchor_quality",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:14",
+      "groups": ["ist es aber nicht so.", "NICHT DER FALL IST."],
+      "indices": [188, 189, 190, 191],
+      "evidence": "Actual K 185–193: שאין לך אומנות שהיא עומדת לאדן אלא בנערותו בלבד. The mapped 188–191 are שהיא עומדת לאדן אלא, a clause about an occupation sustaining a person except/only under a qualification. German supplies a short contrast instead of those predicate/person/restrictor words. The present note correctly recognizes compression, but these four indices are not small lexical equivalents of not so/not the case. K 192–193 is already documented as omitted.",
+      "recommendation": "Prefer explained he:[] for the German contrast and document K 188–193 as not explicitly rendered, or otherwise segment using only demonstrable local lexical equivalents. Do not retain a broad predicate anchor solely because the whole paragraph has the same contrast. No opposite law is alleged."
+    },
+    {
+      "severity": "speaker_context_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:14",
+      "indices": [49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99],
+      "evidence": "Raw S07326.3.7.4.14 has Meir at 49–51, followed by the small/agreeable-occupation clause, then a new Jehuda at 75–77 followed by clean/light work and poor/rich/merit. German attributes the clean/light work paragraph to Meir. Current groups splice Meir's opening to Jehuda's later content; current unrendered note acknowledges the skipped Jehuda formula but the report should make the attribution difference as explicit as the subsequent Simon/Abba Gorjon differences.",
+      "recommendation": "Keep any justified lexical name match, but explicitly state that the clean/light-work speech has changed attribution; do not describe 75–84 as a merely redundant speaker repetition. Conservative uncertainty may be attached to the attribution relationship without inventing another speaker token."
+    },
+    {
+      "severity": "classification_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:14",
+      "groups": ["noch bevor sie gegeben worden war,", "NOCH BEVOR SIE VERLIEHEN WORDEN WAR,"],
+      "indices": [265, 266, 267, 268],
+      "evidence": "K עד שלא באת לעולם means before the Torah came into the world. In this Abraham/Torah context the German before the Torah was given describes the same temporal event. The existing note identifies contextual interpretation but does not establish doubtful referent, time or legal outcome.",
+      "recommendation": "Prefer ordinary contextual correspondence with an exact-form note, or explained paraphrase, rather than presenting a distinct uncertain meaning. Do not silently rewrite K באת לעולם."
+    },
+    {
+      "severity": "classification_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "refs": ["4:7", "4:6"],
+      "sourceRef": "4:7",
+      "indices": [35, 36, 37, 38],
+      "evidence": "K עד שתהא אימן מיש׳ follows general classes of converts/freed slaves over generations. German seine Mutter recasts that generic class distributively for the individual descendant already under discussion. Number of the possessive differs grammatically, but the rule is not changed by speaking of each descendant's mother instead of their mother.",
+      "recommendation": "Treat as contextual singular/distributive correspondence with note unless a specific unresolved referent is demonstrated. Do not report a changed ancestry condition or numerical rule. Retain Goldschmidt heRef 4:7."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:14",
+      "indices": [171, 174, 175, 176, 177, 181, 182],
+      "evidence": "Actual K has בני, then plural שיאכלו and להם, whereas German uses generic der Mensch and singular pronouns. The grammatical plural is real, but the consonantal בני and the generic teaching context do not uniquely identify an independently specified group of learning sons as the recipient. The note's fixed reference to those sons is stronger than the local unpointed wording alone proves.",
+      "recommendation": "If retaining uncertainty, describe the attested plural/generic-singular difference without asserting a uniquely established plural-son antecedent or different reward beneficiary. Generic-person paraphrase is also a reasonable explained correspondence."
+    },
+    {
+      "severity": "locative_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:13",
+      "groups": ["keine Frau hat,", "KEINE FRAU HAT,"],
+      "indices": [13, 14, 15],
+      "evidence": "K מי שאין עמו אשה contains the presence qualifier עמו with him. German merely says has no wife. The review's unit note correctly recognizes the K presence condition, but a safe undifferentiated group can hide the fact that the German does not explicitly say bei sich/mit ihm. Contrast 4:12, where אשתו עמו is explicitly translated seine Frau mit ihm ist.",
+      "recommendation": "Add a precise note for the presence qualifier; do not infer a categorical different marriage-status rule. If refining lexical groups, do not treat עמו as a direct lexical equivalent of hat without qualification."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "3:4",
+      "groups": ["keinen Anteil erhalten sollten.", "KEINEN ANTEIL ERHALTEN SOLLTEN."],
+      "indices": [47, 48, 49],
+      "evidence": "K לא הונח לו is an unusual local form; land inheritance is supplied by the immediately preceding בארץ כנען and Gad/Reuben context. Absence of an independently written noun Anteil is itself an ordinary implicit-object expansion, not proof of a different legal conclusion.",
+      "recommendation": "Retain a conservative candidate for the unusual transmitted predicate if desired, but explain that uncertainty concerns לא הונח לו and its form/reference, not merely the fact that the contextually supplied word Anteil is absent."
+    },
+    {
+      "severity": "scope_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "4:14",
+      "indices": [120, 121, 122, 123, 124, 125],
+      "evidence": "K says animals were created not to serve their creator; German says only to serve me. The object and formulation differ, and leaving the combined German clause unanchored is defensible. These two assertions are not logically contradictory: service to me can coexist with not service to their creator.",
+      "recommendation": "Describe object/formulation difference, avoiding an unqualified opposite-negation or contrary-purpose claim. The present note should be understood lexically, not as a logical contradiction."
+    }
+  ],
+  "confirmed_concrete_differences": [
+    {"refs": ["3:4", "4:5"], "evidence": "Raw K חנניה versus German Chanina; local name forms are not identical. No title-abbreviation-only flag was found among the 41 uncertainties."},
+    {"refs": ["4:3", "4:13"], "evidence": "Raw K אלעזר versus German Eliezer is concrete; 4:13's implied added א does not create אליעזר."},
+    {"ref": "3:9", "version": "hoffmann", "evidence": "K מן הקטנה שבגדולות is singular youngest of the older group; German die Kleinen is plural. The uncertainty is lexical/number, not a reversal of Meir/Jose's outcomes."},
+    {"ref": "4:5", "version": "goldschmidt", "evidence": "Raw חתום עד בארכי יישנה שלציפורין names a signed witness in the old archive; Richterliste changes the stated function. The existing candidate treatment is supported."},
+    {"ref": "4:14", "evidence": "K names lion porter, deer fig-harvester, fox shopkeeper and wolf fence-builder; German generic animal/bird with a generic occupation is a real change of examples. K has הוא היה אומר, not the new explicit Simon ben Eleazar speaker. K attributes the job prohibition to Meir, not Abba Gorjon. Goldschmidt KUTSCHER differs from K ספר. These existing uncertainties have concrete support."},
+    {"refs": ["3:5", "4:10"], "evidence": "Actual K has masculine הוא in otherwise female-identification contexts. Conservative note/candidate handling preserves the actual word forms without asserting a changed woman or legal outcome."},
+    {"ref": "3:6", "evidence": "Actual K joins services and fulfillment with ו, while German presents alternative cases with oder; raw ליו is also genuine. Existing notes appropriately restrict uncertainty to connective/word-form identification and do not claim an opposite law. Disjunctive case-list interpretation remains possible."}
+  ],
+  "cross_unit_checks": [
+    "Both German 3:10 contain the first K 3:11 case, while German 3:11 begins at K 3:11 index19. Explicit heRef and clauses are correctly matched.",
+    "Goldschmidt 4:1 includes K 4:2 definitions; the corresponding cross-source groups are correct.",
+    "Goldschmidt 4:6 includes all K 4:7, with explicit heRef; generic-mother caution above does not change the source boundary.",
+    "Goldschmidt 4:13 includes K 4:14 indices0–14; the next German 4:14 begins at K15. Explicit heRef and boundaries are correct.",
+    "Goldschmidt 3:8 has crossUnitSources 3:9 solely because unrenderedHebrew records the entirely absent K3:9. It does not silently anchor German3:8 words to that array."
+  ],
+  "other_checks": [
+    "Four/eight mothers in4:4 and ten generations in4:7 match actual K numbers.",
+    "3:2 and3:3 distinguish unconditional payment/showing, within-thirty-days condition, actual possession and displayed-but-not-owned money/field; no false negative-law reversal found.",
+    "3:1 present/from-now/after-thirty timing and4:9 precedence/unknown-order alternatives are kept distinct.",
+    "4:10–4:11 proof of wife versus children, living versus deceased wife, and known-before-travel versus married-abroad wife are correctly distinguished.",
+    "4:12 wife-with-him condition, herberge sleeping and adult separate garments retain their actual local boundaries.",
+    "Expanded German quotations and extra aphorisms seen in this block already use explained he:[] without empty-candidate uncertainty. No inflation from a known post-וגו׳ quotation expansion was found among the 41 flagged groups."
+  ],
+  "limitations": "Focused independent semantic QA, not a second complete alignment of every confirmed group. No biblical dictionaries, silent source normalization, manuscript-image claim, apply, commit or push. Only this audit artifact written."
+}

@@ -102,3 +102,25 @@ test('Cross-unit omissions remain visible even without a German word group',()=>
  const v={units:{'1:1':{he:['א'],groups:[],contextReview:{unrenderedHebrew:[{heRef:'1:2',he:[0],reason:'Zusatz nur im Kaufmann-Text'}]}}}};
  const u=M.project(v,'1:2',{'1:2':{he:['ב']}});assert(u.contextReview);assert.equal(u.contextReview.unrenderedHebrew[0].reason,'Zusatz nur im Kaufmann-Text');assert.equal(u.text,'');
 });
+
+test('A differently numbered German source with no own K unit uses only explicit foreign targets',()=>{
+ const v={units:{'14:5':{he:[],text:'anderer Quellabschnitt',groups:[{de:'anderer Quellabschnitt',heRef:'14:4',he:[1]}],contextReview:{unrenderedHebrew:[]}}}};
+ const saved=JSON.stringify(v),sources={'14:4':{he:['א','ב']}};
+ assert.equal(M.project(v,'14:4'),null,'No guessed primary Hebrew words');
+ const target=M.project(v,'14:4',sources);assert.equal(target.text,'anderer Quellabschnitt');assert.equal(target.groups[0].originRef,'14:5');assert.equal(target.he[1],'ב');
+ assert.equal(M.project(v,'14:5',sources).groups.length,0,'No duplicate text at the absent primary section');assert.equal(JSON.stringify(v),saved,'Empty original primary binding preserved');
+});
+
+test('Absent K sections show unresolved source text but no empty warning after explicit projection',()=>{
+ const title='Mishnah Yevamot',previousCatalog=global.MISHNAH_GERMAN_CATALOG,previousDocument=global.document;
+ global.MISHNAH_GERMAN_CATALOG={[title]:{versions:{hoffmann:{label:'Mischnajot'}}}};
+ global.document={createElement:()=>({})};
+ try{
+  const ui=M.create({$:()=>({addEventListener(){}}),esc:String,getView:()=>null});
+  const appended=[],txt={append:n=>appended.push(n)},v={label:'Mischnajot',units:{'14:5':{he:[],text:'verschobener Text',groups:[{de:'verschobener Text',heRef:'14:4',he:[0]}]}}};
+  const data={witnessSha256:'source',versions:{hoffmann:v},crossUnitSources:{'14:4':{he:['א']}}};
+  ui.decorate(txt,title,'14:5',null,data,'source');assert.equal(appended.length,0,'No empty missing-word notice for text displayed at the explicit target');
+  v.units['14:5'].groups=[{de:'noch unaufgelöst',he:[],status:'uncertain'}];
+  ui.decorate(txt,title,'14:5',null,data,'source');assert.equal(appended.length,1);assert.match(appended[0].textContent,/noch unaufgelöst/,'Unresolved text is retained, not hidden');
+ }finally{global.MISHNAH_GERMAN_CATALOG=previousCatalog;global.document=previousDocument;}
+});

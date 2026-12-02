@@ -1,0 +1,126 @@
+{
+  "reviewedOn": "2026-12-02",
+  "reviewer": "Codex independent semantic QA",
+  "target": "app/tools/mishnah-german/context-review-nashim-ketubot-7-10.json",
+  "scope": "Read all 28 uncertain groups and the whole German units containing substantive numerical, personal, lexical and property claims. Checked actual K arrays and raw TEI S07326.3.2 add/del layers. Spot-checked safe anchors in 7:4, 9:1, 9:2, 9:4, 9:7 and numerical allocation 10:4. No biblical dictionaries or image rereading. No review/source edits.",
+  "findings": [
+    {
+      "severity": "interpretation_caution",
+      "version": "goldschmidt",
+      "refs": ["7:1", "7:2"],
+      "indicesByRef": {"7:1": [26], "7:2": [22]},
+      "de": "UND IST ER PRIESTER,",
+      "evidence": "K/raw TEI has ובכוהנות, in priest-women cases. Both full passages concern a husband retaining or divorcing his wife and paying her ketuba. German expresses the priestly-marriage category through the husband's priesthood. Feminine plural source category versus singular husband periphrasis does not by itself demonstrate a different legal actor or a different rule.",
+      "recommendation": "Do not report an established actor/legal variant. A cautious group may remain uncertain specifically for interpretive category-to-husband rendering, or use the ordinary clause anchor with a note explaining the metonymic shift. Preserve the exact K form and do not flatten it into a masculine source word."
+    },
+    {
+      "severity": "classification_correction",
+      "version": "goldschmidt",
+      "refs": ["7:9", "8:1", "8:5", "9:1", "9:9"],
+      "evidence": "Seven uncertain groups contrast K רבן with German R. (three in 8:1). German supplies an abbreviation, not written-out Rabbi. The source honorific can be recorded, but the abbreviation alone does not establish a competing title reading.",
+      "recommendation": "Prefer ordinary title anchors with explicit abbreviation notes, or describe expansion uncertainty rather than an actual title variant."
+    },
+    {
+      "severity": "classification_correction",
+      "version": "hoffmann",
+      "ref": "7:8",
+      "de": "(A. L. gewesen sind),",
+      "indices": [11],
+      "evidence": "Raw TEI line 4 writes היו, were. The German alternative gewesen sind is itself a direct rendering of that verb. A second German rendering of one K verb does not require a second K verb; multiple/alternative renderings may share the same source anchor.",
+      "recommendation": "Normal [11] with note that this is the alternative German rendering of the same verb is defensible. Do not classify it as an uncertain mismatch merely because K has only one verb."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "9:1",
+      "de": ["die Früchte der Früchte", "DIE FRÜCHTE DER FRÜCHTE,"],
+      "indices": [48, 49],
+      "evidence": "K/raw TEI S07326.3.2.9.1 line 4 has לעולם הוא אוכל פירות, then the same sentence explicitly adds ובפירי פירותיהם in the renunciation formula at lines 6–7. German's second-generation fruits can therefore be contextual specification of פירות in R. Judah's response, not necessarily a different underlying source or law. It does add explicit lexical detail absent from the first phrase.",
+      "recommendation": "Retain precise note that the German noun phrase is more explicit; avoid treating it as an opposite legal claim. If splitting, anchor the first FRÜCHTE/Früchte to [49], and explain DER FRÜCHTE/der Früchte as contextual specification. Do not silently duplicate K פירות."
+    },
+    {
+      "severity": "anchor_correction",
+      "version": "goldschmidt",
+      "ref": "9:1",
+      "de": "ER GENIESSE SOLANGE",
+      "currentHe": [46, 47],
+      "evidence": "Actual [46]=לעולם, [47]=הוא, [48]=אוכל. The safe group contains GENIESSE but omits the actual eating verb [48]; that index appears only in the following uncertain noun-phrase candidate.",
+      "recommendation": "Include [48] in the verb group's active anchors, with [46,47]. Restrict the following uncertain noun phrase to the relevant fruit index [49] or split its contextual expansion."
+    },
+    {
+      "severity": "anchor_quality",
+      "version": "hoffmann",
+      "ref": "7:4",
+      "de": "das Gelübde seiner Frau bestätigt,",
+      "currentHe": [1, 2],
+      "evidence": "Actual K [0]=המדיר, [1]=את, [2]=אשתו. Current [1,2] is only the wife object, while the full German group also contains an explicit vow and confirmation predicate. The preceding Wenn jemand already uses [0], but this does not make [1,2] lexical anchors for bestätigt.",
+      "recommendation": "Split the German group: wife phrase anchored [1,2]; explicit Gelübde treated as source-derived elaboration; confirmation predicate tied, if accepted as the translator's contextual rendering, to [0] with explanation. Shared [0] is preferable to attaching the whole predicate to an object noun."
+    },
+    {
+      "severity": "interpretation_caution",
+      "versions": ["hoffmann", "goldschmidt"],
+      "ref": "7:4",
+      "indices": [7, 8, 9, 10, 18, 19, 20, 21],
+      "evidence": "Safe German residence clauses use singular er/dieser, referring to the father. Raw K says בזמן שהן עימה בעיר and בזמן שהן בעיר אחרת, with plural הן. This can describe the parental household collectively rather than a different geographic condition, but the number shift should be acknowledged consistently with the review's personal-form cautions elsewhere.",
+      "recommendation": "Add explanatory note for collective parental residence versus singular father; no opposite legal rule should be inferred. No source correction is warranted."
+    }
+  ],
+  "confirmed_substantive_observations": [
+    {
+      "ref": "7:4",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [25],
+      "evidence": "Raw TEI S07326.3.2.7.4 line 5 has רגל אחד יקיים ושנים יוציא ויתן כתובה. Actual ושנים means two, while both German versions explicitly say three feasts. No deletion or add layer affects this number. Existing uncertainty is justified."
+    },
+    {
+      "ref": "7:6",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [45],
+      "evidence": "Raw TEI S07326.3.2.7.6 line 20 writes ילדיו without a correction on that word. Existing revised note correctly allows defective יולדיו progenitors and does not assert a secure children-versus-parents variant. Retain that qualification; consonants alone cannot decide the two vocalizations."
+    },
+    {
+      "ref": "7:10",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [18, 19, 20, 21],
+      "evidence": "Raw TEI line 22 writes וב plus above-line י plus ן, then above-line מ attached to שנישאו, followed by למדו. There is no deleted נולדו to substitute. German acquired/developed rendering does not directly reproduce the transmitted learned verb. The list includes trades as well as bodily conditions, so lexical caution is justified without claiming opposite legal outcomes."
+    },
+    {
+      "ref": "8:1",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [86, 87],
+      "evidence": "Raw TEI line 17 unambiguously has חנניא בן עקיבה. Both German patronymics are Akabja/Aqabja. No correction layer changes עקיבה into עקביא. Existing patronymic uncertainty is supported."
+    },
+    {
+      "ref": "8:3",
+      "version": "goldschmidt",
+      "indices": [2],
+      "evidence": "Raw TEI has נפלו לה כספים. German GÜTERZU broadens money to property. This is real lexical generalization, though not by itself an opposite allocation rule. Existing caution is defensible."
+    },
+    {
+      "ref": "8:6",
+      "version": "hoffmann",
+      "indices": [37, 38, 39],
+      "evidence": "Raw TEI S07326.3.2.8.6, next column lines 1–2, has וכתובה בחזקת יורשי הבעל. יורשי is not deleted. Hoffmann omits the heirs in his German possession phrase; Goldschmidt includes them. Existing uncertainty is supported."
+    },
+    {
+      "ref": "8:7",
+      "version": "hoffmann",
+      "indices": [57, 58, 59, 60, 61, 62, 63, 64],
+      "evidence": "German whole text repeats the woman-first purchase/usufruct clause verbatim. Raw TEI lines 13–14 has קדמה היא יילקח בהן קרקע והוא אוכל פירות only once; היא is corrected from הוא through implied pointing. Duplication is real and correctly preserved as German, not a second K case."
+    },
+    {
+      "ref": "10:6",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [33],
+      "evidence": "Raw TEI line 26 has margin-added וכן, then אשה וכן בעלת חוב. No deleted בעל חוב replaces אשה. Both German versions instead call the first analogy a creditor and the second a female creditor. Existing lexical/party-label difference is supported. Do not emend K to the standard-looking wording."
+    }
+  ],
+  "safe_anchor_spotchecks": [
+    "9:2 K אין רחמים בדין and heirs' exemption from oath versus other parties' oath requirement agree with both full German contexts; no suppressed-negation issue found.",
+    "9:4 discretionary oath timing and spindle/dough cases agree with the German clauses; no opposing legal claim found.",
+    "9:7 לא תיפרע אלא בשבועה is correctly rendered positively as payment only upon oath; negative-except syntax is not a variant.",
+    "10:4 numeral anchors checked against K: one/two/three hundred claims; fifty; paired three gold pieces; one hundred and six gold pieces in the last distribution. No wrong numerical indices found in those groups. The German reordered loss/gain alternatives do not change their allocation.",
+    "7:6 explicit non-tithed food negation שאינו is a real margin add in raw TEI; it should not be treated as an invented German negative."
+  ],
+  "limitations": "Focused independent semantic QA, not a complete second alignment of every confirmed group. Only this audit file was written. No apply, commit or push."
+}

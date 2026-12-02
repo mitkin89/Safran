@@ -50,7 +50,7 @@ function create(host){
  }
  function decorate(txt,title,ref,unit,data,witnessSha256){
   if(!data||data.witnessSha256!==witnessSha256)return;
-  if(!unit){for(const k of selected(title)){const v=data.versions[k],u=project(v,ref,data.crossUnitSources);if(!u)continue;const p=document.createElement('p');p.className='mgi-open';p.dir='ltr';p.lang='de';p.textContent=v.label+' · Kein Kaufmann-Wortbezug für diesen Abschnitt: '+u.text;txt.append(p);}return;}
+  if(!unit){for(const k of selected(title)){const v=data.versions[k],u=project(v,ref,data.crossUnitSources);if(!u?.text)continue;const p=document.createElement('p');p.className='mgi-open';p.dir='ltr';p.lang='de';p.textContent=v.label+' · Kein Kaufmann-Wortbezug für diesen Abschnitt: '+u.text;txt.append(p);}return;}
   const grid=txt.querySelector('.mci-grid');if(!grid)return;
   const labels=grid.querySelector('.mci-labels'),columns=[...grid.querySelector('.mci-columns').children],versions=[];
   const notice=text=>{const p=document.createElement('p');p.className='mgi-notice muted';p.textContent=text;txt.prepend(p);};

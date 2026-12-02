@@ -39,5 +39,20 @@ module.exports={
     "units": 1267,
     "words": 90013,
     "chapters": 88
+  },
+  "3": {
+    "name": "Nashim",
+    "titles": [
+      "Mishnah Yevamot",
+      "Mishnah Ketubot",
+      "Mishnah Nedarim",
+      "Mishnah Nazir",
+      "Mishnah Sotah",
+      "Mishnah Gittin",
+      "Mishnah Kiddushin"
+    ],
+    "units": 1110,
+    "words": 105566,
+    "chapters": 71
   }
 };

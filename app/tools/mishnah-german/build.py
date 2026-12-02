@@ -130,7 +130,7 @@ for r in records:
  review=reviews.get((r['book']['title'],r['key'],r['ref']))
  if review:
   hashes=review['sourceHashes']
-  assert hashes['heWordsSha256']==hashlib.sha256(json.dumps(r['book']['units'][r['ref']]['words'],ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'Reviewed Hebrew source changed'
+  assert hashes['heWordsSha256']==hashlib.sha256(json.dumps(r['book']['units'].get(r['ref'],{}).get('words',[]),ensure_ascii=False,separators=(',',':')).encode()).hexdigest(),'Reviewed Hebrew source changed'
   assert hashes['germanMainTextSha256']==hashlib.sha256(r['text'].encode()).hexdigest(),'Reviewed German source changed'
   prefix=' '.join(g['de'] for g in review['groups']);assert r['text']==prefix if review.get('fullUnit') else r['text'].startswith(prefix+' ')
   n=len(prefix.split());replacement=[]
