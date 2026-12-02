@@ -11,6 +11,14 @@ module.exports=async({win,js,waitFor,book})=>{
  assert.match(await js("document.querySelector('#anTitle').textContent"),/Genesis 1|1\. Mose 1|Bereschit 1|1/);
  const n=await js("document.querySelectorAll('#anBody .anE').length");assert(n>10,'viele Parallelen zu Gen 1: '+n);
  assert(await js("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))"),'Enuma Elisch zu Gen 1');
+ assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
+ // Katalog „Alle Texte“
+ await js("document.querySelector('#anAll').click()");
+ await waitFor("document.querySelectorAll('#anBody details.tuBand').length>=28",'TUAT-Katalog nach Bänden');
+ await js("{const f=document.querySelector('#anFilter');f.value='Gilgamesch-Epos';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
+ await js("document.querySelector('#anAll').click()");
+ await waitFor("document.querySelector('#anBody .anE:not(.tuE)')&&!document.querySelector('#anBody details.tuBand')",'zurück zum Kapitel');
  // anpinnen -> Reiter in der Werkzeugleiste
  await js("{const p=document.querySelector('#anetPanel');if(!p.querySelector('.pinB').classList.contains('on'))p.querySelector('.pinB').click();}");
  await waitFor("document.querySelector('#anetPanel').classList.contains('docked')&&document.querySelector('#dockTabs [data-panel=anet]')",'ANET als Werkzeug-Reiter');
@@ -34,7 +42,7 @@ module.exports=async({win,js,waitFor,book})=>{
  // Überblick: Fach „Altorientalische Parallelen“
  await js("document.querySelector('#dockTabs [data-panel=all]')?document.querySelector('#dockTabs [data-panel=all]').click():document.querySelector('#apBtn').click()");
  await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody .apBox[data-b=anet]:not([hidden]) .anE')",'ANET-Fach im Überblick');
- assert(await js("[...document.querySelectorAll('#apBody .apBox[data-b=anet] .anE')].every(e=>e.textContent.includes('COS'))"),'Einträge mit COS-Nummer');
+ assert(await js("[...document.querySelectorAll('#apBody .apBox[data-b=anet] .anE:not(.tuE)')].every(e=>e.textContent.includes('COS'))"),'Einträge mit COS-Nummer');
  assert(await js("!document.querySelector('#anBtn').getClientRects().length"),'ANET-Knopf nicht doppelt in der Leiste');
  await js("document.querySelector('#apBody .apBox[data-b=anet] .anV[data-v=\"7\"]')?.click()||document.querySelector('#apBody .apBox[data-b=anet] .anV').click()");
  await waitFor("document.querySelector('#rOut .row.cmtrow')&&!/ganzes Kapitel/.test(document.querySelector('#apTitle').textContent)",'Versnummer im Überblick wählt den Vers');

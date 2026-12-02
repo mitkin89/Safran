@@ -3474,3 +3474,13 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 .anE .anA { font-size: .85em; padding: 0 5px; border: 1px solid var(--line); border-radius: 8px; opacity: .85; margin-left: 4px; white-space: nowrap; }
 .anE .anW { font-size: .85em; margin-top: 1px; }
 #allPanel .apBox[data-b="anet"] .anE { margin: 0 0 4px; padding: 2px 0; }
+.anE .anTu { font-size: .85em; margin-top: 2px; }
+.anE .anTu .anTuRef { white-space: nowrap; }
+.anE.tuE .anT b { font-weight: 600; }
+.anE.tuE.tuSec { opacity: .75; }
+.anE .anExt { cursor: pointer; color: var(--accent, #6aa0ff); }
+.tuHead { margin: 12px 0 4px; font-size: .95em; }
+.tuHead small { font-weight: normal; }
+details.tuBand { margin: 0 0 4px; }
+details.tuBand > summary { cursor: pointer; padding: 3px 0; }
+#anAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
