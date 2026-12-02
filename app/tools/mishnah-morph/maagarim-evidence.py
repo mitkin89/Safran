@@ -2,7 +2,7 @@
 
 Only Ma'agarim's own analysis at each passage (lemma, homonym number, gloss, stem/tense tag) and the
 passage link are kept. The sheet's comparison columns (Safran, the private comparison edition) are not read.
-Usage: python3 maagarim-evidence.py RESULTS.xlsx
+Usage: python3 maagarim-evidence.py RESULTS.xlsx [MORE.xlsx …] [--seder moed|zeraim]
 """
 import openpyxl,re,json,sys
 NIQ=re.compile('[֑-ׇ]')
@@ -30,23 +30,57 @@ def analysis(h):
         a['tag']=tag
     return a
 
-def main(xlsx,out):
-    ws=openpyxl.load_workbook(xlsx,read_only=True)['Ma’agarim-Abfrage']
+ACCEPT=('Beleg gefunden','Geteilte Wortform gefunden','Wortform an der angegebenen Fundstelle belegt','Im entsprechenden Kontext','Maagarim liest','Belegt','Mehrere Analysen','Wort an genannten Stellen nicht exakt gefunden')
+BEFORE='ערך התיבה לפני תיקונה'
+def accepted(dec):
+    # Rows the reviewer left open, or where only part of a shared source word or a merely similar
+    # word was found, give no analysis.
+    return bool(dec) and dec.startswith(ACCEPT)
+def block_analyses(line):
+    out=[]
+    for x in line.split(' | '):
+        x=x.strip()
+        if not x or BEFORE in x:continue  # the reading text shows the corrected word
+        x=re.sub(r'\s*\[ערך (?:התיבה לאחר תיקונה[^\]]*|מוצע למילה מוטעית)\]','',x)
+        a=analysis(x)
+        if a.get('lemmaConsonants') in (None,'','ציטוט'):continue  # citation marks are no lemma
+        out.append(a)
+    return out
+def rows_of(xlsx):
+    wb=openpyxl.load_workbook(xlsx,read_only=True)
+    ws=wb['Ma’agarim-Abfrage']
+    rows=list(ws.iter_rows(values_only=True));H=list(rows[0])
+    ib=H.index('Ma’agarim-Befund');ie=H.index('Entscheidung') if 'Entscheidung' in H else ib+1
+    for r in rows[1:]:
+        if not r[1] or r[0]=='Beispiel':continue
+        yield r[1],r[2] or '',r[ib],r[ie] if ie<len(r) else None
+def main(xlsxs,out,scope):
     entries=[];seen=set()
-    for r in ws.iter_rows(min_row=2,values_only=True):
-        word,bef=r[1],r[7]
-        if not bef or bef.startswith('Kein'):continue
-        head,_,rest=bef.partition('\nBelege: ')
-        aa=[analysis(x.strip()) for x in head.split('\n')[0].split(' | ')]
-        for m in re.finditer(r"([A-Za-z' ]+?) (\d+:\d+) \[Wort-ID (\d+)\] (https://maagarim\.hebrew-academy\.org\.il/\S+?)(?:;|$)",rest):
-            k=(m.group(3),word)
-            if k in seen:continue
-            seen.add(k)
-            entries.append({'title':'Mishnah '+m.group(1).strip(),'ref':m.group(2),'word':cons(word),'wordId':int(m.group(3)),'url':m.group(4),'analyses':aa})
+    for xlsx in xlsxs:
+        for word,places,bef,dec in rows_of(xlsx):
+            if not bef or bef.startswith('Kein') or not accepted(dec):continue
+            listed=[p.strip() for p in str(places).replace('…','').split(',') if p.strip()]
+            for blk in re.split(r'\n\s*\n',bef):
+                head,_,rest=blk.partition('\nBelege: ')
+                aa=block_analyses(head.split('\n')[0])
+                if not aa:continue
+                for m in re.finditer(r"([A-Za-z' ]+?) (\d+:\d+) \[Wort-ID (\d+)\] (https://maagarim\.hebrew-academy\.org\.il/\S+?)(?:;|$|\s)",rest):
+                    title,ref=m.group(1).strip(),m.group(2)
+                    # Ma'agarim numbers a few mishnayot differently; where the reviewer matched the word in
+                    # the corresponding context and the row names one passage, the row's passage counts.
+                    if title+' '+ref not in listed and dec.startswith('Im entsprechenden Kontext'):
+                        own=sorted({p for p in listed if p.rsplit(' ',1)[0]==title})
+                        if len(own)==1:ref=own[0].rsplit(' ',1)[1]
+                    k=(m.group(3),cons(word))
+                    if k in seen:continue
+                    seen.add(k)
+                    entries.append({'title':'Mishnah '+title,'ref':ref,'word':cons(word),'wordId':int(m.group(3)),'url':m.group(4),'analyses':aa})
     entries.sort(key=lambda e:(e['title'],[int(x) for x in e['ref'].split(':')],e['wordId']))
-    doc={'version':1,'source':'Ma’agarim – Historical Dictionary Project, Academy of the Hebrew Language (Mishnah, MS Kaufmann); analyses looked up by the reviewer','scope':'Seder Moed, words queued by Safran','entries':entries}
+    doc={'version':1,'source':'Ma’agarim – Historical Dictionary Project, Academy of the Hebrew Language (Mishnah, MS Kaufmann); analyses looked up by the reviewer','scope':scope,'entries':entries}
     with open(out,'w',encoding='utf-8') as f:json.dump(doc,f,ensure_ascii=False,separators=(',',':'));f.write('\n')
     return len(entries)
 if __name__=='__main__':
-    import os
-    print(main(sys.argv[1],os.path.join(os.path.dirname(os.path.abspath(__file__)),'maagarim-moed-evidence.json')))
+    import os,argparse
+    ap=argparse.ArgumentParser();ap.add_argument('xlsx',nargs='+');ap.add_argument('--seder',default='moed',choices=['moed','zeraim'])
+    a=ap.parse_args();here=os.path.dirname(os.path.abspath(__file__))
+    print(main(a.xlsx,os.path.join(here,'maagarim-%s-evidence.json'%a.seder),'Seder %s, words queued by Safran'%a.seder.capitalize()))
