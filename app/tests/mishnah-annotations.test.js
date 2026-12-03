@@ -29,7 +29,7 @@ test('labels name place and hand; the Kaufmann second hand is the pointer; every
 
 test('every annotated Kaufmann word is found at its position in each Digital-Mishnah reading edition',()=>{
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'bundled/manifest.json'),'utf8')).items;
- const versions=['Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images',"Kaufmann A50 (Digital Mishnah), vocalized after Be'eri",'Kaufmann A50 (Digital Mishnah), diplomatic scaffold'];
+ const versions=['Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images','Kaufmann A50 (Digital Mishnah), diplomatic scaffold'];
  let editions=0,marked=0;
  for(const e of manifest.filter(e=>versions.includes(e.versionTitle))){
   const notes=Object.values(load(catalog[e.title],'MISHNAH_KAUFMANN_NOTES'))[0],doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel),'utf8'));editions++;
@@ -40,7 +40,7 @@ test('every annotated Kaufmann word is found at its position in each Digital-Mis
    for(const [i,[w]]of Object.entries(u.w)){assert.equal(cons(words[i]),cons(w),e.title+' '+ref+' #'+i);marked++;}
   }
  }
- assert.equal(editions,75);assert.ok(marked>5000,String(marked));
+ assert.equal(editions,74);assert.ok(marked>5000,String(marked));
 });
 
 test('overwrite corrections no longer split a word; the original TEI keeps the overwrite',()=>{

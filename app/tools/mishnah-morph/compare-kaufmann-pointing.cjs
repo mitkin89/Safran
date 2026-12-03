@@ -231,7 +231,9 @@ function main(args) {
   const dataset = require(datasetPath);
   let expectedTargetTextHash;
   if (dataset.source?.rel) {
-    const edition = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../bundled', dataset.source.rel), 'utf8'));
+    const archived = require('../kaufmann/reference/manifest.json').items.some(e => e.rel === dataset.source.rel);
+    const directory = archived ? '../kaufmann/reference' : '../../bundled';
+    const edition = JSON.parse(fs.readFileSync(path.resolve(__dirname, directory, dataset.source.rel), 'utf8'));
     if (!Array.isArray(edition.text)) throw new Error('Target edition has no text array for hash verification.');
     expectedTargetTextHash = hash(edition.text);
   }

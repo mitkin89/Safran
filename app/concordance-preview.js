@@ -15,10 +15,12 @@ function targetRange(text,form,position){
  return [words[index].start,words[index+wanted.length-1].end];
 }
 // All occurrences of attested source forms, preserving offsets in the original text.
-function targetRanges(text,forms){
+function targetRanges(text,forms,corpus){
  const fold=s=>String(s).normalize('NFD').replace(/[\u0591-\u05c7\u0730-\u074a]/gu,'').normalize('NFC');
  const wanted=new Set((forms||[]).map(fold));
- return tokens(text).filter(m=>wanted.has(fold(m[0]))).map(m=>[m.index,m.index+m[0].length]);
+ // Kaufmann uses geresh and apostrophes inside and at the end of abbreviations.
+ const words=corpus==='Mishnah'?[...String(text).matchAll(/[א-ת][א-ת\u0591-\u05c7]*(?:[׳״’'][א-ת\u0591-\u05c7]*)?/gu)]:tokens(text);
+ return words.filter(m=>wanted.has(fold(m[0]))).map(m=>[m.index,m.index+m[0].length]);
 }
 function render(hit,esc){
  if(typeof hit?.context!=='string'||!Array.isArray(hit.positions)||!hit.positions.length)return null;

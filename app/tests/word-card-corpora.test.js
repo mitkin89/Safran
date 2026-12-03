@@ -10,6 +10,10 @@ test('Josephus and Philo share a lemma view with independently counted corpora',
 test('Mishnah candidates keep ambiguity without double counting tokens',()=>{
  const rows=model.extra('אמר',false);assert(rows.length>0);assert(model.coverage.mishnah.length===11);
  assert(model.count(rows)<rows.flatMap(r=>r.hits).reduce((n,h)=>n+h.n,0)||rows.every(r=>r.status==='candidate'));
+ const shipped=require('../bundled/manifest.json').items;
+ const works=c.window.WORD_CARD_CORPORA.works.filter(w=>w[3]==='Mishnah');
+ assert.equal(works.length,11);
+ assert(works.every(([title,version,rel])=>version==='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images'&&shipped.some(e=>!e.hidden&&e.title===title&&e.rel===rel)));
  const repeated=[{corpus:'Mishnah',features:{tense:['a']},hits:[{id:'a',n:1}]},{corpus:'Mishnah',features:{tense:['b']},hits:[{id:'a',n:1}]}];assert.equal(model.count(repeated),1);
  const f=model.facets(rows,'Mishnah',{});assert(f.pos?.length);assert(f.stem?.length);
 });

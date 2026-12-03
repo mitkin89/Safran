@@ -2,6 +2,10 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),path=require('node:path');
 const Preview=require('../concordance-preview'),{searchFiles}=require('../searchcore');
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+test('Kaufmann previews highlight the entire abbreviated form in its source spelling',()=>{
+ const text="אוֹמֵ' אוֹמֵר אוֹמֵ'";const hits=Preview.targetRanges(text,["אוֹמֵ'"],'Mishnah');
+ assert.deepEqual(hits.map(r=>text.slice(...r)),["אוֹמֵ'","אוֹמֵ'"]);
+});
 test('source word previews validate the selected position and never guess among repeated forms',()=>{
  assert.deepEqual(Preview.targetRange('בר זרע לבן','זרע',2),[3,6]);
  assert.equal(Preview.targetRange('בר זרע לבן','זרע',1),null);

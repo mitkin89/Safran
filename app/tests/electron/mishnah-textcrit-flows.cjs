@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 module.exports=async({docs,win,js,waitFor,book})=>{
  const root=path.resolve(__dirname,'../..'),manifest=require(path.join(root,'bundled/manifest.json')),entry=manifest.items.find(e=>e.title==='Mishnah Berakhot'&&e.kind==='de'),doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',entry.rel)));docs.set(entry.rel,{...doc,entry:{...entry,own:false,bytes:10000}});
- const vocalizedEntry=manifest.items.find(e=>e.title==='Mishnah Berakhot'&&e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"),vocalizedDoc=JSON.parse(fs.readFileSync(path.join(root,'bundled',vocalizedEntry.rel)));docs.set(vocalizedEntry.rel,{...vocalizedDoc,entry:{...vocalizedEntry,own:false,bytes:10000},textHash:require('../../tools/mishnah-morph/build.cjs').hash(vocalizedDoc.text)});
+ const vocalizedEntry=require('../../tools/kaufmann/reference/manifest.json').items.find(e=>e.title==='Mishnah Berakhot'&&e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"),vocalizedDoc=JSON.parse(fs.readFileSync(path.join(root,'tools/kaufmann/reference',vocalizedEntry.rel)));docs.set(vocalizedEntry.rel,{...vocalizedDoc,entry:{...vocalizedEntry,own:false,bytes:10000},textHash:require('../../tools/mishnah-morph/build.cjs').hash(vocalizedDoc.text)});
  const previousTitle=await js("document.querySelector('#rTitle').textContent");
  await win.reload();
  // The library tree is populated before startup restores the previous reading tab.

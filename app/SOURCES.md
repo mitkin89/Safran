@@ -100,8 +100,8 @@ Ma’agarim (Historical Dictionary Project, Academy of the Hebrew Language): the
 **No longer in the library since 30 Nov 2026:** the Be’eri edition (63 tractates) and the Berakhot edition “vocalized after Be’eri” are no longer shown or shipped with the app; copies already imported are removed at the next start. Be’eri remains only an internal basis for the word analyses and the word-boundary check. The Kaufmann editions (image pointing, diplomatic scaffold) stay.
 
 All 63 tractates (525 chapters, 4,192 mishnah segments) of *Mishnah based on the
-Kaufmann manuscript, edited by Dan Be’eri* are bundled as a separate Hebrew
-edition. Digital text: [Sefaria](https://www.sefaria.org/digitized-by-sefaria).
+Kaufmann manuscript, edited by Dan Be’eri* are archived in `tools/kaufmann/reference/` for source comparisons.
+The Zeraim word-card index links to the Kaufmann manuscript-image editions. Digital text: [Sefaria](https://www.sefaria.org/digitized-by-sefaria).
 The [original edition by Rabbi Dan Be’eri](https://archive.org/details/MishnaCorrectedKaufman00WHOLE)
 is licensed **CC BY-SA 3.0**. This is an edited reading based on Kaufmann A50,
 including corrections, supplements and conventional numbering, rather than a

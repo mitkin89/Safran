@@ -26,20 +26,21 @@ for(const source of sources){
   }
  }
 }
-const done=new Set();
-for(const file of ['mishnah-morph-data.js','mishnah-zeraim-data.js']){
- const D=load(file);
- for(const [title,source] of Object.entries(D.sources)){
-  if(done.has(title))continue;done.add(title);
-  const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',source.rel))),wi=out.works.push([title,doc.versionTitle,source.rel,'Mishnah'])-1;
+const catalog=load('mishnah-kaufmann-image-catalog.js');
+for(const title of MM.titles){
+  const item=catalog[title],D=load(item.file),source=D.sources[title];
+  const entry=manifest.find(e=>e.rel===item.rel&&!e.hidden);
+  const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',item.rel)));
+  const hash=crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex');
+  if(!entry||source.rel!==item.rel||source.textHash!==hash||item.textHash!==hash||doc.versionTitle!==item.versionTitle)throw Error('Kaufmann source mismatch '+title);
+  const wi=out.works.push([title,doc.versionTitle,item.rel,'Mishnah'])-1;
   source.chapters.forEach((chapter,c)=>chapter.forEach((ids,v)=>{
    const loc=out.places.push([wi,[c],String(v+1)])-1;
    ids.forEach((id,token)=>{const f=D.forms[id];const seen=new Set();for(const a of f.analyses){const lemma=MM.headLemma(a),parts=a.morph.slice(1).split('/'),head=parts.find(p=>/^[NVA]/.test(p))||parts.find(p=>/^[PD]/.test(p))||parts[0],morph=a.morph[0]+head;if(!lemma||!head)continue;const key=lemma+'|'+morph;if(seen.has(key))continue;seen.add(key);add('hebrew',lemma,f.word,morph,loc,token,f.status==='reviewed'?'reviewed':'candidate');}});
   }));
- }
 }
 require('./build-ancient-card-corpora.cjs')({out,add,load,manifest,root});
 for(const lang of ['greek','hebrew'])for(const key of Object.keys(out[lang]))out[lang][key]=[...out[lang][key].values()];
-out.coverage.mishnah=[...done];
+out.coverage.mishnah=MM.titles;
 fs.writeFileSync(path.join(root,'word-card-corpora-data.js'),'window.WORD_CARD_CORPORA='+JSON.stringify(out)+';\n');
 console.log(out.works.length+' works; '+Object.keys(out.greek).length+' Greek, '+Object.keys(out.hebrew).length+' Mishnaic lemmas');

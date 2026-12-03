@@ -76,9 +76,15 @@ module.exports=async({win,js,waitFor})=>{
  async function preview(source){
   await js(`document.querySelector('#fmCorpusControls [data-corpus="${source==='LXX'?'all':source}"]').click();document.querySelector('#fmTabs [data-t=concordance]').click()`);
   await waitFor("document.querySelector('#fmCorpusBody [data-hover-ref]')",source+' references');
-  await new Promise(resolve=>setTimeout(resolve,350));
-  await js("document.querySelector('#fmCorpusBody [data-hover-ref]').dispatchEvent(new MouseEvent('mouseover',{bubbles:true}))");
-  try{await waitFor("document.querySelector('#lkHover:not([hidden]) .pvhl')",source+' marked preview');}catch(e){console.log(await js("({link:document.querySelector('#fmCorpusBody [data-hover-ref]').outerHTML,preview:document.querySelector('#lkHover')?.innerHTML})"));throw e;}
+  // The forms panel can replace a link after the dictionary finishes rendering.
+  // Hover the current link again if the reader cancelled its pending preview.
+  const link="#fmCorpusBody [data-hover-ref]";
+  for(let attempt=0;attempt<5;attempt++){
+   await js(`document.querySelector('${link}').dispatchEvent(new MouseEvent('mouseover',{bubbles:true}))`);
+   await new Promise(resolve=>setTimeout(resolve,800));
+   if(await js("!!document.querySelector('#lkHover:not([hidden])')"))break;
+  }
+  await waitFor("document.querySelector('#lkHover:not([hidden]) .pvhl')",source+' marked preview');
   const actual=await js("({forms:JSON.parse(document.querySelector('#fmCorpusBody [data-hover-ref]').dataset.targetForms),marked:[...document.querySelectorAll('#lkHover .pvhl')].map(n=>n.textContent)})");
   assert(actual.marked.some(w=>actual.forms.includes(w)),source+' marks its attested form: '+JSON.stringify(actual));
   await js("document.querySelector('#fmCorpusBody [data-hover-ref]').dispatchEvent(new MouseEvent('mouseout',{bubbles:true}))");

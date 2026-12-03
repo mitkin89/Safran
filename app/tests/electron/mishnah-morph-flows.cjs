@@ -43,13 +43,6 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  assert(await js("document.querySelector('#mishnahMorphForms').textContent.includes('Vorkommen')&&document.querySelector('#mishnahMorphForms tbody tr')"));
  await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}))");
  assert(await js("!document.querySelector('#mishnahMorphForms')"),'Escape closes only morphology dialog');
- await word(known);
- await js("document.querySelector('#mishnahMorphPopup [data-mhm-forms]').click()");
- const target="document.querySelector('#mishnahMorphForms [data-mhm-chapter=\"2\"][data-mhm-unit=\"4\"]')";
- await js(target+".closest('details').querySelector('summary').click()");
- assert(await js(target+".getClientRects().length>0"),'reference is visible in the expanded form row');
- await js(target+".click()");
- await waitFor(`document.querySelector('#rSection').value==='1'&&[...document.querySelectorAll('#rOut .row.hit[data-l="4"] .cell')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)}&&c.querySelector('.mhw'))`,'form reference opens Berakhot 2:4 in the same edition');
  const ambiguous=find('ambiguous');assert(ambiguous);await word(ambiguous);
  assert.equal(await js("document.querySelectorAll('#mishnahMorphPopup .mhm-analysis').length"),ambiguous.analyses.length,'all alternative analyses remain visible');
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-badge').textContent.includes('Maschinell')"),'ambiguous result also visibly machine-generated');

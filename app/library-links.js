@@ -557,8 +557,8 @@ window.LibraryLinks = (() => {
           if(!new RegExp(pick.vt).test(part.dataset.vt||''))continue;
           const child=part.firstElementChild;if(!child||part.children.length!==1)continue;
           const annotated=[...child.querySelectorAll('.wt[data-l],.w[data-m]')];
-          if(annotated.length){for(const word of annotated){const ranges=window.ConcordancePreview.targetRanges(word.textContent,pick.targetForms);if(ranges.some(([start,end])=>start===0&&end===word.textContent.length))word.classList.add('pvhl');}continue;}
-          const text=child.textContent,ranges=window.ConcordancePreview.targetRanges(text,pick.targetForms);
+          if(annotated.length){for(const word of annotated){const ranges=window.ConcordancePreview.targetRanges(word.textContent,pick.targetForms,pick.source?.corpus);if(ranges.some(([start,end])=>start===0&&end===word.textContent.length))word.classList.add('pvhl');}continue;}
+          const text=child.textContent,ranges=window.ConcordancePreview.targetRanges(text,pick.targetForms,pick.source?.corpus);
           if(!ranges.length)continue;
           const fragment=document.createDocumentFragment();let end=0;
           for(const [start,stop] of ranges){fragment.append(document.createTextNode(text.slice(end,start)));const mark=document.createElement('span');mark.className='pvhl';mark.textContent=text.slice(start,stop);fragment.append(mark);end=stop;}

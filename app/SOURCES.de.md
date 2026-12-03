@@ -106,8 +106,8 @@ Ma’agarim (Historisches Wörterbuch, Akademie für die hebräische Sprache): F
 **Seit 30.11.2026 nicht mehr in der Bibliothek:** Die Be’eri-Ausgabe (63 Traktate) und die Berakhot-Fassung „nach Be’eri punktiert“ werden nicht mehr angezeigt und nicht mehr mit der App ausgeliefert; bereits eingebundene Exemplare werden beim nächsten Start entfernt. Be’eri dient nur noch intern als Grundlage der Wortbestimmungen und der Wortgrenzenprüfung. Die Kaufmann-Fassungen (Bild-Punktierung, diplomatisches Gerüst) bleiben.
 
 Alle 63 Traktate (525 Kapitel, 4.192 Mischna-Abschnitte) der Ausgabe
-*Mishnah based on the Kaufmann manuscript, edited by Dan Be’eri* sind als eigene
-hebräische Offline-Fassung enthalten. Digitaltext: [Sefaria](https://www.sefaria.org/digitized-by-sefaria);
+*Mishnah based on the Kaufmann manuscript, edited by Dan Be’eri* liegen als
+Vergleichsquellen unter `tools/kaufmann/reference/`. Das Wortkartenregister für Seraim verweist auf die Kaufmann-Bildfassungen. Digitaltext: [Sefaria](https://www.sefaria.org/digitized-by-sefaria);
 Vorlage: [Rabbi Dan Be’eris vollständige Ausgabe](https://archive.org/details/MishnaCorrectedKaufman00WHOLE),
 **CC BY-SA 3.0** laut Lizenzangabe der Originalausgabe.
 

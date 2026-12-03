@@ -15,7 +15,7 @@ function build({root=ROOT}={}){
   const D=require(path.join(root,'mishnah-kaufmann-berakhot-data.js'));
   const donor=D.sources[title],rel=`own/${title}/he/${VERSION}.json`;
   const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',rel),'utf8'));
-  const derivedDoc=JSON.parse(fs.readFileSync(path.join(root,'bundled',donor.rel),'utf8'));
+  const derivedDoc=JSON.parse(fs.readFileSync(path.join(root,'tools/kaufmann/reference',donor.rel),'utf8'));
   const B=require(path.join(root,'mishnah-morph-data.js')),bsrc=B.sources[title];
   const near=(x,y)=>{if(x===y)return true;const a=cons(x),b=cons(y);if(a===b)return true;if(/['׳]$/.test(x)&&a.length>=1&&b.startsWith(a))return true;const s=t=>t.replace(/[וי]/g,'');return s(a)===s(b)&&s(a).length>=2;};
   const lcs=(a,b)=>{const n=a.length,m=b.length,T=Array.from({length:n+1},()=>new Int32Array(m+1));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)T[i][j]=near(a[i],b[j])?T[i+1][j+1]+1:Math.max(T[i+1][j],T[i][j+1]);const map=new Map();let i=0,j=0;while(i<n&&j<m){if(near(a[i],b[j])){map.set(i,j);i++;j++;}else if(T[i+1][j]>=T[i][j+1])i++;else j++;}return map;};

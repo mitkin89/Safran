@@ -8,9 +8,11 @@ app.setPath('userData',profile);
 // Erst nach der Profilbereinigung mit dem tatsächlichen Testergebnis beenden.
 app.on('window-all-closed',()=>{});
 const manifest=require(path.join(root,'bundled/manifest.json'));
+// Historical comparison scenarios explicitly load tool fixtures outside the shipped catalog.
+const reference=require('../../tools/kaufmann/reference/manifest.json');
 const docs=new Map();let oldTranslation=false,win;
 const hash=text=>crypto.createHash('sha256').update(JSON.stringify(text)).digest('hex');
-function add(book,kind,pattern){const item=manifest.items.find(e=>e.title===book&&e.kind===kind&&pattern.test(e.versionTitle));assert(item);const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',item.rel)));const entry={...item,own:false,bytes:Buffer.byteLength(JSON.stringify(doc))};docs.set(entry.rel,{...doc,entry,textHash:hash(doc.text)});}
+function add(book,kind,pattern,catalog=manifest){const item=catalog.items.find(e=>e.title===book&&e.kind===kind&&pattern.test(e.versionTitle));assert(item);const doc=JSON.parse(fs.readFileSync(path.join(root,catalog===reference?'tools/kaufmann/reference':'bundled',item.rel)));const entry={...item,own:false,bytes:Buffer.byteLength(JSON.stringify(doc))};docs.set(entry.rel,{...doc,entry,textHash:hash(doc.text)});}
 if(process.env.SAFRAN_SMOKE_MACCABEES==='1'||process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
  for(const e of manifest.items.filter(e=>require('../../library-works').canonicalTitle(e.title).startsWith('Makkabäer ')))add(e.title,e.kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));
  const base=[...docs.values()].find(d=>d.entry.title==='The Book of Maccabees I');
@@ -27,17 +29,17 @@ if(process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
  }
 }
 if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];for(const title of new Set(['Mishnah Berakhot','Mishnah Peah',...scope.titles]))for(const kind of ['he','de'])for(const e of manifest.items.filter(e=>e.title===title&&e.kind===kind))add(title,kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));}
-if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);}
-if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){for(const title of require('../../mishnah-morph').titles)add(title,'he',/Kaufmann/);}
-if(process.env.SAFRAN_SMOKE_KAUFMANN_BERAKHOT==='1'||process.env.SAFRAN_SMOKE_KAUFMANN_IMAGES==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/);add('Mishnah Berakhot','he',/^Mishnah based on/);}
-if(process.env.SAFRAN_SMOKE_KAUFMANN_ACCORDANCE==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), provisional Accordance pointing$/);add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/);add('Mishnah Berakhot','he',/^Mishnah based on/);}
-if(process.env.SAFRAN_SMOKE_KAUFMANN_ZERAIM_ACCORDANCE==='1'){const ctx={window:{}};require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'mishnah-accordance-catalog.js'),'utf8'),ctx);for(const title of Object.keys(ctx.window.MISHNAH_ACCORDANCE_CATALOG).filter(t=>t!=='Mishnah Berakhot')){add(title,'he',/^Kaufmann A50 \(Digital Mishnah\), provisional Accordance pointing$/);if(manifest.items.some(e=>e.title===title&&/^Mishnah based on/.test(e.versionTitle)))add(title,'he',/^Mishnah based on/);}}
+if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){for(const e of reference.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/^Mishnah based on/,reference);}
+if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){for(const title of require('../../mishnah-morph').titles)add(title,'he',/^Mishnah based on/,reference);}
+if(process.env.SAFRAN_SMOKE_KAUFMANN_BERAKHOT==='1'||process.env.SAFRAN_SMOKE_KAUFMANN_IMAGES==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/,reference);add('Mishnah Berakhot','he',/^Mishnah based on/,reference);}
+if(process.env.SAFRAN_SMOKE_KAUFMANN_ACCORDANCE==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), provisional Accordance pointing$/);add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/,reference);add('Mishnah Berakhot','he',/^Mishnah based on/,reference);}
+if(process.env.SAFRAN_SMOKE_KAUFMANN_ZERAIM_ACCORDANCE==='1'){const ctx={window:{}};require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'mishnah-accordance-catalog.js'),'utf8'),ctx);for(const title of Object.keys(ctx.window.MISHNAH_ACCORDANCE_CATALOG).filter(t=>t!=='Mishnah Berakhot')){add(title,'he',/^Kaufmann A50 \(Digital Mishnah\), provisional Accordance pointing$/);if(reference.items.some(e=>e.title===title&&/^Mishnah based on/.test(e.versionTitle)))add(title,'he',/^Mishnah based on/,reference);}}
 if(process.env.SAFRAN_SMOKE_ACCORDANCE_CARDS==='1'){for(const b of require('../../tools/mishnah-morph/accordance-card-transfer-audit.json').books)add(b.title,'he',b.seder==='kodashim'?/diplomatic scaffold$/:/provisional Accordance pointing$/);}
 if(process.env.SAFRAN_SMOKE_KODASHIM==='1'){for(const title of Object.keys(require('../../mishnah-kaufmann-kodashim-catalog')))add(title,'he',/diplomatic scaffold$/);}
-if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){add('Mishnah Shabbat','he',/^Mishnah based on the Kaufmann manuscript/);add('Tosefta Shabbat (Lieberman)','he',/^Codex Vienna/);}
-if(process.env.SAFRAN_SMOKE_MISHNAH_MORPH==='1'){add('Mishnah Berakhot','he',/Kaufmann/);add('Mishnah Berakhot','de',/Goldschmidt/);}
+if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){add('Mishnah Shabbat','he',/pointing read from the manuscript images/);add('Tosefta Shabbat (Lieberman)','he',/^Codex Vienna/);}
+if(process.env.SAFRAN_SMOKE_MISHNAH_MORPH==='1'){add('Mishnah Berakhot','he',/^Mishnah based on/,reference);add('Mishnah Berakhot','de',/Goldschmidt/);}
 if(process.env.SAFRAN_SMOKE_KAUFMANN==='1'){
- for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);
+ for(const e of reference.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/^Mishnah based on/,reference);
  add('Mishnah Berakhot','de',/Goldschmidt/);
 }
 if(process.env.SAFRAN_SMOKE_BIBLE_DEFAULTS==='1'){add('Genesis','de',/Philippson/);add('Exodus','de',/Philippson/);add('Genesis','he',/^Aleppo/);add('Genesis','other',/^Septuaginta/);add('Psalms','he',/^Westminster/);add('Psalms','de',/Zunz/);add('Psalms','de',/Philippson/);}
@@ -58,7 +60,7 @@ if(process.env.SAFRAN_SMOKE_VERSION_SESSION==='1'){
  add('Genesis','de',/Philippson/);add('Genesis','other',/^Septuaginta \(CATSS\)/);add('Genesis','other',/^ETCBC Peshitta/);
 }
 if(process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1'){
- for(const e of manifest.items.filter(e=>/Open Greek Corpus|Samaritanischer Pentateuch|ETCBC Peshitta|ETCBC-CACCHT|Targum|Septuaginta|Westminster/.test(e.versionTitle)||e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri")){
+ for(const e of manifest.items.filter(e=>/Open Greek Corpus|Samaritanischer Pentateuch|ETCBC Peshitta|ETCBC-CACCHT|Targum|Septuaginta|Westminster/.test(e.versionTitle)||e.versionTitle==="Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images")){
   const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel)));docs.set(e.rel,{...doc,entry:e,textHash:hash(doc.text)});
  }
 }

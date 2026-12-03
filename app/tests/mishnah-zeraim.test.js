@@ -3,7 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const M=require('../mishnah-morph'),D=require('../mishnah-zeraim-data'),Ber=require('../mishnah-morph-data'),B=require('../tools/mishnah-morph/build.cjs'),Morph=require('../morph');
 test('all eleven Zeraim tractates bind every unit and token to its unmodified Kaufmann text',()=>{
  assert.deepEqual(Object.keys(D.sources),M.titles);const counts=D.forms.map(()=>0);
- for(const title of M.titles){const source=D.sources[title],doc=JSON.parse(fs.readFileSync(path.join(__dirname,'../bundled',source.rel))),coverage=D.coverage.find(c=>c.title===title);let words=0,units=0;
+ for(const title of M.titles){const source=D.sources[title],doc=JSON.parse(fs.readFileSync(path.join(__dirname,'../tools/kaufmann/reference',source.rel))),coverage=D.coverage.find(c=>c.title===title);let words=0,units=0;
  assert.equal(B.hash(doc.text),source.textHash);
  doc.text.forEach((ch,c)=>ch.forEach((html,m)=>{const tokens=M.tokens(B.main(html));const ids=M.match(D,title,c+1,m+1,tokens);assert(ids,`${title} ${c+1}:${m+1}`);ids.forEach(id=>counts[id]++);words+=ids.length;units++;if(tokens.length)assert.equal(M.match(D,title,c+1,m+1,['שגיאה',...tokens.slice(1)]),null);}));
  assert.equal(words,coverage.words);assert.equal(units,coverage.mishnayot);

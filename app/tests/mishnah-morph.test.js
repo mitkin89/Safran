@@ -1,7 +1,7 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const M=require('../mishnah-morph'),D=require('../mishnah-morph-data'),Morph=require('../morph'),R=require('../reader'),AutoRef=require('../autoref'),{stripHtml}=require('../lib'),{compare}=require('../tools/mishnah-morph/compare.cjs');
-const source=D.sources['Mishnah Berakhot'],doc=JSON.parse(fs.readFileSync(path.join(__dirname,'../bundled',source.rel)));
+const source=D.sources['Mishnah Berakhot'],doc=JSON.parse(fs.readFileSync(path.join(__dirname,'../tools/kaufmann/reference',source.rel)));
 const plain=html=>stripHtml(AutoRef.link(R.splitFootnotes(html).main,{last:''}).replace(/<a\b[^>]*class="aref"[^>]*>[\s\S]*?<\/a>/gi,' ').replace(/<small\b[^>]*>[\s\S]*?<\/small>/gi,' ').replace(/<sup\b[^>]*>[\s\S]*?<\/sup>/gi,' ').replace(/<br\s*\/?\s*>/gi,'\n'));
 test('pilot binds all 57 Berakhot units to the exact pointed source without changing its text',()=>{
  assert.deepEqual(Object.keys(D.sources),['Mishnah Berakhot']);assert.equal(D.coverage.chapters,9);assert.equal(D.coverage.mishnayot,57);
@@ -12,13 +12,14 @@ test('pilot binds all 57 Berakhot units to the exact pointed source without chan
  assert.equal(M.match(D,'Mishnah Peah',1,1,[]),null);
 });
 test('Berakhot form references distinguish forms and count repeated tokens within a unit',()=>{
- const hits=M.formPassages(D,D.title,'קרא');
+ const image=require('../mishnah-kaufmann-image/berakhot');
+ const hits=M.formPassages(image,image.title,'קרא');
  assert.deepEqual(hits.get(M.normalize('קוֹרִין')),[
   {chapter:1,mishnah:1,count:1},{chapter:1,mishnah:2,count:1},
   {chapter:1,mishnah:3,count:1},{chapter:2,mishnah:4,count:1},
  ]);
  assert(hits.get(M.normalize('הַקּוֹרֵא')).some(hit=>hit.chapter===2&&hit.mishnah===3&&hit.count===2));
- assert.equal(M.formPassages(D,'Mishnah Peah','קרא').size,0);
+ assert.equal(M.formPassages(image,'Mishnah Peah','קרא').size,0);
 });
 test('source matching rejects changed spelling, vocalization, token order, insertions and omissions',()=>{
  const words=M.tokens(plain(doc.text[0][0])).map(t=>t.word);

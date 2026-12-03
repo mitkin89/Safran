@@ -1,6 +1,8 @@
 # Vokalisierte Mischna nach Kaufmann (Dan Be’eri)
 
-Enthalten sind alle 63 Traktate der ausdrücklich benannten Sefaria-Ausgabe
+Das Verzeichnis `reference/` enthält Vergleichsquellen für die Reproduktion früherer Wortentscheidungen. Die App verwendet für ihre Mischna-Stellenregister die Kaufmann-Bildfassung.
+
+Archiviert sind alle 63 Traktate der ausdrücklich benannten Sefaria-Ausgabe
 `Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri`:
 525 Kapitel, 4.192 nichtleere Mischna-Abschnitte. Alle Abschnitte enthalten
 Vokalzeichen. Dieser Befund sagt nicht, dass jedes einzelne Wort vokalisiert ist.
