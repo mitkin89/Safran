@@ -14442,6 +14442,34 @@
    ],
    "bytes": 73325,
    "hash": "2a6987894811c34ff7fa4ba443c814f6b252f842"
+  },
+  {
+   "rel": "own/Mishnah Middot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Middot",
+   "heTitle": "משנה מדות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 56538,
+   "hash": "a35b515fd029d2d93427a0288e67e56bb8d52251"
+  },
+  {
+   "rel": "own/Mishnah Kinnim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Kinnim",
+   "heTitle": "משנה קינים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 32387,
+   "hash": "b9ba28587cf584ef6644d3c6a07bc2909f789642"
   }
  ]
 }

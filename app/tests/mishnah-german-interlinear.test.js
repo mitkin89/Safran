@@ -44,8 +44,33 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,50);assert.equal(units,7222);assert(reviewed>10);
+ assert.equal(gold,52);assert.equal(units,7271);assert(reviewed>10);
 });
+test('Keritot 4 preserves the German chapter across a gap in the image-pointed Kaufmann transcription',()=>{
+ const title='Mishnah Keritot',env={window:{}};
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
+ const book=env.window.MISHNAH_GERMAN_BOOKS[title];
+ for(const [edition,version]of Object.entries(book.versions)){
+  const lost=Object.entries(version.units).filter(([ref])=>ref.startsWith('4:'));
+  assert.equal(lost.length,edition==='hoffmann'?3:2);
+  for(const [ref,source]of lost){
+   assert.equal(source.he.length,0);
+   assert.match(source.wordReview.note,/3:7/);
+   assert.match(source.wordReview.note,/5:2/);
+   for(const g of source.groups){
+    assert(['3:7','5:2'].includes(g.heRef));
+    assert.equal(g.he.length,0);
+    assert.equal(g.candidateHe?.length||0,0);
+    if(/[\p{L}\p{N}]/u.test(g.de))assert.equal(g.status,'uncertain');
+   }
+   const rendered=['3:7','5:2'].flatMap(target=>M.displayPlan(M.project(version,target,book.crossUnitSources)))
+    .filter(g=>g.originRef===ref).sort((a,b)=>a.originGroup-b.originGroup);
+   assert.equal(rendered.map(g=>g.de).join(' '),source.text);
+   assert(rendered.every(g=>['unresolved','punctuation'].includes(g.placement)));
+  }
+ }
+});
+
 test('Changed or unavailable local German text never inherits the saved word links',async()=>{
  const title='Mishnah Berakhot',version={rel:'own/test.json',versionTitle:'German source',textHash:'expected',units:{}};
  const old=global.MISHNAH_GERMAN_CATALOG;global.MISHNAH_GERMAN_CATALOG={[title]:{file:'test.js',versions:{hoffmann:version}}};
@@ -185,7 +210,8 @@ test('standalone German punctuation stays inline without an addition or uncertai
 const importScopes=[
  {seder:'zeraim',titles:require('./fixtures/mishnah-german-sedarim.cjs')[1].titles.filter(title=>title!=='Mishnah Berakhot'),sections:598},
  {seder:'moed',titles:['Mishnah Shekalim'],sections:52},
- {seder:'nezikin',titles:['Mishnah Eduyot','Pirkei Avot'],sections:171}
+ {seder:'nezikin',titles:['Mishnah Eduyot','Pirkei Avot'],sections:171},
+ {seder:'kodashim',titles:['Mishnah Middot','Mishnah Kinnim'],sections:49}
 ];
 for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+' Sefaria Goldschmidt imports retain their exact editions, source texts and projected groups',()=>{
  const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-'+seder+'-import.json'),'utf8'));
@@ -222,6 +248,15 @@ for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+
    assert.equal(html.join('').match(/class="footnote"/g).length,pin.notes);
    assert(html.some(t=>t.includes('<i class="footnote">'+pin.note)));
    assert(Object.values(version.units).every(u=>!u.text.includes(pin.note)));
+  }
+  if(seder==='kodashim'){
+   const pins={
+    'Mishnah Middot':['b568b8ed0fdaf6b40683a8a7779f93800f93fb7cd395ee35519fce6e2a9a4be5',98],
+    'Mishnah Kinnim':['e030389e309fd86119d5ec752486c26276e96eeb7bd768071f2bead928747017',73]
+   };
+   const [hash,notes]=pins[source.title];
+   assert.equal(source.textSha256,hash);
+   assert.equal(doc.text.flat().join('').match(/class="footnote"/g).length,notes);
   }
   const parts=new Map(),targets=new Set([...Object.keys(version.units),...Object.keys(book.crossUnitSources||{})]);
   for(const ref of targets){

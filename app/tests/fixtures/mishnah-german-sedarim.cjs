@@ -78,5 +78,30 @@ module.exports={
     "unitsByEdition": {"hoffmann": 674, "goldschmidt": 644},
     "words": 121627,
     "chapters": 73
+  },
+  "5": {
+    "name": "Kodashim",
+    "titles": [
+      "Mishnah Zevachim",
+      "Mishnah Menachot",
+      "Mishnah Chullin",
+      "Mishnah Bekhorot",
+      "Mishnah Arakhin",
+      "Mishnah Temurah",
+      "Mishnah Keritot",
+      "Mishnah Meilah",
+      "Mishnah Tamid",
+      "Mishnah Middot",
+      "Mishnah Kinnim"
+    ],
+    "wordReviewed": true,
+    "units": 1139,
+    "unitsByEdition": {
+      "hoffmann": 590,
+      "goldschmidt": 549
+    },
+    "words": 113432,
+    "chapters": 91,
+    "kaufmannChapters": 90
   }
 };

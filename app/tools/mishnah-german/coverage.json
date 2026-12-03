@@ -2,19 +2,19 @@
   "hoffmann": {
     "books": 63,
     "units": 4181,
-    "contextReviewedUnits": 2588,
-    "wordReviewedUnits": 2588,
+    "contextReviewedUnits": 3178,
+    "wordReviewedUnits": 3178,
     "germanWords": 362528,
-    "mappedGermanWords": 248015,
-    "reviewedGermanWords": 215484
+    "mappedGermanWords": 275633,
+    "reviewedGermanWords": 275932
   },
   "goldschmidt": {
-    "books": 50,
-    "units": 3041,
-    "contextReviewedUnits": 2468,
-    "wordReviewedUnits": 2468,
-    "germanWords": 239735,
-    "mappedGermanWords": 184115,
-    "reviewedGermanWords": 187115
+    "books": 52,
+    "units": 3090,
+    "contextReviewedUnits": 3017,
+    "wordReviewedUnits": 3017,
+    "germanWords": 244850,
+    "mappedGermanWords": 210150,
+    "reviewedGermanWords": 236515
   }
 }

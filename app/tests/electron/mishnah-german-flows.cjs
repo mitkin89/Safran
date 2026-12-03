@@ -35,9 +35,25 @@ module.exports=async({js,waitFor,book,win})=>{
  const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];
  for(const title of scope.titles){
   await book(title);await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)})`,title+' German rows');
-  const count=await js("document.querySelectorAll('#rSection option').length");
-  for(let c=0;c<count;c++){
-   await js(`{const s=document.querySelector('#rSection');s.value='${c}';s.dispatchEvent(new Event('change',{bubbles:true}));}`);
+  if(scope.name==='Kodashim'){
+   // Kodashim can open multiple Hebrew editions. Check the image-pointed edition by itself.
+   const imageEdition='pointing read from the manuscript images';
+   await js(`{const wanted=[...document.querySelectorAll('#verList input')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
+   const loadedSelection="([...document.querySelectorAll('#rOut .row.head [data-hv]')].flatMap(e=>JSON.parse(e.dataset.hv)).length===document.querySelectorAll('#verList input:checked').length)";
+   await waitFor(loadedSelection,title+' loaded Hebrew editions');
+   for(const rel of await js(`[...document.querySelectorAll('#verList input:checked')].map(e=>e.dataset.rel).filter(rel=>!rel.includes(${JSON.stringify(imageEdition)}))`)){
+    await js(`[...document.querySelectorAll('#verList input:checked')].find(e=>e.dataset.rel===${JSON.stringify(rel)}).click()`);
+    await waitFor(loadedSelection,title+' reloaded selected edition');
+   }
+   await waitFor(`document.querySelector('.mgi-grid[data-mgi-title="'+${JSON.stringify(title)}+'"]')`,title+' single image-pointed edition');
+  }
+  const options=await js("Array.from(document.querySelector('#rSection').options,o=>({value:o.value,label:o.textContent}))");
+  const chapterNumbers=options.map(o=>Number(o.label.match(/\d+$/)?.[0]));
+  assert(chapterNumbers.every(Number.isInteger)&&chapterNumbers.every(n=>n>0),title+' has numbered chapter labels');
+  if(title==='Mishnah Keritot')assert.deepEqual(chapterNumbers,[1,2,3,5,6]);
+  for(const [index,option]of options.entries()){
+   const c=chapterNumbers[index]-1;
+   await js(`{const s=document.querySelector('#rSection');s.value=${JSON.stringify(option.value)};s.dispatchEvent(new Event('change',{bubbles:true}));}`);
    await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
    assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
@@ -104,6 +120,17 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('10:1')&&e.textContent.includes('שני')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„EIN“')`),'one German witness in source 10:1 is shown at Kaufmann’s two in 10:2');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
+   if(title==='Mishnah Arakhin'&&c===1){
+    const word='.mgi-grid[data-mgi-ref="2:3"] [data-vocalized-word="2:3|22"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Arakhin flute count word card');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`document.querySelector('${finding}')`,'translation findings for מששה');
+    for(const edition of ['Mischnajot','Goldschmidt']){
+     assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('${edition}')&&e.textContent.includes('מששה')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„ZWEI“')`),'Documented flute count for '+edition);
+    }
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
    if(title==='Mishnah Nazir'&&c===3){
     const word='.mgi-grid[data-mgi-ref="4:2"] [data-vocalized-word="4:2|9"]';
     await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Nazir 4:2 word card at בטל');
@@ -141,7 +168,7 @@ module.exports=async({js,waitFor,book,win})=>{
    chapters++;
   }
  }
- assert.equal(chapters,scope.chapters);
+ assert.equal(chapters,scope.kaufmannChapters??scope.chapters);
  console.log(scope.name+' German context UI: '+chapters+' chapters in '+scope.titles.length+' tractates passed.');
  console.log('German Mishnah: both translations, paired highlighting, independent selection, narrow layout and missing-version handling passed.');
 };

@@ -17,7 +17,7 @@ def main():
     manifest_path = ROOT / 'bundled/manifest.json'
     manifest = json.loads(manifest_path.read_text())
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--seder', choices=('Zeraim', 'Moed', 'Nezikin'), default='Zeraim')
+    parser.add_argument('--seder', choices=('Zeraim', 'Moed', 'Nezikin', 'Kodashim'), default='Zeraim')
     seder = parser.parse_args().seder
     titles = {entry['title'] for entry in manifest['items']
               if entry.get('categories', [])[:2] == ['Mishnah', 'Seder ' + seder]}
