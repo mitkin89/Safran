@@ -44,7 +44,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,48);assert.equal(units,7051);assert(reviewed>10);
+ assert.equal(gold,50);assert.equal(units,7222);assert(reviewed>10);
 });
 test('Changed or unavailable local German text never inherits the saved word links',async()=>{
  const title='Mishnah Berakhot',version={rel:'own/test.json',versionTitle:'German source',textHash:'expected',units:{}};
@@ -94,8 +94,9 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
  const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
  for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
  let units=0,words=0,tractates=0;
+ const unitsByEdition={};
  for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===Number(seder))){
-  tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
+  tractates++;assert(scope.titles.includes(title),'Unexpected tractate '+title);const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
   const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const witness=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K,k=witness.units;
   assert.equal(b.witnessSha256,witness.sha256,title+' authoritative Kaufmann encoding');
   if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),['goldschmidt','hoffmann']);
@@ -140,9 +141,10 @@ for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-seda
    assert.equal(u.groups.length,alignment.groups.length,key+' keeps reviewed group boundaries');
    u.groups.forEach((g,i)=>{const expected=alignment.groups[i];assert.equal(g.de,expected.de);assert.equal(g.status,expected.status||'reviewed');assert.equal(g.he.join(','),expected.he.join(','));assert.equal(g.heRef,expected.heRef);assert.equal(g.note,expected.note);assert.deepEqual(Array.from(g.candidateHe||[]),expected.candidateHe||[]);});
    const projected=M.project(v,ref,b.crossUnitSources);assert(projected?.contextReview,key+' remains reviewed after display projection');
-   units++;words+=u.text.split(/\s+/).length;
+   unitsByEdition[version]=(unitsByEdition[version]||0)+1;units++;words+=u.text.split(/\s+/).length;
   }
  }
+ if(scope.unitsByEdition)assert.deepEqual(unitsByEdition,scope.unitsByEdition);
  assert.equal(tractates,scope.titles.length);assert.equal(units,scope.units);assert.equal(words,scope.words);
 });
 
@@ -182,7 +184,8 @@ test('standalone German punctuation stays inline without an addition or uncertai
 
 const importScopes=[
  {seder:'zeraim',titles:require('./fixtures/mishnah-german-sedarim.cjs')[1].titles.filter(title=>title!=='Mishnah Berakhot'),sections:598},
- {seder:'moed',titles:['Mishnah Shekalim'],sections:52}
+ {seder:'moed',titles:['Mishnah Shekalim'],sections:52},
+ {seder:'nezikin',titles:['Mishnah Eduyot','Pirkei Avot'],sections:171}
 ];
 for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+' Sefaria Goldschmidt imports retain their exact editions, source texts and projected groups',()=>{
  const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-'+seder+'-import.json'),'utf8'));
@@ -207,6 +210,19 @@ for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+
    assert(!version.units['1:1'].text.includes('Wörtl. Šeqalim'),'footnotes stay in their German source HTML');
    assert.equal(Object.values(version.units).reduce((n,u)=>n+u.text.split(/\s+/).length,0),3945);
   }
+  if(seder==='nezikin'){
+   const pins={
+    'Mishnah Eduyot':{hash:'670a01e61bb9b68bbcca542ebd1c63ddaef864da1ff39f6138f5fd18339f389f',units:74,notes:276,note:'Hinsichtlich der Unreinheit durch Menstruation'},
+    'Pirkei Avot':{hash:'49e728302fcc3c6d37b70a8ad6ae980610465c02a38563b65fae3700bce1e85a',units:97,notes:123,note:'Durch Verschärfung der Bestimmungen derselben.'}
+   };
+   const pin=pins[source.title],html=doc.text.flat();
+   assert.equal(source.textSha256,pin.hash);
+   assert.equal(source.units,pin.units);
+   assert.equal(html.filter(Boolean).length,pin.units);
+   assert.equal(html.join('').match(/class="footnote"/g).length,pin.notes);
+   assert(html.some(t=>t.includes('<i class="footnote">'+pin.note)));
+   assert(Object.values(version.units).every(u=>!u.text.includes(pin.note)));
+  }
   const parts=new Map(),targets=new Set([...Object.keys(version.units),...Object.keys(book.crossUnitSources||{})]);
   for(const ref of targets){
    const projected=M.project(version,ref,book.crossUnitSources);
@@ -227,6 +243,26 @@ for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+
   }
  }
  assert.equal(units,sections);
+});
+
+test('The age list in Pirkei Avot 5:21 remains a source-only continuation in both editions',()=>{
+ const title='Pirkei Avot',env={window:{}};
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
+ const book=env.window.MISHNAH_GERMAN_BOOKS[title];
+ for(const version of Object.values(book.versions)){
+  const source=version.units['5:21'];
+  assert.equal(source.he.length,0);
+  assert(source.text.match(/fünf/i)&&source.text.match(/hundert/i));
+  const continuation=M.displayPlan(M.project(version,'5:20',book.crossUnitSources))
+   .filter(group=>group.originRef==='5:21');
+  assert.equal(continuation.map(group=>group.de).join(' '),source.text);
+  for(const group of continuation){
+   assert.equal(group.he.length,0);
+   assert.equal(group.candidateHe?.length||0,0);
+   assert.equal(group.placement,'addition');
+   assert(group.note&&group.displayHe.length);
+  }
+ }
 });
 
 test('Berakhot word reviews bind both editions and every projected finding to their sources',()=>{

@@ -29,8 +29,8 @@ test('all 419 German files retain every original image; note and shape changes a
  }
  const extended={'Herxheimer on Psalms':20,'Philippson on Hosea':2,'Philippson on I Chronicles':19,'Philippson on I Kings':1,'Philippson on Proverbs':2,'Philippson on Zechariah':2};
  const manifest=read('bundled/manifest.json').items.filter(i=>i.kind==='de');
- const newGold=manifest.filter(i=>i.title.startsWith('Mishnah ')&&i.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
- const imports=['zeraim','moed'].flatMap(seder=>read('tools/mishnah-german/goldschmidt-'+seder+'-import.json'));
+ const newGold=manifest.filter(i=>i.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
+ const imports=['zeraim','moed','nezikin'].flatMap(seder=>read('tools/mishnah-german/goldschmidt-'+seder+'-import.json'));
  assert.deepEqual(newGold.map(item=>item.title).sort(),imports.map(item=>item.title).sort());
  assert.equal(manifest.filter(i=>!i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')&&!newGold.includes(i)).length,420); // Original audited collection plus Löw; both new Mishnah editions are checked separately.
  assert.equal(manifest.filter(i=>i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')).length,63);

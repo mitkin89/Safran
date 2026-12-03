@@ -56,5 +56,25 @@ module.exports={
     "units": 1110,
     "words": 105566,
     "chapters": 71
+  },
+  "4": {
+    "name": "Nezikin",
+    "titles": [
+      "Mishnah Bava Kamma",
+      "Mishnah Bava Metzia",
+      "Mishnah Bava Batra",
+      "Mishnah Sanhedrin",
+      "Mishnah Makkot",
+      "Mishnah Shevuot",
+      "Mishnah Eduyot",
+      "Mishnah Avodah Zarah",
+      "Pirkei Avot",
+      "Mishnah Horayot"
+    ],
+    "wordReviewed": true,
+    "units": 1318,
+    "unitsByEdition": {"hoffmann": 674, "goldschmidt": 644},
+    "words": 121627,
+    "chapters": 73
   }
 };

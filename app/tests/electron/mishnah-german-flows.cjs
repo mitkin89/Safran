@@ -95,6 +95,15 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js("[...document.querySelectorAll('#mishnahMorphPopup .mhm-interlinear [data-mgi-kind=uncertain]')].some(i=>i.textContent.includes('Goldschmidt')&&i.textContent.includes('3:8')&&i.textContent.includes('ולא')&&i.querySelector('[lang=de]')?.textContent.toUpperCase().includes('UND'))"),'word card explains Goldschmidt’s divergent conjunction under its own source number');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
+   if(title==='Mishnah Bava Batra'&&c===9){
+    const row='.mgi-grid[data-mgi-ref="10:2"]',word=row+' [data-vocalized-word="10:2|9"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Bava Batra 10:2 witness-number word card');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`document.querySelector('${finding}')`,'variant in the required number of witnesses');
+    assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('10:1')&&e.textContent.includes('שני')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„EIN“')`),'one German witness in source 10:1 is shown at Kaufmann’s two in 10:2');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
    if(title==='Mishnah Yevamot'&&c===0){
     for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent.toUpperCase()===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
     await waitFor("document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"] .mhw,.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"].mhw')",'Hebrew cards remain available beside German text and quoted context notes');

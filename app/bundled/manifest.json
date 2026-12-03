@@ -14414,6 +14414,34 @@
    ],
    "bytes": 55555,
    "hash": "fd213cbf28a413cfc7baf43f45e8c9d8f64ecb75"
+  },
+  {
+   "rel": "own/Mishnah Eduyot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Eduyot",
+   "heTitle": "משנה עדיות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 116381,
+   "hash": "099c0b955dff7435960eb9e530684b9835c0733c"
+  },
+  {
+   "rel": "own/Pirkei Avot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Pirkei Avot",
+   "heTitle": "משנה אבות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 73325,
+   "hash": "2a6987894811c34ff7fa4ba443c814f6b252f842"
   }
  ]
 }
