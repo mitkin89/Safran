@@ -1,5 +1,5 @@
 {
- "_note": "Frei lesbare Ausgaben je COS-Nummer (Übersetzung bzw. Umschrift). Aus der Liste des Nutzers 2026-12-03; nicht übernommen: Links auf eine unerlaubte PDF-Kopie von ANET (1969) und AOT²-Links (stehen schon als 📖 AOT² in den eigenen Daten).",
+ "_note": "Frei lesbare Ausgaben je COS-Nummer (Übersetzung bzw. Umschrift). Aus den Listen des Nutzers 2026-12-03 (Leseausgaben und Erweiterung); nicht übernommen: Links auf eine unerlaubte PDF-Kopie von ANET (1969) und AOT²-Links (stehen schon als 📖 AOT² in den eigenen Daten).",
  "cos": {
   "1.24": [
    {
@@ -699,6 +699,573 @@
     "where": "EA 333, S. 947",
     "lang": "Deutsch",
     "url": "https://archive.org/details/dieelamarnatafel01knud/page/n959/mode/2up"
+   }
+  ],
+  "1.44": [
+   {
+    "short": "Lichtheim",
+    "edition": "M. Lichtheim, Übersetzung in The Lamentations of Khakheperraseneb",
+    "where": "Anhang 4, Schreibtafel British Museum EA5645",
+    "lang": "Englisch",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A1327350/FULLTEXT01.pdf#page=43"
+   }
+  ],
+  "1.58": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 360.1, erste Tafel",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr200.htm"
+   }
+  ],
+  "1.87": [
+   {
+    "short": "Smith",
+    "edition": "M. S. Smith, The Rituals and Myths of the Feast of the Goodly Gods of KTU/CAT 1.23",
+    "where": "S. 19 ff., KTU 1.23",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Smith_Ritual.pdf#page=37"
+   }
+  ],
+  "1.88": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 149 · Nr. 46, RS 24.266, Z. 26′–36′",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=163"
+   }
+  ],
+  "1.90": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 135 · Nr. 42–43, RS 24.247+ und RS 24.302 (S. 141)",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=149"
+   }
+  ],
+  "1.91": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 142 · Nr. 44, RIH 78/14",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=156"
+   }
+  ],
+  "1.92": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 128 · Nr. 35–39, beschriftete Lebermodelle",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=142"
+   }
+  ],
+  "1.93": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 144 · Nr. 45, RS 18.041",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=158"
+   }
+  ],
+  "1.95": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 56 · Nr. 15, RS 1.003 und RS 18.056",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=70"
+   }
+  ],
+  "1.97": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 167 · Nr. 51, RS 24.258",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=181"
+   }
+  ],
+  "1.100": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 158 · Nr. 48, RS 92.2014",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=172"
+   }
+  ],
+  "1.105": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 85 · Nr. 24, RS 34.126",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=99"
+   }
+  ],
+  "2.24": [
+   {
+    "short": "Hanson",
+    "edition": "K. C. Hanson, The Amman Citadel Inscription",
+    "where": "Zitadelle von Amman",
+    "lang": "Englisch",
+    "url": "https://www.kchanson.com/ANCDOCS/westsem/citadel.html"
+   }
+  ],
+  "2.36": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 61, ab S. 159",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/159/mode/1up"
+   }
+  ],
+  "2.37": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 62, ab S. 172",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/172/mode/1up"
+   }
+  ],
+  "2.47B": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 66 · Pithos B",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=72"
+   }
+  ],
+  "2.50": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 111 · Nr. 50b, Moussaïeff-Ostrakon 1, ohne gesicherten Fundkontext",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=131"
+   }
+  ],
+  "2.52": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 66 · Grabinschrift des Uriyahu",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=72"
+   }
+  ],
+  "2.53": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 65 · Höhleninschriften aus Khirbet Beit Lei",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=71"
+   }
+  ],
+  "2.64": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 75, ab S. 205",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/205/mode/1up"
+   }
+  ],
+  "2.68": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 89, ab S. 233",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/233/mode/1up"
+   }
+  ],
+  "2.83": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 65 · Silberamulette I und II",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=71"
+   }
+  ],
+  "2.117B": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 35, Iran-Stele",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=114"
+   }
+  ],
+  "2.117C": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 42, Summary Inscription 4",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=138"
+   }
+  ],
+  "2.117D": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 47, Summary Inscription 7",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=149"
+   }
+  ],
+  "2.117E": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 48, Summary Inscription 8",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=159"
+   }
+  ],
+  "2.117F": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 49 und 50, Summary Inscriptions 9 und 10 (PDF-S. 162 und 167)",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=162"
+   }
+  ],
+  "3.31": [
+   {
+    "short": "Hoffner",
+    "edition": "H. A. Hoffner, Letters from the Hittite Kingdom",
+    "where": "S. 17, Brief an Kadašman-Enlil II, § 6",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Hoffner_printerfile_SBL.pdf#page=35"
+   }
+  ],
+  "3.43B": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 122 · Nr. 57, Arad 2",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=142"
+   }
+  ],
+  "3.43C": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 122 · Nr. 58, Arad 3",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=142"
+   }
+  ],
+  "3.43J": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 120 · Nr. 54, Arad 21",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=140"
+   }
+  ],
+  "3.43K": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 119 · Nr. 53, Arad 24",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=139"
+   }
+  ],
+  "3.43L": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 118 · Nr. 51, Arad 40",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=138"
+   }
+  ],
+  "3.43M": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 119 · Nr. 52, Arad 88",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=139"
+   }
+  ],
+  "3.44": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 110 · Nr. 50a, Moussaïeff-Ostrakon 2, ohne gesicherten Fundkontext",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=130"
+   }
+  ],
+  "3.45A": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "RS 15.008 (KTU 2.16)",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi#260"
+   }
+  ],
+  "3.45H": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "RS 18.031 (KTU 2.38)",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi#273"
+   }
+  ],
+  "3.47": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 127 · TAD A4.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=151"
+   }
+  ],
+  "3.48": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 130 · TAD A4.3",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=154"
+   }
+  ],
+  "3.50": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 135 · TAD A4.5",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=159"
+   }
+  ],
+  "3.51": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 139 · TAD A4.7, erster Entwurf",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=163"
+   }
+  ],
+  "3.54": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 23 · Nr. 2, Papyrus des Adon",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=43"
+   }
+  ],
+  "3.59": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 152 · TAD B2.1",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=176"
+   }
+  ],
+  "3.60": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 158 · TAD B2.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=182"
+   }
+  ],
+  "3.61": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 163 · TAD B2.3",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=187"
+   }
+  ],
+  "3.62": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 172 · TAD B2.4",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=196"
+   }
+  ],
+  "3.63": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 177 · TAD B2.6",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=201"
+   }
+  ],
+  "3.66": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 191 · TAD B2.9",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=215"
+   }
+  ],
+  "3.70": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 205 · TAD B3.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=229"
+   }
+  ],
+  "3.74": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 220 · TAD B3.6",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=244"
+   }
+  ],
+  "3.76": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 226 · TAD B3.8",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=250"
+   }
+  ],
+  "3.77": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 234 · TAD B3.9",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=258"
+   }
+  ],
+  "3.80": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 246 · TAD B3.12",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=270"
+   }
+  ],
+  "3.87A": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 48 · Nr. 19, Bodleian Aram. Inscr. 7",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=68"
+   }
+  ],
+  "3.87B": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 45 · Nr. 15, Berlin 11383",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=65"
+   }
+  ],
+  "3.87D": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 43 · Nr. 13, Kairo 35468a",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=63"
+   }
+  ],
+  "3.87F": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 46 · Nr. 17, Cambridge 131–133",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=66"
+   }
+  ],
+  "3.87G": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 50 · Nr. 22, Clermont-Ganneau 152",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=70"
+   }
+  ],
+  "3.87I": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 47 · Nr. 18, Bodleian 1",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=67"
+   }
+  ],
+  "3.87J": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 49 · Nr. 21, Kairo 49624",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=69"
+   }
+  ],
+  "3.88": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 42 · Nr. 12, Berlin 1137",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=62"
+   }
+  ],
+  "4.6B": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 343.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr115.htm"
+   }
+  ],
+  "4.6D": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 348.I.6, erste Tafel nach Kolophon",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr162.htm"
    }
   ]
  }
