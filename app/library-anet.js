@@ -270,8 +270,15 @@ function create(host) {
   }
   const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
-  function itemM(m, { verse = true, key = '' } = {}) {
+  function itemM(m, { verse = true, key = '', first = null } = {}) {
     const an = anetHtml(m.e[2]);
+    // Kapitelansicht „nach Vers“: wie „nach Text“ – Textkopf mit ANET-Seite, Datierung/Namen und deutschen Fundstellen beim
+    // ersten Vorkommen des COS-Textes im Kapitel; weitere Vorkommen nur mit Kopfzeile. Darunter die Fundstelle wie bei „nach Text“.
+    if (first != null) {
+      const id = m.e[2];
+      return `<div class="anE" data-cos-id="${esc(id)}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, key ? cite(key, m) : '')}</span></div>`
+        + `<div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${first ? ctxHtml('c', id) + tuLine(id) : ''}<div class="anW muted">${whereHtml(m.e)}</div></div>`;
+    }
     return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
       + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, ctxDate('c', m.e[2]), tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
   }
@@ -323,7 +330,7 @@ function create(host) {
     const sum = `<p class="muted anSum" title="${esc(I18N.t('Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz, deutsche Fundstellen in TUAT/TUAT.NF'))}">${esc(I18N.t(docsN === 1 ? '{} Verweise · {} Text' : '{} Verweise · {} Texte', ms.length, docsN))}</p>`;
     const vline = `<p class="anVline muted" id="anVline"></p>`;
     if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; return; }
-    body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : ms.map(m => itemM(m, { key })).join('')) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
+    body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : (seen => ms.map(m => itemM(m, { key, first: !seen.has(m.e[2]) && !!seen.add(m.e[2]) })).join(''))(new Set())) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
     mark(v);
   }
   // Einträge des gewählten Verses hervorheben (weite Bereiche schwächer) und (einmal pro Vers) in den Blick holen
