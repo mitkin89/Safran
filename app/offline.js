@@ -444,7 +444,7 @@ class Library {
     // manifest.private*.json im Ordner bundled/ UND in privDir (fester Nutzerordner, übersteht App-Updates).
     // Private Texte werden nie automatisch entfernt und beim Einbinden in privDir gesichert.
     const diag = this.lastImport = { dir, privDir: privDir || null, manifests: [], items: 0, privItems: 0, imported: 0, flagged: 0, errors: [] };
-    // hidden: im Paket nur als Grundlage für eigene Aufbereitungen, nicht in der Bibliothek (z. B. Be'eri-Mischna)
+    // hidden: im Paket nur als Grundlage für eigene Aufbereitungen, nicht in der Bibliothek
     const entries = ((man && man.items) || []).filter(it => !it.hidden).map(it => ({ it, src: dir, priv: false }));
     const seenRel = new Set(entries.map(x => String(x.it.rel || '').normalize('NFC')));
     for (const d of [dir, privDir]) {

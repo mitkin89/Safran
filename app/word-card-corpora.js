@@ -12,10 +12,45 @@ function create(D,{GM,Forms,Morph}){
  }
  function extra(lemma,greek){
   const source=greek?D.greek:D.hebrew,key=fold(lemma),out=[];
-  for(const [head,rows]of Object.entries(source))if(greek?head.normalize('NFC')===String(lemma).normalize('NFC'):fold(head)===key)for(const [form,morph,packed,status]of rows){
-   const hits=[];for(let i=0;i<packed.length;i+=2){const loc=packed[i],p=D.places[loc],w=D.works[p[0]];hits.push({id:'x'+loc+':'+packed[i+1],title:w[0],version:w[1],rel:w[2],corpus:w[3],path:p[1],label:p[2],n:1,targetForms:[form],field:D.field?.[loc]});}
-   for(const corpus of new Set(hits.map(h=>h.corpus)))out.push({form,features:features(morph,greek),hits:hits.filter(h=>h.corpus===corpus),status,corpus});
-  }return out;
+  for(const [head,rows] of Object.entries(source)){
+   const match=greek?head.normalize('NFC')===String(lemma).normalize('NFC'):fold(head)===key;
+   if(!match)continue;
+   for(const [form,morph,packed,status,root] of rows){
+    const byCorpus=new Map();
+    for(let i=0;i<packed.length;i+=2){
+     const loc=packed[i],token=packed[i+1],[work,path,label]=D.places[loc];
+     const [title,version,rel,corpus]=D.works[work];
+     const hit={id:'x'+loc+':'+token,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
+     if(corpus==='Mishnah'){
+      const translations=D.mishnah?.translations[loc];
+      hit.token=token;
+      hit.renderings=translations?[translations[token*2],translations[token*2+1]]:[];
+     }
+     if(!byCorpus.has(corpus))byCorpus.set(corpus,[]);
+     byCorpus.get(corpus).push(hit);
+    }
+    for(const [corpus,hits] of byCorpus){
+     const grammar=features(morph,greek);
+     out.push({form,root,features:corpus==='Mishnah'?{...grammar,lemma:[head]}:grammar,hits,status,corpus});
+    }
+   }
+  }
+  return out;
+ }
+ function mishnahRootRows(root){
+  const heads=new Set((D.mishnah?.roots[root]||[]).map(fold));
+  return [...heads].flatMap(head=>extra(head,false).filter(r=>r.corpus==='Mishnah'&&r.root===root));
+ }
+ function mishnahRenderings(hits,edition){
+  const groups=new Map();
+  for(const hit of hits){
+   const parts=(edition==='pair'?[0,1]:[edition]).map(i=>D.mishnah.text[hit.renderings?.[i]]);
+   if(parts.some(part=>!part))continue;
+   const text=parts.join(' ⇄ ');
+   if(!groups.has(text))groups.set(text,[]);
+   groups.get(text).push(hit);
+  }
+  return [...groups].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  function base(ctx){
   if(!ctx.mdl)return [];
@@ -39,7 +74,7 @@ function create(D,{GM,Forms,Morph}){
   return GM.modelFromForms(head,forms,t,items=>count(items));
  }
  function suggest(q,greek,live){const key=fold(q);if(!key)return [];const heads=Object.keys(greek?D.greek:D.hebrew).filter(s=>live?fold(s).startsWith(key):fold(s)===key);const seen=new Set();return heads.filter(s=>{const k=greek?s:fold(s);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(label=>({key:'corpus:'+label,id:label,label,kind:'corpus',greek,count:count(extra(label,greek)),language:greek?'Griechisch':'Hebräisch',source:[...new Set(extra(label,greek).map(r=>r.corpus==='Samaritan'?'Samaritanus':r.corpus==='Mishnah'?'Mischna':r.corpus))].join(' / ')}));}
- return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage};
+ return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings};
 }
 const api={create,fold};if(typeof module==='object'&&module.exports)module.exports=api;else global.WordCardCorpora=api;
 })(typeof window==='object'?window:globalThis);

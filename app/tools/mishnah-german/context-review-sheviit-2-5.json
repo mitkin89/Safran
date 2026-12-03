@@ -284,7 +284,8 @@
         {
           "de": "das ist,",
           "he": [],
-          "note": "Die deutsche Überleitung kennzeichnet die anschließende zeitliche Erklärung."
+          "note": "Die deutsche Überleitung kennzeichnet die anschließende zeitliche Erklärung.",
+          "displayAt": 10
         },
         {
           "de": "so lange",
@@ -334,7 +335,8 @@
         {
           "de": "Dagegen",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Gegensatz zum Votum der Vorgänger."
+          "note": "Die deutsche Fassung formuliert den Gegensatz zum Votum der Vorgänger.",
+          "displayAt": 18
         },
         {
           "de": "wendet",
@@ -363,7 +365,8 @@
         {
           "de": "Das hiesse,",
           "he": [],
-          "note": "Die Folgerung wird im Deutschen ausdrücklich eingeführt."
+          "note": "Die Folgerung wird im Deutschen ausdrücklich eingeführt.",
+          "displayAt": 21
         },
         {
           "de": "Jedem",
@@ -1166,7 +1169,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "GURKEN-",
@@ -1801,7 +1805,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -1837,7 +1842,8 @@
         {
           "de": "EBENSO",
           "he": [],
-          "note": "Die zweite Reihe wird durch eine deutsche Vergleichsangabe angeschlossen."
+          "note": "Die zweite Reihe wird durch eine deutsche Vergleichsangabe angeschlossen.",
+          "displayAt": 4
         },
         {
           "de": "DARF MAN",
@@ -2388,7 +2394,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -3159,7 +3166,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -3820,7 +3828,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 20
         },
         {
           "de": "muss er es ausreissen.",
@@ -3989,7 +3998,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENIGER",
@@ -4105,7 +4115,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 20
         },
         {
           "de": "REISSE MAN ES AUS.",
@@ -4592,7 +4603,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "REIS,",
@@ -4708,7 +4720,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 14
         },
         {
           "de": "SIND SIE",
@@ -4957,7 +4970,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 9
         },
         {
           "de": "wird es",
@@ -5129,7 +5143,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -5724,10 +5739,17 @@
           ]
         },
         {
-          "de": "so urteilt",
+          "de": "so",
+          "he": [],
+          "displayAt": 28,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "urteilt",
           "he": [
             28
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -5797,7 +5819,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "ZWIEBELN,",
@@ -6434,7 +6457,13 @@
           ]
         },
         {
-          "de": "dies ist der Ausspruch",
+          "de": "dies ist",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "der Ausspruch",
           "he": [
             26
           ]
@@ -6591,7 +6620,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "KÜRBISSE,",
@@ -7632,7 +7662,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die deutsche Fassung verweist auf die zuvor eingeführte Zahl."
+          "note": "Die deutsche Fassung verweist auf die zuvor eingeführte Zahl.",
+          "displayAt": 22
         },
         {
           "de": "der Haufen.",
@@ -7736,7 +7767,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WIEVIEL",
@@ -7856,7 +7888,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die deutsche Fassung verweist auf die eingeführte Zahl."
+          "note": "Die deutsche Fassung verweist auf die eingeführte Zahl.",
+          "displayAt": 22
         },
         {
           "de": "DER HAUFEN;",
@@ -7895,7 +7928,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die Ellipse bezieht sich auf die zuvor ergänzte „Zahl“."
+          "note": "Die Ellipse bezieht sich auf die zuvor ergänzte „Zahl“.",
+          "displayAt": 29
         },
         {
           "de": "DER HAUFEN.",
@@ -8483,7 +8517,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 42
         },
         {
           "de": "kann man",
@@ -8709,7 +8744,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN",
@@ -8758,7 +8794,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Satzfügung ergänzt einen ausdrücklichen Bedingungsanschluss."
+          "note": "Die deutsche Satzfügung ergänzt einen ausdrücklichen Bedingungsanschluss.",
+          "displayAt": 9
         },
         {
           "de": "MEHR,",
@@ -8982,7 +9019,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 42
         },
         {
           "de": "FÜGE MAN",
@@ -9428,7 +9466,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Zeitliche Einleitung des nächsten Arbeitsschrittes."
+          "note": "Zeitliche Einleitung des nächsten Arbeitsschrittes.",
+          "displayAt": 7
         },
         {
           "de": "reisst er",
@@ -9734,7 +9773,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -9783,7 +9823,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die nächste Handlung wird durch ein Zeitadverb eingeleitet."
+          "note": "Die nächste Handlung wird durch ein Zeitadverb eingeleitet.",
+          "displayAt": 7
         },
         {
           "de": "REISSE ER",
@@ -9933,7 +9974,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 32
         },
         {
           "de": "LASSE MAN",
@@ -10363,7 +10405,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN",
@@ -10934,7 +10977,8 @@
         {
           "de": "Wenn es",
           "he": [],
-          "note": "Die deutsche Satzfügung ergänzt einen ausdrücklichen Bedingungsanschluss."
+          "note": "Die deutsche Satzfügung ergänzt einen ausdrücklichen Bedingungsanschluss.",
+          "displayAt": 27
         },
         {
           "de": "im",
@@ -11003,7 +11047,8 @@
         {
           "de": "Ferner",
           "he": [],
-          "note": "Die zweite Eingrenzung wird deutsch ausdrücklich angeschlossen."
+          "note": "Die zweite Eingrenzung wird deutsch ausdrücklich angeschlossen.",
+          "displayAt": 36
         },
         {
           "de": "gilt",
@@ -11158,7 +11203,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -11353,7 +11399,13 @@
           ]
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 25,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             25
           ]
@@ -11431,7 +11483,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die zweite Eingrenzung wird mit deutscher Konjunktion angereiht."
+          "note": "Die zweite Eingrenzung wird mit deutscher Konjunktion angereiht.",
+          "displayAt": 36
         },
         {
           "de": "GELTEN",
@@ -11440,7 +11493,13 @@
           ]
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             37
           ]
@@ -11521,7 +11580,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 54
         },
         {
           "de": "NEHME MAN,",
@@ -12163,7 +12223,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "STEINE,",
@@ -13048,7 +13109,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -13675,7 +13737,13 @@
           ]
         },
         {
-          "de": "das sind die Worte",
+          "de": "das sind",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             19,
             20
@@ -13800,7 +13868,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "SCHULTERSTEINEDÜRFEN",
@@ -14655,7 +14724,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -14707,7 +14777,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 5
         },
         {
           "de": "DARF ER",
@@ -16337,7 +16408,8 @@
         {
           "de": "Es sei",
           "he": [],
-          "note": "Das Deutsche fügt die Kopula oder das Hilfsverb für den hebräischen Nominalsatz hinzu."
+          "note": "Das Deutsche fügt die Kopula oder das Hilfsverb für den hebräischen Nominalsatz hinzu.",
+          "displayAt": 44
         },
         {
           "de": "dieser Lehrsatz",
@@ -16454,7 +16526,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "EIN FELD,",
@@ -16582,7 +16655,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein."
+          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein.",
+          "displayAt": 14
         },
         {
           "de": "DIE SCHULE",
@@ -17181,7 +17255,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -17577,7 +17652,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 5
         },
         {
           "de": "soll er",
@@ -17919,7 +17995,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -17953,7 +18030,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein."
+          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein.",
+          "displayAt": 2
         },
         {
           "de": "DIE SCHULE",
@@ -18044,7 +18122,8 @@
         {
           "de": "DASS,",
           "he": [],
-          "note": "Deutscher Einleitungsanschluss."
+          "note": "Deutscher Einleitungsanschluss.",
+          "displayAt": 11
         },
         {
           "de": "WENN MAN",
@@ -18148,7 +18227,13 @@
           "note": "Die Klammer nennt Bezugsobjekt und Handlung der Zahlen explizit."
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 27,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             27
           ]
@@ -18518,7 +18603,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die Parallelregel wird durch ein zusätzliches Adverb eröffnet."
+          "note": "Die Parallelregel wird durch ein zusätzliches Adverb eröffnet.",
+          "displayAt": 11
         },
         {
           "de": "wer",
@@ -18772,7 +18858,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -19302,7 +19389,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 8
         },
         {
           "de": "soll man",
@@ -19537,7 +19625,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -19586,7 +19675,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein."
+          "note": "Das Deutsche führt die eingebettete Lehrmeinung mit „wie“ ein.",
+          "displayAt": 4
         },
         {
           "de": "R.",
@@ -19716,7 +19806,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 23
         },
         {
           "de": "DARF MAN",
@@ -20006,7 +20097,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 12
         },
         {
           "de": "darf man sie mit",
@@ -20123,7 +20215,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "VON WANN AN",
@@ -20202,7 +20295,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 12
         },
         {
           "de": "DARF MAN SIE",
@@ -20563,7 +20657,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "JUNGE WEINBEEREN",
@@ -20622,7 +20717,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 7
         },
         {
           "de": "DARF MAN SIE",
@@ -20999,7 +21095,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 10
         },
         {
           "de": "darf man sie",
@@ -21056,7 +21153,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 15
         },
         {
           "de": "kann man sie",
@@ -21267,7 +21365,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "OLIVEN",
@@ -21349,7 +21448,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 10
         },
         {
           "de": "DARF MAN SIE",
@@ -21412,7 +21512,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 15
         },
         {
           "de": "DARF MAN SIE",
@@ -22235,7 +22336,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "VON WANN AN",
@@ -23121,7 +23223,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Das Objekt verweist ausdrücklich auf die zuvor behandelte Regel."
+          "note": "Das Objekt verweist ausdrücklich auf die zuvor behandelte Regel.",
+          "displayAt": 24
         },
         {
           "de": "SAGTEN SIE",
@@ -23334,7 +23437,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 6
         },
         {
           "de": "sagt",
@@ -23579,7 +23683,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -23617,7 +23722,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein."
+          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein.",
+          "displayAt": 4
         },
         {
           "de": "R.",
@@ -24264,7 +24370,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -24301,7 +24408,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 12
         },
         {
           "de": "HABEN",
@@ -24318,7 +24426,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein."
+          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein.",
+          "displayAt": 4
         },
         {
           "de": "R.",
@@ -24391,7 +24500,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 16
         },
         {
           "de": "RECHNE",
@@ -24462,7 +24572,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 26
         },
         {
           "de": "HABEN SIE",
@@ -24496,7 +24607,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 29
         },
         {
           "de": "HABEN",
@@ -24860,7 +24972,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die zusätzliche Erlaubnis wird betont."
+          "note": "Die zusätzliche Erlaubnis wird betont.",
+          "displayAt": 22
         },
         {
           "de": "mit",
@@ -24971,7 +25084,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -25052,7 +25166,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 15
         },
         {
           "de": "REISSE MAN",
@@ -25069,7 +25184,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein."
+          "note": "Das Deutsche bettet den Lehrerspruch mit einer eigenen Konjunktion ein.",
+          "displayAt": 12
         },
         {
           "de": "DIE SCHULE",
@@ -25478,7 +25594,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "VON WANN AN",
@@ -26052,7 +26169,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FOLGENDE",
@@ -26551,7 +26669,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung schließt die Bedingung explizit mit Konjunktion an."
+          "note": "Die deutsche Fassung schließt die Bedingung explizit mit Konjunktion an.",
+          "displayAt": 14
         },
         {
           "de": "wenn",
@@ -26586,7 +26705,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 18
         },
         {
           "de": "darf man",
@@ -26678,7 +26798,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DER TÖPFER",
@@ -26786,7 +26907,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein."
+          "note": "Das deutsche „so“ führt die Folge der unmittelbar vorangehenden Bedingung ein.",
+          "displayAt": 18
         },
         {
           "de": "IST ES ERLAUBT.",
@@ -27402,7 +27524,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DIE SCHULE",
@@ -27558,7 +27681,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Deutscher Anschluss einer weiteren Erlaubnis."
+          "note": "Deutscher Anschluss einer weiteren Erlaubnis.",
+          "displayAt": 22
         },
         {
           "de": "DARF MAN",
@@ -28558,7 +28682,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe."
+          "note": "Das vorangestellte Zahlzeichen ist die Abschnittszählung dieser deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "EINE FRAU",

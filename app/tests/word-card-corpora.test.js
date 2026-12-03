@@ -8,10 +8,28 @@ test('Josephus and Philo share a lemma view with independently counted corpora',
  assert(model.suggest('λαλ',true,true).some(x=>x.label==='λαλέω'));
 });
 test('Mishnah candidates keep ambiguity without double counting tokens',()=>{
- const rows=model.extra('אמר',false);assert(rows.length>0);assert(model.coverage.mishnah.length===11);
+ const rows=model.extra('אמר',false);assert(rows.length>0);assert(model.coverage.mishnah.length===63);
  assert(model.count(rows)<rows.flatMap(r=>r.hits).reduce((n,h)=>n+h.n,0)||rows.every(r=>r.status==='candidate'));
+ const shipped=require('../bundled/manifest.json').items;
+ const works=c.window.WORD_CARD_CORPORA.works.filter(w=>w[3]==='Mishnah');
+ assert.equal(works.length,63);
+ assert(works.every(([title,version,rel])=>version==='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images'&&shipped.some(e=>!e.hidden&&e.title===title&&e.rel===rel)));
  const repeated=[{corpus:'Mishnah',features:{tense:['a']},hits:[{id:'a',n:1}]},{corpus:'Mishnah',features:{tense:['b']},hits:[{id:'a',n:1}]}];assert.equal(model.count(repeated),1);
  const f=model.facets(rows,'Mishnah',{});assert(f.pos?.length);assert(f.stem?.length);
+});
+test('the Tanakh lemma לקח includes the Kaufmann occurrences in Kelim at their own positions',()=>{
+ const title='Mishnah Kelim',data=require('../mishnah-kaufmann-image/kelim');
+ const M=require('../mishnah-morph'),source=data.sources[title],expected=[];
+ source.chapters.forEach((chapter,c)=>chapter.forEach((ids,v)=>{
+  (ids||[]).forEach(id=>{
+   const form=data.forms[id];
+   if(form.analyses.some(a=>API.fold(M.headLemma(a))==='לקח'))expected.push([c,String(v+1),form.word]);
+  });
+ }));
+ assert(expected.length>0);
+ const hits=model.unique(model.extra('לָקַח',false)).filter(h=>h.title===title);
+ assert(hits.every(h=>h.corpus==='Mishnah'&&h.rel===source.rel));
+ assert.deepEqual(hits.map(h=>[h.path[0],h.label,h.targetForms[0]]).sort(),expected.sort());
 });
 test('Hebrew and Greek grammars retain their respective dimensions',()=>{
  const h=model.features('HVpv2ms',false);assert.equal(h.stem[0],'Pi‘el');assert.equal(h.tense[0],'Imperativ');
@@ -56,4 +74,23 @@ test('Alternative analyses do not inflate paradigm totals or same-form cells',()
  const row=(voice)=>({form:'f',features:{pos:['V'],tense:['pres'],mood:['ind'],voice:[voice],person:['3'],number:['sg']},hits:[{id:'shared',n:1}]});
  const table=model.greekModel([row('act'),row('mid')],'x');assert.equal(table.total,1);assert.equal(table.sections[0].n,1);
  assert.equal(table.sections[0].blocks[0].tables[0].rows[0].cells[0][0].n,1);
+});
+
+test('Kaufmann word card counts each German edition at the same manuscript word',()=>{
+ const rows=model.filter(model.extra('ארבע',false),'Mishnah',{}),hits=model.unique(rows);
+ const four=hits.find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===3&&h.label==='1'&&h.token===8);
+ assert.equal(hits.length,368);
+ assert.equal(model.mishnahRenderings([four],0)[0][0],'vier');
+ assert.equal(model.mishnahRenderings([four],1)[0][0],'VIER');
+ assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ VIER');
+ for(const edition of [0,1,'pair']){
+  const linked=model.mishnahRenderings(hits,edition).flatMap(([,group])=>group);
+  assert(linked.length>0&&linked.length<hits.length);
+  assert.equal(new Set(linked.map(h=>h.id)).size,linked.length);
+ }
+ assert.equal(Object.keys(model.mishnahBooks).length,63);
+ assert.equal(new Set(Object.values(model.mishnahBooks).map(b=>b.order[0])).size,6);
+ assert(rows.every(r=>!r.root));
+ const family=model.mishnahRootRows('לקח');
+ assert(family.length>0&&family.every(r=>r.root==='לקח'&&r.corpus==='Mishnah'));
 });

@@ -51,7 +51,7 @@ def task(job):
     path.write_text('// Digital Mishnah: source-preserving automated comparison.\nwindow.MISHNAH_TEXTCRIT_BOOKS=window.MISHNAH_TEXTCRIT_BOOKS||{};window.MISHNAH_TEXTCRIT_BOOKS['+json.dumps(title)+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
     return {'title':title,'coordinate':coord,'slug':slug,'file':'mishnah-textcrit/'+slug+'.js','chapters':max(chapters),'witnesses':{s:len(w['units']) for s,w in witnesses.items()},'words':{s:sum(len(u['words']) for u in w['units'].values()) for s,w in witnesses.items()},'alignment':data['interlinear']['counts'],'missingBaseChapters':[ch for ch in chapters if data['verses'].get(f'{ch}:1',{}).get('missingBase')]}
 def main():
-    manifest=json.loads((ROOT/'bundled/manifest.json').read_text());titles=[e['title'] for e in manifest['items'] if e.get('versionTitle')=="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"]
+    titles=[r['title'] for r in json.loads((ROOT/'tools/kaufmann/tractates.json').read_text())]
     assert len(titles)==63 and len(set(titles))==63
     assigned=json.loads((HERE/'tractates.json').read_text());assert len(assigned)==63
     mapping={tuple(r['coordinate']):r['title'] for r in assigned};assert set(mapping.values())==set(titles)

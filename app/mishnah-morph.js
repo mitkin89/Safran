@@ -26,5 +26,25 @@
   }
   return [...groups.values()].sort((a,b)=>b.count-a.count||a.word.localeCompare(b.word,'he'));
  }
- const api={titles,normalize,tokens,form,match,headLemma,forms};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MishnahMorph=api;
+ // Keep references in the chapter stream of the selected manuscript edition.
+ function formPassages(D,title,lemma){
+  const passages=new Map(),keys=new Map();
+  D.forms.forEach((f,id)=>{
+   if(f.analyses.some(a=>headLemma(a)===lemma))keys.set(id,f.key);
+  });
+  const chapters=D.sources?.[title]?.chapters||[];
+  chapters.forEach((units,ch)=>units.forEach((ids,m)=>{
+   const counts=new Map();
+   for(const id of ids){
+    const key=keys.get(id);
+    if(key)counts.set(key,(counts.get(key)||0)+1);
+   }
+   for(const [key,count] of counts){
+    if(!passages.has(key))passages.set(key,[]);
+    passages.get(key).push({chapter:ch+1,mishnah:m+1,count});
+   }
+  }));
+  return passages;
+ }
+ const api={titles,normalize,tokens,form,match,headLemma,forms,formPassages};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MishnahMorph=api;
 })(typeof window==='undefined'?globalThis:window);

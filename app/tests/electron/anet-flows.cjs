@@ -11,12 +11,24 @@ module.exports=async({win,js,waitFor,book})=>{
  assert.match(await js("document.querySelector('#anTitle').textContent"),/Genesis 1|1\. Mose 1|Bereschit 1|1/);
  const n=await js("document.querySelectorAll('#anBody .anE').length");assert(n>10,'viele Parallelen zu Gen 1: '+n);
  assert(await js("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))"),'Enuma Elisch zu Gen 1');
- assert(await js("[...document.querySelectorAll('#anBody .anE .anW')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
+ assert(await js("document.querySelectorAll('#anBody [data-cos-id=\"1.111\"] .anCtx').length===1"),'nach Vers: Datierung/Namen nur beim ersten Vorkommen eines Textes');
+ assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
  assert(await js("[...document.querySelectorAll('#anBody .anE a.anRead')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org (📖)');
  assert(await js("window.AnetExternal.allowed('https://cal.huc.edu/get_a_chapter.php?file=13200&sub=202&cset=T')"),'CAL ist als Lesetext-Quelle erlaubt');
  assert(await js("window.TUAT_DATA.s['3.46'].d[0][1]==='n69'"),'Sachau 1911: Passahbrief S. 36');
+ assert(await js("!!window.ANET_CTX&&window.ANET_CTX.c['1.111'][3].length>0"),'Kontextdaten (Gottheiten zu Enuma Elisch) geladen');
+ assert(await js("[...document.querySelectorAll('#anBody .anCtxD')].every(e=>!/Chr/.test(e.textContent))"),'Datierung ohne „Chr.“');
+ assert(await js("!!document.querySelector('#anBody .anE a.anCos[data-cos=\"1.111\"]')"),'COS-Nummer im Kapitel ist ein Link');
+ await js("document.querySelector('#anAll').click()");await js("{const f=document.querySelector('#anFilter');f.value='Tiamat';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))",'Katalogsuche findet Texte über Namen (Tiamat → COS 1.111)');
+ await js("{const f=document.querySelector('#anFilter');f.value='David';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .anE')].some(e=>/COS 2\\.39/.test(e.textContent))",'Suche „David“ findet die Tel-Dan-Stele (COS 2.39)');
+ assert(await js("![...document.querySelectorAll('#anBody .anE')].some(e=>/Die Inschrift des Katwas/.test(e.textContent))"),'Übersetzernamen (J. David Hawkins) zählen nicht als Treffer');
+ assert(await js("![...document.querySelectorAll('#anBody .anE .anW')].some(e=>/Vorwort \\. \\./.test(e.textContent))"),'Kein Inhaltsverzeichnis-Rest im Katalog');
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");await js("document.querySelector('#anAll').click()");
  // The UI separates provenance evidence from coordinate references and discloses gaps.
  await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
+ assert(await js("(async()=>{const d=document.querySelector('#anBody [data-cos-id=\\'1.111\\'] .anSources'),s=d.querySelector('summary'),row=d.closest('.anE,.anG')||d.parentElement,rel=()=>{const x=s.getBoundingClientRect(),y=row.getBoundingClientRect();return {top:x.top-y.top,left:x.left-y.left}},a=rel();d.open=true;await new Promise(r=>requestAnimationFrame(r));const b=rel();d.open=false;return Math.abs(a.top-b.top)<1&&Math.abs(a.left-b.left)<1})()"),'ⓘ bleibt beim Aufklappen an seiner Stelle');
  await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
  assert(await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources a[data-url=\"https://cdli.earth/artifacts/365278\"]')!==null"),'Enuma elish now has a specific manuscript record');
  assert(await js("!/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'A verified manuscript no longer has the missing-evidence warning');

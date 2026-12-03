@@ -11,7 +11,7 @@ const zlib=require('zlib');
 const TRACTATES={
   berakhot:{title:'Mishnah Berakhot',heTitle:'משנה ברכות',categories:['Mishnah','Seder Zeraim'],decisions:'kaufmann-image-pointing/decisions.json',units:root=>require(path.join(root,'mishnah-kaufmann-berakhot-data.js')).units},
 };
-// Further tractates of all six orders: text from the TEI word locations, Hebrew title and categories from the Be'eri entry.
+// Further tractates of all six orders: text from the TEI word locations, Hebrew title and categories from the tractate catalog.
 const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah Demai','Mishnah Kilayim','Mishnah Sheviit','Mishnah Terumot','Mishnah Maasrot','Mishnah Maaser Sheni','Mishnah Challah','Mishnah Orlah','Mishnah Bikkurim'],
   'kaufmann-moed-word-locations.json.gz':['Mishnah Shabbat','Mishnah Eruvin','Mishnah Pesachim','Mishnah Yoma','Mishnah Shekalim','Mishnah Sukkah','Mishnah Beitzah','Mishnah Rosh Hashanah',"Mishnah Ta'anit",'Mishnah Megillah','Mishnah Chagigah','Mishnah Moed Katan'],
   'kaufmann-nashim-word-locations.json.gz':['Mishnah Yevamot','Mishnah Ketubot','Mishnah Nedarim','Mishnah Nazir','Mishnah Sotah','Mishnah Gittin','Mishnah Kiddushin'],
@@ -19,8 +19,8 @@ const SEDER={'kaufmann-zeraim-word-locations.json.gz':['Mishnah Peah','Mishnah D
   'kaufmann-kodashim-tahorot-word-locations.json.gz':['Mishnah Zevachim','Mishnah Menachot','Mishnah Chullin','Mishnah Bekhorot','Mishnah Arakhin','Mishnah Temurah','Mishnah Keritot','Mishnah Meilah','Mishnah Tamid','Mishnah Middot','Mishnah Kinnim','Mishnah Kelim','Mishnah Oholot','Mishnah Negaim','Mishnah Parah','Mishnah Tahorot','Mishnah Mikvaot','Mishnah Niddah','Mishnah Makhshirin','Mishnah Zavim','Mishnah Tevul Yom','Mishnah Yadayim','Mishnah Oktzin']};
 const slug=t=>t.replace('Mishnah ','').toLowerCase().replace(/ /g,'-').replace(/'/g,'');
 for(const[file,titles]of Object.entries(SEDER))for(const title of titles){
-  const beeri=()=>JSON.parse(fs.readFileSync(path.join(ROOT,'bundled/manifest.json'),'utf8')).items.find(e=>e.title===title&&/^Mishnah based on the Kaufmann/.test(e.versionTitle));
-  TRACTATES[slug(title)]={title,get heTitle(){return beeri()?.heTitle||title;},get categories(){return beeri()?.categories||['Mishnah'];},decisions:`kaufmann-image-pointing/${slug(title)}/decisions.json`,units:()=>wordUnits(file,title)};
+  const metadata=require('../kaufmann/tractates.json').find(e=>e.title===title);
+  TRACTATES[slug(title)]={title,heTitle:metadata.heTitle,categories:metadata.categories,decisions:`kaufmann-image-pointing/${slug(title)}/decisions.json`,units:()=>wordUnits(file,title)};
 }
 function wordUnits(file,title){
   const W=JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(__dirname,'sources',file)))).words,units={};

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Import the exact Sefaria Goldschmidt edition; preserve existing translations."""
+import argparse
 import datetime
 import hashlib
 import json
@@ -15,8 +16,15 @@ VT = 'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]'
 def main():
     manifest_path = ROOT / 'bundled/manifest.json'
     manifest = json.loads(manifest_path.read_text())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--seder', choices=('Zeraim', 'Moed', 'Nezikin', 'Kodashim'), default='Zeraim')
+    seder = parser.parse_args().seder
+    titles = {entry['title'] for entry in manifest['items']
+              if entry.get('categories', [])[:2] == ['Mishnah', 'Seder ' + seder]}
     report = []
-    for book in json.loads((P / 'sources/tractates.json').read_text())[:11]:
+    for book in json.loads((P / 'sources/tractates.json').read_text()):
+        if book['title'] not in titles:
+            continue
         title = book['title']
         if any(x['title'] == title and x.get('kind') == 'de' and
                'Goldschmidt' in x.get('versionTitle', '') for x in manifest['items']):
@@ -52,9 +60,13 @@ def main():
                                json.dumps(text, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest(),
                            units=sum(bool(t.strip()) for c in text for t in c)))
         print(title, report[-1]['units'], flush=True)
-    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
     if report:
-        (P / 'goldschmidt-zeraim-import.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
+        report_path = P / f'goldschmidt-{seder.lower()}-import.json'
+        previous = json.loads(report_path.read_text()) if report_path.exists() else []
+        updated_titles = {row['title'] for row in report}
+        rows = [row for row in previous if row['title'] not in updated_titles] + report
+        report_path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + '\n')
 
 
 if __name__ == '__main__':

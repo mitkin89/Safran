@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Mishnah Middot",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Middot.1-5?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-03",
+    "textSha256": "b568b8ed0fdaf6b40683a8a7779f93800f93fb7cd395ee35519fce6e2a9a4be5",
+    "units": 34
+  },
+  {
+    "title": "Mishnah Kinnim",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Kinnim.1-3?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-03",
+    "textSha256": "e030389e309fd86119d5ec752486c26276e96eeb7bd768071f2bead928747017",
+    "units": 15
+  }
+]

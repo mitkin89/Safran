@@ -37,8 +37,9 @@ module.exports={
       "Mishnah Moed Katan",
       "Mishnah Chagigah"
     ],
-    "units": 1267,
-    "words": 90013,
+    "wordReviewed": true,
+    "units": 1319,
+    "words": 93958,
     "chapters": 88
   },
   "3": {
@@ -52,8 +53,55 @@ module.exports={
       "Mishnah Gittin",
       "Mishnah Kiddushin"
     ],
+    "wordReviewed": true,
     "units": 1110,
+    "unitsByEdition": {"hoffmann": 578, "goldschmidt": 532},
     "words": 105566,
     "chapters": 71
+  },
+  "4": {
+    "name": "Nezikin",
+    "titles": [
+      "Mishnah Bava Kamma",
+      "Mishnah Bava Metzia",
+      "Mishnah Bava Batra",
+      "Mishnah Sanhedrin",
+      "Mishnah Makkot",
+      "Mishnah Shevuot",
+      "Mishnah Eduyot",
+      "Mishnah Avodah Zarah",
+      "Pirkei Avot",
+      "Mishnah Horayot"
+    ],
+    "wordReviewed": true,
+    "units": 1318,
+    "unitsByEdition": {"hoffmann": 674, "goldschmidt": 644},
+    "words": 121627,
+    "chapters": 73
+  },
+  "5": {
+    "name": "Kodashim",
+    "titles": [
+      "Mishnah Zevachim",
+      "Mishnah Menachot",
+      "Mishnah Chullin",
+      "Mishnah Bekhorot",
+      "Mishnah Arakhin",
+      "Mishnah Temurah",
+      "Mishnah Keritot",
+      "Mishnah Meilah",
+      "Mishnah Tamid",
+      "Mishnah Middot",
+      "Mishnah Kinnim"
+    ],
+    "wordReviewed": true,
+    "units": 1139,
+    "unitsByEdition": {
+      "hoffmann": 590,
+      "goldschmidt": 549
+    },
+    "words": 113432,
+    "chapters": 91,
+    "kaufmannChapters": 90
   }
 };

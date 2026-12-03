@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null), script('anet-context.js', () => window.ANET_CTX).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -44,7 +44,12 @@ function create(host) {
   // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
   const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
   const CAL={'2.82':[['Sefire I',CAL_T(13200,222)],['Sefire II',CAL_T(13200,223)],['Sefire III',CAL_T(13200,224)]],'2.33':[['Bar-Hadad',CAL_T(13200,201)]],'2.35':[['Zakkur',CAL_T(13200,202)]],
-    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]]};
+    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]],
+    // Nerab, Bukān und Elephantine/Saqqara (TAD) – Dateinummern aus CALs Textverzeichnis, Stichproben geprüft 2026-12-03 (Sam'alisches, also Hadad und Panamuwa, hat CAL nicht)
+    '2.59':[['Nerab 2',CAL_T(13200,226)]],'3.89':[['Bukān',CAL_T(14200)]],'3.54':[['TAD A1.1',CAL_T(21550,101)]],
+    ...Object.fromEntries([['3.46',1],['3.47',2],['3.48',3],['3.50',5],['3.51',7],['3.52',9],['3.53',10]].map(([c,n])=>[c,[['TAD A4.'+n,CAL_T(23550,400+n)]]])),
+    ...Object.fromEntries([['3.59',1],['3.60',2],['3.61',3],['3.62',4],['3.63',6],['3.66',9]].map(([c,n])=>[c,[['TAD B2.'+n,CAL_T(23302,200+n)]]])),
+    ...Object.fromEntries([['3.70',2],['3.74',6],['3.76',8],['3.77',9],['3.80',12]].map(([c,n])=>[c,[['TAD B3.'+n,CAL_T(23303,300+n)]]]))};
   // Lesetexte aus den eigenen Daten: Greßmann, AOT² (1926, deutsche Übersetzung) und Sachau 1911 (Text und Übersetzung), beide bei archive.org
   function ownReads(cos){
     const out=[],t=tuat();
@@ -182,14 +187,14 @@ function create(host) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
-      + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
+      + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ctxHtml('t', id)}${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // COS-Text als Katalogeintrag: Nummer, Titel, Sprache, Zahl der Bibelstellen, deutsche Fassung in TUAT
   function cosItem(c) {
     const d = docOf(c), n = (revIndex().get(c) || []).length;
     const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
     return `<div class="anE cosE" data-cos-ids="${esc(c)}"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(d[0])}</span> ${siteButtons([c])}</div>`
-      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div></div>`;
+      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div>${ctxHtml('c', c)}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
   let rev = null;
@@ -199,7 +204,7 @@ function create(host) {
   function renderCosRefs(cos) {
     const d = docOf(cos), xs = revIndex().get(cos) || [];
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
-    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${siteButtons([cos])}${tuLine(cos)}`
+    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${siteButtons([cos])}${ctxHtml('c', cos, true)}${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
       + xs.map(([key, e]) => `<div class="anE" data-cos-id="${esc(cos)}"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
@@ -218,8 +223,10 @@ function create(host) {
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
       // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
-      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4]].join(' '); };
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t)].join(' ')).includes(qf); });
+      const ctxHay = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3]].join(' ') : ''; }; // Datierung und Namen
+      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4], ctxHay('c', c)].join(' '); };
+      // Übersetzer (t[3]) werden nicht durchsucht: Namen meinen Personen im Text
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
@@ -251,20 +258,36 @@ function create(host) {
     return `${bib} – COS ${m.e[2]} (${d[0]}), ${where(m.e).replace(/ · /g, ', ')}${d[3] ? '; ANET ' + d[3] : ''}${tuRefs(m.e[2]).map(([t]) => '; ' + tuWhere(t)).join('')}`;
   }
   const head = (m, cp) => `<span class="anS2">${esc(kwT(m.e[7]))}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(m.e[8]))}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
-  const docLine = (id) => { const d = docOf(id); return `<b>COS ${esc(id)}</b> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
+  const docLine = (id) => { const d = docOf(id); return `<a class="anCos" data-cos="${esc(id)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(id)}</b></a> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
+  // Datierung, Personen, Gottheiten aus Einleitung/Register der Bände (anet-context.js); full = alle Namen, sonst gekürzt
+  const ctxOf = (kind, id) => window.ANET_CTX?.[kind]?.[id] || null;
+  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
+  function ctxHtml(kind, id, full = false) {
+    const r = ctxOf(kind, id); if (!r) return '';
+    const list = (xs, label) => { if (!xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', r[4]))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
+    const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}')].filter(Boolean);
+    return parts.length ? `<div class="anW muted anCtx">${parts.join(' · ')}</div>` : '';
+  }
   const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
-  function itemM(m, { verse = true, key = '' } = {}) {
+  function itemM(m, { verse = true, key = '', first = null } = {}) {
     const an = anetHtml(m.e[2]);
+    // Kapitelansicht „nach Vers“: wie „nach Text“ – Textkopf mit ANET-Seite, Datierung/Namen und deutschen Fundstellen beim
+    // ersten Vorkommen des COS-Textes im Kapitel; weitere Vorkommen nur mit Kopfzeile. Darunter die Fundstelle wie bei „nach Text“.
+    if (first != null) {
+      const id = m.e[2];
+      return `<div class="anE" data-cos-id="${esc(id)}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, key ? cite(key, m) : '')}</span></div>`
+        + `<div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${first ? ctxHtml('c', id) + tuLine(id) : ''}<div class="anW muted">${whereShort(m.e)}</div></div>`;
+    }
     return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
-      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
+      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, ctxDate('c', m.e[2]), tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
   }
   const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
   // Nach Text: Kopf je COS-Text, darunter seine Verse
   function groupHtml(ms, key) {
     const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
-    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
-      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
+    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${ctxHtml('c', id)}${tuLine(id)}`
+      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereShort(m.e)}</div></div>`).join('') + '</div>'; }).join('');
   }
   const LEGEND = () => `<div class="anLeg muted">${[
     ['COS I–IV', I18N.t('The Context of Scripture (Hallo/Younger), Bd. I Canonical Compositions, II Monumental Inscriptions, III Archival Documents, IV Supplements')],
@@ -284,7 +307,7 @@ function create(host) {
     const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
     $('#anAll').hidden = !key; // ohne Bibelkapitel gibt es nur den Katalog
     $('#anAll').classList.toggle('on', catalog); $('#anAll').textContent = I18N.t(catalog ? 'Zum Kapitel' : 'Alle Texte');
-    fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, TUAT III/4, Römer, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
+    fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, Marduk, TUAT III/4, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
     if (fi.value !== (catalog ? qCat : qChap)) fi.value = catalog ? qCat : qChap;
     $('#anGrp').hidden = catalog;
     $$('#anGrp button').forEach(b => b.classList.toggle('on', b.dataset.grp === grp));
@@ -307,7 +330,7 @@ function create(host) {
     const sum = `<p class="muted anSum" title="${esc(I18N.t('Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz, deutsche Fundstellen in TUAT/TUAT.NF'))}">${esc(I18N.t(docsN === 1 ? '{} Verweise · {} Text' : '{} Verweise · {} Texte', ms.length, docsN))}</p>`;
     const vline = `<p class="anVline muted" id="anVline"></p>`;
     if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; return; }
-    body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : ms.map(m => itemM(m, { key })).join('')) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
+    body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : (seen => ms.map(m => itemM(m, { key, first: !seen.has(m.e[2]) && !!seen.add(m.e[2]) })).join(''))(new Set())) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
     mark(v);
   }
   // Einträge des gewählten Verses hervorheben (weite Bereiche schwächer) und (einmal pro Vers) in den Blick holen
@@ -339,6 +362,20 @@ function create(host) {
     const key = title + ' ' + chap;
     return [...entries(key, v).map(e => item(e, { verse: v == null })), ...tuEntries(key, v).map(e => tuItem(e, { verse: v == null }))];
   }
+  // Für die Gliederung: wie viele COS-/TUAT-Texte berühren die Verse eines Abschnitts (spans: [Kapitel*10000+Vers, …])?
+  // null, solange die Daten laden; danach meldet „safran:olcounts“, dass neu gezählt werden kann
+  window.__anetCountFor = (title, spans) => {
+    if (!TANAKH.has(title) || !spans?.length) return 0;
+    if (!data()) { load().then(() => window.dispatchEvent(new Event('safran:olcounts'))).catch(() => {}); return null; }
+    const ids = new Set(), hit = (e, lo, hi) => { const a = e[0] || 0, b = e[0] === 0 ? 9999 : (e[1] || e[0]); return a <= hi && b >= lo; };
+    for (const [lo, hi] of spans) for (let c = Math.floor(lo / 10000); c <= Math.floor(hi / 10000); c++) {
+      const l = c === Math.floor(lo / 10000) ? lo % 10000 : 0, h = c === Math.floor(hi / 10000) ? hi % 10000 : 9999;
+      for (const e of data().refs[title + ' ' + c] || []) if (hit(e, l, h)) ids.add('c' + e[2]);
+      for (const e of tuat().r[title + ' ' + c] || []) if (hit(e, l, h)) ids.add('t' + e[2]);
+    }
+    return ids.size;
+  };
+  window.__anetOpen = () => { if ($('#anetPanel').hidden) open(); };
   // Verdrahtung
   document.addEventListener('click',e=>{
     const site=e.target.closest('[data-an-site]');if(!site)return;

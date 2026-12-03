@@ -761,7 +761,8 @@
         {
           "de": "(Dies sind die)",
           "he": [],
-          "note": "Die Klammer ergänzt einen deutschen Einleitungssatz vor der Sprecherformel דברי."
+          "note": "Die Klammer ergänzt einen deutschen Einleitungssatz vor der Sprecherformel דברי.",
+          "displayAt": 14
         },
         {
           "de": "Worte des",
@@ -774,7 +775,8 @@
         {
           "de": "Rabbi",
           "he": [],
-          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name."
+          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name.",
+          "displayAt": 16
         },
         {
           "de": "Elieser.",
@@ -883,7 +885,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung verbindet Ankunft und Rede mit und. אמרו beginnt bei Kaufmann ohne ו."
+          "note": "Die Übersetzung verbindet Ankunft und Rede mit und. אמרו beginnt bei Kaufmann ohne ו.",
+          "displayAt": 33
         },
         {
           "de": "zu ihm",
@@ -912,7 +915,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא.",
+          "displayAt": 35
         },
         {
           "de": "nicht",
@@ -954,7 +958,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא.",
+          "displayAt": 42
         },
         {
           "de": "nicht",
@@ -1120,7 +1125,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung verbindet die beiden Beispiele. Kaufmann beginnt das zweite mit כל ohne ו."
+          "note": "Die Übersetzung verbindet die beiden Beispiele. Kaufmann beginnt das zweite mit כל ohne ו.",
+          "displayAt": 71
         },
         {
           "de": "Alles",
@@ -1137,12 +1143,14 @@
         {
           "de": "(von Opfern)",
           "he": [],
-          "note": "Die Klammer bestimmt die im Kontext gemeinten Opfer ausdrücklich."
+          "note": "Die Klammer bestimmt die im Kontext gemeinten Opfer ausdrücklich.",
+          "displayAt": 72
         },
         {
           "de": "nur",
           "he": [],
-          "note": "Die Übersetzung betont mit nur die Begrenzung auf einen Tag."
+          "note": "Die Übersetzung betont mit nur die Begrenzung auf einen Tag.",
+          "displayAt": 73
         },
         {
           "de": "an",
@@ -1172,7 +1180,8 @@
         {
           "de": "darf,",
           "he": [],
-          "note": "הנאכלים bezeichnet das Gegessene. Die Übersetzung ergänzt die rechtliche Modalität."
+          "note": "הנאכלים bezeichnet das Gegessene. Die Übersetzung ergänzt die rechtliche Modalität.",
+          "displayAt": 72
         },
         {
           "de": "ist gesetzlich gestattet",
@@ -1214,7 +1223,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Frage ist durch aber an die vorangehende Begründung angeschlossen."
+          "note": "Die deutsche Frage ist durch aber an die vorangehende Begründung angeschlossen.",
+          "displayAt": 80
         },
         {
           "de": "so ist,",
@@ -2066,7 +2076,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name."
+          "note": "Der Ehrentitel vor Elieser ist in dieser deutschen Ausgabe ergänzt. Bei Kaufmann folgt auf דבר mit nachgetragenem י unmittelbar der Name.",
+          "displayAt": 16
         },
         {
           "de": "ELIE͑ZER.",
@@ -2169,7 +2180,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "אמרו beginnt bei Kaufmann ohne ו. Das deutsche Bindewort verknüpft die Erzählhandlungen."
+          "note": "אמרו beginnt bei Kaufmann ohne ו. Das deutsche Bindewort verknüpft die Erzählhandlungen.",
+          "displayAt": 33
         },
         {
           "de": "SPRACHEN",
@@ -2192,7 +2204,8 @@
         {
           "de": "[NOCH]",
           "he": [],
-          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא.",
+          "displayAt": 35
         },
         {
           "de": "DAS ŠEMA͑",
@@ -2215,7 +2228,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Das deutsche Erzähladverb ordnet die Antwort zeitlich ein."
+          "note": "Das deutsche Erzähladverb ordnet die Antwort zeitlich ein.",
+          "displayAt": 39
         },
         {
           "de": "SPRACH ER",
@@ -2246,7 +2260,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא."
+          "note": "Die deutsche Zeitangabe verdeutlicht, dass die Lesung beziehungsweise das Aufsteigen bisher ausgeblieben ist. Kaufmann hat nur die Negation לא.",
+          "displayAt": 42
         },
         {
           "de": "NICHT",
@@ -2263,7 +2278,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "SO markiert im Deutschen den Nachsatz. אם eröffnet bei Kaufmann den Vordersatz."
+          "note": "SO markiert im Deutschen den Nachsatz. אם eröffnet bei Kaufmann den Vordersatz.",
+          "displayAt": 46
         },
         {
           "de": "SEID IHR",
@@ -2307,7 +2323,8 @@
         {
           "de": "SAGTEN SIE DIES,",
           "he": [],
-          "note": "Goldschmidt wiederholt die Redeformel vor der Erweiterung auf alle Fälle. Hier stehen im Kaufmann-Text nur die Wörter für und nicht dies allein."
+          "note": "Goldschmidt wiederholt die Redeformel vor der Erweiterung auf alle Fälle. Hier stehen im Kaufmann-Text nur die Wörter für und nicht dies allein.",
+          "displayAt": 50
         },
         {
           "de": "SONDERN",
@@ -2342,7 +2359,8 @@
         {
           "de": "[ES HABE ZEIT]",
           "he": [],
-          "note": "Die eingeschobene Zeitangabe erläutert die Frist, zu der die Weisen bis Mitternacht sagen."
+          "note": "Die eingeschobene Zeitangabe erläutert die Frist, zu der die Weisen bis Mitternacht sagen.",
+          "displayAt": 56
         },
         {
           "de": "BIS",
@@ -2433,7 +2451,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Das deutsche Bindewort reiht die zweite Vorschrift an. Kaufmann beginnt mit כל ohne ו."
+          "note": "Das deutsche Bindewort reiht die zweite Vorschrift an. Kaufmann beginnt mit כל ohne ו.",
+          "displayAt": 71
         },
         {
           "de": "DAS GEBOT",
@@ -2474,7 +2493,8 @@
         {
           "de": "SOLL,",
           "he": [],
-          "note": "Die Übersetzung macht die Norm ausdrücklich. Das passive Partizip הנאכלים bezeichnet das Gegessene."
+          "note": "Die Übersetzung macht die Norm ausdrücklich. Das passive Partizip הנאכלים bezeichnet das Gegessene.",
+          "displayAt": 72
         },
         {
           "de": "REICHT,",
@@ -2964,7 +2984,8 @@
         {
           "de": "(und beendet das Lesen)",
           "he": [],
-          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht."
+          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht.",
+          "displayAt": 16
         },
         {
           "de": "bis",
@@ -3039,7 +3060,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "Erst akzentuiert die späte Aufstehzeit. Kaufmann nennt die Stunde ohne diese Einschränkung."
+          "note": "Erst akzentuiert die späte Aufstehzeit. Kaufmann nennt die Stunde ohne diese Einschränkung.",
+          "displayAt": 30
         },
         {
           "de": "um drei",
@@ -3084,7 +3106,8 @@
         {
           "de": "(das Schema)",
           "he": [],
-          "note": "Die Ausgabe nennt den im hebräischen Partizip vorausgesetzten Gegenstand des Lesens noch einmal."
+          "note": "Die Ausgabe nennt den im hebräischen Partizip vorausgesetzten Gegenstand des Lesens noch einmal.",
+          "displayAt": 32
         },
         {
           "de": "liest,",
@@ -3545,7 +3568,8 @@
         {
           "de": "MAN BEENDE ES",
           "he": [],
-          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht."
+          "note": "Vor עד verdeutlicht die Übersetzung, dass es nun um das Ende der zulässigen Lesezeit geht.",
+          "displayAt": 16
         },
         {
           "de": "BIS",
@@ -4286,7 +4310,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Konjunktion verdeutlicht die Gegenposition der Schule Hillels. בית steht hier ohne ו."
+          "note": "Die deutsche Konjunktion verdeutlicht die Gegenposition der Schule Hillels. בית steht hier ohne ו.",
+          "displayAt": 13
         },
         {
           "de": "lehrt:",
@@ -4317,7 +4342,8 @@
         {
           "de": "(nach Belieben)",
           "he": [],
-          "note": "Der Klammerzusatz erklärt nach seiner Weise nochmals als Freiheit der Haltung."
+          "note": "Der Klammerzusatz erklärt nach seiner Weise nochmals als Freiheit der Haltung.",
+          "displayAt": 19
         },
         {
           "de": "denn es heisst",
@@ -4328,7 +4354,8 @@
         {
           "de": "auch:",
           "he": [],
-          "note": "Die additive Hervorhebung verweist auf den zweiten Schriftbeleg."
+          "note": "Die additive Hervorhebung verweist auf den zweiten Schriftbeleg.",
+          "displayAt": 20
         },
         {
           "de": "»Wenn du",
@@ -4375,12 +4402,14 @@
         {
           "de": "denn",
           "he": [],
-          "note": "Denn ist hier eine deutsche Fragepartikel."
+          "note": "Denn ist hier eine deutsche Fragepartikel.",
+          "displayAt": 25
         },
         {
           "de": "»und",
           "he": [],
-          "note": "Der deutsche Zitatanfang enthält und. Bei Kaufmann steht hier בשכבך ohne ו."
+          "note": "Der deutsche Zitatanfang enthält und. Bei Kaufmann steht hier בשכבך ohne ו.",
+          "displayAt": 27
         },
         {
           "de": "wenn du dich niederlegst",
@@ -4403,7 +4432,8 @@
         {
           "de": "(dies will sagen)",
           "he": [],
-          "note": "Die Klammer führt die folgende Auslegung ausdrücklich als Erklärung ein."
+          "note": "Die Klammer führt die folgende Auslegung ausdrücklich als Erklärung ein.",
+          "displayAt": 29
         },
         {
           "de": "»zur Zeit,",
@@ -4507,7 +4537,8 @@
         {
           "de": "einst",
           "he": [],
-          "note": "Die Übersetzung führt Tarphons Bericht mit einer Zeitangabe ein."
+          "note": "Die Übersetzung führt Tarphons Bericht mit einer Zeitangabe ein.",
+          "displayAt": 44
         },
         {
           "de": "auf dem Wege,",
@@ -5202,7 +5233,8 @@
         {
           "de": "[DAS ŠEMA͑]",
           "he": [],
-          "note": "Das im Gebot vorausgesetzte Schema ist hier als Übersetzerzusatz in Klammern genannt."
+          "note": "Das im Gebot vorausgesetzte Schema ist hier als Übersetzerzusatz in Klammern genannt.",
+          "displayAt": 7
         },
         {
           "de": "ANGELEHNT,",
@@ -5309,7 +5341,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "Goldschmidt verdeutlicht mit ABER den Einwand in der Frage."
+          "note": "Goldschmidt verdeutlicht mit ABER den Einwand in der Frage.",
+          "displayAt": 25
         },
         {
           "de": "HEISST ES",
@@ -5414,7 +5447,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "EINST führt die Erzählung mit einer eigenen Zeitangabe ein."
+          "note": "EINST führt die Erzählung mit einer eigenen Zeitangabe ein.",
+          "displayAt": 44
         },
         {
           "de": "BEFAND",
@@ -5456,7 +5490,8 @@
         {
           "de": "DAS ŠEMA͑",
           "he": [],
-          "note": "Der Übersetzer nennt noch einmal den vorausgesetzten Gegenstand des Lesens."
+          "note": "Der Übersetzer nennt noch einmal den vorausgesetzten Gegenstand des Lesens.",
+          "displayAt": 48
         },
         {
           "de": "NACH DER ANSICHT",
@@ -5972,7 +6007,8 @@
         {
           "de": "(Benediktion).",
           "he": [],
-          "note": "Der Klammerzusatz ergänzt das zu lang und kurz gehörende Substantiv."
+          "note": "Der Klammerzusatz ergänzt das zu lang und kurz gehörende Substantiv.",
+          "displayAt": 15
         },
         {
           "de": "Wo",
@@ -6020,12 +6056,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satz verbindet die beiden parallelen Vorschriften durch und."
+          "note": "Der deutsche Satz verbindet die beiden parallelen Vorschriften durch und.",
+          "displayAt": 22
         },
         {
           "de": "wo",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 22
         },
         {
           "de": "eine kurze",
@@ -6036,7 +6074,8 @@
         {
           "de": "fest steht,",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 22
         },
         {
           "de": "ist keiner",
@@ -6059,7 +6098,8 @@
         {
           "de": "(wo festgesetzt ist)",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 26
         },
         {
           "de": "eine Schlussformel zu beten,",
@@ -6096,7 +6136,8 @@
         {
           "de": "wo",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 31
         },
         {
           "de": "aber",
@@ -6120,7 +6161,8 @@
         {
           "de": "sein soll,",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 32
         },
         {
           "de": "ist keiner",
@@ -6523,7 +6565,8 @@
         {
           "de": "SEGENSSPRUGH",
           "he": [],
-          "note": "Goldschmidt nennt den Segensspruch ausdrücklich. Kaufmann hat an dieser Stelle nur den Infinitiv להאריך (ausführlich sprechen). Die Schreibweise SEGENSSPRUGH steht so in der Quelle."
+          "note": "Goldschmidt nennt den Segensspruch ausdrücklich. Kaufmann hat an dieser Stelle nur den Infinitiv להאריך (ausführlich sprechen). Die Schreibweise SEGENSSPRUGH steht so in der Quelle.",
+          "displayAt": 18
         },
         {
           "de": "ANGEORDNET HABEN,",
@@ -6552,12 +6595,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Goldschmidt verbindet die beiden parallelen Fälle mit UND."
+          "note": "Goldschmidt verbindet die beiden parallelen Fälle mit UND.",
+          "displayAt": 22
         },
         {
           "de": "WO SIE",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 22
         },
         {
           "de": "EINEN KURZEN",
@@ -6568,7 +6613,8 @@
         {
           "de": "ANGEORDNET HABEN,",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 22
         },
         {
           "de": "DARF",
@@ -6591,7 +6637,8 @@
         {
           "de": "WO",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 26
         },
         {
           "de": "DIE SCHLUSSFORMEL ZU SPRECHEN,",
@@ -6614,7 +6661,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das deutsche Objektpronomen verweist auf die zuvor genannte Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix."
+          "note": "Das deutsche Objektpronomen verweist auf die zuvor genannte Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix.",
+          "displayAt": 30
         },
         {
           "de": "NICHT",
@@ -6633,7 +6681,8 @@
         {
           "de": "WO",
           "he": [],
-          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus."
+          "note": "Die deutsche Wiederholung führt die im hebräischen Parallelglied nur vorausgesetzte Voraussetzung nochmals aus.",
+          "displayAt": 31
         },
         {
           "de": "DIE SCHLUSSFORMEL",
@@ -6668,7 +6717,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das deutsche Objektpronomen verweist auf die Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix."
+          "note": "Das deutsche Objektpronomen verweist auf die Schlussformel. Der hebräische Infinitiv לחתום hat kein Objektsuffix.",
+          "displayAt": 35
         },
         {
           "de": "NICHT",
@@ -7133,7 +7183,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel.",
+          "displayAt": 3
         },
         {
           "de": "in der Nachtzeit.",
@@ -7242,7 +7293,8 @@
         {
           "de": "die Stelle",
           "he": [],
-          "note": "Die Übersetzung ergänzt den Gegenstand der Rezitation als Stelle."
+          "note": "Die Übersetzung ergänzt den Gegenstand der Rezitation als Stelle.",
+          "displayAt": 17
         },
         {
           "de": "vom Auszuge",
@@ -7259,7 +7311,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel.",
+          "displayAt": 19
         },
         {
           "de": "Nachts",
@@ -7276,7 +7329,8 @@
         {
           "de": "Pflicht sei,",
           "he": [],
-          "note": "Die Übersetzung bringt den im Streit vorausgesetzten Pflichtcharakter ausdrücklich zur Sprache."
+          "note": "Die Übersetzung bringt den im Streit vorausgesetzten Pflichtcharakter ausdrücklich zur Sprache.",
+          "displayAt": 16
         },
         {
           "de": "bis",
@@ -7312,7 +7366,8 @@
         {
           "de": "(Deut. 16,3)",
           "he": [],
-          "note": "Die Kapitel- und Versangabe benennt die Stelle des folgenden Zitats."
+          "note": "Die Kapitel- und Versangabe benennt die Stelle des folgenden Zitats.",
+          "displayAt": 24
         },
         {
           "de": "»Damit",
@@ -7383,7 +7438,8 @@
         {
           "de": "(würde bedeuten)",
           "he": [],
-          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu.",
+          "displayAt": 37
         },
         {
           "de": "»die Tage,«",
@@ -7416,7 +7472,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Auch verdeutlicht die Ausweitung des Merksatzes durch כל. Bei הלילות steht keine weitere additive Partikel."
+          "note": "Auch verdeutlicht die Ausweitung des Merksatzes durch כל. Bei הלילות steht keine weitere additive Partikel.",
+          "displayAt": 41
         },
         {
           "de": "die Nächte.",
@@ -7451,7 +7508,8 @@
         {
           "de": "würde bedeuten:",
           "he": [],
-          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu.",
+          "displayAt": 46
         },
         {
           "de": "Diese",
@@ -7967,7 +8025,8 @@
         {
           "de": "[AUCH]",
           "he": [],
-          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel.",
+          "displayAt": 3
         },
         {
           "de": "NACHTS.",
@@ -8047,7 +8106,8 @@
         {
           "de": "[MEINE ANSICHT]",
           "he": [],
-          "note": "Der Übersetzer nennt das Objekt des Durchsetzens ausdrücklich."
+          "note": "Der Übersetzer nennt das Objekt des Durchsetzens ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "NICHT",
@@ -8070,7 +8130,8 @@
         {
           "de": "DEN [ABSCHNITT VOM]",
           "he": [],
-          "note": "Der deutsche Ausdruck nennt den vorausgesetzten Schriftabschnitt, dessen Inhalt anschließend bezeichnet wird."
+          "note": "Der deutsche Ausdruck nennt den vorausgesetzten Schriftabschnitt, dessen Inhalt anschließend bezeichnet wird.",
+          "displayAt": 17
         },
         {
           "de": "AUSZUG",
@@ -8087,7 +8148,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel."
+          "note": "Auch verdeutlicht, dass die Verpflichtung über die Tageszeit hinausreicht. בלילות enthält die Nachtangabe ohne eigene additive Partikel.",
+          "displayAt": 19
         },
         {
           "de": "NACHTS",
@@ -8122,7 +8184,8 @@
         {
           "de": "KAM UND",
           "he": [],
-          "note": "Die Übersetzung führt Ben Zomas Auftreten ausdrücklich als Kommen ein."
+          "note": "Die Übersetzung führt Ben Zomas Auftreten ausdrücklich als Kommen ein.",
+          "displayAt": 21
         },
         {
           "de": "DIES AUS DER SCHRIFT DEUTETE.",
@@ -8212,7 +8275,8 @@
         {
           "de": "DAS SIND",
           "he": [],
-          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu.",
+          "displayAt": 37
         },
         {
           "de": "DIE TAGE,",
@@ -8241,7 +8305,8 @@
         {
           "de": "DAS SIND",
           "he": [],
-          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu.",
+          "displayAt": 41
         },
         {
           "de": "DIE NÄCHTE.",
@@ -8276,7 +8341,8 @@
         {
           "de": "DAS IST",
           "he": [],
-          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu."
+          "note": "Die deutsche Erklärung fügt zur nominalen Deutung des Zitats ein Prädikat hinzu.",
+          "displayAt": 46
         },
         {
           "de": "DIESE",

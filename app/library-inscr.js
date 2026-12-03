@@ -90,7 +90,7 @@ function create(host) {
     if (x.c === 'HLE') return { b: x.au, d: '„' + x.t + '“', w: BOOK + ', ' + t('S. {}', x.p), ic: '📚' };
     if (x.intro) return { b: x.c + ' ' + x.vol, d: x.t ? tr(x, 'site') + ': ' + tr(x, 't') : t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: '📖' };
     const id2 = x.c === 'JIWE' || x.c === 'IJO' ? x.c + ' ' + x.vol + ' ' + (x.sig || x.n) : x.c + ' ' + x.n; // IJO III: „Syr72“, „Cyp8“, „App23“  // CPJ: fortlaufende Nummern über alle Bände
-    if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
+    if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, tr(x, 'date'), x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
     return { b: id2, d: tr(x, 't'), w: [tr(x, 'site'), tr(x, 'date'), x.c === 'CPJ' ? t('Bd. {}', x.vol) : '', x.p ? t('S. {}', x.p) : ''].filter(Boolean).join(' · '), ic: x.c === 'CPJ' ? '📜' : '🪨' };
   }
   function head(id) {
@@ -182,11 +182,23 @@ function create(host) {
     const w = x.c === 'HLE' ? BOOK + (pg.length ? ', ' + t('S. {}', pg.join(', ')) : '') : x.intro ? `${x.c} ${x.vol}${pg.length ? ', ' + t('S. {}', pg.join(', ')) : ''}` : (o.w || '').split(' · ').filter(z => z !== (tr(x, 'site') || x.site)).join(' · ');
     return [w, here && here.length ? t('zitiert:') + ' ' + here.map(r => r[2]).join(' · ') : ''].filter(Boolean).map(esc).join(' · ');
   }
+  // Erwähnte Personen nach dem Namensregister der Edition (CIIP; IJO III: biblische Gestalten); lange Listen gekürzt, ganz im Tooltip
+  function pnLine(id) {
+    const x = insOf(id), pn = (en() && x.pn_en) || x.pn; if (!pn || !pn.length) return '';
+    const show = pn.slice(0, 6).join(', ') + (pn.length > 6 ? ' ' + t('und {} weitere', pn.length - 6) : '');
+    return `<span class="inPn" title="${esc(t('Personen laut Namensregister der Edition') + (pn.length > 6 ? ': ' + pn.join(', ') : ''))}">${esc(t('Personen:'))} ${esc(show)}</span>`;
+  }
   function onlineHtml(id) {
     const labels = { volume:'Editionsband / Vorschau (Zugang ggf. erforderlich)', digital:'Digitale Edition / Datensatz', museum:'Museum / digitalisierte Sammlung', preview:'Verlagsleseprobe (Auszug)' };
-    const links = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
-    if (!links.length) return '';
-    return ` <details class="inSources anInfo"><summary title="${esc(t('Online-Quellen und Editionen'))}" aria-label="${esc(t('Online-Quellen und Editionen'))}">ⓘ</summary><ul>${links.map(x => `<li><a class="inExt" href="${esc(x.url)}" data-in-url="${esc(x.url)}">${esc(x.label)} ↗</a> <small class="muted">· ${esc(t(labels[x.kind]))}</small></li>`).join('')}</ul></details>`;
+    const all = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
+    // Lesetexte (digitale Editionen, Leseproben) als eigener 📖-Knopf wie bei ANET; ⓘ behält Band und Museum
+    const read = all.filter(x => x.kind === 'digital' || x.kind === 'preview'), links = all.filter(x => !read.includes(x));
+    const head = x => x.kind === 'preview' ? t('Leseprobe') : x.label.split(' · ')[0];
+    const dup = h => read.filter(x => head(x) === h).length > 1;
+    const reads = read.map(x => { const h = head(x), n = dup(h) && x.kind !== 'preview' ? ' ' + (x.label.split(' · ')[1] || '') : '';
+      return ` <a class="inExt anRead" href="${esc(x.url)}" data-in-url="${esc(x.url)}" title="${esc(x.label + ' · ' + t(labels[x.kind]))}">📖 ${esc(h + n)}</a>`; }).join('');
+    if (!links.length) return reads;
+    return reads + ` <details class="inSources anInfo"><summary title="${esc(t('Online-Quellen und Editionen'))}" aria-label="${esc(t('Online-Quellen und Editionen'))}">ⓘ</summary><ul>${links.map(x => `<li><a class="inExt" href="${esc(x.url)}" data-in-url="${esc(x.url)}">${esc(x.label)} ↗</a> <small class="muted">· ${esc(t(labels[x.kind]))}</small></li>`).join('')}</ul></details>`;
   }
   // weitere Stellen derselben Inschrift: zugeklappt, rabbinische zuerst
   function moreHtml(id, here) {
@@ -201,11 +213,11 @@ function create(host) {
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
-      + `<div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
+      + `<div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, here, pg), pnLine(id), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
   }
   const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
     return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t(CORP[k.split(' ')[0]] || '') + ' – ' + t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : abbr(k)).join(', ')}`; };
-  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
+  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, ...(x.pn || []), ...(x.pn_en || []), x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
     const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();
@@ -261,6 +273,20 @@ function create(host) {
     const v = rowVerse(label), active=new Set(v==null?[]:hits(book(),secChap(),v).map(h=>data().refs[h.i][1]));
     host.$$('#inBody .inE').forEach(el => el.classList.toggle('cur',active.has(el.dataset.id)));
   }
+  // Für die Gliederung: Zahl der Inschriften, deren Edition Verse dieses Abschnitts nennt (spans wie in der Gliederung)
+  window.__inscrCountFor = (title, spans) => {
+    if (!spans?.length) return 0;
+    if (!data()) { load().then(() => window.dispatchEvent(new Event('safran:olcounts'))).catch(() => {}); return null; }
+    const xs = index().get(normBook(title)); if (!xs) return 0;
+    const ids = new Set();
+    for (const { p, i } of xs) {
+      if (p.node || p.jt || !/^\d+$/.test(p.a)) continue;
+      const c = +p.a, a = c * 10000 + (p.b ?? 0), b = c * 10000 + (p.b == null ? 9999 : p.b2);
+      if (spans.some(([lo, hi]) => a <= hi && b >= lo)) ids.add(data().refs[i][1]);
+    }
+    return ids.size;
+  };
+  window.__inscrOpen = () => { if ($('#inscrPanel').hidden) open(); };
   function open() { syncButton(); if (!available() || !bookHas()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#inscrPanel').hidden) { if (!bookHas()) catalog = true; render(); } markRows(); }
   if ($('#inscrPanel')) {

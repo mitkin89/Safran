@@ -1141,6 +1141,7 @@
   // reader-module:word-cards
   const wordCardsUI = window.LibraryWordCards.create({
     concordanceCoverageHtml,
+    syntaxSection: context => wordPopupUI.syntaxSection(context),
     openCorpusRef(hit,mode){
       const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version));
       if(!entry)return;
@@ -1192,6 +1193,10 @@
   // end-reader-module:word-cards
 
   const mishnahMorphUI=window.LibraryMishnahMorph.create({
+    openWordCard:(head,source)=>wordCardsUI.openCorpusForms(head,false,'card',null,source),
+    openPassage(rel,chapter,mishnah){
+      if(view?.selected.has(rel))return loadView({sectionPath:[chapter-1],rowLabel:String(mishnah)});
+    },
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
     openDict:(...args)=>openDict(...args),closeOther:()=>wordPopupUI.close(),
     openExternal:url=>window.api.openExternal(url),
@@ -2763,6 +2768,7 @@
   let lemByCons = null;
   const consOf = s => String(s).replace(/[^\u05D0-\u05EA]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
   function lemIdsFor(head) {
+    if(!window.OSHB_LEMMAS)return null;
     if (!lemByCons) { lemByCons = new Map(); for (const [id, v] of Object.entries(window.OSHB_LEMMAS || {})) { const k = consOf(v[0]); if (k) { if (!lemByCons.has(k)) lemByCons.set(k, []); lemByCons.get(k).push(id); } } }
     for (const tok of String(head).split(/[·,;/\s]+/)) { if (!/[\u05D0-\u05EA]/.test(tok)) continue; const ids = lemByCons.get(consOf(tok)); if (ids) return ids; }
     return null;

@@ -24,7 +24,7 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  assert.equal(total,D.coverage.words);
  const known={ch:1,m:1,i:1};
  // A tempting biblical gloss in a globally loaded lexicon must remain unavailable here.
- await js("{const id=window.MISHNAH_MORPH_DATA.sources['Mishnah Berakhot'].chapters[0][0][1];window.mhmMeaningFixture={id,form:window.MISHNAH_MORPH_DATA.forms[id],lexicon:window.OSHB_LEMMAS};window.OSHB_LEMMAS={tempting:['עַיִן','BIBLICAL ONLY GLOSS','NUR BIBLISCHER GLOSS']};window.MISHNAH_MORPH_DATA.forms[id]={...window.mhmMeaningFixture.form,analyses:[{lemma:'עין',morph:'HNcbsa',rules:[]}]};}");
+ await js("{const id=window.MISHNAH_MORPH_DATA.sources['Mishnah Berakhot'].chapters[0][0][1];window.mhmMeaningFixture={id,form:window.MISHNAH_MORPH_DATA.forms[id],lexicon:window.OSHB_LEMMAS};window.OSHB_LEMMAS={tempting:['אֲחַשְׁדַּרְפָּן','BIBLICAL ONLY GLOSS','NUR BIBLISCHER GLOSS']};window.MISHNAH_MORPH_DATA.forms[id]={...window.mhmMeaningFixture.form,analyses:[{lemma:'אחשדרפן',morph:'HNcbsa',rules:[]}]};}");
  await word(known);
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-meaning')?.textContent.includes('Noch keine Kurzbedeutung')&&!document.querySelector('#mishnahMorphPopup').textContent.includes('BIBLISCH')"),'no biblical fallback even when that lexicon is globally loaded');
  await js("window.MISHNAH_MORPH_DATA.forms[window.mhmMeaningFixture.id]=window.mhmMeaningFixture.form;window.OSHB_LEMMAS=window.mhmMeaningFixture.lexicon");

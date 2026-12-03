@@ -3,7 +3,7 @@
 // remain confined to its original source positions.
 const fs=require('node:fs'),path=require('node:path');
 const M=require('../../mishnah-morph'),B=require('./build.cjs'),ber=require('../../mishnah-morph-data');
-const root=path.resolve(__dirname,'../..'),manifest=require('../../bundled/manifest.json');
+const root=path.resolve(__dirname,'../..'),manifest=require('../../tools/kaufmann/reference/manifest.json');
 // Mishnah lexical candidates must not be imported from biblical dictionaries or OSHB.
 B.rules['zeraim-lexical']={label:'Lexikalischer Vorschlag für Seder Seraim',refs:['Safran: redaktionelle Grundformen und Flexionskandidaten; Segal §§281, 367–383; Pérez Fernández Units 10–13; Kontextprüfung bleibt erforderlich','Jastrow (Safran d895bc1c727b): ausgewählte Lemmata und Genusangaben, siehe zeraim-review.md','Ma’agarim: gezielte Lemma-/Stammprüfungen, siehe zeraim-maagarim-review.json; keine vollständige Kontextvalidierung']};
 B.rules['rabbinic-dictionary']={label:'Rabbinische Wörterbücher: redaktionell ausgewerteter Beleg',refs:['Jastrow, Levy und Krauss in Safran; konkrete Artikel und Entscheidungen in zeraim-dictionary-decisions.json; Flexion und Satzkontext getrennt beurteilt']};
@@ -22,7 +22,7 @@ const forms=structuredClone(ber.forms),sources=structuredClone(ber.sources),byKe
 for(let i=0;i<forms.length;i++)if(!byKey.has(forms[i].key))byKey.set(forms[i].key,i);
 for(const title of M.titles){
  const e=manifest.items.find(e=>e.title===title&&e.versionTitle===B.version);if(!e)throw Error('Missing Kaufmann source '+title);
- const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel))),statuses={candidate:0,ambiguous:0,partial:0,unresolved:0};let words=0;
+ const doc=JSON.parse(fs.readFileSync(path.join(root,'tools/kaufmann/reference',e.rel))),statuses={candidate:0,ambiguous:0,partial:0,unresolved:0};let words=0;
  if(title!=='Mishnah Berakhot'){
   const chapters=doc.text.map((ch,c)=>ch.map((html,m)=>M.tokens(B.main(html)).map((t,i)=>{
    // Never transfer a Berakhot context-specific analysis by its spelling.

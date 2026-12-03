@@ -7,14 +7,20 @@ const catalog=load('mishnah-german-catalog.js').MISHNAH_GERMAN_CATALOG,books=new
 const files=['reviewed-prefixes.json',...fs.readdirSync(__dirname).filter(n=>/^context-review-.*\.json$/.test(n)).sort()];
 const tcCatalog=load('mishnah-textcrit-catalog.js').MISHNAH_TEXTCRIT_CATALOG,sourceBooks=new Map();
 let count=0;
+function kaufmann(title){
+ if(!sourceBooks.has(title)){
+  const data=load(tcCatalog[title].file);
+  sourceBooks.set(title,data.MISHNAH_TEXTCRIT||data.MISHNAH_TEXTCRIT_BOOKS[title]);
+ }
+ return sourceBooks.get(title).witnesses.K;
+}
 for(const file of files)for(const review of JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8'))){
  if(!books.has(review.title))books.set(review.title,load(catalog[review.title].file).MISHNAH_GERMAN_BOOKS[review.title]);
  const book=books.get(review.title),unit=book.versions[review.version].units[review.ref];
  if(sha(JSON.stringify(unit.he))!==review.sourceHashes.heWordsSha256||sha(unit.text)!==review.sourceHashes.germanMainTextSha256)throw Error('Stale context review: '+file+' '+review.title+' '+review.ref);
  if(!review.fullUnit)continue;
  for(const [ref,source]of Object.entries(review.crossUnitSources||{})){
-  if(!sourceBooks.has(review.title)){const w=load(tcCatalog[review.title].file);sourceBooks.set(review.title,w.MISHNAH_TEXTCRIT||w.MISHNAH_TEXTCRIT_BOOKS[review.title]);}
-  const actual=sourceBooks.get(review.title).witnesses.K.units[ref]?.words.map(w=>w.text);
+  const actual=kaufmann(review.title).units[ref]?.words.map(w=>w.text);
   if(!actual||JSON.stringify(actual)!==JSON.stringify(source.he)||sha(JSON.stringify(actual))!==source.heWordsSha256)throw Error('Stale cross-unit source: '+review.title+' '+ref);
   book.crossUnitSources??={};if(book.crossUnitSources[ref]&&book.crossUnitSources[ref].heWordsSha256!==source.heWordsSha256)throw Error('Conflicting cross-unit source');book.crossUnitSources[ref]=source;
  }
@@ -37,6 +43,12 @@ for(const file of files)for(const review of JSON.parse(fs.readFileSync(path.join
  for(const g of [...groups,...alignment.unrenderedHebrew||[]]){
   const he=g.heRef&&g.heRef!==review.ref?review.crossUnitSources?.[g.heRef]?.he:unit.he;
   if(!he)throw Error('Unbound cross-unit anchor');
+  if(g.displayAt!==undefined&&(
+   (g.displayAt!==null&&(!Number.isInteger(g.displayAt)||g.displayAt<0||g.displayAt>=he.length))||
+   g.he.length||g.candidateHe?.length||g.status!=='reviewed'||!g.de||
+   (g.displayAt===null&&(!g.note?.trim()||!/[\p{L}\p{N}]/u.test(g.de)))
+  ))
+   throw Error('Invalid display position for German addition: '+review.title+' '+review.ref);
   for(const i of [...g.he,...g.candidateHe||[]])if(!Number.isInteger(i)||i<0||i>=he.length)throw Error('Invalid review word index: '+review.title+' '+review.ref);
  }
  unit.groups=groups;
@@ -48,6 +60,20 @@ for(const file of files)for(const review of JSON.parse(fs.readFileSync(path.join
   unit.wordReview={...record,sourceHashes:review.sourceHashes};
  }else delete unit.wordReview;
  count++;
+}
+const {applyReviewedSpans}=require('./apply-reviewed-spans.cjs');
+const partial=require('./reviewed-spans-tahorot.json'),seenPartial=new Set();
+for(const review of partial.units){
+ if(!books.has(review.title))books.set(review.title,load(catalog[review.title].file).MISHNAH_GERMAN_BOOKS[review.title]);
+ const book=books.get(review.title),version=book.versions[review.version],unit=version.units[review.ref];
+ const key=[review.title,review.version,review.ref].join('|');
+ if(seenPartial.has(key))throw Error('Duplicate partial review: '+key);
+ seenPartial.add(key);
+ const witness=kaufmann(review.title),actualWords=witness.units[review.ref]?.words.map(w=>w.text);
+ if(!partial.reviewer||!partial.reviewedOn||!review.spans.length||book.witnessSha256!==review.witnessSha256||witness.sha256!==review.witnessSha256||
+  JSON.stringify(actualWords)!==JSON.stringify(unit.he)||version.textHash!==review.editionTextHash||
+  sha(JSON.stringify(unit.he))!==review.sourceHashes.heWordsSha256||sha(unit.text)!==review.sourceHashes.germanMainTextSha256)throw Error('Stale partial review: '+review.title+' '+review.ref);
+ unit.groups=applyReviewedSpans(unit,review.spans);
 }
 for(const [title,book] of books){
  book.method='Position-aware lexical candidates with explicitly source-bound context reviews; group status is authoritative.';

@@ -18,7 +18,15 @@ for(const b of books)for(const[k,v]of Object.entries(b.versions||{}))for(const u
 const count=text=>{const re=/\p{L}+/gu;let m;while((m=re.exec(text))){const w=m[0];if(w.length>1&&w===w.toUpperCase())continue;const before=text.slice(0,m.index).trimEnd();if(initial(before))continue;const l=w.toLowerCase(),M=w[0]!==w[0].toLowerCase()?cap:low;M.set(l,(M.get(l)||0)+1);}};
 const walk=x=>typeof x==='string'?count(x.replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/g,' ')):Array.isArray(x)?x.forEach(walk):null;
 const own=path.join(root,'bundled','own');
-for(const t of fs.readdirSync(own)){const d=path.join(own,t,'de');if(!fs.existsSync(d))continue;for(const f of fs.readdirSync(d)){if(/Goldschmidt/.test(f)&&/^Mishnah /.test(t))continue;try{walk(JSON.parse(fs.readFileSync(path.join(d,f),'utf8')).text);}catch{}}}
+const mishnahGoldschmidtFiles=new Set(books.map(book=>book.versions.goldschmidt?.rel).filter(Boolean));
+for(const title of fs.readdirSync(own)){
+ const directory=path.join(own,title,'de');
+ if(!fs.existsSync(directory))continue;
+ for(const filename of fs.readdirSync(directory)){
+  if(mishnahGoldschmidtFiles.has(['own',title,'de',filename].join('/')))continue;
+  try{walk(JSON.parse(fs.readFileSync(path.join(directory,filename),'utf8')).text);}catch{}
+ }
+}
 const NOUN=/(ung|ungen|heit|heiten|keit|keiten|schaft|schaften|tum|tümer|nis|nisse|nissen|ling|linge|ion|ionen|tät|täten|chen|lein|ei|eien)$/;
 const nouns=[],unseen=[];
 for(const l of [...gold].sort()){const c=cap.get(l)||0,o=low.get(l)||0;if(c||o){if(c>o)nouns.push(l);}else{unseen.push(l);let head=null;for(let i=1;i<=l.length-4&&!head;i++){const t=l.slice(i);if((cap.get(t)||0)+(low.get(t)||0)>=2)head=t;}const pre=head&&l.slice(0,l.length-head.length),preNoun=pre&&pre.length>=4&&(cap.get(pre)||0)>(low.get(pre)||0);if(head?(cap.get(head)||0)>(low.get(head)||0)||preNoun&&(cap.get(head)||0)>0:NOUN.test(l)&&l.length>4)nouns.push(l);}}

@@ -152,6 +152,10 @@ for r in records:
    assert actual==source['he'] and hashlib.sha256(json.dumps(actual,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()==source['heWordsSha256'],'Cross-unit source changed'
   for g in alignment['groups']+alignment.get('unrenderedHebrew',[]):
    target=review['crossUnitSources'][g['heRef']]['he'] if g.get('heRef',r['ref'])!=r['ref'] else hs
+   if 'displayAt' in g:
+    position=g['displayAt']
+    valid_position=(bool(g.get('note','').strip()) and any(c.isalnum() for c in g.get('de',''))) if position is None else type(position) is int and 0<=position<len(target)
+    assert valid_position and g.get('de') and not g['he'] and not g.get('candidateHe') and g.get('status','reviewed')=='reviewed','Invalid display position for German addition'
    assert all(type(i) is int and 0<=i<len(target) for i in g['he']+g.get('candidateHe',[])),'Invalid review word index'
   for g in alignment['groups']:
    assert not review.get('fullUnit') or g.get('status','reviewed') in ['reviewed','uncertain'],'Unchecked group in complete review'
@@ -193,3 +197,7 @@ for b in corpus:
  (OUT/(b['slug']+'.js')).write_text('window.MISHNAH_GERMAN_BOOKS=window.MISHNAH_GERMAN_BOOKS||{};window.MISHNAH_GERMAN_BOOKS['+json.dumps(b['title'])+']='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n')
 (ROOT/'mishnah-german-catalog.js').write_text('window.MISHNAH_GERMAN_CATALOG='+json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+';\n')
 (P/'coverage.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));(P/'lexicon.json').write_text(json.dumps(SEEDS,ensure_ascii=False,indent=2));print(json.dumps(summary),flush=True)
+
+if not APPEND:
+ import subprocess
+ subprocess.run(['node',str(P/'apply-context-reviews.cjs')],check=True)

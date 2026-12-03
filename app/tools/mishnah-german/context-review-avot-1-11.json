@@ -160,6 +160,171 @@
         ]
       }
     ],
-    "unrenderedHebrew": []
+    "unrenderedHebrew": [],
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-03",
+      "editionTextHash": "a6167579f5d079a6aaa646a94c89c8fabf75cc0a524e283d493b95ee5baf0875",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "Abtaljon",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "spricht:",
+          "he": [
+            1
+          ],
+          "note": "או׳ ist die abgekürzte Redeformel."
+        },
+        {
+          "de": "Ihr Weisen,",
+          "he": [
+            2
+          ],
+          "note": "חכמ׳ ist die verkürzte Anrede an die Weisen."
+        },
+        {
+          "de": "seid vorsichtig",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "in euren Worten;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "vielleicht",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "verschuldet ihr",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "die Strafe der",
+          "he": [
+            7
+          ],
+          "note": "Das Nomen חובת bezeichnet die Haftung für die Straffolge."
+        },
+        {
+          "de": "Verbannung,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "und ihr werdet",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "nach einem Orte",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "schlechten",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "Wassers",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "verbannt;",
+          "he": [
+            9
+          ],
+          "note": "„Verbannt“ ergänzt das zuvor genannte Hilfsverb „werdet“."
+        },
+        {
+          "de": "die Schüler,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "die",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "euch",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "nachziehen,",
+          "he": [
+            15
+          ],
+          "note": "Das verbale Ziehen steht bei הבאים, die Richtung „nach“ liegt im folgenden אחריכם."
+        },
+        {
+          "de": "trinken",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "(davon)",
+          "he": [],
+          "note": "Der Rückbezug auf das schlechte Wasser ist im Deutschen ergänzt."
+        },
+        {
+          "de": "und sterben.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "Die Folge wäre, dass",
+          "he": [
+            18
+          ],
+          "note": "Deutsche Ergebnisformel im Geltungsbereich von שמא."
+        },
+        {
+          "de": "der Name",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "Gottes",
+          "he": [
+            20
+          ],
+          "note": "Der Himmel steht in der Name-Gottes-Formel für Gott."
+        },
+        {
+          "de": "entheiligt würde.",
+          "he": [
+            21
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
   }
 ]

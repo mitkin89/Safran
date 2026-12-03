@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'../..'),M=require('../../mishnah-morph'),B=require('../../bavli-core'),R=require('../../reader'),AutoRef=require('../../autoref'),{stripHtml}=require('../../lib');
 const version="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",title='Mishnah Berakhot',rules=require('./rules.json');
-const e=require('../../bundled/manifest.json').items.find(e=>e.title===title&&e.versionTitle===version),doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',e.rel))),seed=require('../../bavli-morph');
+const e=require('../../tools/kaufmann/reference/manifest.json').items.find(e=>e.title===title&&e.versionTitle===version),doc=JSON.parse(fs.readFileSync(path.join(root,'tools/kaufmann/reference',e.rel))),seed=require('../../bavli-morph');
 const hash=v=>crypto.createHash('sha256').update(typeof v==='string'?v:JSON.stringify(v)).digest('hex');
 const main=s=>stripHtml(AutoRef.link(R.splitFootnotes(s).main,{last:''}).replace(/<a\b[^>]*class="aref"[^>]*>[\s\S]*?<\/a>/gi,' ').replace(/<small\b[^>]*>[\s\S]*?<\/small>/gi,' ').replace(/<sup\b[^>]*>[\s\S]*?<\/sup>/gi,' ').replace(/<br\s*\/?\s*>/gi,'\n')).replace(/&#(x[0-9a-f]+|\d+);/gi,(_,n)=>String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):+n));
 const lex=new Map();

@@ -16,10 +16,10 @@ MANUAL={'להכחיך','שהסריס','שלזכרים','המקולקלת','שי�
 MANUAL_UNITS={'S07326.2.2.2.2'}  # מותר להכחיך: two overwrite chains in one word
 def sk(s):return re.sub('[וי]','',re.sub('[^א-ת]','',s).translate(FIN))
 def lexicon():
-    m=json.loads((build.ROOT/'bundled/manifest.json').read_text())['items'];out=collections.Counter()
+    m=json.loads((build.ROOT/'tools/kaufmann/reference/manifest.json').read_text())['items'];out=collections.Counter()
     for e in m:
         if e.get('versionTitle')=="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri":
-            d=json.loads((build.ROOT/'bundled'/e['rel']).read_text())
+            d=json.loads((build.ROOT/'tools/kaufmann/reference'/e['rel']).read_text())
             for ch in d['text']:
                 for seg in ch:
                     for w in re.findall(r'[א-ת֑-ׇ]+',re.sub('<[^>]+>',' ',seg)):out[sk(w)]+=1

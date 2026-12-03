@@ -48,6 +48,12 @@ module.exports = function setup({profile, handlers}) {
     await js("document.querySelector('nav [data-tab=read]').click();document.querySelector('#olBtn').click()");
     await waitFor("!document.querySelector('#outlinePanel').hidden && document.querySelector('#olBody .olp')", 'Echte Genesis-Gliederung');
     assert(await js("document.querySelector('#olBody').textContent.includes('Weltschöpfung')"));
+    // Zähler für ANET (🏛) und Inschriften (🪨) je Abschnitt; Klick öffnet die Leiste
+    await waitFor("document.querySelector('#olBody .olanet') && document.querySelector('#olBody .olinscr')",'Gliederung mit 🏛- und 🪨-Zählern');
+    await js("document.querySelector('#olBody .olanet').click()");
+    await waitFor("!document.querySelector('#anetPanel').hidden",'Klick auf 🏛 öffnet die ANET-Leiste');
+    await js("document.querySelector('#anetPanel').hidden=true;document.querySelector('#olBtn').click()");
+    await waitFor("!document.querySelector('#outlinePanel').hidden && document.querySelector('#olBody .olp')", 'Gliederung wieder offen');
     assert.equal(await js("Boolean(document.querySelector('#olSearchForm select'))"), false);
     assert.equal(await js("Boolean(document.querySelector('#sOutline [data-so=kind]'))"), true);
     assert(await js(`(() => {
