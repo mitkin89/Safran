@@ -37,6 +37,7 @@ window.PORTRAITS = [
   { match: 'Targum Onkelos', img: 'onkelos.jpg', name: 'Targum Onkelos – mikrographische Figur in einer Pentateuch-Handschrift' },
   { match: 'Kaufmann A50', img: 'kaufmann.jpg', name: 'Handschrift Kaufmann A50 (Budapest, 11./12. Jh.)' },
   { match: 'Cambridge Add. 470.1', img: 'cambridge.jpg', name: 'Handschrift Cambridge Add. 470.1' },
+  { match: 'Parma, de Rossi 138', img: 'parma.jpg', name: 'Handschrift Parma, de Rossi 138' },
   { match: 'Aleppo', img: 'aleppo.jpg', name: 'Aleppo-Kodex (10. Jh.)' },
   { match: 'Leningrad', img: 'leningrad.jpg', name: 'Leningrader Kodex (1008/09), Teppichseite' },
   { match: 'Qumran', img: 'qumran.jpg', name: 'Schriftrolle vom Toten Meer (Qumran)' },
