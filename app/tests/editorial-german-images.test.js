@@ -28,7 +28,10 @@ test('all 419 German files retain every original image; note and shape changes a
   d.footnotes+=f.footnotes_delta;d.footnote_markers+=f.footnote_markers_delta;delta.set(f.source_file,d);
  }
  const extended={'Herxheimer on Psalms':20,'Philippson on Hosea':2,'Philippson on I Chronicles':19,'Philippson on I Kings':1,'Philippson on Proverbs':2,'Philippson on Zechariah':2};
- const manifest=read('bundled/manifest.json').items.filter(i=>i.kind==='de');assert.equal(manifest.length,420); // 419 geprüfte Texte + Löw, Flora der Juden (nach dem Audit hinzugekommen)
+ const manifest=read('bundled/manifest.json').items.filter(i=>i.kind==='de');
+ const newGold=manifest.filter(i=>i.title.startsWith('Mishnah ')&&i.versionTitle==='Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');assert.equal(newGold.length,10);
+ assert.equal(manifest.filter(i=>!i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')&&!newGold.includes(i)).length,420); // Original audited collection plus Löw; both new Mishnah editions are checked separately.
+ assert.equal(manifest.filter(i=>i.versionTitle.startsWith('Mischnajot mit deutscher Übersetzung')).length,63);
  let total=0;
  for(const original of before.texts){
   const d=read(original.source),texts=[...leaves(d.text)],adjust=delta.get(original.source)||{footnotes:0,footnote_markers:0};

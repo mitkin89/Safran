@@ -1,0 +1,243 @@
+{
+  "source": "https://eupt.uni-goettingen.de/Korpus.html",
+  "checked": "2026-12-02",
+  "sha256": "267376d25697b60c1f78aec7ada539765510e7d1efa5149db50a6652f6788887",
+  "policy": "Only inventory, excavation identifiers and findspot facts; no literary texts copied. Exact RS or KTU matching, retaining original map uncertainty.",
+  "records": [
+    {
+      "excavation": "RS 24.257",
+      "inventory": "DO 6599",
+      "ktu": "KTU 1.113",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.257",
+      "identities": [
+        "tuat T0176"
+      ]
+    },
+    {
+      "excavation": "RS 24.244",
+      "inventory": "DO 6587",
+      "ktu": "KTU 1.100",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.244",
+      "identities": [
+        "tuat T0349",
+        "cos 1.94"
+      ]
+    },
+    {
+      "excavation": "RS 34.126",
+      "inventory": "M 849",
+      "ktu": "KTU 1.161",
+      "provenience": "Ras Shamra > Rubble pile",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2034.126",
+      "identities": [
+        "tuat T1829",
+        "cos 1.105"
+      ]
+    },
+    {
+      "excavation": "RS 22.225",
+      "inventory": "DO 5796",
+      "ktu": "KTU 1.96",
+      "provenience": "Ras Shamra > City South > Other Spots",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2022.225",
+      "identities": [
+        "tuat T1831"
+      ]
+    },
+    {
+      "excavation": "RS 24.251 + RS 24.251 + 24.262 + 24.265 A + 24.267 + 24.275",
+      "inventory": "DO 6593",
+      "ktu": "KTU 1.107",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.251",
+      "identities": [
+        "tuat T1832"
+      ]
+    },
+    {
+      "excavation": "RS 92.2014",
+      "inventory": "DO 7791",
+      "ktu": "KTU 1.178",
+      "provenience": "Ras Shamra > Ugarit > South Center",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2092.2014",
+      "identities": [
+        "tuat T1833",
+        "cos 1.100"
+      ]
+    },
+    {
+      "excavation": "RS 24.272",
+      "inventory": "DO 6609",
+      "ktu": "KTU 1.124",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.272",
+      "identities": [
+        "tuat T2108"
+      ]
+    },
+    {
+      "excavation": "RS 4.474",
+      "inventory": "M3331 M3331 = A2710 (AO 17.315)",
+      "ktu": "KTU 1.65",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%204.474",
+      "identities": [
+        "tuat T2640"
+      ]
+    },
+    {
+      "excavation": "RS 24.266",
+      "inventory": "DO 6605",
+      "ktu": "KTU 1.119",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.266",
+      "identities": [
+        "tuat T2643",
+        "cos 1.88"
+      ]
+    },
+    {
+      "excavation": "RS 24.252",
+      "inventory": "DO 6594",
+      "ktu": "KTU 1.108",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.252",
+      "identities": [
+        "tuat T2644"
+      ]
+    },
+    {
+      "excavation": "RS 3.322 + 3.349 + 3.366",
+      "inventory": "AO 17.323",
+      "ktu": "KTU 1.19",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.322",
+      "identities": [
+        "tuat T2806",
+        "cos 1.103"
+      ]
+    },
+    {
+      "excavation": "RS 2.[004]",
+      "inventory": "AO 17.324",
+      "ktu": "KTU 1.17",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B004%5D",
+      "identities": [
+        "cos 1.103"
+      ]
+    },
+    {
+      "excavation": "RS 3.340",
+      "inventory": "AO 17.325 AO 17.325 (En dépôt au British Museum: L84)",
+      "ktu": "KTU 1.18",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.340",
+      "identities": [
+        "cos 1.103"
+      ]
+    },
+    {
+      "excavation": "RS 2.[003] + RS 2.[003] + 3.324 + 3.344 + 3.414",
+      "inventory": "M8218 M8218 = A2750 (AO 17.190)",
+      "ktu": "KTU 1.14",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B003%5D",
+      "identities": [
+        "cos 1.102"
+      ]
+    },
+    {
+      "excavation": "RS 3.343 + 3.345",
+      "inventory": "M8227 M8227 = A2752 (AO 17.327)",
+      "ktu": "KTU 1.15",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.343",
+      "identities": [
+        "cos 1.102"
+      ]
+    },
+    {
+      "excavation": "RS 3.325 + 3.342 + 3.408",
+      "inventory": "M3392 M3392 = A2751 (AO 17.326)",
+      "ktu": "KTU 1.16",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.325",
+      "identities": [
+        "cos 1.102"
+      ]
+    },
+    {
+      "excavation": "RS 3.361",
+      "inventory": "AO 16.643",
+      "ktu": "KTU 1.1",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.361",
+      "identities": [
+        "cos 1.86"
+      ]
+    },
+    {
+      "excavation": "RS 3.367 (+) 3.346",
+      "inventory": "AO 16.640 (+) 16.640 bis",
+      "ktu": "KTU 1.2",
+      "provenience": "Ras Shamra > Acropolis > House of the High PriestRS 3.367RS 3.346",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%203.367%20%28%2B%29%203.346",
+      "identities": [
+        "cos 1.86"
+      ]
+    },
+    {
+      "excavation": "RS 2.[008] + 3.341 + 3.347",
+      "inventory": "M8221 M8221 = A2777 (AO 16.637)",
+      "ktu": "KTU 1.4",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B008%5D",
+      "identities": [
+        "cos 1.86"
+      ]
+    },
+    {
+      "excavation": "RS 2.[022] + 3.[565]",
+      "inventory": "AO 16.641 + 16.642",
+      "ktu": "KTU 1.5",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B022%5D",
+      "identities": [
+        "cos 1.86"
+      ]
+    },
+    {
+      "excavation": "RS 2.[009] + 5.155",
+      "inventory": "AO 16.636",
+      "ktu": "KTU 1.6",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.%5B009%5D",
+      "identities": [
+        "cos 1.86"
+      ]
+    },
+    {
+      "excavation": "RS 2.002",
+      "inventory": "AO 17.189",
+      "ktu": "KTU 1.23",
+      "provenience": "Ras Shamra > Acropolis > House of the High Priest",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%202.002",
+      "identities": [
+        "cos 1.87"
+      ]
+    },
+    {
+      "excavation": "RS 24.258",
+      "inventory": "DO 6600",
+      "ktu": "KTU 1.114",
+      "provenience": "Ras Shamra > South Acropolis > Tablet Cella",
+      "url": "https://eupt.uni-goettingen.de/Korpus.html#:~:text=RS%2024.258",
+      "identities": [
+        "cos 1.97"
+      ]
+    }
+  ]
+}

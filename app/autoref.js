@@ -62,10 +62,40 @@ Object.entries({ 'schel': 'Proverbs', 'sprch': 'Proverbs', 'sprchw': 'Proverbs',
   'levitic': 'Leviticus', 'deuteron': 'Deuteronomy', 'deuteronom': 'Deuteronomy', 'deuteronomium': 'Deuteronomy', 'deutron': 'Deuteronomy', 'numeri': 'Numbers', 'thren': 'Lamentations',
   '1 reg': 'I Kings', '2 reg': 'II Kings', 'i reg': 'I Kings', 'ii reg': 'II Kings', '1 sch': 'I Samuel', '2 sch': 'II Samuel',
   // Apokryphen und Pseudepigraphen (eigene Texte in Safran)
+  'jub': 'Book of Jubilees', 'jubil': 'Book of Jubilees', 'jubilees': 'Book of Jubilees', 'jubiläen': 'Book of Jubilees', 'sib or': 'Die Sibyllinischen Orakel', 'sib. or': 'Die Sibyllinischen Orakel', 'sib.or': 'Die Sibyllinischen Orakel', 'or sib': 'Die Sibyllinischen Orakel', 'sib': 'Die Sibyllinischen Orakel',
+  '1 en': 'Das Buch Henoch', '1 enoch': 'Das Buch Henoch', 'i en': 'Das Buch Henoch', 'i enoch': 'Das Buch Henoch', 'äth hen': 'Das Buch Henoch',
   'weish': 'The Wisdom of Solomon', 'tob': 'Book of Tobit', 'sir': 'Ben Sira', 'bar': 'Das Buch Baruch', 'hen': 'Das Buch Henoch', 'henoch': 'Das Buch Henoch', 'judith': 'Book of Judith',
   '1 makkab': 'The Book of Maccabees I', 'i makkab': 'The Book of Maccabees I', '1 makk': 'The Book of Maccabees I', 'i makk': 'The Book of Maccabees I', '1 macc': 'The Book of Maccabees I',
   '2 makkab': 'The Book of Maccabees II', 'ii makkab': 'The Book of Maccabees II', '2 makk': 'The Book of Maccabees II', 'ii makk': 'The Book of Maccabees II', '2 macc': 'The Book of Maccabees II' }).forEach(([k, v]) => { if (!ALIAS.has(k)) ALIAS.set(k, v); });
-['2 hen', 'ii hen', '2 henoch', 'ii henoch', '3 hen', '3 henoch', 'slav hen', '3 reg', '4 reg', 'iii reg', 'iv reg'].forEach(k => ALIAS.set(k, '')); // anderes Werk / andere Zählung: nicht verlinken
+['2 hen', 'ii hen', '2 henoch', 'ii henoch', '3 hen', '3 henoch', 'slav hen'].forEach(k => ALIAS.set(k, '')); // anderes Werk: nicht verlinken
+// Bücher und Namen der Septuaginta (bzw. Vulgata): eigene Texte in Safran oder Bibelbücher in griechischer/lateinischer Zählung (TRAD_OF)
+const TRAD_OF = new Map();
+{ const add = (keys, title, trad) => keys.split('|').forEach(k => { ALIAS.set(k, title); if (trad) TRAD_OF.set(k.replace(/\s/g, ''), trad); });
+  add('3 macc|iii macc|3 makk|iii makk|3 makkab|iii makkab|3 mac|3 ma', 'Das dritte Buch der Makkabäer');
+  add('4 macc|iv macc|4 makk|iv makk|4 makkab|iv makkab|4 mac|4 ma', 'Das vierte Buch der Makkabäer');
+  add('pss sol|ps sol|pss. sol|ps. sol|pssal|pssol|ps sal|ps. sal|psal sal|psalm sal|psalmen sal', 'Die Psalmen Salomos');
+  add('1 esdr|i esdr|1 esd|i esd|3 esr|iii esr|3 esra|iii esra|3 esdr|iii esdr|esdr a', 'Esdras I (Septuaginta)');
+  add('odes|oden', 'Oden (Septuaginta)'); // nicht „Od.“: Odyssee
+  add('sus|susanna', 'Susanna (Septuaginta)'); add('bel', 'Bel und der Drache (Septuaginta)');
+  add('ep jer|epjer|ep. jer|epist jer|brief jer|br jer|let jer', 'Der Brief Jeremias');
+  add('pr man|prman|or man|orman|gebet man|prayer man', 'Prayer of Manasseh');
+  add('1 kgdms|i kgdms|1 kgdm|1 kingdoms|i kingdoms|1 regn|i regn|1 bas|i bas', 'I Samuel', 'grk'); add('2 kgdms|ii kgdms|2 kgdm|2 kingdoms|ii kingdoms|2 regn|ii regn|2 bas|ii bas', 'II Samuel', 'grk');
+  add('3 kgdms|iii kgdms|3 kgdm|3 kingdoms|iii kingdoms|3 regn|iii regn|3 bas|iii bas', 'I Kings', 'grk'); add('4 kgdms|iv kgdms|4 kgdm|4 kingdoms|iv kingdoms|4 regn|iv regn|4 bas|iv bas', 'II Kings', 'grk');
+  add('3 reg|iii reg|3 rg', 'I Kings', 'lat'); add('4 reg|iv reg|4 rg', 'II Kings', 'lat');
+  add('1 par|i par|1 paral|i paral|1 paralip|i paralip|1 paralipomenon', 'I Chronicles', 'grk'); add('2 par|ii par|2 paral|ii paral|2 paralip|ii paralip|2 paralipomenon', 'II Chronicles', 'grk');
+  add('2 esdr|ii esdr|esdr b', 'Ezra', 'esdrB');
+  add('add esth|addesth|add est|zus est|zus esth|st est|stück est|gr esth|gk esth', 'Zusätze zu Esther', 'addEsth'); }
+// Zusätze zu Esther (Kautzsch, Stück A–F = Kapitel 1–6) aus der Vulgata-/NRSV-Zählung 10,4–16,24
+function addEsth(c, v) {
+  if (c === 10 && v >= 4 && v <= 13) return [6, v - 3]; if (c === 11 && v === 1) return [6, 11];
+  if (c === 11 && v >= 2) return [1, v - 1]; if (c === 12) return [1, 11 + v];
+  if (c === 13 && v <= 7) return [2, v]; if (c === 13) return [3, v - 7]; if (c === 14) return [3, 11 + v];
+  if (c === 15 && v <= 16) return [4, v]; if (c === 16) return [5, v]; return null;
+}
+// „Add Esth A 3“, „Zus. Est. C, 12“ (Stück und Vers)
+const ESTL_RE = /(?<![\p{L}\d])(?:Add\.?\s?Esth?|AddEsth|Zus\.?\s?Esth?|Gr\.?\s?Esth|Esth)\.?\s*([A-F])\s*[,:.]?\s*(\d{1,2})(?![\d\p{L}])/gu; // 2 Esdras = Esra (1–10) und Nehemia (11–23)
+// einkapitelige Bücher werden oft nur mit Vers zitiert: „Sus 22“, „Bel 3“, „EpJer 5“, „Pr Man 4“
+const ONE_RE = /(?<![\p{L}\d])(Sus|Susanna|Bel|Ep\.?\s?Jer|EpJer|Pr\.?\s?Man|PrMan|Or\.?\s?Man|OrMan)\.?\s*(\d{1,2})(?![\d\p{L}]|\s*[,:.]\s*\d)/gu;
 // hebräische Namen
 const HE = {
   'בראשית': 'Genesis', 'שמות': 'Exodus', 'ויקרא': 'Leviticus', 'במדבר': 'Numbers', 'דברים': 'Deuteronomy', 'יהושע': 'Joshua', 'שופטים': 'Judges',
@@ -183,10 +213,20 @@ function folios(text, matches) {
 // Josephus: „Ant. XI, 8, 6“, „Jos. Antt. 14, 9. 4“, „B. J. VI 3, 4“, „c. Ap. II, 24“ – in Whistons Zählung (Buch:Kapitel:Abschnitt)
 const JNUM = '([IVXL]{1,5}|\\d{1,2})';
 const JSEP = '\\s*[,.]?\\s*';
-const JOS_ANT = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:Antt?|Antiqu?|Antiquit|Alterth|Altert|Jüd\\.?\\s*Altert)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
+const JOS_ANT = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:Antt?|Antiqu?|Antiquit|Alterth|Altert|Jüd\\.?\\s*Altert|AJ|A\\.\\s?J)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
 const JOS_BJ = new RegExp('(?<![\\p{L}\\d])(?:Jos(?:eph)?\\.?,?\\s*)?(?:B\\.\\s?J|BJ|Bell\\.?\\s?Jud|Bellum|[Jj]üd(?:\\.|ischer?)?\\s*Kr(?:ieg)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?:' + JSEP + '(\\d{1,3}))?(?![\\d\\p{L}])', 'gu');
 const JOS_AP = new RegExp('(?<![\\p{L}\\d])(?:(?:Jos(?:eph)?\\.?,?\\s*)?(?:c|cont|contra)\\.?\\s*Ap(?:ion(?:em)?)?|Jos(?:eph)?\\.?\\s*Ap(?:ion)?)\\.?\\s*' + JNUM + JSEP + '(\\d{1,3})(?![\\d\\p{L}])', 'gu');
 const jnum = x => (/^[IVXL]+$/.test(x) ? roman(x) : +x);
+// Niese-Paragraphen („BJ 5.194“, „AJ 15,417“) -> Whiston (josephus-niese.js, aus dem Clementz-Text); nächstkleinerer Paragraph, wenn genau dieser fehlt
+let JN = null;
+try { JN = typeof module !== 'undefined' && module.exports ? require('./josephus-niese.js') : window.JosephusNiese; } catch { JN = null; }
+const JNK = {};
+function niese(title, b, n) {
+  const m = JN && JN[title]; if (!m) return null;
+  if (!JNK[title]) { JNK[title] = {}; for (const k of Object.keys(m)) { const [bb, nn] = k.split('.'); (JNK[title][bb] = JNK[title][bb] || []).push(+nn); } for (const k in JNK[title]) JNK[title][k].sort((x, y) => x - y); }
+  const ks = JNK[title][b]; if (!ks) return null; let lo = -1; for (const k of ks) { if (k <= n) lo = k; else break; }
+  return lo < 0 ? null : m[b + '.' + lo];
+}
 function josephus(text, matches) {
   let m;
   for (const [re, title, three] of [[JOS_ANT, 'The Antiquities of the Jews', true], [JOS_BJ, 'The War of the Jews', true], [JOS_AP, 'Against Apion', false]]) {
@@ -194,8 +234,54 @@ function josephus(text, matches) {
     while ((m = re.exec(text))) {
       const b = jnum(m[1]), c = +m[2], p = three && m[3] ? +m[3] : 0;
       if (!b || !c || b > (title === 'Against Apion' ? 2 : 20)) continue;
+      if (!p && c > (title === 'Against Apion' ? 41 : 25)) { // zwei Zahlen und großer Paragraph: Zählung nach Niese
+        const w = niese(title, b, c); if (w) matches.push({ s: m.index, e: m.index + m[0].length, ref: `${title} ${w}`, book: title, nolast: true });
+        continue;
+      }
       matches.push({ s: m.index, e: m.index + m[0].length, ref: `${title} ${b}:${c}` + (p ? ':' + p : ''), book: title, nolast: true });
     }
+  }
+}
+// Philo (Open Greek Corpus, Paragraphen nach Cohn/Wendland): „Flacc. 122“, „Legat. 132“, „Mos. 2:216“, „Spec. 3.67“, „spec. leg. 3, 67“, „Philo, Decal. 51“
+const PHILO = [['Opif|De opificio mundi', 'Philo: De Opificio Mundi'], ['Leg\\.?\\s*All|Legum allegoriae|All', 'Philo: Legum Allegoriarum Libri I-Iii', 3], ['Cher|De cherubim', 'Philo: De Cherubim'],
+  ['Sacr', 'Philo: De Sacrificiis Abelis Et Caini'], ['Det', 'Philo: Quod Deterius Potiori Insidiari Soleat'], ['Post', 'Philo: De Posteritate Caini'], ['Gig', 'Philo: De Gigantibus'],
+  ['Deus|Immut', 'Philo: Quod Deus Sit Immutabilis'], ['Agr', 'Philo: De Agricultura'], ['Plant', 'Philo: De Plantatione'], ['Ebr', 'Philo: De Ebrietate'], ['Sobr', 'Philo: De Sobrietate'],
+  ['Conf', 'Philo: De Confusione Linguarum'], ['Migr', 'Philo: De Migratione Abrahami'], ['Her|Rer\\.?\\s*Div\\.?\\s*Her|Quis rerum divinarum heres sit', 'Philo: Quis Rerum Divinarum Heres Sit'],
+  ['Congr', 'Philo: De Congressu Eruditionis Gratia'], ['Fug', 'Philo: De Fuga Et Inventione'], ['Mut', 'Philo: De Mutatione Nominum'], ['Somn', 'Philo: De Somniis (Lib. I-Ii)', 2],
+  ['Abr|De Abrahamo', 'Philo: De Abrahamo'], ['Ios|Jos|De Josepho', 'Philo: De Josepho'], ['Mos|Vit\\.?\\s*Mos|De vita Mosis', 'Philo: De Vita Mosis (Lib. I-Ii)', 2],
+  ['Decal|De Decalogo', 'Philo: De Decalogo'], ['Spec\\.?(?:\\s*Leg)?|De specialibus legibus', 'Philo: De Specialibus Legibus (Lib. I-Iv)', 4], ['Virt|De Virtutibus', 'Philo: De Virtutibus'],
+  ['Praem|Exsecr', 'Philo: De Praemiis Et Poenis + De Exsecrationibus'], ['Prob|Quod omnis probus', 'Philo: Quod Omnis Probus Liber Sit'], ['Contempl|Vit\\.?\\s*Cont|De vita contemplativa', 'Philo: De Vita Contemplativa'],
+  ['Aet|De aeternitate mundi', 'Philo: De Aeternitate Mundi'], ['Flacc|In Flaccum', 'Philo: In Flaccum'], ['Legat|Leg\\.?\\s*(?:ad\\s*)?Gai|Legatio(?: ad Gaium)?', 'Philo: Legatio Ad Gaium']];
+// Kurzformen, die auch anderes bedeuten (Mos, Jos, Her, Det, Post, Deus, All, Abr, Conf, Fug, Mut, Prob, Aet …), nur nach „Philo“ im selben Zitat
+const PH_SAFE = /^(Opif|Cher|Sacr|Gig|Agr|Plant|Ebr|Sobr|Migr|Congr|Somn|Decal|Spec|Virt|Praem|Exsecr|Contempl|Flacc|Legat|Leg\\.?\\s*All|Leg\\.?\\s*(?:ad\\s*)?Gai|Vit\\.?\\s*Mos|Vit\\.?\\s*Cont|Rer|Immut|De |In |Legatio|Quis|Quod|Legum)/i;
+const PH_RE = new RegExp('(?<![\\p{L}\\d])(Philo(?:n)?(?:,|\\s)\\s*)?(' + PHILO.map(x => x[0]).join('|') + ')\\.?,?\\s*(?:([IVX]{1,3}|[1-4])\\s*[.,:]\\s*)?(\\d{1,3})(?:\\s?[-–]\\s?\\d{1,3})?(?![\\d\\p{L}])', 'giu');
+const PH_ALT = PHILO.map(([a, t, n]) => [new RegExp('^(?:' + a + ')$', 'i'), t, n || 0]);
+function philo(text, matches) {
+  let m; PH_RE.lastIndex = 0;
+  while ((m = PH_RE.exec(text))) {
+    const ab = m[2].replace(/\\.$/, ''); if (!m[1] && !PH_SAFE.test(ab + ' ') && !/\bPhil(?:o|on)\b/.test(text.slice(Math.max(0, m.index - 90), m.index))) continue;
+    const w = PH_ALT.find(([re]) => re.test(ab) || re.test(ab + '.')); if (!w) continue;
+    const books = w[2], bk = m[3] ? (/^[IVX]+$/i.test(m[3]) ? roman(m[3].toUpperCase()) : +m[3]) : 0, para = +m[4];
+    if (books && (!bk || bk > books)) continue; if (!books && bk) continue;
+    if (/\\d[.\\s]*$/.test(text.slice(Math.max(0, m.index - 3), m.index)) && !m[1]) continue; // „2. Mos. 21, 5“ = Exodus
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: w[1] + ' ' + (books ? bk + ':' : '') + para, book: w[1], nolast: true });
+  }
+  // Aristeasbrief: „Arist. 310“, „Ep. Arist. 49“, „Aristeas 310“
+  const AR = /(?<![\p{L}\d])(?:Ep\.?\s*|Let\.?\s*)?Arist(?:eas|\.)?\s*(\d{1,3})(?![\d\p{L}:,.]\d)/gu; AR.lastIndex = 0;
+  while ((m = AR.exec(text))) if (+m[1] <= 322) matches.push({ s: m.index, e: m.index + m[0].length, ref: 'Letter of Aristeas ' + m[1], book: 'Letter of Aristeas', nolast: true });
+}
+// Qumran (nichtbiblische Rollen): „1QS 6:1“, „1QS vi 1“, „CD 12,3“, „11QT 45:7“, „4Q251 1-2 4“ -> Abschnitt:Zeile im Safran-Buch (qumran-cols.js aus den ETCBC-Daten)
+let QC = null;
+try { QC = typeof module !== 'undefined' && module.exports ? require('./qumran-cols.js') : window.QumranCols; } catch { QC = null; }
+const QSIG = { '11QT': '11Q19', '11QTa': '11Q19', '11QTb': '11Q20', '1QH': '1QHa', '1QapGen': '1Q20' };
+const QUM_RE = /(?<![\p{L}\d])(CD|1QS|1QM|1QHa|1QH|1QpHab|1QapGen|1Q\d{1,2}|11QTa?|11QTb|11Q\d{1,2}|4Q\d{2,3}[a-z]?)\s*(?:(?:frg?s?\.?|f)\s*)?(\d{1,3}(?:[-–]\d{1,3})?|[ivxlIVXL]{1,6})(?:\s+([ivx]{1,4}))?[\s:.,]+(\d{1,2})(?![\d:])/gu;
+function qumran(text, matches) {
+  if (!QC) return; let m; QUM_RE.lastIndex = 0;
+  while ((m = QUM_RE.exec(text))) {
+    const e = QC[QSIG[m[1]] || m[1]]; if (!e) continue;
+    const [book, fr] = e, c = /^[ivxl]+$/i.test(m[2]) ? String(roman(m[2].toUpperCase())) : m[2], sub = m[3] || '', f = 'f' + c.replace(/[-–]/g, '_');
+    const sec = [c, f + sub, f, 'f' + c + sub, c + sub].map(k => fr[k]).find(Boolean); if (!sec) continue;
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `${book} ${sec}`, book, nolast: true }); // Abschnitt; die Zeilenzählung im Buch folgt der Rolle nicht immer
   }
 }
 // Mechiltha (Winter/Wünsche): „Mech. Pischa 7“, „Mechilta Beschallach 3, 2“, „Mech. R. Jischm. Bachodesch 5“ – Traktat, Kapitel, Abschnitt
@@ -373,6 +459,8 @@ function rabbinic(text, matches) {
   midrash(text, matches);
   jalkut(text, matches);
   josephus(text, matches);
+  qumran(text, matches);
+  philo(text, matches);
   mekhilta(text, matches);
   RAB_RE.lastIndex = 0;
   while ((m = RAB_RE.exec(text))) {
@@ -429,6 +517,42 @@ function maimonides(text, matches) {
 }
 // text: reiner Text (nach dem Entfernen der Tags); st.last: zuletzt genannte Schrift (für „ibid.“); st.trad: Zähltradition der Stellenangaben
 // ('heb' | 'eng' | 'lat' | 'grk', siehe versemap.js); st.vers === false schaltet die Umrechnung ab; st.note(Angabe, hebräische Stelle, Tradition): eigener Hinweistext
+// Septuaginta-Zählung: „Ps 21,5 (LXX)“, „LXX Ps 22,1“, „Ps. 28:3 LXX“ -> Stelle in griechischer Zählung, auf die hebräische umgerechnet (Ps 22:5, 23:1, 29:3)
+const LXX_PRE = /(?<![\p{L}])(?:LXX|Septuaginta|Sept\.|G)\s*$/u, LXX_POST = /^\s*(?:\((?:LXX|Septuaginta|Sept\.|G)\)|LXX\b)/u;
+function septuagint(text, matches) {
+  for (const x of matches) {
+    if (!x.book || x.ibid || x.trad) continue;
+    const post = LXX_POST.exec(text.slice(x.e, x.e + 16)), pre = !post && LXX_PRE.exec(text.slice(Math.max(0, x.s - 14), x.s));
+    if (pre && /G\s*$/.test(pre[0]) && !/(?:^|[\s(;,])G\s*$/.test(text.slice(Math.max(0, x.s - 3), x.s))) continue;
+    if (!post && !pre) continue;
+    x.trad = 'grk'; if (post) x.e += post[0].length;
+  }
+}
+// Targum-Zitate: „Targ. Onq. Gen 15:2“, „Tg. Ps.-J. Num 24:17“, „Targ Nev Isa 22:15“, „Targum Cant. 5,14“, „Targ.O. Ex. XXV, 39“, „Aramaic Targum to Ps 34,22“.
+// Die Bibelstelle ist schon erkannt; steht davor ein Targum-Hinweis, zeigt der Link auf das Targum (Sefaria-Titel) und hilfsweise (data-alt) auf den Vers,
+// bei dem in Safran Onkelos, Pseudo-Jonathan und Neofiti (ETCBC) als Spalten mitkommen.
+const TG_PRE = /(?<![\p{L}])(?:Aramaic\s+|Aram\.\s*)?(?:Targum|Targ\.?|Tg\.?|Trg\.?)\s*(?:(Onq(?:elos)?|Onk(?:elos)?|O|Ps\.?\s?-?\s?J(?:on(?:athan)?)?|Jon(?:athan)?|Neof(?:iti)?(?:\s*(?:Margin|mg))?|N|Nev|Jer(?:uschalmi|\.)?\s*I{1,2}|Frag(?:m)?)\.?\s*)?(?:,\s*)?(?:(?:to|zu|on|ad|of|on the)\s+)?$/iu;
+const TORAH = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy'];
+const NEVIIM = ['Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'];
+const KETUVIM = ['Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther'];
+function targum(text, matches) {
+  for (const x of matches) {
+    if (!x.book || x.ibid || x.tg) continue;
+    const pre = text.slice(Math.max(0, x.s - 40), x.s), m = TG_PRE.exec(pre); if (!m) continue;
+    const b = x.book, v = x.ref.slice(b.length + 1); let w = (m[1] || '').toLowerCase().replace(/[\s.-]/g, '');
+    let t = '', lab = 'Targum';
+    if (TORAH.includes(b)) {
+      if (/^jer.*ii$/.test(w)) w = 'frag';
+      if (/^(psj|psjon|psjonathan|jon|jonathan|jer|ps)/.test(w)) { t = 'Targum Jonathan on ' + b; lab = 'Targum Pseudo-Jonathan'; }
+      else if (/^(neof|n$|jer|frag)/.test(w)) { t = ''; lab = /^neof|^n$/.test(w) ? 'Targum Neofiti' : 'Fragmententargum'; }
+      else { t = 'Onkelos ' + b; lab = 'Targum Onkelos'; }
+    } else if (NEVIIM.includes(b)) { t = 'Targum Jonathan on ' + b; lab = 'Targum Jonathan'; }
+    else if (KETUVIM.includes(b)) t = 'Aramaic Targum to ' + b;
+    else if (/^I{1,2} Chronicles$/.test(b)) t = 'Targum of ' + b;
+    else continue;
+    x.s -= m[0].length; x.tg = lab + ' · ' + x.ref; x.alt = x.ref; x.ref = t ? t + ' ' + v : x.ref; x.nolast = true;
+  }
+}
 function linkText(text, st) {
   const out = [];
   let i = 0;
@@ -437,15 +561,21 @@ function linkText(text, st) {
   LAT_RE.lastIndex = 0;
   while ((m = LAT_RE.exec(text))) {
     if (/^[a-zäöü]/.test(m[1])) continue; // „Ex. 24:10“, nicht „ex 24:10“ mitten im Satz
+    if (m[1] === 'BAR') continue; // Biblical Archaeology Review, nicht Baruch
     const t = titleOf(m[1]); if (!t) continue;
     const ch = +m[2], v = +m[3]; if (!ch || !v || ch > 150) continue;
-    matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t });
+    matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t, trad: TRAD_OF.get(norm(m[1]).replace(/\s/g, '')) });
   }
+  ESTL_RE.lastIndex = 0;
+  while ((m = ESTL_RE.exec(text))) matches.push({ s: m.index, e: m.index + m[0].length, ref: `Zusätze zu Esther ${'ABCDEF'.indexOf(m[1]) + 1}:${+m[2]}`, book: 'Zusätze zu Esther', nolast: true });
+  ONE_RE.lastIndex = 0;
+  while ((m = ONE_RE.exec(text))) { const t = titleOf(m[1]); if (t) matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} 1:${+m[2]}`, book: t, nolast: true }); }
   ROM_RE.lastIndex = 0;
   while ((m = ROM_RE.exec(text))) {
     if (/^[a-zäöü]/.test(m[1])) continue;
     const t = titleOf(m[1]); if (!t) continue;
     if (!/^[IVXLC]+$/.test(m[2])) continue;
+    if (/^[IVXLC]/.test(text.charAt(m.index + m[1].length))) continue; // „LVIII,1“ (Tafel) ist nicht „Lv III,1“
     const ch = roman(m[2]), v = +m[3]; if (!ch || !v || ch > 150) continue;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t });
   }
@@ -462,14 +592,26 @@ function linkText(text, st) {
   }
   rabbinic(text, matches);
   maimonides(text, matches);
+  septuagint(text, matches);
+  targum(text, matches);
+  for (const x of matches) { // Zusätze zu Esther (Vulgata-Zählung) und Daniel 3,24–90 griechisch (Gebet Asarjas, Lied der drei Männer)
+    const cv = /^(.*) (\d+):(\d+)(?:-(\d+))?$/.exec(x.ref || ''); if (!cv) continue; const c = +cv[2], v = +cv[3];
+    if (x.trad === 'addEsth') { const r = addEsth(c, v); x.trad = undefined; x.nolast = true; if (r) x.ref = `Zusätze zu Esther ${r[0]}:${r[1]}`; else x.drop = true; }
+    else if (x.book === 'Daniel' && c === 3 && (v > 33 && v <= 90 || x.trad === 'grk' && v >= 24 && v <= 90)) { x.ref = `Zusätze zu Daniel 1:${v - 23}`; x.book = 'Zusätze zu Daniel'; x.trad = undefined; x.nolast = true; }
+  }
+  for (const x of matches) if (x.trad === 'esdrB') { const c = +x.ref.split(' ').pop().split(':')[0]; x.trad = undefined; if (c > 10) { x.book = 'Nehemiah'; x.ref = x.ref.replace(/^Ezra (\d+)/, () => 'Nehemiah ' + (c - 10)); } if (VM && VM.valid && !VM.valid(x.ref.replace(/-\d+$/, ''))) x.drop = true; } // „2 Esdr 7, 48“ gibt es nicht (gemeint wohl 4 Esra = engl. 2 Esdras)
+  for (let k = matches.length - 1; k >= 0; k--) if (matches[k].drop) matches.splice(k, 1);
+  // Sibyllinen (Kautzsch): Abschnitt 1 = Proömium, 2–4 = Buch III–V; andere Bücher fehlen
+  for (let i = matches.length - 1; i >= 0; i--) { const x = matches[i], m = /^Die Sibyllinischen Orakel (\d+)(:.*)?$/.exec(x.ref || ''); if (!m) continue; const k = { 3: 2, 4: 3, 5: 4 }[m[1]]; if (k) x.ref = 'Die Sibyllinischen Orakel ' + k + (m[2] || ''); else matches.splice(i, 1); }
   matches.sort((a, b) => a.s - b.s || b.e - a.e);
   for (const x of matches) {
     if (x.s < i) continue; // Überlappung: erste gewinnt
     if (x.ibid) { if (!st.last) continue; x.book = st.last; x.ref = st.last + ' ' + x.ref; }
     out.push(esc2(text.slice(i, x.s)));
     // Zählung: st.trad = Tradition, nach der dieser Text zitiert (Standard hebräisch); umgerechnete Stellen behalten die Angabe des Textes in data-oref
-    const r = VM && !x.nolast && st.vers !== false ? VM.resolve(x.ref, st.trad || 'heb') : null;
+    const r = VM && (!x.nolast || x.trad) && st.vers !== false ? VM.resolve(x.ref, x.trad || st.trad || 'heb') : null;
     if (r && r.from) out.push(`<a class="aref" data-sref="${esc(r.ref)}" data-oref="${esc(x.ref)}" data-vt="${r.from}" title="${esc((st.note || VM.note)(x.ref, r.ref, r.from))}">${esc2(text.slice(x.s, x.e))}</a>`);
+    else if (x.tg) out.push(`<a class="aref" data-sref="${esc(x.ref)}"${x.alt !== x.ref ? ` data-alt="${esc(x.alt)}"` : ''} title="${esc(x.tg)}">${esc2(text.slice(x.s, x.e))}</a>`);
     else out.push(`<a class="aref" data-sref="${esc(x.ref)}" title="${esc(x.ref)}">${esc2(text.slice(x.s, x.e))}</a>`);
     st.last = x.nolast ? '' : x.book; i = x.e;
   }

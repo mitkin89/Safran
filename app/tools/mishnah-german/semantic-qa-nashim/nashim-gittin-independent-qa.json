@@ -1,0 +1,1058 @@
+{
+  "kind": "independent-read-only-semantic-QA",
+  "reviewedOn": "2026-12-02",
+  "reviewer": "Codex",
+  "sourceReview": "app/tools/mishnah-german/context-review-nashim-gittin-6-9.json",
+  "sourceReviewSha256": "dfc42a08a636b2ca3cc3d97c10f177a5f70213673a17bb5757a15beb1e78adae",
+  "scope": "Alle 56 status:uncertain-Gruppen in Gittin 6–9 unabhängig gegen ganzen deutschen Haupttext, tatsächliche K-Wörter und Roh-TEI samt Annotationen gelesen; keine allgemeine Neubegutachtung aller sicheren Gruppen.",
+  "method": [
+    "Alle betroffenen vollständigen deutschen Abschnitte gelesen.",
+    "Tatsächliche lokale und fremdbezogene K-Wörter geprüft; keine Standardfassung eingesetzt.",
+    "Roh-TEI auf zugehörige Zusätze, Tilgungen, Überschreibungen und Füllzeichen gelesen.",
+    "Exakte deutsche Joins und beide Review-Quellhashes der betroffenen Abschnitte sowie sämtliche Kandidatenquellen/-grenzen geprüft.",
+    "Keine Wörterbücher, kein Apply und keine Änderungen an den Review- oder Quelldateien."
+  ],
+  "summary": {
+    "originalUncertainGroups": 56,
+    "currentUncertainGroups": 55,
+    "reviewUnits": 37,
+    "dispositions": {
+      "retain-uncertain": 35,
+      "refine-contextual-orthography-note": 2,
+      "retain-orthographic-caution": 10,
+      "refine-morphology-claim": 4,
+      "anchor-boundary-corrected-concurrently": 2,
+      "refine-grammatical-not-legal-note": 1,
+      "refine-object-specificity-note": 1,
+      "false-legal-contrast-corrected-concurrently": 1
+    },
+    "confirmedNumericOrOrderingDivergences": [
+      "Beide deutschen ersten 12-Monate-Übergabefälle sagen nach gegen tatsächliches K בתוך innerhalb. Roh-TEI hat dort keine Korrektur zu לאחר.",
+      "Beide deutschen Sprachen des dritten/vierten Zeugen im zweiten Unterschriftenfall 9:6 sind hebräisch/griechisch gegen K griechisch/hebräisch.",
+      "9:2 deutsches Bruder-Singular steht gegen die tatsächliche pluralische Schriftgestalt אחייך."
+    ],
+    "mustCorrect": [],
+    "recommendedNoteRefinements": [
+      "6:3 Tochterkontext bei auffälligem לביתי als eindeutig anerkennen.",
+      "8:2 קורא als Schriftgestalt-/Formproblem bei weiblichem Kontext formulieren, keinen männlichen Leser behaupten.",
+      "9:5 grammatischen Referenzwechsel nicht als veränderten Rechtsfall darstellen.",
+      "9:9 Urkunde als zusätzliche Spezifizierung eines nicht weiter bestimmten Antrauungsgegenstands beschreiben."
+    ]
+  },
+  "checks": [
+    {
+      "version": "hoffmann",
+      "ref": "6:1",
+      "groupIndex": 24,
+      "de": "„Ich will nicht,",
+      "heRef": "6:1",
+      "candidateHe": [
+        28
+      ],
+      "actualK": [
+        "אפשי"
+      ],
+      "originalNote": "K אפשי ohne gesondertes אי; negative Lesung im Gegensatz mit אלא plausibel, aber nicht als ausgeschriebenes אין/אי behandelt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:1",
+      "groupIndex": 28,
+      "de": "bring",
+      "heRef": "6:1",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "הילך"
+      ],
+      "originalNote": "K הילך ist die Darreichungsform („hier, nimm“); das deutsche Bringen setzt eine Lesung wie הולך voraus.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "6:1",
+      "groupIndex": 22,
+      "de": "ICH WILL NICHT,",
+      "heRef": "6:1",
+      "candidateHe": [
+        28
+      ],
+      "actualK": [
+        "אפשי"
+      ],
+      "originalNote": "K אפשי ohne separates אי; negative Lesung durch אלא und Auftragssinn nahegelegt, bleibt wortbezogen unsicher.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "6:1",
+      "groupIndex": 25,
+      "de": "DASS DU IHN BRINGEST",
+      "heRef": "6:1",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "הילך"
+      ],
+      "originalNote": "K הילך ist Darreichung („hier, nimm“), kein eindeutiger deutscher Bringauftrag.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:2",
+      "groupIndex": 40,
+      "de": "kann nicht geschieden werden.",
+      "heRef": "6:2",
+      "candidateHe": [
+        60,
+        61,
+        62
+      ],
+      "actualK": [
+        "אינה",
+        "צריכה",
+        "להיתגרש"
+      ],
+      "originalNote": "K lautet אינה צריכה להיתגרש („braucht nicht geschieden zu werden“), nicht einfach die im Deutschen behauptete Unfähigkeit.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:3",
+      "groupIndex": 18,
+      "de": "für meine Tochter",
+      "heRef": "6:3",
+      "candidateHe": [
+        29
+      ],
+      "actualK": [
+        "לביתי"
+      ],
+      "originalNote": "K לביתי; Tochterdeutung setzt die kontextuelle Lesung לבתי voraus.",
+      "disposition": "refine-contextual-orthography-note",
+      "assessment": "אביה und גיטה machen die Tochterreferenz im selben Satz eindeutig. לביתי unverändert erhalten; diese Quellorthographie verlangt nicht die Behauptung eines semantisch abweichenden Hauses. Gewöhnlicher Kontextanker [29] mit Orthographienotiz ist vertretbar; bei konservativem uncertain nur die Schriftgestalt, nicht die Personenidentität als unsicher beschreiben."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:3",
+      "groupIndex": 49,
+      "de": "R. Eliëser",
+      "heRef": "6:3",
+      "candidateHe": [
+        69,
+        70
+      ],
+      "actualK": [
+        "ר'",
+        "אלעזר"
+      ],
+      "originalNote": "K אלעזר nennt Eleasar, nicht Eliëser.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "6:3",
+      "groupIndex": 18,
+      "de": "FÜR MEINE TOCHTER",
+      "heRef": "6:3",
+      "candidateHe": [
+        29
+      ],
+      "actualK": [
+        "לביתי"
+      ],
+      "originalNote": "K לביתי ist nicht stillschweigend zu לבתי verbessert; Tochter ist kontextueller Lesekandidat.",
+      "disposition": "refine-contextual-orthography-note",
+      "assessment": "אביה und גיטה machen die Tochterreferenz im selben Satz eindeutig. לביתי unverändert erhalten; diese Quellorthographie verlangt nicht die Behauptung eines semantisch abweichenden Hauses. Gewöhnlicher Kontextanker [29] mit Orthographienotiz ist vertretbar; bei konservativem uncertain nur die Schriftgestalt, nicht die Personenidentität als unsicher beschreiben."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:4",
+      "groupIndex": 21,
+      "de": "R. Eliëser",
+      "heRef": "6:4",
+      "candidateHe": [
+        29,
+        30
+      ],
+      "actualK": [
+        "ר'",
+        "אלעזר"
+      ],
+      "originalNote": "K אלעזר nennt Eleasar, nicht Eliëser.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:5",
+      "groupIndex": 29,
+      "de": "der zur See",
+      "heRef": "6:5",
+      "candidateHe": [
+        42
+      ],
+      "actualK": [
+        "המפריש"
+      ],
+      "originalNote": "Tatsächliches K המפריש; deutsche Seereise entspricht kontextuell einer Lesung המפרש.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:5",
+      "groupIndex": 30,
+      "de": "oder mit einer Karawane eine Reise unternimmt.",
+      "heRef": "6:5",
+      "candidateHe": [
+        43,
+        44
+      ],
+      "actualK": [
+        "והיוצא",
+        "בישירא"
+      ],
+      "originalNote": "K בישירא ist auffällige Form, Karawanenbezug entspricht einer Lesung בשיירא.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:7",
+      "groupIndex": 26,
+      "de": "R. Chanina",
+      "heRef": "6:7",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "חנניה"
+      ],
+      "originalNote": "K חנניה hat eine andere Namensform als Chanina.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "6:7",
+      "groupIndex": 55,
+      "de": "„Schreibt",
+      "heRef": "6:7",
+      "candidateHe": [
+        75
+      ],
+      "actualK": [
+        "תנו"
+      ],
+      "originalNote": "K תנו bedeutet hier „gebt“; der deutsche Auftrag nennt das Schreiben.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "6:7",
+      "groupIndex": 26,
+      "de": "R. ḤANINA",
+      "heRef": "6:7",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "חנניה"
+      ],
+      "originalNote": "K חנניה ist nicht identisch mit der deutschen Namensform Chanina.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "7:3",
+      "groupIndex": 17,
+      "de": "so ist der Scheidebrief gültig und ungültig;",
+      "heRef": "7:3",
+      "candidateHe": [
+        29,
+        30
+      ],
+      "actualK": [
+        "אינו",
+        "גט"
+      ],
+      "originalNote": "K sagt אינו גט, nicht die doppelte Statusformel; deutsche Unsicherheit darf nicht als identische K-Formulierung gelten.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "7:3",
+      "groupIndex": 19,
+      "de": "muß sie die Chaliza vollziehen,",
+      "heRef": "7:3",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "חולצחת"
+      ],
+      "originalNote": "K hat die auffällige Form חולצחת; Chaliza ist kontextuelle Lesung.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "7:3",
+      "groupIndex": 29,
+      "de": "so schätzt man ihn:",
+      "heRef": "7:3",
+      "candidateHe": [
+        50,
+        51
+      ],
+      "actualK": [
+        "עומדים",
+        "אותו"
+      ],
+      "originalNote": "K עומדים statt einer erwarteten Schätzform אומדים; deutsche Untersuchung ist kontextueller Lesekandidat.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "7:3",
+      "groupIndex": 4,
+      "de": "NACH DIESER KRANKHEIT,",
+      "heRef": "7:3",
+      "candidateHe": [
+        7,
+        8
+      ],
+      "actualK": [
+        "מחלי",
+        "זה"
+      ],
+      "originalNote": "K מחלי זה nennt „von/durch diese Krankheit“; die deutsche Zeitangabe NACH setzt einen anderen Zusammenhang.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "7:3",
+      "groupIndex": 16,
+      "de": "SO IST DER SCHEIDEBRIEF GÜLTIG UND UNGÜLTIG;",
+      "heRef": "7:3",
+      "candidateHe": [
+        29,
+        30
+      ],
+      "actualK": [
+        "אינו",
+        "גט"
+      ],
+      "originalNote": "Tatsächliches K אינו גט steht nicht für die deutsche doppelte Statusformel.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "7:3",
+      "groupIndex": 18,
+      "de": "SO IST AN IHR DIE ḤALIÇA ZU VOLLZIEHEN,",
+      "heRef": "7:3",
+      "candidateHe": [
+        33
+      ],
+      "actualK": [
+        "חולצחת"
+      ],
+      "originalNote": "Auffälliges K חולצחת; Chaliza bleibt kontextueller Lesekandidat.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "7:3",
+      "groupIndex": 28,
+      "de": "SO BEMESSE MAN IHN:",
+      "heRef": "7:3",
+      "candidateHe": [
+        50,
+        51
+      ],
+      "actualK": [
+        "עומדים",
+        "אותו"
+      ],
+      "originalNote": "K עומדים hat nicht die reguläre Schätzform; deutsche Schätzung wird nicht sicher darauf normalisiert.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "7:8",
+      "groupIndex": 27,
+      "de": "UND IHR NACH ZWÖLF MONATEN",
+      "heRef": "7:9",
+      "candidateHe": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "actualK": [
+        "ונתנו",
+        "בתוך",
+        "שנים",
+        "עשר",
+        "חודש"
+      ],
+      "originalNote": "K 7:9 hat in diesem ersten Fall ונתנו בתוך („innerhalb“), während Goldschmidt „nach“ sagt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "7:9",
+      "groupIndex": 11,
+      "de": "und nach den zwölf Monaten",
+      "heRef": "7:9",
+      "candidateHe": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "actualK": [
+        "ונתנו",
+        "בתוך",
+        "שנים",
+        "עשר",
+        "חודש"
+      ],
+      "originalNote": "K ונתנו בתוך ... nennt auch die Übergabe innerhalb der Frist, nicht danach.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "8:2",
+      "groupIndex": 5,
+      "de": "und sie ihn liest,",
+      "heRef": "8:2",
+      "candidateHe": [
+        9
+      ],
+      "actualK": [
+        "קורא"
+      ],
+      "originalNote": "K קורא ist maskuline Form; die deutsche weibliche Leserin setzt die kontextuell erwartete Lesung voraus.",
+      "disposition": "refine-morphology-claim",
+      "assessment": "Die behauptete maskuline Form ist nur die unpunktierte auffällige Schriftgestalt קורא. Die Subjekte שמצאתו beziehungsweise והיא ישינה נעורה sind weiblich. Kein belastbarer Wechsel des Lesers zu einem Mann. Konservative Schriftgestaltwarnung darf bleiben; Note als Orthographie-/Formproblem bei kontextuell weiblichem Subjekt formulieren."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "8:2",
+      "groupIndex": 13,
+      "de": "und ihn liest,",
+      "heRef": "8:2",
+      "candidateHe": [
+        27
+      ],
+      "actualK": [
+        "קורא"
+      ],
+      "originalNote": "K קורא ist maskulin; deutsche Leserin wird nur als Kandidat zugeordnet.",
+      "disposition": "refine-morphology-claim",
+      "assessment": "Die behauptete maskuline Form ist nur die unpunktierte auffällige Schriftgestalt קורא. Die Subjekte שמצאתו beziehungsweise והיא ישינה נעורה sind weiblich. Kein belastbarer Wechsel des Lesers zu einem Mann. Konservative Schriftgestaltwarnung darf bleiben; Note als Orthographie-/Formproblem bei kontextuell weiblichem Subjekt formulieren."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:2",
+      "groupIndex": 5,
+      "de": "UND SIE IHN LIEST",
+      "heRef": "8:2",
+      "candidateHe": [
+        9
+      ],
+      "actualK": [
+        "קורא"
+      ],
+      "originalNote": "K קורא ist maskulin gegenüber der deutschen Leserin.",
+      "disposition": "refine-morphology-claim",
+      "assessment": "Die behauptete maskuline Form ist nur die unpunktierte auffällige Schriftgestalt קורא. Die Subjekte שמצאתו beziehungsweise והיא ישינה נעורה sind weiblich. Kein belastbarer Wechsel des Lesers zu einem Mann. Konservative Schriftgestaltwarnung darf bleiben; Note als Orthographie-/Formproblem bei kontextuell weiblichem Subjekt formulieren."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:2",
+      "groupIndex": 14,
+      "de": "IHN LIEST",
+      "heRef": "8:2",
+      "candidateHe": [
+        27
+      ],
+      "actualK": [
+        "קורא"
+      ],
+      "originalNote": "Tatsächliches K קורא ist maskulin.",
+      "disposition": "refine-morphology-claim",
+      "assessment": "Die behauptete maskuline Form ist nur die unpunktierte auffällige Schriftgestalt קורא. Die Subjekte שמצאתו beziehungsweise והיא ישינה נעורה sind weiblich. Kein belastbarer Wechsel des Lesers zu einem Mann. Konservative Schriftgestaltwarnung darf bleiben; Note als Orthographie-/Formproblem bei kontextuell weiblichem Subjekt formulieren."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:6",
+      "groupIndex": 5,
+      "de": "SICH VERHEIRATET HAT,",
+      "heRef": "8:6",
+      "candidateHe": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "actualK": [
+        "הלכו",
+        "הצרות",
+        "האלו",
+        "ונישאו"
+      ],
+      "originalNote": "K הלכו הצרות האלו ונישאו nennt ausdrücklich die Nebenfrauen als Heiratende; der deutsche Anschluss bezieht sich auf eine der inzestuös Verbotenen.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:6",
+      "groupIndex": 8,
+      "de": "ZWITTERHAFT IST,",
+      "heRef": "8:6",
+      "candidateHe": [
+        11
+      ],
+      "actualK": [
+        "איילוניות"
+      ],
+      "originalNote": "K איילוניות bezeichnet Ailonit-Frauen, nicht Zwitterstatus.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:7",
+      "groupIndex": 6,
+      "de": "ZWITTERHAFT IST,",
+      "heRef": "8:7",
+      "candidateHe": [
+        10
+      ],
+      "actualK": [
+        "אילונית"
+      ],
+      "originalNote": "K אילונית meint Ailonit-Status; Zwittrigkeit ist ein anderer Sachverhalt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "8:8",
+      "groupIndex": 19,
+      "de": "R. Eliëser",
+      "heRef": "8:8",
+      "candidateHe": [
+        28,
+        29
+      ],
+      "actualK": [
+        "ר'",
+        "אלעזר"
+      ],
+      "originalNote": "K אלעזר nennt Eleasar, nicht Eliëser.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:8",
+      "groupIndex": 20,
+      "de": "R. ELIE͑ZER",
+      "heRef": "8:8",
+      "candidateHe": [
+        28,
+        29
+      ],
+      "actualK": [
+        "ר'",
+        "אלעזר"
+      ],
+      "originalNote": "K אלעזר nennt Eleasar, nicht Elieser.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "8:9",
+      "groupIndex": 24,
+      "de": "getrennt werden,",
+      "heRef": "8:9",
+      "candidateHe": [
+        43
+      ],
+      "actualK": [
+        "תצה"
+      ],
+      "originalNote": "K תצה ist auffällige Form; der tatsächliche deutsche Austrittsprädikat bleibt nur Kandidat.",
+      "disposition": "anchor-boundary-corrected-concurrently",
+      "assessment": "Ursprüngliche Gruppengrenze als fehlerhaft gemeldet. Beim Recheck steht nun getrennt werden/FORT als eigene unsichere Gruppe candidateHe [43]; die aktiven [44,45] enthalten nur die Ortsbezüge. Korrektur durch anderen Bearbeiter abgeschlossen; keine eigene Mutation."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:9",
+      "groupIndex": 5,
+      "de": "FORT,",
+      "heRef": "8:9",
+      "candidateHe": [
+        43
+      ],
+      "actualK": [
+        "תצה"
+      ],
+      "originalNote": "Tatsächliches K תצה; der Austritt wird nicht als sichere Lesung תצא ausgegeben.",
+      "disposition": "anchor-boundary-corrected-concurrently",
+      "assessment": "Ursprüngliche Gruppengrenze als fehlerhaft gemeldet. Beim Recheck steht nun getrennt werden/FORT als eigene unsichere Gruppe candidateHe [43]; die aktiven [44,45] enthalten nur die Ortsbezüge. Korrektur durch anderen Bearbeiter abgeschlossen; keine eigene Mutation."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:1",
+      "groupIndex": 16,
+      "de": "jedem Menschen",
+      "heRef": "9:1",
+      "candidateHe": [
+        30,
+        31
+      ],
+      "actualK": [
+        "לכל",
+        "אדן"
+      ],
+      "originalNote": "K לכל אדן hat eine auffällige Wortform; Mensch ist kontextuell als אדם gelesen.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:1",
+      "groupIndex": 15,
+      "de": "JEDEM MENSCHEN",
+      "heRef": "9:1",
+      "candidateHe": [
+        30,
+        31
+      ],
+      "actualK": [
+        "לכל",
+        "אדן"
+      ],
+      "originalNote": "K אדן statt אדם; der deutsche Menschenbezug ist kontextueller Lesekandidat.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:2",
+      "groupIndex": 8,
+      "de": "deinem Bruder,",
+      "heRef": "9:2",
+      "candidateHe": [
+        9
+      ],
+      "actualK": [
+        "ולאחייך"
+      ],
+      "originalNote": "K ולאחייך ist pluralisch gegenüber dem deutschen Singular.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:2",
+      "groupIndex": 8,
+      "de": "DEINEM BRUDER,",
+      "heRef": "9:2",
+      "candidateHe": [
+        9
+      ],
+      "actualK": [
+        "ולאחייך"
+      ],
+      "originalNote": "K ולאחייך ist pluralisch, nicht ein einzelner Bruder.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:3",
+      "groupIndex": 18,
+      "de": "eine Freie;",
+      "heRef": "9:3",
+      "candidateHe": [
+        34,
+        35
+      ],
+      "actualK": [
+        "בן",
+        "חורי"
+      ],
+      "originalNote": "K בן חורי ist maskulin, während Deutsch die weibliche Freie nennt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:4",
+      "groupIndex": 16,
+      "de": "so ist das Kind",
+      "heRef": "9:4",
+      "candidateHe": [
+        32
+      ],
+      "actualK": [
+        "הוולך"
+      ],
+      "originalNote": "K הוולך statt einer regulären Form für Kind; aus dem wiederholten Anfangssatz erschlossene Lesung.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:4",
+      "groupIndex": 14,
+      "de": "IST DAS KIND",
+      "heRef": "9:4",
+      "candidateHe": [
+        32
+      ],
+      "actualK": [
+        "הוולך"
+      ],
+      "originalNote": "Tatsächliches K הוולך; Kind ist aus dem parallelen Anfang erschlossene Lesung.",
+      "disposition": "retain-orthographic-caution",
+      "assessment": "Auffällige tatsächliche K-Schriftgestalt im Roh-TEI bestätigt. Der Kontext stützt den deutschen Sachbezug; diese Gruppe dokumentiert konservative Quelllesungsunsicherheit, nicht eigenständig einen anderen Rechtsfall."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:5",
+      "groupIndex": 22,
+      "de": "FÜR JEDEN",
+      "heRef": "9:5",
+      "candidateHe": [
+        43,
+        44,
+        45
+      ],
+      "actualK": [
+        "לכל",
+        "אחת",
+        "ואחת"
+      ],
+      "originalNote": "K לכל אחת ואחת betrifft jede einzelne Frau; der deutsche Maskulinbezug ist nicht identisch.",
+      "disposition": "refine-grammatical-not-legal-note",
+      "assessment": "K korrigiert ausdrücklich אחד zu אחת; der feminine Bezug ist quellenbelegt. Deutsches für jeden kann jedoch auf die fünf schreibenden Männer zurückbezogen werden, deren Frauen jeweils betroffen sind. Grammatische Referenzabweichung, kein belegter Unterschied der Zahl oder der Gültigkeit."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:6",
+      "groupIndex": 14,
+      "de": "ein hebräischer",
+      "heRef": "9:6",
+      "candidateHe": [
+        34,
+        35,
+        36
+      ],
+      "actualK": [
+        "עד",
+        "אחד",
+        "יווני"
+      ],
+      "originalNote": "K hat an dieser dritten Stelle עד אחד יווני, also griechisch, nicht hebräisch.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:6",
+      "groupIndex": 15,
+      "de": "und ein griechischer Zeuge",
+      "heRef": "9:6",
+      "candidateHe": [
+        37,
+        38,
+        39
+      ],
+      "actualK": [
+        "ועד",
+        "אחד",
+        "עברי"
+      ],
+      "originalNote": "K hat an dieser vierten Stelle ועד אחד עברי, also hebräisch, nicht griechisch.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:6",
+      "groupIndex": 3,
+      "de": "UNTEREINANDER",
+      "heRef": "9:6",
+      "candidateHe": [
+        9,
+        12,
+        13
+      ],
+      "actualK": [
+        "באין",
+        "לתחת",
+        "זה"
+      ],
+      "originalNote": "K באין מתחת זה לתחת זה beschreibt über beide Urkunden laufende Signaturen; UNTEREINANDER gibt diese Richtung nicht eindeutig wieder.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:6",
+      "groupIndex": 6,
+      "de": "UNTEREINANDER",
+      "heRef": "9:6",
+      "candidateHe": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "actualK": [
+        "באין",
+        "מתחת",
+        "זה",
+        "לתחת",
+        "זה"
+      ],
+      "originalNote": "K beschreibt Signaturen von unter der einen bis unter die andere Urkunde; die deutsche Richtungsangabe ist unbestimmt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:6",
+      "groupIndex": 14,
+      "de": "EIN ZEUGE HEBRÄISCH",
+      "heRef": "9:6",
+      "candidateHe": [
+        34,
+        35,
+        36
+      ],
+      "actualK": [
+        "עד",
+        "אחד",
+        "יווני"
+      ],
+      "originalNote": "K nennt hier den dritten Zeugen griechisch.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:6",
+      "groupIndex": 15,
+      "de": "UND EIN ZEUGE GRIECHISCH",
+      "heRef": "9:6",
+      "candidateHe": [
+        37,
+        38,
+        39
+      ],
+      "actualK": [
+        "ועד",
+        "אחד",
+        "עברי"
+      ],
+      "originalNote": "K nennt hier den vierten Zeugen hebräisch.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:6",
+      "groupIndex": 16,
+      "de": "UNTEREINANDER UNTERSCHRIEBEN IST,",
+      "heRef": "9:6",
+      "candidateHe": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "actualK": [
+        "באין",
+        "מתחת",
+        "זה",
+        "לתחת",
+        "זה"
+      ],
+      "originalNote": "K beschreibt die über beide Urkunden laufenden Signaturen; die deutsche Richtung bleibt unbestimmt.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:7",
+      "groupIndex": 24,
+      "de": "und die Zeugen in der Mitte (unterzeichnet) sind,",
+      "heRef": "9:7",
+      "candidateHe": [
+        37,
+        38
+      ],
+      "actualK": [
+        "והעידים",
+        "מלמטן"
+      ],
+      "originalNote": "K והעידים מלמטן sagt darunter, Deutsch in der Mitte.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:7",
+      "groupIndex": 24,
+      "de": "UND DIE ZEUGEN[UNTERSCHRIFTEN] SICH IN DER MITTE BEFINDEN,",
+      "heRef": "9:7",
+      "candidateHe": [
+        37,
+        38
+      ],
+      "actualK": [
+        "והעידים",
+        "מלמטן"
+      ],
+      "originalNote": "K מלמטן heißt darunter; die deutsche Mitte entspricht nicht der tatsächlichen Ortsangabe.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "hoffmann",
+      "ref": "9:8",
+      "groupIndex": 22,
+      "de": "oder ihren Beinamen geschrieben hat,",
+      "heRef": "9:8",
+      "candidateHe": [
+        45
+      ],
+      "actualK": [
+        "וחניכתה"
+      ],
+      "originalNote": "K וחניכתה verbindet mit „und“, Deutsch alternativ „oder“.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:8",
+      "groupIndex": 8,
+      "de": "WAS DER JISRAÉLIT DIR SAGT,",
+      "heRef": "9:8",
+      "candidateHe": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "actualK": [
+        "מה",
+        "שישרא'",
+        "אומרין",
+        "לך"
+      ],
+      "originalNote": "K שישרא' אומרין nennt Israeliten im Plural; Deutsch singularisiert den anweisenden Israeliten.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:9",
+      "groupIndex": 13,
+      "de": "DIE ANTRAUUNGSURKUNDE ZU,",
+      "heRef": "9:9",
+      "candidateHe": [
+        29
+      ],
+      "actualK": [
+        "קידושיה"
+      ],
+      "originalNote": "K קידושיה benennt die Antrauungsgabe, nicht eindeutig eine Urkunde; deutsche Spezifizierung bleibt unsicher.",
+      "disposition": "refine-object-specificity-note",
+      "assessment": "קידושיה bezeichnet den Gegenstand ihrer Antrauung ohne Festlegung auf Geld oder Urkunde. Die deutsche Urkunde ist eine zusätzliche Spezifizierung; nicht als durch K ausgeschlossene Gegenstandsart oder notwendig falsche Rechtsform bezeichnen. Bestehendes uncertain wegen nicht belegter Spezifizierung ist vertretbar."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "9:10",
+      "groupIndex": 11,
+      "de": "DIE SUPPE VERSALZEN HAT,",
+      "heRef": "9:10",
+      "candidateHe": [
+        25,
+        26
+      ],
+      "actualK": [
+        "היקדיחה",
+        "תבשילו"
+      ],
+      "originalNote": "K היקדיחה תבשילו handelt vom Anbrennen seines Gerichts; Versalzen ist eine andere Handlung.",
+      "disposition": "retain-uncertain",
+      "assessment": "Tatsächliches K, ganzer deutscher Kontext und Roh-TEI stützen die vorsichtige Nichtgleichsetzung; keine erfundene Zahl- oder Rechtsfolgenabweichung festgestellt."
+    },
+    {
+      "version": "goldschmidt",
+      "ref": "8:6",
+      "groupIndex": 4,
+      "de": "IHRE NEBENBUHLERINNEN SEIEN ENTBUNDEN,",
+      "heRef": "8:6",
+      "candidateHe": [
+        3,
+        4
+      ],
+      "actualK": [
+        "צרותיהן",
+        "מותרות"
+      ],
+      "originalNote": "K מותרות heißt hier erlaubt, nicht bloß von der Leviratsehe entbunden.",
+      "disposition": "false-legal-contrast-corrected-concurrently",
+      "assessment": "Ursprüngliche unsichere Gruppe geprüft und als falschen Gegensatz gemeldet. Beim Recheck bereits durch den anderen Bearbeiter in aktive he [3,4] mit zutreffendem Entbindungs-/Erlaubniskommentar korrigiert; keine eigene Mutation vorgenommen.",
+      "currentState": {
+        "status": "active",
+        "he": [
+          3,
+          4
+        ]
+      }
+    }
+  ],
+  "resolvedConcurrently": [
+    "Goldschmidt 8:6: entbunden bereits auf aktive [3,4] mit Kontextnotiz korrigiert.",
+    "Beide 8:9: tatsächlicher deutscher Austritt getrennt werden/FORT nun Kandidat [43], aktive Ortsbezüge allein [44,45]."
+  ],
+  "changesAppliedByThisReviewer": false
+}

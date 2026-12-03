@@ -1,0 +1,150 @@
+{
+  "source": "https://media.githubusercontent.com/media/cdli-gh/data/master/cdli_cat.csv",
+  "checked": "2026-12-02",
+  "policy": "Exact CDLI composite identity and physical manuscript provenance, manually selected. A witness is representative only; no literary texts copied. Monument identities use exact RINAP numbers.",
+  "records": {
+    "1.170": {
+      "id_text": "255183",
+      "designation": "CDLI Literary 000369, ex. 011",
+      "museum_no": "N 3623 + N 7457 + Ist Ni 09601 + UM 29-13-194",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000369"
+    },
+    "1.176": {
+      "id_text": "255300",
+      "designation": "CDLI Literary 000782, ex. 024",
+      "museum_no": "UM 29-13-326 (+) UM 29-16-240",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000782"
+    },
+    "1.179": {
+      "id_text": "255346",
+      "designation": "CDLI Literary 000482, ex. 041 & 000788, ex. 007",
+      "museum_no": "UM 29-13-376",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000482, Q000788"
+    },
+    "1.180": {
+      "id_text": "255414",
+      "designation": "CDLI Literary 000761, ex. 044",
+      "museum_no": "UM 29-13-464",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000761"
+    },
+    "4.91": {
+      "id_text": "255892",
+      "designation": "CDLI Literary 000334, ex. 027",
+      "museum_no": "UM 29-15-038b",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000334"
+    },
+    "1.181": {
+      "id_text": "256067",
+      "designation": "CDLI Literary 000760, ex. 034",
+      "museum_no": "UM 29-15-239",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000760"
+    },
+    "1.183": {
+      "id_text": "256802",
+      "designation": "CDLI Literary 000762, ex. 018",
+      "museum_no": "UM 29-16-232",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000762"
+    },
+    "1.178": {
+      "id_text": "257266",
+      "designation": "CDLI Literary 000794, ex. 002",
+      "museum_no": "UM 55-21-375",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000794"
+    },
+    "1.159": {
+      "id_text": "259234",
+      "designation": "CDLI Literary 000333, ex. 001",
+      "museum_no": "CBS 02168 + CBS 02202 + CBS 11327 + CBS 12738 + CBS 13386 + N 1889",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000333"
+    },
+    "1.171": {
+      "id_text": "260878",
+      "designation": "CDLI Literary 000361, ex. 001",
+      "museum_no": "CBS 04564 + HS 1515",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000361"
+    },
+    "1.182": {
+      "id_text": "261111",
+      "designation": "CDLI Literary 000764, ex. 002",
+      "museum_no": "CBS 04915 + N 1317 (+) N 3736",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000764"
+    },
+    "1.153": {
+      "id_text": "286080",
+      "designation": "CDLI Literary 002701.04, ex. 002",
+      "museum_no": "BM 123392",
+      "provenience": "Nineveh (mod. Kuyunjik)",
+      "composite_id": "Q002701.04"
+    },
+    "4.41": {
+      "id_text": "421807",
+      "designation": "RINAP 5/1 Ashurbanipal 011, ex. 001",
+      "museum_no": "BM 091026 (was BM 012168)",
+      "provenience": "Nineveh (mod. Kuyunjik)",
+      "composite_id": "Q003710"
+    },
+    "2.119B": {
+      "id_text": "313081",
+      "designation": "RINAP 3/1 Sennacherib 022, ex. 001",
+      "museum_no": "OIM A02793",
+      "provenience": "Nineveh (mod. Kuyunjik)",
+      "composite_id": "Q003496"
+    },
+    "1.111": {
+      "id_text": "365278",
+      "designation": "CDLI Literary 002718.01, ex. 003",
+      "museum_no": "BM —",
+      "provenience": "Nineveh (mod. Kuyunjik)",
+      "composite_id": "Q002718.01"
+    },
+    "2.119C": {
+      "id_text": "466677",
+      "designation": "RINAP 3/2 Sennacherib 066, ex. 001",
+      "museum_no": "BM 124911",
+      "provenience": "Nineveh (mod. Kuyunjik)",
+      "composite_id": "Q003540"
+    },
+    "1.154": {
+      "id_text": "395025",
+      "museum_no": "Theodicy G",
+      "provenience": "Nineveh (mod. Kuyunjik)"
+    },
+    "2.135": {
+      "id_text": "472680",
+      "museum_no": "BM 091000",
+      "provenience": "Sippar-Yahrurum (mod. Tell Abu Habbah)"
+    },
+    "2.153": {
+      "id_text": "226580",
+      "museum_no": "Ist Ni 03191",
+      "designation": "RIME 3/2.01.01.20, ex. 01",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000947"
+    },
+    "2.154": {
+      "id_text": "263166",
+      "museum_no": "CBS 08326",
+      "designation": "RIME 4.01.05.add10, ex. 08",
+      "provenience": "Nippur (mod. Nuffar)",
+      "composite_id": "Q000613"
+    },
+    "1.75": {
+      "id_text": "435307",
+      "museum_no": "548/t",
+      "designation": "KBo 12, 038",
+      "provenience": "Ḫattusa (mod. Boğazkale)",
+      "composite_id": ""
+    }
+  }
+}

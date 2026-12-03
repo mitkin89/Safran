@@ -13378,6 +13378,1028 @@
    ],
    "kind": "he",
    "hash": "1eb83219f102bda5455521bbb0e671b0976eaa21"
+  },
+  {
+   "rel": "own/Mishnah Peah/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Peah",
+   "heTitle": "משנה פאה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 55749,
+   "hash": "b0efb1d41c54fd4f77c4062e2b1c1088d00e87ae"
+  },
+  {
+   "rel": "own/Mishnah Demai/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Demai",
+   "heTitle": "משנה דמאי",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 46454,
+   "hash": "9e11d4ad9119400f6feccd650cee7355a32f10ef"
+  },
+  {
+   "rel": "own/Mishnah Kilayim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Kilayim",
+   "heTitle": "משנה כלאים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 66281,
+   "hash": "cac598ebd74798fabcf9f146da79fa1e81eeba87"
+  },
+  {
+   "rel": "own/Mishnah Sheviit/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Sheviit",
+   "heTitle": "משנה שביעית",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 75084,
+   "hash": "6f1c77282e90f3d08f7152caae33ec32f89694d2"
+  },
+  {
+   "rel": "own/Mishnah Terumot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Terumot",
+   "heTitle": "משנה תרומות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 74001,
+   "hash": "ecdee121123f03e366b925464504bdf0c8341b1a"
+  },
+  {
+   "rel": "own/Mishnah Maasrot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Maasrot",
+   "heTitle": "משנה מעשרות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 34269,
+   "hash": "abf1b0c58bee0ebe599a1ba95dfe5ae6277ac80d"
+  },
+  {
+   "rel": "own/Mishnah Maaser Sheni/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Maaser Sheni",
+   "heTitle": "משנה מעשר שני",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 58574,
+   "hash": "19d286409efdd38539761597dc94dc6816e0d32c"
+  },
+  {
+   "rel": "own/Mishnah Challah/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Challah",
+   "heTitle": "משנה חלה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 35586,
+   "hash": "34bb4ac8070211a25cf71f76b0de95878ccffd45"
+  },
+  {
+   "rel": "own/Mishnah Orlah/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Orlah",
+   "heTitle": "משנה ערלה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 26521,
+   "hash": "4d77ccba9254858530b927866b77338bd95e7333"
+  },
+  {
+   "rel": "own/Mishnah Bikkurim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Bikkurim",
+   "heTitle": "משנה ביכורים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 33038,
+   "hash": "e1b62df21b19b76ba0b3afb4f9f1f2b65f7ce4be"
+  },
+  {
+   "rel": "own/Mishnah Berakhot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Berakhot",
+   "heTitle": "משנה ברכות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 41773,
+   "hash": "481666fbb96784426fbfd87ee223b297192f2ac9"
+  },
+  {
+   "rel": "own/Mishnah Peah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Peah",
+   "heTitle": "משנה פאה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 62045,
+   "hash": "48afd433d751b2513cc383a65f00e219996fb2c4"
+  },
+  {
+   "rel": "own/Mishnah Demai/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Demai",
+   "heTitle": "משנה דמאי",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 169657,
+   "hash": "301af5765e4f31741e47fd49fe494dedbd98b746"
+  },
+  {
+   "rel": "own/Mishnah Kilayim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Kilayim",
+   "heTitle": "משנה כלאים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 79937,
+   "hash": "df0e1c2ea3fe6c80df50b970efdec48e3274cd20"
+  },
+  {
+   "rel": "own/Mishnah Sheviit/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Sheviit",
+   "heTitle": "משנה שביעית",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 88796,
+   "hash": "5b87ed4dbb645b63547aea57e5e02d1c356af962"
+  },
+  {
+   "rel": "own/Mishnah Terumot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Terumot",
+   "heTitle": "משנה תרומות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 90271,
+   "hash": "9350f65ea872e9d26ff0314858fa3233e3a8a478"
+  },
+  {
+   "rel": "own/Mishnah Maasrot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Maasrot",
+   "heTitle": "משנה מעשרות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 33595,
+   "hash": "434a5dfaacae35b796fc0e3d82e2e712da93c9be"
+  },
+  {
+   "rel": "own/Mishnah Maaser Sheni/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Maaser Sheni",
+   "heTitle": "משנה מעשר שני",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 46907,
+   "hash": "bb47ffecc12038fda81fa7bdaa33ac3841f07fc0"
+  },
+  {
+   "rel": "own/Mishnah Challah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Challah",
+   "heTitle": "משנה חלה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 28993,
+   "hash": "c4b19448053f5b94d7343a9542d9256f813f3372"
+  },
+  {
+   "rel": "own/Mishnah Orlah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Orlah",
+   "heTitle": "משנה ערלה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 22948,
+   "hash": "db9a1ab82c0e0697b1f9769224e398c129276678"
+  },
+  {
+   "rel": "own/Mishnah Bikkurim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Bikkurim",
+   "heTitle": "משנה ביכורים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Zeraim"
+   ],
+   "bytes": 28528,
+   "hash": "e7ac7ca79fd02a27d65b1fbec1c013d70efa73ac"
+  },
+  {
+   "rel": "own/Mishnah Shabbat/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Shabbat",
+   "heTitle": "משנה שבת",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 148286,
+   "hash": "d280e2f7f890693d35f5c65fb2e16afc7be3c975"
+  },
+  {
+   "rel": "own/Mishnah Eruvin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Eruvin",
+   "heTitle": "משנה עירובין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 3775437,
+   "hash": "3d725c415df8a9b5d8578be2cca9a3cb6410a9c8"
+  },
+  {
+   "rel": "own/Mishnah Pesachim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Pesachim",
+   "heTitle": "משנה פסחים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 8972618,
+   "hash": "184053340a2badaf764accaf364cc24e4bbccd09"
+  },
+  {
+   "rel": "own/Mishnah Shekalim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Shekalim",
+   "heTitle": "משנה שקלים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 1537321,
+   "hash": "c21de3c470c834ecf79856b4e5804c5de3753a7f"
+  },
+  {
+   "rel": "own/Mishnah Yoma/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Yoma",
+   "heTitle": "משנה יומא",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 5814490,
+   "hash": "bf88ff89770fd884bde1557333f1a16766503537"
+  },
+  {
+   "rel": "own/Mishnah Sukkah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Sukkah",
+   "heTitle": "משנה סוכה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 109037,
+   "hash": "a90aefb52f698b2b658e819767a9190ce6e53b3d"
+  },
+  {
+   "rel": "own/Mishnah Beitzah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Beitzah",
+   "heTitle": "משנה ביצה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 338668,
+   "hash": "fe740bc81f13a8aee34b746909a5827fffb4ad55"
+  },
+  {
+   "rel": "own/Mishnah Rosh Hashanah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Rosh Hashanah",
+   "heTitle": "משנה ראש השנה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 114386,
+   "hash": "0127bc5f0bb0e4c597b95fec02e7d4a5c6fc2382"
+  },
+  {
+   "rel": "own/Mishnah Ta'anit/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Ta'anit",
+   "heTitle": "משנה תענית",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 79641,
+   "hash": "07be66e85a3edc90024c2b3d1b7d9987b2f1f041"
+  },
+  {
+   "rel": "own/Mishnah Megillah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Megillah",
+   "heTitle": "משנה מגילה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 574349,
+   "hash": "aee7063e932701056734b1b84092147e0ebc60b0"
+  },
+  {
+   "rel": "own/Mishnah Moed Katan/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Moed Katan",
+   "heTitle": "משנה מועד קטן",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 2827524,
+   "hash": "b31abf3df7156873566ceb95231c5929be12e6dd"
+  },
+  {
+   "rel": "own/Mishnah Chagigah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Chagigah",
+   "heTitle": "משנה חגיגה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 2663268,
+   "hash": "bc9277e9abe94d93f80df143fc4ed482699ecc56"
+  },
+  {
+   "rel": "own/Mishnah Yevamot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Yevamot",
+   "heTitle": "משנה יבמות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 411870,
+   "hash": "17a04e3516029d9c207ef5bf62f7f5bc670fe174"
+  },
+  {
+   "rel": "own/Mishnah Ketubot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Ketubot",
+   "heTitle": "משנה כתובות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 364002,
+   "hash": "9bf29aad563c7cf96d4a6ee7490c834d112f189c"
+  },
+  {
+   "rel": "own/Mishnah Nedarim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Nedarim",
+   "heTitle": "משנה נדרים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 362589,
+   "hash": "ace49aa7bc1fb4eb0e26ad283ddfe0ecc7918836"
+  },
+  {
+   "rel": "own/Mishnah Nazir/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Nazir",
+   "heTitle": "משנה נזיר",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 234832,
+   "hash": "aa0447c39b1ccbd55f32f83dbfc226fd75c0e8a3"
+  },
+  {
+   "rel": "own/Mishnah Sotah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Sotah",
+   "heTitle": "משנה סוטה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 233633,
+   "hash": "90dfcb7986fea3b190308a2172dd0a51fd995b95"
+  },
+  {
+   "rel": "own/Mishnah Gittin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Gittin",
+   "heTitle": "משנה גיטין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 223442,
+   "hash": "563896fed28e114cc7189a29e8cff841bfebaa2a"
+  },
+  {
+   "rel": "own/Mishnah Kiddushin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Kiddushin",
+   "heTitle": "משנה קידושין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nashim"
+   ],
+   "bytes": 119410,
+   "hash": "5633f9b96832f2294ac7cc210fbff466d755b7fd"
+  },
+  {
+   "rel": "own/Mishnah Bava Kamma/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Bava Kamma",
+   "heTitle": "משנה בבא קמא",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 164144,
+   "hash": "37a717fb5d02966d60749cb09656500d5a6a49d9"
+  },
+  {
+   "rel": "own/Mishnah Bava Metzia/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Bava Metzia",
+   "heTitle": "משנה בבא מציעא",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 221430,
+   "hash": "cdc369b3da07e9c9361c53f3cfe8daee944df395"
+  },
+  {
+   "rel": "own/Mishnah Bava Batra/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Bava Batra",
+   "heTitle": "משנה בבא בתרא",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 331519,
+   "hash": "bc001663285ce0351d2102172e94233e1047c39f"
+  },
+  {
+   "rel": "own/Mishnah Sanhedrin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Sanhedrin",
+   "heTitle": "משנה סנהדרין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 233570,
+   "hash": "5923578aad6e58f881a6b9d495e78f4c7245cfc7"
+  },
+  {
+   "rel": "own/Mishnah Makkot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Makkot",
+   "heTitle": "משנה מכות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 92366,
+   "hash": "6639576ff92960f201be5bd8637b69782b7d6580"
+  },
+  {
+   "rel": "own/Mishnah Shevuot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Shevuot",
+   "heTitle": "משנה שבועות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 152909,
+   "hash": "a1427a64b12554ce39efd329ccd26e7f07f58c70"
+  },
+  {
+   "rel": "own/Mishnah Eduyot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Eduyot",
+   "heTitle": "משנה עדיות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 218764,
+   "hash": "a944e99d8204c29dfd127c2c321cd3f7c117b877"
+  },
+  {
+   "rel": "own/Mishnah Avodah Zarah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Avodah Zarah",
+   "heTitle": "משנה עבודה זרה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 115366,
+   "hash": "9e6404f2d3874cf61993fe9bf260f2794434923e"
+  },
+  {
+   "rel": "own/Pirkei Avot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Pirkei Avot",
+   "heTitle": "משנה אבות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 143622,
+   "hash": "b40e746060aa9f889cad41b8e28487d30cefa45b"
+  },
+  {
+   "rel": "own/Mishnah Horayot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Horayot",
+   "heTitle": "משנה הוריות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Nezikin"
+   ],
+   "bytes": 49955,
+   "hash": "2ce4de1d953f5556773538791d5d0ea0935055e1"
+  },
+  {
+   "rel": "own/Mishnah Zevachim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Zevachim",
+   "heTitle": "משנה זבחים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 425426,
+   "hash": "8b034b50bfd575f458a5d0139560f540d77e5b23"
+  },
+  {
+   "rel": "own/Mishnah Menachot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Menachot",
+   "heTitle": "משנה מנחות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 339735,
+   "hash": "f614b6264634060895821f3f55151f8822c35cdc"
+  },
+  {
+   "rel": "own/Mishnah Chullin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Chullin",
+   "heTitle": "משנה חולין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 268409,
+   "hash": "4c69fafee9394e4a192bbb53e7080463f60b1aed"
+  },
+  {
+   "rel": "own/Mishnah Bekhorot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Bekhorot",
+   "heTitle": "משנה בכורות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 244051,
+   "hash": "95993c0643a48400c27631cda282135352b42ac1"
+  },
+  {
+   "rel": "own/Mishnah Arakhin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Arakhin",
+   "heTitle": "משנה ערכין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 184236,
+   "hash": "f2053252456643abb277ee371b2f6dfc243645f1"
+  },
+  {
+   "rel": "own/Mishnah Temurah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Temurah",
+   "heTitle": "משנה תמורה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 133144,
+   "hash": "08d076b3bbece58a77ff35e218358cdc727c6fae"
+  },
+  {
+   "rel": "own/Mishnah Keritot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Keritot",
+   "heTitle": "משנה כריתות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 181944,
+   "hash": "656590a6bd02842e7a23a70adde4d33cefcf6be8"
+  },
+  {
+   "rel": "own/Mishnah Meilah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Meilah",
+   "heTitle": "משנה מעילה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 134760,
+   "hash": "01348a7109e0852de83b284ddb5d119313ee1232"
+  },
+  {
+   "rel": "own/Mishnah Tamid/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Tamid",
+   "heTitle": "משנה תמיד",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 141524,
+   "hash": "65355153f6fd88c2d81de4362256f98fcdfaad44"
+  },
+  {
+   "rel": "own/Mishnah Middot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Middot",
+   "heTitle": "משנה מדות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 140720,
+   "hash": "809e0f7f75cf5c83d10bb2347d97f172aa2622a1"
+  },
+  {
+   "rel": "own/Mishnah Kinnim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Kinnim",
+   "heTitle": "משנה קינים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Kodashim"
+   ],
+   "bytes": 183497,
+   "hash": "9c7861a4a9492a0c01aac294756c93e325fb51e4"
+  },
+  {
+   "rel": "own/Mishnah Kelim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Kelim",
+   "heTitle": "משנה כלים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 1022986,
+   "hash": "4f3e5b957a62cb6c5b61f867ad26f8dff6efb1e2"
+  },
+  {
+   "rel": "own/Mishnah Oholot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Oholot",
+   "heTitle": "משנה אהלות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 722496,
+   "hash": "0880cba1010404ad8c99b0287d3a132c0823ec96"
+  },
+  {
+   "rel": "own/Mishnah Negaim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Negaim",
+   "heTitle": "משנה נגעים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 358027,
+   "hash": "00941e5a6660b7c554f0768640be9b1e24ebb41e"
+  },
+  {
+   "rel": "own/Mishnah Parah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Parah",
+   "heTitle": "משנה פרה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 283432,
+   "hash": "c93cf587ede210cf640ab9557a96277b11064435"
+  },
+  {
+   "rel": "own/Mishnah Tahorot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Tahorot",
+   "heTitle": "משנה טהרות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 251353,
+   "hash": "7bf921bc8c2bf2f287fc8e94fae3c5abed2fda8e"
+  },
+  {
+   "rel": "own/Mishnah Mikvaot/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Mikvaot",
+   "heTitle": "משנה מקואות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 247293,
+   "hash": "c14d939bceb737ad0ae201c09c30f6daa47499e7"
+  },
+  {
+   "rel": "own/Mishnah Niddah/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Niddah",
+   "heTitle": "משנה נדה",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 220304,
+   "hash": "f71e6c3e6eaabf4381dc4d7b3803b4510e18218c"
+  },
+  {
+   "rel": "own/Mishnah Makhshirin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Makhshirin",
+   "heTitle": "משנה מכשירין",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 129650,
+   "hash": "fe20149f70fddce20c5650719f03d5f7a0871792"
+  },
+  {
+   "rel": "own/Mishnah Zavim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Zavim",
+   "heTitle": "משנה זבים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 114094,
+   "hash": "0d96da8349057209d3c0a4d06174daeefd1bbfa7"
+  },
+  {
+   "rel": "own/Mishnah Tevul Yom/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Tevul Yom",
+   "heTitle": "משנה טבול יום",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 85314,
+   "hash": "ea26c713bd4606a77734880c00bb4612f45b1e14"
+  },
+  {
+   "rel": "own/Mishnah Yadayim/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Yadayim",
+   "heTitle": "משנה ידים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 82979,
+   "hash": "75c3ce80db44a48eed492dbff04376c4cc2feb4a"
+  },
+  {
+   "rel": "own/Mishnah Oktzin/de/Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de].json",
+   "title": "Mishnah Oktzin",
+   "heTitle": "משנה עוקצים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 80159,
+   "hash": "ad2ee6e0ca1d0f30a312bfe3a910dabe5a4c5204"
   }
  ]
 }

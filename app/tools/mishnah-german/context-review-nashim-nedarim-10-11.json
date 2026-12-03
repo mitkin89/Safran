@@ -1,0 +1,6654 @@
+[
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b2840534418b403cb92c45923351c2e04e9ae2e2c066d2fa72e0d1d0665692a9",
+      "germanMainTextSha256": "a153c3667195334741685887c7b9ce760adfe44e6d445554870eaff99d978239"
+    },
+    "note": "Gemeinsame Aufhebung und Bestätigungsfall vollständig.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DIE GELÜBDE",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "EINER VERLOBTEN",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "KÖNNEN IHR VATER",
+        "he": [
+          2,
+          4
+        ]
+      },
+      {
+        "de": "UND IHR MANN",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "[NUR ZUSAMMEN] AUFHEBEN.",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "HEBT DER VATER ES AUF",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "UND NICHT DER EHEMANN",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "ODER DER EHEMANN",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "UND NICHT DER VATER,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "SO IST ES NICHT AUFGEHOBEN,",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "UND SELBSTVERSTÄNDLICH,",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "WENN EINER VON IHNEN ES BESTÄTIGT HAT.",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "96d41b4524ca37ecf24988b86f191f0f2d18409d37953ed3d0321067df90927f",
+      "germanMainTextSha256": "1f089c583db9a4daf37de519d1937df775d330032721e064f3b87f5d94f1ebc8"
+    },
+    "note": "Beide Rechtsübergänge und Mannbarkeit getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "STIRBT DER VATER,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "SO GEHT SEINE GEWALT NICHT",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "AUF DEN EHEMANN ÜBER:",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "STIRBT DER EHEMANN,",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "SO GEHT SEINE GEWALT",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "AUF DEN VATER ÜBER.",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "IN DIESER HINSICHT",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "IST DAS RECHT DES VATERS BEDEUTENDER",
+        "he": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "ALS DAS DES EHEMANNES,",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "IN ANDERER HINSICHT ABER",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "IST DAS RECHT DES EHEMANNES BEDEUTENDER",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "ALS DAS DES VATERS:",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "DER EHEMANN",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "KANN [IHRE GELÜBDE] AUFHEBEN,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "WENN SIE MANNBARIST,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "DER VATER",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "KANN SIE NICHT AUFHEBEN,",
+        "he": [
+          28,
+          29
+        ]
+      },
+      {
+        "de": "WENN SIE MANNBAR IST.",
+        "he": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "edfd75ef9a6638c70a6bc6b5b9cf256cdf3e78caf0d3b7c52ea8dcfd5369e11f",
+      "germanMainTextSha256": "0e7ad0ff9846d39de7ae02f373a4dd12f0daee69c6992ad930cf409748fd3475"
+    },
+    "note": "Hundertmalige Verlobung und Stunde eigener Gewalt getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN SIE ALS VERLOBTE GELOBT HAT",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "UND AM SELBEN TAGE GESCHIEDEN WORDEN IST",
+        "he": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "de": "UND SICH AM SELBEN TAGE WIEDERUM VERLOBT HAT,",
+        "he": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "SELBST HUNDERTMAL,",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "SO KÖNNEN IHR VATER",
+        "he": [
+          11,
+          14
+        ]
+      },
+      {
+        "de": "UND IHR LETZTER MANN",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "[NUR ZUSAMMEN] IHRE GELÜBDE AUFHEBEN.",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "DIE REGEL HIERBEI IST:",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "SOLANGE SIE NICHT",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "EINE STUNDE",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "IN IHRER EIGENEN GEWALT WAR,",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "KÖNNEN IHR VATER",
+        "he": [
+          25,
+          28
+        ]
+      },
+      {
+        "de": "UND IHR LETZTER MANN",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "[NUR ZUSAMMEN] IHRE GELÜBDE AUFHEBEN.",
+        "he": [
+          28,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "5bfc4ed8b488e1bdff049fa9f5cb72655d0a230b7e8998fb357980bbb46fa3bf",
+      "germanMainTextSha256": "6729374f12bedfe7fb2adddcde1380fb9fdf169e52faad37971839f7d90443d0"
+    },
+    "note": "Die zwei Aufhebungsformeln nicht vermischt. Wechsel meine/seine Gewalt als Redeperspektive erläutert.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "ES IST BEI DEN GELEHRTEN BRAUCH,",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "DASS [DER VATER],",
+        "he": [],
+        "note": "Deutsche Subjektergänzung."
+      },
+      {
+        "de": "BEVOR SEINE TOCHTER",
+        "he": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "VON IHM GEHT,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "ZU IHR SPRICHT:",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "ALLE GELÜBDE,",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "DIE DU IN MEINEM HAUSE GETAN HAST,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "SEIEN AUFGEHOBEN.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "EBENSO SPRICHT DER EHEMANN,",
+        "he": [
+          19,
+          20,
+          25
+        ]
+      },
+      {
+        "de": "BEVOR SIE IN SEINE GEWALT KOMMT,",
+        "he": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "ZU IHR:",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "ALLE GELÜBDE,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "DIE DU,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "BEVOR DU IN MEINE GEWALT KOMMST,",
+        "he": [
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "de": "GELOBT HAST,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "SEIEN AUFGEHOBEN.",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "SOBALD SIE NÄMLICH",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "IN SEINE GEWALT GEKOMMEN IST,",
+        "he": [
+          38,
+          39
+        ],
+        "note": "K לרשותי meine Gewalt als Zitat, Deutsch dritte Person im Erzählertext."
+      },
+      {
+        "de": "KANN ER SIE NICHT MEHR AUFHEBEN.",
+        "he": [
+          40,
+          41,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "7c08f6aa05907249fcef42c09e29a2781a3a9e51dd0cb24efc65ffacfd2fe0fe",
+      "germanMainTextSha256": "cf59edec05ee887dabf4abcc13400fb5372db4958c30b485684622ee3245a895"
+    },
+    "note": "Mannbarkeit, zwölf Monate und dreißig Tage im ganzen elliptischen Satz gelesen. K בוגרת וששהת hat einen zusätzlichen ו-Anschluss; daraus allein folgt keine sicher eigenständige Rechtskategorie. Beide deutschen Fassungen bewahren die zwölfmonatige und dreißigtägige Dauer; Kopplung als Auslegungsfrage, nicht erwiesene Rechtsabweichung.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN EINE MANNBARE",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "ZWÖLF MONATEODER",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "EINE WITWE",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "DREISSIG TAGEZUGEBRACHT HAT,",
+        "he": [
+          1,
+          6,
+          7
+        ],
+        "note": "Warteprädikat aus וששהת und dreißig Tage שלושים יום als elliptische gemeinsame Aussage. Die K-Koordination entscheidet für sich keine eigenständige andere Kategorie."
+      },
+      {
+        "de": "SO KANN,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "WIE R. ELIE͑ZER SAGT,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "IHR MANN,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "DA ER",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "ZU IHREM UNTERHALTE",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "VERPFLICHTET IST,",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "[IHRE GELÜBDE] AUFHEBEN;",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "DIE WEISEN SAGEN,",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "DER EHEMANN KÖNNE SIE NICHT EHER AUFHEBEN,",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "ALS BIS SIE IN SEINE GEWALT GEKOMMEN IST.",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "ba732e1311ef9ae85401e3d7acd0aa89f23fd394d1343783bc86439fb842e288",
+      "germanMainTextSha256": "3c45aed9bfe394daade7fbf0e8adba757c7275f75c2852f185d3318c656e4c6e"
+    },
+    "note": "Drei Positionen, Erwerb durch Mann/Himmel und fehlende vollständige Bindung getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DIE GELÜBDE",
+        "he": [],
+        "note": "Deutsche vorangestellte Explikation des Aufhebungsgegenstands."
+      },
+      {
+        "de": "EINER ANWÄRTERIN DER SCHWAGEREHE,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "EINERLEI OB EIN SCHWAGER [VORHANDEN IST]",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "ODER ZWEI,",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "KANN DER SCHWAGER,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "WIE R. ELIE͑ZEF SAGT,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "AUFHEBEN;",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "R. JEHOŠUA͑ SAGT,",
+        "he": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "NUR EINER",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "UND NICHT ZWEI;",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "R. A͑QIBA SAGT,",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "WEDER EINER",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "NOCH ZWEI.",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "R. ELIE͑ZER SPRACH:",
+        "he": [
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "de": "WENN MAN DIE GELÜBDE EINER FRAU,",
+        "he": [
+          29,
+          30,
+          31,
+          38
+        ]
+      },
+      {
+        "de": "DIE MAN SICH SELBER ANGEEIGNET HAT,",
+        "he": [
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "AUFHEBEN KANN,",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "de": "WIE SOLLTE MAN",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "DIE GELÜBDE EINER FRAU,",
+        "he": [
+          39,
+          46
+        ]
+      },
+      {
+        "de": "DIE EINEM VOM HIMMEL ZUGEEIGNET IST,",
+        "he": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "NICHT AUFHEBEN KÖNNEN?",
+        "he": [
+          43,
+          44,
+          45
+        ]
+      },
+      {
+        "de": "R. A͑QIBA SPRACH ZU IHM:",
+        "he": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "de": "NEIN,",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "WENN DIES",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "VON EINER FRAU GILT,",
+        "he": [
+          54,
+          53
+        ]
+      },
+      {
+        "de": "DIE MAN SICH SELBER ANGEEIGNET HAT,",
+        "he": [
+          55,
+          56,
+          57
+        ]
+      },
+      {
+        "de": "ÜBER DIE ANDERE KEINE GEWALT HABEN,",
+        "he": [
+          58,
+          59,
+          60,
+          61
+        ]
+      },
+      {
+        "de": "SOLLTE DIES AUCH",
+        "he": [
+          62
+        ]
+      },
+      {
+        "de": "VON EINER FRAU GELTEN,",
+        "he": [
+          63,
+          62
+        ]
+      },
+      {
+        "de": "DIE EINEM VOM HIMMEL ZUGEEIGNET IST,",
+        "he": [
+          64,
+          65,
+          66
+        ]
+      },
+      {
+        "de": "ÜBER DIE ANDERE GEWALTHABEN!?",
+        "he": [
+          67,
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "de": "DA SPRACH R. JEHOŠUA͑ ZU IHM:",
+        "he": [
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "de": "A͑QIBA,",
+        "he": [
+          75
+        ]
+      },
+      {
+        "de": "DEINE WORTE [SIND ZUTREFFEND]",
+        "he": [
+          76
+        ]
+      },
+      {
+        "de": "BEI ZWEI SCHWÄGERN,",
+        "he": [
+          77,
+          78
+        ]
+      },
+      {
+        "de": "WAS ABER HAST DU",
+        "he": [
+          79,
+          80
+        ]
+      },
+      {
+        "de": "BEI EINEM SCHWAGERZU ERWIDERN?",
+        "he": [
+          81,
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "de": "DIESER ERWIDERTE:",
+        "he": [
+          85,
+          86
+        ]
+      },
+      {
+        "de": "DIE SCHWÄGERIN IST",
+        "he": [
+          88
+        ]
+      },
+      {
+        "de": "DEM SCHWAGER NICHT GANZ SO EIGEN,",
+        "he": [
+          87,
+          89,
+          90
+        ]
+      },
+      {
+        "de": "WIE DIE VERLOBTE",
+        "he": [
+          91,
+          92
+        ]
+      },
+      {
+        "de": "DEM EHEMANNEEIGEN IST.",
+        "he": [
+          93,
+          94
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b7a48f0f055afbcafa6252b1d10f0cbbd84539057067ac15e0b5dd9f9e0bcb8d",
+      "germanMainTextSha256": "5288b4afd684023dee16ee61188c5bc2f709a430b7b2b8f2bb7a1973aaa09511"
+    },
+    "note": "Vorausgelübde und exegetisches Bestätigungs-/Aufhebungsargument vollständig.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "SAGT JEMAND ZU SEINER FRAU:",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "ALLE GELÜBDE,",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "DIE DU VON JETZT AB",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "BIS ICH",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "VON JENEM ORTE ZURÜCKKOMME",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "TUST,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "SOLLEN BESTEHEN,",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "SO HAT ER NICHTS GESAGT;",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "[SAGT ER:]",
+        "he": [],
+        "note": "Deutscher Redeeinsatz."
+      },
+      {
+        "de": "SOLLEN AUFGEHOBEN SEIN,",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "SO SIND SIE,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "WIE R. ELIE͑ZER SAGT,",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "AUFGEHOBEN,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "UND AVIE DIE WEISEN SAGEN,",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "NICHT AUFGEHOBEN.",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "R. ELIE͑ZER SPRACH:",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "WENN ER GELÜBDE AUFHEBEN KANN,",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "de": "DIE BEREITS DIE EIGENHEIT DES VERBOTES ERLANGT HABEN,",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "WIE SOLLTE ER GELÜBDE,",
+        "he": [
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "de": "DIE DIE EIGENHEIT DES VERBOTES NOCH NICHT ERLANGT HABEN,",
+        "he": [
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "NICHT AUFHEBEN KÖNNEN!?",
+        "he": [
+          36,
+          37
+        ]
+      },
+      {
+        "de": "SIE ERWIDERTEN IHM:",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "ES HEISST:ihr Mann bestätige es",
+        "he": [
+          45,
+          46
+        ]
+      },
+      {
+        "de": "und ihr Mann hebe es auf,",
+        "he": [
+          47,
+          48
+        ]
+      },
+      {
+        "de": "WAS DEN ZUSTAND DER BESTÄTIGUNG ERLANGT HAT,",
+        "he": [
+          49,
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "de": "UNTERLIEGT AUCH DER AUFHEBUNG,",
+        "he": [
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "de": "UND WAS DEN ZUSTAND DER BESTÄTIGUNG NICHT ERLANGT HAT,",
+        "he": [
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "de": "UNTERLIEGT AUCH NICHT DER AUFHEBUNG.",
+        "he": [
+          60,
+          61,
+          62,
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "10:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "268283053c186225dadbc9cd866d17561623145cd8ddbbc71ed9fbf329370e14",
+      "germanMainTextSha256": "b63d75ac7af6cc9e5b88329548a20ee56ad7810d31ef95e4cbf6e68fba083e77"
+    },
+    "note": "Nacht zum Sabbat und Dämmerung als unterschiedliche Fristfälle.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "DIE AUFHEBUNG VON GELÜBDEN",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "KANN DEN GANZEN TAG ERFOLGEN.",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "DIES GILT",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "ERLEICHTERND",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "UNDERSCHWEREND,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "UND ZWAR:",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "GELOBT SIE [BEISPIELSWEISE]",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "IN DER NACHT ZUM ŠABBATH,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "SO KANN ER ES",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "IN DER NACHT ZUM ŠABBATH",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "AUFHEBEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "UND AM ŠABBATH",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "BIS ES DUNKEL IST;",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "GELOBT SIE",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "BEI EINTRETENDER DUNKELHEIT,",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "SO KANN ER ES AUFHEBEN,",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "SOLANGE ES NICHT DUNKEL IST,",
+        "he": [
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "de": "IST ES DUNKEL GEWORDEN,",
+        "he": [
+          26,
+          29
+        ]
+      },
+      {
+        "de": "OHNE DASS ER ES AUFGEHOBEN HAT,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "SO KANN ER ES NICHT MEHR AUFHEBEN.",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "crossUnitSources": {
+      "11:2": {
+        "he": [
+          "אילו",
+          "הן",
+          "נידרי",
+          "עינוי",
+          "נפש",
+          "אמרה",
+          "ק",
+          "ונם",
+          "פירות",
+          "העולם",
+          "עלי",
+          "הרי",
+          "זה",
+          "יפר",
+          "פרות",
+          "המדינה",
+          "זו",
+          "עלי",
+          "יביא",
+          "לה",
+          "ממדינה",
+          "אחרת",
+          "פירות",
+          "החנווני",
+          "זה",
+          "עליי",
+          "אינו",
+          "יכול",
+          "להפר",
+          "אם",
+          "לא",
+          "היתה",
+          "פרנסתו",
+          "אלא",
+          "ממנו",
+          "הרי",
+          "זה",
+          "יפר",
+          "דברי",
+          "ר'",
+          "יוסה"
+        ],
+        "heWordsSha256": "bac6b44d1fce27009d1ed0f3c80371516690f82dd248e7eeb398db3cdc6fe597"
+      }
+    },
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "4675969a46d341422f262953c648cea92b8795908291f466744f075252206c6f",
+      "germanMainTextSha256": "cb2a62442a7186fcbbc2c37fb399356f664ff8ad3b281d3b1f86cbd0d427f101"
+    },
+    "note": "Enthält den ganzen K-Abschnitt 11:2; fehlende eigene deutsche 11:2 ist kein Fehlbestand. Teilwort ק / ונם als tatsächliche Indizes gelesen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "FOLGENDE GELÜBDE",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "KANN ER AUFHEBEN:",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "DINGE [BETREFFEND],",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "DIE EINE KASTEIUNG DES LEIBES SIND:",
+        "he": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "WENN ICH BADE,",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "ODER: WENN ICH NICHT BADE,",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "WENN ICH MICH SCHMÜCKE,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "ODER: WENN ICH MICH NICHT SCHMÜCKE.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "R. JOSE SPRACH:",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "DIES SIND KEINE GELÜBDE",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "DER KASTEIUNG DES LEIBES.",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "FOLGENDES [VIELMEHR] SIND GELÜBDE",
+        "he": [
+          0,
+          1,
+          2
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "DER KASTEIUNG DES LEIBES.",
+        "he": [
+          3,
+          4
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SAGT SIE:",
+        "he": [
+          5
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "QONAM",
+        "he": [
+          6,
+          7
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SEIEN MIR",
+        "he": [
+          10
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "DIE FRÜCHTE DER WELT,",
+        "he": [
+          8,
+          9
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SO KANN ER ES AUFHEBEN;",
+        "he": [
+          11,
+          12,
+          13
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "[SAGT SIE: QONAM]",
+        "he": [],
+        "note": "Ergänzter deutscher wiederholter Formelkopf."
+      },
+      {
+        "de": "SEIEN MIR",
+        "he": [
+          17
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "DIE FRÜCHTE DIESER PROVINZ,",
+        "he": [
+          14,
+          15,
+          16
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SO HOLE ER SIE IHR",
+        "he": [
+          18,
+          19
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "AUS EINER ANDEREN PROVINZ.",
+        "he": [
+          20,
+          21
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "[SAGT SIE: QONAM]",
+        "he": [],
+        "note": "Ergänzter deutscher Formelkopf."
+      },
+      {
+        "de": "SEIEN MIR",
+        "he": [
+          25
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "DIE FRÜCHTE DIESES KRÄMERS,",
+        "he": [
+          22,
+          23,
+          24
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SO KANN ER ES NICHT AUFHEBEN;",
+        "he": [
+          26,
+          27,
+          28
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "ERHÄLT ER ABER SEINEN UNTERHALT NUR VON DIESEM,",
+        "he": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "SO KANN ER ES AUFHEBEN",
+        "he": [
+          35,
+          36,
+          37
+        ],
+        "heRef": "11:2"
+      },
+      {
+        "de": "– SO R. JOSE.",
+        "he": [
+          38,
+          39,
+          40
+        ],
+        "heRef": "11:2"
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "00fb0fb2e0e8a94c717be9b6056c6faea9a18ef842087cd18a7b39ffd78a536b",
+      "germanMainTextSha256": "1caded05a40c5d356dea7992f79e92d30ca5482992eac0fdb927d37cdf360201"
+    },
+    "note": "K-Herrenloses ausgelassen, Konam-Formeln sprachlich negativ expliziert.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          14
+        ],
+        "reason": "K ובהבקר Herrenloses zusätzlich zu den drei Erntegaben; kein Gegenstück im gelieferten Haupttext."
+      }
+    ],
+    "groups": [
+      {
+        "de": "SAGT SIE:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "QONAM,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DASS ICH VON DEN MENSCHEN NICHTS GENIESSE,",
+        "he": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "SO KANN EU ES NICHT AUFHEBEN,",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "UND SIE KANN",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "VON DER NACHLESE,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "DEM VERGESSENEN",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "UND DEM ECKENLASSEGENIESSEN.",
+        "he": [
+          13,
+          10
+        ]
+      },
+      {
+        "de": "[SAGT JEMAND:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "QONAM,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "DASS PRIESTER",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "ODER LEVITEN",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "VON MIR NICHTS GENIESSEN,",
+        "he": [
+          18,
+          19
+        ],
+        "note": "Deutsch expliziert die Konam-Verbotswirkung negativ, K נהנים לי formal positiv."
+      },
+      {
+        "de": "SO KÖNNEN SIEGEGEN SEINEN WILLEN NEHMEN;",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "WENN ABER:",
+        "he": [],
+        "note": "Deutscher Fallwechsel."
+      },
+      {
+        "de": "DASS DIESE PRIESTER",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "ODER DIESE LEVITEN",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "VON MIR NICHTS GENIESSEN,",
+        "he": [
+          27,
+          28
+        ],
+        "note": "Konam-Verbot negativ expliziert, ohne eigenes K-Negationswort."
+      },
+      {
+        "de": "SO ERHALTEN ES ANDERE.",
+        "he": [
+          29,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "bb1fcd388deaa4e52af96047075667a943caa0401ebac304adf0b73c9b24f6eb",
+      "germanMainTextSha256": "6e4189bbb98344067ee4e77ea9fb21907229bf8864fcfbbbfe05a92639e7d89e"
+    },
+    "note": "Arbeit für Verwandte und Mehrleistung getrennt; Brüderplural und ausgelassene Rückkehr dokumentiert.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          48
+        ],
+        "reason": "לחזור zurückzukehren fehlt ausdrücklich; Deutsch sagt lediglich sie könne ihm verboten werden."
+      }
+    ],
+    "groups": [
+      {
+        "de": "SAGT sie:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "QONAM,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DASS ICH NICHTS MACHE",
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "de": "FÜR MEINEN VATER,",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "FÜR DEINEN VATER,",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "FÜR MEINEN BRUDER,",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          10,
+          11,
+          12
+        ],
+        "note": "Deutsch ein Bruder, K אחיי mehrere eigene Brüder."
+      },
+      {
+        "de": "ODER: FÜR DEINEN BRUDER,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "SO KANN ER ES NICHT AUFHEBEN;",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "[SAGT SIE:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "DASS ICH FÜR DICH NICHTS MACHE,",
+        "he": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "de": "so BRAUCHT ER ES NICHT AUFZUHEBEN.",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "R. A͑QIBA SAGT,",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "ER HEBE ES AUF,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "WEIL SIE MEHR LEISTEN KANN,",
+        "he": [
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "ALS IHMZUKOMMT.",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "de": "R. JOḤANAN B. NURI SAGT,",
+        "he": [
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "ER HEBE ES AUF,",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "WEIL ER SICH VON IHR SCHEIDEN LASSEN",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "UND SIE IHM VERBOTEN WERDEN KANN.",
+        "he": [
+          46,
+          47,
+          49
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "cb18e6939d86f186290718bd2a729499744e18c33e233d4a98dd412bdcbb5ad5",
+      "germanMainTextSha256": "0d2b01dd9d72e348ec25c55e5dc00a7314c430d2004dba8369325b121dfbb817"
+    },
+    "note": "Frau/Tochter, Nasirat/Opfer und Feigen/Trauben jeweils in beiden Richtungen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN SEINE FRAU GELOBT HAT,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "SEINE TOCHTER HABE GELOBT,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "ODER SEINE TOCHTER GELOBT HAT,",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "SEINE FRAU HABE GELOBT,",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "ODER SIE EIN NAZIRAT GELOBT HAT,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "SIE HABE EIN OPFER GELOBT,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "ODER SIE EIN OPFER GELOBT HAT,",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "SIE HABE EIN NAZIRAT GELOBT,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "ODER SIE SICH FEIGEN ABGELOBT HAT,",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "SIE HABE SICH TRAUBEN ABGELOBT,",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "ODER SIE SICH TRAUBEN ABGELOBT HAT,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "UND ER GEGLAUBT HAT,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "SIE HABE SICH FEIGEN ABGELOBT,",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "de": "SO HEBE ER ES WIEDERUM AUF.",
+        "he": [
+          33,
+          34,
+          35,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "f4c524eb5127a9535e15dd144bbcb7ccd951d37ac3c3e7aa606c9fe456a18abc",
+      "germanMainTextSha256": "dc5fda1d04040a0fac2744b5b46aad5e54492b20df64f07bb3651f3e3eb5cee6"
+    },
+    "note": "Getilgtes אלו nicht als aktiver K-Anker für DIESE. Einzelne Feige/Traube im zweiten Fall.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "WENN SIE SAGT:",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "QONAM",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "DASS ICH",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "DIESE",
+        "he": [],
+        "note": "Deutsch DIESE; K-TEI אלו getilgt, kein aktiver K-Index."
+      },
+      {
+        "de": "FEIGEN",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "UND TRAUBEN",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "NICHT KOSTEN WERDE,",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "SO IST,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "WENN ER ES INBETREFF DER FEIGEN BESTÄTIGT,",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "DAS GANZE BESTÄTIGT,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "UND WENN ER ES INBETREFF DER FEIGEN AUFHEBT,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "ES NICHT EHER AUFGEHOBEN,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "ALS BIS ER ES AUCH INBETREFF DER TRAUBEN AUFHEBT.",
+        "he": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "SAGT SIE:",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "QONAM,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "DASS ICH KEINE FEIGE KOSTEN WERDE,",
+        "he": [
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "de": "DASS ICH KEINE TRAUBE KOSTEN WERDE,",
+        "he": [
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "SO SIND ES ZWEI GELÜBDE.",
+        "he": [
+          30,
+          31,
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "438e97c1bd7766e23d38dadcccc82af7c8326136b2b518c0b8afd590fa012f82",
+      "germanMainTextSha256": "a2802e3e34d011cb389c32edb27fc3f163522001529da2b83969a63e9969dc4f"
+    },
+    "note": "Zwei Unkenntnisfälle mit Meir/Weisen getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "SAGT ER,]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "ER HABE GEWUSST,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "DASS ES GELÜBDE GEBE,",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "JEDOCH NICHT GEWUSST,",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "DASS MAN ES AUFHEBEN KÖNNE,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "SO KANN ER ES [SPÄTER] AUFHEBEN;",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "[SAGT ER,]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "ER HABE GEWUSST,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "DASS MAN ES AUFHEBEN KÖNNE,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "JEDOCH NICHT GEWUSST,",
+        "he": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "de": "DASS DIES EIN GELÜBDE SEI,",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "SO KANN ER ES [SPÄTER],",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "WIE R. MEÍR SAGT,",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "NICHT AUFHEBEN,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "UND WIE DIE WEISEN SAGEN,",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "AUFHEBEN.",
+        "he": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "67d70e3f652ef2d3fdc6156d9d1dcd6de0c5d1e580b3059d595e32ed36723cbf",
+      "germanMainTextSha256": "7e8224b405ed01b23f5de099ae83f1ee48ed767a3e5720d4021f1c80eb656810"
+    },
+    "note": "Die wörtlich passive K-Eingangsform המודר הנייה מחתנו bleibt morphologisch auffällig. Der ganze Satz mit Geldgabe des Vaters an seine Tochter und Ausschluss der Gewalt ihres Mannes beschreibt dieselbe Gaben-/Empfängerbeschränkung wie Deutsch. Keine erwiesene Umkehr der rechtlichen Genussrichtung; Mund-/Unterhaltsverwendung getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "viii",
+        "he": [],
+        "note": "Deutscher Abschnittsmarker ohne K-Wort."
+      },
+      {
+        "de": "WENN JEMAND SEINEM SCHWIEGERSOHNE DEN GENUSS ABGELOBT HAT",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          0,
+          1,
+          2
+        ],
+        "note": "Wörtlich passive Eingangsform המודר … מחתנו gegenüber aktiver deutscher Formulierung morphologisch offen. Der folgende vollständige K-Satz beschränkt die Geldgabe an die Tochter zugunsten ihres eigenen Gebrauchs und schließt die Gewalt ihres Mannes aus; dieselbe Fallrichtung wie Deutsch. Kein Beleg für eine entgegengesetzte Rechtsregel und keine K-Emendation."
+      },
+      {
+        "de": "UND SEINER TOCHTER",
+        "he": [
+          3,
+          6
+        ]
+      },
+      {
+        "de": "GELD GEBEN WILL,",
+        "he": [
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "de": "SO SPRECHE ER ZU IHR:",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "DIESES GELD",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "SEI DIR GESCHENKT,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "JEDOCH",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DARF DEIN MANN",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "KEIN RECHT DARAN HABEN;",
+        "he": [
+          17,
+          18,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "NUR FÜR DAS,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "WAS DU",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "IN DEINEN MUND TUST.",
+        "he": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e4bae33941cb2c1780a13f5df024af64f69eb43dd4397d262e70fde77c009f8f",
+      "germanMainTextSha256": "1cb44728747a1490e62845711c2524b9de2dacd2195a8b5498bedc2915184a1a"
+    },
+    "note": "Status bei Abgabe des Gelübdes und später einsetzender Nasirat vollständig gelesen. K והיפר לה beschreibt die vollzogene Aufhebung, Deutsch formuliert die Befugnis als rechtliche Paraphrase; beide vollständigen Beispiele enden mit wirksamer Aufhebung trotz späterer Verwitwung/Scheidung. Keine andere Aufhebungsregel.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          52,
+          53,
+          55,
+          56
+        ],
+        "reason": "Zweite und dritte K-Wiederholung בו ביום am selben Tag im Deutschen auf den vorangestellten Zeitrahmen verkürzt, nicht jeweils wiederholt."
+      }
+    ],
+    "groups": [
+      {
+        "de": "Und das Gelübde",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "einer Witwe",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "und einer Geschiedenen &c.",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "soll für sie bestehen bleiben.",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "WENN SIE ZUM BEISPIEL SAGT:",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "ICH WILL",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "NACH DREISSIG TAGEN",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "NEZIRA SEIN,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "SO KANN ER,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "AUCH WENN SIE",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "INNERHALB DREISSIG TAGEN HEIRATET,",
+        "he": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "ES NICHT AUFHEBEN.",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "GELOBT SIE,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "WÄHREND SIE",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "IN DER GEWALT DES EHEMANNES IST,",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "SO KANN ER ES IHR AUFHEBEN.",
+        "he": [
+          27,
+          28
+        ],
+        "note": "Deutsch paraphrasiert K והיפר לה und er hob es ihr auf als Befugnis. Der folgende ganze Beispielsatz hat in beiden Fassungen dieselbe Folge: wirksame Aufhebung trotz späterer Verwitwung/Scheidung."
+      },
+      {
+        "de": "WENN SIE ZUM BEISPIEL SAGT:",
+        "he": [
+          29
+        ],
+        "note": "ZUM BEISPIEL deutscher Zusatzrahmen ohne zweites K כיצד."
+      },
+      {
+        "de": "ICH WILL",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "NACH DREISSIG TAGEN",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "NEZIRA SEIN,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "SO IST ESAUFGEHOBEN,",
+        "he": [
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "de": "AUCH WENN SIE",
+        "he": [
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "de": "INNERHALB DER DREISSIG TAGE",
+        "he": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "de": "VERWITWET ODER GESCHIEDEN WIRD.",
+        "he": [
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "de": "WENN SIE AM GLEICHEN TAGE GELOBT,",
+        "he": [
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "de": "GESCHIEDEN WIRD",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "UND ER SIE WIEDERNIMMT,",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "SO KANN ER ES NICHT AUFHEBEN.",
+        "he": [
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "de": "DIE REGEL HIERBEI IST:",
+        "he": [
+          60,
+          61
+        ]
+      },
+      {
+        "de": "SOBALD SIE AUCH NUR",
+        "he": [
+          62,
+          63
+        ]
+      },
+      {
+        "de": "EINE STUNDE",
+        "he": [
+          66,
+          67
+        ]
+      },
+      {
+        "de": "IN IHRER EIGENEN GEWALT WAR,",
+        "he": [
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "de": "KANN ER ES NICHT AUFHEBEN.",
+        "he": [
+          68,
+          69,
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "94cde84395b17cfc32b440074f01db95f98d696492583f849f27338489b5616c",
+      "germanMainTextSha256": "11a0fc447dc629978527fff4f3a329c633688f8211ea261d5b243d91956f9e03"
+    },
+    "note": "Alle neun Kategorien vollständig, Jehuda statt K Meir als Kandidat.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "NEUN MÄDCHENSIND ES,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "DEREN GELÜBDE BESTEHEN BLEIBEN:",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "DIE MANNBAR WARUND",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "VERWAISTIST;",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "DIE MÄDCHENWAR",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "UND MANNBAR WURDE",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "UND VERWAIST IST;",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "DIE MÄDCHEN WAR",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "UND NICHT MANNBAR WURDE",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "UND VERWAIST IST;",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "DIE MANNBAR WAR,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "DEREN VATER GESTORBEN IST;",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "DIE MÄDCHEN WAR",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "UND MANNBAR WURDE,",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "DEREN VATER GESTORBEN IST;",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "DIE MÄDCHEN WAR",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "UND NICHT MANNBAR WURDE,",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "DEREN VATER GESTORBEN IST;",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "DIE MÄDCHEN WAR,",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "DEREN VATER GESTORBEN IST",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "UND NACH DEM TODE IHRES VATERS",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "MANNBAR WURDE;",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "DIE MANNBAR WAR,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "DEREN VATER LEBT;",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "DIE MÄDCHEN WAR",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "UND MANNBAR WURDE,",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "DEREN VATER LEBT.",
+        "he": [
+          39,
+          40
+        ]
+      },
+      {
+        "de": "R. JEHUDA SAGT,",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          41,
+          42,
+          43
+        ],
+        "note": "Deutsch Jehuda, tatsächliche K-/TEI-Sprecherwörter ר׳ מאיר R. Meir."
+      },
+      {
+        "de": "AUCH WENN JEMAND",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "SEINE MINDERJÄHRIGE TOCHTER VERHEIRATET",
+        "he": [
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "de": "UND SIE VERWITWET",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "ODER GESCHIEDEN WIRD",
+        "he": [
+          50,
+          51
+        ]
+      },
+      {
+        "de": "UND ZU IHM ZURÜCKKEHRT,",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "GELTE SIE NOCH ALS JUNGFRAU.",
+        "he": [
+          54,
+          55,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:11",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "70018ce53e9d9d9f0d9e698f6e95762ade4393f6422972c236ffb32c71d91b4b",
+      "germanMainTextSha256": "74a2db9daf44790255a46a71fb1a9ffa47659d9761536442e0e5015fa4068a54"
+    },
+    "note": "Tatsächliches K שני und לאבה unverändert bewahrt. Positive relative Genussformeln unter dem anfänglichen Konam bezeichnen das Verbot, das Deutsch negativ expliziert; die zweite Bedingung übernimmt Konam. Kein fehlender אי-Nachtrag wird ergänzt und keine Negationsabweichung behauptet. Die Vaterpaare לאבה/ולאביך und später אבא/אביך klären den eigenen gegenüber dem angesprochenen Vater.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "SAGT SIE:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "QONAM,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "DASS ICH",
+        "he": [
+          1
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "VON MEINEM VATER",
+        "he": [
+          3
+        ],
+        "note": "K schreibt לאבה. Die parallelen Vaterpaare ולאביך und später אבא/אביך identifizieren kontextuell eigenen und angesprochenen Vater; mein ist deutsche Explikation, keine erwiesene andere Person. Schreibform unverändert."
+      },
+      {
+        "de": "ODER DEINEM VATER",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "NICHTS GENIESSEN WERDE,",
+        "he": [
+          1,
+          2
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "WENN ICH",
+        "he": [
+          5,
+          7
+        ]
+      },
+      {
+        "de": "ETWAS FÜR DICH TUE,",
+        "he": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "DASS ICH VON DIR NICHTS GENIESSEN WERDE,",
+        "he": [
+          10,
+          11,
+          12
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "WENN ICH",
+        "he": [
+          13,
+          15
+        ]
+      },
+      {
+        "de": "ETWAS FÜR MEINEN VATER",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "ODER DEINEN VATER TUE,",
+        "he": [
+          14,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "SO HEBE ER ES AUF.",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "goldschmidt",
+    "ref": "11:12",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "6efc9822add6b21fe625671b9d97feccef34617d3a5393d8aa28f5407a934171",
+      "germanMainTextSha256": "041a26757a3b0f4fc0497015bb02903eb336b272d89732b8697df80a4fbf4182"
+    },
+    "note": "Drei Aussagen und drei Ersatzverfahren; ehelicher Verkehr nur für den Gatten ausgenommen.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "FRÜHER SAGTE MAN,",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "DREI FRAUEN",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "SEIEN ZU ENTLASSEN",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "UND ERHALTEN IHRE MORGENGABE:",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "WENN SIE SAGT:",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "ICH BIN FÜR DICHUNREIN,",
+        "he": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "de": "ODER: DER HIMMEL IST",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "ZWISCHEN MIRUND DIR,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "ODER: ICH WILL DEN JUDEN ENTZOGEN SEIN.",
+        "he": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "DAMIT ABER EINE FRAU NICHT",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "de": "ZUM SCHADEN IHRES MANNES",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "IHRE AUGEN AUF EINEN ANDEREN WERFE,",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "BESTIMMTEN SIE FOLGENDES:",
+        "he": [
+          19,
+          20,
+          30
+        ]
+      },
+      {
+        "de": "SAGT SIE:",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "ICH BIN FÜR DICH UNREIN,",
+        "he": [
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "SO BRINGE SIE EINEN BEWEIS",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "FÜR IHRE BEHAUPTUNG;",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "[SAGT SIE:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "DER HIMMEL IST",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "ZWISCHEN MIR UND DIR,",
+        "he": [
+          39,
+          40
+        ]
+      },
+      {
+        "de": "SO ERFOLGE DIES",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "IN DER FORM EINER BITTE;",
+        "he": [
+          42,
+          43
+        ]
+      },
+      {
+        "de": "[SAGT SIE:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "ICH WILL DEN JUDEN ENTZOGEN SEIN,",
+        "he": [
+          44,
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "de": "SO HEBE ER",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "DEN IHN BETREFFENDEN TEIL AUF",
+        "he": [
+          49,
+          50,
+          48
+        ]
+      },
+      {
+        "de": "UND WOHNE IHR BEI,",
+        "he": [
+          51,
+          52
+        ]
+      },
+      {
+        "de": "UND SIE BLEIBT [ANDEREN] JUDEN ENTZOGEN.",
+        "he": [
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b2840534418b403cb92c45923351c2e04e9ae2e2c066d2fa72e0d1d0665692a9",
+      "germanMainTextSha256": "c3093893fbdc65201c65c3cc533eae09f1df0332484e4627aa20ed82dd32ee7d"
+    },
+    "note": "Gemeinsame Aufhebung von Vater und Gatten sowie Teilaufhebungen getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Bei einem verlobten Mädchen",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "heben ihr Vater",
+        "he": [
+          2,
+          4
+        ]
+      },
+      {
+        "de": "und ihr [zukünftiger] Gatte",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "gemeinsam ihre Gelübde auf.",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "Hebt sie der Vater auf,",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "aber nicht der Gatte,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "hebt sie der Gatte auf,",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "aber nicht der Vater,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "so sind sie nicht aufgehoben,",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "und es braucht nicht erst gesagt zu werden,",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "[dass dies auch gilt,]",
+        "he": [],
+        "note": "Deutscher erklärender Anschluss."
+      },
+      {
+        "de": "wenn sie einer von ihnen bestätigt hat.",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "96d41b4524ca37ecf24988b86f191f0f2d18409d37953ed3d0321067df90927f",
+      "germanMainTextSha256": "d7d6770cfac13c039415b76dab776f7dda402d7d0a0271eebabd4a94e3fa5399"
+    },
+    "note": "Vater-/Gattenrecht und Mannbarkeit einzeln; Quellschreibung dein unverändert.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Stirbt der Vater,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "so fällt dessen Recht nicht",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "dein [künftigen] Gatten zu;",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "stirbt der Gatte,",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "so fällt das Recht",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "dem Vater zu;",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "in dieser Hinsicht",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "hat der Vater ein Vorrecht",
+        "he": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "vor dem Gatten.",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "In einer anderen Hinsicht aber",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "hat der Gatte ein Vorrecht",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "vor dem Vater,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "dass nämlich der Gatte",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "sie (ihre Gelübde) aufheben kann,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "wenn sie mannbar ist,",
+        "he": [
+          26
+        ]
+      },
+      {
+        "de": "der Vater aber",
+        "he": [
+          27
+        ]
+      },
+      {
+        "de": "sie nicht aufheben kann,",
+        "he": [
+          28,
+          29
+        ]
+      },
+      {
+        "de": "wenn sie mannbar ist.",
+        "he": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "edfd75ef9a6638c70a6bc6b5b9cf256cdf3e78caf0d3b7c52ea8dcfd5369e11f",
+      "germanMainTextSha256": "e4292534d114d240355206aa1ca40b5c83476f8b26c2c2d65ba21054c6180ccc"
+    },
+    "note": "Verlobung/Scheidung/Wiederverlobung am selben Tag und Eigengewaltregel.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn sie ein Gelübde getan,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "als sie verlobt war,",
+        "he": [
+          1,
+          2
+        ]
+      },
+      {
+        "de": "am selben Tage geschieden wird",
+        "he": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "de": "und sich dann am selben Tage wieder verlobt",
+        "he": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "[u. s. w.]",
+        "he": [],
+        "note": "Deutsche Erläuterung der wiederholten Verlobung."
+      },
+      {
+        "de": "und wäre es auch an hundert [Männer nach einander],",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "so heben ihr Vater",
+        "he": [
+          11,
+          14
+        ]
+      },
+      {
+        "de": "und ihr letzter Gatte",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "ihre Gelübde [gemeinsam] auf.",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "Dies nämlich ist die Regel:",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "solange sie nicht",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "eine Zeit lang",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "in ihrer eigenen Gewalt gewesen ist,",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "heben ihr Vater",
+        "he": [
+          25,
+          28
+        ]
+      },
+      {
+        "de": "und ihr letzter Gatte",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "[gemeinsam] ihre Gelübde auf.",
+        "he": [
+          28,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "5bfc4ed8b488e1bdff049fa9f5cb72655d0a230b7e8998fb357980bbb46fa3bf",
+      "germanMainTextSha256": "3a06f7145da27f02f114ce801d9c2f1550d7ee8a2367e1a449495f82565e9a81"
+    },
+    "note": "Väterliche und eheliche Vorausaufhebung mit je eigener Formel. Letzte K-Rede hat לרשותי erste Person, Deutsch Erzählung dritte Person.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Es ist Sitte bei den Gelehrten,",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "dass er (der Vater),",
+        "he": [],
+        "note": "Deutsches Subjekt zur folgenden Familienpraxis."
+      },
+      {
+        "de": "bevor seine Tochter",
+        "he": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "aus seiner Gewalt scheidet,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "ihr erklärt:",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "alle Gelübde,",
+        "he": [
+          11,
+          12
+        ]
+      },
+      {
+        "de": "die du in meinem Hause getan,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "sollen aufgehoben sein.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "Ebenso erklärt ihr der Gatte,",
+        "he": [
+          19,
+          20,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "bevor sie in seine Gewalt übergeht:",
+        "he": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "alle Gelübde,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "die du getan,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "bevor du in meine Gewalt gekommen bist,",
+        "he": [
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "de": "sollen aufgehoben sein,",
+        "he": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "de": "denn nachdem sie",
+        "he": [
+          37,
+          38
+        ]
+      },
+      {
+        "de": "in seine Gewalt gekommen ist,",
+        "he": [
+          38,
+          39
+        ],
+        "note": "K לרשותי meine Gewalt im fortgesetzten Zitat; Deutsch wechselt zur dritten Person des Erzählers."
+      },
+      {
+        "de": "kann er jene nicht mehr aufheben.",
+        "he": [
+          40,
+          41,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "7c08f6aa05907249fcef42c09e29a2781a3a9e51dd0cb24efc65ffacfd2fe0fe",
+      "germanMainTextSha256": "3a31aa23b70a64479ec4a158584c56d4c8da25be122d6870a734cc100c25b868"
+    },
+    "note": "Mannbarkeit, zwölf Monate und dreißig Tage im ganzen elliptischen Satz gelesen. K בוגרת וששהת hat einen zusätzlichen ו-Anschluss; daraus allein folgt keine sicher eigenständige Rechtskategorie. Beide deutschen Fassungen bewahren die zwölfmonatige und dreißigtägige Dauer; Kopplung als Auslegungsfrage, nicht erwiesene Rechtsabweichung.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn eine mannbare [Jungfrau]",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "12 Monate",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "oder eine Witwe",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "30 Tage zugebracht hat,",
+        "he": [
+          1,
+          6,
+          7
+        ],
+        "note": "Warteprädikat aus וששהת und dreißig Tage שלושים יום als elliptische gemeinsame Aussage. Die K-Koordination entscheidet für sich keine eigenständige andere Kategorie."
+      },
+      {
+        "de": "so sagt R. Elieser,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "dass ihr Gatte",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "sie (ihre Gelübde) aufheben kann,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "da er auch verpflichtet ist",
+        "he": [
+          11,
+          13
+        ]
+      },
+      {
+        "de": "ihr den Unterhalt zu gewähren.",
+        "he": [
+          14
+        ]
+      },
+      {
+        "de": "Die Weisen aber sagen:",
+        "he": [
+          16,
+          17
+        ]
+      },
+      {
+        "de": "der Gatte kann sie nicht aufheben,",
+        "he": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "de": "solange sie nicht in seine Gewalt gekommen ist.",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "ba732e1311ef9ae85401e3d7acd0aa89f23fd394d1343783bc86439fb842e288",
+      "germanMainTextSha256": "c60ddd2e2fcca70790b7bdf541d3e390b0546f787602e5e24e1af7b50ad2211f"
+    },
+    "note": "Drei Schwagerehepositionen und zwei Erwerbsargumente mit Einwand/Antwort einzeln.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Bei einer auf die Leviratsehe wartenden Frau,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "mag sie nun einen",
+        "he": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "oder zwei Schwäger haben,",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "kann er (der Schwager),",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "so sagt R. Elieser,",
+        "he": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "de": "sie (die Gelübde) aufheben;",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "R. Josua sagt:",
+        "he": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "de": "wenn nur einer,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "aber nicht zwei vorhanden sind.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "R. Akiba sagt:",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "weder wenn einer,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "noch wenn zwei vorhanden sind.",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "Es sagte nämlich R. Elieser:",
+        "he": [
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "de": "wenn schon bei einer Frau,",
+        "he": [
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "de": "die er sich selbst erworben,",
+        "he": [
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "er (der Mann) ihre Gelübde aufheben kann,",
+        "he": [
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "de": "sollte er da nicht",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "bei einer Frau,",
+        "he": [
+          39
+        ]
+      },
+      {
+        "de": "die ihm vom Himmel zugeeignet ist,",
+        "he": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "erst recht ihre Gelübde aufheben können!",
+        "he": [
+          45,
+          46
+        ]
+      },
+      {
+        "de": "Da sagte R. Akiba zu ihm:",
+        "he": [
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "de": "nein;",
+        "he": [
+          51
+        ]
+      },
+      {
+        "de": "wenn du dieses sagst",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "bei einer Frau,",
+        "he": [
+          54
+        ]
+      },
+      {
+        "de": "die er sich selbst erworben,",
+        "he": [
+          55,
+          56,
+          57
+        ]
+      },
+      {
+        "de": "über die aber andre keine Gewalt haben,",
+        "he": [
+          58,
+          59,
+          60,
+          61
+        ]
+      },
+      {
+        "de": "willst du es etwa auch sagen",
+        "he": [
+          62
+        ]
+      },
+      {
+        "de": "bei einer Frau,",
+        "he": [
+          63
+        ]
+      },
+      {
+        "de": "die ihm zwar vom Himmel zugeeignet ist,",
+        "he": [
+          64,
+          65,
+          66
+        ]
+      },
+      {
+        "de": "über die jedoch auch andere Gewalt haben!",
+        "he": [
+          67,
+          68,
+          69,
+          70
+        ]
+      },
+      {
+        "de": "Darauf wendete ihm R. Josua ein:",
+        "he": [
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      {
+        "de": "Akiba,",
+        "he": [
+          75
+        ]
+      },
+      {
+        "de": "deine Worte sind zutreffend,",
+        "he": [
+          76
+        ]
+      },
+      {
+        "de": "wenn zwei Schwäger vorhanden sind;",
+        "he": [
+          77,
+          78
+        ]
+      },
+      {
+        "de": "was aber erwiderst du,",
+        "he": [
+          79,
+          80,
+          81
+        ]
+      },
+      {
+        "de": "wenn nur ein Schwager vorhanden ist?",
+        "he": [
+          82,
+          83,
+          84
+        ]
+      },
+      {
+        "de": "Da antwortete er ihm:",
+        "he": [
+          85,
+          86
+        ]
+      },
+      {
+        "de": "die Schwägerin ist nicht",
+        "he": [
+          87,
+          88
+        ]
+      },
+      {
+        "de": "so vollständig dem Levir zu eigen,",
+        "he": [
+          89,
+          90
+        ]
+      },
+      {
+        "de": "wie [sonst] die Verlobte",
+        "he": [
+          91,
+          92
+        ]
+      },
+      {
+        "de": "ihrem [künftigen) Gatten.",
+        "he": [
+          93,
+          94
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "b7a48f0f055afbcafa6252b1d10f0cbbd84539057067ac15e0b5dd9f9e0bcb8d",
+      "germanMainTextSha256": "0824ef8decfdf68680cbf269c5a968d104167780e8961ffb81902fa643caecb4"
+    },
+    "note": "Vorausbestätigung/-aufhebung und Argumente aus bestehendem Verbot/Bestätigung getrennt; Stellenbeleg deutsch.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn jemand zu seiner Frau sagt:",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "„alle Gelübde,",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "die du von jetzt an tust,",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "bis ich",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "von dem Orte N. N. zurückkomme,",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "sollen gültig sein,“",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "so hat er damit nichts gesagt.",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "Erklärt er aber:",
+        "he": [],
+        "note": "Deutscher wiederholter Redeeinsatz."
+      },
+      {
+        "de": "„sie sollen aufgehoben sein,“",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "so sagt R. Elieser,",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "dass sie aufgehoben sind;",
+        "he": [
+          22
+        ]
+      },
+      {
+        "de": "die Weisen aber sagen:",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "sie sind nicht aufgehoben.",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "Es sagte nämlich R. Elieser:",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "wenn er Gelübde aufheben kann,",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "de": "die schon den Character eines Verbotes erlangt haben,",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "sollte er da nicht Gelübde aufheben können,",
+        "he": [
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "de": "die den Character eines Verbotes noch nicht erlangt haben!",
+        "he": [
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "Darauf entgegneten sie ihm:",
+        "he": [
+          43,
+          44
+        ]
+      },
+      {
+        "de": "es heisst aber",
+        "he": [],
+        "note": "Deutscher Zitateinsatz."
+      },
+      {
+        "de": "(Num. 30, 14):",
+        "he": [],
+        "note": "Deutscher Stellenbeleg."
+      },
+      {
+        "de": "„ihr Mann kann es gelten lassen",
+        "he": [
+          45,
+          46
+        ]
+      },
+      {
+        "de": "und ihr Mann kann es aufheben“,",
+        "he": [
+          47,
+          48
+        ]
+      },
+      {
+        "de": "[das will sagen:]",
+        "he": [],
+        "note": "Deutscher Auslegungseinsatz."
+      },
+      {
+        "de": "solche [Gelübde],",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "die für gültig zu erklären möglich war,",
+        "he": [
+          50,
+          51,
+          52
+        ]
+      },
+      {
+        "de": "kann man aufheben,",
+        "he": [
+          53,
+          54,
+          55
+        ]
+      },
+      {
+        "de": "solche aber,",
+        "he": [],
+        "note": "Deutscher Parallelrahmen."
+      },
+      {
+        "de": "die für gültig zu erklären nicht möglich war,",
+        "he": [
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "de": "kann man auch nicht aufheben.",
+        "he": [
+          60,
+          61,
+          62,
+          63
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "10:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "268283053c186225dadbc9cd866d17561623145cd8ddbbc71ed9fbf329370e14",
+      "germanMainTextSha256": "0028ff57fec4c35b2cb2abf5e9992dcbecc94dc2d9c0c4535f18c96b0c7b3907"
+    },
+    "note": "Ganzer Kalendertag statt voller 24 Stunden: Nacht und nahender Abend getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Das Aufheben von Gelübden",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "kann während des ganzen Tages geschehen.",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "Es giebt hierbei",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "eine Erleichterung",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "und eine Erschwerung.",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "Wie ist dies zu verstehen?",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "Wenn sie [z. B.]",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "in der Nacht zum Sabbat",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "ein Gelübde getan,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "so kann man es",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "in der Nacht zum Sabbat",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "und noch am Sabbattag,",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "bevor Nacht ist,",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "aufheben;",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "wenn sie aber",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "bei eintretender Dunkelheit",
+        "he": [
+          20,
+          21
+        ]
+      },
+      {
+        "de": "ein Gelübde getan,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "so kann man es nur solange aufheben,",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "als noch nicht Nacht ist,",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "denn sobald Nacht ist",
+        "he": [
+          26,
+          29
+        ]
+      },
+      {
+        "de": "und man es noch nicht aufgehoben hat,",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "kann man es nicht mehr aufheben.",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:1",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "4675969a46d341422f262953c648cea92b8795908291f466744f075252206c6f",
+      "germanMainTextSha256": "7406147971d26cb8805c3ef4ff7857c26b571524d51acd04445e33a571744798"
+    },
+    "note": "Vier Bade-/Schmuckbedingungen und Joses Einspruch getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Dies sind die Gelübde,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "die man aufheben kann:",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "Dinge,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "die eine Verkümmerung des Lebens einschliessen;",
+        "he": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "de": "[wenn sie z. B. sagt:]",
+        "he": [],
+        "note": "Ergänzter deutscher Redeeinsatz."
+      },
+      {
+        "de": "„wenn ich bade“",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "oder „wenn ich nicht bade;“",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "„wenn ich mich schmücke“",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "oder wenn ich mich nicht schmücke“.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "Darauf sagte R. Jose:",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "dies sind nicht Gelübde,",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "die eine Verkümmerung des Lebens einschliessen.",
+        "he": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:2",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "bac6b44d1fce27009d1ed0f3c80371516690f82dd248e7eeb398db3cdc6fe597",
+      "germanMainTextSha256": "f7b635eca44c7d75b253dfc6983b75bd2644420a0e90d8872c468994889077e5"
+    },
+    "note": "Früchte der Welt/Gegend/des Kaufmanns und Unterhaltsausnahme getrennt; ק / ונם ungeteilt als Konam verknüpft.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Folgende sind [vielmehr] Gelübde,",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "die eine Verkümmerung des Lebens einschliessen:",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "Wenn sie sagt:",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "„Konam",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "seien mir",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "die Früchte der Welt“,",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "so kann er (der Mann) dies aufheben.",
+        "he": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "de": "[Wenn sie sagt:]",
+        "he": [],
+        "note": "Ergänzter deutscher Redeeinsatz."
+      },
+      {
+        "de": "„die Früchte dieser Gegend",
+        "he": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "de": "seien mir verboten“,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "so darf er ihr solche",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "aus einer andren Gegend bringen.",
+        "he": [
+          18,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "[Wenn sie sagt:]",
+        "he": [],
+        "note": "Ergänzter deutscher Redeeinsatz."
+      },
+      {
+        "de": "„Die Früchte dieses Kaufmannes",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "seien mir verboten“,",
+        "he": [
+          25
+        ]
+      },
+      {
+        "de": "so kann er es nicht aufheben.",
+        "he": [
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "de": "Wenn er aber seinen Unterhalt",
+        "he": [
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "de": "nur von diesem erhalten konnte,",
+        "he": [
+          33,
+          34
+        ]
+      },
+      {
+        "de": "so kann er es aufheben.",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "de": "Dies die Worte des R. Jose.",
+        "he": [
+          38,
+          39,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:3",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "00fb0fb2e0e8a94c717be9b6056c6faea9a18ef842087cd18a7b39ffd78a536b",
+      "germanMainTextSha256": "7f7e13a1cd793a80c43fa09b0fd7c3c08674eba4f6c79e208103c3accccc20cb"
+    },
+    "note": "Nachlese/Vergessenes/Ecke einzeln; K ובהבקר zusätzlich nicht deutsch. Priester/Levitenformeln explizieren Konam-Verbot.",
+    "unrenderedHebrew": [
+      {
+        "he": [
+          14
+        ],
+        "reason": "K ובהבקר und vom Herrenlosen steht zusätzlich zu Nachlese/Vergessenem/Ecke; im deutschen Haupttext nicht wiedergegeben."
+      }
+    ],
+    "groups": [
+      {
+        "de": "[Wenn sie sagt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "dass ich von den Geschöpfen keinen Nutzen haben werde“,",
+        "he": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "de": "so kann er es nicht aufheben,",
+        "he": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "de": "sie darf aber",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "von der Nachlese,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "von dem [auf dem Felde] Vergessenen",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "und von der [Feld]-Ecke",
+        "he": [
+          13
+        ]
+      },
+      {
+        "de": "einen Nutzen haben.",
+        "he": [
+          10
+        ]
+      },
+      {
+        "de": "[Wenn jemand sagt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          15
+        ]
+      },
+      {
+        "de": "dass die Priester",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "oder die Leviten",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "von mir keinen Nutzen haben“,",
+        "he": [
+          18,
+          19
+        ],
+        "note": "Deutsch expliziert Konam-Verbot durch keinen, K נהנים לי formal positiv."
+      },
+      {
+        "de": "so dürfen sie",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "auch gegen seinen Willen",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "[das ihnen Gebührende] nehmen.",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "[Wenn jemand sagt: „Konam,]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "dass diese Priester",
+        "he": [
+          23,
+          24
+        ]
+      },
+      {
+        "de": "oder diese Leviten",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "von mir keinen Nutzen haben“,",
+        "he": [
+          27,
+          28
+        ],
+        "note": "Deutsche Negation expliziert Konam-Verbot, K נהנים לי formal positiv."
+      },
+      {
+        "de": "so dürfen andre",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "[das ihnen Gebührende von ihm] nehmen.",
+        "he": [
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:4",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "bb1fcd388deaa4e52af96047075667a943caa0401ebac304adf0b73c9b24f6eb",
+      "germanMainTextSha256": "b85f304cd4a29d12dc90b08d91b9aea13fd1367b23087c8cd550e7d8ad3b413d"
+    },
+    "note": "Arbeit für Väter/Brüder und Ehemann; Bruder Singular gegen K אחיי Plural. Rückkehrverbot vollständig.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "[Wenn sie sagt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "dass ich nicht arbeite",
+        "he": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "de": "für meinen Vater",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "oder für deinen Vater",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "oder für meinen Bruder",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          10,
+          11,
+          12
+        ],
+        "note": "Deutsch meinen Bruder Singular, K אחיי meine Brüder Plural."
+      },
+      {
+        "de": "oder für deinen Bruder“,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "so kann er es nicht aufheben.",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "[Wenn sie sagt: „Konam,]",
+        "he": [],
+        "note": "Ergänzter Formelkopf."
+      },
+      {
+        "de": "dass ich für dich nicht arbeite“,",
+        "he": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "de": "so braucht er es nicht erst aufzuheben.",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "R. Akiba sagt:",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "er muss es aufheben,",
+        "he": [
+          30
+        ]
+      },
+      {
+        "de": "vielleicht könnte sie ihm mehr leisten,",
+        "he": [
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "als ihm zukommt.",
+        "he": [
+          35,
+          36,
+          37
+        ]
+      },
+      {
+        "de": "R. Jochanan, Sohn Nuris, sagt:",
+        "he": [
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "de": "er muss es aufheben,",
+        "he": [
+          43
+        ]
+      },
+      {
+        "de": "vielleicht lässt er sich von ihr scheiden",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "und dann wäre es ihr verboten,",
+        "he": [
+          46,
+          47
+        ]
+      },
+      {
+        "de": "zu ihm zurückzukehren.",
+        "he": [
+          48,
+          49
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:5",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "cb18e6939d86f186290718bd2a729499744e18c33e233d4a98dd412bdcbb5ad5",
+      "germanMainTextSha256": "e5ba7c8b1165748b2e1e58ff308da77d1a6284414394d0456fa77fe3da06949a"
+    },
+    "note": "Sechs Irrtumsrichtungen jeweils tatsächliches Gelübde/Annahme getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn seine Frau ein Gelübde getan",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "seine Tochter hätte das Gelübde getan,",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "wenn seine Tochter ein Gelübde getan",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "seine Frau hätte das Gelübde getan,",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "wenn sie ein Nasirat gelobt hat",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "sie hätte mit [dem Ausdruck] „Opfer“ ein Gelübde getan,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "wenn sie mit [dem Ausdruck] „Opfer“ ein Gelübde getan",
+        "he": [
+          15,
+          16
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          17
+        ]
+      },
+      {
+        "de": "sie hätte ein Nasirat gelobt,",
+        "he": [
+          18,
+          19
+        ]
+      },
+      {
+        "de": "wenn sie sich durch Gelübde Feigen versagt hat",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "sie hätte sich Weintrauben versagt,",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "wenn sie sich Weintrauben durch Gelübde versagt",
+        "he": [
+          27,
+          28
+        ]
+      },
+      {
+        "de": "und er glaubte,",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "sie hätte sich Feigen versagt,",
+        "he": [
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "de": "so muss er es noch einmal aufheben.",
+        "he": [
+          33,
+          34,
+          35,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:6",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "f4c524eb5127a9535e15dd144bbcb7ccd951d37ac3c3e7aa606c9fe456a18abc",
+      "germanMainTextSha256": "6cc60248cd66a1feb824d743a89d19bff30a74e8603bad2e637217c1bf74fdc8"
+    },
+    "note": "Eine gekoppelte gegenüber zwei einzelnen Fruchtformeln; deutsches diese entspricht in TEI getilgtem אלו, nicht aktivem K-Wort.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn sie sagt:",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "dass ich",
+        "he": [
+          4,
+          5
+        ]
+      },
+      {
+        "de": "diese",
+        "he": [],
+        "note": "Deutsches Demonstrativum; TEI אלו ist getilgt, nicht Bestandteil der tatsächlichen K-Wörter."
+      },
+      {
+        "de": "Feigen",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "und Weintrauben",
+        "he": [
+          3
+        ]
+      },
+      {
+        "de": "nicht koste“,",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "und er es für die Feigen bestätigt,",
+        "he": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "so ist das Ganze gültig;",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "hat er es aber für die Feigen aufgehoben,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "so ist es nicht eher aufgehoben,",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "als bis er es auch für die Weintrauben aufgehoben hat.",
+        "he": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "Wenn sie sagt:",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "dass ich Feigen nicht koste",
+        "he": [
+          22,
+          23,
+          24,
+          25
+        ]
+      },
+      {
+        "de": "und dass ich Weintrauben nicht koste“,",
+        "he": [
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "so sind dies zwei Gelüdbe.",
+        "he": [
+          30,
+          31,
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:7",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "438e97c1bd7766e23d38dadcccc82af7c8326136b2b518c0b8afd590fa012f82",
+      "germanMainTextSha256": "e637b7edc8214be3670c01be55251690b2b5d59a9dd23e563b621111a94370c6"
+    },
+    "note": "Unkenntnis von Aufhebung und von Gelübdecharakter unterschieden; Quelltrennung auf- heben bewahrt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "[Wenn jemand sagt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„ich wusste wohl,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "dass man Gelübde tun kann,",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "aber ich wusste nicht,",
+        "he": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "de": "dass man sie aufheben kann“,",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "so kann er sie [gleichwohl] aufheben.",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "Wenn jemand sagt:",
+        "he": [],
+        "note": "Deutscher wiederholter Redeeinsatz."
+      },
+      {
+        "de": "„ich wusste wohl,",
+        "he": [
+          10,
+          11
+        ]
+      },
+      {
+        "de": "dass man [Gelübde] aufheben kann,",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "aber ich wusste nicht,",
+        "he": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "de": "ob dies, [bestimmte] ein Gelübde war“,",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "so sagt R. Meir:",
+        "he": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "er kann es nicht aufheben;",
+        "he": [
+          22,
+          23
+        ]
+      },
+      {
+        "de": "die Weisen aber sagen:",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "er kann es auf- heben.",
+        "he": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:8",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "67d70e3f652ef2d3fdc6156d9d1dcd6de0c5d1e580b3059d595e32ed36723cbf",
+      "germanMainTextSha256": "ac1ae84638e9c104516245372847b6d835562eacaa292bbd35d032bc18236c8f"
+    },
+    "note": "Die wörtlich passive K-Eingangsform המודר הנייה מחתנו bleibt morphologisch auffällig. Der ganze Satz mit Geldgabe des Vaters an seine Tochter und Ausschluss der Gewalt ihres Mannes beschreibt dieselbe Gaben-/Empfängerbeschränkung wie Deutsch. Keine erwiesene Umkehr der rechtlichen Genussrichtung; Mund-/Unterhaltsverwendung getrennt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Wenn jemand seinem Schwiegersohn",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          0,
+          2
+        ],
+        "note": "Wörtlich passive Eingangsform המודר … מחתנו gegenüber aktiver deutscher Formulierung morphologisch offen. Der folgende vollständige K-Satz beschränkt die Geldgabe an die Tochter zugunsten ihres eigenen Gebrauchs und schließt die Gewalt ihres Mannes aus; dieselbe Fallrichtung wie Deutsch. Kein Beleg für eine entgegengesetzte Rechtsregel und keine K-Emendation."
+      },
+      {
+        "de": "jeden Genuss [von seinem Vermögen] durch Gelübde versagt,",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          0,
+          1,
+          2
+        ],
+        "note": "Wörtlich passive Eingangsform המודר … מחתנו gegenüber aktiver deutscher Formulierung morphologisch offen. Der folgende vollständige K-Satz beschränkt die Geldgabe an die Tochter zugunsten ihres eigenen Gebrauchs und schließt die Gewalt ihres Mannes aus; dieselbe Fallrichtung wie Deutsch. Kein Beleg für eine entgegengesetzte Rechtsregel und keine K-Emendation."
+      },
+      {
+        "de": "seiner Tochter aber",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "Geld geben will,",
+        "he": [
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "de": "so kann er zu ihr sagen:",
+        "he": [
+          8,
+          9
+        ]
+      },
+      {
+        "de": "Dieses Geld",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "sei dir zum Geschenk gegeben,",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "aber nur unter der Bedingung,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "dass dein Gatte",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "kein Recht daran hat,",
+        "he": [
+          17,
+          18,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "dass du es nur",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "de": "für deinen eigenen Unterhalt verwendest.",
+        "he": [
+          25,
+          26
+        ],
+        "note": "K was du in deinen Mund gibst; deutscher Unterhalt als Kontextparaphrase, kein weiterer Gegenstand erfunden."
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:9",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "e4bae33941cb2c1780a13f5df024af64f69eb43dd4397d262e70fde77c009f8f",
+      "germanMainTextSha256": "74101fcdf576c2fbf26d96a24df54a773a28244eb0ca9fa28b9c528404b7c35b"
+    },
+    "note": "Status bei Abgabe des Gelübdes und später einsetzender Nasirat vollständig gelesen. K והיפר לה beschreibt die vollzogene Aufhebung, Deutsch formuliert die Befugnis als rechtliche Paraphrase; beide vollständigen Beispiele enden mit wirksamer Aufhebung trotz späterer Verwitwung/Scheidung. Keine andere Aufhebungsregel.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "[Es heisst:]",
+        "he": [],
+        "note": "Deutscher Zitateinsatz."
+      },
+      {
+        "de": "„Und das Gelübde",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "einer Witwe",
+        "he": [
+          1
+        ]
+      },
+      {
+        "de": "oder einer Geschiedenen …",
+        "he": [
+          2
+        ]
+      },
+      {
+        "de": "soll für sie Bestand haben“",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "(Num. 30, 10);",
+        "he": [],
+        "note": "Deutscher Stellenbeleg."
+      },
+      {
+        "de": "wie ist dies zu verstehen?",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "Wenn sie [z. B.] sagt:",
+        "he": [
+          6
+        ]
+      },
+      {
+        "de": "„ich will",
+        "he": [
+          7,
+          8
+        ]
+      },
+      {
+        "de": "nach 30 Tagen",
+        "he": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "de": "eine Nasiräerin sein“,",
+        "he": [
+          9
+        ]
+      },
+      {
+        "de": "so kann er (der Mann),",
+        "he": [
+          21
+        ]
+      },
+      {
+        "de": "wenn sie auch",
+        "he": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "de": "innerhalb der 30 Tage heiratet,",
+        "he": [
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "de": "es nicht aufheben.",
+        "he": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "de": "Wenn sie ein Gelübde getan,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "während sie noch",
+        "he": [
+          24
+        ]
+      },
+      {
+        "de": "in der Gewalt des Gatten war,",
+        "he": [
+          25,
+          26
+        ]
+      },
+      {
+        "de": "so kann er es ihr aufheben.",
+        "he": [
+          27,
+          28
+        ],
+        "note": "Deutsch paraphrasiert K והיפר לה und er hob es ihr auf als Befugnis. Der folgende ganze Beispielsatz hat in beiden Fassungen dieselbe Folge: wirksame Aufhebung trotz späterer Verwitwung/Scheidung."
+      },
+      {
+        "de": "Wie ist dies zu verstehen?",
+        "he": [],
+        "note": "Deutsche Ergänzung zur folgenden Beispielsituation."
+      },
+      {
+        "de": "Wenn sie [z. B.] sagt:",
+        "he": [
+          29
+        ]
+      },
+      {
+        "de": "„ich will",
+        "he": [
+          30,
+          31
+        ]
+      },
+      {
+        "de": "nach 30 Tagen",
+        "he": [
+          33,
+          34,
+          35
+        ]
+      },
+      {
+        "de": "eine Nasiräerin sein“,",
+        "he": [
+          32
+        ]
+      },
+      {
+        "de": "so ist es,",
+        "he": [
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "de": "auch wenn sie",
+        "he": [
+          36,
+          37,
+          38
+        ]
+      },
+      {
+        "de": "innerhalb der 30 Tage",
+        "he": [
+          42,
+          43,
+          44
+        ]
+      },
+      {
+        "de": "Witwe oder geschieden wird,",
+        "he": [
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "de": "aufgehoben.",
+        "he": [
+          47
+        ]
+      },
+      {
+        "de": "Wenn sie an einem Tage ein Gelübde tut,",
+        "he": [
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "de": "am selben Tage geschieden wird",
+        "he": [
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "de": "und er sie am selben Tage wieder heiratet,",
+        "he": [
+          54,
+          55,
+          56
+        ]
+      },
+      {
+        "de": "so kann er es nicht aufheben,",
+        "he": [
+          57,
+          58,
+          59
+        ]
+      },
+      {
+        "de": "Dies ist [nämlich] die Regel:",
+        "he": [
+          60,
+          61
+        ]
+      },
+      {
+        "de": "sobald sie",
+        "he": [
+          62,
+          63
+        ]
+      },
+      {
+        "de": "eine Zeit lang",
+        "he": [
+          66,
+          67
+        ]
+      },
+      {
+        "de": "in ihrer eigenen Gewalt war,",
+        "he": [
+          63,
+          64,
+          65
+        ]
+      },
+      {
+        "de": "kann er [ihre Gelübde] nicht aufheben.",
+        "he": [
+          68,
+          69,
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:10",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "94cde84395b17cfc32b440074f01db95f98d696492583f849f27338489b5616c",
+      "germanMainTextSha256": "7280b9e85f697660c4f635bc12666ad0b5aff0a6b70a14b47a735f8dce16cc46"
+    },
+    "note": "Neun Mädchenkategorien einzeln, Sprecher R. Jehuda gegenüber K R. Meir offen. Nummern sind deutsche Gliederung.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Neun Mädchen gibt es,",
+        "he": [
+          0,
+          1
+        ]
+      },
+      {
+        "de": "deren Gelübde gültig bleiben:",
+        "he": [
+          2,
+          3
+        ]
+      },
+      {
+        "de": "1) eine Mannbare,",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "die als Waise gilt;",
+        "he": [
+          5,
+          6
+        ]
+      },
+      {
+        "de": "2) ein Mädchen,",
+        "he": [
+          7
+        ]
+      },
+      {
+        "de": "das mannbar ist",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "(a. L.: mannbar wurde)",
+        "he": [
+          8
+        ],
+        "note": "Alternative deutsche Zeitform zum selben K בוגרת, kein zusätzlicher K-Satz."
+      },
+      {
+        "de": "und als Waise gilt;",
+        "he": [
+          9,
+          10
+        ]
+      },
+      {
+        "de": "3) ein Mädchen,",
+        "he": [
+          11
+        ]
+      },
+      {
+        "de": "das noch nicht mannbar ist",
+        "he": [
+          12,
+          13
+        ]
+      },
+      {
+        "de": "und als Waise gilt;",
+        "he": [
+          14,
+          15
+        ]
+      },
+      {
+        "de": "4) eine Mannbare,",
+        "he": [
+          16
+        ]
+      },
+      {
+        "de": "deren Vater gestorben ist;",
+        "he": [
+          17,
+          18
+        ]
+      },
+      {
+        "de": "5) ein Mädchen,",
+        "he": [
+          19
+        ]
+      },
+      {
+        "de": "das mannbar ist",
+        "he": [
+          20
+        ]
+      },
+      {
+        "de": "und dessen Vater gestorben ist;",
+        "he": [
+          21,
+          22
+        ]
+      },
+      {
+        "de": "6) ein Mädchen,",
+        "he": [
+          23
+        ]
+      },
+      {
+        "de": "das noch nicht mannbar geworden",
+        "he": [
+          24,
+          25
+        ]
+      },
+      {
+        "de": "und dessen Vater gestorben ist;",
+        "he": [
+          26,
+          27
+        ]
+      },
+      {
+        "de": "7) ein Mädchen,",
+        "he": [
+          28
+        ]
+      },
+      {
+        "de": "dessen Vater gestorben ist",
+        "he": [
+          29,
+          30
+        ]
+      },
+      {
+        "de": "und das mannbar wurde,",
+        "he": [
+          33
+        ]
+      },
+      {
+        "de": "nachdem ihr Vater gestorben war;",
+        "he": [
+          31,
+          32
+        ]
+      },
+      {
+        "de": "8) eine Mannbare,",
+        "he": [
+          34
+        ]
+      },
+      {
+        "de": "deren Vater noch lebt;",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "9) ein Mädchen,",
+        "he": [
+          37
+        ]
+      },
+      {
+        "de": "das mannbar ist",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "und dessen Vater noch lebt.",
+        "he": [
+          39,
+          40
+        ]
+      },
+      {
+        "de": "R. Jehuda sagt:",
+        "he": [],
+        "status": "uncertain",
+        "candidateHe": [
+          41,
+          42,
+          43
+        ],
+        "note": "Deutsch R. Jehuda, K/TEI ר׳ מאיר או׳ R. Meir sagt."
+      },
+      {
+        "de": "auch wenn jemand",
+        "he": [
+          44,
+          45
+        ]
+      },
+      {
+        "de": "seine minderjährige Tochter verheiratet,",
+        "he": [
+          45,
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "de": "diese dann Witwe",
+        "he": [
+          49
+        ]
+      },
+      {
+        "de": "oder geschieden wird",
+        "he": [
+          50,
+          51
+        ]
+      },
+      {
+        "de": "und zu ihm zurückkehrt,",
+        "he": [
+          52,
+          53
+        ]
+      },
+      {
+        "de": "gilt sie noch als Mädchen.",
+        "he": [
+          54,
+          55,
+          56
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:11",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "70018ce53e9d9d9f0d9e698f6e95762ade4393f6422972c236ffb32c71d91b4b",
+      "germanMainTextSha256": "e6599a40bea830ecffaf89effd08827af939fd77cf2e665f2d6ab12a55203c97"
+    },
+    "note": "Tatsächliches K שני und לאבה unverändert bewahrt. Positive relative Genussformeln unter dem anfänglichen Konam bezeichnen das Verbot, das Deutsch negativ expliziert; die zweite Bedingung übernimmt Konam. Kein fehlender אי-Nachtrag wird ergänzt und keine Negationsabweichung behauptet. Die Vaterpaare לאבה/ולאביך und später אבא/אביך klären den eigenen gegenüber dem angesprochenen Vater.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "[Wenn sie sagt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„Konam,",
+        "he": [
+          0
+        ]
+      },
+      {
+        "de": "dass ich",
+        "he": [
+          1
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "von meinem Vater",
+        "he": [
+          3
+        ],
+        "note": "K schreibt לאבה. Die parallelen Vaterpaare ולאביך und später אבא/אביך identifizieren kontextuell eigenen und angesprochenen Vater; mein ist deutsche Explikation, keine erwiesene andere Person. Schreibform unverändert."
+      },
+      {
+        "de": "oder von deinem Vater",
+        "he": [
+          4
+        ]
+      },
+      {
+        "de": "keinen Genuss haben werde,",
+        "he": [
+          1,
+          2
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "wenn ich",
+        "he": [
+          5,
+          7
+        ]
+      },
+      {
+        "de": "für deinen Unterhalt arbeite“,",
+        "he": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "de": "[oder] „dass ich von dir keinen Genuss haben werde,",
+        "he": [
+          10,
+          11,
+          12
+        ],
+        "note": "K zwei Mal שני נהנת ohne אי-Nachtrag. Die positive relative Genussformel steht unter Konam; die zweite übernimmt den Formelkopf. Deutsch drückt die Verbotswirkung negativ aus, wie bei den Konam-Priesterformeln in 11:3. Kein erfundenes Negationswort und keine entgegengesetzte Aussage."
+      },
+      {
+        "de": "wenn ich",
+        "he": [
+          13,
+          15
+        ]
+      },
+      {
+        "de": "für den Unterhalt meines Vaters",
+        "he": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "oder deines Vaters arbeite“,",
+        "he": [
+          14,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "de": "so darf er es aufheben.",
+        "he": [
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mishnah Nedarim",
+    "version": "hoffmann",
+    "ref": "11:12",
+    "fullUnit": true,
+    "scope": "Gesamter deutscher Haupttext kontextuell gegen K-Wörter und lokale TEI-Leseschichten gelesen; eigene kleine Wort- und Idiomgruppen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-02",
+    "sourceHashes": {
+      "heWordsSha256": "6efc9822add6b21fe625671b9d97feccef34617d3a5393d8aa28f5407a934171",
+      "germanMainTextSha256": "15a7f3eb85655747be316ff1b03cee83a1086241ce057af835dcfed23b779a14"
+    },
+    "note": "Drei ursprüngliche Entlassungsfälle und spätere unterschiedliche Verfahren einzeln. Quelltrennung ge- sagt bewahrt.",
+    "unrenderedHebrew": [],
+    "groups": [
+      {
+        "de": "Früher hat man ge- sagt:",
+        "he": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "de": "drei Frauen",
+        "he": [
+          3,
+          4
+        ]
+      },
+      {
+        "de": "werden geschieden",
+        "he": [
+          5
+        ]
+      },
+      {
+        "de": "und erhalten die Ketuba:",
+        "he": [
+          6,
+          7
+        ]
+      },
+      {
+        "de": "wenn sie erklärt:",
+        "he": [
+          8
+        ]
+      },
+      {
+        "de": "„ich bin unrein für dich“,",
+        "he": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "de": "[oder] „der Himmel [weiss],",
+        "he": [
+          12
+        ]
+      },
+      {
+        "de": "was zwischen mir und dir [vorgeht]“,",
+        "he": [
+          13,
+          14
+        ]
+      },
+      {
+        "de": "oder „ich will den Juden entzogen sein“.",
+        "he": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "de": "Dann aber haben sie (die Weisen),",
+        "he": [
+          19,
+          20
+        ]
+      },
+      {
+        "de": "damit nicht eine Frau",
+        "he": [
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "de": "ein Auge auf einen andren [Mann] werfe",
+        "he": [
+          24,
+          25,
+          26
+        ]
+      },
+      {
+        "de": "und es mit ihrem Gatten verderbe,",
+        "he": [
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "de": "bestimmt:",
+        "he": [
+          19,
+          20,
+          30
+        ]
+      },
+      {
+        "de": "wenn sie erklärt:",
+        "he": [
+          31
+        ]
+      },
+      {
+        "de": "„ich bin unrein für dich“,",
+        "he": [
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "de": "so muss sie einen Beweis",
+        "he": [
+          35,
+          36
+        ]
+      },
+      {
+        "de": "für ihre Behauptung erbringen;",
+        "he": [
+          35,
+          37
+        ]
+      },
+      {
+        "de": "[wenn sie erklärt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„der Himmel weiss,",
+        "he": [
+          38
+        ]
+      },
+      {
+        "de": "was zwischen mir und dir vorgeht“,",
+        "he": [
+          39,
+          40
+        ]
+      },
+      {
+        "de": "so sucht man es",
+        "he": [
+          41
+        ]
+      },
+      {
+        "de": "auf dem Wege der Überredung beizulegen;",
+        "he": [
+          42,
+          43
+        ]
+      },
+      {
+        "de": "[wenn sie erklärt:]",
+        "he": [],
+        "note": "Ergänzter Redeeinsatz."
+      },
+      {
+        "de": "„ich will den Juden entzogen sein“,",
+        "he": [
+          44,
+          45,
+          46,
+          47
+        ]
+      },
+      {
+        "de": "so soll er (der Gatte)",
+        "he": [
+          48
+        ]
+      },
+      {
+        "de": "den ihn betreffenden Teil [des Gelübdes ] aufheben",
+        "he": [
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "de": "und sie mit ihm ehelich verkehren,",
+        "he": [
+          51,
+          52
+        ]
+      },
+      {
+        "de": "allen andren Juden aber entzogen sein.",
+        "he": [
+          53,
+          54,
+          55,
+          56
+        ]
+      }
+    ]
+  }
+]

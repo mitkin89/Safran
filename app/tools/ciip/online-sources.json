@@ -1,0 +1,181 @@
+{
+  "checked": "2026-12-02",
+  "policy": "Links and bibliographic identifiers only. Volume links identify the cited corpus, not an individual object record. Access requirements and excerpts are labelled. No inscription text, translations or commentary copied.",
+  "editions": {
+    "CIIP I/1": {
+      "label": "CIIP I/1",
+      "url": "https://doi.org/10.1515/9783110222203",
+      "kind": "volume"
+    },
+    "CIIP I/2": {
+      "label": "CIIP I/2",
+      "url": "https://doi.org/10.1515/9783110251906",
+      "kind": "volume"
+    },
+    "CIIP II": {
+      "label": "CIIP II",
+      "url": "https://doi.org/10.1515/9783110222180",
+      "kind": "volume"
+    },
+    "CIIP III": {
+      "label": "CIIP III",
+      "url": "https://doi.org/10.1515/9783110337679",
+      "kind": "volume"
+    },
+    "CIIP IV/1": {
+      "label": "CIIP IV/1",
+      "url": "https://doi.org/10.1515/9783110544213",
+      "kind": "volume"
+    },
+    "CIIP IV/2": {
+      "label": "CIIP IV/2",
+      "url": "https://doi.org/10.1515/9783110544930",
+      "kind": "volume"
+    },
+    "CIIP V/1": {
+      "label": "CIIP V/1",
+      "url": "https://doi.org/10.1515/9783110715774",
+      "kind": "volume"
+    },
+    "CIIP V/2": {
+      "label": "CIIP V/2",
+      "url": "https://doi.org/10.1515/9783110715743",
+      "kind": "volume"
+    },
+    "CIIP VI/1": {
+      "label": "CIIP VI/1–2 · Negev",
+      "url": "https://doi.org/10.1515/9783112237038",
+      "kind": "volume"
+    },
+    "CIIP VI/3": {
+      "label": "CIIP VI/3–4 · Nachträge und Addenda",
+      "url": "https://doi.org/10.1515/9783112250211",
+      "kind": "volume"
+    },
+    "CPJ I": {
+      "label": "CPJ I · Internet Archive",
+      "url": "https://archive.org/details/corpuspapyrorumj0001tche",
+      "kind": "volume"
+    },
+    "CPJ II": {
+      "label": "CPJ II · Internet Archive",
+      "url": "https://archive.org/details/corpuspapyrorumj0002unse",
+      "kind": "volume"
+    },
+    "CPJ III": {
+      "label": "CPJ III · Internet Archive",
+      "url": "https://archive.org/details/corpuspapyrorumj0003tche",
+      "kind": "volume"
+    },
+    "CPJ IV": {
+      "label": "CPJ IV",
+      "url": "https://doi.org/10.1515/9783110674521",
+      "kind": "volume"
+    },
+    "IJO II": {
+      "label": "IJO II · Kleinasien",
+      "url": "https://doi.org/10.1628/978-3-16-158719-1",
+      "kind": "volume"
+    },
+    "JIGRE": {
+      "label": "JIGRE · Horbury / Noy",
+      "url": "https://books.google.com/books?id=cCRC-wTphoYC",
+      "kind": "volume"
+    },
+    "JIWE I": {
+      "label": "JIWE I · Italy, Spain and Gaul",
+      "url": "https://books.google.com/books?id=j1wWAQAAIAAJ",
+      "kind": "volume"
+    },
+    "JIWE II": {
+      "label": "JIWE II · The City of Rome",
+      "url": "https://doi.org/10.1017/CBO9780511520631",
+      "kind": "volume"
+    },
+    "HLE": {
+      "label": "Halakhah in Light of Epigraphy",
+      "url": "https://doi.org/10.13109/9783666550171",
+      "kind": "volume"
+    }
+  },
+  "entries": {
+    "CIIP 2": [
+      {
+        "label": "IIP · JERU0598 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0598.xml",
+        "kind": "digital"
+      },
+      {
+        "label": "IIP · JERU0599 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0599.xml",
+        "kind": "digital"
+      }
+    ],
+    "CIIP 5": [
+      {
+        "label": "IIP · JERU0309 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0309.xml",
+        "kind": "digital"
+      },
+      {
+        "label": "Israel Museum · Trumpeting inscription",
+        "url": "https://www.imj.org.il/en/node/6580950",
+        "kind": "museum"
+      }
+    ],
+    "CIIP 9": [
+      {
+        "label": "IIP · JERU0591 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/jeru0591.xml",
+        "kind": "digital"
+      }
+    ],
+    "CIIP 602": [
+      {
+        "label": "IIP · UNKN0136 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/unkn0136.xml",
+        "kind": "digital"
+      }
+    ],
+    "CIIP 1277": [
+      {
+        "label": "IIP · CAES0043 · EpiDoc",
+        "url": "https://github.com/Brown-University-Library/iip-texts/blob/0b7dc8358ccdfd0c9391f049da4839fbd91c26e5/epidoc-files/caes0043.xml",
+        "kind": "digital"
+      },
+      {
+        "label": "Israel Museum · Pontius Pilate",
+        "url": "https://www.imj.org.il/en/node/6580989",
+        "kind": "museum"
+      }
+    ],
+    "IJO II 14": [
+      {
+        "label": "IAph2007 · 11.55",
+        "url": "https://insaph-os.kdl.kcl.ac.uk/insaph/iaph2007/iAph110055.html",
+        "kind": "digital"
+      }
+    ],
+    "CPJ 609": [
+      {
+        "label": "Cambridge Digital Library · MS Or.233",
+        "url": "https://cudl.lib.cam.ac.uk/view/MS-OR-00233/1",
+        "kind": "museum"
+      }
+    ],
+    "JIGRE 3": [
+      {
+        "label": "Cambridge University Press · JIGRE 1–6",
+        "url": "https://assets.cambridge.org/97805214/18706/excerpt/9780521418706_excerpt.pdf",
+        "kind": "preview"
+      }
+    ],
+    "JIGRE 6": [
+      {
+        "label": "Cambridge University Press · JIGRE 1–6",
+        "url": "https://assets.cambridge.org/97805214/18706/excerpt/9780521418706_excerpt.pdf",
+        "kind": "preview"
+      }
+    ]
+  }
+}

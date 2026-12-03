@@ -1,0 +1,29 @@
+{
+  "reviewedOn": "2026-12-02",
+  "note": "These hashes bind the final review files after the targeted semantic QA corrections. Audit snapshots can describe their earlier input state; current decisions are in the pinned review JSON/MD.",
+  "files": {
+    "context-review-nashim-gittin-1-5.json": "8b14993c3a145b53ff0ffedc894925da67ecaa099b5802c8945b6ced5910b1f5",
+    "context-review-nashim-gittin-6-9.json": "57541544d2d81aa24c23b8bcbf62456560a69393b916ed9659a6eff65503131a",
+    "context-review-nashim-ketubot-1-6.json": "6cb223520d792dd57071d432492478aadd6e445ae306b985dbb3b4d220b0550e",
+    "context-review-nashim-ketubot-11-13.json": "ab5cc32f5392580310af91ae485c3b3a4ee919bbf0b36fc4dbe3e6714a781945",
+    "context-review-nashim-ketubot-7-10.json": "9f601ef403d30d5f908003076a9ae1c0432ac12d3fd013226b3812bf4df923f4",
+    "context-review-nashim-kiddushin-1-2.json": "a61968bf74641a3d2d168381f6250abe4ba177eccc8237d17692b04e5310c2e1",
+    "context-review-nashim-kiddushin-3-4.json": "dfbb9077c5589a742e7551ab8143b20eb701a86fe43342dd725c9015bfe09046",
+    "context-review-nashim-nazir-1-4.json": "ab3968d9ff311075c9eac188bd02145e9257ede6ca7fbc0943b1a223e1a9618c",
+    "context-review-nashim-nazir-5-9.json": "01a98ede0a25a9640979c246faf38a77f4268ab182a9946919bc1856edc02460",
+    "context-review-nashim-nedarim-1-6.json": "7d588da70241c997d3de5d021d5b6a8d73ecf48869dc76e15046a279619b5f23",
+    "context-review-nashim-nedarim-10-11.json": "b8edd7e26e5f948a40b54e5ee1ea9dd00d8a8460609ecc569998beb338bd71c8",
+    "context-review-nashim-nedarim-7-9.json": "b925acc60ba42271b0c70c6b9d8a88f52a114fb3aeffa17fd0641a7547afc9a9",
+    "context-review-nashim-sotah-1-5.json": "10adadb34e2f052763ce2585c94b38f9610fe569b577056127ef7cadcd1c7b10",
+    "context-review-nashim-sotah-6-9.json": "77ab687aad0e81ef51811f13fa879c019e48d14179c6ca15b93fe3e463b62f76",
+    "context-review-nashim-yevamot-1-4.json": "4cabea428ef752906d1651c890f441282464cd900e35092666e484494f5f393c",
+    "context-review-nashim-yevamot-13-16.json": "9df2bfabe52442aeb170ba5d8c7f7c8a84c49bb2a38c0bcbc8f919d9b1b7c023",
+    "context-review-nashim-yevamot-5-8.json": "87b3fdb41a295b32281ec6d7f0f5ab7129ac6de387e432a38875d0cbcfba19ee",
+    "context-review-nashim-yevamot-9-12.json": "f7d1f0b3434f99ed92ab2a38f5905e2ed35107a2ee3baad8498f88f057aca8df"
+  },
+  "wordGranularityRefinement": {
+    "date": "2026-12-02",
+    "file": "context-review-nashim-yevamot-1-4.json",
+    "scope": "Yevamot1:1, both supplied German versions; all other records and source hashes preserved. Original independent audit snapshots retain their earlier granularity."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "checked": "2026-12-02",
+  "policy": "Object inventory identifiers and findspot facts only; museum-supplied Google Arts & Culture entries are used where the collection website is inaccessible. No museum descriptions or translations copied.",
+  "records": [
+    {
+      "cos": "1.132",
+      "label": "British Museum · K.3375 (Gilgamesh XI)",
+      "url": "https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA",
+      "kind": "findspot",
+      "sites": [
+        [
+          43.153,
+          36.359
+        ]
+      ],
+      "provenience": "Kouyunjik / Nineveh",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "2.83",
+      "label": "Israel Museum · Ketef Hinnom amulets",
+      "url": "https://artsandculture.google.com/asset/priestly-benediction-on-amulets-unknown/WgGs7fls-QiYdw",
+      "kind": "findspot",
+      "sites": [
+        [
+          35.234,
+          31.777
+        ]
+      ],
+      "provenience": "Ketef Hinnom, Jerusalem",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "3.43A",
+      "label": "Israel Museum · Arad 1",
+      "url": "https://artsandculture.google.com/asset/administrative-letter-0009/aQEtRIz7qGGeBw",
+      "kind": "findspot",
+      "sites": [
+        [
+          35.125,
+          31.281
+        ]
+      ],
+      "provenience": "Arad",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "3.42A",
+      "label": "British Museum · Lachish Letter II, 1959,0711.2",
+      "url": "https://artsandculture.google.com/asset/lachish-letter-ii/4QFvFeRkdihmAw",
+      "kind": "findspot",
+      "sites": [
+        [
+          34.849,
+          31.565
+        ]
+      ],
+      "provenience": "Lachish",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "3.42E",
+      "label": "Israel Museum · Lachish 6",
+      "url": "https://artsandculture.google.com/asset/hebrew-letter-unknown/dQEZRgsHNTOJnw",
+      "kind": "findspot",
+      "sites": [
+        [
+          34.849,
+          31.565
+        ]
+      ],
+      "provenience": "Lachish",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "2.39",
+      "label": "Jewish Museum / Israel Museum · Tel Dan stele",
+      "url": "https://thejewishmuseum.org/exhibitions/tel-dan-stele/",
+      "kind": "findspot",
+      "sites": [
+        [
+          35.652,
+          33.249
+        ]
+      ],
+      "provenience": "Tel Dan",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "3.1B",
+      "label": "Metropolitan Museum · Heqanakht Letter I, 22.3.516",
+      "url": "https://www.metmuseum.org/art/collection/search/545445",
+      "kind": "findspot",
+      "sites": [
+        [
+          32.61,
+          25.721
+        ]
+      ],
+      "provenience": "Thebes, Deir el-Bahri, Tomb of Meseh",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "2.2C",
+      "label": "TLA · Cairo JE 67377 (Armant)",
+      "url": "https://tla.digital/object/K4IMEZP5WNFMTLY6VVPYT3TX2Q",
+      "kind": "findspot",
+      "sites": [
+        [
+          32.5333,
+          25.6167
+        ]
+      ],
+      "provenience": "Armant, Montu temple",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "2.7",
+      "label": "Global Egyptian Museum · Cairo JE 48862 (Piye)",
+      "url": "https://globalegyptianmuseum.org/record.aspx?id=15806",
+      "kind": "findspot",
+      "sites": [
+        [
+          31.8276,
+          18.5368
+        ]
+      ],
+      "provenience": "Gebel Barkal",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "4.42",
+      "label": "Louvre · AO 5372 (Sargon II, eighth campaign)",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010166028",
+      "kind": "findspot",
+      "sites": [
+        [
+          43.263,
+          35.457
+        ]
+      ],
+      "provenience": "Assur",
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "1.61",
+      "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=426",
+      "sha256": "6042c51e416eeb1923eb68f792c5a7eb104212a860b7284984887e9a249b463b",
+      "hattusaFindspot": true,
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "1.69",
+      "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=331",
+      "sha256": "1a59c29ddc9b273177bc554e38acd6925fd7bf24bedfc1ef098e407baf44ed20",
+      "hattusaFindspot": true,
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "1.73",
+      "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=16",
+      "sha256": "aed22c36a2f13103329d4482d6db82e9a5f6ac54745527a7b5fea0cb37362351",
+      "hattusaFindspot": true,
+      "checked": "2026-12-02"
+    },
+    {
+      "cos": "1.78",
+      "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?p=KUB+22.70",
+      "sha256": "ac43d34fd7517683377610ce01fb2648badea65b882ab842d8f5ed57af86967a",
+      "hattusaFindspot": true,
+      "checked": "2026-12-02"
+    }
+  ]
+}

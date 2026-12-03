@@ -26,6 +26,7 @@ if(process.env.SAFRAN_SMOKE_MACC_ALIGNMENT==='1'){
   docs.set(rel,{...d,entry,textHash:hash(d.text)});
  }
 }
+if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];for(const title of new Set(['Mishnah Berakhot','Mishnah Peah',...scope.titles]))for(const kind of ['he','de'])for(const e of manifest.items.filter(e=>e.title===title&&e.kind===kind))add(title,kind,new RegExp(e.versionTitle.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')));}
 if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){for(const e of manifest.items.filter(e=>e.versionTitle==="Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"))add(e.title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){for(const title of require('../../mishnah-morph').titles)add(title,'he',/Kaufmann/);}
 if(process.env.SAFRAN_SMOKE_KAUFMANN_BERAKHOT==='1'||process.env.SAFRAN_SMOKE_KAUFMANN_IMAGES==='1'){add('Mishnah Berakhot','he',/^Kaufmann A50 \(Digital Mishnah\), vocalized after/);add('Mishnah Berakhot','he',/^Mishnah based on/);}
@@ -42,6 +43,8 @@ if(process.env.SAFRAN_SMOKE_KAUFMANN==='1'){
 if(process.env.SAFRAN_SMOKE_BIBLE_DEFAULTS==='1'){add('Genesis','de',/Philippson/);add('Exodus','de',/Philippson/);add('Genesis','he',/^Aleppo/);add('Genesis','other',/^Septuaginta/);add('Psalms','he',/^Westminster/);add('Psalms','de',/Zunz/);add('Psalms','de',/Philippson/);}
 if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1')add('Genesis','other',/^ETCBC Peshitta/);
 if(process.env.SAFRAN_SMOKE_WITNESS_REN==='1'){add('Genesis','other',/^ETCBC Peshitta/);add('Exodus','other',/^Targum Onkelos/);}
+if(process.env.SAFRAN_SMOKE_ANET==='1')add('II Kings','he',/^Westminster/);
+if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){add('Mishnah Sukkah','he',/Kaufmann/);add('The Antiquities of the Jews','de',/Clementz/);}
 add('Genesis','he',/^Westminster/);add('Isaiah','he',/^Westminster/);add('Genesis','de',/Zunz/);add('Exodus','de',/Zunz/);add('Exodus','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_NOTES_WORKSPACE==='1')add('Job','he',/^Westminster/);
 if(process.env.SAFRAN_SMOKE_PSALMNOTES==='1')add('Psalms','he',/^Westminster/);
@@ -126,6 +129,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
  if(process.env.SAFRAN_SMOKE_TOSEFTA==='1'){await require('./tosefta-jump-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
+ if(process.env.SAFRAN_SMOKE_INSCRIPTIONS==='1'){await require('./inscription-source-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_ANET==='1'){await require('./anet-flows.cjs')({win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_CORPUS_CARDS==='1'){await require('./corpus-word-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_DICT_CARDS==='1'){await require('./dictionary-cards-flows.cjs')({win,js,waitFor});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
@@ -194,6 +198,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   await require('./passage-statistics-flows.cjs')({win,js,waitFor,book});
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
+ if(process.env.SAFRAN_SMOKE_MISHNAH_GERMAN==='1'){await require('./mishnah-german-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_MISHNAH_CORPUS==='1'){await require('./mishnah-corpus-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_MISHNAH_ZERAIM==='1'){await require('./mishnah-zeraim-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}
  if(process.env.SAFRAN_SMOKE_ACCORDANCE_CARDS==='1'){await require('./accordance-card-flows.cjs')({docs,win,js,waitFor,book});assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;}

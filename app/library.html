@@ -21,7 +21,6 @@
     <div id="tabbar"></div>
     <button id="togglePanel" title="Bücherliste ein-/ausblenden (Cmd+B)">☰<span class="bl">Bücher</span></button>
     <button id="syncBtn" title="Gleichlauf: Blättern im ersten Fenster blättert im zweiten mit (für Parallelstellen)" aria-pressed="false">⇅<span class="bl">Gleichlauf</span></button>
-    <button id="splitBtn" title="Zweites Lesefenster rechts ein-/ausblenden – so bleibt das erste Buch offen">⧉<span class="bl">Zweites Fenster</span></button>
     <button id="closePane" title="Dieses Fenster schließen" hidden>✕ Schließen</button>
     <details id="moreMenu">
       <summary title="Weitere Funktionen">⋯</summary>
@@ -98,8 +97,10 @@
                 <button id="bavliIlBtn" title="Goldschmidt und Pinner: geprüfte Wortzuordnungen und getrennt gekennzeichnete Vorschläge für Berachot 2a–10b" hidden>Wortzuordnung · Test</button>
                 <button id="tpBtn" title="Themen (Sefaria Topics) zu diesem Abschnitt" hidden>🏷<span class="bl">Themen</span></button>
                 <button id="anBtn" title="Altorientalische Parallelen zum Kapitel (The Context of Scripture, ANET)" hidden>🏛<span class="bl">ANET</span></button>
+                <button id="inBtn" title="Inschriften und Papyri, deren Edition diesen Abschnitt nennt (CIIP, JIGRE, JIWE, CPJ), Beiträge aus „Halakhah in Light of Epigraphy“ und Katalog" hidden>🪨<span class="bl">Inschriften</span></button>
                 <button id="mapBtn" title="Karte: Orte in diesem Kapitel" hidden>🗺<span class="bl">Karte</span></button>
                 <span class="spacer"></span>
+                <button id="splitBtn" title="Zweites Lesefenster rechts ein-/ausblenden – so bleibt das erste Buch offen">⧉<span class="bl">Zweites Fenster</span></button>
                 <button id="rResearchBtn" title="Gewählte Edition und Zeilen in ein Quellenblatt übernehmen">＋ Quellenblatt</button>
                 <button id="dispBtn" title="Anzeige, Fußnoten, Schrift, Export">⚙<span class="bl">Anzeige</span></button>
               </div>
@@ -489,10 +490,16 @@
   </aside>
 
   <aside id="anetPanel" hidden>
-    <div class="lhead"><b id="anTitle">ANET</b><button id="anWhole" class="wholeBtn" type="button" hidden></button><button id="anAll" class="wholeBtn" type="button" title="Katalog aller Texte aus TUAT und TUAT.NF">Alle Texte</button><button id="anHelp" class="anFs" type="button" title="Abkürzungen erklären">?</button><button id="anFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="anFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="anClose" title="Schließen">✕</button></div>
+    <div class="lhead"><b id="anTitle">ANET</b><button id="anWhole" class="wholeBtn" type="button" hidden></button><button id="anAll" class="wholeBtn" type="button" title="Katalog aller Texte aus TUAT und TUAT.NF">Alle Texte</button><button id="anMap" class="anFs" type="button" title="Fundorte der angezeigten Texte auf der Karte zeigen">🗺</button><button id="anHelp" class="anFs" type="button" title="Abkürzungen erklären">?</button><button id="anFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="anFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="anClose" title="Schließen">✕</button></div>
     <input id="anFilter" type="search" placeholder="Filtern (z. B. Gilgamesch, Recht, 1.86, TUAT III/4) …">
     <div id="anGrp" class="anGrp"><span class="muted">Ordnen:</span> <button type="button" data-grp="vers" title="Ein Eintrag je Vers in der Reihenfolge des Kapitels">nach Vers</button><button type="button" data-grp="text" title="Jeder COS-Text einmal, darunter seine Verse">nach Text</button></div>
     <div id="anBody"></div>
+  </aside>
+
+  <aside id="inscrPanel" hidden>
+    <div class="lhead"><b id="inTitle">Inschriften</b><button id="inAll" class="wholeBtn" type="button" title="Katalog aller Einträge aus CIIP, JIGRE, JIWE, CPJ und „Halakhah in Light of Epigraphy“">Alle Inschriften</button><button id="inMap" class="anFs" type="button" title="Fundorte der angezeigten Einträge auf der Karte zeigen">🗺</button><button id="inFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="inFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="inClose" title="Schließen">✕</button></div>
+    <input id="inFilter" type="search" placeholder="Filtern …">
+    <div id="inBody"></div>
   </aside>
 
   <aside id="formsPanel" hidden>
@@ -645,6 +652,8 @@
   <script src="versemap.js"></script>
   <script src="graetz-pages.js"></script>
   <script src="yerushalmi-pages.js"></script>
+  <script src="josephus-niese.js"></script>
+  <script src="qumran-cols.js"></script>
   <script src="autoref.js"></script>
   <script src="map/places.js"></script><script src="map/borders.js"></script><script src="map/hi/meta.js"></script>
 <script src="map/routes.js"></script>
@@ -701,6 +710,8 @@
   <script src="mishnah-vocalized-catalog.js"></script>
   <script src="mishnah-kaufmann-kodashim-catalog.js"></script>
   <script src="library-mishnah-textcrit.js"></script>
+  <script src="mishnah-german-catalog.js"></script>
+  <script src="mishnah-german-interlinear.js"></script>
   <script src="library-mishnah-reader.js"></script>
   <script src="library-mishnah-morph.js"></script>
   <script src="mishnah-annotations.js"></script>
@@ -729,7 +740,9 @@
     </div>
   </template>
   <script src="library-outline.js"></script>
-  <script src="library-anet.js"></script>
+  <script src="anet-external.js"></script>
+<script src="library-anet.js"></script>
+  <script src="library-inscr.js"></script>
   <script src="library-map.js"></script>
   <script src="notes-workspace-data.js"></script>
   <script src="notes-formatting.js"></script>

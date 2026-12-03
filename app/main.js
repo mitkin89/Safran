@@ -76,10 +76,7 @@ const isSefaria = url => {
   try { const h = new URL(url).hostname; return h === 'sefaria.org' || h.endsWith('.sefaria.org'); } catch { return false; }
 };
 // Freie Editionen altorientalischer Texte (ANET-Reiter: Links aus dem TUAT-Katalog)
-const EDITION_HOSTS = new Set(['www.hethport.uni-wuerzburg.de', 'etcsl.orinst.ox.ac.uk', 'oracc.museum.upenn.edu', 'cdli.mpiwg-berlin.mpg.de', 'papyri.info', 'www.livius.org', 'archive.org']);
-const isEdition = url => {
-  try { const u = new URL(url); return u.protocol === 'https:' && EDITION_HOSTS.has(u.hostname); } catch { return false; }
-};
+const isEdition = require('./anet-external').allowed;
 // Wie ein normaler Browser auftreten: "Electron/x" und App-Name aus dem User-Agent entfernen
 const cleanUA = ua => ua.replace(/\s?Electron\/[\d.]+/, '').replace(/\s?(?:sefaria-mac|talmud-de-reader|safran)\/[\d.]+/i, '');
 

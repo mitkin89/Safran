@@ -1,0 +1,133 @@
+{
+  "scope": "All existing German main-text units in Seder Nashim",
+  "units": 1110,
+  "germanWords": 105566,
+  "contextReviewedUnits": 1110,
+  "reviewedGermanWords": 104033,
+  "mappedGermanWords": 99887,
+  "uncertainGermanWords": 1533,
+  "missing": [],
+  "schemaIssues": [],
+  "unaccountedHebrew": [],
+  "unreviewedHebrewUnits": [],
+  "sourceUnitsWithoutOwnHebrew": [
+    {
+      "title": "Mishnah Yevamot",
+      "version": "hoffmann",
+      "ref": "14:5",
+      "words": 80
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "hoffmann",
+      "ref": "14:6",
+      "words": 91
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "hoffmann",
+      "ref": "14:7",
+      "words": 82
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "hoffmann",
+      "ref": "14:8",
+      "words": 85
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "hoffmann",
+      "ref": "14:9",
+      "words": 93
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "goldschmidt",
+      "ref": "14:5",
+      "words": 67
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "goldschmidt",
+      "ref": "14:6",
+      "words": 73
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "goldschmidt",
+      "ref": "14:7",
+      "words": 63
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "goldschmidt",
+      "ref": "14:8",
+      "words": 67
+    },
+    {
+      "title": "Mishnah Yevamot",
+      "version": "goldschmidt",
+      "ref": "14:9",
+      "words": 71
+    },
+    {
+      "title": "Mishnah Sotah",
+      "version": "hoffmann",
+      "ref": "9:4",
+      "words": 44
+    }
+  ],
+  "unplacedGermanGroups": [],
+  "tractates": [
+    {
+      "title": "Mishnah Yevamot",
+      "units": 239,
+      "reviewed": 239,
+      "words": 25457,
+      "uncertainWords": 224
+    },
+    {
+      "title": "Mishnah Ketubot",
+      "units": 215,
+      "reviewed": 215,
+      "words": 18405,
+      "uncertainWords": 287
+    },
+    {
+      "title": "Mishnah Nedarim",
+      "units": 174,
+      "reviewed": 174,
+      "words": 16149,
+      "uncertainWords": 391
+    },
+    {
+      "title": "Mishnah Nazir",
+      "units": 116,
+      "reviewed": 116,
+      "words": 11101,
+      "uncertainWords": 136
+    },
+    {
+      "title": "Mishnah Sotah",
+      "units": 128,
+      "reviewed": 128,
+      "words": 13186,
+      "uncertainWords": 104
+    },
+    {
+      "title": "Mishnah Gittin",
+      "units": 147,
+      "reviewed": 147,
+      "words": 13262,
+      "uncertainWords": 242
+    },
+    {
+      "title": "Mishnah Kiddushin",
+      "units": 91,
+      "reviewed": 91,
+      "words": 8006,
+      "uncertainWords": 149
+    }
+  ]
+}

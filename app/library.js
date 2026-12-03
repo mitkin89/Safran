@@ -727,7 +727,7 @@
   // Hinweis zu einer umgerechneten Stellenangabe: „englische Zählung Joel 3:11 = hebr. 4:11“ (Angabe im Text, hebräische Stelle, Tradition)
   function versNoteText(orig, mapped, from) { const q = VMAP.parse(mapped), p = VMAP.parse(orig); return I18N.t('{} {} = hebr. {}', I18N.t(VMAP.LABEL[from] || ''), orig, q && p && q.book === p.book ? mapped.slice(q.book.length + 1) : mapped); }
   // Kleines Zeichen im Spaltenkopf, wenn die Fassung umgestellt wurde
-  const versBadge = d => d?.syriacMorphology?` <small class="vtrad">${esc(I18N.t('Peschitta-Zählung'))}</small>`:d?.mishnahWitness&&d.mishnahWitness!=='K'?` <small class="vtrad">${esc(window.I18N.textCrit('Eigene Handschriftenzählung'))}</small>`:(d && d.vmoved ? ` <small class="vtrad" title="${esc(I18N.t('Diese Fassung zählt anders ({}). Ihre Verse stehen hier neben dem hebräischen Vers; die eigene Nummer steht klein davor.', I18N.t(VERS_NAME[d.vtrad])))}">⇄ ${esc(I18N.t(VMAP.SHORT[d.vtrad] + ' Zählung'))}</small>` : '');
+  const versBadge = d => d?.syriacMorphology?` <small class="vtrad">${esc(I18N.t('Peschitta-Zählung'))}</small>`:d?.mishnahWitness&&d.mishnahWitness!=='K'?` <small class="vtrad">${esc((window.I18N.textCrit?.('Eigene Handschriftenzählung')??'Eigene Handschriftenzählung'))}</small>`:(d && d.vmoved ? ` <small class="vtrad" title="${esc(I18N.t('Diese Fassung zählt anders ({}). Ihre Verse stehen hier neben dem hebräischen Vers; die eigene Nummer steht klein davor.', I18N.t(VERS_NAME[d.vtrad])))}">⇄ ${esc(I18N.t(VMAP.SHORT[d.vtrad] + ' Zählung'))}</small>` : '');
 
   // Schlüssel einer Fußnote im Lesetext: Abschnitt | Zeile | Spalte | Nummer (für „bleibt offen“)
   const fnKey = n => { const row = n.closest('.row[data-l]'), cell = n.closest('.cell'); return [view ? view.idx : '', row ? row.dataset.l : '', row ? [...row.querySelectorAll('.cell')].indexOf(cell) : -1, n.dataset.fn].join('|'); };
@@ -900,6 +900,7 @@
     renderTabs();
     navigationUI.saveSession();
     notesUI.markNotes();
+    inscrUI.markRows();
     markAudio();
     if (!$('#outlinePanel').hidden) outlineUI.renderOutline();
     outlineUI.olInline();
@@ -1046,6 +1047,7 @@
     return out;
   }
   const mishnahReaderUI=window.LibraryMishnahReader.create({
+    readTranslation:async rel=>cache.get(rel)||await O.read(rel),
     readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&e.language!=='English');const entry=prefer?es.find(e=>prefer(e.versionTitle)):es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
     refreshMorph:()=>mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh()),
@@ -1480,6 +1482,9 @@
     if (book && !partSel && !groups.some(x => titleHit(x.title, book))) {
       const k = String(m[1]).lastIndexOf(',');
       if (k > 0) { const base = normT(m[1].slice(0, k)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k + 1).trim().toLowerCase(); book = base; } }
+      // zweistufiger Knoten („Sifra, Kedoshim, Chapter 11:8“): Buch vor dem ersten Komma, Abschnitt „Kedoshim › Chapter 11“, Zeile 8
+      const k1 = String(m[1]).indexOf(',');
+      if (!nodeSel && k1 > 0 && k1 !== k) { const base = normT(m[1].slice(0, k1)); if (base && groups.some(x => normT(x.title) === base)) { nodeSel = m[1].slice(k1 + 1).trim().toLowerCase().replace(/\s*,\s*/g, ' › '); book = base; } }
     }
     let g = view && view.group;
     if (book) {
@@ -1493,15 +1498,18 @@
     } else if (inNewTab === 'bg' && g) { openGroupBg(g, { jumpRef: q0 }); return true; }
     if (!g || !view) return false;
     if (tri) {
-      const i3 = view.sections.findIndex(s => s.path && s.path.length === 2 && s.path[0] === tri[0] - 1 && s.path[1] === tri[1] - 1);
+      const numericPath = s => (s.path || []).filter(x => x !== '');
+      const i3 = view.sections.findIndex(s => {const p=numericPath(s);return p.length===2 && p[0]===tri[0]-1 && p[1]===tri[1]-1;});
       if (i3 >= 0) { view.idx = i3; view.vf = null; renderSection(tri[2]); return true; }
       // Abschnitt = erste Stufe, Zeilen „Kapitel:Absatz“ (z. B. Josephus): Abschnitt [1] öffnen, Zeile „2:5“
-      const i1 = view.sections.findIndex(s => s.path && s.path.length === 1 && s.path[0] === tri[0] - 1);
+      const i1 = view.sections.findIndex(s => {const p=numericPath(s);return p.length===1 && p[0]===tri[0]-1;});
       if (i1 >= 0) { view.idx = i1; view.vf = null; renderSection(tri[1] + ':' + tri[2]); return true; }
     }
     if (nodeSel) { // Teil eines komplexen Werks: Abschnitt „Teil“ (Zeile n) oder „Teil › n“ (Zeile verse)
       const lo = s => s.label.toLowerCase();
-      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
+      let ix = view.sections.findIndex(s => lo(s) === nodeSel + ' ' + num);
+      if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(verse); return true; }
+      ix = view.sections.findIndex(s => lo(s) === nodeSel + ' › ' + num || lo(s).startsWith(nodeSel + ' › ') && lo(s).endsWith(' ' + num));
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(tri && verse ? verse + ':' + tri[2] : verse); return true; } // Kommentar „Teil 27:45:1“: Zeile „45:1“
       ix = view.sections.findIndex(s => lo(s) === nodeSel);
       if (ix >= 0) { view.idx = ix; view.vf = null; renderSection(num); return true; }
@@ -1738,7 +1746,7 @@
     get loadTgIL() { return loadTgIL; },
     get loadTopics() { return outlineUI.loadTopics; },
     get mapRefresh() { return mapUI.mapRefresh; },
-    get anetRefresh() { return () => anetUI.refresh(); },
+    get anetRefresh() { return () => { anetUI.refresh(); inscrUI.refresh(); }; },
     get O() { return O; },
     get olOwn() { return outlineUI.olOwn; },
     get pvVer() { return pvVer; },
@@ -1990,6 +1998,9 @@
     jumpTo: (r, nt) => jumpTo(r, nt),
   });
   // end-reader-module:anet
+  // Inschriften (CIIP · JIGRE) zur rabbinischen Stelle – nur im Fenster „Alles zu dieser Stelle“
+  const inscrUI = window.LibraryInscr.create({ esc: s => esc(s), t: (s, ...a) => I18N.t(s, ...a), lang: () => I18N.lang, apSoon: () => apSoon(), get view() { return view; }, get cmtRow() { return cmtRow; }, $: s => $(s), $$: s => $$(s), apChap: s => apChap(s), verseOf: l => linksUI.verseOf(l), deNames: t => deNames(t), jumpTo: (r, nt) => jumpTo(r, nt), gotoVerse: v => anetUI.gotoVerse(v) });
+  $('#rOut').addEventListener('click', e => { const b = e.target.closest('.inMk'); if (!b) return; e.stopPropagation(); const r = b.closest('.row[data-l]'); if (!r) return; apToggle(true, r.dataset.l); setTimeout(() => $('#apBody .apBox[data-b="inscr"]')?.scrollIntoView({ block: 'start' }), 120); });
   // end-reader-module:map
 
   // Höhe der festen Leiste messen, damit die Spaltenköpfe direkt darunter haften
@@ -2835,8 +2846,10 @@
     e.preventDefault(); e.stopPropagation();
     if (e.shiftKey && !IS_PANE2) { toPane2({ type: 'jump', ref: a.dataset.sref.replace(/-.*$/, '') }); return; }
     if (!BG(e)) navigationUI.navRemember(a); // „Zurück“ führt wieder an diese Stelle
-    jumpTo(a.dataset.sref, BG(e)).then(ok => {
+    // Targum-Stelle: fehlt das Targum als eigenes Buch, hilfsweise den Vers (dort stehen Onkelos, Pseudo-Jonathan und Neofiti als Spalten)
+    jumpTo(a.dataset.sref, BG(e)).then(ok => ok || !a.dataset.alt ? ok : jumpTo(a.dataset.alt, BG(e))).then(ok => {
       a.classList.toggle('dmiss', !ok);
+      if (a.dataset.alt) { if (!ok) a.title = I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).'); return; }
       a.title = ok ? (a.dataset.oref ? linksUI.versNote(a) : a.dataset.sref) : I18N.t('Dieser Text ist nicht in deiner Bibliothek (Reiter „Herunterladen“).');
     });
   }, true);
@@ -3306,6 +3319,7 @@
     apSoon();
     textcritUI.select(label);
     anetUI.select(label);
+    inscrUI.select(label);
     masoraUI.refresh();
     if(!$('#linkPanel').hidden&&linksUI.lkVerse!=null){linksUI.lkVerse=linksUI.verseOf(label);linksUI.renderLinkPanel();}
   }
@@ -3365,8 +3379,8 @@
       return true;
     },
   });
-  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
-  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, cmt: true, dict: true };
+  const PINS = { masora: ['#masoraPanel', '#masoraClose'], textcrit: ['#textcritPanel', '#tcClose'], forms: ['#formsPanel', '#fmClose'], all: ['#allPanel', '#apClose'], link: ['#linkPanel', '#lkClose'], topic: ['#topicPanel', '#tpClose'], outline: ['#outlinePanel', '#olClose'], map: ['#mapPanel', '#mapClose'], anet: ['#anetPanel', '#anClose'], inscr: ['#inscrPanel', '#inClose'], cmt: ['#cmtPanel', '#cmtClose'], dict: ['#dictPanel', '#dictClose'] };
+  const pins = { masora: true, textcrit: true, forms: false, all: true, link: false, topic: false, outline: false, map: false, anet: false, inscr: false, cmt: true, dict: true };
   try { const o = JSON.parse(localStorage.getItem('pins') || '{}'); for (const k in pins) if (typeof o[k] === 'boolean') pins[k] = o[k]; } catch { /* egal */ }
   const panelSide=k=>$(PINS[k][0]).dataset.studySide==='left'?'left':'right';
   let savedSides={};try{savedSides=JSON.parse(localStorage.getItem('studySides')||'{}')||{};}catch{}
@@ -3395,20 +3409,20 @@
     $,panels:PINS,pins,automatic:()=>pinBusy,afterOpen:key=>pinSync(undefined,key),
     activePair: visible => visible.includes('cmt')&&visible.includes('dict')?stackActive:null,
     paired:(a,b)=>pinPair(a,b),
-    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn'}[key]).hidden),
+    available:key=>key==='masora'?masoraUI.available():key==='forms'?wordCardsUI.canReopen:key==='dict'?true:!!view?.group&&!({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn'}[key]&&$({textcrit:'#tcBtn',link:'#lkBtn',topic:'#tpBtn',map:'#mapBtn',anet:'#anBtn',inscr:'#inBtn'}[key]).hidden),
     open:{masora:()=>masoraUI.open(),textcrit:()=>textcritUI.open(),forms:()=>wordCardsUI.reopen(),all:()=>apToggle(true,undefined,true),
       cmt:()=>{toggleCmt(true);setStackActive('cmt');},dict:()=>{toggleDict(true);setStackActive('dict');},
       link:()=>linksUI.renderLinkPanel(),topic:()=>{if($('#topicPanel').hidden)$('#tpBtn').click();},
-      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open()}
+      outline:()=>{if($('#outlinePanel').hidden)$('#olBtn').click();},map:()=>{if($('#mapPanel').hidden)$('#mapBtn').click();},anet:()=>anetUI.open(),inscr:()=>inscrUI.open()}
   };
   const dockTabs=window.LibraryDockTabs.create({...dockOptions,peerVisible:()=>!!leftDockTabs?.visible,onOther:()=>leftDockTabs.toggle()});
   leftDockTabs=window.LibraryDockTabs.create({...dockOptions,side:'left',activePair:()=>null,paired:()=>false,peerVisible:()=>dockTabs.visible});
-  const verseTools=['cmt','all','textcrit','masora','link','anet'];
+  const verseTools=['cmt','all','textcrit','masora','link','anet','inscr'];
   let lastVerseTool='cmt';try{const saved=localStorage.getItem('lastVerseTool');if(verseTools.includes(saved))lastVerseTool=saved;}catch{}
   const syncDocks=key=>{dockTabs.sync(key);leftDockTabs.sync(key);if(verseTools.includes(key)&&panelSide(key)==='right'){lastVerseTool=key;try{localStorage.setItem('lastVerseTool',key);}catch{}}};
   dockController={sync:syncDocks};
   const panelVisible={};
-  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
+  for(const id of ['tcBtn','lkBtn','tpBtn','mapBtn','anBtn','inBtn'])new MutationObserver(()=>syncDocks()).observe($('#'+id),{attributes:true,attributeFilter:['hidden','disabled']});
   { // Hinweis am Werkzeuge-Knopf: Orte für dieses Kapitel vorhanden (Karte), solange die Leiste geschlossen ist
     const sb = $('#studyBtn'), baseTitle = sb.title, dot = document.createElement('span');
     dot.className = 'studyDot'; dot.hidden = true; dot.setAttribute('aria-hidden', 'true'); sb.appendChild(dot);
@@ -3548,11 +3562,11 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
-  const AP_ALL = { commentary: 1, parallels: 1, anet: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
+  const AP_ALL = { commentary: 1, parallels: 1, anet: 1, inscr: 1, legends: 1, krauss: 1, loew: 1, rabbinic: 1, halakhah: 1, places: 1, topics: 1, outline: 1, notes: 1, other: 1 }; // Fächer mit „alle anzeigen“
   let krOl, krIdx = null; // Gliederung von Krauss (wird beim ersten Bedarf geladen)
   function krLabel(ref) { // „Talmudische Archäologie 12:3“ -> { t: '12. Bett (S. 64)', head: 'I. Wohnung und Hausgerät', par: 3 }
     if (!krOl) return null;
@@ -3573,9 +3587,9 @@
   }
   const AP_LKCATS = { parallels: ['tanakh', 'parallelstellen', 'second temple', 'targum'], rabbinic: ['talmud', 'midrash', 'mishnah', 'tosefta'], halakhah: ['halakhah', 'responsa'] };
   const apChap = s => { // Abschnitt als „3“, „2a“ oder „1:2“ (wie loadLinks)
-    if (!s) return null; const first = s.label.split(' › ')[0];
-    let m = s.path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
-    if (!m && s.path.length === 2 && s.path.every(x => typeof x === 'number')) m = [null, (s.path[0] + 1) + ':' + (s.path[1] + 1)];
+    if (!s) return null; const first = s.label.split(' › ')[0], path = s.path.filter(x => x !== '');
+    let m = path.length === 1 && !s.label.includes('›') && first.match(/(\d+[ab]?)$/i);
+    if (!m && path.length === 2 && path.every(x => typeof x === 'number')) m = [null, (path[0] + 1) + ':' + (path[1] + 1)];
     if (!m && linksUI.secNode(s)) m = [null, String(s.path[1] + 1)];
     return m ? m[1] : null;
   };
@@ -3803,6 +3817,7 @@
         .map(x => { const k = loLabel(x.other); return ent(x, k ? esc(k.t) + ' · ' + esc(I18N.t('Abs. {}', k.par)) : '', [vTag(x), k && k.head !== k.t.replace(/ \(S\. \d+\)$/, '') && k.head].filter(Boolean).join(' · '), false); });
     }
     { const xs = anetUI.overview(title, chap, v); if (xs) boxes.anet = xs; } // Randverweise aus COS (lädt beim ersten Mal nach)
+    { const xs = inscrUI.overview(title, chap ?? window.LibraryInscr.nodeKey(s), whole ? null : (/^\d+:\d+$/.test(String(label)) ? label : v)); if (xs) boxes.inscr = xs; } // Inschriften, deren Edition diese Stelle nennt (lädt beim ersten Mal nach)
     { const rs = sortL(cl.rabbinic); boxes.rabbinic = rs.map(x => ent(x, '', vTag(x))); boxes.rabbinic.grp = rs.map(x => P.rabbinicGroup(x)); } // mit Werkgruppe je Eintrag (Überschriften)
     boxes.halakhah = sortL(cl.halakhah).map(x => ent(x, '', vTag(x)));
     linksUI.lkDictsLoad();
@@ -3831,7 +3846,7 @@
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
-      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : b === 'loew' && apPic('Löw, Die Flora') ? apPic('Löw, Die Flora') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items) : apList(items)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
+      return `<section class="apBox${w ? ' wait' : ''}" data-b="${b}"${n || w ? '' : ' hidden'}><h4>${b === 'krauss' && apPic('Krauss') ? apPic('Krauss') : b === 'loew' && apPic('Löw, Die Flora') ? apPic('Löw, Die Flora') : `<span class="ic">${AP_META[b][0]}</span>`}<span class="nm">${esc(apName(b))}</span> <small class="apN">${n ? n.toLocaleString(I18N.loc) : ''}</small>${AP_ALL[b] ? `<button type="button" class="apAll" data-b="${b}" title="${esc(I18N.t(b === 'commentary' ? 'Kommentar-Bereich zu diesem Vers öffnen' : b === 'places' ? 'Orte dieses Verses auf der Karte zeigen' : b === 'topics' ? 'Themen-Fenster öffnen' : b === 'outline' ? 'Gliederung des Buches öffnen' : b === 'notes' ? 'Reiter „Notizen“ öffnen' : b === 'inscr' ? 'Reiter „Inschriften“ öffnen' : 'Im Verknüpfungs-Fenster zeigen'))}">${esc(I18N.t('alle anzeigen'))}</button>` : ''}</h4><div class="apC">${items ? (items.grp ? apGrouped(items) : apList(items)) : w ? `<p class="muted">${esc(I18N.t('Lädt …'))}</p>` : ''}</div></section>`;
     }).join('') + (whole ? `<p class="muted apMode">${esc(I18N.t(page ? 'Ganze Seite – ein Klick auf eine Segmentnummer zeigt nur dieses Segment.' : 'Ganzes Kapitel – ein Klick auf eine Versnummer zeigt nur diesen Vers.'))}</p>` : '') + `<p id="apNone" class="muted" hidden>${esc(I18N.t('Zu dieser Stelle ist nichts verzeichnet.'))}</p>`
       + (linksUI.linksReady ? '' : `<p class="muted apHint">${esc(I18N.t('Sefarias Verknüpfungen sind noch nicht heruntergeladen (Reiter „Herunterladen“ → Karte „4 · Verknüpfungen“); gezeigt wird, was Safran mitliefert.'))}</p>`);
     $('#apNone').hidden = $$('#apBody .apBox').some(x => !x.hidden);
@@ -3890,6 +3905,7 @@
     if (b === 'topics') { $('#tpBtn').click(); return; }
     if (b === 'outline') { if ($('#outlinePanel').hidden) $('#olBtn').click(); return; }
     if (b === 'anet') { if (!dockTabs.activate('anet')) anetUI.open(); return; }
+    if (b === 'inscr') { if (!dockTabs.activate('inscr')) inscrUI.open(); return; }
     if (b === 'notes') { showTab('notes'); return; }
     if (b === 'krauss') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.KRAUSS; linksUI.renderLinkPanel(); return; }
     if (b === 'loew') { linksUI.lkVerse = v; $('#lkFilter').value = window.Passage.LOEW; linksUI.renderLinkPanel(); return; } // Löw: Verknüpfungs-Fenster nach dem Titel gefiltert
@@ -3941,7 +3957,7 @@
       const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);apMarkRefresh();if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }
     const w = e.target.closest('.apW'); if (w) { apRemember();wordCardsUI.openForms(w.dataset.lemma, { lemma: w.dataset.lemma, word: w.dataset.word, m: w.dataset.m, l: w.dataset.l }, 'card'); return; }
-    const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); if (/^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org|archive\.org)\//.test(ax.dataset.url)) window.api.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
+    const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
     const av = e.target.closest('.anV'); if (av) { anetUI.gotoVerse(av.dataset.v, () => { AP.whole = false; }); return; } // ANET-Fach: Versnummer -> Vers wählen
     const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did ? { id: de.dataset.did, name: de.dataset.dn || '' } : null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
     const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }

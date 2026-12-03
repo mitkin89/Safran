@@ -14,9 +14,74 @@ function create(host) {
   const tuat = () => window.TUAT_DATA || { t: {}, c: {}, r: {} };
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
-    if (data()) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
     return loading;
+  }
+  function textSites(cosIds=[],tuIds=[]){
+    const by=new Map();
+    const add=(rows,id)=>{for(const [de,en,lon,lat,sure]of rows||[]){
+      const key=lon+','+lat,place=by.get(key)||{name:I18N.lang==='de'?de:en,lon,lat,ids:new Set(),uncertain:false};
+      place.ids.add(id);place.uncertain ||= !sure;by.set(key,place);
+    }};
+    cosIds=new Set(cosIds);
+    for(const id of cosIds)add(window.ANET_SITES?.[id],'COS '+id);
+    for(const id of new Set(tuIds)){
+      const linked=tuText(id)?.[7]||[],direct=window.TUAT_SITES?.[id];
+      if(direct?.length)add(direct,linked.length===1?'COS '+linked[0]:'TUAT '+id);
+      else for(const c of linked)add(window.ANET_SITES?.[c],'COS '+c);
+    }
+    return [...by.values()];
+  }
+  // Fundorte stehen nicht mehr an jedem Eintrag: ein roter Punkt am Kartenknopf oben zeigt, dass es Orte gibt (markMap); hier nur ⓘ und 📖
+  function siteButtons(cosIds=[],tuIds=[]){
+    const sites=textSites(cosIds,tuIds);
+    return (sites.length?siteSources(cosIds,tuIds):'')+readLinks(cosIds,tuIds);
+  }
+  // Lesetexte unter den Nachweisen: nur Links, die zu einem bestimmten Text führen (Übersetzung bzw. Umschrift), als eigener Knopf 📖
+  const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/.*\/tr\d+\.htm/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
+    [/^https:\/\/elephantine\.smb\.museum\/objects\/object\.php\?o=\d+/,'Elephantine','Umschrift und Übersetzung (Elephantine-Datenbank, Berlin)'],[/^https:\/\/cdli\.earth\/artifacts\/\d+/,'CDLI','Umschrift (CDLI), selten mit Übersetzung'],[/^https:\/\/tla\.digital\//,'TLA','Text im Thesaurus Linguae Aegyptiae']];
+  // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
+  const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
+  const CAL={'2.82':[['Sefire I',CAL_T(13200,222)],['Sefire II',CAL_T(13200,223)],['Sefire III',CAL_T(13200,224)]],'2.33':[['Bar-Hadad',CAL_T(13200,201)]],'2.35':[['Zakkur',CAL_T(13200,202)]],
+    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]]};
+  // Lesetexte aus den eigenen Daten: Greßmann, AOT² (1926, deutsche Übersetzung) und Sachau 1911 (Text und Übersetzung), beide bei archive.org
+  function ownReads(cos){
+    const out=[],t=tuat();
+    for(const [von,bis,titel] of (t.a||{})[cos]||[]){const u='https://archive.org/details/gtu_32400005669209_1/page/'+(von===1?'n14':von)+'/mode/1up';
+      out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('Deutsche Übersetzung: Greßmann, Altorientalische Texte zum Alten Testament, 2. Aufl. 1926')+' · '+titel+', '+I18N.t('S. {}',von===bis?von:von+'–'+bis))+'">📖 AOT²</a>');}
+    const sa=((t.s||{})[cos]||{}).d||[];if(sa.length){const [l,n]=sa[0];const u='https://archive.org/details/aramaischepapyru01sach/page/'+n+'/mode/1up';
+      out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911 (Text und Übersetzung)')+' · '+l)+'">📖 Sachau</a>');}
+    for(const [l,u] of CAL[cos]||[])out.push('<a class="anExt anRead" data-url="'+esc(u)+'" title="'+esc(I18N.t('Aramäischer Text in Umschrift (Comprehensive Aramaic Lexicon)')+' · '+l)+'">📖 CAL'+((CAL[cos]||[]).length>1?' '+esc(l.split(' ').pop()):'')+'</a>');
+    return out;
+  }
+  function readLinks(cosIds=[],tuIds=[]){
+    const data=window.ANET_SITE_SOURCES||{cos:{},tuat:{}};
+    const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
+    const cand=[];for(const id of cosIds)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
+    for(const entry of entries)for(const link of entry.links)cand.push(link);
+    const seen=new Set(),hits=[],out=[];
+    for(const link of cand){const url=window.AnetExternal.current(link.url),r=READ.find(([re])=>re.test(url));if(!r)continue;if(seen.has(url))continue;seen.add(url);hits.push([r,url,link.label]);}
+    for(const [r,url,label] of hits){const same=hits.filter(h=>h[0]===r).length>1,sub=same?String(label).split(' · ').filter(x=>x&&!/^CDLI|^Oracc|^ETCSL|^P\d{6}$|—/.test(x))[0]||'':'';
+      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+label)+'">📖 '+esc(r[1])+(sub?' '+esc(sub):'')+'</a>');}
+    for(const id of cosIds)out.push(...ownReads(id));
+    return out.length?' '+out.join(' '):'';
+  }
+  function siteSources(cosIds=[],tuIds=[]){
+    const data=window.ANET_SITE_SOURCES;if(!data)return '';
+    const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);
+    for(const id of tuIds){
+      if(data.tuat[id])entries.push(data.tuat[id]);
+      else for(const cos of tuText(id)?.[7]||[])if(data.cos[cos])entries.push(data.cos[cos]);
+    }
+    if(!entries.length)return '';
+    const links=new Map(),priority={findspot:0,edition:1,research:2,coordinates:3};let incomplete=false;
+    for(const entry of entries){incomplete ||= !!entry.missing.length;for(const link of entry.links){const old=links.get(link.url);if(!old||priority[link.kind]<priority[old.kind])links.set(link.url,link);}}
+    const headings={findspot:'Fundortnachweis',edition:'Textedition / Katalog',research:'Weitere Literatur'};
+    return ' <details class="anSources anInfo"><summary title="'+esc(I18N.t('Quellen zur Ortszuordnung'))+'" aria-label="'+esc(I18N.t('Quellen zur Ortszuordnung'))+'">ⓘ</summary>'+(incomplete?'<p class="muted">'+esc(I18N.t('Für mindestens einen Fundort fehlt noch ein konkreter Objekt- oder Katalognachweis. Koordinatenquellen belegen nur den Ort.'))+'</p>':'')+Object.entries(headings).map(([kind,label])=>{
+      const rows=[...links.values()].filter(x=>x.kind===kind).map(x=>({...x,url:window.AnetExternal.current(x.url)}));if(!rows.length)return '';
+      return '<div class="anSourceGroup"><b>'+esc(I18N.t(label))+'</b><ul>'+rows.map(x=>'<li><a class="anExt" href="'+esc(x.url)+'" data-url="'+esc(x.url)+'">'+esc(x.label)+' ↗</a>'+(x.provenience?' <small>'+esc(x.provenience)+'</small>':'')+'</li>').join('')+'</ul></div>';
+    }).join('')+'</details>';
   }
   // Kapitel des aktuellen Abschnitts: „Genesis 1“ oder null (nur Bücher des Tanach mit Kapitelzählung)
   function chapterKey() {
@@ -68,15 +133,17 @@ function create(host) {
   }
   const where = e => whereParts(e).map(x => x[0]).join(' · ');
   const whereHtml = e => whereParts(e).map(([t, tip]) => `<span title="${esc(tip)}">${abbrHtml(t)}</span>`).join(' · ');
+  // kurz für die Liste: nur Band und Seite; Rand und Stelle im Hinweis beim Darüberfahren
+  const whereShort = e => { const ps = whereParts(e); return `<span title="${esc(ps.map(([t, tip]) => t + ' – ' + tip).join('\n'))}">${abbrHtml(ps[0][0])}</span>`; };
   // TUAT: Fundstelle eines Textes („TUAT III/4, S. 646“) und Link zur Hethitologie-Konkordanz bei CTH-Nummern
   const tuText = id => tuat().t[id] || null;
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
   // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
-  const EXT = /^https:\/\/(www\.hethport\.uni-wuerzburg\.de|etcsl\.orinst\.ox\.ac\.uk|oracc\.museum\.upenn\.edu|cdli\.mpiwg-berlin\.mpg\.de|papyri\.info|www\.livius\.org|archive\.org)\//;
+  const EXT = { test: url => window.AnetExternal.allowed(url) };
   const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
   const tuSeries = b => /^TUAT\.NF/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Neue Folge') : /^TUAT EL/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Ergänzungslieferung') : I18N.t('Texte aus der Umwelt des Alten Testaments');
     const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
-  function tuLine(cos) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog; darunter getrennt die freien Editionen
+  function tuLine(cos, inline = false) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog; darunter getrennt die freien Editionen
     const refs = tuRefs(cos);
     const xs = refs.map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2], t[3]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</a>`);
     // AOT² (Greßmann 1926, gemeinfrei): Link auf die Seite im Digitalisat bei archive.org
@@ -90,6 +157,8 @@ function create(host) {
     const seen = new Set(), ext = [];
     for (const [l, n] of sa.e || []) { const u = saUrl(2, n); if (!seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(I18N.t('E. Sachau, Aramäische Papyrus und Ostraka aus Elephantine, 1911, Tafelband') + ' – ' + I18N.t('Seite bei archive.org öffnen'))}">${esc(l)} ↗</a>`); } }
     for (const [t] of refs) for (const [l, u] of (t[8] || [])) if (EXT.test(u) && !seen.has(u)) { seen.add(u); ext.push(`<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`); }
+    if (inline) { xs.splice(refs.length); for (let k = ext.length - 1; k >= 0; k--) { const u = (ext[k].match(/data-url="([^"]+)"/) || [])[1] || ''; if (READ.some(([re]) => re.test(window.AnetExternal.current(u.replace(/&amp;/g, '&'))))) ext.splice(k, 1); } } // AOT², Sachau und Lesetexte stehen als 📖 in der COS-Zeile
+    if (inline) return [xs.length ? `${esc(I18N.t('dt.'))} ${xs.join('; ')}` : '', ext.length ? `${esc(I18N.t('online:'))} ${ext.join(' · ')}` : ''].filter(Boolean).join(' · ');
     return (xs.length ? `<div class="anTu"><span class="muted">${esc(I18N.t('deutsch:'))}</span> ${xs.join('; ')}</div>` : '')
       + (ext.length ? `<div class="anTu anOnl"><span class="muted">${esc(I18N.t('Edition online:'))}</span> ${ext.join(' · ')}</div>` : '');
   }
@@ -97,13 +166,13 @@ function create(host) {
   function tuEntries(key, v) { return (tuat().r[key] || []).filter(e => covers(e, v)); }
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
-    return `<div class="anE tuE${verse ? '' : ' nv'}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span></span></div>`
+    return `<div class="anE tuE${verse ? '' : ' nv'}" data-tuat-id="${esc(e[2])}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[e[2]])}</span></div>`
       + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
-    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span></div>`
+    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
@@ -114,9 +183,9 @@ function create(host) {
   function renderCosRefs(cos) {
     const d = docOf(cos), xs = revIndex().get(cos) || [];
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
-    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${tuLine(cos)}`
+    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${siteButtons([cos])}${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
-      + xs.map(([key, e]) => `<div class="anE"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
+      + xs.map(([key, e]) => `<div class="anE" data-cos-id="${esc(cos)}"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
   // Verlauf für „← Zurück“ (Kapitel → TUAT-Katalog → COS-Text → …)
   const nav = [];
@@ -158,15 +227,15 @@ function create(host) {
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
   function itemM(m, { verse = true, key = '' } = {}) {
     const an = anetHtml(m.e[2]);
-    return `<div class="anE${verse ? '' : ' nv'}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
-      + `<div class="anT">${docLine(m.e[2])}</div><div class="anW muted">${whereHtml(m.e)}${an ? ' · ' + an : ''}</div>${tuLine(m.e[2])}</div>`;
+    return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
+      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
   }
   const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
   // Nach Text: Kopf je COS-Text, darunter seine Verse
   function groupHtml(ms, key) {
     const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
-    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG"><div class="anT anGH">${docLine(id)}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
-      + xs.map(m => `<div class="anE anSub" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
+    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
+      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
   }
   const LEGEND = () => `<div class="anLeg muted">${[
     ['COS I–IV', I18N.t('The Context of Scripture (Hallo/Younger), Bd. I Canonical Compositions, II Monumental Inscriptions, III Archival Documents, IV Supplements')],
@@ -177,18 +246,21 @@ function create(host) {
     [I18N.t('Motiv, Wort, …'), I18N.t('Art des Bezugs; Klick filtert')],
     ['KTU, RS, EA, CTH, BM …', I18N.t('Siglen von Editionen und Sammlungen; Erklärung beim Darüberfahren (gepunktet unterstrichen)')],
   ].map(([k, t]) => `<div><b>${esc(k)}</b> – ${esc(t)}</div>`).join('')}</div>`;
-  function available() { return !!chapterKey(); }
+  // Reiter in jedem geöffneten Buch: ohne Bibelkapitel bzw. ohne Verweise im Kapitel öffnet er den Katalog (gezielte Suche)
+  function available() { const v = host.view; return !!(v && v.group && !v.sres && v.sections); }
   function syncButton() { const b = $('#anBtn'); if (b) b.hidden = !available(); }
-  function render() {
+  function render() { renderBody(); markMap(); }
+  function renderBody() {
     const panel = $('#anetPanel'); if (!panel || panel.hidden) return;
     const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
+    $('#anAll').hidden = !key; // ohne Bibelkapitel gibt es nur den Katalog
     $('#anAll').classList.toggle('on', catalog); $('#anAll').textContent = I18N.t(catalog ? 'Zum Kapitel' : 'Alle Texte');
     fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, TUAT III/4, Römer, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
     if (fi.value !== (catalog ? qCat : qChap)) fi.value = catalog ? qCat : qChap;
     $('#anGrp').hidden = catalog;
     $$('#anGrp button').forEach(b => b.classList.toggle('on', b.dataset.grp === grp));
     if (catalog) { if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; } renderCatalog(); return; }
-    if (!key) { title.textContent = 'ANET'; body.innerHTML = `<p class="muted">${esc(I18N.t('Öffne ein Buch des Tanach.'))}</p>`; return; }
+    if (!key) { catalog = true; render(); return; } // kein Bibelkapitel: Katalog
     if (!data()) { body.innerHTML = `<p class="muted">${esc(I18N.t('Lädt …'))}</p>`; load().then(render).catch(() => { body.innerHTML = `<p class="muted">${esc(I18N.t('Die Daten konnten nicht geladen werden.'))}</p>`; }); return; }
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
     const q = qChap.toLowerCase();
@@ -225,7 +297,12 @@ function create(host) {
     const sig = chapterKey() + '|' + v;
     if (first && scrolled !== sig) { scrolled = sig; first.scrollIntoView({ block: 'nearest' }); }
   }
-  function open() { syncButton(); if (!available()) return false; $('#anetPanel').hidden = false; render(); return true; }
+  function open() {
+    syncButton(); if (!available()) return false;
+    const key = chapterKey(), es = key && entries(key, null), ts = key && data() ? tuEntries(key, null) : null;
+    if (!key || (es && !es.length && ts && !ts.length)) catalog = true; // nichts im Kapitel: gleich der durchsuchbare Katalog
+    $('#anetPanel').hidden = false; render(); return true;
+  }
   // Überblick: Einträge zu Vers bzw. Kapitel als fertige Zeilen; null, solange die Daten laden (lädt nach und meldet sich über apSoon)
   function overview(title, chap, v) {
     if (!TANAKH.has(title) || !/^\d+$/.test(chap || '')) return [];
@@ -234,9 +311,50 @@ function create(host) {
     return [...entries(key, v).map(e => item(e, { verse: v == null })), ...tuEntries(key, v).map(e => tuItem(e, { verse: v == null }))];
   }
   // Verdrahtung
+  document.addEventListener('click',e=>{
+    const site=e.target.closest('[data-an-site]');if(!site)return;
+    window.__mapOpenSites?.(I18N.t('Fundort'),[JSON.parse(site.dataset.anSite)]);
+  });
   $('#anBtn').onclick = () => { if (!$('#anetPanel').hidden) { $('#anetPanel').hidden = true; return; } open(); };
   $('#anClose').onclick = () => { $('#anetPanel').hidden = true; };
   $('#anWhole').onclick = () => { whole = !whole; render(); };
+  // Fundorte der gerade angezeigten Einträge; TUAT and AOT² share COS identities.
+  let sitesLoading=null;
+  // roter Punkt am 🗺-Knopf, wenn ein angezeigter Eintrag einen Fundort hat
+  function visibleIds(){
+    const ids=new Set(),tuIds=new Set();
+    for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
+      if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
+      for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
+    }
+    return [ids,tuIds];
+  }
+  function markMap(){
+    const b=$('#anMap');if(!b||$('#anetPanel').hidden)return;
+    const set=()=>{const [ids,tuIds]=visibleIds(),on=textSites(ids,tuIds).length>0;b.classList.toggle('hasSites',on);b.title=I18N.t(on?'Fundorte der angezeigten Texte auf der Karte zeigen':'Für die angezeigten Texte ist kein Fundort verzeichnet');};
+    if(window.ANET_SITES&&window.TUAT_SITES)return set();
+    Promise.all([window.ANET_SITES||(sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(e=>{sitesLoading=null;throw e;})),window.TUAT_SITES||script('tuat-sites.js',()=>window.TUAT_SITES)]).then(set).catch(()=>{});
+  }
+  $('#anMap').onclick=async()=>{
+    const button=$('#anMap');if(!data()||!window.__mapOpenSites)return;
+    try{
+      if(!window.ANET_SITES)await (sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(error=>{sitesLoading=null;throw error;}));
+      const ids=new Set(),tuIds=new Set();
+      for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
+        if(!row.getClientRects().length)continue;
+        if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
+        for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
+      }
+      if(!window.TUAT_SITES)await script('tuat-sites.js',()=>window.TUAT_SITES);
+      const by=textSites(ids,tuIds);
+      if(!by.length){button.title=I18N.t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.');return;}
+      button.title=I18N.t('Fundorte der angezeigten Texte auf der Karte zeigen');
+      // je Fundort die Texte (COS-Sigle und Titel bzw. TUAT-Fundstelle) für die Ortsinfo der Karte
+      const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?t[2]:''};};
+      const sites=by.map(p=>({n:p.name+' · '+(p.ids.size===1?I18N.t('1 Text'):I18N.t('{} Texte',p.ids.size))+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
+      window.__mapOpenSites($('#anTitle').textContent,sites,k=>{const x=textOf(k),f=$('#anFilter');f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
+    }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}
+  };
   $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
   $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
   $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });
@@ -256,7 +374,7 @@ function create(host) {
     if (before) before(); host.setCmtRow(row.dataset.l); return true;
   }
   $('#anBody').addEventListener('click', e => {
-    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(x.dataset.url); return; }
+    const x = e.target.closest('a.anExt'); if (x) { e.preventDefault(); if (EXT.test(x.dataset.url)) window.api?.openExternal?.(window.AnetExternal.current(x.dataset.url)); return; }
     const a = e.target.closest('.anV'); if (a) { gotoVerse(a.dataset.v); return; }
     const ar = e.target.closest('button.anA[data-art]'); if (ar) { art = art === ar.dataset.art ? '' : ar.dataset.art; render(); return; }
     const cp = e.target.closest('.anCp'); if (cp) { navigator.clipboard.writeText(cp.dataset.cp).then(() => { cp.textContent = '✓'; setTimeout(() => { cp.textContent = '⧉'; }, 1200); }, () => {}); return; }
@@ -268,6 +386,7 @@ function create(host) {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
   return {
     open, render, available, overview, load, gotoVerse,
+    openExternal(url){if(EXT.test(url))window.api?.openExternal?.(window.AnetExternal.current(url));},
     refresh() { syncButton(); if (!$('#anetPanel').hidden) { if (!available()) $('#anetPanel').hidden = true; else render(); } },
     select() { if (!$('#anetPanel').hidden && !catalog) { if (!whole) render(); else mark(host.verseOf(host.cmtRow)); } },
   };

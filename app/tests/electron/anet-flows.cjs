@@ -11,14 +11,60 @@ module.exports=async({win,js,waitFor,book})=>{
  assert.match(await js("document.querySelector('#anTitle').textContent"),/Genesis 1|1\. Mose 1|Bereschit 1|1/);
  const n=await js("document.querySelectorAll('#anBody .anE').length");assert(n>10,'viele Parallelen zu Gen 1: '+n);
  assert(await js("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))"),'Enuma Elisch zu Gen 1');
- assert(await js("[...document.querySelectorAll('#anBody .anE .anTu')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
- assert(await js("[...document.querySelectorAll('#anBody .anE .anTu a.anExt')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org');
+ assert(await js("[...document.querySelectorAll('#anBody .anE .anW')].some(e=>/TUAT III\\/4, S\\. 565/.test(e.textContent))"),'COS 1.111 verweist auf Enuma Elisch in TUAT III/4');
+ assert(await js("[...document.querySelectorAll('#anBody .anE a.anRead')].some(a=>/archive\\.org\\/details\\/gtu_32400005669209_1\\/page\\/108\\//.test(a.dataset.url)&&a.textContent.includes('AOT²'))"),'COS 1.111 verlinkt AOT², S. 108 bei archive.org (📖)');
+ assert(await js("window.AnetExternal.allowed('https://cal.huc.edu/get_a_chapter.php?file=13200&sub=202&cset=T')"),'CAL ist als Lesetext-Quelle erlaubt');
  assert(await js("window.TUAT_DATA.s['3.46'].d[0][1]==='n69'"),'Sachau 1911: Passahbrief S. 36');
+ // The UI separates provenance evidence from coordinate references and discloses gaps.
+ await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
+ await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
+ assert(await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources a[data-url=\"https://cdli.earth/artifacts/365278\"]')!==null"),'Enuma elish now has a specific manuscript record');
+ assert(await js("!/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'A verified manuscript no longer has the missing-evidence warning');
+ assert(await js("[...document.querySelectorAll('#anBody .anSources a')].some(a=>a.dataset.url.includes('cdli.earth/artifacts/'))"),'Exact public catalogue records are linked');
+ assert(await js("[...document.querySelectorAll('#anBody .anSources a')].every(a=>a.href.startsWith('https://'))"),'Source links are usable HTTPS URLs');
+ assert(await js("[...document.querySelectorAll('#anBody .anSourceGroup > b')].every(b=>!/Koordinatenquelle|Coordinate source/.test(b.textContent))"),'Coordinate source category is hidden while object sources remain available');
+ // Findspots are not repeated on every entry; a red dot on the map button signals that there are places.
+ assert(await js("!document.querySelector('#anBody [data-an-site]')"),'No per-entry findspot chips');
+ await waitFor("document.querySelector('#anMap').classList.contains('hasSites')",'Red dot on the map button');
+ // The map uses only rendered entries, de-duplicates COS identities and preserves uncertainty.
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.over?.siteNames",'ANET findspots on map');
+ assert(await js("Object.values(window.__MP.over.siteNames).some(n=>/Nineveh|Ninive/.test(n)&&/uncertain|unsicher/.test(n))"),'Representative literary sites visibly marked uncertain');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ const count=await js("window.__MP.cur.length");assert(count>0,'Map has findspots');
+ await js("{const f=document.querySelector('#anFilter');f.value='no-such-cos-entry-xyz';f.dispatchEvent(new Event('input'));document.querySelector('#anMap').click()}");
+ await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'Empty results explain missing sites');
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");
  // Katalog „Alle Texte“
  await js("document.querySelector('#anAll').click()");
  await waitFor("document.querySelectorAll('#anBody details.tuBand').length>=28",'TUAT-Katalog nach Bänden');
+ await js("{const f=document.querySelector('#anFilter');f.value='Feldkauf in Ugarit';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0046\"] .anSources')",'TUAT identity with unresolved object evidence');
+ assert(await js("/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-tuat-id=\"T0046\"] .anSources').textContent)"),'Remaining missing object-level provenance is disclosed');
  await js("{const f=document.querySelector('#anFilter');f.value='Gilgamesch-Epos';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE')].some(e=>e.textContent.includes('TUAT III/4')&&e.textContent.includes('COS 1.132'))",'Katalogsuche mit COS-Zuordnung');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Nineveh|Ninive/.test(n))",'TUAT catalogue shares COS geography');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ // Museum-number provenance for an independent TUAT text.
+ await js("{const f=document.querySelector('#anFilter');f.value='VAT 13719';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0570\"]')&&document.querySelector('#anMap').classList.contains('hasSites')",'TUAT-only findspot: red dot on the map button');
+ assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T0570\"]').dataset.cosIds"),'Test text has no COS link');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Assur/.test(n))",'TUAT-only map selection');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click()");
+ // A specific TUAT witness must not inherit the representative COS findspot.
+ await js("{const f=document.querySelector('#anFilter');f.value='BM 47449';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T0797\"]')&&document.querySelector('#anMap').classList.contains('hasSites')",'Specific Dilbat witness');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over.siteNames).some(n=>/Dilbat/.test(n))",'Dilbat on map');
+ assert(await js("Object.values(window.__MP.over.siteNames).every(n=>!/Nineveh|Ninive/.test(n))"),'TUAT-only filter does not include unrelated COS witnesses');
+ await js("document.querySelector('#mapClose').click();document.querySelector('#anBtn').click();{const f=document.querySelector('#anFilter');f.value='EA 29559';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody [data-tuat-id=\"T2670\"]')",'Egyptian Antiquities inventory');
+ await waitFor("!document.querySelector('#anMap').classList.contains('hasSites')",'Egyptian inventory has no invented Amarna site (no red dot)');
+ assert(await js("!document.querySelector('#anBody [data-tuat-id=\"T2670\"] .anSources')"),'Entries without a site omit the entire geographic sources section');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("/no findspot|kein Fundort/.test(document.querySelector('#anMap').title)",'No invented Amarna map for Egyptian inventory');
  await js("{const f=document.querySelector('#anFilter');f.value='Enki und Ninmach';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .tuE a.anExt')].some(a=>/etcsl\\.orinst\\.ox\\.ac\\.uk\\/section1\\/tr112\\.htm/.test(a.dataset.url))",'ETCSL-Link im Katalog');
  await js("document.querySelector('#anAll').click()");
@@ -53,4 +99,13 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#apBody .apBox[data-b=anet] .apAll').click()");
  await waitFor("!document.querySelector('#anetPanel').hidden",'„alle anzeigen“ öffnet den ANET-Reiter');
  if(process.env.SAFRAN_ANET_CAPTURE){await js("document.querySelector('#rOut .row[data-l=\"7\"] .verse-tool').click()");await js("new Promise(r=>setTimeout(r,300))");fs.writeFileSync(process.env.SAFRAN_ANET_CAPTURE+'-tab.png',(await win.webContents.capturePage()).toPNG());}
+ await book('II Kings');
+ await js("document.querySelector('#rSection').value='17';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
+ await waitFor("document.querySelector('#rOut .row[data-l=\"1\"]')",'II Kings 18 reader');
+ await js("if(document.querySelector('#anetPanel').hidden)document.querySelector('#anBtn').click()");
+ await waitFor("document.querySelector('#anTitle').textContent.includes('18')&&document.querySelector('#anBody [data-cos-id=\"2.119B\"]')",'II Kings 18 Assyrian texts');
+ await js("document.querySelector('#anMap').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over?.siteNames||{}).some(n=>/Nineveh|Ninive/.test(n))",'II Kings 18 findspots include Nineveh');
+ console.log('ANET findspots: chapter, catalogue, missing sites and Nineveh map passed.');
+
 };

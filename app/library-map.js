@@ -353,7 +353,7 @@ window.LibraryMap = (() => {
     mapDraw(); mapInfo();
   }
   const mapRefLink = (bi, c, v, ref) => { const t = BM.books[bi]; if (ref) return `<a data-ref="${host.esc(ref)}">${host.esc(ref.slice(t.length).replace(/^[ ,]+/, '') || ref)}</a>`; if (BM.j3 && BM.j3.has(bi)) return c ? `<a data-ref="${host.esc(t + ' ' + Math.floor(c / 1000) + ':' + (c % 1000))}">${Math.floor(c / 1000)}.${c % 1000}</a>` : `<a data-ref="${host.esc(t + ', Preface')}">${host.esc(I18N.t('Vorwort'))}</a>`; return `<a data-ref="${host.esc(t + ' ' + c + (v ? ':' + v : ''))}">${host.esc(c + (v ? ':' + v : ''))}</a>`; };
-  const mapName = (i, no) => { const p = BM.places[i], he = mapHe(p); return host.esc(p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
+  const mapName = (i, no) => { const p = BM.places[i], he = mapHe(p); return host.esc(MP.over?.siteNames?.[i] || p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
   // Routen (UBS MARBLE, CC BY-SA 4.0): ausgewählte Route wird als Linie gezeichnet
   const BR = window.BROUTES || [];
   const TANAKH_ORD = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi', 'Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther', 'Daniel', 'Ezra', 'Nehemiah', 'I Chronicles', 'II Chronicles']; // Rückfallebene, falls ein Buch nicht in der Bibliothek ist
@@ -427,7 +427,7 @@ window.LibraryMap = (() => {
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4><div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
-      mapAlts(p) + mapOutRows(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
+      mapOverTexts(MP.sel) + mapAlts(p) + mapOutRows(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
   }
   // Stellen eines Ortes: nach Epoche und Korpus gegliedert, einklappbar und mit Zählern; das gerade gelesene Werk steht vorn und ist offen
   const MCORP = [['Mischna', /^Mishnah |^Pirkei Avot$/], ['Tosefta', /^Tosefta /], ['Jerusalemer Talmud', /^Jerusalem Talmud /], ['Targumim', /Targum|^Onkelos /], ['Kleine Traktate', /^Tractate |^Avot DeRabbi Natan/], ['Apokryphen', /^Book of /], ['Midraschim', /Rabbah|Midrash|Mekhilta|Sifr|Pesikta|Tanchuma|Seder Olam|Pirkei DeRabbi/]];
@@ -456,6 +456,12 @@ window.LibraryMap = (() => {
     const L = I18N.lang, T = (o, k) => (L !== 'he' && (o[k + '_' + L] || o[k + '_en'])) || o[k], rows = [];
     ol.sections.forEach(sec => sec.items.forEach(it => { if (mapForRef(g.title, it.ref).some(c => c.i === i)) rows.push(`<div class="olr" data-ref="${host.esc(g.title + ' ' + String(it.ref).split(/[-–,]/)[0])}"><span class="rf">${host.esc(String(it.ref).replace('-', '–'))}</span> ${host.esc(T(it, 'text') || '')}</div>`); }));
     return rows.length ? `<div class="sub">${host.esc(I18N.t('In der Gliederung'))}</div><div class="olrs">${rows.slice(0, 12).join('')}</div>` : '';
+  }
+  // Texte bzw. Inschriften, die an diesem Fundort gefunden wurden (aus dem ANET- oder Inschriften-Reiter)
+  function mapOverTexts(i) {
+    const xs = MP.over && MP.over.siteTexts && MP.over.siteTexts[i]; if (!xs || !xs.length) return '';
+    const seen = new Set(), rows = xs.filter(x => !seen.has(x.id) && seen.add(x.id));
+    return `<div class="sub"><b>${host.esc(I18N.t('Hier gefunden'))}</b> <span class="n">${rows.length}</span></div><div class="mapTexts">${rows.map(x => `<div class="mapText"${MP.over.onText ? ` data-text="${host.esc(x.id)}" title="${host.esc(I18N.t('Im Reiter zeigen'))}"` : ''}><b>${host.esc(x.sig)}</b> <i>${host.esc(x.title || '')}</i>${x.note ? ` <small class="muted">${host.esc(x.note)}</small>` : ''}</div>`).join('')}</div>`;
   }
   function mapAlts(p) {
     if (p[8]) return `<div class="sub">${host.esc(I18N.t('Lage vermutet'))}</div><div class="alts"><div class="muted" style="font-size:12px">${host.esc(I18N.t('Die Quelle kennt hier nur den Stadtmittelpunkt von Jerusalem. Die Lage ist nach Nehemia 3 und der Forschung gesetzt und teils umstritten.'))}</div></div>`;
@@ -657,6 +663,18 @@ window.LibraryMap = (() => {
   function mapVerseShow(v) { if (host.$('#mapPanel').hidden) mapOpen(); requestAnimationFrame(() => requestAnimationFrame(() => mapVerseSet(v))); }
   window.__mapOpenFor = mapOpenFor;
   // Prüfhilfen: Abschnitt eines Werkes mit Zeichenketten-Schlüssel (ALMA: Talmudblatt, Midrasch-Kapitel) öffnen; Zustand der Karte
+  // Fundorte von außen (Reiter „Inschriften“): [{n, lon, lat}] – vorhandener Ort bei fast gleicher Lage, sonst neuer Punkt „Fundort“
+  // sites: [{ n, lon, lat, texts?: [{ id, sig, title }] }]; onText(id): Klick auf einen Text in der Ortsinfo (zeigt ihn im aufrufenden Reiter)
+  window.__mapOpenSites = (label, sites, onText) => {
+    if (!BM || !sites || !sites.length) return 0; const siteNames={}, siteTexts={}; const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), m = new Map();
+    for (const s of sites) {
+      let i = BM.places.findIndex(p => km([p[2], p[3]], [s.lon, s.lat]) < 1.5);
+      if (i < 0) { i = BM.places.push([s.n, 'Fundort', s.lon, s.lat, [], '', []]) - 1; MP.byBook = null; MP.byChap = null; }
+      if (!m.has(i)) m.set(i, []);siteNames[i]=s.n; if (s.texts && s.texts.length) siteTexts[i]=(siteTexts[i]||[]).concat(s.texts);
+    }
+    const list = [...m].map(([i, vs]) => ({ i, vs })); MP.over = { label, list, siteNames, siteTexts, onText }; mapOpen(); MP.over = { label, list, siteNames, siteTexts, onText }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null;
+    host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length;
+  };
   window.__mapOpenKey = (title, key, label) => { const bi = BM.books.indexOf(title), m = new Map(); BM.places.forEach((p, i) => p[4].forEach(e => { if (e[0] === bi && String(e[1]) === String(key)) { if (!m.has(i)) m.set(i, []); m.get(i).push(e[2]); } })); const list = [...m].map(([i, vs]) => ({ i, vs })); if (!list.length) return 0; MP.over = { label: label || title, list }; mapOpen(); MP.over = { label: label || title, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; };
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;
   function mapOpen() {
@@ -741,6 +759,7 @@ window.LibraryMap = (() => {
     host.$('#mapInfo').addEventListener('click', e => {
       const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }
       const rl = e.target.closest('[data-rl]'); if (rl && MP.route) { const ln = MP.route.lines[+rl.dataset.rl]; mapElevLoad(); MP.rul = { on: true, pts: ln.map(c => [c[0], c[1], null]), cur: null, fromRoute: true }; host.$('#mapRulB').classList.add('on'); host.$('#mapCv').style.cursor = 'crosshair'; mapRulInfo(); mapDraw(); return; }
+      const tx = e.target.closest('.mapText[data-text]'); if (tx && MP.over && MP.over.onText) { MP.over.onText(tx.dataset.text); return; }
       if (e.target.closest('.pnadd') && MP.sel >= 0) { const p = BM.places[MP.sel]; host.openNoteDlg({ id: host.newId('free'), kind: 'free', title: p[0], place: p[0], note: '', order: host.topOrder() }, {}); return; }
       const pn = e.target.closest('.pnote'); if (pn) { const n = host.notesAll.find(x => x.id === pn.dataset.id); if (n) host.openNoteDlg(n, { canDelete: true }); return; }
       const mo = e.target.closest('a.more'); if (mo) { const rw = mo.closest('.vs'), [q, b] = (rw.dataset.w || '').split('|'), P = MP.refs && MP.refs.get(q), C = P && P.get(mapCorp(+b)), l = C && C.get(+b); if (l) rw.querySelector('.ls').innerHTML = mapRowLinks(+b, l, 1e9); return; }

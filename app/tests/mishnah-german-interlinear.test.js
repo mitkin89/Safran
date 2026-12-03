@@ -1,0 +1,256 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto'),path=require('node:path');
+const M=require('../mishnah-german-interlinear');
+const ROOT=path.join(__dirname,'..'),w={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-german-catalog.js'),'utf8'),w);const catalog=w.window.MISHNAH_GERMAN_CATALOG;
+test('German word links reject another Kaufmann word order or tokenization, allowing pointing only',()=>{
+ assert(M.compatible(['מאמתי','קורין'],[{text:'מֵאֵמָּתַי'},{text:'קוֹרִין'}]));
+ assert(!M.compatible(['מאמתי','קורין'],['קורין','מאמתי']));assert(!M.compatible(['מאמתי','קורין'],['מאמתי קורין']));assert(!M.compatible(['מאמתי'],['מאימתי']));
+});
+test('Shared German phrases have one leading cell and continuation cells',()=>{
+ const u={groups:[{de:'Von welcher Zeit ab',he:[0,1],status:'reviewed'},{de:'offen',he:[],status:'uncertain'}]};
+ assert.equal(M.plan(u,[0]).lead.length,1);assert.equal(M.plan(u,[1]).lead.length,0);assert.equal(M.plan(u,[1]).continuation.length,1);assert.equal(M.plan(u,[2]).lead.length,0);
+});
+
+test('Inline placement preserves all German words without turning additions or candidates into confirmed links',()=>{
+ const u={he:['א','ב','ג'],groups:[
+  {de:'Voranstellung',he:[],status:'reviewed'},
+  {de:'erste Entsprechung',he:[0],status:'reviewed',originRef:'1:2',originGroup:3},
+  {de:'erklärender Zusatz',he:[],status:'reviewed',note:'Nur Positionsanschluss'},
+  {de:'abweichendes Wort',he:[],candidateHe:[2],status:'uncertain',note:'Andere Lesart'},
+  {de:'Schluss',he:[1],status:'reviewed'}]};
+ const before=JSON.stringify(u),p=M.displayPlan(u);
+ assert.equal(p.length,u.groups.length);assert.equal(p.map(g=>g.de).join(' '),u.groups.map(g=>g.de).join(' '));
+ assert.deepEqual(p[0].displayHe,[0]);assert.equal(p[0].placement,'addition');assert.deepEqual(p[0].he,[]);
+ assert.deepEqual(p[2].displayHe,[0]);assert.equal(p[2].placement,'addition');assert.deepEqual(p[2].he,[]);
+ assert.deepEqual(p[3].displayHe,[2]);assert.equal(p[3].placement,'candidate');assert.deepEqual(p[3].he,[]);
+ assert.equal(p[1].originRef,'1:2');assert.equal(p[1].originGroup,3);
+ assert.equal(JSON.stringify(u),before,'Display positioning never changes source links or word boundaries');
+});
+test('All 63 tractates retain German wording, source hashes and valid Kaufmann anchors',()=>{
+ let units=0,reviewed=0,gold=0;
+ const reviewDir=path.join(ROOT,'tools/mishnah-german');
+ const approved=new Set(['reviewed-prefixes.json',...fs.readdirSync(reviewDir).filter(f=>/^context-review-.*\.json$/.test(f))].flatMap(f=>JSON.parse(fs.readFileSync(path.join(reviewDir,f),'utf8'))).map(r=>[r.title,r.version,r.ref].join('|')));
+ assert.equal(Object.keys(catalog).length,63);
+ for(const [title,item] of Object.entries(catalog)){
+  const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,item.file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
+  assert(b.witnessSha256);assert(b.versions.hoffmann);if(b.versions.goldschmidt)gold++;
+  for(const [key,v] of Object.entries(b.versions)){
+   const doc=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled',v.rel),'utf8'));
+   assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),v.textHash);
+   for(const [ref,u] of Object.entries(v.units)){
+    assert.equal(u.groups.map(g=>g.de).join(' '),u.text,title+' '+key+' '+ref);
+    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<(g.heRef&&g.heRef!==ref?b.crossUnitSources?.[g.heRef]?.he.length:u.he.length)));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(approved.has([title,key,ref].join('|')),'Reviewed group needs a source review record');}}
+    units++;
+   }
+  }
+ }
+ assert.equal(gold,47);assert.equal(units,6999);assert(reviewed>10);
+});
+test('Changed or unavailable local German text never inherits the saved word links',async()=>{
+ const title='Mishnah Berakhot',version={rel:'own/test.json',versionTitle:'German source',textHash:'expected',units:{}};
+ const old=global.MISHNAH_GERMAN_CATALOG;global.MISHNAH_GERMAN_CATALOG={[title]:{file:'test.js',versions:{hoffmann:version}}};
+ let current={versionTitle:'German source',textHash:'changed'};
+ try{
+  const ui=M.create({$:()=>({addEventListener(){}}),esc:String,getView:()=>null,load:async()=>({versions:{hoffmann:version}}),readTranslation:async()=>current});
+  assert.deepEqual((await ui.load(title)).versions,{});
+  current={versionTitle:'German source',textHash:'expected'};assert.equal((await ui.load(title)).versions.hoffmann.rel,'own/test.json');
+  current=null;assert.deepEqual((await ui.load(title)).versions,{});
+ }finally{global.MISHNAH_GERMAN_CATALOG=old;}
+});
+
+test('Berakhot chapter 1 context review is source-bound and does not erase legal/textual variants',()=>{
+ const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog['Mishnah Berakhot'].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS['Mishnah Berakhot'];
+ const reviews=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/context-review-berakhot-1.json'),'utf8'));assert.equal(reviews.length,10);
+ const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
+ for(const r of reviews){const u=b.versions[r.version].units[r.ref];assert(u.contextReview);assert.equal(hash(JSON.stringify(u.he)),r.sourceHashes.heWordsSha256);assert.equal(hash(u.text),r.sourceHashes.germanMainTextSha256);assert.equal(u.groups.map(g=>g.de).join(' '),u.text);assert(u.groups.every(g=>g.status==='reviewed'||g.status==='uncertain'));}
+ for(const version of ['hoffmann','goldschmidt']){
+  const u=b.versions[version].units['1:1'];assert.equal(u.he[46],'מותרין');
+  const conflict=u.groups.find(g=>g.de.toLowerCase().startsWith('verpflichtet'));assert(conflict);assert.equal(conflict.status,'uncertain');assert.equal(conflict.he.length,0);assert.deepEqual(Array.from(conflict.candidateHe),[46]);assert.match(conflict.note,/Erlaubnis/);
+  const end=b.versions[version].units['1:5'];assert.deepEqual(Array.from(end.he.slice(55)),['העולם','הבא']);assert(end.contextReview.unrenderedHebrew.some(x=>x.he.join(',')==='55,56'&&x.kind==='marginal-addition'));
+  assert(!end.groups.some(g=>g.he.includes(55)||g.he.includes(56)),'No invented German counterpart for Kaufmann addition');
+ }
+ const split=b.versions.hoffmann.units['1:2'];assert(split.groups.some(g=>g.de==='Elieser'&&g.he.join(',')==='10,11'));
+ const kings=b.versions.goldschmidt.units['1:2'];assert.equal(kings.groups.find(g=>g.de==='KÖNIGE').he.join(','),'28');assert(kings.contextReview.unrenderedHebrew.some(x=>x.he.join(',')==='27'));
+ const closing=b.versions.goldschmidt.units['1:4'];
+ const clause=closing.groups.slice(closing.groups.findIndex(g=>g.de==='DARF'&&g.he.includes(28)));
+ assert.equal(clause.slice(0,5).map(g=>g.de).join(' '),'DARF MAN SIE NICHT FORTLASSEN,');
+ assert.equal(clause[0].he.join(','),'28');
+ assert.equal(clause.find(g=>g.de==='NICHT').he.join(','),'27');
+ const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-data.js'),'utf8'),raw);const original=raw.window.MISHNAH_TEXTCRIT.witnesses.K.units['1:5'];assert(original.annotations.some(a=>a.tag==='add'&&a.attrs.place==='margin-right'&&a.text==='העולם הבא'));
+});
+
+test('Numbering differences project only explicitly bound groups and preserve the original source unit',()=>{
+ const v={units:{'4:5':{he:['א'],text:'eigener Text nächste Passage',groups:[{de:'eigener Text',he:[0]},{de:'nächste Passage',heRef:'4:6',he:[1]}],contextReview:{unrenderedHebrew:[]}}}};
+ const before=JSON.stringify(v);
+ assert.equal(M.project(v,'4:6'),null,'No inferred foreign anchors');
+ const sources={'4:6':{he:['ב','ג']}};
+ assert.equal(M.project(v,'4:5',sources).groups.map(g=>g.de).join(' '),'eigener Text');
+ const projected=M.project(v,'4:6',sources);assert.equal(projected.groups[0].de,'nächste Passage');assert.equal(projected.text,'nächste Passage');assert.equal(projected.groups[0].originRef,'4:5');assert.equal(projected.he[1],'ג');assert(projected.contextReview);
+ assert.equal(JSON.stringify(v),before,'Projection never rewrites German or Kaufmann source');
+});
+
+for(const [seder,scope]of Object.entries(require('./fixtures/mishnah-german-sedarim.cjs')))test('The pinned reviewed '+scope.name+' German scope retains source-bound context reviews',()=>{
+ const raw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,'mishnah-textcrit-catalog.js'),'utf8'),raw);
+ const dir=path.join(ROOT,'tools/mishnah-german'),reviews=new Map();
+ for(const f of ['reviewed-prefixes.json',...fs.readdirSync(dir).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')))if(r.fullUnit)reviews.set([r.title,r.version,r.ref].join('|'),r);
+ let units=0,words=0,tractates=0;
+ for(const [title,tc]of Object.entries(raw.window.MISHNAH_TEXTCRIT_CATALOG).filter(([,v])=>v.coordinate[0]===Number(seder))){
+  tractates++;const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
+  const kw={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,tc.file),'utf8'),kw);const witness=(kw.window.MISHNAH_TEXTCRIT||kw.window.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K,k=witness.units;
+  assert.equal(b.witnessSha256,witness.sha256,title+' authoritative Kaufmann encoding');
+  if(scope.wordReviewed)assert.deepEqual(Object.keys(b.versions).sort(),['goldschmidt','hoffmann']);
+  for(const [version,v]of Object.entries(b.versions)){
+   const seen=new Set(),targets=new Set([...Object.keys(k),...Object.keys(v.units),...Object.keys(b.crossUnitSources||{})]);
+   for(const target of targets){
+    const projected=M.project(v,target,b.crossUnitSources);assert(projected,title+' '+target+' Kaufmann unit needs a source review binding');
+    if(scope.wordReviewed){
+     assert.equal(projected.wordReviewed,true,title+' '+version+' '+target+' projected word review');
+     assert.deepEqual(Array.from(projected.he),Array.from(k[target]?.words||[],word=>word.text),'exact Kaufmann target '+title+' '+target);
+    }
+    for(const g of projected.groups){
+     const id=g.originRef+'|'+g.originGroup,source=v.units[g.originRef].groups[g.originGroup];
+     assert(!seen.has(id),'Duplicate German source group');seen.add(id);
+     assert.equal(g.de,source.de);assert.equal(source.heRef||g.originRef,target);
+     if(scope.wordReviewed)assert.equal(g.wordReviewed,true,'Group status belongs to '+id);
+    }
+    const accounted=new Set([...projected.groups,...projected.contextReview?.unrenderedHebrew||[]].flatMap(g=>[...g.he,...g.candidateHe||[]]));
+    projected.he.forEach((_,i)=>assert(accounted.has(i),title+' '+target+' Kaufmann word '+i+' needs a link, candidate or explicit context finding'));
+   }
+   assert.equal(seen.size,Object.values(v.units).reduce((n,u)=>n+u.groups.length,0),'Every German group displayed exactly once');
+  }
+  for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){
+   const key=[title,version,ref].join('|'),r=reviews.get(key);assert(r,'Missing source review '+key);assert(u.contextReview,'Review not applied '+key);const alignment=r.wordReview||r;
+   if(scope.wordReviewed){
+    assert(r.wordReview&&u.wordReview,key+' missing source-bound word review');
+    const hash=text=>crypto.createHash('sha256').update(text).digest('hex');
+    assert.equal(r.wordReview.editionTextHash,v.textHash,key);
+    assert.equal(r.wordReview.witnessSha256,witness.sha256,key);
+    assert.equal(u.wordReview.editionTextHash,v.textHash,key);
+    assert.equal(u.wordReview.witnessSha256,witness.sha256,key);
+    assert.equal(r.sourceHashes.heWordsSha256,hash(JSON.stringify(u.he)),key);
+    assert.equal(r.sourceHashes.germanMainTextSha256,hash(u.text),key);
+    assert.equal(JSON.stringify(u.wordReview.sourceHashes),JSON.stringify(r.sourceHashes),key);
+    assert.equal(JSON.stringify(u.wordReview.unrenderedHebrew),JSON.stringify(r.wordReview.unrenderedHebrew),key);
+    for(const g of alignment.groups){
+     if(g.he.length!==1&&/[\p{L}\p{N}]/u.test(g.de))assert(g.note?.trim(),key+' '+g.de);
+     if(g.status==='uncertain'){assert.equal(g.he.length,0,key);assert(g.note?.trim(),key);}
+    }
+   }
+   assert.equal(u.status,r.wordReview?'word-reviewed':'context-reviewed');
+   assert.equal(u.groups.length,alignment.groups.length,key+' keeps reviewed group boundaries');
+   u.groups.forEach((g,i)=>{const expected=alignment.groups[i];assert.equal(g.de,expected.de);assert.equal(g.status,expected.status||'reviewed');assert.equal(g.he.join(','),expected.he.join(','));assert.equal(g.heRef,expected.heRef);assert.equal(g.note,expected.note);assert.deepEqual(Array.from(g.candidateHe||[]),expected.candidateHe||[]);});
+   const projected=M.project(v,ref,b.crossUnitSources);assert(projected?.contextReview,key+' remains reviewed after display projection');
+   units++;words+=u.text.split(/\s+/).length;
+  }
+ }
+ assert.equal(tractates,scope.titles.length);assert.equal(units,scope.units);assert.equal(words,scope.words);
+});
+
+test('Cross-unit omissions remain visible even without a German word group',()=>{
+ const v={units:{'1:1':{he:['א'],groups:[],contextReview:{unrenderedHebrew:[{heRef:'1:2',he:[0],reason:'Zusatz nur im Kaufmann-Text'}]}}}};
+ const u=M.project(v,'1:2',{'1:2':{he:['ב']}});assert(u.contextReview);assert.equal(u.contextReview.unrenderedHebrew[0].reason,'Zusatz nur im Kaufmann-Text');assert.equal(u.text,'');
+});
+
+test('A differently numbered German source with no own K unit uses only explicit foreign targets',()=>{
+ const v={units:{'14:5':{he:[],text:'anderer Quellabschnitt',groups:[{de:'anderer Quellabschnitt',heRef:'14:4',he:[1]}],contextReview:{unrenderedHebrew:[]}}}};
+ const saved=JSON.stringify(v),sources={'14:4':{he:['א','ב']}};
+ assert.equal(M.project(v,'14:4'),null,'No guessed primary Hebrew words');
+ const target=M.project(v,'14:4',sources);assert.equal(target.text,'anderer Quellabschnitt');assert.equal(target.groups[0].originRef,'14:5');assert.equal(target.he[1],'ב');
+ assert.equal(M.project(v,'14:5',sources).groups.length,0,'No duplicate text at the absent primary section');assert.equal(JSON.stringify(v),saved,'Empty original primary binding preserved');
+});
+
+test('Absent K sections show unresolved source text but no empty warning after explicit projection',()=>{
+ const title='Mishnah Yevamot',previousCatalog=global.MISHNAH_GERMAN_CATALOG,previousDocument=global.document;
+ global.MISHNAH_GERMAN_CATALOG={[title]:{versions:{hoffmann:{label:'Mischnajot'}}}};
+ global.document={createElement:()=>({})};
+ try{
+  const ui=M.create({$:()=>({addEventListener(){}}),esc:String,getView:()=>null});
+  const appended=[],txt={append:n=>appended.push(n)},v={label:'Mischnajot',units:{'14:5':{he:[],text:'verschobener Text',groups:[{de:'verschobener Text',heRef:'14:4',he:[0]}]}}};
+  const data={witnessSha256:'source',versions:{hoffmann:v},crossUnitSources:{'14:4':{he:['א']}}};
+  ui.decorate(txt,title,'14:5',null,data,'source');assert.equal(appended.length,0,'No empty missing-word notice for text displayed at the explicit target');
+  v.units['14:5'].groups=[{de:'noch unaufgelöst',he:[],status:'uncertain'}];
+  ui.decorate(txt,title,'14:5',null,data,'source');assert.equal(appended.length,1);assert.match(appended[0].textContent,/noch unaufgelöst/,'Unresolved text is retained, not hidden');
+ }finally{global.MISHNAH_GERMAN_CATALOG=previousCatalog;global.document=previousDocument;}
+});
+
+test('standalone German punctuation stays inline without an addition or uncertainty marker',()=>{
+ const unit={he:['בערבים'],groups:[{de:'am Abend',he:[0],status:'reviewed'},{de:'–',he:[],status:'reviewed'},{de:'…',he:[],status:'uncertain'},{de:'(davon)',he:[],status:'reviewed'}]};
+ const saved=JSON.stringify(unit),groups=M.displayPlan(unit);
+ assert.equal(groups[1].placement,'punctuation');assert.equal(groups[2].placement,'punctuation');assert.equal(groups[3].placement,'addition');
+ assert.deepEqual(groups.map(g=>g.de),unit.groups.map(g=>g.de));assert.deepEqual(groups[1].he,[]);assert.deepEqual(groups[1].displayHe,[0]);assert.equal(JSON.stringify(unit),saved);
+});
+
+test('The 598 Sefaria Goldschmidt imports retain their exact editions, source texts and projected groups',()=>{
+ const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-zeraim-import.json'),'utf8'));
+ const titles=require('./fixtures/mishnah-german-sedarim.cjs')[1].titles.filter(title=>title!=='Mishnah Berakhot');
+ assert.deepEqual(records.map(x=>x.title),titles);
+ let units=0;
+ for(const source of records){
+  const sandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[source.title].file),'utf8'),sandbox);
+  const book=sandbox.window.MISHNAH_GERMAN_BOOKS[source.title];
+  const version=book.versions.goldschmidt,doc=JSON.parse(fs.readFileSync(path.join(ROOT,'bundled',version.rel),'utf8'));
+  assert.equal(version.versionTitle,'Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]');
+  assert.equal(doc.versionTitle,version.versionTitle);assert.equal(doc.license,'Public Domain');
+  assert.equal(doc.sourceApi,source.sourceApi);assert.equal(doc.retrieved,source.retrieved);
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),source.textSha256);
+  assert.equal(version.textHash,source.textSha256);assert.equal(Object.keys(version.units).length,source.units);
+  const parts=new Map(),targets=new Set([...Object.keys(version.units),...Object.keys(book.crossUnitSources||{})]);
+  for(const ref of targets){
+   const projected=M.project(version,ref,book.crossUnitSources);
+   if(!projected)continue;
+   for(const g of M.displayPlan(projected)){
+    assert.equal(g.wordReviewed,true);
+    if(!parts.has(g.originRef))parts.set(g.originRef,[]);
+    parts.get(g.originRef).push(g);
+   }
+  }
+  for(const [ref,u]of Object.entries(version.units)){
+   assert.equal(u.status,'word-reviewed');assert(u.wordReview);assert(u.contextReview);
+   assert(u.groups.every(g=>g.status==='reviewed'||g.status==='uncertain'));
+   const pieces=parts.get(ref).sort((a,b)=>a.originGroup-b.originGroup);
+   assert.deepEqual(pieces.map(g=>g.originGroup),Array.from({length:u.groups.length},(_,i)=>i));
+   assert.equal(pieces.map(g=>g.de).join(' '),u.text,source.title+' '+ref+' printed source order');
+   units++;
+  }
+ }
+ assert.equal(units,598);
+});
+
+test('Berakhot word reviews bind both editions and every projected finding to their sources',()=>{
+ function loadBook(title){
+  const sandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),sandbox);
+  return sandbox.window.MISHNAH_GERMAN_BOOKS[title];
+ }
+ const title='Mishnah Berakhot',book=loadBook(title);
+ const reviews=['1','rest'].flatMap(part=>JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/context-review-berakhot-'+part+'.json'),'utf8')));
+ assert.equal(reviews.length,113);
+ for(const r of reviews){
+  const v=book.versions[r.version],unit=v.units[r.ref],w=r.wordReview;
+  assert.equal(unit.status,'word-reviewed');
+  assert.equal(w.editionTextHash,v.textHash);
+  assert.equal(w.witnessSha256,book.witnessSha256);
+  assert.equal(unit.wordReview.sourceHashes.heWordsSha256,crypto.createHash('sha256').update(JSON.stringify(unit.he)).digest('hex'));
+  assert.equal(unit.wordReview.sourceHashes.germanMainTextSha256,crypto.createHash('sha256').update(unit.text).digest('hex'));
+  assert.equal(JSON.stringify(unit.wordReview.unrenderedHebrew),JSON.stringify(w.unrenderedHebrew));
+  for(const g of w.groups){
+   if(g.he.length!==1&&/[\p{L}\p{N}]/u.test(g.de))assert(g.note?.trim(),r.ref+' '+g.de);
+   if(g.status==='uncertain'){assert.equal(g.he.length,0);assert(g.note?.trim());}
+  }
+  for(const ref of new Set([r.ref,...Object.keys(r.crossUnitSources||{})]))assert(M.project(v,ref,book.crossUnitSources).wordReviewed);
+ }
+ const contextOnly=loadBook('Mishnah Shabbat').versions.hoffmann;
+ assert(contextOnly.units['1:1'].contextReview);assert(!contextOnly.units['1:1'].wordReview);
+ assert.equal(M.project(contextOnly,'1:1').wordReviewed,false);
+});
+
+test('A mixed projection retains the word review status of each contributing German source',()=>{
+ const v={units:{
+  '1:1':{he:['א'],groups:[{de:'hier',he:[0]}],contextReview:{},wordReview:{unrenderedHebrew:[]}},
+  '1:2':{he:['ב'],groups:[{de:'dazu',he:[0],heRef:'1:1'}],contextReview:{}}
+ }};
+ const projected=M.project(v,'1:1',{'1:1':{he:['א']}});
+ assert.equal(projected.wordReviewed,false);
+ assert.deepEqual(projected.groups.map(g=>g.wordReviewed),[true,false]);
+});

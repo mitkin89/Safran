@@ -1,0 +1,94 @@
+{
+  "scope": "All existing German main-text units in Seder Zeraim",
+  "units": 711,
+  "germanWords": 47387,
+  "contextReviewedUnits": 711,
+  "reviewedGermanWords": 46780,
+  "mappedGermanWords": 43902,
+  "uncertainGermanWords": 607,
+  "missing": [],
+  "schemaIssues": [],
+  "unaccountedHebrew": [],
+  "unreviewedHebrewUnits": [],
+  "sourceUnitsWithoutOwnHebrew": [],
+  "unplacedGermanGroups": [],
+  "tractates": [
+    {
+      "title": "Mishnah Berakhot",
+      "units": 113,
+      "reviewed": 113,
+      "words": 7469,
+      "uncertainWords": 71
+    },
+    {
+      "title": "Mishnah Peah",
+      "units": 69,
+      "reviewed": 69,
+      "words": 4610,
+      "uncertainWords": 21
+    },
+    {
+      "title": "Mishnah Demai",
+      "units": 53,
+      "reviewed": 53,
+      "words": 3598,
+      "uncertainWords": 57
+    },
+    {
+      "title": "Mishnah Kilayim",
+      "units": 77,
+      "reviewed": 77,
+      "words": 4923,
+      "uncertainWords": 17
+    },
+    {
+      "title": "Mishnah Sheviit",
+      "units": 89,
+      "reviewed": 89,
+      "words": 5808,
+      "uncertainWords": 64
+    },
+    {
+      "title": "Mishnah Terumot",
+      "units": 101,
+      "reviewed": 101,
+      "words": 6657,
+      "uncertainWords": 59
+    },
+    {
+      "title": "Mishnah Maasrot",
+      "units": 40,
+      "reviewed": 40,
+      "words": 3068,
+      "uncertainWords": 25
+    },
+    {
+      "title": "Mishnah Maaser Sheni",
+      "units": 57,
+      "reviewed": 57,
+      "words": 4338,
+      "uncertainWords": 24
+    },
+    {
+      "title": "Mishnah Challah",
+      "units": 38,
+      "reviewed": 38,
+      "words": 2455,
+      "uncertainWords": 37
+    },
+    {
+      "title": "Mishnah Orlah",
+      "units": 35,
+      "reviewed": 35,
+      "words": 1905,
+      "uncertainWords": 21
+    },
+    {
+      "title": "Mishnah Bikkurim",
+      "units": 39,
+      "reviewed": 39,
+      "words": 2556,
+      "uncertainWords": 211
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Mishnah Peah",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Peah.1-8?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "41496caddfe2eb07cfe0ee647b957d814ac78a92f6245045adb70d0dd73c8ab4",
+    "units": 69
+  },
+  {
+    "title": "Mishnah Demai",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Demai.1-7?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "1a525d903c93bff7426ff136541242d354a2c1fbf62bedadcc2c5b9823a3df68",
+    "units": 53
+  },
+  {
+    "title": "Mishnah Kilayim",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Kilayim.1-9?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "e5b0b7e0595270311c8db198fdba0eb083401edb7630a9f297da4e8790384cb5",
+    "units": 77
+  },
+  {
+    "title": "Mishnah Sheviit",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Sheviit.1-10?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "e8a6a3db16584f020c7d74c848584c8fd51a154b0c1a9b6c36ced1c78d1811ce",
+    "units": 89
+  },
+  {
+    "title": "Mishnah Terumot",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Terumot.1-11?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "0eed90e925c6b9fda99eb059171320f1e0288eb12976a4c57430110276417c25",
+    "units": 101
+  },
+  {
+    "title": "Mishnah Maasrot",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Maasrot.1-5?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "c7147ffcd85140c2098178d69ab91b7b5211ade9c015766dcc89a8d404a3fc75",
+    "units": 40
+  },
+  {
+    "title": "Mishnah Maaser Sheni",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Maaser_Sheni.1-5?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "176f9bdb3153e334df4f8bf340857dc9574e5928802c8c7fb3b75f0cc82c6aeb",
+    "units": 57
+  },
+  {
+    "title": "Mishnah Challah",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Challah.1-4?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "a2841b0aab68fa9d75cc735fd7d9b6f93c3a0dd7aa6fab10859ce20b642d177e",
+    "units": 38
+  },
+  {
+    "title": "Mishnah Orlah",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Orlah.1-3?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "bba4506386530dd07fbd937f385c85b220b4a464c48d4811562cdce8b4fd35f8",
+    "units": 35
+  },
+  {
+    "title": "Mishnah Bikkurim",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "sourceApi": "https://www.sefaria.org/api/texts/Mishnah_Bikkurim.1-4?ven=Talmud+Bavli.+German.+Lazarus+Goldschmidt.+1929+%5Bde%5D&context=0&commentary=0",
+    "license": "Public Domain",
+    "retrieved": "2026-12-02",
+    "textSha256": "310774a69637e36b04651f94536c165af9bfeaf5d2210475eadf3334c1fe02dc",
+    "units": 39
+  }
+]

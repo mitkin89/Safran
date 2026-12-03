@@ -1,0 +1,2922 @@
+{
+  "coordinatePolicy": "Reuse app/map/places.js coordinates where available; otherwise Wikidata P625 (CC0), retrieved 2026-12-02. Empty arrays are deliberately unresolved. References support provenance; no translations reproduced.",
+  "places": {
+    "Byblos": {
+      "de": "Byblos",
+      "en": "Byblos",
+      "lon": 35.646,
+      "lat": 34.119,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Sidon": {
+      "de": "Sidon",
+      "en": "Sidon",
+      "lon": 35.372,
+      "lat": 33.561,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Hazor": {
+      "de": "Hazor",
+      "en": "Hazor",
+      "lon": 35.569,
+      "lat": 33.018,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Beth-shan": {
+      "de": "Bet-Schean",
+      "en": "Beth-shan",
+      "lon": 35.503,
+      "lat": 32.504,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Heshbon": {
+      "de": "Heschbon",
+      "en": "Heshbon",
+      "lon": 35.809,
+      "lat": 31.801,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Nineveh": {
+      "de": "Ninive",
+      "en": "Nineveh",
+      "lon": 43.153,
+      "lat": 36.359,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Kalhu": {
+      "de": "Kalḫu / Nimrud",
+      "en": "Kalhu / Nimrud",
+      "lon": 43.329,
+      "lat": 36.098,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Assur": {
+      "de": "Assur",
+      "en": "Assur",
+      "lon": 43.263,
+      "lat": 35.457,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Babylon": {
+      "de": "Babylon",
+      "en": "Babylon",
+      "lon": 44.422,
+      "lat": 32.543,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Thebes": {
+      "de": "Theben",
+      "en": "Thebes",
+      "lon": 32.61,
+      "lat": 25.721,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Memphis": {
+      "de": "Memphis",
+      "en": "Memphis",
+      "lon": 31.253,
+      "lat": 29.849,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Jerusalem": {
+      "de": "Jerusalem",
+      "en": "Jerusalem",
+      "lon": 35.234,
+      "lat": 31.777,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Arad": {
+      "de": "Arad",
+      "en": "Arad",
+      "lon": 35.125,
+      "lat": 31.281,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Lachish": {
+      "de": "Lachisch",
+      "en": "Lachish",
+      "lon": 34.849,
+      "lat": 31.565,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Samaria": {
+      "de": "Samaria",
+      "en": "Samaria",
+      "lon": 35.195,
+      "lat": 32.276,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Dan": {
+      "de": "Tell Dan",
+      "en": "Tell Dan",
+      "lon": 35.652,
+      "lat": 33.249,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Dibon": {
+      "de": "Dibon",
+      "en": "Dibon",
+      "lon": 35.777,
+      "lat": 31.502,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Susa": {
+      "de": "Susa",
+      "en": "Susa",
+      "lon": 48.258,
+      "lat": 32.189,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Ur": {
+      "de": "Ur",
+      "en": "Ur",
+      "lon": 46.104,
+      "lat": 30.962,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Ugarit": {
+      "de": "Ugarit / Ras Schamra",
+      "en": "Ugarit / Ras Shamra",
+      "lon": 35.785556,
+      "lat": 35.601944,
+      "source": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "Amarna": {
+      "de": "Amarna",
+      "en": "Amarna",
+      "lon": 30.905555555556,
+      "lat": 27.661666666667,
+      "source": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "Alalakh": {
+      "de": "Alalach / Tell Atchana",
+      "en": "Alalakh / Tell Atchana",
+      "lon": 36.384722222222,
+      "lat": 36.237777777778,
+      "source": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "Hattusa": {
+      "de": "Ḫattuša / Boğazköy",
+      "en": "Hattusa / Bogazkoy",
+      "lon": 34.615277777778,
+      "lat": 40.019722222222,
+      "source": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "Mari, Syria": {
+      "de": "Mari / Tell Hariri",
+      "en": "Mari / Tell Hariri",
+      "lon": 40.89,
+      "lat": 34.549444444444,
+      "source": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "Emar": {
+      "de": "Emar / Meskene",
+      "en": "Emar / Meskene",
+      "lon": 38.11024189,
+      "lat": 35.98724353,
+      "source": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "Nuzi": {
+      "de": "Nuzi / Yorghan Tepe",
+      "en": "Nuzi / Yorghan Tepe",
+      "lon": 44.247622222222,
+      "lat": 35.302494444444,
+      "source": "https://www.wikidata.org/wiki/Q584605"
+    },
+    "Elephantine": {
+      "de": "Elephantine",
+      "en": "Elephantine",
+      "lon": 32.89,
+      "lat": 24.09,
+      "source": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "Nippur": {
+      "de": "Nippur",
+      "en": "Nippur",
+      "lon": 45.230833333333,
+      "lat": 32.126111111111,
+      "source": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "Uruk": {
+      "de": "Uruk",
+      "en": "Uruk",
+      "lon": 45.6374,
+      "lat": 31.3259,
+      "source": "https://www.wikidata.org/wiki/Q168518"
+    },
+    "Girsu": {
+      "de": "Girsu / Tello",
+      "en": "Girsu / Tello",
+      "lon": 46.18964,
+      "lat": 31.56526,
+      "source": "https://www.wikidata.org/wiki/Q853946"
+    },
+    "Saqqara": {
+      "de": "Saqqara",
+      "en": "Saqqara",
+      "lon": 31.233333333333,
+      "lat": 29.85,
+      "source": "https://www.wikidata.org/wiki/Q192134"
+    },
+    "Kuntillet Ajrud": {
+      "de": "Kuntillet ʿAjrud",
+      "en": "Kuntillet Ajrud",
+      "lon": 34.42814,
+      "lat": 30.1864,
+      "source": "https://www.wikidata.org/wiki/Q1399030"
+    },
+    "Deir Alla": {
+      "de": "Deir ʿAlla",
+      "en": "Deir Alla",
+      "lon": 35.60305556,
+      "lat": 32.18888889,
+      "source": "https://www.wikidata.org/wiki/Q4166525"
+    },
+    "Sefire": {
+      "de": "Sefire",
+      "en": "Sefire",
+      "lon": 37.3725,
+      "lat": 36.076944444444,
+      "source": "https://www.wikidata.org/wiki/Q575774"
+    },
+    "Samal": {
+      "de": "Samʾal / Zincirli",
+      "en": "Samal / Zincirli",
+      "lon": 36.678611111111,
+      "lat": 37.103611111111,
+      "source": "https://www.wikidata.org/wiki/Q1039186"
+    },
+    "Tell Fekheriye": {
+      "de": "Tell Fekheriye",
+      "en": "Tell Fekheriye",
+      "lon": 40.068694444444,
+      "lat": 36.840027777778,
+      "source": "https://www.wikidata.org/wiki/Q1149666"
+    },
+    "Karnak": {
+      "de": "Karnak",
+      "en": "Karnak",
+      "lon": 32.65833333333333,
+      "lat": 25.718333333333334,
+      "source": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "Gezer": {
+      "de": "Gezer",
+      "en": "Gezer",
+      "lon": 34.919,
+      "lat": 31.859,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Ekron": {
+      "de": "Ekron",
+      "en": "Ekron",
+      "lon": 34.852,
+      "lat": 31.777,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Harran": {
+      "de": "Harran",
+      "en": "Harran",
+      "lon": 39.033,
+      "lat": 36.864,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Sippar": {
+      "de": "Sippar",
+      "en": "Sippar",
+      "lon": 44.252153,
+      "lat": 33.058829,
+      "source": "https://www.wikidata.org/wiki/Q619707"
+    },
+    "Qumran": {
+      "de": "Qumran",
+      "en": "Qumran",
+      "lon": 35.4599443018493,
+      "lat": 31.741900825552705,
+      "source": "https://www.wikidata.org/wiki/Q223399"
+    },
+    "Taanach": {
+      "de": "Taanach",
+      "en": "Taanach",
+      "lon": 35.219,
+      "lat": 32.522,
+      "source": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "Tell el-Hesi": {
+      "de": "Tell el-Hesi",
+      "en": "Tell el-Hesi",
+      "lon": 34.7302,
+      "lat": 31.5477,
+      "source": "https://www.wikidata.org/wiki/Q2067518"
+    },
+    "Ras Ibn Hani": {
+      "de": "Ras Ibn Hani",
+      "en": "Ras Ibn Hani",
+      "lon": 35.746,
+      "lat": 35.585,
+      "source": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    "Elkab": {
+      "de": "Elkab",
+      "en": "Elkab",
+      "lon": 32.8,
+      "lat": 25.116666666667,
+      "source": "https://www.wikidata.org/wiki/Q287705"
+    },
+    "Gebel Barkal": {
+      "de": "Gebel Barkal",
+      "en": "Gebel Barkal",
+      "lon": 31.8276,
+      "lat": 18.5368,
+      "source": "https://www.wikidata.org/wiki/Q499019"
+    },
+    "Karatepe": {
+      "de": "Karatepe",
+      "en": "Karatepe",
+      "lon": 36.25361111,
+      "lat": 37.29555556,
+      "source": "https://www.wikidata.org/wiki/Q1729026"
+    },
+    "Arslan Tash": {
+      "de": "Arslan Tash",
+      "en": "Arslan Tash",
+      "lon": 38.4092763,
+      "lat": 36.8489956,
+      "source": "https://www.wikidata.org/wiki/Q1254502"
+    },
+    "Mada in Salih": {
+      "de": "Hegra / Madaʾin Salih",
+      "en": "Mada in Salih",
+      "lon": 37.9475,
+      "lat": 26.814166666667,
+      "source": "https://www.wikidata.org/wiki/Q27356"
+    },
+    "Khirbet el Qom": {
+      "de": "Chirbet el-Qom",
+      "en": "Khirbet el Qom",
+      "lon": 34.966564,
+      "lat": 31.534716,
+      "source": "https://www.wikidata.org/wiki/Q4132286"
+    },
+    "Khirbet Beit Lei": {
+      "de": "Chirbet Bet Lei",
+      "en": "Khirbet Beit Lei",
+      "lon": 34.928056,
+      "lat": 31.563611,
+      "source": "https://www.wikidata.org/wiki/Q1740641"
+    },
+    "Pyrgi": {
+      "de": "Pyrgi",
+      "en": "Pyrgi",
+      "lon": 11.963414,
+      "lat": 42.015226,
+      "source": "https://www.wikidata.org/wiki/Q1724661"
+    },
+    "Aswan": {
+      "de": "Assuan",
+      "en": "Aswan",
+      "lon": 32.899730555556,
+      "lat": 24.088919444444,
+      "source": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "Petra": {
+      "de": "Petra",
+      "en": "Petra",
+      "lon": 35.440277777778,
+      "lat": 30.328888888889,
+      "source": "https://www.wikidata.org/wiki/Q5788"
+    },
+    "Kurkh": {
+      "de": "Kurkh / Üçtepe",
+      "en": "Kurkh",
+      "lon": 40.54402,
+      "lat": 37.8257,
+      "source": "https://www.wikidata.org/wiki/Q3675124"
+    },
+    "Tell al Rimah": {
+      "de": "Tell al-Rimah",
+      "en": "Tell al Rimah",
+      "lon": 42.5167,
+      "lat": 36.1333,
+      "source": "https://www.wikidata.org/wiki/Q195286"
+    },
+    "Avdat": {
+      "de": "Avdat",
+      "en": "Avdat",
+      "lon": 34.775,
+      "lat": 30.795,
+      "source": "https://www.wikidata.org/wiki/Q791665"
+    },
+    "Tell Afis": {
+      "de": "Tell Afis",
+      "en": "Tell Afis",
+      "lon": 36.79861111,
+      "lat": 35.905,
+      "source": "https://www.wikidata.org/wiki/Q7697374"
+    },
+    "Til Barsip": {
+      "de": "Til Barsip",
+      "en": "Til Barsip",
+      "lon": 38.12099799999993,
+      "lat": 36.674042592704666,
+      "source": "https://www.wikidata.org/wiki/Q176458"
+    },
+    "Abu Simbel": {
+      "de": "Abu Simbel",
+      "en": "Abu Simbel",
+      "lon": 31.625555555556,
+      "lat": 22.336944444444,
+      "source": "https://www.wikidata.org/wiki/Q134140"
+    },
+    "Larsa": {
+      "de": "Larsa",
+      "en": "Larsa",
+      "lon": 45.853611111111,
+      "lat": 31.285833333333,
+      "source": "https://www.wikidata.org/wiki/Q244746"
+    },
+    "Tell Amman": {
+      "de": "Zitadelle von Amman",
+      "en": "Tell Amman",
+      "lon": 35.9343,
+      "lat": 31.9547,
+      "source": "https://www.wikidata.org/wiki/Q3157009"
+    },
+    "Dilbat": {
+      "de": "Dilbat / Tell Deilam",
+      "en": "Dilbat",
+      "lon": 44.5,
+      "lat": 32.15,
+      "source": "https://www.wikidata.org/wiki/Q1193666"
+    },
+    "Kutalla": {
+      "de": "Kutalla / Tell Sifr",
+      "en": "Kutalla",
+      "lon": 45.966016487,
+      "lat": 31.292620737,
+      "source": "https://www.wikidata.org/wiki/Q108153301"
+    },
+    "Kanesh": {
+      "de": "Kaneš / Kültepe",
+      "en": "Kanesh",
+      "lon": 35.633333333333,
+      "lat": 38.85,
+      "source": "https://www.wikidata.org/wiki/Q538605"
+    },
+    "Urkesh": {
+      "de": "Urkeš / Tell Mozan",
+      "en": "Urkesh",
+      "lon": 40.997222222222,
+      "lat": 37.056944444444,
+      "source": "https://www.wikidata.org/wiki/Q1758030"
+    },
+    "Umma": {
+      "de": "Umma / Tell Jokha",
+      "en": "Umma",
+      "lon": 45.8877,
+      "lat": 31.6674,
+      "source": "https://www.wikidata.org/wiki/Q740952"
+    },
+    "Kish": {
+      "de": "Kiš / Tell Uhaimir",
+      "en": "Kish",
+      "lon": 44.60472222222222,
+      "lat": 32.540277777777774,
+      "source": "https://www.wikidata.org/wiki/Q132272"
+    },
+    "Kisurra": {
+      "de": "Kisurra / Abu Hatab",
+      "en": "Kisurra",
+      "lon": 45.480555555556,
+      "lat": 31.838055555556,
+      "source": "https://www.wikidata.org/wiki/Q910253"
+    },
+    "Shuruppak": {
+      "de": "Šuruppak / Fara",
+      "en": "Shuruppak",
+      "lon": 45.509761111111,
+      "lat": 31.777363888889,
+      "source": "https://www.wikidata.org/wiki/Q392725"
+    },
+    "Borsippa": {
+      "de": "Borsippa",
+      "en": "Borsippa",
+      "lon": 44.341688888889,
+      "lat": 32.391997222222,
+      "source": "https://www.wikidata.org/wiki/Q625134"
+    },
+    "Armant": {
+      "de": "Armant / Hermonthis",
+      "en": "Armant",
+      "lon": 32.5333,
+      "lat": 25.6167,
+      "source": "https://www.wikidata.org/wiki/Q679056"
+    },
+    "Sehel": {
+      "de": "Sehel",
+      "en": "Sehel",
+      "lon": 32.871111111111,
+      "lat": 24.06,
+      "source": "https://www.wikidata.org/wiki/Q1476222"
+    },
+    "Pazarcik": {
+      "de": "Pazarcık",
+      "en": "Pazarcik",
+      "lon": 37.2907753,
+      "lat": 37.4243698,
+      "source": "https://www.wikidata.org/wiki/Q7156958"
+    }
+  },
+  "texts": {
+    "1.111": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.112": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.159": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.103": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.6": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.8": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.16": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.99B": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "1.2": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.1": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.180": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.88": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.9": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.35": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.15": {
+      "status": "representative/uncertain",
+      "reason": "Memphite Shabaka Stone; temple provenance, excavated findspot not recorded.",
+      "reference": "https://www.britishmuseum.org/collection/object/Y_EA498",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.94": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.14": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.5": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.25": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.80": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "4.91": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.129": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.132": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.22": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.96": {
+      "status": "findspot",
+      "reason": "Exact RIH tablet and northern palace findspot in RSTI; Ugaritic language does not imply Ras Shamra.",
+      "reference": "https://eupt.uni-goettingen.de/Korpus.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    "3.87J": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.102": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.26": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.86": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.51D": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.87F": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.98": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.130": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.60": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.160": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "2.86": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Arslan_Tash",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1254502"
+    },
+    "2.31": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Karatepe",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1729026"
+    },
+    "1.179": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.24": {
+      "status": "representative/uncertain",
+      "reason": "Representative Book of the Heavenly Cow witness in Seti I’s tomb KV17; other royal tomb witnesses exist.",
+      "reference": "https://thebanmappingproject.com/tombs/kv-17-sety-i",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.45Q": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.119E": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.143": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.85": {
+      "status": "findspot",
+      "reason": "Gezer calendar findspot.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.90": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.97": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.118A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.74": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.76": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.84": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.1": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Elkab",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q287705"
+    },
+    "2.2B": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q499019"
+    },
+    "3.93": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.118J": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.90": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.118": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.133": {
+      "status": "representative/uncertain",
+      "reason": "Multiple manuscript proveniences: Nineveh witnesses and the independently attested Dilbat witness BM 47449; not a single exclusive origin.",
+      "reference": [
+        "https://univerlag.uni-goettingen.de/bitstream/3/isbn-978-3-941875-11-1/1/GBAO4_haul.pdf",
+        "https://cdli.earth/P365303"
+      ],
+      "coordinateSource": [
+        "app/map/places.js (OpenBible.info, CC BY 4.0)",
+        "https://www.wikidata.org/wiki/Q1193666"
+      ]
+    },
+    "2.3": {
+      "status": "findspot",
+      "reason": "Two stelae explicitly named Memphis and Karnak in COS metadata.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/amenhotepii.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "2.95": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.133A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.139": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.96": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.113A": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/%C3%9C%C3%A7tepe%2C_Bismil",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q3675124"
+    },
+    "2.2A": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "2.138D": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.120": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.170": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "4.6E": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.138A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.76": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.45H": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.92B": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "1.45": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45I": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.87": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.45FF": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "4.79D": {
+      "status": "findspot",
+      "reason": "Taanach tablet excavations.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.1": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "2.82": {
+      "status": "findspot",
+      "reason": "Sefire treaty stelae.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575774"
+    },
+    "1.123": {
+      "status": "findspot",
+      "reason": "Emar ritual tablet corpus.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "2.49": {
+      "status": "findspot",
+      "reason": "Jerusalem epigraphic finds (Siloam, Royal Steward, Ketef Hinnom, Ophel).",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.61": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.53": {
+      "status": "findspot",
+      "reason": "Famine stela carved in situ on Sehel Island.",
+      "reference": "https://egymonuments.gov.eg/monuments/rock-inscriptions-of-sehel-island/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1476222"
+    },
+    "3.33": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.172": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "2.27": {
+      "status": "findspot",
+      "reason": "Deir Alla plaster inscription excavations.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q4166525"
+    },
+    "1.58": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.33": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.134A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.51": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.61": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.115B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.122": {
+      "status": "findspot",
+      "reason": "Emar ritual tablet corpus.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "2.5A": {
+      "status": "representative/uncertain",
+      "reason": "Representative surviving temple versions of the Qadesh poem / bulletin; not the battlefield.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/qadesh.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q134140"
+    },
+    "2.137": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "2.6": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.1B": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.61": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance: Aswan / Syene; not an archaeologically secure Elephantine find. Excavation/purchase context unresolved.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309598",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "2.134": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.142": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.7": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Jebel_Barkal",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q499019"
+    },
+    "2.34": {
+      "status": "findspot",
+      "reason": "Hadad-yithi bilingual statue findspot.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1149666"
+    },
+    "1.99": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.87A": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; archaeological discovery context is unspecified.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.48": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.132": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.149": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.19": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.41": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Aswan",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "1.148": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "4.62": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.123": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.169A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.29": {
+      "status": "findspot",
+      "reason": "Byblos royal dedicatory and sarcophagus inscriptions.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.2C": {
+      "status": "findspot",
+      "reason": "Armant stela of Thutmose III; geographic identity explicitly in title.",
+      "reference": "https://scholarlyeditions.brill.com/cso/list-of-texts/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q679056"
+    },
+    "3.87G": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.117C": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.38": {
+      "status": "representative/uncertain",
+      "reason": "Representative Sinuhe witness Berlin 10499 excavated beneath the Ramesseum; other witnesses exist.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/sources.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.117B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.71": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.41": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.63": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.73": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.32": {
+      "status": "findspot",
+      "reason": "Byblos royal dedicatory and sarcophagus inscriptions.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.47B": {
+      "status": "findspot",
+      "reason": "Kuntillet Ajrud inscriptions.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
+    },
+    "2.35": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Tell_Afis",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7697374"
+    },
+    "1.147": {
+      "status": "findspot",
+      "reason": "Adad-guppi stelae at Harran.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.68": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Hegra",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q27356"
+    },
+    "1.93": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.87B": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.40": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.69": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "4.81": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.47": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.42B": {
+      "status": "findspot",
+      "reason": "Lachish letters excavated in the gate complex.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.45B": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "4.84": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.92F": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "1.150": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.2": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.131": {
+      "status": "findspot",
+      "reason": "Hammurabi stele found at Susa, not Babylon.",
+      "reference": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.33": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.87C": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.84": {
+      "status": "findspot",
+      "reason": "Tell Hesban ostraca.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.105": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.87": {
+      "status": "findspot",
+      "reason": "Tell Dan excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.40": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.155": {
+      "status": "findspot",
+      "reason": "Gudea cylinders excavated at Tello / Girsu.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q853946"
+    },
+    "2.143": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.106": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.43K": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.92A": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.45A": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.92E": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.92G": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.9": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.21": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Karatepe",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1729026"
+    },
+    "2.39": {
+      "status": "findspot",
+      "reason": "Tell Dan excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.5": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.4A": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "2.4D": {
+      "status": "findspot",
+      "reason": "Seti I stelae excavated at Beth-shan.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.4E": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "4.58": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "2.55": {
+      "status": "findspot",
+      "reason": "Byblos royal dedicatory and sarcophagus inscriptions.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.56": {
+      "status": "findspot",
+      "reason": "Sidonian royal sarcophagi from the Sidon necropolis.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.11": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.47C": {
+      "status": "findspot",
+      "reason": "Kuntillet Ajrud inscriptions.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
+    },
+    "4.6B": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.4F": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "3.128": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.42": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.91": {
+      "status": "findspot",
+      "reason": "Exact RIH tablet and northern palace findspot in RSTI; Ugaritic language does not imply Ras Shamra.",
+      "reference": "https://ochre.lib.uchicago.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    "3.45BB": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.95": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.92": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.126": {
+      "status": "findspot",
+      "reason": "Emar ritual tablet corpus.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "1.124": {
+      "status": "findspot",
+      "reason": "Emar ritual tablet corpus.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "3.4": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.127": {
+      "status": "findspot",
+      "reason": "Nimrud wine ration records from Fort Shalmaneser.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thecity/fortshalmaneser/index.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.92D": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "1.182": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.106": {
+      "status": "findspot",
+      "reason": "Hippiatric tablets RS 17.120 / KTU 1.85; independently indexed as TUAT T2109.",
+      "reference": "app/tools/anet/tuat-sites-provenance.json#T2109",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.93": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.75": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.45D": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.153": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.45O": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.153": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school copies of law collections; not the seat of the named king.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "3.45M": {
+      "status": "findspot",
+      "reason": "RIH 78.3+30, Ras Ibn Hani archive.",
+      "reference": "https://www.wikidata.org/wiki/Q7288857",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    "3.45S": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.138": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.17A": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.154": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school copies of law collections; not the seat of the named king.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "2.130": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.152": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.121": {
+      "status": "findspot",
+      "reason": "Nuzi archive (JEN).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q584605"
+    },
+    "4.31F": {
+      "status": "findspot",
+      "reason": "Nuzi archive (JEN).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q584605"
+    },
+    "3.140": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.85": {
+      "status": "findspot",
+      "reason": "Tell Hesban ostraca.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.30": {
+      "status": "findspot",
+      "reason": "Zincirli / Samal inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1039186"
+    },
+    "2.133": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.162": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.181": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "4.83": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "1.43": {
+      "status": "representative/uncertain",
+      "reason": "Representative Eloquent Peasant witness Berlin 10499 from the Ramesseum; not exclusive origin of composition.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/library/mk.html",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.6C": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.56": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.57": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.83": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.48": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.17B": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "4.51": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.92C": {
+      "status": "findspot",
+      "reason": "EA archive findspot, not the sender’s city.",
+      "reference": "https://oracc.museum.upenn.edu/amac/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "3.45J": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.80": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.135": {
+      "status": "findspot",
+      "reason": "Sippar cylinder and Sun-god tablet excavations.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707"
+    },
+    "2.101B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.35": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.127": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.78": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "4.42": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.59": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance; purchase, excavation/purchase or unspecified acquisition, not a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.122B": {
+      "status": "representative/uncertain",
+      "reason": "Borsippa ziggurat building inscription; representative monument provenance, not royal origin.",
+      "reference": "https://oracc.museum.upenn.edu/babcity/bibliographybysite/borsippa/index.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q625134"
+    },
+    "2.53": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Khirbet_Beit_Lei",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1740641"
+    },
+    "2.47A": {
+      "status": "findspot",
+      "reason": "Kuntillet Ajrud inscriptions.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
+    },
+    "2.52": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Khirbet_el-Qom",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q4132286"
+    },
+    "3.50": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; archaeological discovery context is unspecified.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.116": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.53": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.45": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Petra",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5788"
+    },
+    "1.19": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.20": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45DD": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.113I": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.87K": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.117": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.12": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.36": {
+      "status": "findspot",
+      "reason": "Zincirli / Samal inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1039186"
+    },
+    "3.46": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.89": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.34": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.36": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.127": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "2.129": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "2.142": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.66": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.42": {
+      "status": "findspot",
+      "reason": "Ekron dedication excavated at Tel Miqne.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.83": {
+      "status": "findspot",
+      "reason": "Jerusalem epigraphic finds (Siloam, Royal Steward, Ketef Hinnom, Ophel).",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.44": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.94": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.3": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.171": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.32": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45F": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.96": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.16": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.23": {
+      "status": "findspot",
+      "reason": "Mesha stele findspot.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.166": {
+      "status": "representative/uncertain",
+      "reason": "Principal excavation manuscript tradition of the Ur lament.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.130": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.55": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.32A": {
+      "status": "findspot",
+      "reason": "Explicit Nineveh ritual tablet provenance.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.87I": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "4.60": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "4.54": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.86": {
+      "status": "findspot",
+      "reason": "Jerusalem epigraphic finds (Siloam, Royal Steward, Ketef Hinnom, Ophel).",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.100": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.113C": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.113D": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.113E": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.18": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.99A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.59": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45EE": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.54": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.72": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.64": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.65": {
+      "status": "representative/uncertain",
+      "reason": "Hittite ritual manuscript tradition; Ishtar of Nineveh in the title is not the tablet findspot.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.128": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "3.119": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.37": {
+      "status": "findspot",
+      "reason": "Zincirli / Samal inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1039186"
+    },
+    "3.116": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.85": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.125": {
+      "status": "findspot",
+      "reason": "Emar ritual tablet corpus.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1196243"
+    },
+    "1.183": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "3.45X": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.154": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.25": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.47D": {
+      "status": "findspot",
+      "reason": "Kuntillet Ajrud inscriptions.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1399030"
+    },
+    "2.4B": {
+      "status": "findspot",
+      "reason": "Seti I stelae excavated at Beth-shan.",
+      "reference": "https://www.penn.museum/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.79B": {
+      "status": "findspot",
+      "reason": "Taanach tablet excavations.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.4C": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "3.42C": {
+      "status": "findspot",
+      "reason": "Lachish letters excavated in the gate complex.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.43F": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.110": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.43A": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.86": {
+      "status": "findspot",
+      "reason": "EA 333 excavated at Tell el-Hesi, not Amarna.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q2067518"
+    },
+    "2.117A": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.5B": {
+      "status": "representative/uncertain",
+      "reason": "Representative surviving temple versions of the Qadesh poem / bulletin; not the battlefield.",
+      "reference": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/qadesh.html",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q134140"
+    },
+    "4.79A": {
+      "status": "findspot",
+      "reason": "Taanach tablet excavations.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.77": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.84": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.120": {
+      "status": "findspot",
+      "reason": "Hazor excavation tablet.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.163": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.79C": {
+      "status": "findspot",
+      "reason": "Taanach tablet excavations.",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.114E": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.178": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "2.123A": {
+      "status": "findspot",
+      "reason": "Sippar cylinder and Sun-god tablet excavations.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707"
+    },
+    "4.6D": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.169B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.97": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.38": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.43B": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.88": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.74": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.46": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45LL": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.17": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.141": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.42A": {
+      "status": "findspot",
+      "reason": "Lachish letters excavated in the gate complex.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.151": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.38": {
+      "status": "findspot",
+      "reason": "Zincirli / Samal inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1039186"
+    },
+    "4.52": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.113": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.115": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.56": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.146": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.42F": {
+      "status": "findspot",
+      "reason": "Lachish letters excavated in the gate complex.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.4G": {
+      "status": "findspot",
+      "reason": "Karnak temple wall inscriptions.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q522862"
+    },
+    "3.45HH": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.43J": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.152": {
+      "status": "representative/uncertain",
+      "reason": "Representative first-millennium library witnesses; composition and other copies may originate elsewhere.",
+      "reference": "https://oracc.museum.upenn.edu/asbp/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.68": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.70": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.37": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.45T": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.58": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Pyrgi",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q1724661"
+    },
+    "1.136": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.31": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.136": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "4.72": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "4.67": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.87H": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "1.137": {
+      "status": "representative/uncertain",
+      "reason": "Representative BM 92502 chronicle; CDLI says Sippar with a question mark (TUAT T1156).",
+      "reference": "https://cdli.earth/P479383",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q619707"
+    },
+    "3.45NN": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "2.54": {
+      "status": "findspot",
+      "reason": "Jerusalem epigraphic finds (Siloam, Royal Steward, Ketef Hinnom, Ophel).",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.144": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.145": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.139": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.57": {
+      "status": "findspot",
+      "reason": "Sidonian royal sarcophagi from the Sidon necropolis.",
+      "reference": "https://collections.louvre.fr/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.167": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.140B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.43L": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.119A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.88": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.50": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.24": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Amman_Citadel",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q3157009"
+    },
+    "2.116": {
+      "status": "findspot",
+      "reason": "Pazarcik boundary stela; place of the monument, not Assyrian royal residence.",
+      "reference": "https://en.wikipedia.org/wiki/Pazarc%C4%B1k_Stele",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7156958"
+    },
+    "3.101A": {
+      "status": "findspot",
+      "reason": "Alalakh archive / Idrimi statue.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1939-0613-101",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q575249"
+    },
+    "4.66": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "4.53": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "3.45KK": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.43C": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.113F": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.113G": {
+      "status": "findspot",
+      "reason": "Assur inscription / tablet archive.",
+      "reference": "https://oracc.museum.upenn.edu/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.113H": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.114F": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Tell_al-Rimah",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q195286"
+    },
+    "1.138": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.134": {
+      "status": "representative/uncertain",
+      "reason": "Representative Seleucid king-list witness BM 35603 from Babylon (CDLI record linked by TUAT T1153); not all witnesses.",
+      "reference": "https://cdli.earth/P257548",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.135": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.117F": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.117D": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.97": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.98": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.118D": {
+      "status": "findspot",
+      "reason": "Nimrud palace inscriptions, ivories and treaty tablets.",
+      "reference": "https://oracc.museum.upenn.edu/nimrud/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.139C": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.122": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.102B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.60": {
+      "status": "findspot",
+      "reason": "Saqqara / Memphis Serapeum inscription findspots.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q192134"
+    },
+    "3.87E": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.119B": {
+      "status": "findspot",
+      "reason": "Sennacherib palace reliefs / Nineveh royal prisms.",
+      "reference": "https://oracc.museum.upenn.edu/rinap/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "2.115A": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Til_Barsip",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q176458"
+    },
+    "2.114B": {
+      "status": "findspot",
+      "reason": "Pazarcik boundary stela; place of the monument, not Assyrian royal residence.",
+      "reference": "https://en.wikipedia.org/wiki/Pazarc%C4%B1k_Stele",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q7156958"
+    },
+    "2.119C": {
+      "status": "findspot",
+      "reason": "Sennacherib palace reliefs / Nineveh royal prisms.",
+      "reference": "https://oracc.museum.upenn.edu/rinap/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "4.41": {
+      "status": "findspot",
+      "reason": "Sennacherib palace reliefs / Nineveh royal prisms.",
+      "reference": "https://oracc.museum.upenn.edu/rinap/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.95": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.111": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.66": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.117E": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.52": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.28": {
+      "status": "findspot",
+      "reason": "Jerusalem epigraphic finds (Siloam, Royal Steward, Ketef Hinnom, Ophel).",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.115": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.43I": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.62": {
+      "status": "findspot",
+      "reason": "Saqqara / Memphis Serapeum inscription findspots.",
+      "reference": "https://www.wikidata.org/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q192134"
+    },
+    "3.45AA": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.89": {
+      "status": "findspot",
+      "reason": "4QPrNab manuscript from Qumran Cave 4.",
+      "reference": "https://www.deadseascrolls.org.il/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q223399"
+    },
+    "3.66": {
+      "status": "representative/uncertain",
+      "reason": "Exact witness TAD B2.9, Cairo JE 37111; museum ancient provenance Elephantine, acquisition context unspecified.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=308131",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "2.51B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.51C": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.77": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Aswan / Syene; acquisition does not establish a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309572",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "3.70": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Elephantine; acquisition is purchase or excavation/purchase, not a securely documented excavation.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.45CC": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "4.74": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "1.57": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "1.31": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.36": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.23": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.177": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.47": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.28": {
+      "status": "findspot",
+      "reason": "Hymn in the tomb of Ay at Amarna.",
+      "reference": "https://www.amarnaproject.com/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q5736"
+    },
+    "2.107B": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.29": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.45P": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "3.43M": {
+      "status": "findspot",
+      "reason": "Arad ostraca excavations.",
+      "reference": "https://www.imj.org.il/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.10": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.55": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "3.45OO": {
+      "status": "findspot",
+      "reason": "Ras Shamra archive / Ugaritic text corpus.",
+      "reference": "https://oracc.museum.upenn.edu/ugarit/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q191369"
+    },
+    "1.176": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.169C": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.11": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.174": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "1.185": {
+      "status": "representative/uncertain",
+      "reason": "Representative Old Babylonian school manuscript corpus; multiple witnesses exist.",
+      "reference": "https://etcsl.orinst.ox.ac.uk/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q188395"
+    },
+    "3.60": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance: Aswan / Syene; not an archaeologically secure Elephantine find. Excavation/purchase context unresolved.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309596",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "2.94": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "3.58": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.30": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.44": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.49": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.51": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.52": {
+      "status": "representative/uncertain",
+      "reason": "Theban excavation / manuscript provenance; representative where multiple witnesses exist.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.128": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.50": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.73": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "2.118I": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "1.164": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.124": {
+      "status": "findspot",
+      "reason": "Cyrus Cylinder excavated at Babylon.",
+      "reference": "https://www.britishmuseum.org/collection/object/W_1880-0617-1941",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "1.21": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.43": {
+      "status": "findspot",
+      "reason": "Named monument / excavation findspot; not inferred from the ruler’s territorial origin.",
+      "reference": "https://en.wikipedia.org/wiki/Avdat",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q791665"
+    },
+    "3.87D": {
+      "status": "findspot",
+      "reason": "Elephantine Aramaic papyrus / ostracon archive.",
+      "reference": "https://elephantine.smb.museum/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q284009"
+    },
+    "3.62": {
+      "status": "representative/uncertain",
+      "reason": "Museum catalogue ancient provenance Aswan / Syene; acquisition does not establish a secure excavation findspot.",
+      "reference": "https://elephantine.smb.museum/objects/object.php?o=309595",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q29888"
+    },
+    "1.80": {
+      "status": "representative/uncertain",
+      "reason": "Principal Hittite manuscript archive; representative provenance, not necessarily every witness.",
+      "reference": "https://www.hethport.uni-wuerzburg.de/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q181007"
+    },
+    "2.119D": {
+      "status": "representative/uncertain",
+      "reason": "RINAP Sennacherib 1015 (Azekah inscription): catalogue gives probably Nineveh/Kuyunjik.",
+      "reference": "https://oracc.museum.upenn.edu/rinap/downloads/Grayson_Novotny_RINAP_3_2.pdf",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.42E": {
+      "status": "findspot",
+      "reason": "Lachish letters excavated in the gate complex.",
+      "reference": "https://www.britishmuseum.org/",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    },
+    "3.118": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "4.71": {
+      "status": "findspot",
+      "reason": "Mari palace archives (ARM / A. / M. tablets).",
+      "reference": "https://www.cdli.ucla.edu/",
+      "coordinateSource": "https://www.wikidata.org/wiki/Q244762"
+    },
+    "2.102A": {
+      "status": "unresolved",
+      "reason": "No defensible findspot assigned; not inferred from a person or place mentioned in the text."
+    },
+    "2.123B": {
+      "status": "findspot",
+      "reason": "Elugalgalgasisa cylinder inscription, including BM 91128, excavated at Ur; RINBE Nabonidus 32 ex.4.",
+      "reference": "https://cdli.earth/artifacts/386348",
+      "coordinateSource": "app/map/places.js (OpenBible.info, CC BY 4.0)"
+    }
+  }
+}

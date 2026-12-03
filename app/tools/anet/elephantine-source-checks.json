@@ -1,0 +1,405 @@
+{
+  "policy": "Only factual inventory identifiers and provenance metadata from the TEI header; no editions, translations or descriptive text copied. Composition locations are never treated as findspots. Object pages declare CC BY-NC-SA 4.0; TEI files have separate licensing.",
+  "records": {
+    "100463": {
+      "inventory": "Pap. Berlin P. 13464",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100463.tei.xml",
+      "sha256": "3d2653a1e02c0d6676fccd1bdefdd14b7212e46d73c5b265b0341f1ca150fa8f",
+      "cos": [
+        "3.46"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308138": {
+      "inventory": "Pap. Cairo EM JdE 43471",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308138.tei.xml",
+      "sha256": "d9fc0527ee5af13069907f825d23752f4311d7d3f4ab3e6c62d896f2571a3ebf",
+      "cos": [
+        "3.47"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308139": {
+      "inventory": "Pap. Cairo EM JdE 43472",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308139.tei.xml",
+      "sha256": "8ba8acd9d274104ea60984abb19bf9f0bb35c1a45475fea3e7df4c4c6f03f023",
+      "cos": [
+        "3.48"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308314": {
+      "inventory": "Pap. Strasbourg, BibNat O. gr.-dem. P. aram. 2",
+      "provenance": [
+        {
+          "type": "(unknown)",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308314.tei.xml",
+      "sha256": "10a0df35118b6744c089cade34f8e08843d464cb0b8768fe13ff15bfcaba95e7",
+      "cos": [
+        "3.50"
+      ],
+      "checked": "2026-12-02"
+    },
+    "100282": {
+      "inventory": "Pap. Berlin P. 13495",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100282.tei.xml",
+      "sha256": "aa074e21ccfd2c6ba1c66d31efac90ef6c97bea8008f232cb3e676158587271a",
+      "cos": [
+        "3.51"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308135": {
+      "inventory": "Pap. Cairo EM JdE 43467",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308135.tei.xml",
+      "sha256": "a9a28a111d193fdfdb9e499539697b8fac70dfc5d1faef03e3a28e0e2a34d97e",
+      "cos": [
+        "3.53"
+      ],
+      "checked": "2026-12-02"
+    },
+    "309596": {
+      "inventory": "Pap. Cairo EM JdE 37107",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Aswan / Syene",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309596.tei.xml",
+      "sha256": "9468ee341d5e3bc79e5da8399a04dd5691ae6ba81153ee3d2e765670037eb38a",
+      "cos": [
+        "3.60"
+      ],
+      "checked": "2026-12-02"
+    },
+    "309598": {
+      "inventory": "Pap. Cairo EM JdE 37114",
+      "provenance": [
+        {
+          "type": "excavation or purchase",
+          "place": "Aswan / Syene",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309598.tei.xml",
+      "sha256": "e95416335e30f127952cd62567ff28de7a046e5a0789cec6fafca8338e4da3bc",
+      "cos": [
+        "3.61"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308118": {
+      "inventory": "Pap. New York, Brooklyn Museum 47.218.152",
+      "provenance": [
+        {
+          "type": "excavation or purchase",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308118.tei.xml",
+      "sha256": "dea2f7d842ac77c5449750ea765e3f6e204487c6e59f0f84e19c9ea9e93a19a9",
+      "cos": [
+        "3.70"
+      ],
+      "checked": "2026-12-02"
+    },
+    "307764": {
+      "inventory": "Pap. New York, Brooklyn Museum 47.218.90a-b",
+      "provenance": [
+        {
+          "type": "purchase",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307764.tei.xml",
+      "sha256": "4b0d1ec2bcee93771f2b7075a90b40ee305f06f8837aa3468c44091ff5739903",
+      "cos": [
+        "3.74"
+      ],
+      "checked": "2026-12-02"
+    },
+    "307816": {
+      "inventory": "Ostr. Oxford Bodl. Aram. Inscr. 7",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307816.tei.xml",
+      "sha256": "0319ec3f6c9d5fe2a2550aa107778d9247f8e7aa034fdaa26c1ceb100e1aba1b",
+      "cos": [
+        "3.87A"
+      ],
+      "checked": "2026-12-02"
+    },
+    "313053": {
+      "inventory": "Ostr. Paris, AIBL Clermont-Ganneau no. 169",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313053.tei.xml",
+      "sha256": "e286137c29500f916a1588d4e87cfc7f74eb54d85742d734337c7401cd923909",
+      "cos": [
+        "3.87H"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308109": {
+      "inventory": "Ostr. Cairo EM JdE 49624",
+      "provenance": [
+        {
+          "type": "excavation or purchase",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308109.tei.xml",
+      "sha256": "0f5a2bbda10af47a8c75b3c4c471c08a6ad4b3e26837482dea399bfc3c7c033e",
+      "cos": [
+        "3.87J"
+      ],
+      "checked": "2026-12-02"
+    },
+    "100735": {
+      "inventory": "Pap. Berlin P. 13497",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_100735.tei.xml",
+      "sha256": "a51ecde58329e070e69d2667c4a73e041ea61e1629ed65aa3d04b028fe57961f",
+      "cos": [
+        "3.52"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308180": {
+      "inventory": "Pap. Oxford Bodl. Gr. Inscr. Ms. Heb. b. 19 (P) (b)",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308180.tei.xml",
+      "sha256": "9244ff679e37f6a8384c421f010eb5a309fa570df53d349de90327f3ca2471d0",
+      "cos": [
+        "3.59"
+      ],
+      "checked": "2026-12-02"
+    },
+    "309595": {
+      "inventory": "Pap. Cairo EM JdE 37106",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Aswan / Syene",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309595.tei.xml",
+      "sha256": "eaa9ed95d30d66c8f667e60734a52f7666f314b98ab25788d22ac99702ea3ca6",
+      "cos": [
+        "3.62"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308130": {
+      "inventory": "Pap. Cairo EM JdE 37110",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308130.tei.xml",
+      "sha256": "f3fd64c15f2b4532ada1d550eadf5987e14e15a1d55e9c3ef8d864428670375f",
+      "cos": [
+        "3.63"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308131": {
+      "inventory": "Pap. Cairo EM JdE 37111",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308131.tei.xml",
+      "sha256": "6328249481cfae869d5f3ed3117d5842dca73ba368f42bd3433e84c82e32f8e9",
+      "cos": [
+        "3.66"
+      ],
+      "checked": "2026-12-02"
+    },
+    "309572": {
+      "inventory": "Pap. New York, Brooklyn Museum 47.218.96a-b",
+      "provenance": [
+        {
+          "type": "excavation or purchase",
+          "place": "Aswan / Syene",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_309572.tei.xml",
+      "sha256": "e7b7a7f87c775a2349fbf5c78ef95a4962adc4988f3f6e5f0d8b74a546735082",
+      "cos": [
+        "3.77"
+      ],
+      "checked": "2026-12-02"
+    },
+    "307766": {
+      "inventory": "Pap. New York, Brooklyn Museum 47.218.94",
+      "provenance": [
+        {
+          "type": null,
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_307766.tei.xml",
+      "sha256": "f1c4dfb5fb6ed4d55b447f53eb1d926e0c3dbedd20c73eff5b7e727dbb421399",
+      "cos": [
+        "3.80"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308106": {
+      "inventory": "Ostr. Cairo EM JdE 43464 b",
+      "provenance": [
+        {
+          "type": "excavation or purchase",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308106.tei.xml",
+      "sha256": "44798579e0a1246b10c481359e76c9cc7a7c913bb164704524026f6c01cdb73f",
+      "cos": [
+        "3.87B"
+      ],
+      "checked": "2026-12-02"
+    },
+    "312954": {
+      "inventory": "Ostr. Paris, AIBL CIS, Clermont-Ganneau no. 70",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_312954.tei.xml",
+      "sha256": "afc085eff9481c8c270c06a471119f3df9c20f0e9dbd210f207902a6004b7458",
+      "cos": [
+        "3.87C"
+      ],
+      "checked": "2026-12-02"
+    },
+    "313161": {
+      "inventory": "Ostr. Paris, AIBL CIS Clermont-Ganneau no. 277",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313161.tei.xml",
+      "sha256": "085f480ade98a05856f9e46cfbdbf3b31aaa05f3bdd7a90999b392da9362fa84",
+      "cos": [
+        "3.87E"
+      ],
+      "checked": "2026-12-02"
+    },
+    "313036": {
+      "inventory": "Ostr. Paris, AIBL Clermont-Ganneau no. 152",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": null
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_313036.tei.xml",
+      "sha256": "1efc6179282d780e06852aa72eeaeece9b38d790d0f5476555e7d9ea5ab0a421",
+      "cos": [
+        "3.87G"
+      ],
+      "checked": "2026-12-02"
+    },
+    "308129": {
+      "inventory": "Pap. Cairo EM JdE 37109",
+      "provenance": [
+        {
+          "type": "archaeological excavation",
+          "place": "Elephantine",
+          "certainty": "high"
+        }
+      ],
+      "source": "https://p612399.webspaceconfig.de/xml/elephantine_erc_db_308129.tei.xml",
+      "sha256": "03692dce1959ff66b17ca04b5a3af620496e33db703d2a27a2eb2d516e899d96",
+      "tuat": [
+        "T0084"
+      ],
+      "checked": "2026-12-02"
+    }
+  }
+}

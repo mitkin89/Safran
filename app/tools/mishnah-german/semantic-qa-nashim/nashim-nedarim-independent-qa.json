@@ -1,0 +1,89 @@
+{
+  "reviewedOn": "2026-12-02",
+  "reviewer": "Codex independent semantic QA",
+  "target": "app/tools/mishnah-german/context-review-nashim-nedarim-10-11.json",
+  "scope": "Read all 19 uncertain groups in their whole German clauses against actual app/mishnah-textcrit/mishnah-nedarim.js K words and raw TEI, and actual app/mishnah-german/mishnah-nedarim.js. Additional complete-clause checks in 11:3 and 11:6. No source or review-file edits; no apply, commit or push.",
+  "uncertainGroupInventory": {
+    "10:5": 2,
+    "11:4": 2,
+    "11:8": 3,
+    "11:9": 2,
+    "11:10": 2,
+    "11:11": 8,
+    "total": 19
+  },
+  "findings": [
+    {
+      "severity": "classification_correction",
+      "refs": ["11:11"],
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [0, 1, 2, 10, 11, 12],
+      "affectedUncertainGroups": 6,
+      "evidence": "Raw TEI writes קונס שני נהנת לאבה ולאביך ... שני נהנת לך with no אי add. That diplomatic fact is correctly preserved. It does not establish missing prohibitory force: an initial Konam formula can prohibit the benefit denoted by a formally positive relative clause. Internal control 11:3 has קונס כהנים ולווים נהנים לי and later כהנים אלו ולויים אלו נהנים לי, also with no local negative particle, yet the existing review correctly treats both German negative phrasings as Konam idiom. The second conditional in 11:11 inherits the initial Konam formula. שני can remain the exact transmitted contracted/defective relative-plus-first-person form without inserting a source א or אי.",
+      "recommendation": "Do not call this a German-versus-K negation difference or withhold ordinary anchors merely because no אי is written. Prefer ordinary anchors for dass ich / DASS ICH and the benefit formulas, with a note preserving שני and explaining the German negative expression of Konam prohibition. No source emendation and no opposite legal claim are required."
+    },
+    {
+      "severity": "interpretation_caution",
+      "refs": ["11:11"],
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [3],
+      "affectedUncertainGroups": 2,
+      "evidence": "Raw TEI has לאבה, not an overwritten/added possessive form. The clause pairs this father expression with ולאביך and later explicitly repeats על פי אבא ועל פי אביך. That parallel and the first-person woman's vow identify the same own-father/addressee-father relationship that German makes explicit as meinem/deinem Vater. A final ה versus the common אבא spelling does not itself prove another person or a contradictory possessive.",
+      "recommendation": "Retain an exact-spelling note if expansion is uncertain, but avoid presenting German mein as a demonstrated person difference. A contextual father anchor [3] with a spelling qualification is defensible; uncertainty should concern the spelling/expansion, not a supposed different relative."
+    },
+    {
+      "severity": "interpretation_caution",
+      "refs": ["10:5"],
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [0, 1, 2, 3, 4, 5, 6, 7],
+      "affectedUncertainGroups": 2,
+      "evidence": "K/raw TEI has בוגרת וששהת שנים עשר חודש ואלמנה שלושים יום with no relevant correction. The extra coordination ו before ששהת is real, but it does not by itself conclusively determine two independent legal classes; the opening is elliptical, and the widow's thirty-day waiting predicate is also elliptical. Both German clauses give the same twelve-month and thirty-day quantities. The current uncertain German group specifically contains thirty days plus the shared waiting predicate, whose lexical content is present at [1,6,7]. Goldschmidt's note says twelve months although that marked German group is DREISSIG TAGEZUGEBRACHT HAT.",
+      "recommendation": "Preserve the coordination observation as interpretive uncertainty in the row note. Do not claim a proven category/legal difference from the vav alone. The thirty-day group itself can take ordinary [1,6,7] as an elliptical predicate-and-duration rendering; if uncertainty remains, locate it at the adult/waiting-category relation and describe it consistently."
+    },
+    {
+      "severity": "interpretation_caution",
+      "refs": ["11:8"],
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [0, 1, 2],
+      "affectedUncertainGroups": 3,
+      "evidence": "Actual K/raw TEI writes המודר הנייה מחתנו, with no deleted active verb or corrective pointing to substitute. A literal passive reading motivates the existing caution. However, the same whole source clause immediately has the father give money to his daughter subject to her husband having no authority over it. That consequence is precisely the German recipient-restriction setting. Reading only the opening passive form as establishing an opposite legal direction ignores the constraint supplied by the rest of the clause.",
+      "recommendation": "A qualified candidate may remain for the literal morphology, but describe this as an opening-form/interpretation issue within an otherwise shared legal setting. Do not report a proven different legal actor or opposite prohibition solely from the isolated passive form. Do not alter המודר to a standard-looking active form."
+    },
+    {
+      "severity": "interpretation_caution",
+      "refs": ["11:9"],
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [27, 28],
+      "affectedUncertainGroups": 2,
+      "evidence": "Raw TEI really has והיפר לה after the active margin-restored נדרה והיא ברשות הבעל. German recasts that subordinate fulfilled-annulment setup as a general power statement so kann er es ihr aufheben, then its example concludes that the vow is annulled even if she becomes widowed/divorced before the delayed effect. K likewise concludes הרי זה מופר. Thus literal tense/modal packaging differs, while both whole examples preserve the same operative result.",
+      "recommendation": "Do not infer a competing annulment rule. Ordinary [27,28] with a note explaining the German legal paraphrase is defensible. If retained as uncertain, qualify only the past-action versus authority paraphrase; the uncertainty does not establish legal opposition."
+    }
+  ],
+  "confirmedSubstantiveObservations": [
+    {
+      "ref": "11:4",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [10, 11, 12],
+      "affectedUncertainGroups": 2,
+      "evidence": "Raw TEI explicitly writes ועל פי אחיי, with double yod and no correction at that noun. German singular meinen Bruder / MEINEN BRUDER is less explicit in number. Existing lexical-number caution is supported. It need not imply a different general legal principle; the neighboring אחיך alone is number-ambiguous without points."
+    },
+    {
+      "ref": "11:10",
+      "versions": ["hoffmann", "goldschmidt"],
+      "indices": [41, 42, 43],
+      "affectedUncertainGroups": 2,
+      "evidence": "Raw TEI line 15 unambiguously writes ר' מאיר או', with no name correction. Both German versions name Jehuda. This is a genuine speaker-name difference; retain the uncertainty and do not normalize K to Jehuda."
+    }
+  ],
+  "additionalSafeChecks": [
+    {
+      "ref": "11:3",
+      "evidence": "Initial K ש + implied-pointing add אי + ני is genuinely negative and correctly linked. In the later priest/Levite clauses, positive נהנים לי lies under Konam and German negative wording correctly states the prohibition; this provides the local idiom control for 11:11. K ובהבקר [14] is active and not deleted; both German texts omit ownerless property after the three agricultural gifts, correctly documented as unrendered."
+    },
+    {
+      "ref": "11:6",
+      "evidence": "Raw TEI deletes אלו after תאינים וענבים; German diese / DIESE is correctly given no active K index. The first and later ש + אי/איני formulas have genuine active implied/marginal supplements. Active corrected כולן and the entire margin-added וענב שאיני טועמת support one combined vow versus two separate vows. אינו מופר עד שיפר אף לענבים is correctly rendered not annulled until the grapes are also annulled; no negation-scope reversal found."
+    }
+  ],
+  "limitations": "Focused independent semantic audit of all uncertain groups and the requested control clauses, not a second alignment of every confirmed group. No outside dictionary, standard-text substitution or facsimile inspection. Only this QA artifact was written."
+}
