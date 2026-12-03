@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -39,7 +39,7 @@ function create(host) {
     return (sites.length?siteSources(cosIds,tuIds):'')+readLinks(cosIds,tuIds);
   }
   // Lesetexte unter den Nachweisen: nur Links, die zu einem bestimmten Text führen (Übersetzung bzw. Umschrift), als eigener Knopf 📖
-  const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/.*\/tr\d+\.htm/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
+  const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/(.*\/tr\d+\.htm|proverbs\/t\.[\d.]+\.html)/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
     [/^https:\/\/elephantine\.smb\.museum\/objects\/object\.php\?o=\d+/,'Elephantine','Umschrift und Übersetzung (Elephantine-Datenbank, Berlin)'],[/^https:\/\/cdli\.earth\/artifacts\/\d+/,'CDLI','Umschrift (CDLI), selten mit Übersetzung'],[/^https:\/\/tla\.digital\//,'TLA','Text im Thesaurus Linguae Aegyptiae']];
   // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
   const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
@@ -60,10 +60,14 @@ function create(host) {
     const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
     const cand=[];for(const id of cosIds)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
     for(const entry of entries)for(const link of entry.links)cand.push(link);
+    // Frei lesbare Ausgaben aus anet-reads.js: ETCSL/Oracc laufen durch die gemeinsame Erkennung, alle anderen bekommen ihren Kurznamen
+    const extra=[];for(const id of cosIds)for(const [short,ed,where,lang,url] of (window.ANET_READS||{})[id]||[]){const label=[ed,where].filter(Boolean).join(' · ');if(READ.some(([re])=>re.test(window.AnetExternal.current(url))))cand.push({url,label});else extra.push([short,label,lang,url]);}
     const seen=new Set(),hits=[],out=[];
     for(const link of cand){const url=window.AnetExternal.current(link.url),r=READ.find(([re])=>re.test(url));if(!r)continue;if(seen.has(url))continue;seen.add(url);hits.push([r,url,link.label]);}
     for(const [r,url,label] of hits){const same=hits.filter(h=>h[0]===r).length>1,sub=same?String(label).split(' · ').filter(x=>x&&!/^CDLI|^Oracc|^ETCSL|^P\d{6}$|—/.test(x))[0]||'':'';
       out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+label)+'">📖 '+esc(r[1])+(sub?' '+esc(sub):'')+'</a>');}
+    const xseen=new Set();for(const [short,label,lang,url] of extra){if(xseen.has(url)||!window.AnetExternal.allowed(url))continue;xseen.add(url);
+      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(lang==='Deutsch'?'Deutsche Übersetzung':lang==='Englisch'?'Englische Übersetzung':'Übersetzung')+' · '+label)+'">📖 '+esc(short)+'</a>');}
     for(const id of cosIds)out.push(...ownReads(id));
     return out.length?' '+out.join(' '):'';
   }
