@@ -10,6 +10,11 @@ module.exports=async({js,waitFor,book,win})=>{
  for(let i=0;i<12;i++){const rel=await js("[...document.querySelectorAll('#verList input:checked')].find(c=>!c.dataset.rel.includes('pointing read from the manuscript images'))?.dataset.rel");if(!rel)break;await js(`{const c=[...document.querySelectorAll('#verList input')].find(c=>c.dataset.rel===${JSON.stringify(rel)});c.click();}`);await waitFor("document.querySelector('#rOut .mgi-grid .mgi-piece')",'single Hebrew interlinear edition');}
  assert(await js("document.querySelectorAll('#rOut .mgi-grid .mgi-label').length>=2"));
  assert(await js("![...document.querySelectorAll('#verList input')].some(c=>/Be.eri/i.test(c.dataset.rel))"),'no Be’eri reading edition');
+ const attribution='.mgi-grid[data-mgi-ref="1:1"] .mgi-piece[data-mgi-version="hoffmann"][data-mgi-display-he="14"].mgi-addition';
+ assert(await js(`{const a=document.querySelector('${attribution}');a?.textContent==='(Dies sind die)'&&!a.hasAttribute('data-mgi-he')&&a.closest('.mgi-cell').querySelector('[data-mgi-he="14,15"]')?.textContent==='Worte des'}`),'The parenthesis is displayed with the attribution to Eliezer');
+ await js(`document.querySelector('${attribution}').click()`);
+ await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear')?.textContent.includes('(Dies sind die)')",'attribution addition in the Kaufmann word card');
+ await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
  const readingCell='.cell[data-rel*="pointing read from the manuscript images"]';
  const firstReadingWord='#rOut .row[data-l="1"] '+readingCell+' [data-vocalized-word="1:1|1"]';
  await waitFor(`document.querySelector('${firstReadingWord}')?.closest('.mhw')||document.querySelector('${firstReadingWord} .mhw')`,'image-based Kaufmann word');

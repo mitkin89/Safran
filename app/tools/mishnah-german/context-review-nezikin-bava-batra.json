@@ -2727,7 +2727,8 @@
         {
           "de": "[VON JEDEM]",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 9
         },
         {
           "de": "WIRD ANGENOMMEN,",
@@ -2827,7 +2828,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 22
         },
         {
           "de": "ABER",
@@ -4036,7 +4038,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 28
         },
         {
           "de": "neun",
@@ -4334,7 +4337,8 @@
         {
           "de": "[Dies ist die Regel: Alles, bei dem, wenn es geteilt wird, (jedem Teile) der (vorige) Name bleibt, muss man teilen lassen; das, wobei (dies) nicht (der Fall ist), braucht man nicht teilen zu lassen].",
           "he": [],
-          "note": "Die eingeklammerte allgemeine Regel zur Erhaltung des bisherigen Namens bei der Teilung steht in der deutschen Quelle zusätzlich. Kaufmann fährt nach וכדי לזה mit אמתי fort."
+          "note": "Die eingeklammerte allgemeine Regel zur Erhaltung des bisherigen Namens bei der Teilung steht in der deutschen Quelle zusätzlich. Kaufmann fährt nach וכדי לזה mit אמתי fort.",
+          "displayAt": null
         },
         {
           "de": "Wann",
@@ -5004,7 +5008,8 @@
         {
           "de": "DIE REGEL HIERBEI IST: WENN NACH DER TEILUNG DER NAME BEIBEHALTEN WIRD, SO TEILEN SIE, WENN ABER NICHT, SO BRAUCHEN SIE NICHT ZU TEILEN.",
           "he": [],
-          "note": "Die deutsche Regel über die Fortdauer des bisherigen Namens fehlt zwischen וכדי לזה und אמתי im zugrunde gelegten Kaufmann-Text."
+          "note": "Die deutsche Regel über die Fortdauer des bisherigen Namens fehlt zwischen וכדי לזה und אמתי im zugrunde gelegten Kaufmann-Text.",
+          "displayAt": null
         },
         {
           "de": "DIES",
@@ -6913,7 +6918,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "MUSS MAN",
@@ -8627,7 +8633,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "mache",
@@ -9663,7 +9670,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 24
         },
         {
           "de": "BEIDEN",
@@ -9848,7 +9856,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 23
         },
         {
           "de": "haut man",
@@ -9923,7 +9932,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 30
         },
         {
           "de": "haut man",
@@ -9999,7 +10009,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 38
         },
         {
           "de": "haut man",
@@ -10217,7 +10228,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 23
         },
         {
           "de": "FÄLLE MAN",
@@ -10275,7 +10287,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 30
         },
         {
           "de": "FÄLLE MAN",
@@ -10325,7 +10338,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 38
         },
         {
           "de": "FÄLLE MAN",
@@ -10449,7 +10463,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "darf",
@@ -11664,7 +11679,8 @@
         {
           "de": "(dies gilt)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 12
         },
         {
           "de": "sowohl",
@@ -11717,7 +11733,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "haut man",
@@ -11950,7 +11967,8 @@
         {
           "de": "denn",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 46
         },
         {
           "de": "jener",
@@ -12154,7 +12172,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "FÄLLE",
@@ -12755,7 +12774,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 44
         },
         {
           "de": "darf er",
@@ -13162,7 +13182,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 44
         },
         {
           "de": "DARF ER",
@@ -13850,12 +13871,14 @@
         {
           "de": "(Nur so viel, dass)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 14
         },
         {
           "de": "ein",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 14
         },
         {
           "de": "mit",
@@ -14095,7 +14118,8 @@
         {
           "de": "EIN",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 14
         },
         {
           "de": "MIT",
@@ -14635,7 +14659,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 62,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             62
           ]
@@ -15843,7 +15873,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 7
         },
         {
           "de": "ERSICH",
@@ -16262,7 +16293,8 @@
         {
           "de": "Wie ist dies gemeint?",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 7
         },
         {
           "de": "Sagt jemand",
@@ -16315,12 +16347,14 @@
         {
           "de": "und er erwidert:",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 14
         },
         {
           "de": "„es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "hat",
@@ -16372,7 +16406,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 19
         },
         {
           "de": "ist",
@@ -16400,7 +16435,8 @@
         {
           "de": "(erwidert er aber):",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 21
         },
         {
           "de": "„du hast",
@@ -16717,7 +16753,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 59,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             59
           ]
@@ -16978,12 +17020,14 @@
         {
           "de": "ZUM BEISPIEL:",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 7
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 7
         },
         {
           "de": "ER",
@@ -17036,7 +17080,8 @@
         {
           "de": "UND DIESER IHM ERWIDERT:",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 14
         },
         {
           "de": "NIE",
@@ -17109,7 +17154,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 21
         },
         {
           "de": "ABER:",
@@ -17426,7 +17472,8 @@
         {
           "de": "Sind",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 12
         },
         {
           "de": "zwei",
@@ -17499,7 +17546,8 @@
         {
           "de": "Sind es",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 20
         },
         {
           "de": "drei",
@@ -17722,7 +17770,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 12
         },
         {
           "de": "ZWEI",
@@ -17796,7 +17845,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 20
         },
         {
           "de": "ES",
@@ -18125,7 +18175,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 21
         },
         {
           "de": "gilt",
@@ -18183,7 +18234,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 27
         },
         {
           "de": "zehn",
@@ -18290,7 +18342,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 43
         },
         {
           "de": "drei",
@@ -18555,7 +18608,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 23
         },
         {
           "de": "ER",
@@ -19209,7 +19263,8 @@
         {
           "de": "ist er",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 63
         },
         {
           "de": "schmäler",
@@ -20072,7 +20127,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "darf",
@@ -22231,7 +22287,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 13
         },
         {
           "de": "muss er",
@@ -23388,7 +23445,8 @@
         {
           "de": "FERNER AUCH",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 26
         },
         {
           "de": "NICHT",
@@ -26723,7 +26781,8 @@
           "de": "ix,1",
           "he": [],
           "heRef": "4:9",
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "ER HAT",
@@ -27558,7 +27617,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 57
         },
         {
           "de": "nicht",
@@ -27656,7 +27716,8 @@
         {
           "de": "(dies sind)",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 74
         },
         {
           "de": "die Worte",
@@ -27718,7 +27779,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 84
         },
         {
           "de": "gesteht",
@@ -27993,7 +28055,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 117
         },
         {
           "de": "aber",
@@ -28045,7 +28108,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 123
         },
         {
           "de": "Brüder",
@@ -28803,7 +28867,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 123
         },
         {
           "de": "BRÜDER",
@@ -29713,7 +29778,8 @@
         {
           "de": "i,1",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -30291,12 +30357,14 @@
         {
           "de": "(sagt er aber:)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 35
         },
         {
           "de": "„ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 35
         },
         {
           "de": "dies",
@@ -30657,7 +30725,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 35
         },
         {
           "de": "DAS",
@@ -30674,7 +30743,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 37
         },
         {
           "de": "IST",
@@ -31035,7 +31105,8 @@
         {
           "de": "(Kauft jemand)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "die Früchte",
@@ -31052,7 +31123,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 37
         },
         {
           "de": "kann er",
@@ -31104,7 +31176,8 @@
         {
           "de": "(Kauft jemand)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 41
         },
         {
           "de": "die",
@@ -31152,7 +31225,8 @@
         {
           "de": "(Kauft jemand)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 46
         },
         {
           "de": "Ölbäume",
@@ -31235,7 +31309,8 @@
         {
           "de": "iii,1",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -31663,7 +31738,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 15
         },
         {
           "de": "die Bäume",
@@ -31742,7 +31818,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 22
         },
         {
           "de": "von",
@@ -31879,7 +31956,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 35
         },
         {
           "de": "die Bäume",
@@ -33374,7 +33452,8 @@
         {
           "de": "Hat er ihn",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "für schlecht",
@@ -33433,7 +33512,8 @@
         {
           "de": "Hat er ihn",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "für schlecht",
@@ -33549,7 +33629,8 @@
         {
           "de": "Hat er",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "dunkelroten",
@@ -33593,7 +33674,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 35
         },
         {
           "de": "hat er",
@@ -33637,7 +33719,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 38
         },
         {
           "de": "verkauft jemand",
@@ -33678,7 +33761,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 42
         },
         {
           "de": "verkauft man",
@@ -33717,7 +33801,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 45
         },
         {
           "de": "verkauft jemand",
@@ -33751,7 +33836,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 48
         },
         {
           "de": "verkauft man",
@@ -33867,7 +33953,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 3
         },
         {
           "de": "ER",
@@ -33945,7 +34032,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 13
         },
         {
           "de": "ALS SCHLECHT",
@@ -33999,7 +34087,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 20
         },
         {
           "de": "ALS SCHLECHT",
@@ -34090,7 +34179,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 32
         },
         {
           "de": "ALS DUNKEL",
@@ -34842,7 +34932,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 7
         },
         {
           "de": "JENER",
@@ -35216,12 +35307,14 @@
         {
           "de": "(so gilt Folgendes:)",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 7
         },
         {
           "de": "geschah dies",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 7
         },
         {
           "de": "bevor",
@@ -35272,7 +35365,8 @@
         {
           "de": "geschah es",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 12
         },
         {
           "de": "aber,",
@@ -35323,7 +35417,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 15
         },
         {
           "de": "ein Makler",
@@ -35391,7 +35486,8 @@
         {
           "de": "Der Verkäufer",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 22
         },
         {
           "de": "ist verpflichtet,",
@@ -35566,7 +35662,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Der einschränkende Zusatz macht die Folgerung der deutschen Ausgabe ausdrücklich."
+          "note": "Der einschränkende Zusatz macht die Folgerung der deutschen Ausgabe ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "am Vorabend",
@@ -35770,7 +35867,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 15
         },
         {
           "de": "SIE",
@@ -35893,7 +35991,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 28
         },
         {
           "de": "NEIGEDEM",
@@ -36186,7 +36285,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 19
         },
         {
           "de": "ist",
@@ -37354,7 +37454,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 6,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             6
           ]
@@ -37604,7 +37710,8 @@
         {
           "de": "(wo man)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 38
         },
         {
           "de": "mit grossem",
@@ -37644,7 +37751,8 @@
         {
           "de": "(Wo es Brauch ist)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 42
         },
         {
           "de": "abzustreichen,",
@@ -37673,7 +37781,8 @@
         {
           "de": "wo man",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 45
         },
         {
           "de": "gehäuftes Maass verkauft,",
@@ -38531,7 +38640,8 @@
         {
           "de": "bei",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 10
         },
         {
           "de": "Feigen",
@@ -38574,7 +38684,8 @@
         {
           "de": "(Kauft man)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "einen Keller",
@@ -38633,7 +38744,8 @@
         {
           "de": "Bei",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 23
         },
         {
           "de": "Krügen",
@@ -38784,7 +38896,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 10
         },
         {
           "de": "FEIGEN,",
@@ -38832,7 +38945,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 16
         },
         {
           "de": "EINEN KELLER",
@@ -38891,7 +39005,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 23
         },
         {
           "de": "KRÜGE",
@@ -39153,7 +39268,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 23
         },
         {
           "de": "ist er verpflichtet,",
@@ -39469,7 +39585,8 @@
         {
           "de": "UNTER",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 28
         },
         {
           "de": "ALTEM",
@@ -39748,7 +39865,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 23
         },
         {
           "de": "die Worte",
@@ -39937,7 +40055,8 @@
         {
           "de": "zu einem",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 47
         },
         {
           "de": "grossen",
@@ -40102,7 +40221,8 @@
         {
           "de": "Bei Allen",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 67
         },
         {
           "de": "nach Verhältnis",
@@ -40460,7 +40580,8 @@
         {
           "de": "EIN",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 47
         },
         {
           "de": "GROSSES",
@@ -42273,7 +42394,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "bleibt",
@@ -43001,7 +43123,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "mache er",
@@ -43400,7 +43523,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 68
         },
         {
           "de": "sechs",
@@ -44553,7 +44677,8 @@
         {
           "de": "Sind sie",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 22
         },
         {
           "de": "kleiner,",
@@ -44605,7 +44730,8 @@
         {
           "de": "„Erde",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 29
         },
         {
           "de": "für",
@@ -45394,7 +45520,8 @@
         {
           "de": "ist es",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 33
         },
         {
           "de": "mehr",
@@ -45946,7 +46073,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 12
         },
         {
           "de": "ETWAS",
@@ -46094,7 +46222,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 33
         },
         {
           "de": "ABER",
@@ -46410,7 +46539,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 75
         },
         {
           "de": "NICHT",
@@ -46637,7 +46767,8 @@
         {
           "de": "(Sagt er aber:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "„es sei",
@@ -46741,7 +46872,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 29
         },
         {
           "de": "die Worte",
@@ -46770,7 +46902,8 @@
         {
           "de": "(Sagt er:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "„nach seinen Zeichen",
@@ -46830,7 +46963,8 @@
         {
           "de": "(beträgt er)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "bis",
@@ -47012,7 +47146,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "SEI ES",
@@ -47276,7 +47411,8 @@
         {
           "de": "(Sagt er):",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "„ich",
@@ -47467,7 +47603,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 34
         },
         {
           "de": "des",
@@ -47626,7 +47763,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "ICH",
@@ -47791,7 +47929,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 31
         },
         {
           "de": "DES",
@@ -47831,7 +47970,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 35
         },
         {
           "de": "DES",
@@ -47966,7 +48106,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 9
         },
         {
           "de": "weder",
@@ -48072,7 +48213,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "können",
@@ -48359,7 +48501,8 @@
         {
           "de": "MANCHE",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 3
         },
         {
           "de": "BEERBEN",
@@ -48388,7 +48531,8 @@
         {
           "de": "MANCHE",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 6
         },
         {
           "de": "VERERBEN",
@@ -48417,7 +48561,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 9
         },
         {
           "de": "MANCHE",
@@ -48518,7 +48663,8 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 25
         },
         {
           "de": "BEERBEN",
@@ -48535,7 +48681,8 @@
         {
           "de": "[ES BEERBEN]",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 27
         },
         {
           "de": "DER MANN",
@@ -48576,7 +48723,8 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 35
         },
         {
           "de": "BEERBEN",
@@ -48605,7 +48753,8 @@
         {
           "de": "[ES VERERBEN]",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 38
         },
         {
           "de": "DIE FRAU",
@@ -48647,7 +48796,8 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 46
         },
         {
           "de": "VERERBEN",
@@ -48788,7 +48938,8 @@
         {
           "de": "(Es heisst:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "„Wenn",
@@ -50502,7 +50653,8 @@
         {
           "de": "(der)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 3
         },
         {
           "de": "mein",
@@ -50577,7 +50729,8 @@
         {
           "de": "(der)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 11
         },
         {
           "de": "mein Sohn",
@@ -51009,7 +51162,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "„meine Tochter",
@@ -51227,7 +51381,8 @@
         {
           "de": "(sagte er es aber)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 88
         },
         {
           "de": "auf",
@@ -51350,7 +51505,8 @@
         {
           "de": "das,",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 102
         },
         {
           "de": "was",
@@ -51786,7 +51942,8 @@
         {
           "de": "EINEN",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 31
         },
         {
           "de": "GLEICHEN",
@@ -52116,7 +52273,8 @@
         {
           "de": "(sagt jemand):",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "„dies",
@@ -52167,7 +52325,8 @@
         {
           "de": "doch",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 8
         },
         {
           "de": "nimmt dieser",
@@ -52422,7 +52581,8 @@
         {
           "de": "einem,",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 40
         },
         {
           "de": "der nicht",
@@ -52531,7 +52691,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 4
         },
         {
           "de": "DIESER",
@@ -52578,7 +52739,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 8
         },
         {
           "de": "ERHÄLT DIESER",
@@ -52832,7 +52994,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 8
         },
         {
           "de": "die Worte",
@@ -52933,7 +53096,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 21
         },
         {
           "de": "kann",
@@ -53405,7 +53569,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 80
         },
         {
           "de": "die grossen",
@@ -54328,7 +54493,8 @@
         {
           "de": "Wenn die grossen die Hochzeitskosten nehmen, so können auch die kleinen die Hochzeitskosten nehmen Wenn aber die kleinen sagen: „wir wollen ebenso die Hochzeitskosten nehmen, wie ihr sie (bereits) genommen habet, so hört man nicht auf sie.",
           "he": [],
-          "note": "Die Regel zu den Hochzeitskosten der Töchter wird hier nur in der deutschen Ausgabe ausgesprochen. Die parallele Vorschrift in K 8:7 spricht ausdrücklich von Söhnen. Sie ist kein Wortbeleg für die Töchterklausel."
+          "note": "Die Regel zu den Hochzeitskosten der Töchter wird hier nur in der deutschen Ausgabe ausgesprochen. Die parallele Vorschrift in K 8:7 spricht ausdrücklich von Söhnen. Sie ist kein Wortbeleg für die Töchterklausel.",
+          "displayAt": null
         },
         {
           "de": "Darin",
@@ -54557,7 +54723,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 12
         },
         {
           "de": "wenig",
@@ -54644,7 +54811,8 @@
         {
           "de": "(der Sohn kann sagen:)",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 23
         },
         {
           "de": "„Weil",
@@ -54879,7 +55047,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 12
         },
         {
           "de": "ABER",
@@ -55023,7 +55192,8 @@
         {
           "de": "HIERZU",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 27
         },
         {
           "de": "SAGTE",
@@ -55216,7 +55386,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 12
         },
         {
           "de": "wenig",
@@ -55348,7 +55519,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 30
         },
         {
           "de": "bekommt er",
@@ -55365,7 +55537,8 @@
         {
           "de": "(Sagt er:",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "„wenn",
@@ -55429,7 +55602,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 37
         },
         {
           "de": "bekommt es",
@@ -55451,7 +55625,8 @@
         {
           "de": "(Sagt er:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "„wenn",
@@ -55544,7 +55719,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 48
         },
         {
           "de": "bekommt",
@@ -55696,7 +55872,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 67
         },
         {
           "de": "wenn",
@@ -56054,7 +56231,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "WENN",
@@ -56121,7 +56299,8 @@
         {
           "de": "SAGTE ER:].",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "WENN",
@@ -56324,7 +56503,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 67
         },
         {
           "de": "KEIN",
@@ -56581,7 +56761,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 21
         },
         {
           "de": "haben sie",
@@ -56726,7 +56907,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "hat sie",
@@ -57593,7 +57775,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 39
         },
         {
           "de": "Wohlthätigkeits-Leistung",
@@ -57711,7 +57894,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 7
         },
         {
           "de": "EINER",
@@ -57939,7 +58123,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 14
         },
         {
           "de": "können",
@@ -58107,7 +58292,8 @@
         {
           "de": "(Schickte er)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "wenige",
@@ -58166,7 +58352,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 43
         },
         {
           "de": "können",
@@ -58490,7 +58677,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 35
         },
         {
           "de": "ABER",
@@ -58869,7 +59057,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 33
         },
         {
           "de": "muss er",
@@ -58912,7 +59101,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 39
         },
         {
           "de": "die Worte",
@@ -59170,7 +59360,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 19
         },
         {
           "de": "DARINNICHT",
@@ -59619,7 +59810,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 26
         },
         {
           "de": "sagten sie",
@@ -59773,7 +59965,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 46
         },
         {
           "de": "sagte er",
@@ -62146,7 +62339,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 17
         },
         {
           "de": "sprach",
@@ -62617,7 +62811,8 @@
         {
           "de": "Ein",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 6
         },
         {
           "de": "glatter",
@@ -63057,7 +63252,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 6
         },
         {
           "de": "BEI EINER EINFACHEN",
@@ -63304,7 +63500,8 @@
           "de": "ii,1",
           "he": [],
           "heRef": "10:2",
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "BEI EINER",
@@ -63383,7 +63580,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:2",
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 6
         },
         {
           "de": "AUF",
@@ -63433,7 +63631,8 @@
           "de": "ODER AUF EINER GEFALTETEN NUR ZWEI ZEUGEN UNTERSCHRIEBEN SIND,",
           "he": [],
           "heRef": "10:2",
-          "note": "Die gefaltete Urkunde mit nur zwei Zeugen ist in Goldschmidts Fassung ausdrücklich ein zweiter Fall. In der Kaufmann-Zeile fehlt diese gesonderte Angabe."
+          "note": "Die gefaltete Urkunde mit nur zwei Zeugen ist in Goldschmidts Fassung ausdrücklich ein zweiter Fall. In der Kaufmann-Zeile fehlt diese gesonderte Angabe.",
+          "displayAt": null
         },
         {
           "de": "SO",
@@ -63569,7 +63768,8 @@
         {
           "de": "Ein",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 6
         },
         {
           "de": "glatter",
@@ -63711,7 +63911,8 @@
         {
           "de": "(Steht darin:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "„hundert",
@@ -63774,7 +63975,8 @@
         {
           "de": "(Steht darin:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "„Silberne",
@@ -63850,7 +64052,8 @@
         {
           "de": "(Steht:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "„Silberne",
@@ -63916,7 +64119,8 @@
         {
           "de": "(Steht:)",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 47
         },
         {
           "de": "„Dareiken,",
@@ -64352,7 +64556,8 @@
         {
           "de": "[STEHT DARIN:]",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "SILBERNE",
@@ -64424,7 +64629,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 40
         },
         {
           "de": "SILBERNE",
@@ -64494,7 +64700,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 47
         },
         {
           "de": "DARIKEN,",
@@ -64558,7 +64765,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 53
         },
         {
           "de": "ES",
@@ -65790,7 +65998,8 @@
         {
           "de": "Man darf",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "Quotenpacht-",
@@ -65862,7 +66071,8 @@
         {
           "de": "Man darf",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "Kompromisse",
@@ -66552,7 +66762,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 24
         },
         {
           "de": "sagt",
@@ -67275,7 +67486,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 40
         },
         {
           "de": "sagte",
@@ -67357,7 +67569,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 51
         },
         {
           "de": "erwiderte",
@@ -67665,7 +67878,8 @@
         {
           "de": "WAREN",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 26
         },
         {
           "de": "ALS",
@@ -68158,7 +68372,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 47
         },
         {
           "de": "kann",
@@ -68332,7 +68547,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 72
         },
         {
           "de": "werden",
@@ -68560,7 +68776,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 98
         },
         {
           "de": "werden",
@@ -68704,7 +68921,8 @@
         {
           "de": "Geld",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 110
         },
         {
           "de": "leiht,",
@@ -68809,7 +69027,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 127
         },
         {
           "de": "kann er sich",
@@ -68986,7 +69205,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 155
         },
         {
           "de": "jemand",
@@ -69043,7 +69263,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 161
         },
         {
           "de": "soll dieser sich",
@@ -69346,7 +69567,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 16
         },
         {
           "de": "SIE",
@@ -69502,7 +69724,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 34
         },
         {
           "de": "ZWEI",
@@ -69704,7 +69927,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 62
         },
         {
           "de": "JEMAND",
@@ -70097,7 +70321,8 @@
         {
           "de": "Geld",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 0
         },
         {
           "de": "leiht,",
@@ -70153,7 +70378,8 @@
         {
           "de": "(wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 7
         },
         {
           "de": "nur)",
@@ -70268,7 +70494,8 @@
         {
           "de": "Geld",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 19
         },
         {
           "de": "schuldig",
@@ -70327,7 +70554,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 25
         },
         {
           "de": "jemand",
@@ -70437,7 +70665,8 @@
         {
           "de": "Einst",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 35
         },
         {
           "de": "kam",
@@ -70526,7 +70755,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 45
         },
         {
           "de": "sprach",
@@ -70848,7 +71078,8 @@
         {
           "de": "(Wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 86
         },
         {
           "de": "er sagt:)",
@@ -70948,7 +71179,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 97
         },
         {
           "de": "sagte",
@@ -71119,7 +71351,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 117
         },
         {
           "de": "bediene",
@@ -71201,7 +71434,8 @@
         {
           "de": "viii",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -71218,7 +71452,8 @@
         {
           "de": "[GELD]",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 0
         },
         {
           "de": "AUF EINEN SCHULDSCHEIN",
@@ -71371,7 +71606,8 @@
         {
           "de": "[GELD]",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 19
         },
         {
           "de": "SCHULDE,",
@@ -71499,7 +71735,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 35
         },
         {
           "de": "KAM",
@@ -71582,7 +71819,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 45
         },
         {
           "de": "SPRACH",
@@ -71690,7 +71928,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 64
         },
         {
           "de": "JEMAND",

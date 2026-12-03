@@ -535,7 +535,8 @@
           "de": "So die Worte",
           "he": [
             37
-          ]
+          ],
+          "note": "Kaufmann schreibt כדברי in einem Wort. „So“ gibt hier den vergleichenden Anschluss כ־ wieder, „die Worte“ den nominalen Bestandteil."
         },
         {
           "de": "der Schule",
@@ -1352,7 +1353,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 12
         },
         {
           "de": "mit der Brust-",
@@ -1706,7 +1708,8 @@
         {
           "de": "wer",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 15
         },
         {
           "de": "viel",
@@ -1788,7 +1791,8 @@
         {
           "de": "Hat man",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 21
         },
         {
           "de": "vom einem",
@@ -1816,7 +1820,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "gilt",
@@ -1887,7 +1892,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "beides",
@@ -1911,7 +1917,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "gilt",
@@ -2280,7 +2287,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "ist er",
@@ -2867,7 +2875,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 40
         },
         {
           "de": "von wem",
@@ -3194,7 +3203,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "wie Berge,",
@@ -3223,7 +3233,8 @@
         {
           "de": "denn",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 17
         },
         {
           "de": "sie",
@@ -3890,7 +3901,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 17
         },
         {
           "de": "DER",
@@ -4830,7 +4842,8 @@
           "de": "UND",
           "he": [],
           "heRef": "1:4",
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 12
         },
         {
           "de": "BRUST",
@@ -5195,7 +5208,8 @@
         {
           "de": "WER",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 15
         },
         {
           "de": "VIEL",
@@ -5793,7 +5807,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "IST ER",
@@ -6168,7 +6183,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "JEMAND",
@@ -6261,7 +6277,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "KANN",
@@ -6420,7 +6437,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 42
         },
         {
           "de": "EIN",
@@ -6732,7 +6750,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "WIE BERGE,",
@@ -6778,7 +6797,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 19
         },
         {
           "de": "ZAHLREICH",
@@ -7296,7 +7316,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 29
         },
         {
           "de": "oben",
@@ -7317,7 +7338,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "unten",
@@ -7381,7 +7403,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 36
         },
         {
           "de": "wem",
@@ -8052,7 +8075,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 44
         },
         {
           "de": "M’naḥem",
@@ -8692,7 +8716,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "ist",
@@ -9511,7 +9536,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "ist er",
@@ -9580,7 +9606,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "ist er",
@@ -9644,7 +9671,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "ist er",
@@ -9685,7 +9713,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "ist ihm",
@@ -9731,7 +9760,8 @@
         {
           "de": "ist es,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "als",
@@ -9998,7 +10028,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 3
         },
         {
           "de": "Midrâs",
@@ -10027,7 +10058,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 7
         },
         {
           "de": "Midrâs",
@@ -10080,7 +10112,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "Midrâs",
@@ -10121,7 +10154,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 18
         },
         {
           "de": "Midrâs",
@@ -10648,7 +10682,8 @@
         {
           "de": "[Man unterscheidet]",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 17
         },
         {
           "de": "Aussenfläche,",
@@ -10784,7 +10819,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 39
         },
         {
           "de": "Midrâs",
@@ -10819,7 +10855,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 44
         },
         {
           "de": "die Massgabe",
@@ -12131,7 +12168,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "man bringt",
@@ -12618,7 +12656,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "der Töpfer,",
@@ -14146,7 +14185,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 45
         },
         {
           "de": "die Worte",
@@ -15286,7 +15326,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 35
         },
         {
           "de": "PTOLLION",
@@ -15345,7 +15386,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "ABER",
@@ -15409,7 +15451,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 47
         },
         {
           "de": "HILLEL",
@@ -16040,7 +16083,8 @@
           "de": "SO",
           "he": [],
           "heRef": "2:4",
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "FINDET",
@@ -17158,12 +17202,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 31
         },
         {
           "de": "IST ES",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "EBENSO, ALS",
@@ -18057,7 +18103,8 @@
         {
           "de": "IST ES",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 0
         },
         {
           "de": "STRENGER",
@@ -19654,7 +19701,8 @@
         {
           "de": "IST ES",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 0
         },
         {
           "de": "STRENGER:",
@@ -19778,7 +19826,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 18
         },
         {
           "de": "[DIE ZEIT]",
@@ -19806,7 +19855,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "JEMAND",
@@ -19847,7 +19897,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "DARF",
@@ -19958,7 +20009,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 39
         },
         {
           "de": "IST ER",
@@ -20349,7 +20401,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "DER",
@@ -20407,7 +20460,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 28
         },
         {
           "de": "IST ER,",
@@ -20418,7 +20472,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "ER",
@@ -20467,7 +20522,8 @@
         {
           "de": "SIND,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 28
         },
         {
           "de": "GLAUBWÜRDIG;",
@@ -20484,7 +20540,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "IST ER",
@@ -20703,7 +20760,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "SIND SIE GLAUBWÜRDIG,",
@@ -22100,7 +22158,8 @@
         {
           "de": "Sie sind",
           "he": [],
-          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich."
+          "note": "Die deutsche Fassung formuliert im Nominalsatz Subjekt und Kopula ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "ein Raum,",
@@ -22477,7 +22536,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 16
         },
         {
           "de": "hätte",
@@ -24875,7 +24935,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 15
         },
         {
           "de": "nicht",
@@ -24903,7 +24964,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 18
         },
         {
           "de": "es",
@@ -25423,7 +25485,8 @@
         {
           "de": "überhaupt",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -25464,7 +25527,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 15
         },
         {
           "de": "ist",
@@ -25492,7 +25556,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 18
         },
         {
           "de": "man darf",
@@ -25568,7 +25633,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 25
         },
         {
           "de": "nichts anderes",
@@ -25812,7 +25878,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 7
         },
         {
           "de": "eines Israeliten aber",
@@ -26080,7 +26147,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 8
         },
         {
           "de": "ist",
@@ -26156,7 +26224,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 18
         },
         {
           "de": "ist",
@@ -26771,7 +26840,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 1
         },
         {
           "de": "die Dinge,",
@@ -26851,7 +26921,8 @@
         {
           "de": "Man genügt ihr",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "mit Demai,",
@@ -27110,7 +27181,8 @@
         {
           "de": "hat man sie",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 50
         },
         {
           "de": "aber",
@@ -27137,7 +27209,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 52
         },
         {
           "de": "genügt man",
@@ -27378,7 +27451,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 1
         },
         {
           "de": "die Gemüse,",
@@ -27505,7 +27579,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 21
         },
         {
           "de": "sie",
@@ -27592,7 +27667,8 @@
         {
           "de": "desgleichen",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 31
         },
         {
           "de": "mit Demai,",
@@ -29262,7 +29338,8 @@
         {
           "de": "SODASS",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 17
         },
         {
           "de": "DUE SACHE",
@@ -29655,7 +29732,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 19
         },
         {
           "de": "DURCHSUCHE MAN",
@@ -29712,7 +29790,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 27
         },
         {
           "de": "DURCHSUCHE MAN",
@@ -29735,7 +29814,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 31
         },
         {
           "de": "HAT MAN",
@@ -29770,7 +29850,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 34
         },
         {
           "de": "DURCHSUCHE MAN",
@@ -30501,7 +30582,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 22
         },
         {
           "de": "BEFAND ES SICH IN DER SCHWEBE:",
@@ -30575,7 +30657,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "BEGANN",
@@ -31691,7 +31774,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 15
         },
         {
           "de": "KEINE",
@@ -32197,7 +32281,8 @@
         {
           "de": "DAMIT",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 6
         },
         {
           "de": "VIEH,",
@@ -32280,7 +32365,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 15
         },
         {
           "de": "IST",
@@ -32303,7 +32389,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 18
         },
         {
           "de": "MAN DARF",
@@ -32620,7 +32707,8 @@
         {
           "de": "DAS",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 7
         },
         {
           "de": "EINES JISRAÉLITEN",
@@ -32868,7 +32956,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 8
         },
         {
           "de": "IST",
@@ -32949,7 +33038,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 18
         },
         {
           "de": "IST",
@@ -33189,7 +33279,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 8
         },
         {
           "de": "VORSÄTZLICH,",
@@ -33200,7 +33291,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 9
         },
         {
           "de": "IST ER FREI",
@@ -33583,7 +33675,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 14
         },
         {
           "de": "GENÜGT MAN SEINER PFLICHT",
@@ -33810,7 +33903,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 45
         },
         {
           "de": "MAN SIE",
@@ -33874,7 +33968,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 52
         },
         {
           "de": "GENÜGT MAN",
@@ -34317,7 +34412,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 31
         },
         {
           "de": "AUCH",
@@ -35080,7 +35176,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "ESSE MAN",
@@ -35555,7 +35652,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 11
         },
         {
           "de": "die",
@@ -35642,7 +35740,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 24
         },
         {
           "de": "die Regel:",
@@ -36119,7 +36218,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "bildet er eine Scheidung;",
@@ -36595,7 +36695,8 @@
         {
           "de": "R. Juda",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 15
         },
         {
           "de": "b.",
@@ -36637,7 +36738,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 21
         },
         {
           "de": "sagte",
@@ -37266,7 +37368,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 39
         },
         {
           "de": "die Regel:",
@@ -37638,7 +37741,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             20
           ]
@@ -37709,7 +37818,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 30
         },
         {
           "de": "wann",
@@ -37981,9 +38091,9 @@
         },
         {
           "de": "So",
-          "he": [
-            10
-          ]
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
         },
         {
           "de": "die Worte",
@@ -38472,7 +38582,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 24
         },
         {
           "de": "muss,",
@@ -39033,7 +39144,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "kann er es",
@@ -39121,7 +39233,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 24
         },
         {
           "de": "er",
@@ -40090,7 +40203,8 @@
         {
           "de": "(Man spricht zu ihm:)",
           "he": [],
-          "note": "Die deutsche Klammer erläutert den vorausgehenden Ausdruck."
+          "note": "Die deutsche Klammer erläutert den vorausgehenden Ausdruck.",
+          "displayAt": 21
         },
         {
           "de": "Geh,",
@@ -40885,7 +40999,8 @@
         {
           "de": "doch",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 30
         },
         {
           "de": "brenne man",
@@ -41506,7 +41621,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 43
         },
         {
           "de": "verbieten",
@@ -41997,7 +42113,8 @@
         {
           "de": "es sind die folgenden:",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 34
         },
         {
           "de": "Die Schneider,",
@@ -42303,7 +42420,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 6
         },
         {
           "de": "ist",
@@ -43979,7 +44097,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 10
         },
         {
           "de": "ABER",
@@ -43997,7 +44116,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "VERLIERT ER SICH",
@@ -44061,7 +44181,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "BILDET ER EINE TRENNUNG,",
@@ -45180,7 +45301,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "KLATSCHE SIE",
@@ -45509,7 +45631,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 13
         },
         {
           "de": "[DIE RISSE]",
@@ -45541,7 +45664,8 @@
         {
           "de": "WELCHER HEISST",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 15
         },
         {
           "de": "RISSIG?",
@@ -45908,7 +46032,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 5
         },
         {
           "de": "SCHAFFE MAN",
@@ -46855,7 +46980,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 27
         },
         {
           "de": "GEBE ER ES",
@@ -46878,7 +47004,8 @@
         {
           "de": "[GEHT ER]",
           "he": [],
-          "note": "Die deutsche Klammer erläutert den vorausgehenden Ausdruck."
+          "note": "Die deutsche Klammer erläutert den vorausgehenden Ausdruck.",
+          "displayAt": 29
         },
         {
           "de": "HILFE LEISTEN",
@@ -46938,7 +47065,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 38
         },
         {
           "de": "GEBE ER ES",
@@ -46965,7 +47093,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 43
         },
         {
           "de": "ABER",
@@ -47004,7 +47133,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 44
         },
         {
           "de": "KEHRE ER",
@@ -47371,7 +47501,8 @@
           "de": "WEGEN",
           "he": [],
           "heRef": "3:8",
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 40
         },
         {
           "de": "DES",
@@ -47405,7 +47536,8 @@
           "de": "WEGEN",
           "he": [],
           "heRef": "3:8",
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 43
         },
         {
           "de": "DES GESÄUERTEN",
@@ -47880,7 +48012,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 9
         },
         {
           "de": "WO",
@@ -47927,7 +48060,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 15
         },
         {
           "de": "JEMAND",
@@ -48042,7 +48176,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 27
         },
         {
           "de": "LEGT MAN",
@@ -48705,7 +48840,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 7
         },
         {
           "de": "WO",
@@ -48798,7 +48934,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 27
         },
         {
           "de": "HEILE",
@@ -48879,7 +49016,9 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt in der deutschen Ausgabe.",
+          "displayAt": null,
+          "heRef": "4:4"
         },
         {
           "de": "WO",
@@ -48942,7 +49081,8 @@
           "de": "UND",
           "he": [],
           "heRef": "4:4",
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 7
         },
         {
           "de": "WO",
@@ -49198,7 +49338,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 22
         },
         {
           "de": "WO",
@@ -49538,7 +49679,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 7
         },
         {
           "de": "WO",
@@ -49647,7 +49789,8 @@
         {
           "de": "STETS",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 23
         },
         {
           "de": "BETRACHTE",
@@ -50485,7 +50628,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 7
         },
         {
           "de": "DARF MAN",
@@ -50526,7 +50670,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 12
         },
         {
           "de": "DARF MAN",
@@ -51213,7 +51358,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 44
         },
         {
           "de": "UNTERSAGTEN",
@@ -51748,7 +51894,8 @@
         {
           "de": "In dreien",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 38
         },
         {
           "de": "stimmte man",
@@ -52351,7 +52498,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 27
         },
         {
           "de": "wird es",
@@ -52625,7 +52773,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 4
         },
         {
           "de": "dessen Blut",
@@ -53109,7 +53258,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 7
         },
         {
           "de": "ist es untauglich;",
@@ -53184,7 +53334,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 18
         },
         {
           "de": "ist es tauglich.",
@@ -53219,7 +53370,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 22
         },
         {
           "de": "ist es untauglich;",
@@ -53248,7 +53400,8 @@
         {
           "de": "Hat man es",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "vor",
@@ -53270,7 +53423,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "ist es tauglich;",
@@ -53358,7 +53512,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "ist es",
@@ -53796,7 +53951,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 21
         },
         {
           "de": "ist man strafbar,",
@@ -53823,7 +53979,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 24
         },
         {
           "de": "ist man frei,",
@@ -53896,7 +54053,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 35
         },
         {
           "de": "ist man frei;",
@@ -54005,7 +54163,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 50
         },
         {
           "de": "ist man strafbar,",
@@ -54628,7 +54787,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 45
         },
         {
           "de": "war",
@@ -54962,7 +55122,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 9
         },
         {
           "de": "nimmt",
@@ -55424,7 +55585,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "wiederholen sie",
@@ -55457,7 +55619,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 23
         },
         {
           "de": "beginnen sie zum dritten Male,",
@@ -55788,7 +55951,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes."
+          "note": "Das Deutsche ergänzt die Kopula des hebräischen Nominalsatzes.",
+          "displayAt": 3
         },
         {
           "de": "das Verfahren",
@@ -55897,7 +56061,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 21
         },
         {
           "de": "sprengte",
@@ -56303,7 +56468,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 12
         },
         {
           "de": "für",
@@ -56492,7 +56658,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 39
         },
         {
           "de": "legt er",
@@ -56765,7 +56932,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 4
         },
         {
           "de": "legt mau sie",
@@ -58180,7 +58348,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 20
         },
         {
           "de": "sagte",
@@ -58277,7 +58446,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 35
         },
         {
           "de": "sagte",
@@ -58363,7 +58533,8 @@
         {
           "de": "Nun",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 46
         },
         {
           "de": "erwiderte",
@@ -58386,7 +58557,8 @@
         {
           "de": "er sprach:",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "Die Besprengung",
@@ -58467,7 +58639,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 63
         },
         {
           "de": "wundre dich",
@@ -58579,7 +58752,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 78
         },
         {
           "de": "sagte",
@@ -58755,7 +58929,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 102
         },
         {
           "de": "sprach",
@@ -58784,7 +58959,8 @@
         {
           "de": "Oder",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 106
         },
         {
           "de": "umgekehrt!",
@@ -58918,7 +59094,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 126
         },
         {
           "de": "sagte",
@@ -59019,7 +59196,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 142
         },
         {
           "de": "sprach er",
@@ -59036,7 +59214,8 @@
         {
           "de": "Mein Lehrer,",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 144
         },
         {
           "de": "bringe",
@@ -59445,7 +59624,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 8
         },
         {
           "de": "in Reinheit",
@@ -59509,7 +59689,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 16
         },
         {
           "de": "bringt man",
@@ -60374,7 +60555,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 5
         },
         {
           "de": "ist er",
@@ -60403,7 +60585,8 @@
         {
           "de": "Was",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 8
         },
         {
           "de": "aber",
@@ -60467,7 +60650,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 17
         },
         {
           "de": "ist er,",
@@ -60573,7 +60757,8 @@
         {
           "de": "während",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 25
         },
         {
           "de": "R.",
@@ -60596,7 +60781,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 28
         },
         {
           "de": "sagte",
@@ -60756,7 +60942,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 52
         },
         {
           "de": "sagte",
@@ -60809,7 +60996,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 58
         },
         {
           "de": "urteilst,",
@@ -60861,7 +61049,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 63
         },
         {
           "de": "urteilen,",
@@ -60896,7 +61085,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 68
         },
         {
           "de": "sagte",
@@ -61000,7 +61190,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 83
         },
         {
           "de": "sagte",
@@ -61055,7 +61246,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 89
         },
         {
           "de": "urteilst,",
@@ -61108,7 +61300,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 95
         },
         {
           "de": "urteilen,",
@@ -61551,7 +61744,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 8
         },
         {
           "de": "ist er schuldig;",
@@ -61626,7 +61820,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 19
         },
         {
           "de": "ist er frei.",
@@ -61663,7 +61858,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 24
         },
         {
           "de": "ist er schuldig;",
@@ -61704,7 +61900,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "ist er frei.",
@@ -61775,7 +61972,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "ist er frei,",
@@ -62210,7 +62408,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 27
         },
         {
           "de": "WIRD ES",
@@ -62609,7 +62808,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 17
         },
         {
           "de": "IST ES UNTAUGLICH.",
@@ -63037,7 +63237,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 7
         },
         {
           "de": "IST ES UNTAUGLICH;",
@@ -63048,7 +63249,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 8
         },
         {
           "de": "FÜR SOLCHE, DIE DAVON ESSEN,",
@@ -63127,7 +63329,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 18
         },
         {
           "de": "IST ES TAUGLICH.",
@@ -63162,7 +63365,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 22
         },
         {
           "de": "IST ES UNTAUGLICH,",
@@ -63193,7 +63397,8 @@
         {
           "de": "HAT MAN ES",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "VOR",
@@ -63215,7 +63420,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "IST ES TAUGLICH,",
@@ -63303,7 +63509,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "IST ES TAUGLICH.",
@@ -63662,7 +63869,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 11
         },
         {
           "de": "GELTE",
@@ -63739,7 +63947,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 20
         },
         {
           "de": "MAN",
@@ -63777,7 +63986,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 23
         },
         {
           "de": "AUF EINEN",
@@ -63806,7 +64016,8 @@
         {
           "de": "WEGEN",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 26
         },
         {
           "de": "ALLER",
@@ -63887,7 +64098,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 37
         },
         {
           "de": "AUF SEINEN NAMEN,",
@@ -63910,7 +64122,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 40
         },
         {
           "de": "AUF EINEN",
@@ -63939,7 +64152,8 @@
         {
           "de": "WEGEN",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 43
         },
         {
           "de": "ALLER",
@@ -64461,7 +64675,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 22
         },
         {
           "de": "DIE TÜREN",
@@ -64484,7 +64699,8 @@
         {
           "de": "DARAUF",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 24
         },
         {
           "de": "WURDE IN DIE POSAUNE GESTOSSEN,",
@@ -64967,7 +65183,8 @@
         {
           "de": "SODASS",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 11
         },
         {
           "de": "JEDER",
@@ -65012,7 +65229,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 15
         },
         {
           "de": "DER",
@@ -65353,7 +65571,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 3
         },
         {
           "de": "TRAT",
@@ -65394,7 +65613,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 7
         },
         {
           "de": "TRAT",
@@ -65475,7 +65695,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 19
         },
         {
           "de": "HATTEN SIE ESBEENDET,",
@@ -65486,7 +65707,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 20
         },
         {
           "de": "WIEDERHOLTEN SIE",
@@ -65525,7 +65747,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 23
         },
         {
           "de": "LASEN SIE ES ZUM DRITTEN MALE;",
@@ -65596,7 +65819,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 35
         },
         {
           "de": "NIE",
@@ -66397,7 +66621,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 13
         },
         {
           "de": "FÜR",
@@ -66597,7 +66822,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 39
         },
         {
           "de": "LEGTE EINER",
@@ -66964,7 +67190,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 13
         },
         {
           "de": "LIESS SIE",
@@ -68719,7 +68946,8 @@
         {
           "de": "UND SPRACH:",
           "he": [],
-          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich."
+          "note": "Die deutsche Quelle macht die im Kaufmann-Satz nur vorausgesetzte Handlung ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "DIE BESPRENGUNG",
@@ -68776,7 +69004,8 @@
         {
           "de": "DENNOCH",
           "he": [],
-          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung."
+          "note": "Die deutsche Konjunktion unterstreicht den Gegensatz zur hebräischen konzessiven Wendung.",
+          "displayAt": 57
         },
         {
           "de": "VERDRÄNGT",
@@ -68805,7 +69034,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort."
+          "note": "Deutscher zeitlicher oder folgernder Anschluss ohne eigenes Kaufmann-Wort.",
+          "displayAt": 63
         },
         {
           "de": "WUNDERE DICH",
@@ -69097,7 +69327,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 106
         },
         {
           "de": "UMGEKEHRT:",
@@ -69330,7 +69561,8 @@
         {
           "de": "DIESER",
           "he": [],
-          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache."
+          "note": "Anaphorischer Rückverweis auf die zuvor genannte Sache.",
+          "displayAt": 142
         },
         {
           "de": "ERWIDERTE:",
@@ -69341,7 +69573,8 @@
         {
           "de": "MEISTER,",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 144
         },
         {
           "de": "BEWEISE",
@@ -69840,7 +70073,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 16
         },
         {
           "de": "IST",
@@ -70811,7 +71045,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 21
         },
         {
           "de": "R.",
@@ -70840,12 +71075,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Glieder.",
+          "displayAt": 25
         },
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu."
+          "note": "Die deutsche Quelle fügt diese Erläuterung zur beschriebenen Situation hinzu.",
+          "displayAt": 25
         },
         {
           "de": "R.",
@@ -71824,7 +72061,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 8
         },
         {
           "de": "IST MAN SCHULDIG;",
@@ -71835,7 +72073,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein."
+          "note": "Die deutsche Übersetzung führt den im Hebräischen nominal beschriebenen Fall mit einem Bedingungssatz ein.",
+          "displayAt": 9
         },
         {
           "de": "FÜR SOLCHE, DIE DAVON ESSEN,",
@@ -71914,7 +72153,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 19
         },
         {
           "de": "IST MAN FREI.",
@@ -71951,7 +72191,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 24
         },
         {
           "de": "IST MANSGHULDIG;",
@@ -71992,7 +72233,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 29
         },
         {
           "de": "IST MAN FREI.",
@@ -72051,7 +72293,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein."
+          "note": "Das Wort leitet den Nachsatz der Bedingung im Deutschen ein.",
+          "displayAt": 41
         },
         {
           "de": "IST MAN FREI,",

@@ -1002,7 +1002,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "DAS",
@@ -1602,7 +1603,8 @@
         {
           "de": "Es ist",
           "he": [],
-          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung."
+          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung.",
+          "displayAt": 24
         },
         {
           "de": "zweifelhaft.",
@@ -1633,7 +1635,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "er",
@@ -1786,7 +1789,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 50
         },
         {
           "de": "sprach",
@@ -2206,7 +2210,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "ER",
@@ -2780,7 +2785,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "sie sagten:",
@@ -2993,7 +2999,8 @@
         {
           "de": "„Das Gesetz über",
           "he": [],
-          "note": "Die Ausgabe ergänzt „Gesetz“ zur Bezeichnung der Menstruierenden, des Schabbats oder des fremden Kultes."
+          "note": "Die Ausgabe ergänzt „Gesetz“ zur Bezeichnung der Menstruierenden, des Schabbats oder des fremden Kultes.",
+          "displayAt": 53
         },
         {
           "de": "Götzendienst",
@@ -3340,7 +3347,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "ES ENTSCHIEDEN HAT,",
@@ -3410,7 +3418,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "ES",
@@ -4176,7 +4185,8 @@
         {
           "de": "Entschied",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 59
         },
         {
           "de": "das",
@@ -4242,7 +4252,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 66
         },
         {
           "de": "bringt man",
@@ -4259,7 +4270,8 @@
         {
           "de": "entschied",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 68
         },
         {
           "de": "das Gericht",
@@ -4302,7 +4314,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 71
         },
         {
           "de": "bringt man",
@@ -4325,7 +4338,8 @@
         {
           "de": "entschied",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 74
         },
         {
           "de": "das Gericht",
@@ -4961,7 +4975,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "bringt man",
@@ -5008,7 +5023,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "bringt man",
@@ -5031,7 +5047,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 17
         },
         {
           "de": "die Worte",
@@ -5252,7 +5269,8 @@
         {
           "de": "nämlich",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 53
         },
         {
           "de": "für jeden",
@@ -5382,7 +5400,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 71
         },
         {
           "de": "bringt man",
@@ -5982,7 +6001,8 @@
         {
           "de": "„Wenn",
           "he": [],
-          "note": "Die deutschen Ausgaben führen über die knappe K-Zitatfassung hinaus den Satzbeginn „wenn die ganze“ an."
+          "note": "Die deutschen Ausgaben führen über die knappe K-Zitatfassung hinaus den Satzbeginn „wenn die ganze“ an.",
+          "displayAt": 161
         },
         {
           "de": "die",
@@ -6016,7 +6036,8 @@
         {
           "de": "also",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 164
         },
         {
           "de": "nicht",
@@ -6229,7 +6250,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "BRINGEN SIE",
@@ -6525,7 +6547,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "DAS",
@@ -6994,7 +7017,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 126
         },
         {
           "de": "DAS",
@@ -7698,7 +7722,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "VERSEHENTLICH",
@@ -8743,7 +8768,8 @@
         {
           "de": "Das Gericht",
           "he": [],
-          "note": "Das deutsche Subjekt bezieht sich auf den im Kontext genannten Gerichtshof oder das Volk."
+          "note": "Das deutsche Subjekt bezieht sich auf den im Kontext genannten Gerichtshof oder das Volk.",
+          "displayAt": 21
         },
         {
           "de": "ist",
@@ -9991,7 +10017,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 15
         },
         {
           "de": "die Worte",
@@ -11038,7 +11065,9 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "Die deutsche Fassung hebt die ausnahmslose bzw. ausschließliche Geltung ausdrücklich hervor."
+          "note": "Die deutsche Fassung hebt die ausnahmslose bzw. ausschließliche Geltung ausdrücklich hervor.",
+          "heRef": "2:7",
+          "displayAt": 2
         },
         {
           "de": "DER EINZELNE",
@@ -11094,7 +11123,9 @@
         {
           "de": "DAVON",
           "he": [],
-          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte."
+          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte.",
+          "heRef": "2:7",
+          "displayAt": 8
         },
         {
           "de": "FREI",
@@ -11105,7 +11136,8 @@
         },
         {
           "de": ".",
-          "he": []
+          "he": [],
+          "heRef": "2:7"
         },
         {
           "de": "EIN",
@@ -11295,7 +11327,9 @@
         {
           "de": "DERENTWEGEN",
           "he": [],
-          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte."
+          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte.",
+          "heRef": "2:7",
+          "displayAt": 33
         },
         {
           "de": "SCHULDIG,",
@@ -11370,12 +11404,15 @@
         },
         {
           "de": "–",
-          "he": []
+          "he": [],
+          "heRef": "2:7"
         },
         {
           "de": "SO R. ŠIMO͑N.",
           "he": [],
-          "note": "Die Zuschreibung an R. Schimon steht in beiden deutschen Ausgaben, fehlt aber in der Kaufmann-Zeile."
+          "note": "Die Zuschreibung an R. Schimon steht in beiden deutschen Ausgaben, fehlt aber in der Kaufmann-Zeile.",
+          "heRef": "2:7",
+          "displayAt": null
         },
         {
           "de": "WAS",
@@ -11401,7 +11438,9 @@
         {
           "de": "DERENTWEGEN",
           "he": [],
-          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte."
+          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte.",
+          "heRef": "2:7",
+          "displayAt": 44
         },
         {
           "de": "DAR?",
@@ -12085,7 +12124,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "bringt",
@@ -12448,7 +12488,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "bringt",
@@ -12920,7 +12961,8 @@
         {
           "de": "„Wenn ein Fürst sündigt",
           "he": [],
-          "note": "Die deutsche Ausgabe erweitert den Wortlaut des bei K erst mit ועשה beginnenden Zitats um die einleitende Sünde des Fürsten. Parma und Cambridge beginnen das Zitat wie Kaufmann erst bei ועשה."
+          "note": "Die deutsche Ausgabe erweitert den Wortlaut des bei K erst mit ועשה beginnenden Zitats um die einleitende Sünde des Fürsten. Parma und Cambridge beginnen das Zitat wie Kaufmann erst bei ועשה.",
+          "displayAt": 28
         },
         {
           "de": "und",
@@ -12972,7 +13014,8 @@
         {
           "de": "also",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 34
         },
         {
           "de": "ein Fürst,",
@@ -13200,7 +13243,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "SIND SIE SCHULDIG,",
@@ -13228,7 +13272,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 21
         },
         {
           "de": "SIND SIE FREI.",
@@ -14794,7 +14839,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "der Stier",
@@ -14843,7 +14889,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "geht",
@@ -15030,7 +15077,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "DER FARRE",
@@ -15740,7 +15788,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 28
         },
         {
           "de": "hat",

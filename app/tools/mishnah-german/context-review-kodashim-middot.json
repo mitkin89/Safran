@@ -917,7 +917,8 @@
         {
           "de": "[die ihn schreien hörten],",
           "he": [],
-          "note": "Das Hören des Schreiens ist eine geklammerte Erläuterung der Ausgabe."
+          "note": "Das Hören des Schreiens ist eine geklammerte Erläuterung der Ausgabe.",
+          "displayAt": 34
         },
         {
           "de": "sagten:",
@@ -1304,7 +1305,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 26
         },
         {
           "de": "SCHLUG IHN",
@@ -1392,7 +1394,8 @@
         {
           "de": "ES IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 39
         },
         {
           "de": "DAS GESCHREI",
@@ -2084,7 +2087,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 32
         },
         {
           "de": "DURCH WELCHES",
@@ -2938,7 +2942,8 @@
         {
           "de": "das [Tor]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 25
         },
         {
           "de": "des",
@@ -4811,7 +4816,8 @@
         {
           "de": "[die Tore]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 14
         },
         {
           "de": "zu schliessen,",
@@ -5960,7 +5966,8 @@
         {
           "de": "der Platz",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 12
         },
         {
           "de": "auf",
@@ -6668,12 +6675,14 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 35
         },
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 35
         },
         {
           "de": "die Worte",
@@ -6696,7 +6705,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "sagte",
@@ -8240,7 +8250,8 @@
         {
           "de": "Fol.35",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "GITTER.",
@@ -9728,7 +9739,8 @@
         {
           "de": "der Ausdruck",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 70
         },
         {
           "de": "„umzäunte“",
@@ -11174,7 +11186,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 122
         },
         {
           "de": "DER SÜDWESTLICHEN",
@@ -12472,12 +12485,14 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 130
         },
         {
           "de": "weil",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 130
         },
         {
           "de": "hier",
@@ -12767,7 +12782,8 @@
         {
           "de": "diese hatten keine besonderen Namen.",
           "he": [],
-          "note": "Die Aussage über fehlende besondere Namen der beiden westlichen Tore folgt im Kaufmann-Abschnitt nicht."
+          "note": "Die Aussage über fehlende besondere Namen der beiden westlichen Tore folgt im Kaufmann-Abschnitt nicht.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -12847,7 +12863,8 @@
         {
           "de": "Col.b",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "ZUM",
@@ -13922,7 +13939,8 @@
         {
           "de": "eine Länge von",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 2
         },
         {
           "de": "32",
@@ -13941,7 +13959,8 @@
         {
           "de": "eine Breite von",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 5
         },
         {
           "de": "32",
@@ -14017,7 +14036,8 @@
         {
           "de": "ein Quadrat von",
           "he": [],
-          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt."
+          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt.",
+          "displayAt": 14
         },
         {
           "de": "30",
@@ -14126,7 +14146,8 @@
         {
           "de": "ein Quadrat von",
           "he": [],
-          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt."
+          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt.",
+          "displayAt": 24
         },
         {
           "de": "28",
@@ -14186,7 +14207,8 @@
         {
           "de": "ein Quadrat von",
           "he": [],
-          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt."
+          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt.",
+          "displayAt": 36
         },
         {
           "de": "26",
@@ -14257,7 +14279,8 @@
         {
           "de": "ein Quadrat von",
           "he": [],
-          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt."
+          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt.",
+          "displayAt": 50
         },
         {
           "de": "24",
@@ -14287,7 +14310,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 57
         },
         {
           "de": "sagte",
@@ -14412,7 +14436,8 @@
         {
           "de": "ein Quadrat von",
           "he": [],
-          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt."
+          "note": "Die Ausgabe formuliert das Maß als Seitenlänge eines Quadrats. Die zweite Seite wird dadurch nicht nochmals als Zahl genannt.",
+          "displayAt": 74
         },
         {
           "de": "20",
@@ -15134,7 +15159,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 13
         },
         {
           "de": "ES BLIEBEN",
@@ -15224,7 +15250,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 23
         },
         {
           "de": "ES BLIEBEN",
@@ -15308,7 +15335,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 35
         },
         {
           "de": "ES BLIEBEN",
@@ -15398,7 +15426,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 49
         },
         {
           "de": "ES BLIEBEN",
@@ -18636,7 +18665,8 @@
         {
           "de": "[die Opfertiere]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 42
         },
         {
           "de": "aufzuhängen.",
@@ -18985,7 +19015,8 @@
         {
           "de": "[DIE OPFERTIERE]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 42
         },
         {
           "de": "AUFZUHÄNGEN;",
@@ -19262,7 +19293,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 27
         },
         {
           "de": "ein Absatz",
@@ -21634,7 +21666,8 @@
         {
           "de": "die Stellen",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 33
         },
         {
           "de": "hinter",
@@ -21705,7 +21738,8 @@
         {
           "de": "den Stellen",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 40
         },
         {
           "de": "hinter",
@@ -22224,7 +22258,8 @@
         {
           "de": "[DIE WAND]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 33
         },
         {
           "de": "HINTER",
@@ -22343,12 +22378,14 @@
         {
           "de": "ES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "WAREN",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 49
         },
         {
           "de": "KLAPPTÜREN",
@@ -22362,7 +22399,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 52
         },
         {
           "de": "WURDEN",
@@ -23034,7 +23072,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 67
         },
         {
           "de": "öffnete er",
@@ -23529,7 +23568,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 67
         },
         {
           "de": "ÖFFNETE ER",
@@ -24073,7 +24113,8 @@
         {
           "de": "Fol.37",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "NORDSEITE,",
@@ -24287,7 +24328,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 47
         },
         {
           "de": "DER",
@@ -24717,7 +24759,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 8
         },
         {
           "de": "DER OBERE",
@@ -25641,7 +25684,8 @@
         {
           "de": "dem Anblick",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 38
         },
         {
           "de": "des Allerheiligsten",
@@ -26650,7 +26694,8 @@
         {
           "de": "eine Elle",
           "he": [],
-          "note": "Das Maß der ersten Täfelung ist bei Kaufmann vor כיור nicht eigens genannt."
+          "note": "Das Maß der ersten Täfelung ist bei Kaufmann vor כיור nicht eigens genannt.",
+          "displayAt": 13
         },
         {
           "de": "die Täfelung,",
@@ -27032,7 +27077,8 @@
         {
           "de": "EINE ELLE",
           "he": [],
-          "note": "Die Elle für die erste Verzierung ist im Kaufmann-Text vor כיור nicht eigens genannt."
+          "note": "Die Elle für die erste Verzierung ist im Kaufmann-Text vor כיור nicht eigens genannt.",
+          "displayAt": 13
         },
         {
           "de": "ORNAMENT,",
@@ -27397,7 +27443,8 @@
         {
           "de": "eine Elle",
           "he": [],
-          "note": "Die Elle wird als Maß für טרקסין ergänzt. Kaufmann nennt dort nur den Trennraum."
+          "note": "Die Elle wird als Maß für טרקסין ergänzt. Kaufmann nennt dort nur den Trennraum.",
+          "displayAt": 17
         },
         {
           "de": "der Zwischenraum,",
@@ -28182,7 +28229,8 @@
         {
           "de": "EINE ELLE",
           "he": [],
-          "note": "Die Elle vor der Wanddicke fehlt an dieser Stelle im Kaufmann-Text."
+          "note": "Die Elle vor der Wanddicke fehlt an dieser Stelle im Kaufmann-Text.",
+          "displayAt": 17
         },
         {
           "de": "DIE WANDDICKE,",
@@ -28522,7 +28570,8 @@
         {
           "de": "[DIE BREITE]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 69
         },
         {
           "de": "FÜNFZEHN",
@@ -29220,7 +29269,8 @@
         {
           "de": "Col.b",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "HUNDERTSIEBENUNDACHTZIG",
@@ -29395,7 +29445,8 @@
         {
           "de": "[DER RAUM]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 35
         },
         {
           "de": "ZWISCHEN",
@@ -30615,7 +30666,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 38
         },
         {
           "de": "IM",
@@ -30773,7 +30825,8 @@
         {
           "de": "Von",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "der",
@@ -30792,7 +30845,8 @@
         {
           "de": "sagte R. Elieser, Sohn des Jakob,",
           "he": [],
-          "note": "Die Namensangabe zu Rabbi Elieser ben Jakob vor „ich habe vergessen“ fehlt hier bei Kaufmann."
+          "note": "Die Namensangabe zu Rabbi Elieser ben Jakob vor „ich habe vergessen“ fehlt hier bei Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "habe ich vergessen,",
@@ -30838,7 +30892,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "war",
@@ -31364,7 +31419,8 @@
         {
           "de": "und gelobt sei er, der Aron und seine Söhne erwählt hat, zu stehen und zu dienen vor dem Ewigen im Hause des Allerheiligsten.",
           "he": [],
-          "note": "Das zweite Segensmotiv von der Erwählung Aarons und seiner Söhne steht nach dem bei Kaufmann letzten Segen."
+          "note": "Das zweite Segensmotiv von der Erwählung Aarons und seiner Söhne steht nach dem bei Kaufmann letzten Segen.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -31466,7 +31522,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "DER",
@@ -31485,7 +31542,8 @@
         {
           "de": "SAGTE R. ELIE͑ZER B. JA͑QOB,",
           "he": [],
-          "note": "Die ausdrückliche Namensangabe zu Rabbi Elieser ben Jakob vor „er habe vergessen“ fehlt hier bei Kaufmann."
+          "note": "Die ausdrückliche Namensangabe zu Rabbi Elieser ben Jakob vor „er habe vergessen“ fehlt hier bei Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "ER HABE VERGESSEN,",
@@ -31832,7 +31890,8 @@
         {
           "de": "AN DEM",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 61
         },
         {
           "de": "ABER",
@@ -31910,7 +31969,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 74
         },
         {
           "de": "SIE VERANSTALTETEN",
@@ -32054,7 +32114,8 @@
         {
           "de": "UND GEPRIESEN SEI ER, DER AHRON AUSERWÄHLT HAT UND SEINE SÖHNE, VOR DEM HERRN ZU STEHEN UND DIENST ZU TUN IM HAUSE DES ALLERHEILIGSTEN.",
           "he": [],
-          "note": "Das abschließende Segensmotiv über die Erwählung Aarons und seiner Söhne fehlt im Kaufmann-Abschnitt."
+          "note": "Das abschließende Segensmotiv über die Erwählung Aarons und seiner Söhne fehlt im Kaufmann-Abschnitt.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [

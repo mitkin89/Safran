@@ -1328,7 +1328,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "STEHEN",
@@ -1456,7 +1457,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "DARF ER",
@@ -2006,7 +2008,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "sagten sie",
@@ -2321,7 +2324,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "SIE FRAGTEN",
@@ -2616,7 +2620,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "man sagt",
@@ -3025,7 +3030,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "STEHEN",
@@ -3484,7 +3490,8 @@
           "de": "So die Worte",
           "he": [
             15
-          ]
+          ],
+          "note": "Kaufmann schreibt כדברי in einem Wort. „So“ gibt hier den vergleichenden Anschluss כ־ wieder, „die Worte“ den nominalen Bestandteil."
         },
         {
           "de": "des R.",
@@ -4294,7 +4301,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             13
           ]
@@ -4800,7 +4813,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "HAT",
@@ -5440,7 +5454,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 2
         },
         {
           "de": "ein Teil",
@@ -5610,7 +5625,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ist es",
@@ -5695,7 +5711,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "sagte",
@@ -5803,7 +5820,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 51
         },
         {
           "de": "die zwei",
@@ -5832,7 +5850,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 55
         },
         {
           "de": "ist",
@@ -6311,7 +6330,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "DÜRFEN SIE",
@@ -6393,7 +6413,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "ES",
@@ -6451,7 +6472,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "DARF",
@@ -6663,7 +6685,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 55
         },
         {
           "de": "IST",
@@ -7051,7 +7074,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "hat er",
@@ -7515,7 +7539,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "HAT ER",
@@ -7540,7 +7565,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Furcht vor künftigem Dunkelwerden (ירא שמא תחשך) ist im Deutschen durch tatsächliches Dunkelwerden ersetzt; diese Voraussetzung bleibt ungeklärt. WENN ABER und EBENSO erläutern die elliptische zweite Formel ohne eigene Kaufmann-Wörter. SIGH/zu bleiben exakt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Furcht vor künftigem Dunkelwerden (ירא שמא תחשך) ist im Deutschen durch tatsächliches Dunkelwerden ersetzt; diese Voraussetzung bleibt ungeklärt. WENN ABER und EBENSO erläutern die elliptische zweite Formel ohne eigene Kaufmann-Wörter. SIGH/zu bleiben exakt.",
+          "displayAt": 19
         },
         {
           "de": "AN SEINEM STAMME",
@@ -7942,7 +7968,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "gewährt",
@@ -7993,7 +8020,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             18
           ]
@@ -9187,7 +9220,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Die Übersetzung ergänzt den aus dem Zusammenhang bekannten Bezug."
+          "note": "Die Übersetzung ergänzt den aus dem Zusammenhang bekannten Bezug.",
+          "displayAt": 9
         },
         {
           "de": "GILT",
@@ -9589,7 +9623,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "ist",
@@ -9646,7 +9681,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             15
           ]
@@ -10005,7 +10046,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "DARF",
@@ -10889,7 +10931,8 @@
         {
           "de": "xi,1",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. לעזר ist als ELIEZER nicht sicher aufgelöst. Der Rest mit Dunkelheitsrandfall und Simons Fünfzehn-Ellen-Erlaubnis fehlt nach Durchsicht sämtlicher Goldschmidt-Eruvin-Haupttexte, auch nicht verschoben. TEI17–27 ist Randzusatz; seine Abwesenheit und die weitere Haupttextabwesenheit werden ausdrücklich getrennt vom vorhandenen ersten Fall behandelt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. לעזר ist als ELIEZER nicht sicher aufgelöst. Der Rest mit Dunkelheitsrandfall und Simons Fünfzehn-Ellen-Erlaubnis fehlt nach Durchsicht sämtlicher Goldschmidt-Eruvin-Haupttexte, auch nicht verschoben. TEI17–27 ist Randzusatz; seine Abwesenheit und die weitere Haupttextabwesenheit werden ausdrücklich getrennt vom vorhandenen ersten Fall behandelt.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -11440,7 +11483,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "verlängert man",
@@ -11463,7 +11507,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "macht",
@@ -11820,7 +11865,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "EIN HAUS",
@@ -11883,7 +11929,8 @@
         {
           "de": "ODER WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "DA",
@@ -11956,7 +12003,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "WIRD",
@@ -12274,7 +12322,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             3
           ]
@@ -12851,7 +12905,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "5:3",
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 1
         },
         {
           "de": "DREI",
@@ -14287,7 +14342,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "ÜBERSPRINGE MAN SIE",
@@ -14328,7 +14384,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "ÜBERSPRINGE MAN IHN",
@@ -15877,7 +15934,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             27
           ]
@@ -16206,7 +16269,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "DARF MAN",
@@ -16253,7 +16317,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "DARF MAN",
@@ -16878,7 +16943,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "ist ihm,",
@@ -16984,7 +17050,8 @@
         {
           "de": "hat er dagegen",
           "he": [],
-          "note": "Die deutsche Ausgabe eröffnet den umgekehrten Entfernungsfall mit einem neuen Prädikat."
+          "note": "Die deutsche Ausgabe eröffnet den umgekehrten Entfernungsfall mit einem neuen Prädikat.",
+          "displayAt": 27
         },
         {
           "de": "zu seinem ‘Erub",
@@ -17146,7 +17213,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "verliert",
@@ -17571,7 +17639,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "IN DER WESTSEITE",
@@ -17624,7 +17693,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "IST ES IHM,",
@@ -17725,7 +17795,8 @@
         {
           "de": "UND WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 27
         },
         {
           "de": "VON SEINEM E͑RUB",
@@ -19080,7 +19151,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "JEMAND",
@@ -19216,7 +19288,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "DARF ER",
@@ -19824,7 +19897,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "erwiderten sie",
@@ -20538,7 +20612,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "NUR betont die Einschränkung auf den ersten Fall."
+          "note": "NUR betont die Einschränkung auf den ersten Fall.",
+          "displayAt": 23
         },
         {
           "de": "DANN,",
@@ -20684,7 +20759,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 44
         },
         {
           "de": "AUF",
@@ -21845,7 +21921,8 @@
           "de": "UND",
           "he": [],
           "heRef": "6:2",
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "UNSER VATER",
@@ -22910,7 +22987,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "ist",
@@ -23684,7 +23762,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "IST ES",
@@ -23798,7 +23877,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "IST ES",
@@ -24589,7 +24669,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             23
           ]
@@ -25196,7 +25282,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "BRAUCHEN",
@@ -25213,7 +25300,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "MIT DIESEM",
@@ -25259,7 +25347,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "MIT DIESEM",
@@ -25288,7 +25377,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "BENÖTIGEN SIE",
@@ -26963,7 +27053,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "IST",
@@ -27046,7 +27137,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "NUR betont die Einschränkung."
+          "note": "NUR betont die Einschränkung.",
+          "displayAt": 23
         },
         {
           "de": "DANN,",
@@ -27806,7 +27898,8 @@
         {
           "de": "hat [dagegen] Einer",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der zweite Vergessensrahmen ist im hebräischen Satz elliptisch und wird deutsch ausdrücklich wiederholt; diese hinzugefügten Einer-/Vergessen-Wörter erhalten keinen erfundenen neuen lokalen Anker. ע + ירבו ist ein geteiltes Verb. Hof-Erub und Gassen-Schittuf bleiben als verschiedene Vereinbarungen getrennt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der zweite Vergessensrahmen ist im hebräischen Satz elliptisch und wird deutsch ausdrücklich wiederholt; diese hinzugefügten Einer-/Vergessen-Wörter erhalten keinen erfundenen neuen lokalen Anker. ע + ירבו ist ein geteiltes Verb. Hof-Erub und Gassen-Schittuf bleiben als verschiedene Vereinbarungen getrennt.",
+          "displayAt": 36
         },
         {
           "de": "der",
@@ -28328,7 +28421,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "IST IHNEN",
@@ -28392,7 +28486,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "IST IHNEN",
@@ -28426,7 +28521,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "SIE EINEN E͑RUB",
@@ -28509,7 +28605,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "IST IHNEN",
@@ -28543,7 +28640,8 @@
         {
           "de": "WENN ABER EINER",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der zweite Vergessensfall steht in Kaufmann nur elliptisch als Mitglieder der Gasse und nicht am Schittuf beteiligt. Die längere deutsche Gruppe setzt Nichtteilnahme als vergessen zu beteiligen um; keine positive Teilnahmeklausel. HABEN/WENN ABER EINER sind explizite deutsche Grammatikergänzungen. GASSSE bleibt unverändert."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der zweite Vergessensfall steht in Kaufmann nur elliptisch als Mitglieder der Gasse und nicht am Schittuf beteiligt. Die längere deutsche Gruppe setzt Nichtteilnahme als vergessen zu beteiligen um; keine positive Teilnahmeklausel. HABEN/WENN ABER EINER sind explizite deutsche Grammatikergänzungen. GASSSE bleibt unverändert.",
+          "displayAt": 36
         },
         {
           "de": "VON DEN ANWOHNERN",
@@ -28571,7 +28669,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "IST IHNEN",
@@ -28975,7 +29074,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -29028,7 +29128,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "sind",
@@ -29087,7 +29188,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "ist",
@@ -29579,7 +29681,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "IST",
@@ -29619,7 +29722,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "DER VORDERE",
@@ -29642,7 +29746,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "IST ER",
@@ -29665,7 +29770,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "DIESER",
@@ -29700,7 +29806,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "IST ER",
@@ -29755,7 +29862,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein.",
+          "displayAt": 34
         },
         {
           "de": "R.A͑QIBA",
@@ -30120,7 +30228,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "ist",
@@ -30155,7 +30264,8 @@
         {
           "de": "Hat Einer",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Das zweite Hat Einer ... vergessen wiederholt nur den im Hebräischen elliptisch fortgesetzten Fallrahmen; deshalb keine Verknüpfung an den ersten vergessen-Index0 als wäre es derselbe Vorgang. Die letzte Einzelbesitzerformel ist als Eigentumsidiom zusammengeführt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Das zweite Hat Einer ... vergessen wiederholt nur den im Hebräischen elliptisch fortgesetzten Fallrahmen; deshalb keine Verknüpfung an den ersten vergessen-Index0 als wäre es derselbe Vorgang. Die letzte Einzelbesitzerformel ist als Eigentumsidiom zusammengeführt.",
+          "displayAt": 10
         },
         {
           "de": "aus",
@@ -30201,7 +30311,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "sind",
@@ -30260,7 +30371,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "es hat",
@@ -30662,7 +30774,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "IST ER",
@@ -30697,7 +30810,8 @@
         {
           "de": "WENN EINER",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die erneuten WENN EINER/VERGESSEN-Wörter des zweiten Falles sind ausdrückliche deutsche Ellipsenauflösung. NIGHT bleibt der Quellwortlaut im Kontext eindeutig negativer Erubteilnahme. Der Schluss meint je einen Besitzer pro Hof, kein allgemeines Miteigentum."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die erneuten WENN EINER/VERGESSEN-Wörter des zweiten Falles sind ausdrückliche deutsche Ellipsenauflösung. NIGHT bleibt der Quellwortlaut im Kontext eindeutig negativer Erubteilnahme. Der Schluss meint je einen Besitzer pro Hof, kein allgemeines Miteigentum.",
+          "displayAt": 10
         },
         {
           "de": "AUS",
@@ -30746,7 +30860,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "IST ER",
@@ -30769,7 +30884,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "SIE",
@@ -30890,7 +31006,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "IST ER",
@@ -30931,7 +31048,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "BRAUCHEN",

@@ -1463,7 +1463,8 @@
         {
           "de": "wenn aber",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 23
         },
         {
           "de": "ausser",
@@ -2072,7 +2073,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 40
         },
         {
           "de": "sie",
@@ -2889,7 +2891,8 @@
         {
           "de": "Worauf",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 45
         },
         {
           "de": "die",
@@ -5173,7 +5176,9 @@
         {
           "de": "[ERDE AUF]",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "1:2",
+          "displayAt": 8
         },
         {
           "de": "UND BEDECKE",
@@ -5185,7 +5190,9 @@
         {
           "de": "[DAS BLUT];",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "1:2",
+          "displayAt": 10
         },
         {
           "de": "DIE SCHULE",
@@ -5264,7 +5271,9 @@
         {
           "de": "VOM TAGE [VORHER]",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "1:2",
+          "displayAt": 22
         },
         {
           "de": "VORRÄTIG HAT;",
@@ -5317,7 +5326,9 @@
         {
           "de": "[ERDE]",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "1:2",
+          "displayAt": 26
         },
         {
           "de": "MIT EINER SCHAUFEL",
@@ -5343,7 +5354,9 @@
         {
           "de": "[DAS BLUT]",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "1:2",
+          "displayAt": 28
         },
         {
           "de": "BEDECKE.",
@@ -5954,7 +5967,8 @@
         {
           "de": "WENN MAN DIE",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 15
         },
         {
           "de": "IM",
@@ -7036,7 +7050,8 @@
         {
           "de": "ES IST JA",
           "he": [],
-          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung."
+          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung.",
+          "displayAt": 24
         },
         {
           "de": "EINE",
@@ -9503,7 +9518,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 49
         },
         {
           "de": "koche man",
@@ -9563,7 +9579,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 57
         },
         {
           "de": "stützt man sich",
@@ -11470,7 +11487,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 17
         },
         {
           "de": "in den",
@@ -12196,7 +12214,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 12
         },
         {
           "de": "wegen",
@@ -12814,7 +12833,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 6
         },
         {
           "de": "DARF MAN",
@@ -13116,7 +13136,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 49
         },
         {
           "de": "DARF MAN",
@@ -13177,7 +13198,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 57
         },
         {
           "de": "STÜTZE MAN SICH",
@@ -13479,7 +13501,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 7
         },
         {
           "de": "TAUCHE MAN",
@@ -13653,7 +13676,9 @@
         {
           "de": "[MIT REINEM]",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "heRef": "2:3",
+          "displayAt": 2
         },
         {
           "de": "IN BERÜHRUNG BRINGEN DÜRFE,",
@@ -15885,7 +15910,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 12
         },
         {
           "de": "ALS",
@@ -16069,7 +16095,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 6
         },
         {
           "de": "NUR",
@@ -17251,7 +17278,8 @@
         {
           "de": "selbst wenn",
           "he": [],
-          "note": "Die Konzession wird zur Fallbeschreibung ergänzt."
+          "note": "Die Konzession wird zur Fallbeschreibung ergänzt.",
+          "displayAt": 1
         },
         {
           "de": "es dem Tode nahe ist,",
@@ -18057,7 +18085,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 11
         },
         {
           "de": "über",
@@ -19299,7 +19328,8 @@
         {
           "de": "Von Abba",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "displayAt": 21
         },
         {
           "de": "Schâûl",
@@ -20318,7 +20348,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 9
         },
         {
           "de": "DARF MAN",
@@ -20870,7 +20901,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 26
         },
         {
           "de": "DARF MAN ES",
@@ -21201,7 +21233,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 17
         },
         {
           "de": "DARF MAN",
@@ -21478,7 +21511,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 2
         },
         {
           "de": "DARF MAN ES",
@@ -21537,7 +21571,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 11
         },
         {
           "de": "BEZÜGLICH",
@@ -22428,7 +22463,8 @@
         {
           "de": "ABBA",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "displayAt": 21
         },
         {
           "de": "ŠAÚL",
@@ -22912,7 +22948,8 @@
         {
           "de": "Desgleichen",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 15
         },
         {
           "de": "soll man, wenn man",
@@ -23410,7 +23447,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             28
           ]
@@ -23821,7 +23864,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 21
         },
         {
           "de": "in einem",
@@ -24630,7 +24674,8 @@
         {
           "de": "was Rabbi El‘azar ben Rabbi Simon gestattet.",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die Erlaubnis R. Elazar ben R. Simon fehlt tatsächlich im K-Wortbestand und im TEI von4:5 (dort nur Füllzeichenannotation), auch nicht als Aussage in den Nachbarabschnitten verlagert. Kein falscher Anker an den anders benannten Eliezer in4:6."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die Erlaubnis R. Elazar ben R. Simon fehlt tatsächlich im K-Wortbestand und im TEI von4:5 (dort nur Füllzeichenannotation), auch nicht als Aussage in den Nachbarabschnitten verlagert. Kein falscher Anker an den anders benannten Eliezer in4:6.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -24805,7 +24850,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung."
+          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung.",
+          "displayAt": 3
         },
         {
           "de": "darf",
@@ -25695,7 +25741,8 @@
         {
           "de": "EBENSO",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 15
         },
         {
           "de": "DARF, WER",
@@ -26916,7 +26963,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 22
         },
         {
           "de": "AUF DIESE",
@@ -27511,7 +27559,9 @@
         {
           "de": "vii,1",
           "he": [],
-          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten."
+          "note": "Deutsche Explikation/Paratext ohne eigenes Wort in der Kaufmann-Folge; Einheitsnotiz und Satzkontext erhalten.",
+          "displayAt": null,
+          "heRef": "4:7"
         },
         {
           "de": "MAN DARF",
@@ -27607,7 +27657,9 @@
         {
           "de": "NOCH AUS BACKSTEINEN",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Überhang Feuererzeugung/Ziegelglühen entspricht K4:7: heRef4:7. Zusätzliches BACKSTEINE als Feuerquelle fehlt dort (nicht verwechselt mit anschließendem Ziegelglühen). Erste Vor-ihm-Bedingung fehlt in K-Eliezers Regel; K אף bei den Weisen widerspricht deutschem NUR. Keine Bildprüfung behauptet."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Überhang Feuererzeugung/Ziegelglühen entspricht K4:7: heRef4:7. Zusätzliches BACKSTEINE als Feuerquelle fehlt dort (nicht verwechselt mit anschließendem Ziegelglühen). Erste Vor-ihm-Bedingung fehlt in K-Eliezers Regel; K אף bei den Weisen widerspricht deutschem NUR. Keine Bildprüfung behauptet.",
+          "heRef": "4:7",
+          "displayAt": null
         },
         {
           "de": "NOCH",
@@ -29725,7 +29777,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 6
         },
         {
           "de": "richtet",
@@ -29767,7 +29820,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 10
         },
         {
           "de": "richtet",
@@ -30192,12 +30246,14 @@
         {
           "de": "(Trägt man eine Kohle in öffentliches Gebiet hinaus, so ist man strafbar;",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die parenthetische Transfer-/Strafregel für Kohle/Flamme fehlt im gesamten K-Beitzah-Wortbestand, nicht als reiner Erläuterungszusatz einer sonst gleichen Rechtsfolge behandelt. Zisternenregel ist dagegen vorhanden und exakt separat verknüpft; keine Rückschlüsse aus anderer Version."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die parenthetische Transfer-/Strafregel für Kohle/Flamme fehlt im gesamten K-Beitzah-Wortbestand, nicht als reiner Erläuterungszusatz einer sonst gleichen Rechtsfolge behandelt. Zisternenregel ist dagegen vorhanden und exakt separat verknüpft; keine Rückschlüsse aus anderer Version.",
+          "displayAt": null
         },
         {
           "de": "verfährt man ähnlich mit einer Flamme, so ist man straffrei.)",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die parenthetische Transfer-/Strafregel für Kohle/Flamme fehlt im gesamten K-Beitzah-Wortbestand, nicht als reiner Erläuterungszusatz einer sonst gleichen Rechtsfolge behandelt. Zisternenregel ist dagegen vorhanden und exakt separat verknüpft; keine Rückschlüsse aus anderer Version."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die parenthetische Transfer-/Strafregel für Kohle/Flamme fehlt im gesamten K-Beitzah-Wortbestand, nicht als reiner Erläuterungszusatz einer sonst gleichen Rechtsfolge behandelt. Zisternenregel ist dagegen vorhanden und exakt separat verknüpft; keine Rückschlüsse aus anderer Version.",
+          "displayAt": null
         },
         {
           "de": "Die Zisterne",
@@ -30488,7 +30544,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 11
         },
         {
           "de": "dürfen sie",
@@ -30739,7 +30796,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 4
         },
         {
           "de": "dürfen sie",
@@ -31598,7 +31656,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die Übersetzung führt die Alternative mit „ob“ ein."
+          "note": "Die Übersetzung führt die Alternative mit „ob“ ein.",
+          "displayAt": 4
         },
         {
           "de": "DES FEIERNS",
@@ -32026,7 +32085,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 67
         },
         {
           "de": "UM SO MEHR",
@@ -32704,7 +32764,8 @@
           "de": "SO",
           "he": [],
           "heRef": "5:4",
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 6
         },
         {
           "de": "GLEICHT",
@@ -32737,7 +32798,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "5:4",
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 8
         },
         {
           "de": "AM",
@@ -32759,7 +32821,8 @@
           "de": "SO",
           "he": [],
           "heRef": "5:4",
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 10
         },
         {
           "de": "GLEICHT",
@@ -33216,12 +33279,14 @@
         {
           "de": "WENN MAN EINE KOHLE AUF ÖFFENTLICHES GEBIET HINAUSBRINGT, IST MAN SCHULDIG,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Deutsche Transfer-/Strafregel für Kohle/Flamme fehlt auch in den übrigen Kaufmann-Beitzah-Abschnitten; keine erfundene Verknüpfung. K anschließende Zisternen-/Brunnenregel15–28 fehlt ihrerseits in den vorhandenen deutschen Nachbarabschnitten."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Deutsche Transfer-/Strafregel für Kohle/Flamme fehlt auch in den übrigen Kaufmann-Beitzah-Abschnitten; keine erfundene Verknüpfung. K anschließende Zisternen-/Brunnenregel15–28 fehlt ihrerseits in den vorhandenen deutschen Nachbarabschnitten.",
+          "displayAt": null
         },
         {
           "de": "WENN EINE FLAMME, IST MAN FREI.",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Deutsche Transfer-/Strafregel für Kohle/Flamme fehlt auch in den übrigen Kaufmann-Beitzah-Abschnitten; keine erfundene Verknüpfung. K anschließende Zisternen-/Brunnenregel15–28 fehlt ihrerseits in den vorhandenen deutschen Nachbarabschnitten."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Deutsche Transfer-/Strafregel für Kohle/Flamme fehlt auch in den übrigen Kaufmann-Beitzah-Abschnitten; keine erfundene Verknüpfung. K anschließende Zisternen-/Brunnenregel15–28 fehlt ihrerseits in den vorhandenen deutschen Nachbarabschnitten.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -33600,7 +33665,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 11
         },
         {
           "de": "DÜRFEN SIE",
@@ -33707,7 +33773,8 @@
           "de": "SO",
           "he": [],
           "heRef": "5:7",
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 4
         },
         {
           "de": "DÜRFEN SIE",

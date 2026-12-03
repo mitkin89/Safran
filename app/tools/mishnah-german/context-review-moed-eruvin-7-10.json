@@ -201,7 +201,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "wenn",
@@ -636,7 +637,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "können",
@@ -1397,7 +1399,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "machen sie",
@@ -1473,7 +1476,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "machen sie",
@@ -1692,7 +1696,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "machen sie den ‘Erub",
@@ -2942,7 +2947,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Hoffmann verweist in der Fußnote auf eine Fassung mit לא אמרו statt ולא אמרו, in der das deutsche „Und“ entfällt. Kaufmann liest לא אמרו."
+          "note": "Hoffmann verweist in der Fußnote auf eine Fassung mit לא אמרו statt ולא אמרו, in der das deutsche „Und“ entfällt. Kaufmann liest לא אמרו.",
+          "displayAt": 14
         },
         {
           "de": "sie haben",
@@ -3220,7 +3226,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             8
           ]
@@ -3317,7 +3329,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "kann man",
@@ -3385,7 +3398,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "kann man",
@@ -3728,7 +3742,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             10
           ]
@@ -3790,7 +3810,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu."
+          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu.",
+          "displayAt": 19
         },
         {
           "de": "räumen sie ein,",
@@ -3915,7 +3936,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 36,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             36
           ]
@@ -4272,7 +4299,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "KÖNNEN SIE",
@@ -4359,7 +4387,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "MÜSSEN SIE",
@@ -4698,7 +4727,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "MÜSSEN SIE",
@@ -4751,7 +4781,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "DÜRFEN",
@@ -4876,7 +4907,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "KÖNNEN SIE",
@@ -4904,7 +4936,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "ODER schließt die freiwillige Alternative an."
+          "note": "ODER schließt die freiwillige Alternative an.",
+          "displayAt": 38
         },
         {
           "de": "[ZUSAMMEN] EINEN",
@@ -4945,7 +4978,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "WENN ABER eröffnet die abweichende Fallbedingung."
+          "note": "WENN ABER eröffnet die abweichende Fallbedingung.",
+          "displayAt": 42
         },
         {
           "de": "MEHR,",
@@ -4956,7 +4990,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "MACHEN SIE",
@@ -5360,7 +5395,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "MACHEN SIE",
@@ -5458,7 +5494,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "MACHEN SIE",
@@ -5589,7 +5626,8 @@
           "de": "SO",
           "he": [],
           "heRef": "7:4",
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "KÖNNEN SIE",
@@ -5643,7 +5681,8 @@
           "de": "SO",
           "he": [],
           "heRef": "7:4",
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "MÜSSEN SIE",
@@ -5913,7 +5952,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "MÜSSEN SIE",
@@ -6031,7 +6071,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "MACHEN SIE",
@@ -6680,7 +6721,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 2
         },
         {
           "de": "FÜGE MAN",
@@ -6772,7 +6814,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "FÜGE MAN HINZU",
@@ -7142,7 +7185,13 @@
           ]
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 4,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             4
           ]
@@ -7208,7 +7257,8 @@
         {
           "de": "ÜBERHAUPT",
           "he": [],
-          "note": "ÜBERHAUPT eröffnet die Begründung."
+          "note": "ÜBERHAUPT eröffnet die Begründung.",
+          "displayAt": 14
         },
         {
           "de": "HABEN SIE",
@@ -8180,7 +8230,13 @@
           ]
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 36,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             36
           ]
@@ -9037,7 +9093,13 @@
           "he": []
         },
         {
-          "de": "so die Worte",
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -9510,7 +9572,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "gehört",
@@ -9645,7 +9708,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 25,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             25
           ]
@@ -9720,7 +9789,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "was",
@@ -10014,7 +10084,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "ist es kein",
@@ -10109,7 +10180,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "„oder“ markiert den letzten Listeneintrag als Alternative."
+          "note": "„oder“ markiert den letzten Listeneintrag als Alternative.",
+          "displayAt": 20
         },
         {
           "de": "die",
@@ -10616,7 +10688,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -11357,7 +11435,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "sagte",
@@ -11917,7 +11996,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "sagten sie",
@@ -12158,7 +12238,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "darf man",
@@ -12280,7 +12361,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "man",
@@ -13396,7 +13478,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "ist",
@@ -14680,7 +14763,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "GEHÖRT",
@@ -14727,7 +14811,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "WAS NIEDRIGER IST,",
@@ -14804,7 +14889,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "NIEDRIGER,",
@@ -15183,7 +15269,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "IST ER KEIN",
@@ -15218,7 +15305,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "MACHT",
@@ -15247,7 +15335,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "IN EINEM",
@@ -15356,7 +15445,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "MACHT ER VERBOTEN.",
@@ -17477,7 +17567,8 @@
         {
           "de": "WENN ES",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "ZWEI",
@@ -17517,7 +17608,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "MAN",
@@ -19047,7 +19139,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -19489,7 +19587,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "ist",
@@ -19560,7 +19659,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "ist",
@@ -19661,7 +19761,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "ist",
@@ -19734,7 +19835,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             33
           ]
@@ -20260,7 +20367,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             21
           ]
@@ -20638,7 +20751,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "darf man",
@@ -20665,7 +20779,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             12
           ]
@@ -21400,7 +21520,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "IST",
@@ -21476,7 +21597,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "IST",
@@ -21922,7 +22044,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "IST",
@@ -22045,7 +22168,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "IST ES",
@@ -22081,7 +22205,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "IST ES",
@@ -22112,7 +22237,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "IST ES",
@@ -22740,7 +22866,13 @@
           ]
         },
         {
-          "de": "diese Worte",
+          "de": "diese",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "Worte",
           "he": [
             11
           ]
@@ -22808,7 +22940,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "warte er",
@@ -23188,7 +23321,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "wären ihrer",
@@ -23229,7 +23363,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "„Es“ eröffnet den deutschen unpersönlichen Satz."
+          "note": "„Es“ eröffnet den deutschen unpersönlichen Satz.",
+          "displayAt": 24
         },
         {
           "de": "darf",
@@ -23300,7 +23435,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "sagte man",
@@ -25787,7 +25923,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "darf man,",
@@ -26391,7 +26528,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             22
           ]
@@ -26411,7 +26554,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "sagte man",
@@ -26843,7 +26987,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "sagte",
@@ -28721,7 +28866,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             10
           ]
@@ -28876,7 +29027,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             34
           ]
@@ -29446,7 +29603,13 @@
           "note": "[PAARE] bezeichnet die aus dem ersten Urteil übernommene Einheit."
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             11
           ]
@@ -29508,7 +29671,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "WARTE MAN, BIS ES DUNKEL WIRD,",
@@ -30356,7 +30520,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "ROLLE ER SIE",
@@ -30379,7 +30544,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "JEMAND",
@@ -30437,7 +30603,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "DARF ER SIE,",
@@ -30525,7 +30692,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "WENDE ER SIE",
@@ -30949,7 +31117,8 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gold endet nach Vorsprungregel; lokale Mensch-Standort/4-Ellen-Regel nicht in Nachfolger10:6 vorhanden. Kein eigenständiger Gold10:5 und keine Harn-/Speichelregel in10:4/10:6. Vollständiges tatsächliches K10:5-Zielfeld zusätzlich als crossUnitSources+unrenderedHebrew mit heRef erfasst, weil kein eigener deutscher Quellabschnitt existiert. K-TEI S07326.2.2.10.4 einschliesslich lokaler add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert. Cross-K10:5 besitzt eigene TEI-Randerweiterung zur öffentlichen/privaten Urinier-Richtung, aber keinen entsprechenden Gold-Haupttextsatz."
+          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gold endet nach Vorsprungregel; lokale Mensch-Standort/4-Ellen-Regel nicht in Nachfolger10:6 vorhanden. Kein eigenständiger Gold10:5 und keine Harn-/Speichelregel in10:4/10:6. Vollständiges tatsächliches K10:5-Zielfeld zusätzlich als crossUnitSources+unrenderedHebrew mit heRef erfasst, weil kein eigener deutscher Quellabschnitt existiert. K-TEI S07326.2.2.10.4 einschliesslich lokaler add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert. Cross-K10:5 besitzt eigene TEI-Randerweiterung zur öffentlichen/privaten Urinier-Richtung, aber keinen entsprechenden Gold-Haupttextsatz.",
+          "displayAt": null
         },
         {
           "de": "AUF",
@@ -31649,7 +31818,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "DARF MAN",
@@ -31991,7 +32161,8 @@
         {
           "de": "viii,1",
           "he": [],
-          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gold10:8 endet nach Baumwurzeln; Tür/Hecken/Matten nicht in10:9 (Schlüsselöffnung) vorhanden. K-TEI S07326.2.2.10.8 ohne lokale add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert."
+          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gold10:8 endet nach Baumwurzeln; Tür/Hecken/Matten nicht in10:9 (Schlüsselöffnung) vorhanden. K-TEI S07326.2.2.10.8 ohne lokale add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -32032,7 +32203,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "DARF MAN,",
@@ -32144,7 +32316,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "DARF MAN",
@@ -34079,7 +34252,8 @@
         {
           "de": "xiv,1",
           "he": [],
-          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Fingerverband mit Bast/Riedmaterial wird gegen Blutentzug abgegrenzt. Gold endet hier; Rampensalz und Brunnenregeln nicht in Nachfolger10:15. K-TEI S07326.2.2.10.14 ohne lokale add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert."
+          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Fingerverband mit Bast/Riedmaterial wird gegen Blutentzug abgegrenzt. Gold endet hier; Rampensalz und Brunnenregeln nicht in Nachfolger10:15. K-TEI S07326.2.2.10.14 ohne lokale add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -34113,7 +34287,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "UMWICKLE ER",
@@ -34606,7 +34781,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "BRINGE ES",
@@ -35065,7 +35241,8 @@
         {
           "de": "[IM TEMPEL]",
           "he": [],
-          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gürtel verhindert Verzögerung versus Holzzange verhindert zusätzliche Unreinheit. Tempelprivileg hebt nur abgeleitete Schvut-Beschränkung auf, nicht jedes Werkverbot. K-TEI S07326.2.2.10.15 einschliesslich lokaler add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert."
+          "note": "Deutsche erläuternde oder elliptisch wiederholte Formulierung ohne eigenes ausgedrucktes K-Gegenwort an dieser Stelle. Kontext: Gürtel verhindert Verzögerung versus Holzzange verhindert zusätzliche Unreinheit. Tempelprivileg hebt nur abgeleitete Schvut-Beschränkung auf, nicht jedes Werkverbot. K-TEI S07326.2.2.10.15 einschliesslich lokaler add/del geprüft; keine neue Faksimileprüfung, K-Wortarray und Grenzen unverändert.",
+          "displayAt": 70
         },
         {
           "de": "HABEN SIE",

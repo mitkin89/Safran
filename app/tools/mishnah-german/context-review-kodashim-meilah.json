@@ -441,7 +441,8 @@
         {
           "de": "die Fälle,",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht den Subjekts- oder Objektbezug des elliptischen hebräischen Satzes."
+          "note": "Die Ausgabe verdeutlicht den Subjekts- oder Objektbezug des elliptischen hebräischen Satzes.",
+          "displayAt": 55
         },
         {
           "de": "in denen",
@@ -778,7 +779,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "AN DER NORDSEITE",
@@ -842,7 +844,8 @@
         {
           "de": "DAS BLUT",
           "he": [],
-          "note": "Die Ausgabe nennt beim Sprengen bzw. Auffangen das Blut ausdrücklich."
+          "note": "Die Ausgabe nennt beim Sprengen bzw. Auffangen das Blut ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "NACHTS",
@@ -876,7 +879,8 @@
         {
           "de": "DAS BLUT",
           "he": [],
-          "note": "Die Ausgabe nennt beim Sprengen bzw. Auffangen das Blut ausdrücklich."
+          "note": "Die Ausgabe nennt beim Sprengen bzw. Auffangen das Blut ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "AM TAGE",
@@ -935,7 +939,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "GIBT ES",
@@ -1012,7 +1017,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 41
         },
         {
           "de": "GIBT ES",
@@ -1077,7 +1083,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 50
         },
         {
           "de": "GIBT ES",
@@ -1552,7 +1559,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "jemand",
@@ -1728,7 +1736,8 @@
         {
           "de": "das Verbot [der Veruntreuung]",
           "he": [],
-          "note": "Die Fassung nennt das wegfallende Veruntreuungsverbot vor der hebräischen Schlussbegründung ausdrücklich."
+          "note": "Die Fassung nennt das wegfallende Veruntreuungsverbot vor der hebräischen Schlussbegründung ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "fort",
@@ -2814,7 +2823,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "GIBT ES",
@@ -3212,12 +3222,14 @@
         {
           "de": "die Opferstücke",
           "he": [],
-          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle."
+          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle.",
+          "displayAt": 17
         },
         {
           "de": "der Veruntreuung",
           "he": [],
-          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle."
+          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle.",
+          "displayAt": 16
         },
         {
           "de": "und",
@@ -3346,7 +3358,8 @@
         {
           "de": "die Folge",
           "he": [],
-          "note": "Die Ausgabe erläutert die Folge der Opferhandlung ausdrücklich."
+          "note": "Die Ausgabe erläutert die Folge der Opferhandlung ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "nur",
@@ -3854,7 +3867,8 @@
         {
           "de": "EINE VERUNTREUUNG AN DEN OPFERTEILEN",
           "he": [],
-          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle."
+          "note": "Die zusätzlichen deutschen Angaben zum Vorgang nach der Blutsprengung fehlen in Kaufmanns verkürzter Darlegung an dieser Stelle.",
+          "displayAt": 17
         },
         {
           "de": "UND NICHT",
@@ -4316,7 +4330,8 @@
         {
           "de": "[des Kopfes]",
           "he": [],
-          "note": "Die Klammer bezeichnet den Kopf des Vogels als betroffenen Körperteil."
+          "note": "Die Klammer bezeichnet den Kopf des Vogels als betroffenen Körperteil.",
+          "displayAt": 5
         },
         {
           "de": "erhält es die Eigenschaft,",
@@ -4562,7 +4577,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "IST ES",
@@ -4659,7 +4675,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "IST MAN",
@@ -4802,7 +4819,8 @@
         {
           "de": "[des Kopfes]",
           "he": [],
-          "note": "Die Klammer bezeichnet den Kopf des Vogels als betroffenen Körperteil."
+          "note": "Die Klammer bezeichnet den Kopf des Vogels als betroffenen Körperteil.",
+          "displayAt": 5
         },
         {
           "de": "erhält es die Eigenschaft,",
@@ -4968,7 +4986,8 @@
         {
           "de": "[die Asche]",
           "he": [],
-          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt."
+          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt.",
+          "displayAt": 24
         },
         {
           "de": "nach dem",
@@ -5071,7 +5090,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "IST ES",
@@ -5165,7 +5185,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "IST MAN",
@@ -5236,7 +5257,8 @@
         {
           "de": "[DIE ASCHE]",
           "he": [],
-          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt."
+          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt.",
+          "displayAt": 24
         },
         {
           "de": "IN DEN",
@@ -5616,7 +5638,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 8
         },
         {
           "de": "SIND SIE",
@@ -5704,7 +5727,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "IST MAN",
@@ -6031,7 +6055,8 @@
         {
           "de": "[die Asche]",
           "he": [],
-          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt."
+          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt.",
+          "displayAt": 27
         },
         {
           "de": "nach dem",
@@ -6121,7 +6146,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "IST ES",
@@ -6209,7 +6235,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "IST MAN",
@@ -6587,7 +6614,8 @@
         {
           "de": "[ihre Asche]",
           "he": [],
-          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt."
+          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt.",
+          "displayAt": 31
         },
         {
           "de": "nach dem",
@@ -6703,7 +6731,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "SIND SIE",
@@ -6791,7 +6820,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "IST MAN",
@@ -7263,7 +7293,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "SIND SIE",
@@ -7388,7 +7419,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 20
         },
         {
           "de": "IST MAN",
@@ -7929,7 +7961,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "IST MAN",
@@ -8259,7 +8292,8 @@
         {
           "de": "[die Asche]",
           "he": [],
-          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt."
+          "note": "Die Fassung nennt die zurückbleibende Asche ausdrücklich als Subjekt.",
+          "displayAt": 28
         },
         {
           "de": "nach dem",
@@ -8355,7 +8389,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "SIND SIE",
@@ -8451,7 +8486,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "IST MAN",
@@ -9034,7 +9070,8 @@
         {
           "de": "der auf",
           "he": [],
-          "note": "Die Ausgabe nennt die gemeinte Handlung bzw. rechtliche Folge im Parallelglied ausdrücklich."
+          "note": "Die Ausgabe nennt die gemeinte Handlung bzw. rechtliche Folge im Parallelglied ausdrücklich.",
+          "displayAt": 60
         },
         {
           "de": "Verworfenes",
@@ -9217,7 +9254,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "SIND SIE",
@@ -9964,7 +10002,8 @@
         {
           "de": "die Nutzniessung",
           "he": [],
-          "note": "Die Ausgabe bezeichnet die Nutznießung als Tatbestand ausdrücklich."
+          "note": "Die Ausgabe bezeichnet die Nutznießung als Tatbestand ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "von ihm",
@@ -10398,7 +10437,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "darf man",
@@ -10837,7 +10877,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "DARF MAN",
@@ -10930,7 +10971,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "ER GESTORBEN IST",
@@ -10964,7 +11006,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "FÄLLT ES",
@@ -10987,12 +11030,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "GELD",
           "he": [],
-          "note": "Das abgesonderte Geld wird von der deutschen Fassung ausdrücklich als Geld für das jeweilige Opfer bezeichnet."
+          "note": "Das abgesonderte Geld wird von der deutschen Fassung ausdrücklich als Geld für das jeweilige Opfer bezeichnet.",
+          "displayAt": 20
         },
         {
           "de": "MIT BESTIMMUNG,",
@@ -11296,7 +11341,8 @@
         {
           "de": "[Die Vorschrift über]",
           "he": [],
-          "note": "Die Klammer verdeutlicht die Vorschrift über das Blut."
+          "note": "Die Klammer verdeutlicht die Vorschrift über das Blut.",
+          "displayAt": 3
         },
         {
           "de": "das Blut",
@@ -11342,7 +11388,8 @@
         {
           "de": "[die über]",
           "he": [],
-          "note": "Die Klammer stellt die Vorschrift über das Gussopfer der ersten gegenüber."
+          "note": "Die Klammer stellt die Vorschrift über das Gussopfer der ersten gegenüber.",
+          "displayAt": 8
         },
         {
           "de": "die Giessopfer",
@@ -11710,7 +11757,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "GIBT ES",
@@ -11775,7 +11823,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 30
         },
         {
           "de": "GIBT ES",
@@ -12302,7 +12351,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "JEMAND",
@@ -12338,7 +12388,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "GIBT ES",
@@ -12718,7 +12769,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "man",
@@ -12962,7 +13014,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "EINE ESELIN,",
@@ -13078,7 +13131,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "für die Ausbesserung",
@@ -13112,7 +13166,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "nicht",
@@ -13208,7 +13263,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "einen Taubenschlag",
@@ -13231,7 +13287,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "einen Baum",
@@ -13254,7 +13311,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "ein Feld",
@@ -13540,7 +13598,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich."
+          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich.",
+          "displayAt": 70
         },
         {
           "de": "das,",
@@ -13557,7 +13616,8 @@
         {
           "de": "dies die Worte des R. Jehuda.",
           "he": [],
-          "note": "Die Zuschreibung des ersten Ausspruchs an R. Jehuda fehlt in Kaufmann."
+          "note": "Die Zuschreibung des ersten Ausspruchs an R. Jehuda fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -13583,7 +13643,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 75
         },
         {
           "de": "jemand",
@@ -14125,7 +14186,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "EIN FELD",
@@ -14156,7 +14218,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 36
         },
         {
           "de": "GIBT ES EINE VERUNTREUUNG",
@@ -14422,7 +14485,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 69
         },
         {
           "de": "GIBT ES EINE VERUNTREUUNG",
@@ -14482,7 +14546,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 75
         },
         {
           "de": "JEMAND",
@@ -14517,7 +14582,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 79
         },
         {
           "de": "GIBT ES EINE VERUNTREUUNG",
@@ -15347,7 +15413,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "DARF MAN",
@@ -15505,7 +15572,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 25
         },
         {
           "de": "DARF MAN",
@@ -15619,7 +15687,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 36
         },
         {
           "de": "GIBT ES",
@@ -15888,7 +15957,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "man",
@@ -15929,7 +15999,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "die Schatzmeister",
@@ -16154,7 +16225,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "GIBT ES EINE VERUNTREUUNG",
@@ -16672,7 +16744,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "sechs",
@@ -18797,7 +18870,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht den Subjekts- oder Objektbezug des elliptischen hebräischen Satzes."
+          "note": "Die Ausgabe verdeutlicht den Subjekts- oder Objektbezug des elliptischen hebräischen Satzes.",
+          "displayAt": 11
         },
         {
           "de": "die Worte des",
@@ -18975,7 +19049,8 @@
         {
           "de": "[eine Frau]",
           "he": [],
-          "note": "Die deutsche Klammer formuliert das weibliche Subjekt ausdrücklich als Frau."
+          "note": "Die deutsche Klammer formuliert das weibliche Subjekt ausdrücklich als Frau.",
+          "displayAt": 33
         },
         {
           "de": "eine Kette",
@@ -19015,7 +19090,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "hat sie",
@@ -19557,7 +19633,8 @@
         {
           "de": "[EINE FRAU]",
           "he": [],
-          "note": "Die Klammer führt das weibliche Subjekt als Frau an."
+          "note": "Die Klammer führt das weibliche Subjekt als Frau an.",
+          "displayAt": 33
         },
         {
           "de": "EINE HALSKETTE",
@@ -19586,7 +19663,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "TRINKT SIE",
@@ -19615,7 +19693,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 43
         },
         {
           "de": "BEGEHT SIE EINE VERUNTREUUNG,",
@@ -19680,7 +19759,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 51
         },
         {
           "de": "BEGEHT ER EINE VERUNTREUUNG",
@@ -20211,7 +20291,8 @@
         {
           "de": "[DEN WERT]",
           "he": [],
-          "note": "Die Ausgabe beschreibt die Minderung ausdrücklich als Schädigung des Wertes."
+          "note": "Die Ausgabe beschreibt die Minderung ausdrücklich als Schädigung des Wertes.",
+          "displayAt": 3
         },
         {
           "de": "GEMINDERT HAT,",
@@ -20454,7 +20535,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "5:3",
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "EINER",
@@ -20517,7 +20599,8 @@
           "de": "UND WIEDER EIN ANDERER DARAUF GERITTEN IST,",
           "he": [],
           "heRef": "5:3",
-          "note": "Die dritte Person im Reitbeispiel kommt zusätzlich im Deutschen vor. Kaufmann nennt nur den ersten Reiter und seinen Gefährten."
+          "note": "Die dritte Person im Reitbeispiel kommt zusätzlich im Deutschen vor. Kaufmann nennt nur den ersten Reiter und seinen Gefährten.",
+          "displayAt": null
         },
         {
           "de": "SO",
@@ -21794,7 +21877,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "BEGEHT",
@@ -21999,7 +22083,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "BEGEHT",
@@ -22058,7 +22143,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 48
         },
         {
           "de": "BEGEHT ER EINE VERUNTREUUNG,",
@@ -23347,7 +23433,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "HAT",
@@ -23384,7 +23471,8 @@
         {
           "de": "DER BEAUFTRAGTE",
           "he": [],
-          "note": "Die deutsche Fassung nennt den Beauftragten im negativen Fall erneut."
+          "note": "Die deutsche Fassung nennt den Beauftragten im negativen Fall erneut.",
+          "displayAt": 7
         },
         {
           "de": "NICHT",
@@ -23407,7 +23495,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "HAT",
@@ -23436,7 +23525,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "ER",
@@ -23536,7 +23626,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "HAT",
@@ -23559,7 +23650,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ER",
@@ -23683,7 +23775,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 41
         },
         {
           "de": "HABEN SIE",
@@ -24978,7 +25071,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "HABEN",
@@ -25196,7 +25290,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 63
         },
         {
           "de": "HAT",
@@ -25968,7 +26063,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "HABEN",
@@ -26139,7 +26235,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "ER",
@@ -26270,7 +26367,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 53
         },
         {
           "de": "HABEN",
@@ -26775,7 +26873,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Das deutsche Pronomen nimmt das in der hebräischen Nominalfügung vorausgesetzte Subjekt auf."
+          "note": "Das deutsche Pronomen nimmt das in der hebräischen Nominalfügung vorausgesetzte Subjekt auf.",
+          "displayAt": 39
         },
         {
           "de": "die Worte des",
@@ -26989,7 +27088,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "DARF ER",
@@ -27059,12 +27159,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "ABER",
           "he": [],
-          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich."
+          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "EINEM",
@@ -27419,7 +27521,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Das deutsche Pronomen nimmt das in der hebräischen Nominalfügung vorausgesetzte Subjekt auf."
+          "note": "Das deutsche Pronomen nimmt das in der hebräischen Nominalfügung vorausgesetzte Subjekt auf.",
+          "displayAt": 17
         },
         {
           "de": "die Worte des",
@@ -27494,7 +27597,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der Fälle ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "R.",
@@ -27761,7 +27865,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "HAT ER,",
@@ -27872,7 +27977,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich."
+          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "PFLICHTET",
@@ -27895,7 +28001,8 @@
         {
           "de": "DEN WEISEN",
           "he": [],
-          "note": "Goldschmidt benennt die Weisen als diejenigen, denen Akiba beipflichtet."
+          "note": "Goldschmidt benennt die Weisen als diejenigen, denen Akiba beipflichtet.",
+          "displayAt": 27
         },
         {
           "de": "BEI,",
@@ -27959,7 +28066,8 @@
         {
           "de": "[DAS GELD]",
           "he": [],
-          "note": "Die Übersetzung nennt das ausgegebene bzw. übergebene Geld ausdrücklich."
+          "note": "Die Übersetzung nennt das ausgegebene bzw. übergebene Geld ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "NACH UND NACH",

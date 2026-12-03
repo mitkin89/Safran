@@ -154,7 +154,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "schwört",
@@ -342,7 +343,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "soll",
@@ -820,7 +822,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "DER EINE",
@@ -1214,7 +1217,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "schwört",
@@ -1895,7 +1899,8 @@
         {
           "de": "letzterer",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 12
         },
         {
           "de": "aber",
@@ -1953,7 +1958,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "hat er",
@@ -2449,7 +2455,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "hat",
@@ -2747,7 +2754,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 45
         },
         {
           "de": "hat er",
@@ -2806,7 +2814,8 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe."
+          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -3101,7 +3110,8 @@
         {
           "de": "Dagegen",
           "he": [],
-          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus."
+          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus.",
+          "displayAt": 12
         },
         {
           "de": "der Fund",
@@ -3741,7 +3751,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             21
           ]
@@ -4829,7 +4845,8 @@
         {
           "de": "Sind es",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 42
         },
         {
           "de": "Schuldscheine",
@@ -4897,7 +4914,8 @@
         {
           "de": "sind es",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 47
         },
         {
           "de": "dagegen",
@@ -5036,7 +5054,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "lasse er",
@@ -5520,7 +5539,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 53
         },
         {
           "de": "JEMAND",
@@ -6008,7 +6028,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 47
         },
         {
           "de": "man",
@@ -6234,7 +6255,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "JEMAND",
@@ -6471,7 +6493,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 47
         },
         {
           "de": "ER",
@@ -6883,7 +6906,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 41
         },
         {
           "de": "ist man verpflichtet,",
@@ -6945,7 +6969,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "JEMAND",
@@ -7387,7 +7412,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "soll man",
@@ -7532,7 +7558,8 @@
         {
           "de": "(findet man es)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 42
         },
         {
           "de": "in der Hälfte",
@@ -7697,7 +7724,8 @@
         {
           "de": "iii,1",
           "he": [],
-          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe."
+          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -7866,7 +7894,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "NEHME ER",
@@ -8017,7 +8046,8 @@
         {
           "de": "(Findet man es)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 5
         },
         {
           "de": "zwischen",
@@ -8064,7 +8094,8 @@
         {
           "de": "(Findet man etwas)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 11
         },
         {
           "de": "vor",
@@ -8105,7 +8136,8 @@
         {
           "de": "(findet man es)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 16
         },
         {
           "de": "zwischen",
@@ -8259,7 +8291,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "muss er",
@@ -8368,7 +8401,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "ZWISCHEN",
@@ -8415,7 +8449,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 11
         },
         {
           "de": "VOR",
@@ -8503,7 +8538,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "JEMAND",
@@ -9257,7 +9293,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             9
           ]
@@ -10906,7 +10948,8 @@
         {
           "de": "(Fand er)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 32
         },
         {
           "de": "silberne",
@@ -10984,7 +11027,8 @@
         {
           "de": "(Fand er)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 42
         },
         {
           "de": "goldene",
@@ -11091,7 +11135,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 56
         },
         {
           "de": "er gewöhnlich",
@@ -11553,7 +11598,8 @@
         {
           "de": "DAS",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 56
         },
         {
           "de": "ER",
@@ -11739,7 +11785,8 @@
         {
           "de": "(findet man aber)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 12
         },
         {
           "de": "einen Esel,",
@@ -11898,7 +11945,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "ist er verpflichtet,",
@@ -12158,7 +12206,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 64
         },
         {
           "de": "geht",
@@ -12386,7 +12435,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "[DER FINDER]",
@@ -12832,7 +12882,8 @@
         {
           "de": "(findet man es)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 5
         },
         {
           "de": "im",
@@ -12878,7 +12929,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "es",
@@ -13115,7 +13167,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "ist er",
@@ -13252,7 +13305,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "ist man frei,",
@@ -13309,7 +13363,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "ist man verpflichtet.",
@@ -13422,7 +13477,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 78
         },
         {
           "de": "darauf",
@@ -13879,7 +13935,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "IST ER",
@@ -13924,7 +13981,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 42
         },
         {
           "de": "[DER EIGENTÜMER]",
@@ -14084,7 +14142,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "IST ER",
@@ -14369,7 +14428,8 @@
         {
           "de": "(handelt es sich um)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 5
         },
         {
           "de": "sein Verlorenes",
@@ -14420,7 +14480,8 @@
         {
           "de": "(handelt es sich um)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 10
         },
         {
           "de": "das Verlorene",
@@ -15588,7 +15649,8 @@
         {
           "de": "(so gelten folgende Bestimmungen:)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 9
         },
         {
           "de": "Zahlt er",
@@ -15690,7 +15752,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "soll",
@@ -15890,7 +15953,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "soll",
@@ -16320,7 +16384,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 36
         },
         {
           "de": "ER",
@@ -16571,7 +16636,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "schwöre",
@@ -16624,7 +16690,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "sagte",
@@ -16693,7 +16760,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 23
         },
         {
           "de": "muss",
@@ -17164,7 +17232,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "muss er",
@@ -17426,7 +17495,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "GEBE ER",
@@ -17696,7 +17766,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "sagte",
@@ -17754,7 +17825,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 35
         },
         {
           "de": "bleibe",
@@ -17950,7 +18022,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "GEBE ER",
@@ -18263,7 +18336,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "gebe man",
@@ -18417,7 +18491,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 43
         },
         {
           "de": "bleibe",
@@ -19470,7 +19545,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 32
         },
         {
           "de": "sagt",
@@ -20422,7 +20498,8 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 28
         },
         {
           "de": "die Krüge",
@@ -20492,7 +20569,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Der deutsche Zusatz betont die Aussage."
+          "note": "Der deutsche Zusatz betont die Aussage.",
+          "displayAt": 37
         },
         {
           "de": "wenn",
@@ -20831,7 +20909,8 @@
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 28
         },
         {
           "de": "ALTE",
@@ -21127,7 +21206,8 @@
         {
           "de": "(da gilt Folgendes:)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 11
         },
         {
           "de": "zerbricht es",
@@ -21220,7 +21300,8 @@
         {
           "de": "zerbricht es",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 19
         },
         {
           "de": "aber,",
@@ -21333,7 +21414,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "ist er,",
@@ -21710,7 +21792,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 26
         },
         {
           "de": "ER",
@@ -21995,7 +22078,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "ist er schuldig,",
@@ -22499,7 +22583,8 @@
         {
           "de": "deshalb ist er, wenn es verloren geht, nicht schuldig, dafür zu haften.",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "Ist es",
@@ -22545,12 +22630,14 @@
         {
           "de": "deshalb ist er, wenn es verloren geht, schuldig, dafür zu haften.",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "(Liegt das Geld)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 13
         },
         {
           "de": "bei",
@@ -22664,7 +22751,8 @@
         {
           "de": "deshalb ist er, wenn es verloren geht, nicht dafür zu haften schuldig.",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "Ein Krämer",
@@ -22705,7 +22793,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 26
         },
         {
           "de": "die Worte",
@@ -22746,7 +22835,8 @@
         {
           "de": "Ein Krämer",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 32
         },
         {
           "de": "ist",
@@ -22877,7 +22967,8 @@
         {
           "de": "DAHER IST ER, WENN ES ABHANDEN GEKOMMEN IST, NICHT ERSATZPFLICHTIG,",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "UND WENN",
@@ -22905,12 +22996,14 @@
         {
           "de": "DAHER IST ER, WENN ES ABHANDEN GEKOMMEN IST, ERSATZPFLICHTIG;",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "ABER",
@@ -22997,7 +23090,8 @@
         {
           "de": "DAHER IST ER, WENN ES ABHANDEN GEKOMMEN IST, NICHT ERSATZPFLICHTIG.",
           "he": [],
-          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann."
+          "note": "Die deutsche Quelle knüpft an die Benutzung eine ausdrückliche Haftungsentscheidung im Verlustfall. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "EIN KRÄMER",
@@ -23201,7 +23295,8 @@
         {
           "de": "(Er ersetzt es so)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 12
         },
         {
           "de": "wie",
@@ -23402,7 +23497,8 @@
         {
           "de": "(denn es heisst (Exod. 22, 7): »Dass er nicht seine Hand ausgestreckt hat nach dem Gute seines Nächsten«",
           "he": [],
-          "note": "Die Ausgabe fügt den Schriftbeweis aus Exodus ein. Der Kaufmann-Abschnitt geht unmittelbar zur Frage כיצד über."
+          "note": "Die Ausgabe fügt den Schriftbeweis aus Exodus ein. Der Kaufmann-Abschnitt geht unmittelbar zur Frage כיצד über.",
+          "displayAt": null
         },
         {
           "de": "(Auf welche Weise?)",
@@ -23528,7 +23624,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "bezahlt er",
@@ -25199,7 +25296,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 29
         },
         {
           "de": "wird",
@@ -25389,7 +25487,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 6
         },
         {
           "de": "der Sela",
@@ -25584,7 +25683,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "sagte er",
@@ -25628,7 +25728,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "sagten sie",
@@ -25974,7 +26075,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "ER",
@@ -26341,7 +26443,8 @@
         {
           "de": "(das),",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 33
         },
         {
           "de": "um was",
@@ -26735,7 +26838,8 @@
         {
           "de": "(Der Betrag der Übervorteilung ist)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 11
         },
         {
           "de": "vier",
@@ -27822,7 +27926,8 @@
         {
           "de": "Bei",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 9
         },
         {
           "de": "fünf",
@@ -27860,7 +27965,8 @@
         {
           "de": "Das Objekt",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 12
         },
         {
           "de": "des Geständnisses",
@@ -28195,7 +28301,8 @@
         {
           "de": "IN",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 9
         },
         {
           "de": "FÜNF",
@@ -29674,7 +29781,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 55
         },
         {
           "de": "sagten sie",
@@ -29897,7 +30005,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 19
         },
         {
           "de": "BRAUCHT",
@@ -31212,7 +31321,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 31
         },
         {
           "de": "einem",
@@ -31304,7 +31414,8 @@
         {
           "de": "(Er darf ihn)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 42
         },
         {
           "de": "aber nicht",
@@ -31783,7 +31894,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 31
         },
         {
           "de": "EINEM",
@@ -32563,7 +32675,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 46
         },
         {
           "de": "die Worte",
@@ -32609,7 +32722,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus."
+          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus.",
+          "displayAt": 51
         },
         {
           "de": "gestehen sie zu,",
@@ -33385,7 +33499,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 26
         },
         {
           "de": "jemand",
@@ -33474,7 +33589,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 37
         },
         {
           "de": "dann",
@@ -33496,7 +33612,8 @@
         {
           "de": "(Silber-)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 40
         },
         {
           "de": "Denar",
@@ -33782,7 +33899,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "JEMAND",
@@ -33840,7 +33958,8 @@
         {
           "de": "DIES IST VERBOTEN,",
           "he": [],
-          "note": "Die Übersetzung verdeutlicht die Rechtsfolge."
+          "note": "Die Übersetzung verdeutlicht die Rechtsfolge.",
+          "displayAt": 19
         },
         {
           "de": "WEIL",
@@ -33915,7 +34034,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 29
         },
         {
           "de": "JEMAND",
@@ -34812,7 +34932,8 @@
         {
           "de": "ii,1",
           "he": [],
-          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe."
+          "note": "Die Angabe ist die Abschnittsnummer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -34829,7 +34950,8 @@
         {
           "de": "[GELD]",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 0
         },
         {
           "de": "GEBORGT HAT,",
@@ -35108,7 +35230,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "ist dies verboten.",
@@ -35254,7 +35377,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 38
         },
         {
           "de": "so",
@@ -35471,7 +35595,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "IST DIES VERBOTEN.",
@@ -35482,7 +35607,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "JEMAND EINEM",
@@ -36178,7 +36304,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 5
         },
         {
           "de": "DARF MAN",
@@ -37717,7 +37844,8 @@
         {
           "de": "(Ist der Marktpreis bekannt geworden, darf man abschliessen, denn obwohl dieser keine hat, so hat doch ein anderer).",
           "he": [],
-          "note": "Die Ausgabe fügt die Zulässigkeit nach Preisfeststellung und deren Begründung aus dem Bestand eines Dritten ein. Dieser Satz fehlt in Kaufmann."
+          "note": "Die Ausgabe fügt die Zulässigkeit nach Preisfeststellung und deren Begründung aus dem Bestand eines Dritten ein. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "War",
@@ -38271,7 +38399,8 @@
         {
           "de": "IST DER MARKTPREIS FESTGESETZT WORDEN, SO DARF MAN ABSCHLIESSEN, DENN WENN DIESER KEINE HAT, SO HAT SIEEIN ANDERER.",
           "he": [],
-          "note": "Die Ausgabe fügt die Zulässigkeit nach Preisfeststellung und deren Begründung aus dem Bestand eines Dritten ein. Dieser Satz fehlt in Kaufmann."
+          "note": "Die Ausgabe fügt die Zulässigkeit nach Preisfeststellung und deren Begründung aus dem Bestand eines Dritten ein. Dieser Satz fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "IST",
@@ -39312,7 +39441,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus."
+          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus.",
+          "displayAt": 26
         },
         {
           "de": "NICHT",
@@ -39514,7 +39644,8 @@
         {
           "de": "»leihe mir,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 14
         },
         {
           "de": "bis",
@@ -39613,7 +39744,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 27
         },
         {
           "de": "soll",
@@ -39855,7 +39987,8 @@
         {
           "de": "BORGE MIR",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 14
         },
         {
           "de": "BIS",
@@ -41299,7 +41432,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 52
         },
         {
           "de": "ER",
@@ -41328,7 +41462,8 @@
         {
           "de": "[GELD]",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 55
         },
         {
           "de": "ZU LEIHEN,",
@@ -41417,7 +41552,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 67
         },
         {
           "de": "ER",
@@ -41478,7 +41614,8 @@
         {
           "de": "FÜR DEIN GELD,",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 73
         },
         {
           "de": "DAS DU",
@@ -42584,7 +42721,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "kann er",
@@ -42795,7 +42933,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "JEMAND",
@@ -43682,7 +43821,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "jemand",
@@ -43784,7 +43924,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 31
         },
         {
           "de": "er",
@@ -43952,7 +44093,8 @@
         {
           "de": "Mietet er denselben, ihn",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 51
         },
         {
           "de": "im Tale",
@@ -44027,7 +44169,8 @@
         {
           "de": "Geschah es",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 60
         },
         {
           "de": "aber",
@@ -44050,7 +44193,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "ist er schuldig.",
@@ -44300,7 +44444,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "JEMAND",
@@ -44406,7 +44551,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 51
         },
         {
           "de": "ABER,",
@@ -44497,7 +44643,8 @@
         {
           "de": "GESCHIEHT ES",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 60
         },
         {
           "de": "INFOLGE",
@@ -44514,7 +44661,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "IST ER ERSATZPFLICHTIG.",
@@ -44525,7 +44673,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "JEMAND",
@@ -44613,7 +44762,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 31
         },
         {
           "de": "ER",
@@ -44839,7 +44989,8 @@
         {
           "de": "(Mietet er sie)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 10
         },
         {
           "de": "für’s Tal",
@@ -44896,7 +45047,8 @@
         {
           "de": "Mietet er sie,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 16
         },
         {
           "de": "um",
@@ -44931,7 +45083,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "ist er frei;",
@@ -44942,7 +45095,8 @@
         {
           "de": "mietet er sie",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 21
         },
         {
           "de": "aber,",
@@ -44980,7 +45134,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "ist er schuldig,",
@@ -45094,7 +45249,8 @@
         {
           "de": "(mietet er ihn zu)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 7
         },
         {
           "de": "Getreide",
@@ -45122,7 +45278,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "ist er schuldig,",
@@ -45151,7 +45308,8 @@
         {
           "de": "Mietet er ihn,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 14
         },
         {
           "de": "um",
@@ -45198,7 +45356,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "ist er frei;",
@@ -45473,7 +45632,8 @@
         {
           "de": "UM",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 7
         },
         {
           "de": "GETREIDE",
@@ -45576,7 +45736,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "IST ER ERSATZFREI;",
@@ -45863,7 +46024,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 11
         },
         {
           "de": "(als)",
@@ -45890,7 +46052,8 @@
         {
           "de": "(Sagt Einer zum Andern:)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 13
         },
         {
           "de": "„hüte",
@@ -45925,7 +46088,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "ist er",
@@ -45949,7 +46113,8 @@
         {
           "de": "(sagt er:)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 19
         },
         {
           "de": "„hüte",
@@ -46208,7 +46373,8 @@
         {
           "de": "[SAGT JEMAND:]",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 13
         },
         {
           "de": "HÜTE",
@@ -46255,7 +46421,8 @@
         {
           "de": "[SAGT JEMAND ZU EINEM:]",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 19
         },
         {
           "de": "HÜTE",
@@ -47005,7 +47172,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "muss er schwören.",
@@ -47196,7 +47364,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "MUSS ER SCHWÖREN.",
@@ -47371,7 +47540,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "ist er",
@@ -47482,7 +47652,8 @@
         {
           "de": "(wo es üblich ist)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 20
         },
         {
           "de": "Süsses",
@@ -47606,7 +47777,8 @@
         {
           "de": "Da ging er",
           "he": [],
-          "note": "Der deutsche Text erzählt ausdrücklich, dass der Sohn hinging. Bei Kaufmann folgt die Vereinbarung über die Kost direkt auf den Auftrag."
+          "note": "Der deutsche Text erzählt ausdrücklich, dass der Sohn hinging. Bei Kaufmann folgt die Vereinbarung über die Kost direkt auf den Auftrag.",
+          "displayAt": 37
         },
         {
           "de": "und machte",
@@ -47671,7 +47843,8 @@
         {
           "de": "„mein Sohn,",
           "he": [],
-          "note": "Die Anrede „mein Sohn“ ist gegenüber Kaufmann in die direkte Rede eingefügt."
+          "note": "Die Anrede „mein Sohn“ ist gegenüber Kaufmann in die direkte Rede eingefügt.",
+          "displayAt": 45
         },
         {
           "de": "selbst wenn",
@@ -47856,7 +48029,8 @@
         {
           "de": "„(Ich nehme euch nur)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 70
         },
         {
           "de": "unter",
@@ -48371,7 +48545,8 @@
         {
           "de": "DA GING ER HIN",
           "he": [],
-          "note": "Der deutsche Text erzählt ausdrücklich, dass der Sohn hinging. Bei Kaufmann folgt die Vereinbarung über die Kost direkt auf den Auftrag."
+          "note": "Der deutsche Text erzählt ausdrücklich, dass der Sohn hinging. Bei Kaufmann folgt die Vereinbarung über die Kost direkt auf den Auftrag.",
+          "displayAt": 37
         },
         {
           "de": "UND VERABREDETE",
@@ -48430,7 +48605,8 @@
         {
           "de": "MEIN SOHN,",
           "he": [],
-          "note": "Die Anrede „mein Sohn“ ist gegenüber Kaufmann in die direkte Rede eingefügt."
+          "note": "Die Anrede „mein Sohn“ ist gegenüber Kaufmann in die direkte Rede eingefügt.",
+          "displayAt": 45
         },
         {
           "de": "SELBST WENN",
@@ -50392,7 +50568,8 @@
         {
           "de": "WOHL",
           "he": [],
-          "note": "Der deutsche Zusatz betont die Aussage."
+          "note": "Der deutsche Zusatz betont die Aussage.",
+          "displayAt": 10
         },
         {
           "de": "ABER",
@@ -51970,7 +52147,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "muss er auslösen",
@@ -52280,7 +52458,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 17
         },
         {
           "de": "ESAUSEINANDER GEFALLENE",
@@ -53049,7 +53228,8 @@
         {
           "de": "(Wenn)",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "zwei",
@@ -53129,7 +53309,8 @@
         {
           "de": "(Kommen sie)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 27
         },
         {
           "de": "von",
@@ -53174,7 +53355,8 @@
         {
           "de": "(wenn)",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 31
         },
         {
           "de": "von zwei",
@@ -53207,7 +53389,8 @@
         {
           "de": "(Wenn)",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "ein Räuber",
@@ -53246,7 +53429,8 @@
         {
           "de": "(Wenn)",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "ein Löwe,",
@@ -53690,7 +53874,8 @@
         {
           "de": "[KOMMEN SIE]",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 27
         },
         {
           "de": "VON",
@@ -53752,7 +53937,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "IST DIES",
@@ -53824,7 +54010,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 46
         },
         {
           "de": "NUR,",
@@ -54903,7 +55090,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "7:11",
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "ER",
@@ -55401,7 +55589,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "ist er frei,",
@@ -55531,7 +55720,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "ist er schuldig,",
@@ -55553,7 +55743,8 @@
         {
           "de": "»Ist",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 44
         },
         {
           "de": "der Herr",
@@ -55780,7 +55971,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "IST ER ERSATZFREI,",
@@ -55853,7 +56045,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 30
         },
         {
           "de": "ER",
@@ -55934,7 +56127,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "IST ER ERSATZPFLICHTIG,",
@@ -55951,7 +56145,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 44
         },
         {
           "de": "der Eigentümer",
@@ -56211,7 +56406,8 @@
         {
           "de": "nun",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "sagt",
@@ -56469,7 +56665,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "schwöre",
@@ -56906,7 +57103,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "IST ER ERSATZPFLICHTIG.",
@@ -56917,7 +57115,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "DER MIETER",
@@ -57038,7 +57237,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 47
         },
         {
           "de": "DER EINE",
@@ -57079,7 +57279,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "MUSS",
@@ -57114,7 +57315,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 57
         },
         {
           "de": "DER EINE",
@@ -57352,7 +57554,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "ist er frei.",
@@ -57686,7 +57889,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 67
         },
         {
           "de": "ist er schuldig.",
@@ -57875,7 +58079,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "IST",
@@ -57897,7 +58102,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "ABER",
@@ -58136,7 +58342,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 67
         },
         {
           "de": "IST",
@@ -58355,7 +58562,8 @@
         {
           "de": "(»es geschah)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 15
         },
         {
           "de": "nachdem ich gekauft hatte;«",
@@ -58366,7 +58574,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "theilen sie.",
@@ -58659,7 +58868,8 @@
         {
           "de": "(»es war)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 57
         },
         {
           "de": "der grosse«,",
@@ -58682,7 +58892,8 @@
         {
           "de": "(»es war)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 60
         },
         {
           "de": "der kleine;«",
@@ -58693,7 +58904,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "schwöre",
@@ -58976,7 +59188,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "TEILEN SIE.",
@@ -58987,7 +59200,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "[DER VERKÄUFER]",
@@ -59179,7 +59393,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 43
         },
         {
           "de": "DER VERKÄUFER",
@@ -59277,7 +59492,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 55
         },
         {
           "de": "DER EINE",
@@ -59318,7 +59534,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "SCHWÖRE",
@@ -59359,7 +59576,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 65
         },
         {
           "de": "DER EINE",
@@ -59700,7 +59918,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "teilen sie.",
@@ -59845,7 +60064,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "teilen sie.",
@@ -59924,7 +60144,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 4
         },
         {
           "de": "WENIGER",
@@ -59987,7 +60208,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "SIE",
@@ -60091,7 +60313,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "TEILEN SIE.",
@@ -60102,12 +60325,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "EINEM",
           "he": [],
-          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Bezug ausdrücklich."
+          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Bezug ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "EIN STROM",
@@ -60235,7 +60460,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "TEILEN SIE.",
@@ -60311,7 +60537,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "kann er",
@@ -61547,7 +61774,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "ist es",
@@ -61617,7 +61845,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "ist es",
@@ -62101,7 +62330,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "DIE SACHE",
@@ -62372,7 +62602,8 @@
         {
           "de": "War es",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 17
         },
         {
           "de": "Ein",
@@ -62417,7 +62648,8 @@
         {
           "de": "(waren es)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 21
         },
         {
           "de": "zwei,",
@@ -62731,7 +62963,8 @@
         {
           "de": "BESTAND ES AUS",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 17
         },
         {
           "de": "EINEM",
@@ -62984,7 +63217,8 @@
         {
           "de": "(ist es üblich)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 7
         },
         {
           "de": "auszureissen,",
@@ -63001,7 +63235,8 @@
         {
           "de": "(ist es üblich)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 9
         },
         {
           "de": "hinterher",
@@ -63590,7 +63825,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "darf er,",
@@ -63736,7 +63972,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "kann er,",
@@ -65213,7 +65450,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 15
         },
         {
           "de": "sagt",
@@ -65650,7 +65888,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "kann er,",
@@ -66497,7 +66736,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "GEBE ER",
@@ -66708,7 +66948,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 6
         },
         {
           "de": "darf es",
@@ -66737,7 +66978,8 @@
         {
           "de": "(hat er es übernommen),",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 8
         },
         {
           "de": "um",
@@ -66816,7 +67058,8 @@
         {
           "de": "Übernimmt er es zu",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 16
         },
         {
           "de": "Getreide,",
@@ -66867,7 +67110,8 @@
         {
           "de": "übernimmt er es zu",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 20
         },
         {
           "de": "Hülsenfrüchten,",
@@ -67141,7 +67385,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "MIT",
@@ -67879,7 +68124,8 @@
         {
           "de": "hat er es von ihm",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 3
         },
         {
           "de": "auf sieben",
@@ -68116,7 +68362,8 @@
         {
           "de": "HAT ER ES VON IHM",
           "he": [],
-          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt."
+          "note": "Die Ausgabe wiederholt den vorausgehenden Sachverhalt.",
+          "displayAt": 3
         },
         {
           "de": "AUF SIEBEN",
@@ -69276,7 +69523,8 @@
         {
           "de": "(der)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 45
         },
         {
           "de": "in seiner Zeit",
@@ -70371,7 +70619,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "nimmt man",
@@ -71349,7 +71598,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "Einer",
@@ -71518,7 +71768,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 9
         },
         {
           "de": "ERWÄGE MAN,",
@@ -71553,7 +71804,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "EINER",
@@ -72340,7 +72592,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 29
         },
         {
           "de": "würde",
@@ -73112,7 +73365,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "eine Wand",
@@ -73159,7 +73413,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "ist man",
@@ -73271,7 +73526,8 @@
         {
           "de": "(geschah es aber)",
           "he": [],
-          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt."
+          "note": "Die Klammer erläutert den im Hebräischen nur vorausgesetzten Sachverhalt.",
+          "displayAt": 43
         },
         {
           "de": "nach",
@@ -73288,7 +73544,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 45
         },
         {
           "de": "ist er schuldig.",
@@ -73635,7 +73892,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "EINE WAND",
@@ -73682,7 +73940,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "IST",
@@ -73706,7 +73965,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 30
         },
         {
           "de": "MAN",
@@ -73811,7 +74071,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 43
         },
         {
           "de": "ABER",
@@ -73833,7 +74094,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 45
         },
         {
           "de": "IST ER ERSATZPFLICHTIG.",
@@ -73970,7 +74232,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:5",
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "ER",
@@ -74087,7 +74350,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:5",
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "HÖRE MAN",
@@ -74114,7 +74378,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:5",
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "JEMAND",
@@ -74275,7 +74540,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:5",
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 53
         },
         {
           "de": "ER",
@@ -74552,7 +74818,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 12
         },
         {
           "de": "er sagt",
@@ -74575,7 +74842,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "hört man",
@@ -74598,7 +74866,8 @@
         {
           "de": "Wenn,",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "nachdem jener",
@@ -74675,7 +74944,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "hört man",
@@ -74698,7 +74968,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "jemand",
@@ -74786,7 +75057,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 44
         },
         {
           "de": "er sagt",
@@ -74827,7 +75099,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 50
         },
         {
           "de": "hört man",
@@ -74850,7 +75123,8 @@
         {
           "de": "Wenn,",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 53
         },
         {
           "de": "nachdem Jener",
@@ -74927,7 +75201,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 64
         },
         {
           "de": "hört man",
@@ -74950,7 +75225,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 67
         },
         {
           "de": "jemand",
@@ -74991,7 +75267,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 71
         },
         {
           "de": "soll,",
@@ -75126,7 +75403,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 89
         },
         {
           "de": "man",
@@ -75511,7 +75789,8 @@
         {
           "de": "WOHL",
           "he": [],
-          "note": "Der deutsche Zusatz betont die Aussage."
+          "note": "Der deutsche Zusatz betont die Aussage.",
+          "displayAt": 82
         },
         {
           "de": "ABER",
@@ -75574,7 +75853,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 89
         },
         {
           "de": "MAN",
@@ -75666,7 +75946,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 99
         },
         {
           "de": "MUSS ER",
@@ -75883,7 +76164,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "sagt",
@@ -75906,7 +76188,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 11
         },
         {
           "de": "gehört",
@@ -75941,7 +76224,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 16
         },
         {
           "de": "gehört dem Untern.",
@@ -75952,7 +76236,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "sagte",
@@ -76039,7 +76324,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "sagte",
@@ -76132,7 +76418,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 43
         },
         {
           "de": "sagte",
@@ -76223,7 +76510,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 59
         },
         {
           "de": "sagt",
@@ -76658,7 +76946,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 43
         },
         {
           "de": "SPRACH",

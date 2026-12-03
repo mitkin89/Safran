@@ -366,7 +366,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "ist sie untauglich.",
@@ -437,7 +438,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 29
         },
         {
           "de": "wann",
@@ -466,7 +468,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "sie",
@@ -555,7 +558,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 45
         },
         {
           "de": "ist sie brauchbar.",
@@ -720,7 +724,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "ist es",
@@ -1406,7 +1411,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "ist sie unbrauchbar;",
@@ -1466,7 +1472,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "ist sie geeignet.",
@@ -1567,17 +1574,20 @@
         {
           "de": "was dagegen für Unreinheit unempfänglich",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         },
         {
           "de": "und aus der Erde hervorgewachsen ist,",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         },
         {
           "de": "eignet sich als Decke.",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -1940,7 +1950,13 @@
           ]
         },
         {
-          "de": "Das ist die Meinung",
+          "de": "Das ist",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Meinung",
           "he": [
             2
           ]
@@ -2031,7 +2047,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "ist sie brauchbar;",
@@ -2239,7 +2256,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 6
         },
         {
           "de": "meint",
@@ -2315,7 +2333,8 @@
         {
           "de": "während",
           "he": [],
-          "note": "Die Ausgabe stellt Schammais Aussage der bei K zuerst genannten von Hillel voran."
+          "note": "Die Ausgabe stellt Schammais Aussage der bei K zuerst genannten von Hillel voran.",
+          "displayAt": 8
         },
         {
           "de": "das Haus",
@@ -2651,7 +2670,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "ist sie brauchbar.",
@@ -2707,7 +2727,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 17
         },
         {
           "de": "ist das keine",
@@ -2965,7 +2986,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "ist sie,",
@@ -3024,7 +3046,8 @@
         {
           "de": "[zieht man jene]",
           "he": [],
-          "note": "Die deutsche Ausgabe entfaltet das im Hebräischen elliptische Gegenbeispiel mit dem zuvor genannten Aufziehen der Wände."
+          "note": "Die deutsche Ausgabe entfaltet das im Hebräischen elliptische Gegenbeispiel mit dem zuvor genannten Aufziehen der Wände.",
+          "displayAt": 12
         },
         {
           "de": "von unten",
@@ -3041,7 +3064,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "ist sie,",
@@ -3220,7 +3244,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 41
         },
         {
           "de": "ist sie untauglich.",
@@ -3418,7 +3443,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "ist es,",
@@ -3585,7 +3611,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 30
         },
         {
           "de": "ist sie,",
@@ -3887,7 +3914,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "ist sie",
@@ -3898,7 +3926,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 7
         },
         {
           "de": "R.",
@@ -3951,7 +3980,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 14
         },
         {
           "de": "den Weisen aber",
@@ -4043,7 +4073,8 @@
         {
           "de": "wurde sie",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt das Herstellen bzw. Bestimmen auch bei der zweiten Zweckangabe, wo K nur den Zweck nennt."
+          "note": "Die deutsche Fassung wiederholt das Herstellen bzw. Bestimmen auch bei der zweiten Zweckangabe, wo K nur den Zweck nennt.",
+          "displayAt": 27
         },
         {
           "de": "aber zur Decke",
@@ -4164,7 +4195,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 42
         },
         {
           "de": "ist sie",
@@ -4207,7 +4239,8 @@
         {
           "de": "wurde sie",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt das Herstellen bzw. Bestimmen auch bei der zweiten Zweckangabe, wo K nur den Zweck nennt."
+          "note": "Die deutsche Fassung wiederholt das Herstellen bzw. Bestimmen auch bei der zweiten Zweckangabe, wo K nur den Zweck nennt.",
+          "displayAt": 47
         },
         {
           "de": "dagegen",
@@ -4232,7 +4265,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 48
         },
         {
           "de": "kann",
@@ -4754,7 +4788,8 @@
         {
           "de": "worauf",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 30
         },
         {
           "de": "Rabban",
@@ -4855,7 +4890,8 @@
         {
           "de": "darum",
           "he": [],
-          "note": "Das deutsche „darum/daher“ macht die Folgerung ausdrücklich."
+          "note": "Das deutsche „darum/daher“ macht die Folgerung ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "schläft er",
@@ -5601,7 +5637,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 7
         },
         {
           "de": "ist sie tauglich,",
@@ -5644,7 +5681,8 @@
         {
           "de": "[macht man sie dagegen]",
           "he": [],
-          "note": "Die deutsche Ausgabe setzt das in dieser Klausel nur mitzuverstehende Prädikat ausdrücklich ein."
+          "note": "Die deutsche Ausgabe setzt das in dieser Klausel nur mitzuverstehende Prädikat ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "auf",
@@ -5691,7 +5729,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 18
         },
         {
           "de": "ist sie tauglich,",
@@ -5746,7 +5785,8 @@
         {
           "de": "Sind",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 30
         },
         {
           "de": "zwei",
@@ -5831,7 +5871,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "ist sie tauglich,",
@@ -5886,7 +5927,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 41
         },
         {
           "de": "jedoch",
@@ -5938,7 +5980,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 46
         },
         {
           "de": "ist sie tauglich",
@@ -6039,7 +6082,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 59
         },
         {
           "de": "darf",
@@ -7725,7 +7769,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "erklärt",
@@ -7778,7 +7823,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 14
         },
         {
           "de": "sagten",
@@ -7817,7 +7863,8 @@
         {
           "de": "Ist es nicht",
           "he": [],
-          "note": "Die Ausgabe kleidet die Erzählung in eine rhetorische Frage."
+          "note": "Die Ausgabe kleidet die Erzählung in eine rhetorische Frage.",
+          "displayAt": 19
         },
         {
           "de": "eine Tatsache,",
@@ -7882,7 +7929,8 @@
         {
           "de": "(R.)",
           "he": [],
-          "note": "Die Ausgabe setzt vor Jochanan den Titel R., der hier bei K fehlt."
+          "note": "Die Ausgabe setzt vor Jochanan den Titel R., der hier bei K fehlt.",
+          "displayAt": 29
         },
         {
           "de": "Jochanan",
@@ -7979,7 +8027,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 39
         },
         {
           "de": "antworteten",
@@ -8010,7 +8059,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 44
         },
         {
           "de": "ein Beweis",
@@ -9928,7 +9978,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 13
         },
         {
           "de": "ist er",
@@ -9987,7 +10038,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "ist er tauglich.",
@@ -10666,7 +10718,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 14
         },
         {
           "de": "ist er untauglich.",
@@ -10724,7 +10777,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "ist er",
@@ -10859,7 +10913,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "ist er",
@@ -11099,7 +11154,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "geplatzt,",
@@ -11116,7 +11172,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 9
         },
         {
           "de": "es fehlt",
@@ -11146,7 +11203,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "ist er untauglich,",
@@ -11231,7 +11289,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "ist er tauglich.",
@@ -11491,7 +11550,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 3
         },
         {
           "de": "R.",
@@ -11558,7 +11618,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 13
         },
         {
           "de": "muss",
@@ -11603,7 +11664,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             19
           ]
@@ -11623,7 +11690,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der deutsche Text setzt den Rabbentitel vor Jose ein, der in K vor diesem Namen nicht steht."
+          "note": "Der deutsche Text setzt den Rabbentitel vor Jose ein, der in K vor diesem Namen nicht steht.",
+          "displayAt": 22
         },
         {
           "de": "Jose",
@@ -11878,9 +11946,9 @@
         },
         {
           "de": "So",
-          "he": [
-            6
-          ]
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
         },
         {
           "de": "die",
@@ -12014,17 +12082,20 @@
         {
           "de": "Worauf man ihm erwiderte:",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         },
         {
           "de": "Sie haben sie darunter",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         },
         {
           "de": "mit Gleichartigem gebunden.",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -12421,7 +12492,8 @@
           "de": "So die Worte",
           "he": [
             11
-          ]
+          ],
+          "note": "Kaufmann schreibt כדברי in einem Wort. „So“ gibt hier den vergleichenden Anschluss כ־ wieder, „die Worte“ den nominalen Bestandteil."
         },
         {
           "de": "der",
@@ -14513,7 +14585,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 16
         },
         {
           "de": "ist er frei,",
@@ -16712,7 +16785,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 16
         },
         {
           "de": "aufrichtet,",
@@ -16798,12 +16872,16 @@
         {
           "de": "lesen und der ganze Satz",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Der deutsche Haupttext enthält nach An jedem Tagezu eine eingedrungene editorische Anweisung; diese bleibt unsicher ohne K-Anker. Das folgende alternative Übersetzungszitat entspricht K4:7 (מיד התינוקות als aus der Hand der Knaben) und ist explizit mit heRef4:7 gebunden, nicht als Teil des Weidenumzugs ausgegeben. K40–42 wiederholt Hilfe (אנא והושיעה נא), Deutsch glücken ist abweichendes Zitat. Abschiedsformel und Eliezer fehlen in dieser K-Folge und im Folgeabschnitt4:6; als abweichender Textbestand unsicher."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Der deutsche Haupttext enthält nach An jedem Tagezu eine eingedrungene editorische Anweisung; diese bleibt unsicher ohne K-Anker. Das folgende alternative Übersetzungszitat entspricht K4:7 (מיד התינוקות als aus der Hand der Knaben) und ist explizit mit heRef4:7 gebunden, nicht als Teil des Weidenumzugs ausgegeben. K40–42 wiederholt Hilfe (אנא והושיעה נא), Deutsch glücken ist abweichendes Zitat. Abschiedsformel und Eliezer fehlen in dieser K-Folge und im Folgeabschnitt4:6; als abweichender Textbestand unsicher.",
+          "heRef": "4:7",
+          "displayAt": null
         },
         {
           "de": "wie folgt zu übersetzen:",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Der deutsche Haupttext enthält nach An jedem Tagezu eine eingedrungene editorische Anweisung; diese bleibt unsicher ohne K-Anker. Das folgende alternative Übersetzungszitat entspricht K4:7 (מיד התינוקות als aus der Hand der Knaben) und ist explizit mit heRef4:7 gebunden, nicht als Teil des Weidenumzugs ausgegeben. K40–42 wiederholt Hilfe (אנא והושיעה נא), Deutsch glücken ist abweichendes Zitat. Abschiedsformel und Eliezer fehlen in dieser K-Folge und im Folgeabschnitt4:6; als abweichender Textbestand unsicher."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Der deutsche Haupttext enthält nach An jedem Tagezu eine eingedrungene editorische Anweisung; diese bleibt unsicher ohne K-Anker. Das folgende alternative Übersetzungszitat entspricht K4:7 (מיד התינוקות als aus der Hand der Knaben) und ist explizit mit heRef4:7 gebunden, nicht als Teil des Weidenumzugs ausgegeben. K40–42 wiederholt Hilfe (אנא והושיעה נא), Deutsch glücken ist abweichendes Zitat. Abschiedsformel und Eliezer fehlen in dieser K-Folge und im Folgeabschnitt4:6; als abweichender Textbestand unsicher.",
+          "heRef": "4:7",
+          "displayAt": null
         },
         {
           "de": "Aus der Hand",
@@ -16829,7 +16907,9 @@
         {
           "de": "(die Erwachsenen im Übermut des Festjubels)",
           "he": [],
-          "note": "Die Ausgabe erläutert die Handelnden als Erwachsene im Übermut des Festes; die eingefügte Alternativübersetzung zu 4:7 benennt diese nicht."
+          "note": "Die Ausgabe erläutert die Handelnden als Erwachsene im Übermut des Festes; die eingefügte Alternativübersetzung zu 4:7 benennt diese nicht.",
+          "heRef": "4:7",
+          "displayAt": 2
         },
         {
           "de": "deren Palmzweige",
@@ -17025,32 +17105,38 @@
         {
           "de": "Was sagen sie beim Abschiede?",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "„Schönheit dir, o Altar!",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "Schönheit dir, o Altar“!",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "R. Eli‘ezer meint:",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "„Gott und dir, o Altar !",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "Gott und dir, o Altar“!",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -17446,7 +17532,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 31
         },
         {
           "de": "dieser",
@@ -17851,7 +17938,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "zur Ehrung",
@@ -17926,7 +18014,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "man",
@@ -18907,7 +18996,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 65
         },
         {
           "de": "hat er der Pflicht genügt.",
@@ -19354,7 +19444,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 18
         },
         {
           "de": "in eine Kammer",
@@ -19389,7 +19480,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 23
         },
         {
           "de": "schöpfte",
@@ -19632,7 +19724,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 4
         },
         {
           "de": "das Flötenspiel",
@@ -20454,7 +20547,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 10
         },
         {
           "de": "es war",
@@ -21115,7 +21209,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 10
         },
         {
           "de": "Gesänge",
@@ -21315,7 +21410,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 38
         },
         {
           "de": "sangen Lieder.",
@@ -21326,7 +21422,8 @@
         {
           "de": "Zuletzt",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet den Übergang zur Szene mit den Priestern ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet den Übergang zur Szene mit den Priestern ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "treten",
@@ -21581,12 +21678,14 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 69
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Wendung erläutert die beschriebene Handlung über den hebräischen Wortlaut hinaus."
+          "note": "Die Wendung erläutert die beschriebene Handlung über den hebräischen Wortlaut hinaus.",
+          "displayAt": 69
         },
         {
           "de": "bliesen",
@@ -21717,7 +21816,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 85
         },
         {
           "de": "sie",
@@ -24216,7 +24316,8 @@
         {
           "de": "desgleichen",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 29
         },
         {
           "de": "gelobte",
@@ -24671,7 +24772,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "nimmt",
@@ -25146,7 +25248,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 6
         },
         {
           "de": "R.",
@@ -25445,7 +25548,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "IST ES",
@@ -25812,7 +25916,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 14
         },
         {
           "de": "IST SIE UNBRAUCHBAR,",
@@ -26092,7 +26197,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "IST SIE UNBRAUCHBAR;",
@@ -26144,7 +26250,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "IST SIE BRAUCHBAR.",
@@ -26191,7 +26298,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 26
         },
         {
           "de": "WAS",
@@ -26250,17 +26358,20 @@
         {
           "de": "WAS FÜR DIE UNREINHEIT NICHT EMPFÄNGLICH IST",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         },
         {
           "de": "UND AUS DER ERDE WÄCHST,",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         },
         {
           "de": "IST ALS HÜTTENBEDACHUNG VERWENDBAR.",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot."
+          "note": "Die deutsche Ausgabe fügt die positive Umkehrung der Regel an. K endet mit dem Verbot mangels Eignung. Parma überliefert diese positive Fortsetzung mit dem Variantenvermerk ס א; Cambridge endet wie Kaufmann beim Verbot.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -26444,7 +26555,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "SIND SIE BRAUCHBAR.",
@@ -26728,7 +26840,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "IST SIE BRAUCHBAR,",
@@ -26940,7 +27053,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 4
         },
         {
           "de": "R.",
@@ -26963,7 +27077,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 16
         },
         {
           "de": "DER SCHULE",
@@ -27015,7 +27130,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "NACH",
@@ -27304,7 +27420,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "IST SIE,",
@@ -27390,7 +27507,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 17
         },
         {
           "de": "IST DIES KEINE",
@@ -27703,7 +27821,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 41
         },
         {
           "de": "IST SIE UNBRAUCHBAR.",
@@ -27771,7 +27890,8 @@
           "de": "SO",
           "he": [],
           "heRef": "1:10",
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "IST ES,",
@@ -27960,7 +28080,8 @@
           "de": "SO",
           "he": [],
           "heRef": "1:10",
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 30
         },
         {
           "de": "IST SIE,",
@@ -28244,7 +28365,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "IST SIE",
@@ -28255,7 +28377,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 7
         },
         {
           "de": "R.",
@@ -28801,7 +28924,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 30
         },
         {
           "de": "R.",
@@ -29127,7 +29251,8 @@
         {
           "de": "ii,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -29162,7 +29287,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "IST SIE BRAUCHBAR;",
@@ -29519,7 +29645,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 7
         },
         {
           "de": "IST SIE BRAUCHBAR",
@@ -29562,7 +29689,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "AUF DEM WIPFEL",
@@ -29603,7 +29731,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 18
         },
         {
           "de": "IST SIE BRAUCHBAR,",
@@ -29658,7 +29787,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 30
         },
         {
           "de": "ZWEI",
@@ -29743,7 +29873,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "IST SIE BRAUCHBAR,",
@@ -29867,7 +29998,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 59
         },
         {
           "de": "MAN DARF",
@@ -30004,7 +30136,8 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -30056,7 +30189,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 6
         },
         {
           "de": "IST SIE BRAUCHBAR.",
@@ -30339,7 +30473,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 16
         },
         {
           "de": "SPRACHEN SIE:",
@@ -31517,7 +31652,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "IST SIE",
@@ -31528,7 +31664,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 8
         },
         {
           "de": "DER SCHULE",
@@ -31663,7 +31800,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die Ausgabe setzt vor Jochanan den Titel R., der hier bei K fehlt."
+          "note": "Die Ausgabe setzt vor Jochanan den Titel R., der hier bei K fehlt.",
+          "displayAt": 29
         },
         {
           "de": "JOḤANAN",
@@ -31753,7 +31891,8 @@
         {
           "de": "SOLL",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 43
         },
         {
           "de": "DIES",
@@ -31839,7 +31978,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 55
         },
         {
           "de": "HAST DU",
@@ -32524,7 +32664,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "ES",
@@ -32931,7 +33072,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 11
         },
         {
           "de": "DESSEN BLÄTTER",
@@ -33393,7 +33535,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 21
         },
         {
           "de": "IST SIE TAUGLICH,",
@@ -33404,7 +33547,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die Ausgabe macht den Gegensatz zur vorangehenden Regel ausdrücklich."
+          "note": "Die Ausgabe macht den Gegensatz zur vorangehenden Regel ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "DARF MAN SIE",
@@ -34484,7 +34628,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "IST ER TAUGLICH.",
@@ -34507,7 +34652,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 22
         },
         {
           "de": "DER SCHULE",
@@ -34618,7 +34764,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "IST ER TAUGLICH.",
@@ -34851,7 +34998,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "GEPLATZT,",
@@ -34862,7 +35010,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 6
         },
         {
           "de": "HAT ER EIN LOCH,",
@@ -34873,7 +35022,8 @@
         {
           "de": "SODASS",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 10
         },
         {
           "de": "ETWAS",
@@ -34892,7 +35042,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "IST SA UNTAUGLICH.",
@@ -34970,7 +35121,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "IST ER TAUGLICH.",
@@ -35021,7 +35173,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 30
         },
         {
           "de": "R.",
@@ -35246,7 +35399,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 3
         },
         {
           "de": "R.",
@@ -35382,7 +35536,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der deutsche Text setzt den Rabbentitel vor Jose ein, der in K vor diesem Namen nicht steht."
+          "note": "Der deutsche Text setzt den Rabbentitel vor Jose ein, der in K vor diesem Namen nicht steht.",
+          "displayAt": 22
         },
         {
           "de": "JOSE",
@@ -35756,17 +35911,20 @@
         {
           "de": "JENE ERWIDERTEN IHM:",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         },
         {
           "de": "UNTEN BANDEN SIE SIE",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         },
         {
           "de": "MIT GLEICHARTIGEM ZUSAMMEN.",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Kaufmann und Cambridge enden bei den Goldtressen. Parma überliefert die anschließende Antwort, nach der man den Strauß unten mit Material seiner Art band: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Für diese deutsche Fortsetzung fehlt ein Kaufmann-Anker. Die Antwort und das darunter angebrachte Band sind in Parma überliefert: אמרו לו משם ראיה ממינו היו אוגדין אותו מלמטה. Cambridge endet wie Kaufmann bei den Goldtressen.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -36032,7 +36190,8 @@
         {
           "de": "ix,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "AN WELCHER STELLE",
@@ -36269,7 +36428,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 31
         },
         {
           "de": "WÄHREND",
@@ -36702,7 +36862,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "SPRECHE",
@@ -36802,7 +36963,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "ANTWORTE",
@@ -37085,7 +37247,8 @@
         {
           "de": "xi,2",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN MAN",
@@ -37120,7 +37283,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 16
         },
         {
           "de": "GEBE",
@@ -37919,7 +38083,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "BRINGT",
@@ -38010,7 +38175,8 @@
         {
           "de": "DIE WEISEN",
           "he": [],
-          "note": "Die deutschen Ausgaben nennen die Weisen als Subjekt des Sagens ausdrücklich."
+          "note": "Die deutschen Ausgaben nennen die Weisen als Subjekt des Sagens ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "SAGTEN",
@@ -38261,7 +38427,8 @@
           "de": "SO",
           "he": [],
           "heRef": "3:14",
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 16
         },
         {
           "de": "IST MAN FREI,",
@@ -38827,7 +38994,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt."
+          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt.",
+          "displayAt": 2
         },
         {
           "de": "SECHS",
@@ -39080,12 +39248,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt."
+          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt.",
+          "displayAt": 11
         },
         {
           "de": "SIEBEN",
@@ -39107,7 +39277,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "AUF",
@@ -39135,12 +39306,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt."
+          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt.",
+          "displayAt": 15
         },
         {
           "de": "SECHS.",
@@ -39320,12 +39493,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt."
+          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt.",
+          "displayAt": 10
         },
         {
           "de": "SIEBEN",
@@ -39347,7 +39522,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "AUF",
@@ -39375,12 +39551,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 14
         },
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt."
+          "note": "Die deutsche Ausgabe ergänzt eine ausdrückliche Angabe der Geltung, wo K nur die Zahl nennt.",
+          "displayAt": 14
         },
         {
           "de": "SECHS.",
@@ -39678,7 +39856,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 5
         },
         {
           "de": "BRINGT",
@@ -40480,7 +40659,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 15
         },
         {
           "de": "KOMMT MAN ZURÜCK",
@@ -40758,32 +40938,38 @@
         {
           "de": "WAS SAGT MAN BEIM FORTGEHEN?",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "‘HULDIGUNG DIR, O ALTAR,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "HULDIGUNG DIR, O ALTAR!’",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "R. ELIE͑ZER SAGT:",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "‘GOTT UND DIR, O ALTAR,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         },
         {
           "de": "GOTT UND DIR, O ALTAR.’",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Die deutsche Ausgabe überliefert nach den sieben Umgängen eine Abschiedsformel mit einer weiteren Lehrmeinung. Kaufmann 4:5 endet bei den sieben Umgängen; auch der folgende Abschnitt 4:6 enthält diese Formel nicht.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -41464,7 +41650,8 @@
         {
           "de": "viii,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WIESO",
@@ -41539,7 +41726,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "ZUR EHRUNG",
@@ -42055,7 +42243,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 13
         },
         {
           "de": "ALS MAN",
@@ -42115,7 +42304,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 19
         },
         {
           "de": "STIEG",
@@ -42179,7 +42369,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt."
+          "note": "Eine zusätzliche Sprecher- oder Satzeinleitung wird von der deutschen Fassung ausdrücklich gesetzt.",
+          "displayAt": 28
         },
         {
           "de": "R.",
@@ -42214,7 +42405,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 33
         },
         {
           "de": "NUR",
@@ -42401,7 +42593,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 65
         },
         {
           "de": "HAT ER DER PFLICHT GENÜGT.",
@@ -42869,7 +43062,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 17
         },
         {
           "de": "ES",
@@ -42910,7 +43104,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 23
         },
         {
           "de": "SCHÖPFTE",

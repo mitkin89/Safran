@@ -43,7 +43,9 @@ test('Inline placement preserves all German words without turning additions or c
 test('All 63 tractates retain German wording, source hashes and valid Kaufmann anchors',()=>{
  let units=0,reviewed=0,gold=0;
  const reviewDir=path.join(ROOT,'tools/mishnah-german');
+ const partial=require('../tools/mishnah-german/reviewed-spans-tahorot.json');
  const approved=new Set(['reviewed-prefixes.json',...fs.readdirSync(reviewDir).filter(f=>/^context-review-.*\.json$/.test(f))].flatMap(f=>JSON.parse(fs.readFileSync(path.join(reviewDir,f),'utf8'))).map(r=>[r.title,r.version,r.ref].join('|')));
+ const partialUnits=new Map(partial.units.map(r=>[[r.title,r.version,r.ref].join('|'),r]));
  assert.equal(Object.keys(catalog).length,63);
  for(const [title,item] of Object.entries(catalog)){
   const s={window:{}};vm.runInNewContext(fs.readFileSync(path.join(ROOT,item.file),'utf8'),s);const b=s.window.MISHNAH_GERMAN_BOOKS[title];
@@ -53,7 +55,32 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),v.textHash);
    for(const [ref,u] of Object.entries(v.units)){
     assert.equal(u.groups.map(g=>g.de).join(' '),u.text,title+' '+key+' '+ref);
-    for(const g of u.groups){assert(['reviewed','machine','uncertain'].includes(g.status));assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<(g.heRef&&g.heRef!==ref?b.crossUnitSources?.[g.heRef]?.he.length:u.he.length)));assert.equal(new Set(g.he).size,g.he.length);if(g.status==='reviewed'){reviewed++;assert(approved.has([title,key,ref].join('|')),'Reviewed group needs a source review record');}}
+    const id=[title,key,ref].join('|'),spans=partialUnits.get(id)?.spans||[];
+    const reviewedWords=new Map();
+    for(const span of spans){
+     let at=span.startWord;
+     for(const g of span.groups){
+      reviewedWords.set(at,{...g,status:g.status||'reviewed',confidence:g.status==='uncertain'?0:1,wordReviewed:true});
+      at+=g.de.split(' ').length;
+     }
+    }
+    let at=0;
+    for(const g of u.groups){
+     assert(['reviewed','machine','uncertain'].includes(g.status));
+     const he=g.heRef&&g.heRef!==ref?b.crossUnitSources?.[g.heRef]?.he:u.he;
+     assert(g.he.every(i=>Number.isInteger(i)&&i>=0&&i<he.length));
+     assert.equal(new Set(g.he).size,g.he.length);
+     if(reviewedWords.has(at)){
+      assert.deepEqual(JSON.parse(JSON.stringify(g)),reviewedWords.get(at),id+' at German word '+at);
+      reviewedWords.delete(at);
+     }else{
+      assert(!g.wordReviewed,id+' has an undocumented partial review');
+      if(g.status==='reviewed')assert(approved.has(id),'Reviewed group needs a source review record');
+     }
+     if(g.status==='reviewed')reviewed++;
+     at+=g.de.split(' ').length;
+    }
+    assert.equal(reviewedWords.size,0,'Every partial review must be visible in '+id);
     units++;
    }
   }
@@ -308,8 +335,10 @@ test('The age list in Pirkei Avot 5:21 remains a source-only continuation in bot
   for(const group of continuation){
    assert.equal(group.he.length,0);
    assert.equal(group.candidateHe?.length||0,0);
-   assert.equal(group.placement,'addition');
-   assert(group.note&&group.displayHe.length);
+   assert.equal(group.placement,'section');
+   assert.equal(group.displayAt,null);
+   assert.equal(group.displayHe.length,0);
+   assert(group.note);
   }
  }
 });
@@ -383,4 +412,51 @@ test('Nazir distinguishes the older context findings, the German reading and the
  assert.match(shave.note,/Schur/);
  const missing=gold.wordReview.unrenderedHebrew.flatMap(x=>Array.from(x.he));
  assert(missing.includes(73)&&missing.includes(237),'Goldschmidt ends before the deceased partner and Ben Zoma');
+});
+
+test('The attribution in Berakhot 1:1 starts after the night watch',()=>{
+ const env={window:{}},title='Mishnah Berakhot';
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
+ const version=env.window.MISHNAH_GERMAN_BOOKS[title].versions.hoffmann;
+ const groups=M.displayPlan(M.project(version,'1:1'));
+ const at=text=>groups.find(g=>g.de===text);
+ assert.deepEqual(Array.from(at('Nachtwache.').he),[12]);
+ const lead=at('(Dies sind die)');
+ assert.equal(lead.placement,'addition');
+ assert.equal(lead.he.length,0);
+ assert.deepEqual(lead.displayHe,[14]);
+ assert.deepEqual(Array.from(at('Worte des').he),[14,15]);
+ assert.deepEqual(at('Rabbi').displayHe,[16]);
+});
+
+test('In Niddah 5:9 the German demonstrative translates אלו in both editions',()=>{
+ const env={window:{}},title='Mishnah Niddah';
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
+ for(const version of Object.values(env.window.MISHNAH_GERMAN_BOOKS[title].versions)){
+  const unit=M.project(version,'5:9'),groups=M.displayPlan(unit);
+  const demonstrative=groups.find(g=>g.he.includes(37)&&g.wordReviewed);
+  assert.match(demonstrative.de,/^(dies|dieses)$/i);
+  assert.equal(unit.he[37],'אלו');
+  assert.equal(unit.wordReviewed,false);
+  const copula=groups[groups.indexOf(demonstrative)+1];
+  assert.match(copula.de,/^sind$/i);
+  assert.equal(copula.he.length,0);
+  assert.deepEqual(copula.displayHe,[38]);
+  assert.equal(copula.wordReviewed,true);
+  assert(groups.some(g=>!g.wordReviewed));
+ }
+});
+
+test('Partial reviews preserve neighboring proposals and reject conflicting source evidence',()=>{
+ const {applyReviewedSpans}=require('../tools/mishnah-german/apply-reviewed-spans.cjs');
+ const machine={de:'eins zwei drei',he:[0],status:'machine',confidence:0.6};
+ const unit={he:['א','ב'],text:machine.de,groups:[machine]};
+ const span={startWord:1,groups:[{de:'zwei',he:[1]}]};
+ const groups=applyReviewedSpans(unit,[span]);
+ assert.deepEqual(groups,[{...machine,de:'eins'},{de:'zwei',he:[1],status:'reviewed',confidence:1,wordReviewed:true},{...machine,de:'drei'}]);
+ assert.deepEqual(applyReviewedSpans({...unit,groups},[span]),groups);
+ assert.throws(()=>applyReviewedSpans(unit,[{...span,startWord:2}]),/differs from source/);
+ assert.throws(()=>applyReviewedSpans(unit,[span,span]),/differs from source/);
+ assert.throws(()=>applyReviewedSpans({...unit,groups:[{...machine,status:'reviewed'}]},[span]),/earlier source review/);
+ assert.throws(()=>applyReviewedSpans({...unit,groups},[]),/outside the supplied spans/);
 });

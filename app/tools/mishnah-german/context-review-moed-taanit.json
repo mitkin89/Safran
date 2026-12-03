@@ -352,7 +352,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 19
         },
         {
           "de": "sagte",
@@ -576,7 +577,8 @@
         {
           "de": "Jener aber",
           "he": [],
-          "note": "Die dt. Formulierung setzt das Subjekt zur abwechselnden Rede."
+          "note": "Die dt. Formulierung setzt das Subjekt zur abwechselnden Rede.",
+          "displayAt": 45
         },
         {
           "de": "meinte:",
@@ -951,7 +953,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 18
         },
         {
           "de": "erwähnt",
@@ -4089,7 +4092,8 @@
         {
           "de": "JENER",
           "he": [],
-          "note": "Die Dialogrolle wird durch ein Pronomen kenntlich gemacht."
+          "note": "Die Dialogrolle wird durch ein Pronomen kenntlich gemacht.",
+          "displayAt": 45
         },
         {
           "de": "ENTGEGNETE:",
@@ -5182,7 +5186,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 7
         },
         {
           "de": "BEGINNEN",
@@ -6693,7 +6698,8 @@
         {
           "de": "NACHDEM",
           "he": [],
-          "note": "Deutsch ergänzte Bestimmung des Zeitpunkts."
+          "note": "Deutsch ergänzte Bestimmung des Zeitpunkts.",
+          "displayAt": 28
         },
         {
           "de": "DER NISAN",
@@ -8200,7 +8206,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 35
         },
         {
           "de": "eine Seuche",
@@ -8278,7 +8285,8 @@
         {
           "de": "Dazu",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 46
         },
         {
           "de": "sagt er",
@@ -13141,7 +13149,8 @@
         {
           "de": "an den",
           "he": [],
-          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage."
+          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage.",
+          "displayAt": 15
         },
         {
           "de": "nächsten",
@@ -13226,7 +13235,8 @@
         {
           "de": "an den",
           "he": [],
-          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage."
+          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage.",
+          "displayAt": 26
         },
         {
           "de": "sieben",
@@ -13265,7 +13275,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             33
           ]
@@ -13350,7 +13366,8 @@
         {
           "de": "an den",
           "he": [],
-          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage."
+          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage.",
+          "displayAt": 46
         },
         {
           "de": "drei",
@@ -14833,7 +14850,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 9
         },
         {
           "de": "unterbricht man",
@@ -14848,7 +14866,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             11
           ]
@@ -16363,7 +16387,9 @@
         {
           "de": "[DIE VERSE VON DEN]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 2
         },
         {
           "de": "ERINNERUNGEN",
@@ -16382,7 +16408,9 @@
         {
           "de": "UND [DIE PSALMEN]:",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 4
         },
         {
           "de": "In",
@@ -16408,7 +16436,9 @@
         {
           "de": "rief ich",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 6
         },
         {
           "de": "zum",
@@ -16427,7 +16457,9 @@
         {
           "de": "und er erhört mich.",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 7
         },
         {
           "de": "Ich erhebe",
@@ -16460,7 +16492,9 @@
         {
           "de": "&c.",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 11
         },
         {
           "de": "Aus der Tiefe",
@@ -16556,7 +16590,9 @@
         {
           "de": "[DIE VERSE VON DEN]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "heRef": "2:3",
+          "displayAt": 26
         },
         {
           "de": "ERINNERUNGEN",
@@ -16632,7 +16668,8 @@
           "de": "wenn",
           "he": [],
           "heRef": "2:3",
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 35
         },
         {
           "de": "Pest",
@@ -16658,7 +16695,8 @@
           "de": "als",
           "he": [],
           "heRef": "2:3",
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 39
         },
         {
           "de": "Wort",
@@ -16715,7 +16753,8 @@
           "de": "ZU DIESEN",
           "he": [],
           "heRef": "2:3",
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 46
         },
         {
           "de": "LESE ER",
@@ -17172,7 +17211,8 @@
         {
           "de": "[DER DIENER RIEF:]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 20
         },
         {
           "de": "‘BLASET,",
@@ -17286,7 +17326,8 @@
         {
           "de": "[ER RIEF:]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 37
         },
         {
           "de": "‘LÄRMT,",
@@ -17906,7 +17947,8 @@
         {
           "de": "AN DEN",
           "he": [],
-          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus."
+          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus.",
+          "displayAt": 15
         },
         {
           "de": "NACHSTEN",
@@ -18001,7 +18043,8 @@
         {
           "de": "AN DEN",
           "he": [],
-          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus."
+          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus.",
+          "displayAt": 27
         },
         {
           "de": "LETZTEN",
@@ -18125,7 +18168,8 @@
         {
           "de": "AN DEN",
           "he": [],
-          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage."
+          "note": "Die deutsche Zeitangabe ergänzt die aus dem Kontext zu erschließenden Fasttage.",
+          "displayAt": 47
         },
         {
           "de": "NÄCHSTEN",
@@ -18220,7 +18264,8 @@
         {
           "de": "AN DEN",
           "he": [],
-          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus."
+          "note": "Die Ausgabe formuliert die zeitliche Einordnung aus.",
+          "displayAt": 60
         },
         {
           "de": "LETZTEN",
@@ -18818,7 +18863,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 7
         },
         {
           "de": "IST",
@@ -18894,7 +18940,8 @@
         {
           "de": "[WENN ES ABER HEISST,] MAN DÜRFE [AN DIESEM TAGE]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 16
         },
         {
           "de": "NICHT",
@@ -18911,7 +18958,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 19
         },
         {
           "de": "IST",
@@ -19640,7 +19688,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 9
         },
         {
           "de": "UNTERBRECHE MAN",
@@ -19746,7 +19795,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 26
         },
         {
           "de": "PFLICHTET ER",
@@ -23044,7 +23094,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 18
         },
         {
           "de": "sprach er",
@@ -23147,7 +23198,8 @@
         {
           "de": "Was tat er nun?",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 31
         },
         {
           "de": "Er zog",
@@ -23345,7 +23397,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 57
         },
         {
           "de": "begann",
@@ -23433,7 +23486,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 69
         },
         {
           "de": "begann es",
@@ -23521,7 +23575,8 @@
         {
           "de": "Nun",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 80
         },
         {
           "de": "regnete es",
@@ -23594,12 +23649,14 @@
         {
           "de": "Jetzt kamen sie zu ihm",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 90
         },
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 90
         },
         {
           "de": "sprachen:",
@@ -23657,7 +23714,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 100
         },
         {
           "de": "sagte er",
@@ -23716,7 +23774,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 108
         },
         {
           "de": "liess",
@@ -23757,7 +23816,8 @@
         {
           "de": "Wärest du nicht Ḥonni,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K Schlussdrohung צריך אתה לנדות ist direkte Notwendigkeit des Banns, Deutsch bedingt sie durch Wärest du nicht Honni; beide Teilformulierungen unsicher. K beschreibt nur einmal das Erfüllen des Willens130–132, Deutsch verdoppelt dies im Vergleich und expliziert die letzte Wiederholung ohne zweiten Anker. Weitere Erzähler-/Rederegieteile ohne K-Wörter als Zusätze erhalten. K שתבוא-Satz wird deutsch als verschonender Wunsch paraphrasiert, ohne die Plagenklasse auszutauschen. Lokale h2-Buchstabenkorrekturen und der überzeilige Zusatz שלעולם im TEI sind bereits Bestandteil der verwendeten diplomatischen Basis; keine Normalisierung/Neulesung vorgenommen."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K Schlussdrohung צריך אתה לנדות ist direkte Notwendigkeit des Banns, Deutsch bedingt sie durch Wärest du nicht Honni; beide Teilformulierungen unsicher. K beschreibt nur einmal das Erfüllen des Willens130–132, Deutsch verdoppelt dies im Vergleich und expliziert die letzte Wiederholung ohne zweiten Anker. Weitere Erzähler-/Rederegieteile ohne K-Wörter als Zusätze erhalten. K שתבוא-Satz wird deutsch als verschonender Wunsch paraphrasiert, ohne die Plagenklasse auszutauschen. Lokale h2-Buchstabenkorrekturen und der überzeilige Zusatz שלעולם im TEI sind bereits Bestandteil der verwendeten diplomatischen Basis; keine Normalisierung/Neulesung vorgenommen.",
+          "displayAt": 115
         },
         {
           "de": "ich",
@@ -23924,7 +23984,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung."
+          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung.",
+          "displayAt": 136
         },
         {
           "de": "freue sich",
@@ -24277,7 +24338,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 9
         },
         {
           "de": "fasten sie,",
@@ -24288,7 +24350,8 @@
         {
           "de": "wenn es",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 5
         },
         {
           "de": "vor",
@@ -24324,7 +24387,8 @@
         {
           "de": "wenn aber",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 10
         },
         {
           "de": "nach",
@@ -24367,7 +24431,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 17
         },
         {
           "de": "vor",
@@ -24402,7 +24467,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 21
         },
         {
           "de": "nach",
@@ -24485,7 +24551,8 @@
         {
           "de": "worauf",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 35
         },
         {
           "de": "Rabbi",
@@ -25306,7 +25373,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 9
         },
         {
           "de": "FÜR DIESE",
@@ -25359,7 +25427,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 18
         },
         {
           "de": "LÄRME MAN",
@@ -25999,7 +26068,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung."
+          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung.",
+          "displayAt": 25
         },
         {
           "de": "PEST?",
@@ -26010,7 +26080,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 32
         },
         {
           "de": "AUS",
@@ -27910,7 +27981,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 18
         },
         {
           "de": "SPRACH ER",
@@ -28019,7 +28091,8 @@
         {
           "de": "WAS TAT ER NUN?",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 31
         },
         {
           "de": "ER ZEICHNETE",
@@ -28226,7 +28299,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 57
         },
         {
           "de": "BEGANN",
@@ -28392,7 +28466,8 @@
         {
           "de": "NUN",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 80
         },
         {
           "de": "FIEL ER",
@@ -28468,12 +28543,14 @@
         {
           "de": "SODANN KAMEN SIE",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 90
         },
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 90
         },
         {
           "de": "SPRACHEN",
@@ -28531,7 +28608,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 100
         },
         {
           "de": "SPRACH ER",
@@ -28588,7 +28666,8 @@
         {
           "de": "DARAUF",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 108
         },
         {
           "de": "LIESS",
@@ -29157,7 +29236,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 8
         },
         {
           "de": "BEENDE MAN",
@@ -29179,7 +29259,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 10
         },
         {
           "de": "NACH",
@@ -29222,7 +29303,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 17
         },
         {
           "de": "VOR",
@@ -29239,7 +29321,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 19
         },
         {
           "de": "BEENDE MAN",
@@ -29261,7 +29344,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 21
         },
         {
           "de": "NACH",
@@ -30435,17 +30519,20 @@
         {
           "de": "(Und die Männer des Beistandes fasteten vier Tage in der Woche, vom zweiten bis zum fünften Tage.",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert.",
+          "displayAt": null
         },
         {
           "de": "Sie fasteten nicht am Rüsttage zum Schabbat, wegen der Ehre des Schabbat,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert.",
+          "displayAt": null
         },
         {
           "de": "auch nicht am ersten Wochentage, damit sie nicht, von Ruhe und Behagen zu Mühsal und Fasten übergehend, in Todesgefahr geraten.)",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. K endet nach dem Schöpfungsbericht und enthält nicht die eingeklammerte Vier-Tage-Fastenregel mit Ausnahmen/Begründung. Sie steht auch in keinem anderen K-Ta'anit-Abschnitt in dieser Form; nicht falsch an die Wochen-/Familienwachenregeln2:6 gehängt. Vorherige Bibelzitatfortsetzung Duft ... ist dagegen deutsche Ausschreibung eines eindeutig bezeichneten Zitats ohne zusätzliche vorhandene K-Wörter. Hinaufzuziehen ist als Vorbereitung des folgenden עולה diskursiv ergänzt. K-TEI führt Teile der Zitateinleitung, ואמרת אליהם, לאשי und וישראל als Randergänzungen; die tatsächliche daraus erzeugte K-Wortfolge blieb unverändert.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -30744,7 +30831,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 3
         },
         {
           "de": "„Es werde",
@@ -30779,7 +30867,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 8
         },
         {
           "de": "„Es sammle sich",
@@ -30814,7 +30903,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 13
         },
         {
           "de": "„Es werden",
@@ -30849,7 +30939,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 18
         },
         {
           "de": "„Es wimmle",
@@ -31354,7 +31445,8 @@
         {
           "de": "an welchem",
           "he": [],
-          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt."
+          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt.",
+          "displayAt": 9
         },
         {
           "de": "ein Musaf",
@@ -31383,7 +31475,8 @@
         {
           "de": "an welchem",
           "he": [],
-          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt."
+          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt.",
+          "displayAt": 15
         },
         {
           "de": "Holz",
@@ -31410,7 +31503,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             19
           ]
@@ -31554,7 +31653,8 @@
         {
           "de": "Worauf",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 42
         },
         {
           "de": "Rabbi",
@@ -32005,7 +32105,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Das zuvor genannte Holzfest wird pronominal aufgenommen."
+          "note": "Das zuvor genannte Holzfest wird pronominal aufgenommen.",
+          "displayAt": 7
         },
         {
           "de": "der Familie",
@@ -32046,7 +32147,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 13
         },
         {
           "de": "der Familie",
@@ -32087,7 +32189,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 19
         },
         {
           "de": "der Familie",
@@ -32122,7 +32225,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 25
         },
         {
           "de": "der Familie",
@@ -32157,7 +32261,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 31
         },
         {
           "de": "der Familie",
@@ -32314,7 +32419,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 57
         },
         {
           "de": "der Famlie",
@@ -32361,7 +32467,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Die Fassung greift das Fest pronominal auf."
+          "note": "Die Fassung greift das Fest pronominal auf.",
+          "displayAt": 64
         },
         {
           "de": "der Familie",
@@ -32488,7 +32595,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 85
         },
         {
           "de": "Holzopfer",
@@ -33984,7 +34092,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung."
+          "note": "Deutsche grammatische Ergänzung der nominalen Satzfügung.",
+          "displayAt": 6
         },
         {
           "de": "hat",
@@ -34449,7 +34558,8 @@
         {
           "de": "„Am Tage seiner Hochzeit“",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 68
         },
         {
           "de": "—",
@@ -34476,7 +34586,8 @@
         {
           "de": "„Am Tage seiner Herzensfreude“",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 74
         },
         {
           "de": "—",
@@ -35269,7 +35380,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 32
         },
         {
           "de": "BEI",
@@ -35786,17 +35898,20 @@
         {
           "de": "[DIE MÄNNER DES STANDBEZIRKES FASTETEN VIER TAGE IN DER WOCHE, VON MONTAG BIS DONNERSTAG;",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig.",
+          "displayAt": null
         },
         {
           "de": "AM VORABEND DES ŠABBATHS FASTETEN SIE NICHT, WEGEN DER EHRUNG DES ŠABBATHS,",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig.",
+          "displayAt": null
         },
         {
           "de": "UND AM SONNTAG NICHT, DAMIT SIE NICHT, VON RUHE UND WONNE IN MÜHSAL UND FASTEN ÜBERGEHEND, IN TODESGEFAHR GERATEN.]",
           "he": [],
-          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig."
+          "note": "Zusatz der deutschen Fassung gegenüber dem Kaufmann-Text. Eckig beigefügter Vier-Tage-Fastenblock fehlt im tatsächlichen K4:2/4:3 und auch in den übrigen K-Ta'anit-Abschnitten; keine falsche Übertragung von2:6-Wachentabelle. Er ist als zusätzliche deutsche Überlieferung gelesen, aber nicht als Kaufmann-Äquivalenz bestätigt. K im Freitagzitat zusätzlich Erde/Heer30–32, deutsch nicht ausgesprochen. על פיהן ist zusammenhängendes Idiom auswendig.",
+          "displayAt": null
         },
         {
           "de": "AM",
@@ -35826,7 +35941,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 3
         },
         {
           "de": "Es werde",
@@ -35861,7 +35977,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 8
         },
         {
           "de": "Es sammle sich",
@@ -35896,7 +36013,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 13
         },
         {
           "de": "Es sollen",
@@ -35943,7 +36061,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 18
         },
         {
           "de": "Es wimmle",
@@ -36522,7 +36641,8 @@
         {
           "de": "AN DEM",
           "he": [],
-          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt."
+          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt.",
+          "displayAt": 9
         },
         {
           "de": "EIN",
@@ -36570,7 +36690,8 @@
         {
           "de": "AN DEM ES",
           "he": [],
-          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt."
+          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt.",
+          "displayAt": 14
         },
         {
           "de": "HOLZOPFER",
@@ -36681,7 +36802,8 @@
         {
           "de": "AN DEM",
           "he": [],
-          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt."
+          "note": "Die deutsche Fortsetzung führt den Bezug als Relativsatz wieder ein, den der hebräische Kurzsatz voraussetzt.",
+          "displayAt": 31
         },
         {
           "de": "EIN",
@@ -37681,7 +37803,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 83
         },
         {
           "de": "DAS",
@@ -37700,7 +37823,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 85
         },
         {
           "de": "DAS",
@@ -37980,7 +38104,8 @@
         {
           "de": "[UNGLÜCKLICHE]",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 1
         },
         {
           "de": "EREIGNISSE",
@@ -39731,7 +39856,8 @@
         {
           "de": "Am Tage seiner Vermählung,",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 68
         },
         {
           "de": "DAS IST",
@@ -39756,7 +39882,8 @@
         {
           "de": "am Tage seiner Herzensfreude,",
           "he": [],
-          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert."
+          "note": "Deutsche Erläuterung, Textregie oder ausgeschriebener Zitatteil ohne eigenständige K-Wörter; Zusammenhang und gegebenenfalls Quellabkürzung in der Einheitsnotiz dokumentiert.",
+          "displayAt": 74
         },
         {
           "de": "DAS IST",

@@ -245,7 +245,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "muss er,",
@@ -311,7 +312,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "dies",
@@ -343,7 +345,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "muss er sie entlassen",
@@ -395,7 +398,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "es",
@@ -416,7 +420,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "darf er sie,",
@@ -427,7 +432,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "es",
@@ -465,7 +471,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "für",
@@ -515,7 +522,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "es",
@@ -536,7 +544,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 28
         },
         {
           "de": "darf er sie,",
@@ -547,7 +556,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "es",
@@ -584,7 +594,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "für",
@@ -868,7 +879,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "BIS ZU",
@@ -897,7 +909,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "ABER",
@@ -915,7 +928,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "MUSS ER SIE ENTLASSEN",
@@ -979,7 +993,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "FÜR",
@@ -1030,7 +1045,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "FÜR",
@@ -1072,7 +1088,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "FÜR",
@@ -1122,7 +1139,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "FÜR",
@@ -1398,7 +1416,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "muss er sie entlassen",
@@ -1456,7 +1475,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "darf er sie,",
@@ -1467,7 +1487,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "es",
@@ -1505,7 +1526,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "für",
@@ -1555,7 +1577,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "es",
@@ -1576,7 +1599,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "darf er sie,",
@@ -1587,7 +1611,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "es",
@@ -1624,7 +1649,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "für",
@@ -1955,7 +1981,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "FÜR",
@@ -2006,7 +2033,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "FÜR",
@@ -2048,7 +2076,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "FÜR",
@@ -2093,7 +2122,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "FÜR",
@@ -2305,7 +2335,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "muss er sie entlassen",
@@ -2399,7 +2430,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "es",
@@ -2708,7 +2740,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "FÜR",
@@ -2966,7 +2999,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "darf er sie,",
@@ -3009,7 +3043,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "es",
@@ -3136,7 +3171,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "darf er sie,",
@@ -3147,7 +3183,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "es",
@@ -3458,7 +3495,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "DARF ER SIE,",
@@ -3501,7 +3539,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "AUF",
@@ -3529,7 +3568,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "ABER",
@@ -3551,7 +3591,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "MUSS ER SIE ENTLASSEN",
@@ -3585,7 +3626,8 @@
         {
           "de": "WOHNT",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung."
+          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung.",
+          "displayAt": 20
         },
         {
           "de": "ER",
@@ -3617,7 +3659,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "DARF ER SIE,",
@@ -3628,7 +3671,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "AUF",
@@ -3656,7 +3700,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ABER",
@@ -3681,7 +3726,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "MUSS ER SIE ENTLASSEN",
@@ -4005,7 +4051,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "muss er sie entlassen",
@@ -4115,7 +4162,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "er",
@@ -4269,7 +4317,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 42
         },
         {
           "de": "muss er sie entlassen",
@@ -4601,7 +4650,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "MUSS ER SIE ENTLASSEN",
@@ -4705,7 +4755,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "ER",
@@ -4852,7 +4903,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 42
         },
         {
           "de": "MUSS ER SIE ENTLASSEN",
@@ -5322,7 +5374,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "sie ihm",
@@ -5492,7 +5545,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "sie",
@@ -5727,7 +5781,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 58
         },
         {
           "de": "sie",
@@ -6153,7 +6208,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "SIE IHM ZU ESSEN GIBT,",
@@ -6272,7 +6328,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "SIE",
@@ -6854,7 +6911,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "gilt",
@@ -6883,7 +6941,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "er sie",
@@ -6951,7 +7010,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "wird sie",
@@ -6985,7 +7045,8 @@
         {
           "de": "[Wenn er sie sich antraut]",
           "he": [],
-          "note": "Deutsche Wiederaufnahme der Antrauung aus dem ersten Bedingungsfall; K wiederholt vor dem Fehlerfall nur על מנת."
+          "note": "Deutsche Wiederaufnahme der Antrauung aus dem ersten Bedingungsfall; K wiederholt vor dem Fehlerfall nur על מנת.",
+          "displayAt": 21
         },
         {
           "de": "unter",
@@ -7066,7 +7127,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "gilt",
@@ -7095,7 +7157,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "er sie",
@@ -7147,7 +7210,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "wird sie",
@@ -7548,7 +7612,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "IST",
@@ -7582,7 +7647,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "ER SIE",
@@ -7639,7 +7705,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "IST SIE",
@@ -7668,7 +7735,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "UNTER",
@@ -7738,7 +7806,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "IST",
@@ -7772,7 +7841,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "ER SIE",
@@ -7824,7 +7894,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "IST SIE",
@@ -8471,12 +8542,14 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 35
         },
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung."
+          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung.",
+          "displayAt": 35
         },
         {
           "de": "die Worte",
@@ -8642,7 +8715,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 61
         },
         {
           "de": "kann er",
@@ -9047,7 +9121,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "HAT",
@@ -9172,7 +9247,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "HAT",
@@ -9661,7 +9737,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "zwingt man",
@@ -9695,7 +9772,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert."
+          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert.",
+          "displayAt": 8
         },
         {
           "de": "sagte",
@@ -9961,7 +10039,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "ZWINGE MAN",
@@ -10062,7 +10141,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "ABER",
@@ -12555,7 +12635,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "stimmen",
@@ -12623,7 +12704,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "sie",
@@ -12652,7 +12734,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "sagt",
@@ -12715,7 +12798,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 30
         },
         {
           "de": "stimmen",
@@ -12769,7 +12853,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert."
+          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert.",
+          "displayAt": 35
         },
         {
           "de": "sagte",
@@ -12873,7 +12958,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert."
+          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert.",
+          "displayAt": 48
         },
         {
           "de": "erwiderte er",
@@ -12953,7 +13039,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 59
         },
         {
           "de": "sie",
@@ -12982,7 +13069,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 64
         },
         {
           "de": "stimmen",
@@ -13055,7 +13143,8 @@
         {
           "de": "[Wenn sie ihr zufallen,]",
           "he": [],
-          "note": "Deutsche Wiederaufnahme des Zufallens vor dem letzten Heiratszeitfall; K setzt dort mit עד שלא נישאת ein."
+          "note": "Deutsche Wiederaufnahme des Zufallens vor dem letzten Heiratszeitfall; K setzt dort mit עד שלא נישאת ein.",
+          "displayAt": 72
         },
         {
           "de": "bevor",
@@ -13091,7 +13180,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 78
         },
         {
           "de": "sagt",
@@ -13247,7 +13337,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert."
+          "note": "Die zeitliche Einordnung wird im Deutschen ausdrücklich ausformuliert.",
+          "displayAt": 98
         },
         {
           "de": "erwiderte er",
@@ -13897,7 +13988,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "DARF",
@@ -13977,7 +14069,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "SIE",
@@ -14011,7 +14104,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "DARF SIE SIE,",
@@ -14152,7 +14246,8 @@
         {
           "de": "[DIE WEISEN]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 38
         },
         {
           "de": "SPRACHEN",
@@ -14181,7 +14276,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 46
         },
         {
           "de": "SOLLTE ER,",
@@ -14310,7 +14406,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 59
         },
         {
           "de": "SIE",
@@ -14339,7 +14436,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 64
         },
         {
           "de": "STIMMEN",
@@ -14416,7 +14514,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 72
         },
         {
           "de": "BEVOR",
@@ -14452,7 +14551,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 82
         },
         {
           "de": "IST,",
@@ -14567,7 +14667,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 96
         },
         {
           "de": "SOLLTE ER,",
@@ -14981,7 +15082,8 @@
         {
           "de": "[Güter aber,]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 16
         },
         {
           "de": "die",
@@ -15664,7 +15766,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "wird",
@@ -15724,7 +15827,8 @@
         {
           "de": "[Wenn ihr]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 9
         },
         {
           "de": "Früchte",
@@ -15769,7 +15873,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "wird",
@@ -15829,7 +15934,8 @@
         {
           "de": "Waren",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung."
+          "note": "Die deutsche Fassung ergänzt die Kopula oder ein Prädikat zur hebräischen Nominalfügung.",
+          "displayAt": 19
         },
         {
           "de": "sie",
@@ -15863,7 +15969,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "sagt",
@@ -16125,7 +16232,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 53
         },
         {
           "de": "wird",
@@ -16646,7 +16754,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "IST",
@@ -16698,7 +16807,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "VOM",
@@ -16727,7 +16837,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "IST",
@@ -16774,7 +16885,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "AM BODEN",
@@ -16791,7 +16903,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "SCHÄTZE MAN,",
@@ -18354,7 +18467,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ihr",
@@ -18389,7 +18503,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "werden sie",
@@ -18546,7 +18661,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 47
         },
         {
           "de": "jemand",
@@ -19171,27 +19287,37 @@
         {
           "de": "R. Šimo͑n",
           "he": [],
-          "note": "Sprecherwiederholung im mitgelieferten deutschen Diskussionseinschub; in K8:4 wird der Sprecher nur einmal genannt."
+          "note": "Sprecherwiederholung im mitgelieferten deutschen Diskussionseinschub; in K8:4 wird der Sprecher nur einmal genannt.",
+          "displayAt": null,
+          "heRef": "8:4"
         },
         {
           "de": "sagt ja dasselbe, was der erste Autor!?",
           "he": [],
-          "note": "Zusätzliche deutsche Diskussion zu Schimons vorangestelltem Lemma; kein entsprechender Satz in der gelieferten K-Mischna."
+          "note": "Zusätzliche deutsche Diskussion zu Schimons vorangestelltem Lemma; kein entsprechender Satz in der gelieferten K-Mischna.",
+          "displayAt": null,
+          "heRef": "8:4"
         },
         {
           "de": "Raba erwiderte:",
           "he": [],
-          "note": "Zusätzliche deutsche Diskussionsattribution an Raba; Raba wird im gelieferten K-Mischnatext nicht genannt."
+          "note": "Zusätzliche deutsche Diskussionsattribution an Raba; Raba wird im gelieferten K-Mischnatext nicht genannt.",
+          "displayAt": null,
+          "heRef": "8:4"
         },
         {
           "de": "Ein Unterschied besteht zwischen ihnen",
           "he": [],
-          "note": "Zusätzliche deutsche Erklärung der Meinungsdifferenz im Diskussionsmaterial; keine eigene K-Formulierung."
+          "note": "Zusätzliche deutsche Erklärung der Meinungsdifferenz im Diskussionsmaterial; keine eigene K-Formulierung.",
+          "displayAt": null,
+          "heRef": "8:4"
         },
         {
           "de": "hinsichtlich der beim Austreten [am Boden] haftenden.",
           "he": [],
-          "note": "Zusätzliche deutsche Präzisierung der beim Austreten haftenden Früchte in der Diskussion; K8:4 enthält keinen eigenen Austritts-Unterfall dieses Wortlauts."
+          "note": "Zusätzliche deutsche Präzisierung der beim Austreten haftenden Früchte in der Diskussion; K8:4 enthält keinen eigenen Austritts-Unterfall dieses Wortlauts.",
+          "displayAt": null,
+          "heRef": "8:4"
         },
         {
           "de": "FALLEN",
@@ -19811,7 +19937,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "stimmen",
@@ -19886,7 +20013,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "sie stirbt,",
@@ -20340,7 +20468,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "DARF",
@@ -20422,7 +20551,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "SIE STIRBT,",
@@ -21030,7 +21160,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "wird",
@@ -21090,7 +21221,8 @@
         {
           "de": "[Hinterliess er]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 9
         },
         {
           "de": "Früchte,",
@@ -21130,7 +21262,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "wird",
@@ -21213,7 +21346,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "sagt",
@@ -21405,7 +21539,8 @@
         {
           "de": "die Früchte,",
           "he": [],
-          "note": "Deutsches Substantiv zur anschließenden relativen Beschreibung der verbundenen Früchte; K formuliert dort direkt המחוברין."
+          "note": "Deutsches Substantiv zur anschließenden relativen Beschreibung der verbundenen Früchte; K formuliert dort direkt המחוברין.",
+          "displayAt": 44
         },
         {
           "de": "die",
@@ -21484,7 +21619,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "erwirbt",
@@ -21579,7 +21715,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 59
         },
         {
           "de": "wird",
@@ -22156,7 +22293,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "IST",
@@ -22211,7 +22349,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "VOM",
@@ -22240,7 +22379,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "IST",
@@ -22287,7 +22427,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "AM BODEN",
@@ -22309,7 +22450,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "SCHÄTZE MAN,",
@@ -22597,7 +22739,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 59
         },
         {
           "de": "IST",
@@ -23020,7 +23163,8 @@
         {
           "de": "(A. L.:",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 13
         },
         {
           "de": "Ebenso",
@@ -23156,7 +23300,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "hat",
@@ -23677,7 +23822,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "HAT",
@@ -24521,7 +24667,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "er",
@@ -24603,7 +24750,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "darf er",
@@ -24838,7 +24986,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "er",
@@ -24950,7 +25099,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 76
         },
         {
           "de": "geniesst er",
@@ -25156,7 +25306,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 101
         },
         {
           "de": "ist",
@@ -25910,7 +26061,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "GENIESST",
@@ -26178,7 +26330,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 76
         },
         {
           "de": "GENIESST",
@@ -26371,7 +26524,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 101
         },
         {
           "de": "IST",
@@ -26698,7 +26852,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "sagt",
@@ -26769,7 +26924,8 @@
         {
           "de": "man",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 23
         },
         {
           "de": "übt",
@@ -27166,7 +27322,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "GEBE MAN ES,",
@@ -27582,7 +27739,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "erwirbt sie",
@@ -27623,7 +27781,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "aber",
@@ -27722,7 +27881,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "wird,",
@@ -27733,7 +27893,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 22
         },
         {
           "de": "sagt",
@@ -27804,7 +27965,8 @@
         {
           "de": "man",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 29
         },
         {
           "de": "übt",
@@ -28147,7 +28309,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "ERWIRBT SIE,",
@@ -28261,7 +28424,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "GEBE MAN",
@@ -29330,7 +29494,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "kann",
@@ -29420,7 +29585,8 @@
         {
           "de": "[Wenn er erklärt]:",
           "he": [],
-          "note": "Deutsche Wiederholung der schriftlichen Sprecherregie für die folgende Verzichtserweiterung; K setzt unmittelbar mit נדר ושבועה ein."
+          "note": "Deutsche Wiederholung der schriftlichen Sprecherregie für die folgende Verzichtserweiterung; K setzt unmittelbar mit נדר ושבועה ein.",
+          "displayAt": 21
         },
         {
           "de": "„ich",
@@ -29497,7 +29663,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "kann",
@@ -29636,7 +29803,8 @@
         {
           "de": "[Wenn er erklärt]:",
           "he": [],
-          "note": "Deutsche Wiederholung der schriftlichen Sprecherregie für die folgende Verzichtserweiterung; K setzt unmittelbar mit נדר ושבועה ein."
+          "note": "Deutsche Wiederholung der schriftlichen Sprecherregie für die folgende Verzichtserweiterung; K setzt unmittelbar mit נדר ושבועה ein.",
+          "displayAt": 51
         },
         {
           "de": "„weder",
@@ -29739,7 +29907,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 69
         },
         {
           "de": "können",
@@ -30243,7 +30412,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "KANN",
@@ -30328,7 +30498,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Deutsche zusätzliche Fallregie beim erweiterten Eidverzicht; K wiederholt nur den Vertragstext."
+          "note": "Deutsche zusätzliche Fallregie beim erweiterten Eidverzicht; K wiederholt nur den Vertragstext.",
+          "displayAt": 21
         },
         {
           "de": "ICH",
@@ -30411,7 +30582,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "KANN",
@@ -30546,7 +30718,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Deutsche zusätzliche Fallregie beim erweiterten Eidverzicht; K wiederholt nur den Vertragstext."
+          "note": "Deutsche zusätzliche Fallregie beim erweiterten Eidverzicht; K wiederholt nur den Vertragstext.",
+          "displayAt": 52
         },
         {
           "de": "ICH,",
@@ -30655,7 +30828,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 69
         },
         {
           "de": "KÖNNEN",
@@ -30995,7 +31169,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "können",
@@ -31346,7 +31521,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "KÖNNEN",
@@ -31603,7 +31779,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "erhält sie",
@@ -31680,7 +31857,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "bekommt sie",
@@ -31909,7 +32087,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "IST SIE IHR",
@@ -31976,7 +32155,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "IST SIE IHR",
@@ -32543,7 +32723,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "ihre Ketuba",
@@ -32662,7 +32843,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "bekommt sie",
@@ -32880,7 +33062,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "bekommt sie",
@@ -32935,7 +33118,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "er",
@@ -32999,7 +33183,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 57
         },
         {
           "de": "erhält sie",
@@ -33108,7 +33293,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 72
         },
         {
           "de": "bekommt sie",
@@ -33165,7 +33351,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 78
         },
         {
           "de": "er",
@@ -33238,7 +33425,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 87
         },
         {
           "de": "bekommt sie",
@@ -33953,7 +34141,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "IHRE MORGENGABE",
@@ -34060,7 +34249,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "IST IHR",
@@ -34256,7 +34446,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "IST SIE IHR",
@@ -34311,7 +34502,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "ER",
@@ -34370,7 +34562,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 57
         },
         {
           "de": "IST SIE IHR",
@@ -34482,7 +34675,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 72
         },
         {
           "de": "IST SIE IHR",
@@ -34538,7 +34732,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 78
         },
         {
           "de": "ER",
@@ -34601,7 +34796,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 87
         },
         {
           "de": "IST SIE IHR",
@@ -35215,7 +35411,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "kann sie",
@@ -35243,7 +35440,8 @@
         {
           "de": "[Wenn sie]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 7
         },
         {
           "de": "die Ketuba",
@@ -35535,7 +35733,8 @@
         {
           "de": "[Wenn eine Frau]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 49
         },
         {
           "de": "zwei",
@@ -35569,7 +35768,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "erhebt sie",
@@ -35592,7 +35792,8 @@
         {
           "de": "[Wenn sie vorlegt]",
           "he": [],
-          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext."
+          "note": "Die Erläuterung steht zusätzlich im deutschen Haupttext.",
+          "displayAt": 56
         },
         {
           "de": "zwei",
@@ -35679,7 +35880,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 68
         },
         {
           "de": "kann sie",
@@ -35804,7 +36006,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 83
         },
         {
           "de": "der Vater",
@@ -35838,7 +36041,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 85
         },
         {
           "de": "bleibt",
@@ -35913,7 +36117,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 90
         },
         {
           "de": "jemand",
@@ -35947,7 +36152,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 95
         },
         {
           "de": "bleibt",
@@ -36326,7 +36532,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "KANN SIE",
@@ -36355,7 +36562,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "ABER",
@@ -36908,7 +37116,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "hat",
@@ -36972,7 +37181,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "jemand",
@@ -37053,7 +37263,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "haben",
@@ -37298,7 +37509,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "GEHT",
@@ -37386,7 +37598,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "ER",
@@ -37449,7 +37662,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "GEHEN",
@@ -37949,7 +38163,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 27
         },
         {
           "de": "erhalten",
@@ -38100,7 +38315,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 50
         },
         {
           "de": "hört man",
@@ -38755,7 +38971,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 27
         },
         {
           "de": "ERHALTEN",
@@ -38882,7 +39099,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 50
         },
         {
           "de": "HÖRE MAN",
@@ -38955,7 +39173,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:3",
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "GELTEN",
@@ -39395,7 +39614,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "gelten",
@@ -40111,7 +40331,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "erhält",
@@ -40258,7 +40479,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "erhält",
@@ -40862,7 +41084,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "TEILEN",
@@ -40903,7 +41126,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "ERHÄLT,",
@@ -40996,7 +41220,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "ERHÄLT,",
@@ -41530,7 +41755,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "hat",
@@ -41765,7 +41991,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert den hebräischen Nominalfall ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "sie",
@@ -41806,7 +42033,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 51
         },
         {
           "de": "hat",
@@ -41987,7 +42215,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 66
         },
         {
           "de": "teilen",
@@ -42418,7 +42647,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "GEHT",
@@ -42726,7 +42956,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 51
         },
         {
           "de": "HAT",
@@ -42880,7 +43111,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 66
         },
         {
           "de": "TEILEN",
@@ -43249,7 +43481,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "kann",
@@ -43792,7 +44025,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein."
+          "note": "Das Deutsche leitet die Folgerung ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "KANN",
@@ -43868,7 +44102,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss."
+          "note": "Im Deutschen ergänzt die Ausgabe einen Satzanschluss.",
+          "displayAt": 26
         },
         {
           "de": "GEHT",

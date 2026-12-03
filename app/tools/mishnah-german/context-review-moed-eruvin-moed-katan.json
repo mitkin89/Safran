@@ -4328,7 +4328,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             16
           ]
@@ -4717,7 +4723,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             16
           ]
@@ -6586,7 +6598,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 3
         },
         {
           "de": "jemand, der",
@@ -6659,7 +6672,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "den Bannbeladenen,",
@@ -6729,7 +6743,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "Handtücher,",
@@ -6816,7 +6831,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 34
         },
         {
           "de": "jeden",
@@ -7015,7 +7031,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 5
         },
         {
           "de": "Scheidebriefe",
@@ -7032,7 +7049,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 7
         },
         {
           "de": "Vermächtnisse,",
@@ -7931,7 +7949,8 @@
         {
           "de": "sind es",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 11
         },
         {
           "de": "acht,",
@@ -9687,7 +9706,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "singen",
@@ -9710,7 +9730,8 @@
         {
           "de": "Wie",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 24
         },
         {
           "de": "der Wechselgesang?",
@@ -9721,7 +9742,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "trägt",
@@ -12082,7 +12104,8 @@
         {
           "de": "v,1",
           "he": [],
-          "note": "„v,1“ ist ein Editionsverweis im deutschen Haupttext."
+          "note": "„v,1“ ist ein Editionsverweis im deutschen Haupttext.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -13019,7 +13042,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 25
         },
         {
           "de": "KEINEN",
@@ -13843,7 +13867,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 27
         },
         {
           "de": "DARF MAN SIE",
@@ -14200,7 +14225,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "DARF ER",
@@ -15308,7 +15334,8 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Die gedruckte Kennung iv,1 ist eine Abschnittsangabe der Ausgabe."
+          "note": "Die gedruckte Kennung iv,1 ist eine Abschnittsangabe der Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -16730,7 +16757,8 @@
           "de": "FERNER AUCH",
           "he": [],
           "heRef": "3:2",
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "HANDTÜCHER,",
@@ -18215,7 +18243,8 @@
         {
           "de": "WER",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 11
         },
         {
           "de": "ACHT,",
@@ -18848,7 +18877,8 @@
         {
           "de": "vii,1",
           "he": [],
-          "note": "Die gedruckte Kennung vii,1 ist eine Abschnittsangabe der Ausgabe."
+          "note": "Die gedruckte Kennung vii,1 ist eine Abschnittsangabe der Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DAS TRAUERMAHL IST",
@@ -19474,7 +19504,9 @@
         {
           "de": "viii,2",
           "he": [],
-          "note": "„viii,2“ ist die deutsche Quellenzählung vor der zu Kaufmann 3,9 gehörenden Passage."
+          "note": "„viii,2“ ist die deutsche Quellenzählung vor der zu Kaufmann 3,9 gehörenden Passage.",
+          "displayAt": null,
+          "heRef": "3:9"
         },
         {
           "de": "AN",
@@ -19534,7 +19566,8 @@
           "de": "ABER",
           "he": [],
           "heRef": "3:9",
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 9
         },
         {
           "de": "WEDER",
@@ -19589,7 +19622,8 @@
           "de": "SO",
           "he": [],
           "heRef": "3:9",
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "DÜRFEN SIE",
@@ -20219,7 +20253,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "braucht",
@@ -20585,7 +20620,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "IST DIES NICHT",
@@ -21433,7 +21469,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 64
         },
         {
           "de": "sprach",
@@ -22570,7 +22607,8 @@
         {
           "de": "dennoch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu."
+          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu.",
+          "displayAt": 10
         },
         {
           "de": "genügt",
@@ -22853,7 +22891,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu."
+          "note": "Die deutsche Fassung fügt einen Gegensatz hinzu.",
+          "displayAt": 10
         },
         {
           "de": "GENÜGT",
@@ -23554,7 +23593,8 @@
           "de": "SO",
           "he": [],
           "heRef": "1:5",
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "IST",
@@ -23618,7 +23658,8 @@
           "de": "SO",
           "he": [],
           "heRef": "1:5",
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "IST",
@@ -23666,7 +23707,8 @@
           "de": "SO",
           "he": [],
           "heRef": "1:5",
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "IST",
@@ -24817,7 +24859,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "R.",
@@ -25094,7 +25137,8 @@
         {
           "de": "WENN ES",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "ALS",
@@ -25122,7 +25166,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "R.MEÍR",
@@ -25141,7 +25186,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "KANN MAN",
@@ -25170,7 +25216,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Angabe der Lehrmeinung ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "R.JOSE",
@@ -25861,7 +25908,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "DARF MAN",
@@ -27916,7 +27964,13 @@
           ]
         },
         {
-          "de": "So die Ansicht",
+          "de": "So",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Ansicht",
           "he": [
             29
           ]
@@ -28712,7 +28766,13 @@
           ]
         },
         {
-          "de": "So die Ansicht",
+          "de": "So",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Ansicht",
           "he": [
             7
           ]
@@ -29620,7 +29680,8 @@
         {
           "de": "WÄHREND",
           "he": [],
-          "note": "WÄHREND setzt die gegenläufigen Bewegungen zeitlich zueinander in Beziehung."
+          "note": "WÄHREND setzt die gegenläufigen Bewegungen zeitlich zueinander in Beziehung.",
+          "displayAt": 47
         },
         {
           "de": "DAS EINE",
@@ -30437,7 +30498,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "sagten sie",
@@ -30544,7 +30606,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "ist",
@@ -31607,7 +31670,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             31
           ]
@@ -31965,7 +32034,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "VERLEGE MAN IHN",
@@ -32582,7 +32652,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "ein Garten",
@@ -36359,7 +36430,8 @@
         {
           "de": "MAN DARF",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. VEREINIGUNG/VERBINDUNG erläutert עירוב/שיתוף; der wiederholte deutsche Handlungsrahmen vor dem Priester ist im Hebräischen elliptisch. Gräberpfluge bezeichnet בית הפרס, nicht notwendigerweise einen sichtbaren Friedhof."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. VEREINIGUNG/VERBINDUNG erläutert עירוב/שיתוף; der wiederholte deutsche Handlungsrahmen vor dem Priester ist im Hebräischen elliptisch. Gräberpfluge bezeichnet בית הפרס, nicht notwendigerweise einen sichtbaren Friedhof.",
+          "displayAt": 32
         },
         {
           "de": "FÜR EINEN PRIESTER",
@@ -37090,7 +37162,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "ist es kein",
@@ -38356,7 +38429,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "ist es kein",
@@ -38619,7 +38693,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "IST ER KEIN",
@@ -38636,7 +38711,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "UNTERHALB",
@@ -40491,7 +40567,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "sei mein עירוב",
@@ -41369,7 +41446,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "SEI MEIN E͑RUB",
@@ -41409,7 +41487,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "SEI MEIN E͑RUB",
@@ -41478,7 +41557,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "KOMMEN SIE",
@@ -41566,7 +41646,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 38
         },
         {
           "de": "SEI MEIN E͑RUB",
@@ -41606,7 +41687,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 43
         },
         {
           "de": "SEI MEIN E͑RUB",
@@ -41675,7 +41757,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 52
         },
         {
           "de": "KOMMT",
@@ -41783,7 +41866,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 69
         },
         {
           "de": "GEHE ER",
@@ -41818,7 +41902,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 77
         },
         {
           "de": "GEHE ER",
@@ -42407,7 +42492,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "ein",
@@ -42597,7 +42683,8 @@
         {
           "de": "mein עירוב",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Beide Tage/Richtungen und die gesonderten ersten/zweiten Erubfälle werden einzeln verankert. Die eigenständige Rückkehr nach dem zweiten Essen ist deutsch ausgelassen; die Wiederhinbringungs-Klammer ist erläuternd, kein eigenes Kaufmann-Verb. ein er bleibt Quellschreibung."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Beide Tage/Richtungen und die gesonderten ersten/zweiten Erubfälle werden einzeln verankert. Die eigenständige Rückkehr nach dem zweiten Essen ist deutsch ausgelassen; die Wiederhinbringungs-Klammer ist erläuternd, kein eigenes Kaufmann-Verb. ein er bleibt Quellschreibung.",
+          "displayAt": 31
         },
         {
           "de": "für den zweiten,",
@@ -42941,7 +43028,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 81
         },
         {
           "de": "sagte",
@@ -43507,7 +43595,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "EIN",
@@ -43764,7 +43853,8 @@
         {
           "de": "ENTWEDER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Satzanschluss ausdrücklich.",
+          "displayAt": 37
         },
         {
           "de": "IST DER E͑RUB",
@@ -43943,7 +44033,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 60
         },
         {
           "de": "NEHME MAN IHN MIT",
@@ -43990,7 +44081,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 66
         },
         {
           "de": "DARF MAN IHN ESSEN",
@@ -44076,7 +44168,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Übersetzung formuliert die Folge ausdrücklich."
+          "note": "Die Übersetzung formuliert die Folge ausdrücklich.",
+          "displayAt": 76
         },
         {
           "de": "IST ER",

@@ -25,11 +25,11 @@ An explicit `heRef` handles established differences in section numbering. Groups
 
 Context inspection preserves disagreements rather than overriding Kaufmann: Berakhot 1:1 has Kaufmann מותרין (permission) against German verpflichtet (obligation), so the German word remains explicitly unresolved with candidate context, never a normal Hebrew word link. The title Rabbi before Eliezer has no independent Kaufmann token here. Goldschmidt’s KÖNIGE in 1:2 is linked only to מלכין; בני is separately reported. The final העולם הבא in 1:5 is a **marginal addition** (`add`, `margin-right`) in the Digital Mishnah transcription, not silently treated as an untranslated main-text word. These are translation/context checks of the transcription, not a new inspection of manuscript images or their pointing.
 
-For a reviewed translator addition, `displayAt` can specify the zero-based Kaufmann word where its clause begins. This controls the display and word-card note. The addition retains an empty `he` list.
+For a reviewed translator addition, `displayAt` can specify the zero-based Kaufmann word where its clause begins. This controls the display and word-card note. The addition retains an empty `he` list. Set `displayAt` explicitly to `null` for a reviewed addition with no appropriate single-word location. Include a `note` explaining it. The reader shows the annotated German text below the word columns for its Kaufmann section, including when its German source section differs.
 
 Run `node app/tools/mishnah-german/apply-context-reviews.cjs` to apply the pinned reviews without retraining. The command validates all review hashes before writing generated data. The main builder applies the same reviews during a full rebuild. Reviewed groups may still contain explicit unresolved variants; `context-reviewed` describes the examination of a unit, not blanket equivalence of every German and Hebrew word.
 
-German groups remain in German source order in the dataset and reconstruct the complete main text after removing footnote markers and footnotes. The original HTML including notes remains in the bundled translation. In the interlinear view the existing Torah layout is the model: compact colored German lines sit below the participating Kaufmann words, with preserved manuscript comparison rows. All German groups appear inline exactly once. Separable expressions are assigned to their actual individual words; indivisible German lexemes and phrases can span their recorded Hebrew targets. A shared phrase anchor is not automatically an independently established single-word mapping. Continuation arrows and leftover German-text footers are not used. Additions (+) and unresolved references (?) remain at an explicitly contextual reading boundary without acquiring invented confirmed anchors. Click highlighting links the two German lines to their shared Hebrew indices.
+German groups remain in German source order in the dataset and reconstruct the complete main text after removing footnote markers and footnotes. The original HTML including notes remains in the bundled translation. In the interlinear view the existing Torah layout is the model: compact colored German lines sit below the participating Kaufmann words, with preserved manuscript comparison rows. Each German group appears once, at its recorded word or in the additions for its section. Separable expressions are assigned to their actual individual words; indivisible German lexemes and phrases can span their recorded Hebrew targets. A shared phrase anchor is not automatically an independently established single-word mapping. Additions (+) and unresolved references (?) remain at an explicitly contextual reading boundary without acquiring invented confirmed anchors. Click highlighting links the two German lines to their shared Hebrew indices.
 
 The reader checks the German source's complete `textHash`, exact version title, Kaufmann witness hash, word count and consonants at each position. Changed translations or changed Hebrew tokenization do not inherit old alignments. Pointing alone may change without changing the anchored consonants. All German and Hebrew source text, word boundaries and manuscript evidence remain unchanged by context review. No Westminster or Strong indices are involved.
 
@@ -63,6 +63,12 @@ The append mode decodes only absent versions with the frozen model and asserts t
 
 Only Python's standard library and Node are needed. Temporary API snapshots, corpus exports and the model cache are ignored. The edition-specific API requests and retrieval date are preserved in the full bundled German documents. The model cache is bound to the corpus and seed hashes; remove it to train from scratch.
 
+## Partial word reviews
+
+`reviewed-spans-tahorot.json` records individually checked phrases within source sections that still contain machine suggestions. Each record pins the German edition, its main text, the Kaufmann witness and the section's Hebrew word sequence. Each span starts at a zero-based space-delimited word in the stored German main text. Its groups must reproduce that stretch of German exactly. After editing a span run `node app/tools/mishnah-german/apply-context-reviews.cjs`. For removal of a previously applied span, use the full rebuild from the source corpus.
+
+In Niddah 5:9, both editions translate אלו with an explicit demonstrative. The added copula appears with כדברי. Hovering over either group shows its word-level review. The section keeps its provisional status.
+
 ## Reader verification
 
 With Electron and a display available, run the production reader check for all 88 Moed chapters:
@@ -78,9 +84,22 @@ The historical Nashim audits document an independent second reading of selected 
 
 ## Current coverage
 
-- hoffmann has 275,633/362,528 German tokens linked and 3,178 whole units context-reviewed, including 3,178 with a separate word review. 275,932 tokens are in reviewed groups.
-- goldschmidt has 210,150/244,850 German tokens linked and 3,017 whole units context-reviewed, including 3,017 with a separate word review. 236,515 tokens are in reviewed groups.
+- hoffmann has 275,564/362,528 German tokens linked and 3,178 whole units context-reviewed, including 3,178 with a separate word review. 276,723 tokens are in reviewed groups.
+- goldschmidt has 210,164/244,850 German tokens linked and 3,017 whole units context-reviewed, including 3,017 with a separate word review. 236,788 tokens are in reviewed groups.
 - Zeraim, Moed, Nashim, Nezikin and Kodashim contain 6,195 word-reviewed source sections across both editions.
+
+The December 2026 placement review searched all 7,271 German source sections for misplaced German introductions and additions. It covered both available editions. Each lexical addition in Berakhot (484), Bava Kamma (1,684) and Kinnim (593) was read individually for placement. In the remaining tractates the review focused on attested patterns, clause boundaries, section changes and additions that belong to a whole passage. An omitted `displayAt` uses automatic placement in German source order.
+
+| Seder | German source sections | Explicit word position | Section-level addition | Automatic position |
+| --- | ---: | ---: | ---: | ---: |
+| Zeraim | 1,309 | 1,813 | 379 | 4,687 |
+| Moed | 1,319 | 1,909 | 109 | 4,104 |
+| Nashim | 1,110 | 3,120 | 50 | 7,947 |
+| Nezikin | 1,318 | 3,158 | 142 | 8,035 |
+| Kodashim | 1,139 | 2,546 | 108 | 6,373 |
+| Tahorot | 1,076 | 329 | 0 | 0 |
+
+The three placement columns count reviewed German additions containing letters or digits and having no confirmed or candidate Hebrew link. Tahorot has 396 locally reviewed spans in 192 edition-specific sections. Its remaining machine proposals are outside these placement counts.
 
 ## Word placement and word-card findings
 

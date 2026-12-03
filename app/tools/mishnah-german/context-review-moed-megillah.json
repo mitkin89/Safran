@@ -4223,7 +4223,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 11
         },
         {
           "de": "WENIGER,",
@@ -4743,7 +4744,8 @@
         {
           "de": "worauf",
           "he": [],
-          "note": "Deutsch ergänzte Bestimmung des Zeitpunkts."
+          "note": "Deutsch ergänzte Bestimmung des Zeitpunkts.",
+          "displayAt": 6
         },
         {
           "de": "dem Jahre",
@@ -4760,7 +4762,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 7
         },
         {
           "de": "liest man",
@@ -5059,7 +5062,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 7
         },
         {
           "de": "LESE MAN",
@@ -9815,7 +9819,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 13
         },
         {
           "de": "hat er seiner Pflicht",
@@ -10374,7 +10379,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 11
         },
         {
           "de": "IN IRGEND EINER ANDEREN",
@@ -10399,7 +10405,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 14
         },
         {
           "de": "HAT MAN SEINER PFLICHT",
@@ -10511,7 +10518,8 @@
           "de": "ODER",
           "he": [],
           "heRef": "2:2",
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 2
         },
         {
           "de": "HALBSCHLUMMERND",
@@ -10572,7 +10580,9 @@
         {
           "de": "SO HAT MAN,",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der vollständige Schreib-/Unterbrechungsabschnitt gehört Kaufmann2:2 und ist mit heRef samt echter Quellfolge verknüpft. NIGHT bleibt deutscher Quellwortlaut. FARBE/SCHWÄRZE sind historische deutsche Farbstoffbezeichnungen; keine moderne chemische Identifikation behauptet. SO HAT MAN ergänzt nur den deutschen Hauptsatz zur Wenn-Konstruktion."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Der vollständige Schreib-/Unterbrechungsabschnitt gehört Kaufmann2:2 und ist mit heRef samt echter Quellfolge verknüpft. NIGHT bleibt deutscher Quellwortlaut. FARBE/SCHWÄRZE sind historische deutsche Farbstoffbezeichnungen; keine moderne chemische Identifikation behauptet. SO HAT MAN ergänzt nur den deutschen Hauptsatz zur Wenn-Konstruktion.",
+          "heRef": "2:2",
+          "displayAt": 11
         },
         {
           "de": "FALLS",
@@ -10678,7 +10688,8 @@
           "de": "ODER",
           "he": [],
           "heRef": "2:2",
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 22
         },
         {
           "de": "AUF",
@@ -10714,7 +10725,8 @@
           "de": "SO",
           "he": [],
           "heRef": "2:2",
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 26
         },
         {
           "de": "HAT MAN SEINER PFLICHT",
@@ -10780,7 +10792,8 @@
           "de": "UND",
           "he": [],
           "heRef": "2:2",
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 34
         },
         {
           "de": "MIT TINTE",
@@ -11029,7 +11042,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 2
         },
         {
           "de": "im Halbschlummer,",
@@ -11265,7 +11279,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss an die vorhergehende Aussage."
+          "note": "Deutscher Anschluss an die vorhergehende Aussage.",
+          "displayAt": 34
         },
         {
           "de": "mit Tinte",
@@ -11646,7 +11661,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den angestrebten Erfolg als Bedingung."
+          "note": "Die deutsche Fassung formuliert den angestrebten Erfolg als Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "man",
@@ -15187,7 +15203,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb."
+          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb.",
+          "displayAt": 30
         },
         {
           "de": "Bücher",
@@ -15210,7 +15227,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb."
+          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb.",
+          "displayAt": 34
         },
         {
           "de": "Tücher",
@@ -15233,7 +15251,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb."
+          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb.",
+          "displayAt": 38
         },
         {
           "de": "eine Lade",
@@ -15258,7 +15277,8 @@
         {
           "de": "für",
           "he": [],
-          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb."
+          "note": "Die Übersetzung wiederholt den Erlös elliptisch; im hebräischen Nachsatz stehen nur das verkaufte Gut und der nächste mögliche Erwerb.",
+          "displayAt": 43
         },
         {
           "de": "eine",
@@ -15301,7 +15321,8 @@
         {
           "de": "Man darf",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Kaufmann nennt Meir, nicht Juda, als Vertreter des Verkaufsverbots öffentlich→privat; der Sprecher bleibt ungeklärt. Die vielen für-den-Erlös-Formeln erläutern elliptische Objektwiederholungen. בדמ + יו ist geteilt. Nicht erneut deutsche Kaufen-Verben werden nicht künstlich eingesetzt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Kaufmann nennt Meir, nicht Juda, als Vertreter des Verkaufsverbots öffentlich→privat; der Sprecher bleibt ungeklärt. Die vielen für-den-Erlös-Formeln erläutern elliptische Objektwiederholungen. בדמ + יו ist geteilt. Nicht erneut deutsche Kaufen-Verben werden nicht künstlich eingesetzt.",
+          "displayAt": 54
         },
         {
           "de": "öffentliches Eigentum",
@@ -15363,7 +15384,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 60,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             60
           ]
@@ -15983,7 +16010,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 10
         },
         {
           "de": "EIN",
@@ -16025,7 +16053,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 14
         },
         {
           "de": "EINE LADE,",
@@ -16059,7 +16088,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 17
         },
         {
           "de": "HÜLLEN,",
@@ -16093,7 +16123,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 20
         },
         {
           "de": "BÜCHER,",
@@ -16157,7 +16188,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 27
         },
         {
           "de": "DÜRFEN SIE",
@@ -16191,7 +16223,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 30
         },
         {
           "de": "BÜCHER,",
@@ -16202,7 +16235,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 31
         },
         {
           "de": "DÜRFEN SIE",
@@ -16236,7 +16270,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 34
         },
         {
           "de": "HÜLLEN,",
@@ -16247,7 +16282,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 35
         },
         {
           "de": "DÜRFEN SIE",
@@ -16281,7 +16317,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 38
         },
         {
           "de": "EINE LADE,",
@@ -16292,7 +16329,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 39
         },
         {
           "de": "DÜRFEN SIE",
@@ -16328,7 +16366,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung der Bedingung; der hebräische Fall beginnt ohne Bedingungspartikel.",
+          "displayAt": 43
         },
         {
           "de": "EIN",
@@ -16347,7 +16386,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 45
         },
         {
           "de": "DÜRFEN SIE",
@@ -16705,7 +16745,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             10
           ]
@@ -18386,7 +18432,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher korrelativer Anschluss des Folgesatzes."
+          "note": "Deutscher korrelativer Anschluss des Folgesatzes.",
+          "displayAt": 38
         },
         {
           "de": "REISSE MAN",
@@ -19345,7 +19392,8 @@
         {
           "de": "[LESE MAN DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt.",
+          "displayAt": 19
         },
         {
           "de": "Gedenke,",
@@ -19362,7 +19410,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt.",
+          "displayAt": 21
         },
         {
           "de": "VON",
@@ -19396,7 +19445,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Lesen/Abschnitt wird in den deutschen Klammern mehrfach ergänzt; Kaufmann nennt nach dem ersten Fall nur Titel. שקל ist hier Tempelabgabe als deutsche Sachbezeichnung. Beim Nicht-Sabbat-Neumond wird Vorlesen als Handlung der Vorverlegung erklärt.",
+          "displayAt": 24
         },
         {
           "de": "Dieser",
@@ -20494,7 +20544,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "displayAt": 7
         },
         {
           "de": "Sieben",
@@ -20525,7 +20576,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "displayAt": 11
         },
         {
           "de": "Im",
@@ -20574,7 +20626,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "displayAt": 17
         },
         {
           "de": "Nach",
@@ -20667,7 +20720,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "displayAt": 33
         },
         {
           "de": "VON DEN",
@@ -20693,7 +20747,9 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "heRef": "3:6",
+          "displayAt": 1
         },
         {
           "de": "VON DEN FÜRSTEN,",
@@ -20712,7 +20768,9 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "heRef": "3:6",
+          "displayAt": 3
         },
         {
           "de": "Da kam",
@@ -20747,7 +20805,9 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "heRef": "3:6",
+          "displayAt": 7
         },
         {
           "de": "An",
@@ -20783,7 +20843,8 @@
           "de": "[DEN ABSCHNITT",
           "he": [],
           "heRef": "3:6",
-          "note": "In der Reihe der Lesungen ergänzt die Ausgabe die Text- bzw. Abschnittsangabe."
+          "note": "In der Reihe der Lesungen ergänzt die Ausgabe die Text- bzw. Abschnittsangabe.",
+          "displayAt": 10
         },
         {
           "de": "VON DER",
@@ -20811,7 +20872,9 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben."
+          "note": "Deutsche Erläuterung oder redaktioneller Überhang ohne eigenes Kaufmann-Wort. Die vollständige Fortsetzung über Chanukka bis zur zeitgemäßen Lesung ist Kaufmann3:6 und wird explizit per heRef verknüpft. Die Abschnittsklammern und Leviticus sind deutsche Kontext-/Buchnamenerläuterungen; die ungeschlossene Schöpfungsklammer bleibt unverändert. Zwei wiederholte Lesungsverben und כל sind lokal nicht ausgeschrieben.",
+          "heRef": "3:6",
+          "displayAt": 13
         },
         {
           "de": "VON DEN SEGEN",
@@ -21579,7 +21642,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Das Subjekt verweist auf den Vorlesevorgang."
+          "note": "Das Subjekt verweist auf den Vorlesevorgang.",
+          "displayAt": 30
         },
         {
           "de": "wird",
@@ -22014,7 +22078,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 4
         },
         {
           "de": "sitzen.",
@@ -22061,7 +22126,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "hat man seiner Pflicht genügt.",
@@ -22562,7 +22628,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 4
         },
         {
           "de": "SITZEN:",
@@ -22573,7 +22640,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 6
         },
         {
           "de": "EINER",
@@ -22584,7 +22652,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 8
         },
         {
           "de": "ZWEI",
@@ -23319,7 +23388,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 22
         },
         {
           "de": "die Regel:",
@@ -24023,7 +24093,8 @@
         {
           "de": "[AN EINEM TAGE],",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 25
         },
         {
           "de": "AN DEM",
@@ -24135,7 +24206,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 39
         },
         {
           "de": "AM ŠABBATH",
@@ -24729,7 +24801,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 31
         },
         {
           "de": "weniger",
@@ -24757,7 +24830,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 34
         },
         {
           "de": "neun",
@@ -25275,7 +25349,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 31
         },
         {
           "de": "WENIGER",
@@ -26280,7 +26355,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "LESE MAN",
@@ -26972,7 +27048,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "TUE DIES",
@@ -29483,12 +29560,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "ist es",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 20
         },
         {
           "de": "eine Gefahr",
@@ -29499,7 +29578,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 24
         },
         {
           "de": "entspricht",
@@ -29572,7 +29652,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 32
         },
         {
           "de": "ist",
@@ -29648,7 +29729,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "ist",
@@ -29964,7 +30046,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "DARF",
@@ -30004,7 +30087,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "DARF",
@@ -30056,7 +30140,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "IST DIES",
@@ -30151,7 +30236,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 32
         },
         {
           "de": "IST",
@@ -30227,7 +30313,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "IST",
@@ -30502,7 +30589,8 @@
         {
           "de": "„Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 1
         },
         {
           "de": "segnen dich",
@@ -30519,7 +30607,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "ist",
@@ -30625,7 +30714,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "heisst man",
@@ -30726,7 +30816,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 30
         },
         {
           "de": "von",
@@ -30779,7 +30870,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "bringt man",
@@ -31087,7 +31179,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "IST",
@@ -31110,7 +31203,8 @@
         {
           "de": "[SAGT JEMAND:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 7
         },
         {
           "de": "‘BIS AUF",
@@ -31147,7 +31241,8 @@
         {
           "de": "ODER:",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 12
         },
         {
           "de": "‘OB",
@@ -31187,7 +31282,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 16
         },
         {
           "de": "WENN JEMAND",
@@ -31214,7 +31310,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "HEISST MAN",
@@ -31243,7 +31340,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 21
         },
         {
           "de": "VON DER BLUTSCHANDE",
@@ -31260,7 +31358,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "HEISST MAN",
@@ -31393,7 +31492,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "BRINGT MAN",

@@ -195,7 +195,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsche Einleitung oder ausdrückliche Verknüpfung des Zitats bzw. Vergleichs."
+          "note": "Deutsche Einleitung oder ausdrückliche Verknüpfung des Zitats bzw. Vergleichs.",
+          "displayAt": 4
         },
         {
           "de": "sagt",
@@ -762,7 +763,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 17
         },
         {
           "de": "ist",
@@ -888,7 +890,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 29
         },
         {
           "de": "ist sie verboten",
@@ -1470,7 +1473,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 5
         },
         {
           "de": "VERWARNE ER",
@@ -1640,7 +1644,8 @@
         {
           "de": "ZEUGEN.",
           "he": [],
-          "note": "Die Zahl benennt zwei Personen. Die deutsche Ausgabe ergänzt ausdrücklich „Zeugen“."
+          "note": "Die Zahl benennt zwei Personen. Die deutsche Ausgabe ergänzt ausdrücklich „Zeugen“.",
+          "displayAt": 28
         },
         {
           "de": "WIE",
@@ -1673,7 +1678,9 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "heRef": "1:2",
+          "displayAt": 4
         },
         {
           "de": "ER",
@@ -1706,7 +1713,9 @@
         {
           "de": "[ZEUGEN]",
           "he": [],
-          "note": "Die Zahl benennt zwei Personen. Die deutsche Ausgabe ergänzt ausdrücklich „Zeugen“."
+          "note": "Die Zahl benennt zwei Personen. Die deutsche Ausgabe ergänzt ausdrücklich „Zeugen“.",
+          "heRef": "1:2",
+          "displayAt": 7
         },
         {
           "de": "GESAGT HAT,",
@@ -1718,7 +1727,9 @@
         {
           "de": "DASS",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "heRef": "1:2",
+          "displayAt": 8
         },
         {
           "de": "SIE",
@@ -1786,7 +1797,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "heRef": "1:2",
+          "displayAt": 17
         },
         {
           "de": "IST",
@@ -1893,7 +1906,9 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Ortsrückverweis auf den eben genannten Raum."
+          "note": "Ortsrückverweis auf den eben genannten Raum.",
+          "heRef": "1:2",
+          "displayAt": 26
         },
         {
           "de": "DIE DAUER",
@@ -1912,7 +1927,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "heRef": "1:2",
+          "displayAt": 29
         },
         {
           "de": "IST SIE",
@@ -1967,7 +1984,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "heRef": "1:2",
+          "displayAt": 36
         },
         {
           "de": "IST AN IHR DIE ḤALIÇA",
@@ -4698,7 +4717,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 4
         },
         {
           "de": "quittiert sie",
@@ -4762,7 +4782,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 11
         },
         {
           "de": "führt man",
@@ -4969,7 +4990,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 35
         },
         {
           "de": "wurden sie",
@@ -5074,7 +5096,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 53
         },
         {
           "de": "entblösste er sie",
@@ -5115,7 +5138,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 60
         },
         {
           "de": "zerraufte er es",
@@ -5477,7 +5501,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 4
         },
         {
           "de": "QUITTIERT SIE",
@@ -5529,7 +5554,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 11
         },
         {
           "de": "BRINGT MAN",
@@ -5831,7 +5857,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 60
         },
         {
           "de": "LÖSE ER ES",
@@ -6767,7 +6794,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 3
         },
         {
           "de": "KLEIDE ER SIE",
@@ -6822,7 +6850,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 12
         },
         {
           "de": "NIMMT ER",
@@ -7411,7 +7440,8 @@
         {
           "de": "darum",
           "he": [],
-          "note": "Deutsche Folgerung aus dem Maßprinzip."
+          "note": "Deutsche Folgerung aus dem Maßprinzip.",
+          "displayAt": 12
         },
         {
           "de": "hat",
@@ -7457,7 +7487,8 @@
         {
           "de": "darum",
           "he": [],
-          "note": "Deutsche Folgerung aus dem Maßprinzip."
+          "note": "Deutsche Folgerung aus dem Maßprinzip.",
+          "displayAt": 18
         },
         {
           "de": "hat",
@@ -7953,7 +7984,8 @@
         {
           "de": "DAHER",
           "he": [],
-          "note": "Folgerung aus der Maßregel."
+          "note": "Folgerung aus der Maßregel.",
+          "displayAt": 12
         },
         {
           "de": "HAT",
@@ -8005,7 +8037,8 @@
         {
           "de": "DAHER",
           "he": [],
-          "note": "Folgerung aus der Maßregel."
+          "note": "Folgerung aus der Maßregel.",
+          "displayAt": 18
         },
         {
           "de": "HAT",
@@ -8582,12 +8615,14 @@
         {
           "de": "wie es heisst (Ri 16, 21):",
           "he": [],
-          "note": "Zusätzliche deutsche Zitateinleitung; K geht unmittelbar zu Absalom weiter."
+          "note": "Zusätzliche deutsche Zitateinleitung; K geht unmittelbar zu Absalom weiter.",
+          "displayAt": null
         },
         {
           "de": "„Und es ergriffen ihn die Philister und stachen seine Augen aus.“",
           "he": [],
-          "note": "Dieses zusätzliche Simsonzitat steht nicht in K."
+          "note": "Dieses zusätzliche Simsonzitat steht nicht in K.",
+          "displayAt": null
         },
         {
           "de": "Absalom",
@@ -8829,12 +8864,14 @@
         {
           "de": "wie es heisst (II Sam. 15, 6):",
           "he": [],
-          "note": "Zusätzliche deutsche Zitateinleitung ohne K-Entsprechung."
+          "note": "Zusätzliche deutsche Zitateinleitung ohne K-Entsprechung.",
+          "displayAt": null
         },
         {
           "de": "„Und es stahl Absalom das Herz der Leute Israels“,",
           "he": [],
-          "note": "Dieses zusätzliche Zitat fehlt in K."
+          "note": "Dieses zusätzliche Zitat fehlt in K.",
+          "displayAt": null
         },
         {
           "de": "darum",
@@ -12198,7 +12235,9 @@
         {
           "de": "UND AUCH DARIN",
           "he": [],
-          "note": "Deutsche Überleitung zum Größenvergleich."
+          "note": "Deutsche Überleitung zum Größenvergleich.",
+          "heRef": "1:9",
+          "displayAt": 63
         },
         {
           "de": "GAB ES KEINEN",
@@ -12263,7 +12302,9 @@
         {
           "de": "SELBST",
           "he": [],
-          "note": "Betont die Ausschließlichkeit אלא."
+          "note": "Betont die Ausschließlichkeit אלא.",
+          "heRef": "1:9",
+          "displayAt": 71
         },
         {
           "de": "SICH",
@@ -12412,7 +12453,9 @@
         {
           "de": "UND AUCH DARIN",
           "he": [],
-          "note": "Deutsche Überleitung zum zweiten Größenvergleich."
+          "note": "Deutsche Überleitung zum zweiten Größenvergleich.",
+          "heRef": "1:9",
+          "displayAt": 87
         },
         {
           "de": "GAB ES KEINEN",
@@ -12460,7 +12503,9 @@
         {
           "de": "SELBST",
           "he": [],
-          "note": "Deutsche Betonung von אלא המקום."
+          "note": "Deutsche Betonung von אלא המקום.",
+          "heRef": "1:9",
+          "displayAt": 95
         },
         {
           "de": "SICH",
@@ -12567,7 +12612,9 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die deutsche Ausgabe hebt die Einbeziehung ausdrücklich hervor."
+          "note": "Die deutsche Ausgabe hebt die Einbeziehung ausdrücklich hervor.",
+          "heRef": "1:9",
+          "displayAt": 109
         },
         {
           "de": "VON ALLEN",
@@ -12579,7 +12626,9 @@
         {
           "de": "ANDEREN",
           "he": [],
-          "note": "Der deutsche Wortlaut erläutert den im Zusammenhang genannten Gegenstand oder Vorgang ausdrücklich."
+          "note": "Der deutsche Wortlaut erläutert den im Zusammenhang genannten Gegenstand oder Vorgang ausdrücklich.",
+          "heRef": "1:9",
+          "displayAt": 110
         },
         {
           "de": "FROMMEN,",
@@ -13435,7 +13484,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 57
         },
         {
           "de": "wurde",
@@ -14947,7 +14997,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ging er hinein",
@@ -15057,7 +15108,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "displayAt": 41
         },
         {
           "de": "indem er",
@@ -15706,7 +15758,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "TRITT ER",
@@ -16505,7 +16558,8 @@
         {
           "de": "Von",
           "he": [],
-          "note": "Deutsche Antwortpartikel zur Frage des Beginns."
+          "note": "Deutsche Antwortpartikel zur Frage des Beginns.",
+          "displayAt": 10
         },
         {
           "de": "„Wenn",
@@ -17472,7 +17526,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 9
         },
         {
           "de": "BEGINNT",
@@ -18402,7 +18457,8 @@
         {
           "de": "[also]",
           "he": [],
-          "note": "Explizite deutsche Schlussfolgerung aus dem Schriftbeleg."
+          "note": "Explizite deutsche Schlussfolgerung aus dem Schriftbeleg.",
+          "displayAt": 30
         },
         {
           "de": "eine Schrift,",
@@ -19229,7 +19285,8 @@
         {
           "de": "„Amen“,",
           "he": [],
-          "note": "Deutsche Wiederholung der Antwort vor dem vorgezogenen Bekenntnis; K hat vor שלא נטמאתי kein weiteres Amen."
+          "note": "Deutsche Wiederholung der Antwort vor dem vorgezogenen Bekenntnis; K hat vor שלא נטמאתי kein weiteres Amen.",
+          "displayAt": 17
         },
         {
           "de": "dass",
@@ -19270,7 +19327,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 21
         },
         {
           "de": "soll es",
@@ -19758,7 +19816,8 @@
         {
           "de": "AMEN,",
           "he": [],
-          "note": "Zusätzliche deutsche Wiederholung vor dem umgestellten Verunreinigungsbekenntnis."
+          "note": "Zusätzliche deutsche Wiederholung vor dem umgestellten Verunreinigungsbekenntnis.",
+          "displayAt": 17
         },
         {
           "de": "DASS",
@@ -19799,7 +19858,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 21
         },
         {
           "de": "TREFFE SIE",
@@ -20189,7 +20249,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 18
         },
         {
           "de": "machte er",
@@ -20235,7 +20296,8 @@
         {
           "de": "Für",
           "he": [],
-          "note": "Die deutsche Präposition macht den Anschluss an die umgebende Aussage ausdrücklich."
+          "note": "Die deutsche Präposition macht den Anschluss an die umgebende Aussage ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "alle",
@@ -20612,7 +20674,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 10
         },
         {
           "de": "SIE",
@@ -20661,7 +20724,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 18
         },
         {
           "de": "NIMMT ER",
@@ -20738,7 +20802,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 30
         },
         {
           "de": "NEHME ER",
@@ -21291,7 +21356,9 @@
         {
           "de": "es,",
           "he": [],
-          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt."
+          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt.",
+          "heRef": "3:1",
+          "displayAt": 19
         },
         {
           "de": "brachte",
@@ -21303,7 +21370,9 @@
         {
           "de": "es",
           "he": [],
-          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt."
+          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt.",
+          "heRef": "3:1",
+          "displayAt": 20
         },
         {
           "de": "heran,",
@@ -21329,7 +21398,9 @@
         {
           "de": "ihn",
           "he": [],
-          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt."
+          "note": "K nennt im Verbalablauf nicht jedesmal das Speiseopfer als ausdrückliches pronominales Objekt.",
+          "heRef": "3:1",
+          "displayAt": 22
         },
         {
           "de": "aufdampfen.",
@@ -21451,7 +21522,8 @@
         {
           "de": "Erst",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "brachte er",
@@ -21610,7 +21682,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 30
         },
         {
           "de": "ist es",
@@ -22078,7 +22151,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "LEGT",
@@ -22198,7 +22272,9 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "heRef": "3:2",
+          "displayAt": 1
         },
         {
           "de": "LÄSST ER",
@@ -22210,7 +22286,9 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet."
+          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet.",
+          "heRef": "3:2",
+          "displayAt": 1
         },
         {
           "de": "TRINKEN",
@@ -22280,7 +22358,9 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "heRef": "3:2",
+          "displayAt": 10
         },
         {
           "de": "BRINGE ER",
@@ -22329,7 +22409,9 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet."
+          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet.",
+          "heRef": "3:2",
+          "displayAt": 15
         },
         {
           "de": "TRINKEN,",
@@ -22383,7 +22465,9 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die Übersetzung hebt den Gegensatz oder die Folgerung ausdrücklich hervor."
+          "note": "Die Übersetzung hebt den Gegensatz oder die Folgerung ausdrücklich hervor.",
+          "heRef": "3:2",
+          "displayAt": 30
         },
         {
           "de": "SEI ES TAUGLICH,",
@@ -22409,12 +22493,16 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet."
+          "note": "Das Gegenüber oder Objekt der Handlung wird im Deutschen ausdrücklich bezeichnet.",
+          "heRef": "3:2",
+          "displayAt": 24
         },
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "heRef": "3:2",
+          "displayAt": 24
         },
         {
           "de": "TRINKEN LIESS",
@@ -22795,7 +22883,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 8
         },
         {
           "de": "wird",
@@ -22842,7 +22931,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "displayAt": 14
         },
         {
           "de": "ihre Rolle",
@@ -22957,7 +23047,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 26
         },
         {
           "de": "wird",
@@ -23061,7 +23152,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 36
         },
         {
           "de": "nötigt man",
@@ -23412,7 +23504,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 8
         },
         {
           "de": "WIRD",
@@ -23518,7 +23611,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 21
         },
         {
           "de": "DIE ROLLE",
@@ -23564,7 +23658,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 26
         },
         {
           "de": "WIRD",
@@ -23611,7 +23706,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 32
         },
         {
           "de": "DIE ROLLE",
@@ -23667,7 +23763,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 36
         },
         {
           "de": "WENDE MAN GEWALT AN",
@@ -24352,7 +24449,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 24
         },
         {
           "de": "schob es",
@@ -25495,7 +25593,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 24
         },
         {
           "de": "HÄLT ES",
@@ -26479,7 +26578,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 15
         },
         {
           "de": "schwächst",
@@ -27244,7 +27344,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 15
         },
         {
           "de": "TRÜBST",
@@ -27972,7 +28073,8 @@
         {
           "de": "wenn aber",
           "he": [],
-          "note": "Deutsche Bedingungsanbindung des zweiten Falls."
+          "note": "Deutsche Bedingungsanbindung des zweiten Falls.",
+          "displayAt": 11
         },
         {
           "de": "(es unrein wird),",
@@ -28040,7 +28142,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "displayAt": 19
         },
         {
           "de": "auch",
@@ -33544,7 +33647,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 18
         },
         {
           "de": "aber",
@@ -33692,12 +33796,14 @@
         {
           "de": "dann,",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 36
         },
         {
           "de": "so",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "displayAt": 36
         },
         {
           "de": "sagen",
@@ -34241,7 +34347,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 19
         },
         {
           "de": "IHR MANN",
@@ -34310,7 +34417,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 25
         },
         {
           "de": "ERHÄLT SIE",
@@ -34378,7 +34486,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Fall."
+          "note": "Deutsches Korrelat zum vorausgehenden Fall.",
+          "displayAt": 37
         },
         {
           "de": "ERHALTEN SIE,",
@@ -34877,10 +34986,17 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 9,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             9
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -37705,10 +37821,17 @@
           "he": []
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 23,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             23
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -39136,7 +39259,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "sagte",
@@ -39879,7 +40003,8 @@
         {
           "de": "Jedes",
           "he": [],
-          "note": "Der deutsche Wortlaut erläutert den im Zusammenhang genannten Gegenstand oder Vorgang ausdrücklich."
+          "note": "Der deutsche Wortlaut erläutert den im Zusammenhang genannten Gegenstand oder Vorgang ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "irdene",
@@ -43809,7 +43934,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen."
+          "note": "Dieses Bindewort, Adverb oder Bezugswort verdeutlicht die Satzverbindung im Deutschen.",
+          "displayAt": 19
         },
         {
           "de": "es",
@@ -43978,7 +44104,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich."
+          "note": "Der deutsche Text betont den Zeitpunkt der Handlung ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "sagte",
@@ -44828,7 +44955,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung."
+          "note": "Die Ausgabe ergänzt eine explizite Bedingungs- oder Falleinleitung.",
+          "displayAt": 19
         },
         {
           "de": "ES",

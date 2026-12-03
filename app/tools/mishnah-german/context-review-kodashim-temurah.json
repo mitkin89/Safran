@@ -244,7 +244,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 34
         },
         {
           "de": "sagte",
@@ -481,7 +482,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 67
         },
         {
           "de": "sagte",
@@ -3278,7 +3280,8 @@
           "de": "ES GIBT",
           "he": [],
           "note": "Deutsche Kopula im hebräischen Nominalsatz.",
-          "heRef": "1:5"
+          "heRef": "1:5",
+          "displayAt": 16
         },
         {
           "de": "KEINE",
@@ -3340,7 +3343,8 @@
           "de": "DIE GEBURTBEWIRKT KEINEN UMTAUSCH.",
           "he": [],
           "note": "Die Meinung zum Jungen wird als Gegensatz zu R. Jehuda vorangestellt, bei Kaufmann steht sie nur in der Schlussantwort.",
-          "heRef": "1:5"
+          "heRef": "1:5",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -3402,7 +3406,8 @@
           "de": "NUR",
           "he": [],
           "note": "Deutsche Hervorhebung der Einschränkung.",
-          "heRef": "1:5"
+          "heRef": "1:5",
+          "displayAt": 32
         },
         {
           "de": "HEILIGES",
@@ -3586,7 +3591,8 @@
         {
           "de": "ein anderes",
           "he": [],
-          "note": "Die Ausgabe expliziert ein weiteres Feld als Gegenstand."
+          "note": "Die Ausgabe expliziert ein weiteres Feld als Gegenstand.",
+          "displayAt": 13
         },
         {
           "de": "zu einem",
@@ -3611,7 +3617,8 @@
         {
           "de": "die abgehoben wird,",
           "he": [],
-          "note": "Das Abheben der Teruma wird als Handlung ausdrücklich genannt."
+          "note": "Das Abheben der Teruma wird als Handlung ausdrücklich genannt.",
+          "displayAt": 17
         },
         {
           "de": "nachdem",
@@ -3685,7 +3692,8 @@
         {
           "de": "Das Austauschen des Jungen [eines Opfertieres] gilt nicht als Austausch.",
           "he": [],
-          "note": "Die deutsche Ausgabe stellt die Bestimmung zum Jungen voran, Kaufmann nennt sie nachher in der Schlussantwort."
+          "note": "Die deutsche Ausgabe stellt die Bestimmung zum Jungen voran, Kaufmann nennt sie nachher in der Schlussantwort.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -3732,7 +3740,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 30
         },
         {
           "de": "sagten sie",
@@ -3872,7 +3881,8 @@
         {
           "de": "dieser",
           "he": [],
-          "note": "Die Ausgabe nennt den im Zusammenhang vorausgesetzten Gegenstand erneut."
+          "note": "Die Ausgabe nennt den im Zusammenhang vorausgesetzten Gegenstand erneut.",
+          "displayAt": 6
         },
         {
           "de": "wird",
@@ -3903,7 +3913,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 9
         },
         {
           "de": "die Gemeinde",
@@ -3920,7 +3931,8 @@
         {
           "de": "[ein Tier]",
           "he": [],
-          "note": "Das Objekt des Austauschs wird erläutert."
+          "note": "Das Objekt des Austauschs wird erläutert.",
+          "displayAt": 12
         },
         {
           "de": "austauschen,",
@@ -4003,7 +4015,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 21
         },
         {
           "de": "weder",
@@ -5227,7 +5240,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 78
         },
         {
           "de": "sagte",
@@ -5344,7 +5358,8 @@
         {
           "de": "[Der Grund ist]",
           "he": [],
-          "note": "Die Ausgabe ergänzt den Begründungssatz."
+          "note": "Die Ausgabe ergänzt den Begründungssatz.",
+          "displayAt": 95
         },
         {
           "de": "nur,",
@@ -6826,7 +6841,8 @@
         {
           "de": "Die Gemeinde",
           "he": [],
-          "note": "Die Gemeinde steht in dieser Liste nicht bei Kaufmann, dort nur שותפין „Teilhaber“."
+          "note": "Die Gemeinde steht in dieser Liste nicht bei Kaufmann, dort nur שותפין „Teilhaber“.",
+          "displayAt": 12
         },
         {
           "de": "und mehrere Teilhaber zusammen",
@@ -6908,7 +6924,8 @@
         {
           "de": "Es gibt",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 24
         },
         {
           "de": "für das Ausgetauschte",
@@ -7237,7 +7254,8 @@
         {
           "de": "[den Austausch]",
           "he": [],
-          "note": "Das Objekt des Fremdheiligens wird ergänzt."
+          "note": "Das Objekt des Fremdheiligens wird ergänzt.",
+          "displayAt": 62
         },
         {
           "de": "nicht",
@@ -7335,7 +7353,8 @@
         {
           "de": "STRENGER IST ES BEIM GEHEILIGTEN ALS BEIM EINGETAUSCHTEN,",
           "he": [],
-          "note": "Die Ausgabe wiederholt die erste Überschrift vor der Begründung."
+          "note": "Die Ausgabe wiederholt die erste Überschrift vor der Begründung.",
+          "displayAt": null
         },
         {
           "de": "DENN DAS GEHEILIGTE",
@@ -7388,7 +7407,8 @@
         {
           "de": "DIE GEMEINDE",
           "he": [],
-          "note": "Die Gemeinde steht in dieser Liste nicht bei Kaufmann, dort nur שותפין „Teilhaber“."
+          "note": "Die Gemeinde steht in dieser Liste nicht bei Kaufmann, dort nur שותפין „Teilhaber“.",
+          "displayAt": 12
         },
         {
           "de": "UND GESELLSCHAFTER",
@@ -7675,7 +7695,8 @@
         {
           "de": "DER VORSÄTZLICHKEIT.",
           "he": [],
-          "note": "Die Vorsätzlichkeit wird aus dem vorangehenden Vergleich ergänzt."
+          "note": "Die Vorsätzlichkeit wird aus dem vorangehenden Vergleich ergänzt.",
+          "displayAt": 47
         },
         {
           "de": "R.",
@@ -9254,7 +9275,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 19
         },
         {
           "de": "jemand",
@@ -9902,7 +9924,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "M",
@@ -9994,7 +10017,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 32
         },
         {
           "de": "KOMME",
@@ -11636,7 +11660,8 @@
         {
           "de": "JENE",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Subjektgruppe."
+          "note": "Die Ausgabe wiederholt die Subjektgruppe.",
+          "displayAt": 46
         },
         {
           "de": "KÖNNEN",
@@ -11728,7 +11753,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 58
         },
         {
           "de": "SIND SIE,",
@@ -12294,7 +12320,8 @@
         {
           "de": "die Nutzniessung",
           "he": [],
-          "note": "Die Nutznießung wird als Umstand der Veruntreuung genannt."
+          "note": "Die Nutznießung wird als Umstand der Veruntreuung genannt.",
+          "displayAt": 41
         },
         {
           "de": "von ihm",
@@ -12547,7 +12574,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 32
         },
         {
           "de": "IST ES WEIDEN ZU LASSEN,",
@@ -12756,7 +12784,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "de": "jemand",
@@ -12859,7 +12888,8 @@
         {
           "de": "das Geld",
           "he": [],
-          "note": "Die Ausgabe wiederholt das Geld."
+          "note": "Die Ausgabe wiederholt das Geld.",
+          "displayAt": 22
         },
         {
           "de": "in das",
@@ -12990,7 +13020,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "IST ES VERENDEN ZU LASSEN.",
@@ -13001,7 +13032,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "de": "JEMAND",
@@ -13308,7 +13340,8 @@
         {
           "de": "ein Sündopfer,",
           "he": [],
-          "note": "Das Sündopfer wird als Gegenstand des Bringens ausdrücklich wiederholt."
+          "note": "Das Sündopfer wird als Gegenstand des Bringens ausdrücklich wiederholt.",
+          "displayAt": 17
         },
         {
           "de": "und das übrig bleibende Geld",
@@ -13331,7 +13364,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 23
         },
         {
           "de": "jemand",
@@ -13514,7 +13548,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 48
         },
         {
           "de": "jemand",
@@ -13703,7 +13738,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 74
         },
         {
           "de": "jemand",
@@ -13882,7 +13918,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 99
         },
         {
           "de": "jemand",
@@ -14036,7 +14073,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "note": "Die deutsche Zuschreibung ergänzt die hinweisende Einleitung vor „die Worte“.",
+          "displayAt": 120
+        },
+        {
+          "de": "die Worte",
           "he": [
             120
           ]
@@ -14366,7 +14409,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "BRINGE ER",
@@ -14389,7 +14433,8 @@
         {
           "de": "EIN SÜNDOPFER,",
           "he": [],
-          "note": "Das Sündopfer wird als Gegenstand des Bringens wiederholt."
+          "note": "Das Sündopfer wird als Gegenstand des Bringens wiederholt.",
+          "displayAt": 17
         },
         {
           "de": "UND DER REST",
@@ -14418,7 +14463,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 23
         },
         {
           "de": "JEMAND",
@@ -14551,7 +14597,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 40
         },
         {
           "de": "VERKAUFE ER ES",
@@ -14610,7 +14657,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 48
         },
         {
           "de": "JEMAND",
@@ -14763,7 +14811,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 66
         },
         {
           "de": "VERKAUFE ER ES",
@@ -14822,7 +14871,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 74
         },
         {
           "de": "JEMAND",
@@ -14951,7 +15001,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 91
         },
         {
           "de": "VERKAUFE ER SIE",
@@ -15010,7 +15061,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 99
         },
         {
           "de": "JEMAND",
@@ -15124,7 +15176,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 116
         },
         {
           "de": "IST",
@@ -15254,7 +15307,8 @@
         {
           "de": "EBENSO",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 134
         },
         {
           "de": "SEI",
@@ -15730,7 +15784,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "IST ES VERENDEN ZU LASSEN,",
@@ -15936,7 +15991,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "wird es",
@@ -15959,7 +16015,8 @@
         {
           "de": "[Sagt man:]",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 20
         },
         {
           "de": "„Wenn",
@@ -16027,7 +16084,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "wird es",
@@ -16050,7 +16108,8 @@
         {
           "de": "[Sagt man:]",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 28
         },
         {
           "de": "„Wenn",
@@ -16089,7 +16148,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 31
         },
         {
           "de": "wenn",
@@ -16256,7 +16316,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 6
         },
         {
           "de": "EIN ERSTGEBÄRENDES",
@@ -16338,7 +16399,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "IST ES",
@@ -16361,7 +16423,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 20
         },
         {
           "de": "WENN",
@@ -16397,7 +16460,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "IST,",
@@ -16449,7 +16513,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 28
         },
         {
           "de": "WENN",
@@ -16477,7 +16542,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 31
         },
         {
           "de": "WENN",
@@ -16513,7 +16579,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 39
         },
         {
           "de": "IST,",
@@ -16633,7 +16700,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "wird",
@@ -16735,7 +16803,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "wird",
@@ -16945,7 +17014,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "IST",
@@ -17036,7 +17106,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "IST",
@@ -17365,7 +17436,13 @@
           ]
         },
         {
-          "de": "dies die Worte des",
+          "de": "dies",
+          "he": [],
+          "note": "Die deutsche Zuschreibung ergänzt die hinweisende Einleitung vor „die Worte“.",
+          "displayAt": 16
+        },
+        {
+          "de": "die Worte des",
           "he": [
             16
           ]
@@ -17700,12 +17777,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "ABER:",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 8
         },
         {
           "de": "DIESES SELBST",
@@ -18101,7 +18180,8 @@
           "de": "„Dieses sei ausgetauscht anstelle eines Ganzopfers, ausgetauscht anstelle eines Friedensopfers“",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": ",",
@@ -18112,19 +18192,22 @@
           "de": "so ist es ein anstelle eines Ganzopfers Ausgetauschtes, dies die Worte des R. Meir.",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "Es sagte R. Jose: Wenn er von Anfang es so im Sinne hatte, haben, da es unmöglich ist, zwei Bestimmungen zugleich auszusprechen, seine Worte Geltung,",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "wenn er aber erst, nachdem er gesagt hat: „ausgetauscht anstelle eines Ganzopfers“, sich es überlegt und gesagt hat: „anstelle eines Friedensopfers“, so ist es ein anstelle eines Ganzopfers Ausgetauschtes.",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [],
@@ -18209,19 +18292,22 @@
           "de": "SAGTE JEMAND:]",
           "he": [],
           "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "DIESES SEI EINGETAUSCHTES AUF DAS BRANDOPFER, EINGETAUSCHTES AUF DAS HEILSOPFER,",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "SO IST ES EINGETAUSCHTES AUF DAS BRANDOPFER",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "–",
@@ -18232,19 +18318,22 @@
           "de": "SO R. MEÍR. R. JOSE SPRACH:",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "HAT ER ESVON VORNHEREIN BEABSICHTIGT, SO SIND, DA MAN NICHT ZWEI NAMEN GLEICHZEITIG AUSSPRECHEN KANN, SEINE WORTE GÜLTIG,",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "WENN ER ABER, NACHDEM ER ‘EINGETAUSCHTES AUF DAS BRANDOPFER’ GESAGT HAT, SICH ÜBERLEGT UND SAGT: EINGETAUSCHTES AUF DAS HEILSOPFER, SO IST ES EINGETAUSCHTES EINES BRANDOPFERS.",
           "he": [],
           "note": "Der Austausch eines ganzen Opfers gegen ein Ganzopfer und gegen ein Friedensopfer fehlt im Kaufmann-Text. Die Nachbarregel 5:3 hat zwar ebenfalls den Streit zwischen Meïr und Jose, sie betrifft aber die Widmung eines Tieres und seines Jungen.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [],
@@ -18416,7 +18505,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "verliert es",
@@ -18501,7 +18591,8 @@
         {
           "de": "SAGTE JEMAND:",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 0
         },
         {
           "de": "DIESES",
@@ -18587,12 +18678,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "de": "ABER:",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 11
         },
         {
           "de": "DIESES",
@@ -18626,7 +18719,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "IST",
@@ -18680,7 +18774,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "WIRD ES",
@@ -18872,7 +18967,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 17
         },
         {
           "de": "„anstelle",
@@ -18931,7 +19027,8 @@
         {
           "de": "ein solches,",
           "he": [],
-          "note": "Die Ausgabe benennt das vorausgesetzte Objekt."
+          "note": "Die Ausgabe benennt das vorausgesetzte Objekt.",
+          "displayAt": 24
         },
         {
           "de": "so",
@@ -18959,7 +19056,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 27
         },
         {
           "de": "jemand",
@@ -19126,7 +19224,8 @@
         {
           "de": "SAGTE JEMAND:]",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede."
+          "note": "Die deutsche Ausgabe ergänzt den Eingang zur nächsten Rede.",
+          "displayAt": 0
         },
         {
           "de": "DIESES",
@@ -19192,12 +19291,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 9
         },
         {
           "de": "ABER:",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 9
         },
         {
           "de": "ANSTELLE",
@@ -19294,7 +19395,8 @@
         {
           "de": "EIN SOLCHES",
           "he": [],
-          "note": "Die Ausgabe nennt das vorausgesetzte Objekt des Besitzes."
+          "note": "Die Ausgabe nennt das vorausgesetzte Objekt des Besitzes.",
+          "displayAt": 24
         },
         {
           "de": "HAT,",
@@ -19421,12 +19523,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 40
         },
         {
           "de": "ABER:",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 41
         },
         {
           "de": "DIESES",
@@ -19449,7 +19553,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 43
         },
         {
           "de": "IST ES ZU VERKAUFEN",
@@ -19611,7 +19716,8 @@
         {
           "de": "[ein Tier,]",
           "he": [],
-          "note": "Der gemeinte Gegenstand bzw. Beteiligte wird im Deutschen ausdrücklich benannt."
+          "note": "Der gemeinte Gegenstand bzw. Beteiligte wird im Deutschen ausdrücklich benannt.",
+          "displayAt": 10
         },
         {
           "de": "das",
@@ -20348,7 +20454,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 4
         },
         {
           "de": "jemand",
@@ -20383,7 +20490,8 @@
         {
           "de": "dieses Lamm",
           "he": [],
-          "note": "Im ersten hebräischen Auftrag fehlt das bei der zweiten Anweisung genannte Lamm."
+          "note": "Im ersten hebräischen Auftrag fehlt das bei der zweiten Anweisung genannte Lamm.",
+          "displayAt": 6
         },
         {
           "de": "als Lohn für dich„",
@@ -20566,7 +20674,8 @@
         {
           "de": "Das ist ein",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 31
         },
         {
           "de": "Buhlerinnenlohn.",
@@ -20626,7 +20735,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 4
         },
         {
           "de": "JEMAND",
@@ -20662,7 +20772,8 @@
         {
           "de": "DIESES LAMM",
           "he": [],
-          "note": "Kaufmann nennt das Lamm erst im zweiten Auftrag."
+          "note": "Kaufmann nennt das Lamm erst im zweiten Auftrag.",
+          "displayAt": 6
         },
         {
           "de": "ALS BELOHNUNG.",
@@ -20715,7 +20826,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 14
         },
         {
           "de": "JEMAND",
@@ -20918,7 +21030,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 3
         },
         {
           "de": "jemand",
@@ -20989,7 +21102,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 13
         },
         {
           "de": "zwei",
@@ -21012,7 +21126,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 16
         },
         {
           "de": "der Eine",
@@ -21058,7 +21173,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 25
         },
         {
           "de": "sind",
@@ -21185,7 +21301,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 38
         },
         {
           "de": "nicht",
@@ -21291,7 +21408,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 3
         },
         {
           "de": "JEMAND",
@@ -21390,7 +21508,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 16
         },
         {
           "de": "DER EINE",
@@ -21716,7 +21835,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "ist es verboten.",
@@ -22140,12 +22260,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 6
         },
         {
           "de": "ABER",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 6
         },
         {
           "de": "Wein,",
@@ -22212,7 +22334,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "IST ES VERBOTEN.",
@@ -22270,7 +22393,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 24
         },
         {
           "de": "[PROFANES]",
@@ -22357,7 +22481,8 @@
         {
           "de": "[DAS VERBOT]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das Verbot als Subjekt."
+          "note": "Die Ausgabe ergänzt das Verbot als Subjekt.",
+          "displayAt": 37
         },
         {
           "de": "DER HURENGABE",
@@ -22412,7 +22537,8 @@
         {
           "de": "[DAS VERBOT]",
           "he": [],
-          "note": "Das Verbot wird als Subjekt wiederholt."
+          "note": "Das Verbot wird als Subjekt wiederholt.",
+          "displayAt": 50
         },
         {
           "de": "DER HURENGABE",
@@ -22471,7 +22597,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 54
         },
         {
           "de": "ES",
@@ -23029,7 +23156,8 @@
         {
           "de": "die Weisen aber sagen, es darf dargebracht werden.",
           "he": [],
-          "note": "Die Ausgabe fügt hier die abweichende Antwort der Weisen zur Darbringung des Jungen hinzu. Diese Antwort fehlt in Kaufmann."
+          "note": "Die Ausgabe fügt hier die abweichende Antwort der Weisen zur Darbringung des Jungen hinzu. Diese Antwort fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -23560,7 +23688,8 @@
         {
           "de": "[des Heiligtums]",
           "he": [],
-          "note": "Die Ausgabe benennt das Heiligtum als Bezug zu „außerhalb“."
+          "note": "Die Ausgabe benennt das Heiligtum als Bezug zu „außerhalb“.",
+          "displayAt": 32
         },
         {
           "de": "schlachtet,",
@@ -23618,7 +23747,8 @@
         {
           "de": "das alles gilt nicht für das für den Tempelschatz Geheiligte.",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Unterscheidung vom Geheiligten für den Altar bzw. den Tempelschatz, ohne dass Kaufmann sie hier eigens ausspricht."
+          "note": "Die Ausgabe wiederholt die Unterscheidung vom Geheiligten für den Altar bzw. den Tempelschatz, ohne dass Kaufmann sie hier eigens ausspricht.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": []
@@ -23802,7 +23932,8 @@
         {
           "de": "GEHEILIGTES FÜR DEN TEMPELREPARATURFONDS KANN NICHT UMGETAUSCHT WERDEN;",
           "he": [],
-          "note": "Die Ausgabe formuliert beim Austausch die Gegenregel für den Tempelreparaturfonds ausdrücklich."
+          "note": "Die Ausgabe formuliert beim Austausch die Gegenregel für den Tempelreparaturfonds ausdrücklich.",
+          "displayAt": null
         },
         {
           "de": "BEIM GEHEILIGTEN FÜR DEN ALTAR",
@@ -23940,7 +24071,8 @@
         {
           "de": "WAS ABER BEIM GEHEILIGTEN FÜR DEN TEMPELREPARATURFONDS NICHT DER FALL IST.",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Unterscheidung vom Geheiligten für den Altar bzw. den Tempelschatz, ohne dass Kaufmann sie hier eigens ausspricht."
+          "note": "Die Ausgabe wiederholt die Unterscheidung vom Geheiligten für den Altar bzw. den Tempelschatz, ohne dass Kaufmann sie hier eigens ausspricht.",
+          "displayAt": null
         },
         {
           "de": "MANCHES",
@@ -25157,7 +25289,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "IST",
@@ -25197,7 +25330,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "IST SIE ZU VERGRABEN,",
@@ -26218,7 +26352,8 @@
           "de": "DIES.",
           "he": [],
           "note": "Die Ausgabe benennt den im vorhergehenden Vergleich vorausgesetzten Gegenstand erneut.",
-          "heRef": "7:6"
+          "heRef": "7:6",
+          "displayAt": 47
         },
         {
           "de": "SIE SPRACHEN",
@@ -26621,7 +26756,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 47
         },
         {
           "de": "ist es erlaubt;",
@@ -26632,7 +26768,8 @@
         {
           "de": "darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 48
         },
         {
           "de": "sagte man",

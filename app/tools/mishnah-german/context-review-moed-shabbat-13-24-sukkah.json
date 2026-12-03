@@ -480,7 +480,8 @@
         {
           "de": "entweder",
           "he": [],
-          "note": "„Entweder“ gliedert die im Hebräischen mit Waw gereihten Möglichkeiten."
+          "note": "„Entweder“ gliedert die im Hebräischen mit Waw gereihten Möglichkeiten.",
+          "displayAt": 4
         },
         {
           "de": "an den Zettelfäden",
@@ -518,7 +519,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "ist er schuldig.",
@@ -529,7 +531,8 @@
         {
           "de": "Eben so",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Übertragung des vorangehenden Schuldprädikats auf den nächsten Fall."
+          "note": "Die deutsche Fassung ergänzt die Übertragung des vorangehenden Schuldprädikats auf den nächsten Fall.",
+          "displayAt": 10
         },
         {
           "de": "wer",
@@ -772,7 +775,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 4
         },
         {
           "de": "überhaupt",
@@ -800,7 +804,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "aber Jemand",
@@ -840,7 +845,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "wird das Maass",
@@ -1469,7 +1475,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 27
         },
         {
           "de": "die Regel:",
@@ -1706,7 +1713,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 4
         },
         {
           "de": "Jemand",
@@ -1816,7 +1824,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 17
         },
         {
           "de": "sind sie schuldig.",
@@ -2089,7 +2098,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "ein Zweiter",
@@ -2130,7 +2140,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "ist",
@@ -2212,7 +2223,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 29
         },
         {
           "de": "ist",
@@ -2296,7 +2308,8 @@
         {
           "de": "Denn",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 33
         },
         {
           "de": "dies",
@@ -2307,7 +2320,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 34
         },
         {
           "de": "ebenso,",
@@ -2704,7 +2718,8 @@
         {
           "de": "wer es",
           "he": [],
-          "note": "Die deutsche Ausgabe setzt das in dieser Klausel nur mitzuverstehende Prädikat ausdrücklich ein."
+          "note": "Die deutsche Ausgabe setzt das in dieser Klausel nur mitzuverstehende Prädikat ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "ohne",
@@ -3173,7 +3188,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die deutsche Formulierung betont die Einschränkung auf die folgende Zubereitung."
+          "note": "Die deutsche Formulierung betont die Einschränkung auf die folgende Zubereitung.",
+          "displayAt": 25
         },
         {
           "de": "folgende",
@@ -3203,7 +3219,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "man",
@@ -4531,7 +4548,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 1
         },
         {
           "de": "die Knoten",
@@ -4583,7 +4601,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "so wie",
@@ -5103,7 +5122,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Formulierung kennzeichnet die Fortsetzung der Liste ausdrücklich."
+          "note": "Die deutsche Formulierung kennzeichnet die Fortsetzung der Liste ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "auch die Bänder",
@@ -5799,7 +5819,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 29
         },
         {
           "de": "darf man",
@@ -6316,7 +6337,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "muss man",
@@ -6930,7 +6952,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "rettet man",
@@ -6965,7 +6988,8 @@
         {
           "de": "findet sie",
           "he": [],
-          "note": "Das in der ersten Zeitangabe ausgesprochene Ausbrechen des Feuers wird im Deutschen erneut eingesetzt."
+          "note": "Das in der ersten Zeitangabe ausgesprochene Ausbrechen des Feuers wird im Deutschen erneut eingesetzt.",
+          "displayAt": 19
         },
         {
           "de": "Vormittags",
@@ -6981,7 +7005,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "rettet man",
@@ -7010,7 +7035,8 @@
         {
           "de": "findet sie",
           "he": [],
-          "note": "Das in der ersten Zeitangabe ausgesprochene Ausbrechen des Feuers wird im Deutschen erneut eingesetzt."
+          "note": "Das in der ersten Zeitangabe ausgesprochene Ausbrechen des Feuers wird im Deutschen erneut eingesetzt.",
+          "displayAt": 24
         },
         {
           "de": "Nachmittags",
@@ -7842,7 +7868,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Einschränkung bzw. anschauliche Bestimmung der achtzehn Kleidungsstücke."
+          "note": "Die Ausgabe ergänzt eine Einschränkung bzw. anschauliche Bestimmung der achtzehn Kleidungsstücke.",
+          "displayAt": 20
         },
         {
           "de": "achtzehn",
@@ -8693,7 +8720,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "sagt man",
@@ -8722,7 +8750,8 @@
         {
           "de": "noch:",
           "he": [],
-          "note": "Der hebräische Text hat zwei getrennte Verbote, die deutsche Fassung koordiniert diese durch „weder/noch“ bzw. „auch nicht“."
+          "note": "Der hebräische Text hat zwei getrennte Verbote, die deutsche Fassung koordiniert diese durch „weder/noch“ bzw. „auch nicht“.",
+          "displayAt": 8
         },
         {
           "de": "Lösche",
@@ -8739,7 +8768,8 @@
         {
           "de": "Und zwar,",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 9
         },
         {
           "de": "weil",
@@ -9609,7 +9639,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "ist es nicht erlaubt.",
@@ -9656,7 +9687,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "kann",
@@ -9714,7 +9746,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 21
         },
         {
           "de": "ist es nicht erlaubt.",
@@ -9771,7 +9804,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 26
         },
         {
           "de": "kann",
@@ -9819,7 +9853,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 32
         },
         {
           "de": "ist es nicht erlaubt.",
@@ -9929,7 +9964,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 47
         },
         {
           "de": "die Ältesten",
@@ -10478,7 +10514,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 6
         },
         {
           "de": "ein Beil",
@@ -11534,7 +11571,8 @@
         {
           "de": "als:",
           "he": [],
-          "note": "Die Ausgabe leitet die folgenden Beispiele ausdrücklich ein."
+          "note": "Die Ausgabe leitet die folgenden Beispiele ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "die Stücke",
@@ -11665,7 +11703,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "Die Ausgabe leitet die folgenden Beispiele ausdrücklich ein."
+          "note": "Die Ausgabe leitet die folgenden Beispiele ausdrücklich ein.",
+          "displayAt": 33
         },
         {
           "de": "die Stücke",
@@ -12983,7 +13022,8 @@
         {
           "de": "Ferner",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 18
         },
         {
           "de": "darf man wegräumen:",
@@ -13060,7 +13100,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 31
         },
         {
           "de": "trockene",
@@ -13721,7 +13762,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 14
         },
         {
           "de": "darf",
@@ -14422,7 +14464,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 22
         },
         {
           "de": "den Nabel",
@@ -14480,7 +14523,8 @@
         {
           "de": "endlich",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 31
         },
         {
           "de": "darf man",
@@ -14853,7 +14897,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "trägt man es",
@@ -15569,7 +15614,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 16
         },
         {
           "de": "kauet man",
@@ -15637,7 +15683,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "wird",
@@ -15733,7 +15780,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 38
         },
         {
           "de": "wenn",
@@ -15813,7 +15861,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 47
         },
         {
           "de": "sogar",
@@ -16659,7 +16708,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 12
         },
         {
           "de": "er vergass sich",
@@ -16691,7 +16741,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 18
         },
         {
           "de": "ist er schuldig;",
@@ -16702,7 +16753,8 @@
         {
           "de": "wenn aber",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "eins",
@@ -16746,7 +16798,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 26
         },
         {
           "de": "er vergass sich",
@@ -16778,7 +16831,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 34
         },
         {
           "de": "erklärt ihn",
@@ -17113,7 +17167,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "zwölften",
@@ -17166,7 +17221,8 @@
         {
           "de": "Wie so dies?",
           "he": [],
-          "note": "Die Ausgabe leitet die Aufschlüsselung durch eine Frage ein."
+          "note": "Die Ausgabe leitet die Aufschlüsselung durch eine Frage ein.",
+          "displayAt": 13
         },
         {
           "de": "Gewöhnlich",
@@ -17215,7 +17271,8 @@
         {
           "de": "ein",
           "he": [],
-          "note": "Die Ausgabe wiederholt im zweiten Dämmerungsfall die vorausgesetzte Geburt."
+          "note": "Die Ausgabe wiederholt im zweiten Dämmerungsfall die vorausgesetzte Geburt.",
+          "displayAt": 20
         },
         {
           "de": "in der",
@@ -17257,7 +17314,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 26
         },
         {
           "de": "alsdann",
@@ -17293,7 +17351,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 30
         },
         {
           "de": "wird es",
@@ -17616,7 +17675,8 @@
         {
           "de": "Fleisch,",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt das deckende „Fleisch“ als Substantiv ausdrücklich; K hat nur das deckende Etwas."
+          "note": "Die deutsche Ausgabe nennt das deckende „Fleisch“ als Substantiv ausdrücklich; K hat nur das deckende Etwas.",
+          "displayAt": 5
         },
         {
           "de": "das",
@@ -17709,7 +17769,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "muss man es",
@@ -18463,7 +18524,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 9
         },
         {
           "de": "Wein",
@@ -19054,7 +19116,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ verweist auf den anschließenden Zwecksatz."
+          "note": "„So“ verweist auf den anschließenden Zwecksatz.",
+          "displayAt": 30
         },
         {
           "de": "legen,",
@@ -19794,7 +19857,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "darf man es",
@@ -20701,7 +20765,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "darf man es aufheben",
@@ -20776,7 +20841,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 21
         },
         {
           "de": "darf man",
@@ -20858,7 +20924,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 31
         },
         {
           "de": "wenn",
@@ -21978,7 +22045,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 22
         },
         {
           "de": "wenn",
@@ -22164,7 +22232,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 44
         },
         {
           "de": "es fliesst",
@@ -22186,7 +22255,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 46
         },
         {
           "de": "ist er unerlaubt,",
@@ -22869,7 +22939,8 @@
         {
           "de": "und)",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 4
         },
         {
           "de": "zu essen,",
@@ -22980,7 +23051,8 @@
         {
           "de": "(Nach Andern:",
           "he": [],
-          "note": "Editorischer Hinweis der deutschen Ausgabe auf eine alternative Wiedergabe."
+          "note": "Editorischer Hinweis der deutschen Ausgabe auf eine alternative Wiedergabe.",
+          "displayAt": 19
         },
         {
           "de": "R.",
@@ -23035,7 +23107,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 25
         },
         {
           "de": "wenn",
@@ -23930,7 +24003,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 5
         },
         {
           "de": "sich abgetrocknet hat,",
@@ -23999,7 +24073,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "zehn",
@@ -24066,7 +24141,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 22
         },
         {
           "de": "dürfen sie",
@@ -24530,7 +24606,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "mag es sein.",
@@ -24919,7 +24996,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 19
         },
         {
           "de": "man darf,",
@@ -26442,7 +26520,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 34
         },
         {
           "de": "darf",
@@ -26494,7 +26573,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 41
         },
         {
           "de": "darf",
@@ -27478,7 +27558,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "lege er ihn",
@@ -28206,7 +28287,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 11
         },
         {
           "de": "Kälbern",
@@ -29789,7 +29871,8 @@
         {
           "de": "EBENSO,",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Übertragung des vorangehenden Schuldprädikats auf den nächsten Fall."
+          "note": "Die deutsche Fassung ergänzt die Übertragung des vorangehenden Schuldprädikats auf den nächsten Fall.",
+          "displayAt": 10
         },
         {
           "de": "WER",
@@ -29998,7 +30081,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 4
         },
         {
           "de": "WER",
@@ -30886,7 +30970,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 4
         },
         {
           "de": "MAN",
@@ -30908,7 +30993,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 6
         },
         {
           "de": "IST MAN SCHULDIG;",
@@ -30942,7 +31028,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "SIND SIE FREI;",
@@ -30953,7 +31040,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "EINER",
@@ -31010,7 +31098,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 17
         },
         {
           "de": "SIND SIE SCHULDIG",
@@ -31021,7 +31110,8 @@
         {
           "de": "UND NACH",
           "he": [],
-          "note": "Die Ausgabe verbindet die zweite Lehrmeinung ausdrücklich mit der vorangehenden."
+          "note": "Die Ausgabe verbindet die zweite Lehrmeinung ausdrücklich mit der vorangehenden.",
+          "displayAt": 18
         },
         {
           "de": "R.",
@@ -31307,7 +31397,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "EIN ZWEITER",
@@ -31330,7 +31421,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "IST",
@@ -31353,7 +31445,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "EINER",
@@ -31425,7 +31518,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 29
         },
         {
           "de": "IST",
@@ -31498,7 +31592,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 34
         },
         {
           "de": "EBENSO,",
@@ -31877,7 +31972,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "ZUM GEBRAUCHE,",
@@ -32365,7 +32461,8 @@
         {
           "de": "AUF",
           "he": [],
-          "note": "„Art/Weise“ benennt ausdrücklich die Art der Zubereitung."
+          "note": "„Art/Weise“ benennt ausdrücklich die Art der Zubereitung.",
+          "displayAt": 25
         },
         {
           "de": "FOLGENDE",
@@ -33736,7 +33833,8 @@
         {
           "de": "WEGEN",
           "he": [],
-          "note": "„Wegen“ wird in der deutschen Aufzählung zur Verdeutlichung der Abhängigkeit wiederholt."
+          "note": "„Wegen“ wird in der deutschen Aufzählung zur Verdeutlichung der Abhängigkeit wiederholt.",
+          "displayAt": 4
         },
         {
           "de": "DES KNOTENS",
@@ -33776,7 +33874,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "WIE",
@@ -34281,7 +34380,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 16
         },
         {
           "de": "DES LEIBGURTES",
@@ -35711,7 +35811,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "DARF MAN",
@@ -35768,7 +35869,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 20
         },
         {
           "de": "DARF MAN",
@@ -35809,7 +35911,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 24
         },
         {
           "de": "BRICHT SIE",
@@ -35830,7 +35933,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 25
         },
         {
           "de": "DARF MAN",
@@ -36267,7 +36371,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 25
         },
         {
           "de": "RECHNEN",
@@ -37140,7 +37245,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 20
         },
         {
           "de": "DARF MAN",
@@ -37510,7 +37616,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 3
         },
         {
           "de": "SAGE MAN",
@@ -37616,7 +37723,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 17
         },
         {
           "de": "LASSE MAN",
@@ -37940,7 +38048,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "„Einst“ verdeutlicht den Vergangenheitsbezug der erzählten Begebenheit."
+          "note": "„Einst“ verdeutlicht den Vergangenheitsbezug der erzählten Begebenheit.",
+          "displayAt": 20
         },
         {
           "de": "KAM",
@@ -38317,7 +38426,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "DARF SICH",
@@ -38364,7 +38474,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 10
         },
         {
           "de": "IST ES VERBOTEN.",
@@ -38405,7 +38516,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 15
         },
         {
           "de": "DARF",
@@ -38457,7 +38569,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 21
         },
         {
           "de": "IST ES VERBOTEN.",
@@ -38492,7 +38605,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 26
         },
         {
           "de": "DARF",
@@ -38539,7 +38653,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 32
         },
         {
           "de": "IST ES VERBOTEN.",
@@ -38643,7 +38758,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 47
         },
         {
           "de": "DIE ÄLTESTEN",
@@ -39719,7 +39835,8 @@
         {
           "de": "iv,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R. JOSE",
@@ -42367,7 +42484,8 @@
         {
           "de": "ii,2",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -42547,7 +42665,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 57
         },
         {
           "de": "NUR,",
@@ -42586,7 +42705,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 61
         },
         {
           "de": "DEN ANDEREN",
@@ -43007,7 +43127,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 22
         },
         {
           "de": "IHR",
@@ -43404,7 +43525,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 9
         },
         {
           "de": "HOLE MAN ES",
@@ -43997,7 +44119,8 @@
         {
           "de": "[DIE VORHAUT]",
           "he": [],
-          "note": "Die deutsche Fassung nennt den Gegenstand der Handlung ausdrücklich."
+          "note": "Die deutsche Fassung nennt den Gegenstand der Handlung ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "BESCHNEIDEN,",
@@ -44030,7 +44153,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "[AUF",
@@ -44101,7 +44225,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 16
         },
         {
           "de": "ZERKAUEMAN",
@@ -44164,7 +44289,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "TUE MAN",
@@ -44285,7 +44411,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 46
         },
         {
           "de": "HOLE MAN",
@@ -44593,7 +44720,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Formulierung gliedert die beiden Zeiten als Alternativen."
+          "note": "Die deutsche Formulierung gliedert die beiden Zeiten als Alternativen.",
+          "displayAt": 3
         },
         {
           "de": "VOR",
@@ -45152,7 +45280,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 12
         },
         {
           "de": "ER VERGESSENTLICH",
@@ -45207,7 +45336,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 18
         },
         {
           "de": "ist er schuldig;",
@@ -45218,7 +45348,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "EINES",
@@ -45262,7 +45393,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 26
         },
         {
           "de": "ER VERGESSENTLICH",
@@ -45311,7 +45443,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 34
         },
         {
           "de": "IST ER",
@@ -45322,7 +45455,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die deutsche Fassung leitet das anschließende Lehrerurteil mit „nach“ ein."
+          "note": "Die deutsche Fassung leitet das anschließende Lehrerurteil mit „nach“ ein.",
+          "displayAt": 32
         },
         {
           "de": "R.",
@@ -45649,7 +45783,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 7
         },
         {
           "de": "AM",
@@ -45708,7 +45843,8 @@
         {
           "de": "WIESO?",
           "he": [],
-          "note": "Die Ausgabe leitet die Aufschlüsselung durch eine Frage ein."
+          "note": "Die Ausgabe leitet die Aufschlüsselung durch eine Frage ein.",
+          "displayAt": 13
         },
         {
           "de": "GEWÖHNLICH",
@@ -45751,7 +45887,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 18
         },
         {
           "de": "WIRD ES",
@@ -45776,7 +45913,8 @@
         {
           "de": "WURDE ES",
           "he": [],
-          "note": "Die Ausgabe wiederholt im zweiten Dämmerungsfall die vorausgesetzte Geburt."
+          "note": "Die Ausgabe wiederholt im zweiten Dämmerungsfall die vorausgesetzte Geburt.",
+          "displayAt": 22
         },
         {
           "de": "AM VORABEND",
@@ -45812,7 +45950,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 24
         },
         {
           "de": "WIRD ES",
@@ -45837,7 +45976,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 29
         },
         {
           "de": "DER",
@@ -45870,7 +46010,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 30
         },
         {
           "de": "WIRD ES",
@@ -45896,7 +46037,8 @@
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 33
         },
         {
           "de": "DIE BEIDEN",
@@ -45917,7 +46059,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 38
         },
         {
           "de": "WIRD ES",
@@ -45948,7 +46091,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung."
+          "note": "Die deutsche Fassung setzt eine Kopula für die hebräische Nominalfügung.",
+          "displayAt": 41
         },
         {
           "de": "DAS KIND",
@@ -45965,7 +46109,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 44
         },
         {
           "de": "BESCHNEIDE MAN",
@@ -48375,7 +48520,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "DARF MAN ES",
@@ -48786,7 +48932,8 @@
         {
           "de": "EBENSO",
           "he": [],
-          "note": "Die deutsche Ausgabe kennzeichnet den folgenden Fall nochmals als ebenfalls erlaubt."
+          "note": "Die deutsche Ausgabe kennzeichnet den folgenden Fall nochmals als ebenfalls erlaubt.",
+          "displayAt": 6
         },
         {
           "de": "EINEN KORB",
@@ -49136,7 +49283,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 4
         },
         {
           "de": "DARF MAN ES",
@@ -49200,7 +49348,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "DARF MAN ES HOCHHEBEN",
@@ -49247,7 +49396,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich."
+          "note": "Die deutsche Formulierung macht den vorausgesetzten Bedingungsanschluss ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "GELD",
@@ -49282,7 +49432,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 21
         },
         {
           "de": "DARF MAN",
@@ -49335,7 +49486,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 29
         },
         {
           "de": "DARF MAN IHN",
@@ -49370,7 +49522,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 34
         },
         {
           "de": "DARF MAN",
@@ -49828,7 +49981,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 22
         },
         {
           "de": "SCHOTEN",
@@ -50297,7 +50451,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 2
         },
         {
           "de": "DARF MAN",
@@ -50463,7 +50618,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 25
         },
         {
           "de": "IST ER VERBOTEN.",
@@ -50516,7 +50672,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 33
         },
         {
           "de": "IST,",
@@ -50574,7 +50731,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 38
         },
         {
           "de": "IST,",
@@ -50629,7 +50787,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 45
         },
         {
           "de": "DER HONIG",
@@ -50656,7 +50815,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 46
         },
         {
           "de": "IST ER VERBOTEN,",
@@ -50667,7 +50827,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 47
         },
         {
           "de": "R.",
@@ -51465,7 +51626,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 28
         },
         {
           "de": "DARF MAN",
@@ -51541,7 +51703,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "„Einst“ verdeutlicht den Vergangenheitsbezug der erzählten Begebenheit."
+          "note": "„Einst“ verdeutlicht den Vergangenheitsbezug der erzählten Begebenheit.",
+          "displayAt": 39
         },
         {
           "de": "KAM",
@@ -51973,7 +52136,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 22
         },
         {
           "de": "DARF ER",
@@ -52033,7 +52197,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 29
         },
         {
           "de": "DARF ER SIE",
@@ -52358,7 +52523,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 5
         },
         {
           "de": "ZUM ABTROCKNEN",
@@ -52487,7 +52653,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 23
         },
         {
           "de": "ES",
@@ -52925,7 +53092,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Der deutsche Wortlaut spricht den Zusammenhang der Heilung mit dem vorangegangenen Waschen ausdrücklich aus."
+          "note": "Der deutsche Wortlaut spricht den Zusammenhang der Heilung mit dem vorangegangenen Waschen ausdrücklich aus.",
+          "displayAt": 34
         },
         {
           "de": "HEILEND WIRKT,",
@@ -52936,7 +53104,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 35
         },
         {
           "de": "IST NICHTS DABEI.",
@@ -53322,7 +53491,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "LASSE",
@@ -54378,7 +54548,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 23
         },
         {
           "de": "DARF MAN",
@@ -54820,7 +54991,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 19
         },
         {
           "de": "DARF",
@@ -54944,7 +55116,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 34
         },
         {
           "de": "DARF",
@@ -54996,7 +55169,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 41
         },
         {
           "de": "DARF ER",
@@ -55246,7 +55420,8 @@
         {
           "de": "v,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -55406,7 +55581,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 22
         },
         {
           "de": "DARF MAN",
@@ -55844,7 +56020,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz."
+          "note": "Deutsches Korrelat nach dem vorausgehenden Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "LEGE ER IHN",
@@ -57414,7 +57591,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage."
+          "note": "Der deutsche Satzbau setzt einen ausdrücklichen Anschluss für die asyndetische hebräische Aussage.",
+          "displayAt": 8
         },
         {
           "de": "DARF MAN",

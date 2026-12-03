@@ -504,7 +504,8 @@
         {
           "he": [],
           "de": "„Er entsündige",
-          "note": "Das angeführte Zitat beginnt bei Kaufmann mit בעדו („für sich“). Die deutsche Ausgabe ergänzt den Entsühnungsvorgang aus dem Kontext."
+          "note": "Das angeführte Zitat beginnt bei Kaufmann mit בעדו („für sich“). Die deutsche Ausgabe ergänzt den Entsühnungsvorgang aus dem Kontext.",
+          "displayAt": 32
         },
         {
           "he": [
@@ -570,12 +571,14 @@
         {
           "he": [],
           "de": "Wenn man so weit ginge,",
-          "note": "Die Einwendung gegen eine unbegrenzte Reihe vorsorglicher Ersatzfrauen wird als hypothetische deutsche Einleitung ausformuliert."
+          "note": "Die Einwendung gegen eine unbegrenzte Reihe vorsorglicher Ersatzfrauen wird als hypothetische deutsche Einleitung ausformuliert.",
+          "displayAt": 40
         },
         {
           "he": [],
           "de": "dann",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 40
         },
         {
           "he": [
@@ -1111,7 +1114,8 @@
         {
           "he": [],
           "de": "er soll Sühne schaffen",
-          "note": "Das Ergänzen der Sühnehandlung liefert dem bei Kaufmann verkürzt mit בעדו beginnenden Zitat ein Prädikat."
+          "note": "Das Ergänzen der Sühnehandlung liefert dem bei Kaufmann verkürzt mit בעדו beginnenden Zitat ein Prädikat.",
+          "displayAt": 32
         },
         {
           "he": [
@@ -1169,7 +1173,8 @@
         {
           "he": [],
           "de": "DEMNACH",
-          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes."
+          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes.",
+          "displayAt": 40
         },
         {
           "he": [
@@ -5029,7 +5034,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 6
         },
         {
           "he": [
@@ -5060,7 +5066,8 @@
         {
           "he": [],
           "de": "SODANN",
-          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes."
+          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "he": [
@@ -5286,7 +5293,8 @@
         {
           "he": [],
           "de": "DARAUF",
-          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes."
+          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes.",
+          "displayAt": 45
         },
         {
           "he": [
@@ -5359,7 +5367,8 @@
           "he": [],
           "heRef": "1:6",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 3
         },
         {
           "he": [
@@ -5389,7 +5398,8 @@
           "he": [],
           "heRef": "1:6",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 7
         },
         {
           "he": [
@@ -5444,7 +5454,8 @@
           "he": [],
           "heRef": "1:6",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 12
         },
         {
           "he": [
@@ -5484,7 +5495,8 @@
           "he": [],
           "heRef": "1:6",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 15
         },
         {
           "he": [
@@ -6273,7 +6285,8 @@
         {
           "he": [],
           "de": "so",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 4
         },
         {
           "he": [
@@ -6574,7 +6587,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 4
         },
         {
           "he": [
@@ -7010,7 +7024,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 21
         },
         {
           "he": [],
@@ -7421,7 +7436,8 @@
         {
           "he": [],
           "de": "NOCH",
-          "note": "Der begonnene Zustand wird im Deutschen zusätzlich als bereits eingetreten gekennzeichnet."
+          "note": "Der begonnene Zustand wird im Deutschen zusätzlich als bereits eingetreten gekennzeichnet.",
+          "displayAt": 20
         },
         {
           "he": [
@@ -8375,7 +8391,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 12
         },
         {
           "he": [
@@ -8475,7 +8492,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 28
         },
         {
           "he": [
@@ -8855,7 +8873,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 8
         },
         {
           "he": [
@@ -8872,7 +8891,8 @@
         {
           "he": [],
           "de": "so",
-          "note": "Der Druck führt mit „so ... dass“ die nachgetragene Folge ein."
+          "note": "Der Druck führt mit „so ... dass“ die nachgetragene Folge ein.",
+          "displayAt": 7
         },
         {
           "he": [
@@ -9030,7 +9050,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 33
         },
         {
           "he": [
@@ -9361,7 +9382,8 @@
         {
           "he": [],
           "de": "DA",
-          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes."
+          "note": "„Dann“ bezeichnet eigens den zeitlichen Bezug des deutschen Bedingungssatzes.",
+          "displayAt": 7
         },
         {
           "he": [
@@ -9539,7 +9561,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 33
         },
         {
           "he": [
@@ -10906,7 +10929,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Die Ausgabe schließt den mit „wie“ eingeleiteten Vergleich mit einem eigenen „so“."
+          "note": "Die Ausgabe schließt den mit „wie“ eingeleiteten Vergleich mit einem eigenen „so“.",
+          "displayAt": 53
         },
         {
           "he": [
@@ -12455,7 +12479,8 @@
         {
           "he": [],
           "de": "UND ZWAR:",
-          "note": "„Und zwar“ leitet im Druck die Aufzählung der Einzelfälle ein."
+          "note": "„Und zwar“ leitet im Druck die Aufzählung der Einzelfälle ein.",
+          "displayAt": 10
         },
         {
           "de": "DIESES SELBST",
@@ -12472,7 +12497,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 12
         },
         {
           "he": [
@@ -13608,7 +13634,8 @@
         {
           "he": [],
           "de": "Indessen",
-          "note": "„Indessen“ kennzeichnet die nachfolgende Einschränkung der genannten Zahlen."
+          "note": "„Indessen“ kennzeichnet die nachfolgende Einschränkung der genannten Zahlen.",
+          "displayAt": 35
         },
         {
           "he": [
@@ -13675,7 +13702,8 @@
         {
           "he": [],
           "de": "so",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 45
         },
         {
           "he": [
@@ -15310,7 +15338,8 @@
         {
           "he": [],
           "de": "ALSDANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 18
         },
         {
           "he": [
@@ -15432,7 +15461,8 @@
           "he": [],
           "heRef": "3:2",
           "de": "WEIL",
-          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter."
+          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter.",
+          "displayAt": 8
         },
         {
           "he": [
@@ -15582,7 +15612,8 @@
           "he": [],
           "heRef": "3:2",
           "de": "HIERAUF",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 18
         },
         {
           "he": [
@@ -16037,7 +16068,8 @@
         {
           "he": [],
           "de": "Weil",
-          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter."
+          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter.",
+          "displayAt": 8
         },
         {
           "he": [
@@ -16462,7 +16494,8 @@
         {
           "he": [],
           "de": "wenn",
-          "note": "„Wenn“ führt einen im Hebräischen ohne Bedingungspartikel vorangestellten Fall ein."
+          "note": "„Wenn“ führt einen im Hebräischen ohne Bedingungspartikel vorangestellten Fall ein.",
+          "displayAt": 6
         },
         {
           "he": [
@@ -17002,7 +17035,9 @@
         {
           "he": [],
           "de": "iv,1",
-          "note": "Die Zeichen stammen aus der gedruckten Gliederung dieser Ausgabe."
+          "note": "Die Zeichen stammen aus der gedruckten Gliederung dieser Ausgabe.",
+          "displayAt": null,
+          "heRef": "3:4"
         },
         {
           "de": "MAN BREITETE",
@@ -17395,7 +17430,8 @@
         {
           "he": [],
           "de": "worauf",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 9
         },
         {
           "he": [
@@ -17489,7 +17525,8 @@
         {
           "he": [],
           "de": "Nun",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 22
         },
         {
           "he": [
@@ -17599,7 +17636,8 @@
         {
           "he": [],
           "de": "Dann",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 36
         },
         {
           "he": [
@@ -17638,7 +17676,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 43
         },
         {
           "he": [
@@ -18220,7 +18259,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 14
         },
         {
           "he": [
@@ -18279,7 +18319,8 @@
         {
           "he": [],
           "de": "HIERAUF",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 22
         },
         {
           "he": [
@@ -18302,7 +18343,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 26
         },
         {
           "he": [
@@ -18324,7 +18366,8 @@
         {
           "he": [],
           "de": "WÄHREND",
-          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter."
+          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter.",
+          "displayAt": 28
         },
         {
           "he": [
@@ -18383,7 +18426,8 @@
         {
           "he": [],
           "de": "DANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 36
         },
         {
           "he": [
@@ -18422,7 +18466,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 43
         },
         {
           "he": [
@@ -18626,7 +18671,8 @@
           "he": [],
           "heRef": "3:5",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 22
         },
         {
           "he": [
@@ -19372,7 +19418,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 5
         },
         {
           "he": [
@@ -19442,12 +19489,14 @@
         {
           "he": [],
           "de": "R. Meïr meint, dass er zuerst sich entkleidet und nachher Hände und Füsse geheiligt habe.",
-          "note": "Der deutsche Text überliefert zusätzlich die Ansicht R. Meïrs über die umgekehrte Reihenfolge von Entkleidung und Waschung. Diese Gegenmeinung fehlt in Kaufmann."
+          "note": "Der deutsche Text überliefert zusätzlich die Ansicht R. Meïrs über die umgekehrte Reihenfolge von Entkleidung und Waschung. Diese Gegenmeinung fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "he": [],
           "de": "Nachdem",
-          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter."
+          "note": "Die deutsche Ausgabe bindet den im Hebräischen selbständig erzählten Vorgang mit einer Konjunktion unter.",
+          "displayAt": 15
         },
         {
           "he": [
@@ -20039,7 +20088,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 5
         },
         {
           "he": [
@@ -20086,7 +20136,8 @@
         {
           "he": [],
           "de": "HIERAUF",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 12
         },
         {
           "he": [
@@ -20114,12 +20165,14 @@
         {
           "he": [],
           "de": "R. MEÍR SAGT, ER ZOG SICH AUS UND WUSCH SICH HÄNDE UND FÜSSE.",
-          "note": "Der deutsche Text überliefert zusätzlich die Ansicht R. Meïrs über die umgekehrte Reihenfolge von Entkleidung und Waschung. Diese Gegenmeinung fehlt in Kaufmann."
+          "note": "Der deutsche Text überliefert zusätzlich die Ansicht R. Meïrs über die umgekehrte Reihenfolge von Entkleidung und Waschung. Diese Gegenmeinung fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "he": [],
           "de": "SODANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 15
         },
         {
           "he": [
@@ -20148,7 +20201,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 19
         },
         {
           "he": [
@@ -20511,7 +20565,8 @@
           "he": [],
           "heRef": "3:7",
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 41
         },
         {
           "he": [
@@ -20855,7 +20910,13 @@
           "de": "Denaren."
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             13
           ]
@@ -21041,7 +21102,8 @@
         {
           "he": [],
           "de": "so",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 41
         },
         {
           "he": [],
@@ -23497,7 +23559,8 @@
         {
           "he": [],
           "de": "JEHOŠUA",
-          "note": "Der Druck gibt den Vornamen Jehošua an. In Kaufmann steht nur Ben Gamla."
+          "note": "Der Druck gibt den Vornamen Jehošua an. In Kaufmann steht nur Ben Gamla.",
+          "displayAt": 24
         },
         {
           "he": [
@@ -23528,7 +23591,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 28
         },
         {
           "he": [
@@ -24231,7 +24295,8 @@
         {
           "he": [],
           "de": "und",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 52
         },
         {
           "he": [
@@ -24876,7 +24941,8 @@
         {
           "he": [],
           "de": "UND",
-          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen."
+          "note": "Der deutsche Anschluss verknüpft zwei im Hebräischen nebeneinandergestellte Aussagen.",
+          "displayAt": 52
         },
         {
           "he": [
@@ -26545,7 +26611,8 @@
         {
           "he": [],
           "de": "so",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 30
         },
         {
           "he": [
@@ -26603,7 +26670,8 @@
         {
           "he": [],
           "de": "Dann",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 38
         },
         {
           "he": [
@@ -27287,7 +27355,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 18
         },
         {
           "he": [
@@ -27352,7 +27421,8 @@
         {
           "he": [],
           "de": "SO",
-          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel."
+          "note": "Das Deutsche kennzeichnet den Übergang zur Rechtsfolge durch eine zusätzliche Partikel.",
+          "displayAt": 30
         },
         {
           "he": [
@@ -27415,7 +27485,8 @@
         {
           "he": [],
           "de": "ALSDANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 38
         },
         {
           "he": [
@@ -28018,7 +28089,8 @@
         {
           "he": [],
           "de": "Dann",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 14
         },
         {
           "he": [
@@ -28667,7 +28739,8 @@
         {
           "he": [],
           "de": "SODANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 14
         },
         {
           "he": [
@@ -29231,7 +29304,8 @@
         {
           "he": [],
           "de": "Dann",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 17
         },
         {
           "he": [
@@ -29681,7 +29755,8 @@
         {
           "he": [],
           "de": "HIERAUF",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 17
         },
         {
           "he": [
@@ -29743,7 +29818,8 @@
         {
           "he": [],
           "de": "DANN",
-          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich."
+          "note": "Das deutsche Adverb macht die zeitliche Abfolge der aufgezählten Handlungen ausdrücklich.",
+          "displayAt": 24
         },
         {
           "he": [
@@ -30705,7 +30781,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 69,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             69
           ]
@@ -33595,7 +33677,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             8
           ]
@@ -34651,7 +34739,8 @@
         {
           "de": "Aus dieser",
           "he": [],
-          "note": "Der deutsche Text gibt das Gefäß an, aus dem geschöpft wird."
+          "note": "Der deutsche Text gibt das Gefäß an, aus dem geschöpft wird.",
+          "displayAt": 6
         },
         {
           "de": "füllte er",
@@ -34750,7 +34839,8 @@
         {
           "de": "Nun",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 21
         },
         {
           "de": "fasste er",
@@ -34785,7 +34875,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss der Bewegung durch die Halle."
+          "note": "Deutscher Anschluss der Bewegung durch die Halle.",
+          "displayAt": 28
         },
         {
           "de": "durchschritt",
@@ -35163,7 +35254,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 84
         },
         {
           "de": "setzt",
@@ -35221,7 +35313,8 @@
         {
           "de": "Jetzt",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 90
         },
         {
           "de": "häuft er",
@@ -35775,7 +35868,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss des Schöpfens."
+          "note": "Deutscher Anschluss des Schöpfens.",
+          "displayAt": 6
         },
         {
           "de": "ER HOB",
@@ -35881,7 +35975,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 21
         },
         {
           "de": "NAHM ER",
@@ -36520,7 +36615,8 @@
         {
           "de": "ER WAR",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 13
         },
         {
           "de": "DREI",
@@ -37190,7 +37286,8 @@
         {
           "de": "Während",
           "he": [],
-          "note": "Der deutsche Nebensatz drückt das zeitliche Verhältnis ausdrücklich aus."
+          "note": "Der deutsche Nebensatz drückt das zeitliche Verhältnis ausdrücklich aus.",
+          "displayAt": 46
         },
         {
           "de": "er hinausging,",
@@ -37831,7 +37928,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 46
         },
         {
           "de": "KAM ER HERAUS",
@@ -39148,7 +39246,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 77
         },
         {
           "de": "nahm er",
@@ -39376,7 +39475,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 107
         },
         {
           "de": "goss er",
@@ -40224,7 +40324,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 30
         },
         {
           "de": "KAM ER HERAUS",
@@ -40488,7 +40589,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 77
         },
         {
           "de": "NAHM ER",
@@ -40606,7 +40708,8 @@
         {
           "de": "ALSDANN",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 107
         },
         {
           "de": "SCHÜTTETE ER",
@@ -41074,7 +41177,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "er",
@@ -41165,7 +41269,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 22
         },
         {
           "de": "der",
@@ -42025,7 +42130,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "ER",
@@ -42101,7 +42207,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der letzten Ecke."
+          "note": "Deutscher Anschluss der letzten Ecke.",
+          "displayAt": 24
         },
         {
           "de": "SÜDÖSTLICHE.",
@@ -42568,7 +42675,8 @@
           "de": "SODANN",
           "he": [],
           "heRef": "5:6",
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 29
         },
         {
           "de": "WURDE ES",
@@ -43452,7 +43560,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "ist sie",
@@ -43522,7 +43631,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "muss",
@@ -44242,7 +44352,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 11
         },
         {
           "de": "HAT ER",
@@ -44302,7 +44413,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "SPRENGE ER",
@@ -44398,7 +44510,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "HOLE ER",
@@ -45208,7 +45321,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "eignen sie sich",
@@ -45299,7 +45413,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "schafft man,",
@@ -45465,7 +45580,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 43
         },
         {
           "de": "sagt er:",
@@ -45541,7 +45657,8 @@
         {
           "de": "so sagt er:",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt die Redeformel vor der zweiten Bedingung."
+          "note": "Die deutsche Fassung wiederholt die Redeformel vor der zweiten Bedingung.",
+          "displayAt": 57
         },
         {
           "de": "Dieser hier,",
@@ -45761,7 +45878,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 86
         },
         {
           "de": "lässt man",
@@ -45802,7 +45920,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 90
         },
         {
           "de": "giesst man",
@@ -46391,7 +46510,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich."
+          "note": "Die deutsche Konjunktion formuliert den Gegensatz ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "SIND SIE TAUGLICH,",
@@ -46465,7 +46585,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "SIND SIE TAUGLICH,",
@@ -46500,7 +46621,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "MUSS ER,",
@@ -46633,7 +46755,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 52
         },
         {
           "de": "TRETE",
@@ -46698,7 +46821,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 62
         },
         {
           "de": "TRETE",
@@ -46903,7 +47027,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 86
         },
         {
           "de": "IST",
@@ -46944,7 +47069,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 90
         },
         {
           "de": "IST",
@@ -47358,57 +47484,68 @@
         {
           "de": "verzeihe doch die Sünden, Frevel und Verfehlungen,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "wie sehr sie auch vor dir gesündigt, gefrevelt und gefehlt haben mögen,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "dein Volk, das Haus Israels,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "wie geschrieben steht in der Tora deines Dieners Mosche:",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "Denn an diesem Tage wird er euch verzeihen, um euch zu reinigen;",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "von all euren Sünden vor Gott sollt ihr rein werden.",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "Und die Priester und das Volk, die in der Opferhalle standen,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "als sie den deutlich ausgesprochenen Namen hörten,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "wie er aus dem Munde des Hohenpriesters sich vernehmen liess,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "sanken sie ins Knie, warfen sich nieder und fielen auf ihr Angesicht,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "indem sie sprachen: Gepriesen sei der Name der Herrlichkeit seines Reiches für und für.",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -47734,7 +47871,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Verbreihe."
+          "note": "Deutscher Anschluss der Verbreihe.",
+          "displayAt": 16
         },
         {
           "de": "GEFREVELT HAT",
@@ -47782,52 +47920,62 @@
         {
           "de": "VERGIB DOCH DIE VERFEHLUNGEN, DIE SÜNDEN UND DIE FREVEL,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "DIE GEFEHLT, GESÜNDIGT UND GEFREVELT HAT VOR DIR",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "DEIN VOLK, [DAS HAUS] JISRAéL &C.",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "WIE DOCH GESCHRIEBEN STEHT IN DER TORA DEINES KNECHTES MOŠE:",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "denn an diesem Tage wird er euch vergeben, euch zu reingen",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "all euren Sünden vor Gott sollt ihr rein werden.",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "ALS DIE PRIESTER UND DAS VOLK, DIE IM VORHOFE STANDEN,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "DEN DEUTLICH [AUSGESPROCHENEN] NAMEN AUS DEM MUNDE DES HOCHPRIESTERS HERVORKOMMEN HÖRTEN,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "KNIETEN SIE NIEDER, WARFEN SICH HIN UND FIELEN AUF IHR ANGESICHT,",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         },
         {
           "de": "INDEM SIE SPRACHEN: GEPRIESEN SEI DER NAME SEINER KÖNIGLICHEN MAJESTÄT AUF IMMER UND EWIG.",
           "he": [],
-          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab."
+          "note": "Das Deutsche nennt das im Ritual zweimal ausgesprochene Bekenntnis ausführlicher. Kaufmann endet in diesem Abschnitt mit אנא השם. Cambridge bietet die ausführliche Bitte, das Schriftzitat und die Antwort, Parma kürzt nach כפר נא ab.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -51317,7 +51465,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 27
         },
         {
           "de": "KEHRTE ER UM",
@@ -52268,7 +52417,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Zeitlicher Anschluss."
+          "note": "Zeitlicher Anschluss.",
+          "displayAt": 17
         },
         {
           "de": "BEFESTIGTE MAN SIE",
@@ -52930,7 +53080,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 30
         },
         {
           "de": "drei",
@@ -53021,27 +53172,32 @@
         {
           "de": "R. Isma‘el sagte: Sie hatten ja ein anderes Zeichen.",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "Ein Kermesband war am Eingang des Hêchâl befestigt,",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "und sowie der Bock die Wüste erreichte, wurde das Band weiss;",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "denn es heisst:",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "Wenn euere Sünden wie Kermes sind, sollen sie weiss wie Schnee werden.",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -53581,7 +53737,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 30
         },
         {
           "de": "DREI",
@@ -53598,7 +53755,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "SIE",
@@ -53687,32 +53845,38 @@
         {
           "de": "R. JIŠMA͑éL SAGTE: SLE HATTEN EIN ANDERES ZEICHEN:",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "AN DER TÜR DER VORHALLE WAR DER ROTGLÄNZENDE WOLLSTREIFEN BEFESTIGT,",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "UND WENN DER BOCK IN DER WÜSTE ANGELANGT WAR,",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "WURDE DER STREIFEN WEISS,",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "DENN ES HEISST:",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         },
         {
           "de": "sind eure Sünden auch scharlachrot, schneeweiß sollen sie werden.",
           "he": [],
-          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8."
+          "note": "Die anschließende Äußerung R. Ismaels über den weiß werdenden Karmesinstreifen samt Zitat fehlt in Kaufmann und Parma. Cambridge bietet diesen Abschnitt am Ende von 6:8.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -54345,7 +54509,8 @@
         {
           "de": "damit",
           "he": [],
-          "note": "Das Deutsche führt die weitere Übergabe als Zweck aus."
+          "note": "Das Deutsche führt die weitere Übergabe als Zweck aus.",
+          "displayAt": 27
         },
         {
           "de": "er",
@@ -55400,7 +55565,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "LAS ER",
@@ -55677,7 +55843,8 @@
         {
           "de": "[DEN ABSCHNITT]",
           "he": [],
-          "note": "Die deutsche Fassung nennt den folgenden Abschnitt als solchen."
+          "note": "Die deutsche Fassung nennt den folgenden Abschnitt als solchen.",
+          "displayAt": 53
         },
         {
           "de": "‘AM ZEHNTEN’",
@@ -57011,7 +57178,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "heiligte er",
@@ -57069,7 +57237,8 @@
         {
           "de": "Nachdem",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 10
         },
         {
           "de": "er",
@@ -57133,7 +57302,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 17
         },
         {
           "de": "heiligte",
@@ -57237,7 +57407,13 @@
           "note": "Kaufmann, Parma und Cambridge nennen die sieben fehlerlosen Lämmer ohne die deutsche Altersbestimmung „einjährig“."
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             31
           ]
@@ -57814,7 +57990,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "WUSCH ER",
@@ -57867,7 +58044,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 12
         },
         {
           "de": "MAN BRACHTE",
@@ -57908,7 +58086,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 17
         },
         {
           "de": "WUSCH",
@@ -57931,7 +58110,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 20
         },
         {
           "de": "GING ER HINAUS",
@@ -58747,7 +58927,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 16
         },
         {
           "de": "ging hinein,",
@@ -58788,7 +58969,8 @@
         {
           "de": "worauf",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 22
         },
         {
           "de": "er",
@@ -58862,7 +59044,8 @@
         {
           "de": "Nachdem",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 28
         },
         {
           "de": "er",
@@ -58954,7 +59137,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 38
         },
         {
           "de": "ging er hinein,",
@@ -59054,7 +59238,8 @@
         {
           "de": "Nunmehr",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 51
         },
         {
           "de": "brachte man",
@@ -59652,7 +59837,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 8
         },
         {
           "de": "MAN HOLTE",
@@ -59711,7 +59897,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 16
         },
         {
           "de": "GING HINEIN,",
@@ -59752,7 +59939,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 22
         },
         {
           "de": "WUSCH ER",
@@ -59805,7 +59993,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 30
         },
         {
           "de": "MAN HOLTE",
@@ -59864,7 +60053,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 38
         },
         {
           "de": "GING HINEIN,",
@@ -59919,7 +60109,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 47
         },
         {
           "de": "WUSCH ER",
@@ -59958,7 +60149,8 @@
         {
           "de": "ALSDANN",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens."
+          "note": "Die Übersetzung kennzeichnet den zeitlichen Ablauf eigens.",
+          "displayAt": 51
         },
         {
           "de": "HOLTE MAN",
@@ -59993,7 +60185,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss."
+          "note": "Deutscher Anschluss.",
+          "displayAt": 56
         },
         {
           "de": "MAN BEGLEITETE",
@@ -61317,7 +61510,13 @@
           ]
         },
         {
-          "de": "Dies die Worte",
+          "de": "Dies",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             21
           ]
@@ -62641,7 +62840,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "ist man",
@@ -62712,7 +62912,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "ist man",
@@ -62800,7 +63001,8 @@
         {
           "de": "selbst wenn",
           "he": [],
-          "note": "Das Deutsche führt den letzten Fall zusätzlich als gesteigertes Beispiel ein."
+          "note": "Das Deutsche führt den letzten Fall zusätzlich als gesteigertes Beispiel ein.",
+          "displayAt": 25
         },
         {
           "de": "man",
@@ -62835,7 +63037,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 29
         },
         {
           "de": "ist man frei.",
@@ -63093,7 +63296,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Der zweite Fall wird ausdrücklich als Gegenbedingung eingeführt."
+          "note": "Der zweite Fall wird ausdrücklich als Gegenbedingung eingeführt.",
+          "displayAt": 9
         },
         {
           "de": "GEGESSEN",
@@ -63122,7 +63326,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "IST ER",
@@ -63911,7 +64116,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss des Gegenfalls."
+          "note": "Deutscher Anschluss des Gegenfalls.",
+          "displayAt": 13
         },
         {
           "de": "wenn",
@@ -64150,7 +64356,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 2
         },
         {
           "de": "GEBE MAN",
@@ -64253,7 +64460,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "GEBE MAN",
@@ -64667,7 +64875,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "darf man",
@@ -64809,7 +65018,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "darf man",
@@ -65195,7 +65405,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "GEBE MAN",
@@ -65290,7 +65501,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "DARF MAN",
@@ -65418,7 +65630,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 34
         },
         {
           "de": "DARF MAN",
@@ -65829,7 +66042,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "lichtet man",
@@ -66184,7 +66398,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "LEGE MAN",
@@ -66224,7 +66439,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "TRAGE MAN",
@@ -66262,7 +66478,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 27
         },
         {
           "de": "LASSE MAN IHN LIEGEN.",
@@ -67564,7 +67781,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "wird",
@@ -67635,7 +67853,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "hat",
@@ -68810,7 +69029,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "LÄSST MAN",
@@ -68851,7 +69071,8 @@
         {
           "de": "[SAGT ER,]",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Redeformel vor der zweiten Bedingung."
+          "note": "Die Ausgabe wiederholt die Redeformel vor der zweiten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "ER WOLLE SÜNDIGEN,",
@@ -68882,7 +69103,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "SÜHNT ES",
@@ -70372,7 +70594,8 @@
         {
           "de": "später",
           "he": [],
-          "note": "Die deutsche Fassung nennt die zeitliche Abfolge ausdrücklich."
+          "note": "Die deutsche Fassung nennt die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "führte man ein,",
@@ -70557,7 +70780,8 @@
         {
           "de": "ENDLICH",
           "he": [],
-          "note": "Das Deutsche markiert den nächsten Schritt ausdrücklich zeitlich."
+          "note": "Das Deutsche markiert den nächsten Schritt ausdrücklich zeitlich.",
+          "displayAt": 15
         },
         {
           "de": "ORDNETE MAN AN,",
@@ -71117,7 +71341,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 36
         },
         {
           "de": "setzt",
@@ -71288,7 +71513,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Terminreihe."
+          "note": "Deutscher Anschluss der Terminreihe.",
+          "displayAt": 6
         },
         {
           "de": "AM",
@@ -71911,7 +72137,8 @@
         {
           "de": "worauf",
           "he": [],
-          "note": "Zeitlicher Anschluss der Antwort."
+          "note": "Zeitlicher Anschluss der Antwort.",
+          "displayAt": 14
         },
         {
           "de": "ihm",
@@ -72108,7 +72335,8 @@
         {
           "de": "Wären",
           "he": [],
-          "note": "Die deutsche Fassung formt die Kausalbehauptung zum hypothetischen Satz um."
+          "note": "Die deutsche Fassung formt die Kausalbehauptung zum hypothetischen Satz um.",
+          "displayAt": 40
         },
         {
           "de": "nun",
@@ -73137,7 +73365,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die deutsche Fassung leitet die Opfergaben additiv ein."
+          "note": "Die deutsche Fassung leitet die Opfergaben additiv ein.",
+          "displayAt": 23
         },
         {
           "de": "Vogelopfer",
@@ -73520,7 +73749,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "NIMMT MAN",
@@ -73585,7 +73815,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "NIMMT MAN",
@@ -73614,7 +73845,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Das Deutsche leitet den nächsten Ausschluss ein."
+          "note": "Das Deutsche leitet den nächsten Ausschluss ein.",
+          "displayAt": 21
         },
         {
           "de": "NIMMT MAN",
@@ -74423,7 +74655,8 @@
         {
           "de": "Zahlt er",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt das bei der zweiten Fallgruppe vorausgesetzte Zahlen."
+          "note": "Die deutsche Fassung wiederholt das bei der zweiten Fallgruppe vorausgesetzte Zahlen.",
+          "displayAt": 29
         },
         {
           "de": "für",
@@ -74795,7 +75028,8 @@
         {
           "de": "WER",
           "he": [],
-          "note": "Die Übersetzung wiederholt das Subjekt der Zahlung."
+          "note": "Die Übersetzung wiederholt das Subjekt der Zahlung.",
+          "displayAt": 29
         },
         {
           "de": "FÜR",
@@ -75612,7 +75846,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "IST ER VERPFLICHTET.",
@@ -76251,7 +76486,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "leisten",
@@ -76644,7 +76880,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "LEISTEN DIESE,",
@@ -76702,7 +76939,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "LEISTEN SIE",
@@ -77142,7 +77380,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "hat er,",
@@ -77211,7 +77450,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "begeht er,",
@@ -77269,7 +77509,8 @@
         {
           "de": "[hat er ihn]",
           "he": [],
-          "note": "Der begonnene Zahlungssatz wird in Klammern weitergeführt."
+          "note": "Der begonnene Zahlungssatz wird in Klammern weitergeführt.",
+          "displayAt": 25
         },
         {
           "de": "vom",
@@ -77320,7 +77561,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 29
         },
         {
           "de": "verzehre er",
@@ -77465,7 +77707,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "HAT ER,",
@@ -77546,7 +77789,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "HAT ER,",
@@ -77605,7 +77849,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "MIT",
@@ -77658,7 +77903,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 29
         },
         {
           "de": "MUSS ER",
@@ -77995,7 +78241,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "fällt",
@@ -78077,7 +78324,8 @@
         {
           "de": "[sagt man dagegen:]",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 16
         },
         {
           "de": "damit ich",
@@ -78106,7 +78354,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "stimmen sie überein,",
@@ -78129,7 +78378,8 @@
         {
           "de": "[Sagt man:]",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 22
         },
         {
           "de": "dies",
@@ -78169,7 +78419,8 @@
         {
           "de": "[sagt man dagegen:]",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 27
         },
         {
           "de": "damit ich",
@@ -78298,12 +78549,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 9
         },
         {
           "de": "DER ÜBERSCHUSS,",
@@ -78378,7 +78631,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Fassung führt die zitierte Variante mit einem erneuten konditionalen Gegensatz ein."
+          "note": "Die deutsche Fassung führt die zitierte Variante mit einem erneuten konditionalen Gegensatz ein.",
+          "displayAt": 17
         },
         {
           "de": "‘DAVON",
@@ -78401,7 +78655,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "STIMMEN SIE ÜBEREIN,",
@@ -78435,7 +78690,8 @@
         {
           "de": "SAGT ER:",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt das Verb des Sprechens."
+          "note": "Die deutsche Fassung wiederholt das Verb des Sprechens.",
+          "displayAt": 22
         },
         {
           "de": "‘DIES",
@@ -78457,7 +78713,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "STIMMEN SIE",
@@ -78493,7 +78750,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Fassung markiert die geänderte Erklärung mit einem erneuten konditionalen Gegensatz."
+          "note": "Die deutsche Fassung markiert die geänderte Erklärung mit einem erneuten konditionalen Gegensatz.",
+          "displayAt": 28
         },
         {
           "de": "‘DAVON",
@@ -78516,7 +78774,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 30
         },
         {
           "de": "STIMMEN SIE ÜBEREIN,",
@@ -79105,7 +79364,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die zeitliche Erwiderung wird markiert."
+          "note": "Die zeitliche Erwiderung wird markiert.",
+          "displayAt": 41
         },
         {
           "de": "entgegnete",
@@ -79162,7 +79422,8 @@
         {
           "de": "was",
           "he": [],
-          "note": "Die deutsche Fassung setzt das Thema als Relativumschreibung ein."
+          "note": "Die deutsche Fassung setzt das Thema als Relativumschreibung ein.",
+          "displayAt": 51
         },
         {
           "de": "aber",
@@ -79184,7 +79445,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 54
         },
         {
           "de": "bringt",
@@ -80202,7 +80464,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Reihe fügt vor der letzten Opfergruppe eine Konjunktion ein."
+          "note": "Die deutsche Reihe fügt vor der letzten Opfergruppe eine Konjunktion ein.",
+          "displayAt": 12
         },
         {
           "de": "der Wöchnerinnen,",
@@ -80329,7 +80592,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Kaufmann formuliert einen Nominalsatz."
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Kaufmann formuliert einen Nominalsatz.",
+          "displayAt": 30
         },
         {
           "de": "zu einem Ganzopfer,",
@@ -80404,7 +80668,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Verbform führt die Verwendung des Überschusses aus. Kaufmann nennt nur das Ziel."
+          "note": "Die deutsche Verbform führt die Verwendung des Überschusses aus. Kaufmann nennt nur das Ziel.",
+          "displayAt": 42
         },
         {
           "de": "für",
@@ -80867,7 +81132,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 2
         },
         {
           "de": "PROFANES,",
@@ -80939,7 +81205,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Aufzählung."
+          "note": "Deutscher Anschluss der Aufzählung.",
+          "displayAt": 12
         },
         {
           "de": "WÖCHNERINNEN",
@@ -80950,7 +81217,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Aufzählung."
+          "note": "Deutscher Anschluss der Aufzählung.",
+          "displayAt": 15
         },
         {
           "de": "DER",
@@ -80981,7 +81249,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 16
         },
         {
           "de": "FREIWILLIGE SPENDE.",
@@ -81051,7 +81320,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 27
         },
         {
           "de": "FREIWILLIGE SPENDE.",
@@ -81074,7 +81344,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 30
         },
         {
           "de": "FÜR BRANDOPFER",
@@ -81102,7 +81373,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 33
         },
         {
           "de": "FÜR SPEISOPFER",
@@ -81130,7 +81402,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 36
         },
         {
           "de": "FÜR HEILSOPFER",
@@ -81158,7 +81431,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 39
         },
         {
           "de": "FÜR HEILSOPFER",
@@ -81197,7 +81471,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 42
         },
         {
           "de": "FÜR",
@@ -81250,7 +81525,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 46
         },
         {
           "de": "FREIWILLIGE SPENDE;",
@@ -81349,7 +81625,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 49
         },
         {
           "de": "FÜR",
@@ -81428,7 +81705,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 63
         },
         {
           "de": "FÜR",
@@ -81559,7 +81837,8 @@
         {
           "de": "FÜR",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Überschuss als Finanzierung der Handlung."
+          "note": "Die deutsche Fassung formuliert den Überschuss als Finanzierung der Handlung.",
+          "displayAt": 80
         },
         {
           "de": "DEN ÜBERSCHUSS",
@@ -82112,7 +82391,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Konjunktion der Terminreihe."
+          "note": "Deutsche Konjunktion der Terminreihe.",
+          "displayAt": 27
         },
         {
           "de": "der neunundzwanzigste",
@@ -82237,7 +82517,8 @@
         {
           "de": "warum",
           "he": [],
-          "note": "Die deutsche Frage wiederholt „warum“."
+          "note": "Die deutsche Frage wiederholt „warum“.",
+          "displayAt": 47
         },
         {
           "de": "sagten sie",
@@ -82474,7 +82755,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Terminreihe."
+          "note": "Deutscher Anschluss der Terminreihe.",
+          "displayAt": 10
         },
         {
           "de": "IN DER MONATSMITTE",
@@ -82590,7 +82872,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Terminreihe."
+          "note": "Deutscher Anschluss der Terminreihe.",
+          "displayAt": 27
         },
         {
           "de": "AM",
@@ -85274,7 +85557,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Die Präposition macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Präposition macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "der zweiten",
@@ -85308,7 +85592,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Die Präposition macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Präposition macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "der dritten",
@@ -85615,7 +85900,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "„Nach“ verdeutlicht die Aufeinanderfolge von Abheben und Bedecken."
+          "note": "„Nach“ verdeutlicht die Aufeinanderfolge von Abheben und Bedecken.",
+          "displayAt": 5
         },
         {
           "de": "DER ZWEITEN",
@@ -85638,7 +85924,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "„Nach“ verdeutlicht die Aufeinanderfolge von Abheben und Bedecken."
+          "note": "„Nach“ verdeutlicht die Aufeinanderfolge von Abheben und Bedecken.",
+          "displayAt": 8
         },
         {
           "de": "DER DRITTEN",
@@ -85816,7 +86103,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der Aufzählung."
+          "note": "Deutscher Anschluss der Aufzählung.",
+          "displayAt": 33
         },
         {
           "de": "DIE DRITTE",
@@ -86683,7 +86971,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "„Dies“ verweist auf den zuvor behandelten Wachdienst."
+          "note": "„Dies“ verweist auf den zuvor behandelten Wachdienst.",
+          "displayAt": 30
         },
         {
           "de": "KANN",
@@ -87818,7 +88107,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -88407,7 +88702,8 @@
         {
           "de": "Zu",
           "he": [],
-          "note": "Das Deutsche führt den Verwendungszweck mit „zu“ ein."
+          "note": "Das Deutsche führt den Verwendungszweck mit „zu“ ein.",
+          "displayAt": 6
         },
         {
           "de": "Goldplatten",
@@ -88470,7 +88766,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 17
         },
         {
           "de": "für den Nachtisch",
@@ -88805,7 +89102,8 @@
         {
           "de": "FÜR",
           "he": [],
-          "note": "Deutscher Anschluss der Antwort als Zweckangabe."
+          "note": "Deutscher Anschluss der Antwort als Zweckangabe.",
+          "displayAt": 6
         },
         {
           "de": "DIE",
@@ -89426,7 +89724,8 @@
         {
           "de": "nachdem",
           "he": [],
-          "note": "Die deutsche Umstellung macht die Auslösung zum vorzeitigen Nebensatz."
+          "note": "Die deutsche Umstellung macht die Auslösung zum vorzeitigen Nebensatz.",
+          "displayAt": 11
         },
         {
           "de": "es",
@@ -89845,7 +90144,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "KAUFT MAN",
@@ -90261,7 +90561,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             11
           ]
@@ -90389,7 +90695,8 @@
         {
           "de": "nachdem",
           "he": [],
-          "note": "Die Auslösung wird im Deutschen als vorzeitiger Nebensatz ausgedrückt."
+          "note": "Die Auslösung wird im Deutschen als vorzeitiger Nebensatz ausgedrückt.",
+          "displayAt": 26
         },
         {
           "de": "man",
@@ -90585,7 +90892,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 8
         },
         {
           "de": "DÜRFEN SIE",
@@ -91415,7 +91723,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "werden",
@@ -91916,12 +92225,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 78
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 78
         },
         {
           "de": "nach",
@@ -91967,12 +92278,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 83
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 83
         },
         {
           "de": "die Meinung",
@@ -92149,7 +92462,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "SIND,",
@@ -92505,7 +92819,8 @@
         {
           "de": "EIN",
           "he": [],
-          "note": "Das Wort „ein“ nimmt „Verfahren“ im zweiten Glied wieder auf."
+          "note": "Das Wort „ein“ nimmt „Verfahren“ im zweiten Glied wieder auf.",
+          "displayAt": 69
         },
         {
           "de": "GETEILTES.",
@@ -92536,7 +92851,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "„Nach“ verdeutlicht den Bezug des Gehörten auf die Ansichten."
+          "note": "„Nach“ verdeutlicht den Bezug des Gehörten auf die Ansichten.",
+          "displayAt": 75
         },
         {
           "de": "BEIDER",
@@ -92583,7 +92899,8 @@
         {
           "de": "[SO VERFAHRE MAN]",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Anweisung zum Verfahren."
+          "note": "Die Ausgabe ergänzt eine Anweisung zum Verfahren.",
+          "displayAt": 78
         },
         {
           "de": "NACH DER ANSICHT",
@@ -92957,7 +93274,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "werden",
@@ -93216,7 +93534,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "SIND SIE,",
@@ -93649,7 +93968,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "es",
@@ -93684,7 +94004,8 @@
         {
           "de": "[übernimmt",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 16
         },
         {
           "de": "er]",
@@ -93700,7 +94021,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss des Gegenfalls."
+          "note": "Deutscher Anschluss des Gegenfalls.",
+          "displayAt": 17
         },
         {
           "de": "man bekommt es",
@@ -93722,7 +94044,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "muss er",
@@ -94009,7 +94332,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "ES",
@@ -94044,7 +94368,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "DREI",
@@ -94060,7 +94385,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss des Gegenfalls."
+          "note": "Deutscher Anschluss des Gegenfalls.",
+          "displayAt": 17
         },
         {
           "de": "ES",
@@ -94083,7 +94409,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "MUSS ER",
@@ -94155,7 +94482,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 27
         },
         {
           "de": "IST ES",
@@ -94196,7 +94524,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "IST ER",
@@ -95450,7 +95779,8 @@
         {
           "de": "[DAS HEILAMT DER]",
           "he": [],
-          "note": "Die deutsche Fassung nennt die Krankheit als Zuständigkeit; eine Berufsbezeichnung steht bei Kaufmann nicht."
+          "note": "Die deutsche Fassung nennt die Krankheit als Zuständigkeit; eine Berufsbezeichnung steht bei Kaufmann nicht.",
+          "displayAt": 38
         },
         {
           "de": "UNTERLEIBSKRANKHEITEN,",
@@ -96275,7 +96605,8 @@
         {
           "de": "HEILAMT DER]",
           "he": [],
-          "note": "Die deutsche Fassung nennt die Krankheit als Zuständigkeit; eine Berufsbezeichnung steht bei Kaufmann nicht."
+          "note": "Die deutsche Fassung nennt die Krankheit als Zuständigkeit; eine Berufsbezeichnung steht bei Kaufmann nicht.",
+          "displayAt": 18
         },
         {
           "de": "UNTERLEIBSKRANKHEITEN",
@@ -97289,7 +97620,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein."
+          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein.",
+          "displayAt": 30
         },
         {
           "de": "GROSS",
@@ -97306,7 +97638,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein."
+          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein.",
+          "displayAt": 32
         },
         {
           "de": "MÄNNLICH",
@@ -97359,7 +97692,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein."
+          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein.",
+          "displayAt": 40
         },
         {
           "de": "GROSS",
@@ -97376,7 +97710,8 @@
         {
           "de": "OB",
           "he": [],
-          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein."
+          "note": "Die deutsche Aufzählung führt die Alternativen mit „ob“ ein.",
+          "displayAt": 42
         },
         {
           "de": "MÄNNLICH",
@@ -98143,7 +98478,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 46
         },
         {
           "de": "fiel er",
@@ -98180,7 +98516,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 50
         },
         {
           "de": "musste",
@@ -98381,7 +98718,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Die Übersetzung nennt die Abfolge der Wege ausdrücklich."
+          "note": "Die Übersetzung nennt die Abfolge der Wege ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "GEHT ER",
@@ -98534,7 +98872,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 47
         },
         {
           "de": "GEHÖRT",
@@ -98563,7 +98902,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 50
         },
         {
           "de": "ERSETZT ES",
@@ -98799,7 +99139,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "vertröstet man",
@@ -98864,7 +99205,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "befriedigt man",
@@ -98893,7 +99235,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "hatte",
@@ -99019,7 +99362,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "WARTET MAN",
@@ -99070,7 +99414,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "GIBT MAN",
@@ -99104,7 +99449,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "ERHÄLT",
@@ -99127,7 +99473,8 @@
         {
           "de": "[DIE SIEGELMARKEN]",
           "he": [],
-          "note": "Die Ausgabe nennt ausdrücklich die Träger des Datums."
+          "note": "Die Ausgabe nennt ausdrücklich die Träger des Datums.",
+          "displayAt": 23
         },
         {
           "de": "WAREN",
@@ -100136,7 +100483,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss des weiteren Verfahrens."
+          "note": "Deutscher Anschluss des weiteren Verfahrens.",
+          "displayAt": 38
         },
         {
           "de": "JEDES GERÄT,",
@@ -101355,7 +101703,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutscher Anschluss der folgenden Handlung."
+          "note": "Deutscher Anschluss der folgenden Handlung.",
+          "displayAt": 11
         },
         {
           "de": "GING ER",
@@ -102185,7 +102534,8 @@
         {
           "de": "Weil",
           "he": [],
-          "note": "Die Fassung eröffnet die zweite Namenserklärung nochmals kausal."
+          "note": "Die Fassung eröffnet die zweite Namenserklärung nochmals kausal.",
+          "displayAt": 42
         },
         {
           "de": "hier",
@@ -102729,7 +103079,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der namentlich aufgezählten Tore."
+          "note": "Deutscher Anschluss der namentlich aufgezählten Tore.",
+          "displayAt": 24
         },
         {
           "de": "DAS",
@@ -102979,7 +103330,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der namentlich aufgezählten Tore."
+          "note": "Deutscher Anschluss der namentlich aufgezählten Tore.",
+          "displayAt": 61
         },
         {
           "de": "DAS",
@@ -104950,7 +105302,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             43
           ]
@@ -105040,7 +105398,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 55
         },
         {
           "de": "lauter",
@@ -105196,7 +105555,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der letzten Gruppe."
+          "note": "Deutscher Anschluss der letzten Gruppe.",
+          "displayAt": 18
         },
         {
           "de": "SECHS",
@@ -106319,7 +106679,8 @@
         {
           "de": "In diesem Sinne",
           "he": [],
-          "note": "Die Deutung des folgenden Zitats wird als übereinstimmend angekündigt."
+          "note": "Die Deutung des folgenden Zitats wird als übereinstimmend angekündigt.",
+          "displayAt": 67
         },
         {
           "de": "heisst es:",
@@ -106469,7 +106830,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "[GEBE ER]",
@@ -107365,7 +107727,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "es",
@@ -107387,7 +107750,8 @@
         {
           "de": "liegt",
           "he": [],
-          "note": "Das Deutsche wiederholt „näher“, das für das zweite Vergleichsglied vorausgesetzt ist."
+          "note": "Das Deutsche wiederholt „näher“, das für das zweite Vergleichsglied vorausgesetzt ist.",
+          "displayAt": 10
         },
         {
           "de": "es",
@@ -107409,7 +107773,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 11
         },
         {
           "de": "fällt es",
@@ -107432,7 +107797,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 13
         },
         {
           "de": "es",
@@ -107455,7 +107821,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "fällt es",
@@ -107479,7 +107846,8 @@
         {
           "de": "Wird es",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 17
         },
         {
           "de": "zwischen",
@@ -107513,7 +107881,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 21
         },
         {
           "de": "es,",
@@ -107523,7 +107892,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "es",
@@ -107551,7 +107921,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "dieser,",
@@ -107593,7 +107964,8 @@
         {
           "de": "Findet es sich",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 31
         },
         {
           "de": "zwischen",
@@ -107670,7 +108042,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "es",
@@ -107698,7 +108071,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "es",
@@ -107735,7 +108109,8 @@
         {
           "de": "und wenn",
           "he": [],
-          "note": "Die deutsche Fassung leitet den dritten Fundort mit einer Bedingung ein."
+          "note": "Die deutsche Fassung leitet den dritten Fundort mit einer Bedingung ein.",
+          "displayAt": 44
         },
         {
           "de": "es",
@@ -107788,7 +108163,8 @@
         {
           "de": "Wird es",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 49
         },
         {
           "de": "zwischen",
@@ -107833,7 +108209,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 54
         },
         {
           "de": "es,",
@@ -107843,7 +108220,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "es",
@@ -107871,7 +108249,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "diesem,",
@@ -108072,7 +108451,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "NÄHER",
@@ -108101,7 +108481,8 @@
         {
           "de": "UND WENN",
           "he": [],
-          "note": "Deutscher Anschluss des zweiten Nahfalls."
+          "note": "Deutscher Anschluss des zweiten Nahfalls.",
+          "displayAt": 10
         },
         {
           "de": "NÄHER",
@@ -108130,7 +108511,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "IN DER MITTE,",
@@ -108143,7 +108525,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "FÄLLT ES",
@@ -108167,7 +108550,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "ZWISCHEN",
@@ -108192,7 +108576,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "FÄLLT ES,",
@@ -108203,7 +108588,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "NÄHER",
@@ -108233,7 +108619,8 @@
         {
           "de": "UND WENN",
           "he": [],
-          "note": "Deutscher Anschluss des zweiten Nahfalls."
+          "note": "Deutscher Anschluss des zweiten Nahfalls.",
+          "displayAt": 24
         },
         {
           "de": "NÄHER",
@@ -108262,7 +108649,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "IN DER MITTE,",
@@ -108275,7 +108663,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 29
         },
         {
           "de": "FÄLLT ES",
@@ -108299,7 +108688,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "ZWISCHEN",
@@ -108340,7 +108730,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 37
         },
         {
           "de": "FÄLLT ES,",
@@ -108351,7 +108742,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "NÄHER",
@@ -108381,7 +108773,8 @@
         {
           "de": "UND WENN",
           "he": [],
-          "note": "Deutscher Anschluss des zweiten Nahfalls."
+          "note": "Deutscher Anschluss des zweiten Nahfalls.",
+          "displayAt": 39
         },
         {
           "de": "NÄHER",
@@ -108419,7 +108812,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "IN DER MITTE,",
@@ -108432,7 +108826,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 46
         },
         {
           "de": "FÄLLT ES",
@@ -108463,7 +108858,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 49
         },
         {
           "de": "ZWISCHEN",
@@ -108498,7 +108894,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 55
         },
         {
           "de": "FÄLLT ES,",
@@ -108509,7 +108906,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "NÄHER",
@@ -108538,7 +108936,8 @@
         {
           "de": "UND WENN",
           "he": [],
-          "note": "Deutscher Anschluss des zweiten Nahfalls."
+          "note": "Deutscher Anschluss des zweiten Nahfalls.",
+          "displayAt": 57
         },
         {
           "de": "NÄHER",
@@ -108580,7 +108979,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 62
         },
         {
           "de": "IN DER MITTE,",
@@ -108593,7 +108993,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 64
         },
         {
           "de": "FÄLLT ES",
@@ -108657,7 +109058,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 72
         },
         {
           "de": "IN DER MITTE,",
@@ -108839,7 +109241,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "ist",
@@ -108885,12 +109288,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 9
         },
         {
           "de": "es",
@@ -108911,7 +109316,8 @@
         {
           "de": "findet man es",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 10
         },
         {
           "de": "in Jerusalem",
@@ -108936,12 +109342,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 19
         },
         {
           "de": "es",
@@ -108998,12 +109406,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 15
         },
         {
           "de": "es",
@@ -109126,7 +109536,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "AUF DEM",
@@ -109145,12 +109556,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 9
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 9
         },
         {
           "de": "ES",
@@ -109166,7 +109579,8 @@
         {
           "de": "WAS MAN",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 10
         },
         {
           "de": "SONST",
@@ -109493,12 +109907,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 3
         },
         {
           "de": "in den ganzen Gliedern",
@@ -109532,7 +109948,8 @@
         {
           "de": "findet man welches",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 7
         },
         {
           "de": "in Jerusalem,",
@@ -109543,12 +109960,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 8
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 8
         },
         {
           "de": "es",
@@ -109650,12 +110069,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 19
         },
         {
           "de": "ganze Glieder",
@@ -109811,12 +110232,14 @@
         {
           "de": "IST,",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 3
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "IN GANZEN GLIEDERN,",
@@ -109856,7 +110279,8 @@
         {
           "de": "WAS MAN",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 7
         },
         {
           "de": "IN JERUŠALEM",
@@ -109872,7 +110296,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 8
         },
         {
           "de": "HEILSOPFER.",
@@ -109935,7 +110360,8 @@
         {
           "de": "[FLEISCH,]",
           "he": [],
-          "note": "Das deutsche Fleisch ist ausdrücklich aus dem vorhergehenden Fall wiederaufgenommen."
+          "note": "Das deutsche Fleisch ist ausdrücklich aus dem vorhergehenden Fall wiederaufgenommen.",
+          "displayAt": 17
         },
         {
           "de": "DAS",
@@ -109958,12 +110384,14 @@
         {
           "de": "IST,",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 19
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "IN GANZEN GLIEDERN,",
@@ -109997,7 +110425,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "DARF MAN ES ESSEN.",
@@ -110365,7 +110794,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Kaufmann formuliert einen Nominalsatz."
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Kaufmann formuliert einen Nominalsatz.",
+          "displayAt": 21
         },
         {
           "de": "als solches",
@@ -110495,7 +110925,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der übrigen Richtungen."
+          "note": "Deutscher Anschluss der übrigen Richtungen.",
+          "displayAt": 6
         },
         {
           "de": "IN DERSELBEN ENTFERNUNG",
@@ -110528,7 +110959,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "EIN MÄNNLICHES,",
@@ -110614,7 +111046,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "INNERHALB DER",
@@ -110851,7 +111284,8 @@
         {
           "de": "Als",
           "he": [],
-          "note": "Die Übersetzung schließt den neuen Sachverhalt in einem zeitlichen Nebensatz an."
+          "note": "Die Übersetzung schließt den neuen Sachverhalt in einem zeitlichen Nebensatz an.",
+          "displayAt": 10
         },
         {
           "de": "man",
@@ -111601,7 +112035,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 20
         },
         {
           "de": "werden sie",
@@ -111636,7 +112071,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "werden sie",
@@ -111713,7 +112149,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 35
         },
         {
           "de": "werden sie",
@@ -111748,7 +112185,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 39
         },
         {
           "de": "werden sie",
@@ -111771,7 +112209,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die deutsche Fassung schließt den nächsten Beschluss ausdrücklich an."
+          "note": "Die deutsche Fassung schließt den nächsten Beschluss ausdrücklich an.",
+          "displayAt": 44
         },
         {
           "de": "ist es",
@@ -112087,7 +112526,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 20
         },
         {
           "de": "SIND DIESE DARZUBRINGEN,",
@@ -112110,7 +112550,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "SIND SIE",
@@ -112139,7 +112580,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "EIN PROSELYT",
@@ -112202,7 +112644,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 35
         },
         {
           "de": "SIND DIESE DARZUBRINGEN,",
@@ -112225,7 +112668,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 39
         },
         {
           "de": "SIND SIE",
@@ -112248,7 +112692,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Deutscher Anschluss der nächsten Regelung."
+          "note": "Deutscher Anschluss der nächsten Regelung.",
+          "displayAt": 44
         },
         {
           "de": "IST ES",
@@ -112642,7 +113087,8 @@
         {
           "de": "endlich",
           "he": [],
-          "note": "Die Übersetzung kennzeichnet den Beschluss als letzten der Reihe."
+          "note": "Die Übersetzung kennzeichnet den Beschluss als letzten der Reihe.",
+          "displayAt": 14
         },
         {
           "de": "in Betreff",
@@ -112892,7 +113338,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss der dritten Regelung."
+          "note": "Deutscher Anschluss der dritten Regelung.",
+          "displayAt": 17
         },
         {
           "de": "DASS",
@@ -113296,7 +113743,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Die Ausgabe leitet die Zuschreibung mit einem eigenen Demonstrativum ein. Bei Kaufmann steht nur die Status-constructus-Form „Worte (von)“."
+          "note": "Die Ausgabe leitet die Zuschreibung mit einem eigenen Demonstrativum ein. Bei Kaufmann steht nur die Status-constructus-Form „Worte (von)“.",
+          "displayAt": 8
         },
         {
           "de": "die Worte",
@@ -113771,7 +114219,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutscher Anschluss an die ergänzte zahlenmäßige Erklärung."
+          "note": "Deutscher Anschluss an die ergänzte zahlenmäßige Erklärung.",
+          "displayAt": 31
         },
         {
           "de": "SICH",
@@ -114053,7 +114502,8 @@
         {
           "de": "liegen sie",
           "he": [],
-          "note": "Das Deutsche erläutert die Lage der gefundenen Geräte."
+          "note": "Das Deutsche erläutert die Lage der gefundenen Geräte.",
+          "displayAt": 9
         },
         {
           "de": "aber",
@@ -114119,7 +114569,13 @@
           ]
         },
         {
-          "de": "So die Worte",
+          "de": "So",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             15
           ]
@@ -114275,7 +114731,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich."
+          "note": "Der deutsche Bedingungssatz formuliert die im Hebräischen durch Nebeneinanderstellung ausgedrückte Voraussetzung ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "AUF DEM",
@@ -114746,7 +115203,8 @@
         {
           "de": "findet man es",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 7
         },
         {
           "de": "am",
@@ -114765,7 +115223,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "muss es",
@@ -114855,7 +115314,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "darf man",
@@ -114884,7 +115344,8 @@
         {
           "de": "[findet man es]",
           "he": [],
-          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen."
+          "note": "Das Hebräische lässt die im Parallelglied genannte Handlung hier unausgesprochen.",
+          "displayAt": 24
         },
         {
           "de": "am",
@@ -115042,7 +115503,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "DARF MAN",
@@ -115071,7 +115533,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die Ausgabe führt den Gegenfall ausdrücklich als Bedingung ein."
+          "note": "Die Ausgabe führt den Gegenfall ausdrücklich als Bedingung ein.",
+          "displayAt": 7
         },
         {
           "de": "AM",
@@ -115090,7 +115553,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "MUSS MAN ES",
@@ -115175,7 +115639,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "DARF MAN",
@@ -115204,7 +115669,8 @@
         {
           "de": "FINDETMAN ES",
           "he": [],
-          "note": "Die Ausgabe nennt beim Datum des fünfzehnten das Finden nochmals ausdrücklich."
+          "note": "Die Ausgabe nennt beim Datum des fünfzehnten das Finden nochmals ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "AM",
@@ -115223,7 +115689,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 26
         },
         {
           "de": "DARF MAN",
@@ -115533,7 +116000,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "wird",
@@ -115550,7 +116018,8 @@
         {
           "de": "wenn es",
           "he": [],
-          "note": "Die deutsche Fassung entfaltet den Verunreinigungstatbestand als weiteren Bedingungssatz."
+          "note": "Die deutsche Fassung entfaltet den Verunreinigungstatbestand als weiteren Bedingungssatz.",
+          "displayAt": 2
         },
         {
           "de": "durch übertragene",
@@ -115625,7 +116094,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "wird",
@@ -115883,7 +116353,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "TAUCHE MAN",
@@ -115971,7 +116442,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "TAUCHE MAN",
@@ -116076,7 +116548,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 27
         },
         {
           "de": "BREITE MAN",
@@ -116427,7 +116900,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Kaufmann hat vor diesem Simon keinen Rabbinentitel."
+          "note": "Kaufmann hat vor diesem Simon keinen Rabbinentitel.",
+          "displayAt": 6
         },
         {
           "de": "Simon:",
@@ -116456,7 +116930,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutscher Anschluss zwischen Dicke und Herstellung."
+          "note": "Deutscher Anschluss zwischen Dicke und Herstellung.",
+          "displayAt": 16
         },
         {
           "de": "war",
@@ -117324,7 +117799,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "muss es",
@@ -117624,7 +118100,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "IST,",
@@ -118806,7 +119283,8 @@
         {
           "de": "[Die Gesetze über]",
           "he": [],
-          "note": "Die deutsche Fassung erläutert, dass die Geltung der genannten Vorschriften gemeint ist."
+          "note": "Die deutsche Fassung erläutert, dass die Geltung der genannten Vorschriften gemeint ist.",
+          "displayAt": 21
         },
         {
           "de": "die Schekelsteuer",
@@ -119197,7 +119675,8 @@
         {
           "de": "[DIE GESETZE VON]",
           "he": [],
-          "note": "Das Deutsche benennt die Geltung der Vorschriften als Gegenstand der Regel."
+          "note": "Das Deutsche benennt die Geltung der Vorschriften als Gegenstand der Regel.",
+          "displayAt": 21
         },
         {
           "de": "DER TEMPELSTEUER",
@@ -119246,7 +119725,8 @@
         {
           "de": "[DIE GESETZE]",
           "he": [],
-          "note": "Die Fassung wiederholt „die Gesetze“ als grammatisches Subjekt."
+          "note": "Die Fassung wiederholt „die Gesetze“ als grammatisches Subjekt.",
+          "displayAt": 29
         },
         {
           "de": "VOM",
@@ -119432,7 +119912,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 52
         },
         {
           "de": "SIND SIE",

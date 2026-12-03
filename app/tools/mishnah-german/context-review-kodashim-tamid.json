@@ -805,7 +805,8 @@
         {
           "de": "Dort",
           "he": [],
-          "note": "Das Ortsadverb wird aus dem zuvor genannten Ort ergänzt."
+          "note": "Das Ortsadverb wird aus dem zuvor genannten Ort ergänzt.",
+          "displayAt": 96
         },
         {
           "de": "ging er hinunter,",
@@ -863,7 +864,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 103
         },
         {
           "de": "ging er zurück",
@@ -1672,7 +1674,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 87
         },
         {
           "de": "WUSSTE MAN,",
@@ -1718,7 +1721,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 92
         },
         {
           "de": "WUSSTE MAN,",
@@ -1755,7 +1759,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 96
         },
         {
           "de": "STIEG ER HINAB,",
@@ -1813,7 +1818,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 103
         },
         {
           "de": "GING ER ZURÜCK",
@@ -2161,7 +2167,8 @@
           "de": "SODANN",
           "he": [],
           "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
-          "heRef": "1:2"
+          "heRef": "1:2",
+          "displayAt": 40
         },
         {
           "de": "SPRACH ER",
@@ -2209,7 +2216,8 @@
           "de": "HIERAUF",
           "he": [],
           "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
-          "heRef": "1:2"
+          "heRef": "1:2",
+          "displayAt": 46
         },
         {
           "de": "LOSTEN SIE,",
@@ -3155,7 +3163,8 @@
         {
           "de": "DIE PRIESTER",
           "he": [],
-          "note": "Das Subjekt der Folgenden wird als Priester ausdrücklich benannt."
+          "note": "Das Subjekt der Folgenden wird als Priester ausdrücklich benannt.",
+          "displayAt": 16
         },
         {
           "de": "MIT",
@@ -4739,7 +4748,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 59
         },
         {
           "de": "SAGTEN",
@@ -4763,7 +4773,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 61
         },
         {
           "de": "HEILIGTE ER",
@@ -4900,7 +4911,8 @@
         {
           "de": "SOBALD",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 82
         },
         {
           "de": "ER",
@@ -5044,7 +5056,8 @@
         {
           "de": "ES IST DIES",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 103
         },
         {
           "de": "DIE STELLE,",
@@ -6550,7 +6563,8 @@
         {
           "de": "ALLERDINGS",
           "he": [],
-          "note": "Die Ausgabe betont den Beginn der Antwort."
+          "note": "Die Ausgabe betont den Beginn der Antwort.",
+          "displayAt": 11
         },
         {
           "de": "WAREN",
@@ -6910,7 +6924,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 6
         },
         {
           "de": "DIE ENDEN",
@@ -7209,7 +7224,8 @@
         {
           "de": "am Schabbat schätzungsweise zu acht Sea Kohlen,",
           "he": [],
-          "note": "Beide deutschen Ausgaben nennen die besondere Menge am Sabbat. Diese Angabe fehlt im Kaufmann-Text zwischen den fünf Sea Kohlen und der Begründung."
+          "note": "Beide deutschen Ausgaben nennen die besondere Menge am Sabbat. Diese Angabe fehlt im Kaufmann-Text zwischen den fünf Sea Kohlen und der Begründung.",
+          "displayAt": null
         },
         {
           "de": "weil",
@@ -7364,7 +7380,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 46
         },
         {
           "de": "gingen sie hinunter",
@@ -7603,7 +7620,8 @@
         {
           "de": "UND AM ŠABBATH FÜR UNGEFÄHR ACHT SEA͑ KOHLEN,",
           "he": [],
-          "note": "Beide deutschen Ausgaben nennen die besondere Menge am Sabbat. Diese Angabe fehlt im Kaufmann-Text zwischen den fünf Sea Kohlen und der Begründung."
+          "note": "Beide deutschen Ausgaben nennen die besondere Menge am Sabbat. Diese Angabe fehlt im Kaufmann-Text zwischen den fünf Sea Kohlen und der Begründung.",
+          "displayAt": null
         },
         {
           "de": "WEIL",
@@ -8392,7 +8410,8 @@
         {
           "de": "der Vorgesetzte",
           "he": [],
-          "note": "Die Ausgabe benennt den Vorgesetzten als Sprecher."
+          "note": "Die Ausgabe benennt den Vorgesetzten als Sprecher.",
+          "displayAt": 0
         },
         {
           "de": "zu ihnen:",
@@ -8556,7 +8575,8 @@
         {
           "de": "„Bis nach Hebron hin“?",
           "he": [],
-          "note": "Die Frage nach der Sichtbarkeit bis Hebron fehlt in Kaufmann."
+          "note": "Die Frage nach der Sichtbarkeit bis Hebron fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "Jener",
@@ -8759,7 +8779,8 @@
         {
           "de": "BIS NACH ḤEBRON HIN?",
           "he": [],
-          "note": "Die Frage nach der Sichtbarkeit bis Hebron fehlt in Kaufmann."
+          "note": "Die Frage nach der Sichtbarkeit bis Hebron fehlt in Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "JENER",
@@ -8864,7 +8885,8 @@
         {
           "de": "Diese, die Lämmer-kammer,",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Lämmerkammer als Subjekt der Ortsangabe."
+          "note": "Die Ausgabe wiederholt die Lämmerkammer als Subjekt der Ortsangabe.",
+          "displayAt": 7
         },
         {
           "de": "befand sich",
@@ -9097,7 +9119,8 @@
         {
           "de": "DIE LÄMMERKAMMER",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Lämmerkammer."
+          "note": "Die Ausgabe wiederholt die Lämmerkammer.",
+          "displayAt": 7
         },
         {
           "de": "BEFAND SICH",
@@ -9685,7 +9708,8 @@
         {
           "de": "das [Schlachten",
           "he": [],
-          "note": "Die Ausgabe benennt die zugewiesene Handlung als Schlachten."
+          "note": "Die Ausgabe benennt die zugewiesene Handlung als Schlachten.",
+          "displayAt": 2
         },
         {
           "de": "des] Opfers",
@@ -9733,7 +9757,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 7
         },
         {
           "de": "die, denen",
@@ -9744,7 +9769,8 @@
         {
           "de": "das [Hinauftragen",
           "he": [],
-          "note": "Die Ausgabe benennt die zugewiesene Handlung als Hinauftragen."
+          "note": "Die Ausgabe benennt die zugewiesene Handlung als Hinauftragen.",
+          "displayAt": 9
         },
         {
           "de": "der] Opferglieder",
@@ -9922,7 +9948,8 @@
         {
           "de": "[die Opfertiere]",
           "he": [],
-          "note": "Das Objekt des Aufhängens wird erklärt."
+          "note": "Das Objekt des Aufhängens wird erklärt.",
+          "displayAt": 36
         },
         {
           "de": "aufzuhängen.",
@@ -11145,7 +11172,8 @@
           "de": "ALSDANN",
           "he": [],
           "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
-          "heRef": "3:7"
+          "heRef": "3:7",
+          "displayAt": 46
         },
         {
           "de": "NAHM ER",
@@ -12295,7 +12323,8 @@
           "de": "VON JERIḤO AUS HÖRTE MAN DEN TON DES [TEMPEL]GESANGES.",
           "he": [],
           "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar.",
-          "heRef": "3:8"
+          "heRef": "3:8",
+          "displayAt": null
         },
         {
           "de": "VON JERIḤO AUS",
@@ -12474,13 +12503,15 @@
           "de": "VON JERIḤO AUS HÖRTE MAN DEN TON DES [TEMPEL]GESANGES.",
           "he": [],
           "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar.",
-          "heRef": "3:8"
+          "heRef": "3:8",
+          "displayAt": null
         },
         {
           "de": "VON JERIḤO AUS HÖRTE MAN DEN SCHALL DER POSAUNE.",
           "he": [],
           "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar.",
-          "heRef": "3:8"
+          "heRef": "3:8",
+          "displayAt": null
         },
         {
           "de": "MANCHE",
@@ -13353,12 +13384,14 @@
         {
           "de": "Bis nach Jericho hörte man die Stimme des Gesangs.",
           "he": [],
-          "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar."
+          "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar.",
+          "displayAt": null
         },
         {
           "de": "Bis nach Jericho hörte man die Stimme des Schofars,",
           "he": [],
-          "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar."
+          "note": "Zusätzlicher Hörbericht aus Jericho, der Kaufmann-Text enthält hier weder den Gesang noch den Schofar.",
+          "displayAt": null
         },
         {
           "de": "einige",
@@ -14197,7 +14230,8 @@
           "de": "ALSDANN",
           "he": [],
           "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
-          "heRef": "3:9"
+          "heRef": "3:9",
+          "displayAt": 61
         },
         {
           "de": "STELLTE ER",
@@ -14731,7 +14765,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 61
         },
         {
           "de": "liess er",
@@ -14872,7 +14907,8 @@
         {
           "de": "das [Hinauftragen",
           "he": [],
-          "note": "Die im vorherigen Abschnitt ausgeführte Handlung wird im Deutschen ausdrücklich benannt."
+          "note": "Die im vorherigen Abschnitt ausgeführte Handlung wird im Deutschen ausdrücklich benannt.",
+          "displayAt": 10
         },
         {
           "de": "der] Opferglieder",
@@ -16039,7 +16075,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 28
         },
         {
           "de": "schnitt man",
@@ -16092,7 +16129,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 36
         },
         {
           "de": "zog man die Haut",
@@ -16199,7 +16237,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 50
         },
         {
           "de": "ging man",
@@ -16293,7 +16332,8 @@
         {
           "de": "Nun",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 61
         },
         {
           "de": "schnitt man es auf,",
@@ -16946,7 +16986,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 50
         },
         {
           "de": "NACH OBEN",
@@ -17029,7 +17070,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 61
         },
         {
           "de": "RISS ER ES",
@@ -17510,7 +17552,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 23
         },
         {
           "de": "ging man",
@@ -17579,7 +17622,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 31
         },
         {
           "de": "ohne",
@@ -17739,7 +17783,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 49
         },
         {
           "de": "kam man",
@@ -17875,7 +17920,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 69
         },
         {
           "de": "kam man",
@@ -18202,7 +18248,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 116
         },
         {
           "de": "kam man",
@@ -18293,7 +18340,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 131
         },
         {
           "de": "nahm man",
@@ -19025,7 +19073,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 240
         },
         {
           "de": "gingen sie",
@@ -19288,7 +19337,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 23
         },
         {
           "de": "NACH OBEN",
@@ -19477,7 +19527,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 49
         },
         {
           "de": "KAM ER",
@@ -19618,7 +19669,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 69
         },
         {
           "de": "KAM ER",
@@ -19931,7 +19983,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 116
         },
         {
           "de": "KAM ER",
@@ -20033,7 +20086,8 @@
         {
           "de": "ENDLICH",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 131
         },
         {
           "de": "SCHNITT ER",
@@ -20670,7 +20724,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 233
         },
         {
           "de": "GINGEN SIE",
@@ -20940,7 +20995,8 @@
         {
           "de": "die Abschnitte:",
           "he": [],
-          "note": "Die Ausgabe leitet die folgenden Zitatwörter als Abschnitte ein."
+          "note": "Die Ausgabe leitet die folgenden Zitatwörter als Abschnitte ein.",
+          "displayAt": 11
         },
         {
           "de": "והיה",
@@ -21235,7 +21291,8 @@
         {
           "de": "[DIE ABSCHNITTE]",
           "he": [],
-          "note": "Die Ausgabe benennt die Zitate als Abschnitte."
+          "note": "Die Ausgabe benennt die Zitate als Abschnitte.",
+          "displayAt": 11
         },
         {
           "de": "‘HÖRE’,",
@@ -21483,7 +21540,8 @@
         {
           "de": "Sie losten,",
           "he": [],
-          "note": "Die Ausführung des soeben erteilten Losbefehls ist im Deutschen wiederholt."
+          "note": "Die Ausführung des soeben erteilten Losbefehls ist im Deutschen wiederholt.",
+          "displayAt": null
         },
         {
           "de": "wem",
@@ -21762,7 +21820,8 @@
         {
           "de": "ALSDANN SPRACH ER:",
           "he": [],
-          "note": "Goldschmidt lässt den Gegenstand des Losens im Folgesatz als neuen Ausspruch einleiten."
+          "note": "Goldschmidt lässt den Gegenstand des Losens im Folgesatz als neuen Ausspruch einleiten.",
+          "displayAt": 9
         },
         {
           "de": "NEULINGE",
@@ -22307,7 +22366,8 @@
         {
           "de": "das [Darbringen",
           "he": [],
-          "note": "Die Ausgabe ergänzt den Dienst des Darbringens."
+          "note": "Die Ausgabe ergänzt den Dienst des Darbringens.",
+          "displayAt": 2
         },
         {
           "de": "des] Räucherwerks",
@@ -22750,7 +22810,8 @@
         {
           "de": "der Dienst",
           "he": [],
-          "note": "Der Dienst wird als Gegenstand des Loses ausdrücklich benannt."
+          "note": "Der Dienst wird als Gegenstand des Loses ausdrücklich benannt.",
+          "displayAt": 2
         },
         {
           "de": "mit der Kohlenschaufel",
@@ -23660,7 +23721,8 @@
         {
           "de": "[DIE RAMPE]",
           "he": [],
-          "note": "Die Ausgabe benennt die Rampe."
+          "note": "Die Ausgabe benennt die Rampe.",
+          "displayAt": 54
         },
         {
           "de": "NICHT",
@@ -24020,7 +24082,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "wusste er,",
@@ -24110,7 +24173,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 43
         },
         {
           "de": "wusste er,",
@@ -24454,7 +24518,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "WUSSTE ER,",
@@ -24535,7 +24600,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 43
         },
         {
           "de": "WUSSTE ER,",
@@ -25077,7 +25143,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 54
         },
         {
           "de": "nahm er",
@@ -25502,7 +25569,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 50
         },
         {
           "de": "ENTASCHTE ER SIE",
@@ -25550,7 +25618,8 @@
         {
           "de": "ALSDANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 54
         },
         {
           "de": "NAHM ER",
@@ -25648,7 +25717,8 @@
         {
           "de": "der [Dienst",
           "he": [],
-          "note": "Die Ausgabe benennt den zugewiesenen Dienst."
+          "note": "Die Ausgabe benennt den zugewiesenen Dienst.",
+          "displayAt": 2
         },
         {
           "de": "mit der] Kohlenschaufel",
@@ -25877,7 +25947,8 @@
         {
           "de": "das [Darbringen",
           "he": [],
-          "note": "Die Ausgabe benennt den Dienst des Darbringens."
+          "note": "Die Ausgabe benennt den Dienst des Darbringens.",
+          "displayAt": 2
         },
         {
           "de": "des] Räucherwerks",
@@ -26244,7 +26315,8 @@
         {
           "de": "Nachdem",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 53
         },
         {
           "de": "alle",
@@ -26389,7 +26461,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 13
         },
         {
           "de": "ETWAS",
@@ -26422,7 +26495,8 @@
         {
           "de": "DIESER",
           "he": [],
-          "note": "Die Ausgabe macht den zweiten Handelnden ausdrücklich."
+          "note": "Die Ausgabe macht den zweiten Handelnden ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "GAB ES",
@@ -26520,7 +26594,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 27
         },
         {
           "de": "BEGANN ER",
@@ -26942,7 +27017,8 @@
         {
           "de": "er ging hinein,",
           "he": [],
-          "note": "Beide Ausgaben nennen nach dem Heben des Vorhangs ein Hineingehen. Kaufmann beginnt unmittelbar mit dem Niederwerfen."
+          "note": "Beide Ausgaben nennen nach dem Heben des Vorhangs ein Hineingehen. Kaufmann beginnt unmittelbar mit dem Niederwerfen.",
+          "displayAt": null
         },
         {
           "de": "warf sich nieder",
@@ -26970,7 +27046,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 30
         },
         {
           "de": "gingen",
@@ -27242,7 +27319,8 @@
         {
           "de": "ER TRAT EIN,",
           "he": [],
-          "note": "Beide Ausgaben nennen nach dem Heben des Vorhangs ein Hineingehen. Kaufmann beginnt unmittelbar mit dem Niederwerfen."
+          "note": "Beide Ausgaben nennen nach dem Heben des Vorhangs ein Hineingehen. Kaufmann beginnt unmittelbar mit dem Niederwerfen.",
+          "displayAt": null
         },
         {
           "de": "WARF SICH NIEDER",
@@ -27259,7 +27337,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 30
         },
         {
           "de": "TRATEN",
@@ -27510,7 +27589,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 29
         },
         {
           "de": "sprachen sie den Segen",
@@ -28154,7 +28234,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 29
         },
         {
           "de": "SPRACHEN SIE DEN SEGEN",
@@ -28599,7 +28680,8 @@
         {
           "de": "die Opferstücke",
           "he": [],
-          "note": "Die Ausgabe benennt die dargebrachten Opferstücke."
+          "note": "Die Ausgabe benennt die dargebrachten Opferstücke.",
+          "displayAt": 4
         },
         {
           "de": "darbringen",
@@ -28948,7 +29030,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 55
         },
         {
           "de": "trat er",
@@ -29060,7 +29143,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 72
         },
         {
           "de": "reichte man",
@@ -29267,7 +29351,8 @@
         {
           "de": "Sobald",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 104
         },
         {
           "de": "er sich",
@@ -29499,7 +29584,8 @@
         {
           "de": "Möge es ihm gefallen,",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine einleitende Bitte um Gottes Wohlgefallen."
+          "note": "Die deutsche Ausgabe ergänzt eine einleitende Bitte um Gottes Wohlgefallen.",
+          "displayAt": 136
         },
         {
           "de": "dass es wieder aufgebaut werde,",
@@ -29596,7 +29682,8 @@
         {
           "de": "[DIE OPFERGLIEDER]",
           "he": [],
-          "note": "Die Ausgabe benennt die dargebrachten Opferglieder."
+          "note": "Die Ausgabe benennt die dargebrachten Opferglieder.",
+          "displayAt": 4
         },
         {
           "de": "AUFRÄUCHERN,",
@@ -29742,7 +29829,8 @@
         {
           "de": "[DIE HÄNDE]",
           "he": [],
-          "note": "Die Ausgabe benennt die aufgestützten Hände."
+          "note": "Die Ausgabe benennt die aufgestützten Hände.",
+          "displayAt": 22
         },
         {
           "de": "UND WARF SIE HINAUF.",
@@ -29808,7 +29896,8 @@
         {
           "de": "[DIE HÄNDE]",
           "he": [],
-          "note": "Die Ausgabe benennt die aufgestützten Hände."
+          "note": "Die Ausgabe benennt die aufgestützten Hände.",
+          "displayAt": 31
         },
         {
           "de": "UND WARF SIE HINAUF.",
@@ -29819,7 +29908,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 34
         },
         {
           "de": "TRAT",
@@ -29907,7 +29997,8 @@
         {
           "de": "[DIE HÄNDE]",
           "he": [],
-          "note": "Die Ausgabe benennt die aufgestützten Hände."
+          "note": "Die Ausgabe benennt die aufgestützten Hände.",
+          "displayAt": 46
         },
         {
           "de": "UND WARF SIE HINAUF.",
@@ -29951,7 +30042,8 @@
         {
           "de": "DIE HÄNDE",
           "he": [],
-          "note": "Die Ausgabe benennt die aufgestützten Hände."
+          "note": "Die Ausgabe benennt die aufgestützten Hände.",
+          "displayAt": 52
         },
         {
           "de": "DARAUF,",
@@ -29973,7 +30065,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 55
         },
         {
           "de": "TRAT ER",
@@ -30085,7 +30178,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 72
         },
         {
           "de": "REICHTE MAN",
@@ -30275,7 +30369,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 104
         },
         {
           "de": "ER SICH",
@@ -30400,7 +30495,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 118
         },
         {
           "de": "WURDE GEBLASEN",
@@ -30526,7 +30622,8 @@
         {
           "de": "MÖGE ES SEIN WILLE SEIN,",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt eine einleitende Bitte um Gottes Wohlgefallen."
+          "note": "Die deutsche Ausgabe ergänzt eine einleitende Bitte um Gottes Wohlgefallen.",
+          "displayAt": 136
         },
         {
           "de": "DASS ER",

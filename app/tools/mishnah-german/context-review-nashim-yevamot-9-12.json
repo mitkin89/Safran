@@ -459,7 +459,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 22
         },
         {
           "de": "ein",
@@ -537,7 +538,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 34
         },
         {
           "de": "ein Entweihter",
@@ -617,7 +619,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 39
         },
         {
           "de": "ein Israelit",
@@ -670,7 +673,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 46
         },
         {
           "de": "ein Bastard",
@@ -1233,7 +1237,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 22
         },
         {
           "de": "EIN",
@@ -1299,7 +1304,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 34
         },
         {
           "de": "EIN ENTWEIHTER",
@@ -1357,7 +1363,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 39
         },
         {
           "de": "EIN JISRAÉLIT",
@@ -1404,7 +1411,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 46
         },
         {
           "de": "EIN HURENKIND",
@@ -1451,7 +1459,8 @@
         {
           "de": "DIESE SIND",
           "he": [],
-          "note": "Rückverweis auf die soeben aufgezählten Frauen, in K nur prädikativ fortgeführt."
+          "note": "Rückverweis auf die soeben aufgezählten Frauen, in K nur prädikativ fortgeführt.",
+          "displayAt": 56
         },
         {
           "de": "IHREN MÄNNERN",
@@ -2045,7 +2054,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 6
         },
         {
           "de": "ein",
@@ -2128,7 +2138,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 16
         },
         {
           "de": "ein",
@@ -2198,7 +2209,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "ein Israelit",
@@ -2251,7 +2263,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 30
         },
         {
           "de": "ein Bastard",
@@ -2362,7 +2375,8 @@
           "de": "Wenn",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 3
         },
         {
           "de": "ein",
@@ -2468,7 +2482,8 @@
           "de": "wenn",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 16
         },
         {
           "de": "ein",
@@ -2567,7 +2582,8 @@
           "de": "wenn",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "ein Israelit",
@@ -2629,7 +2645,8 @@
           "de": "wenn",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 30
         },
         {
           "de": "ein Bastard",
@@ -2690,7 +2707,9 @@
         {
           "de": "— so sind die Frauen",
           "he": [],
-          "note": "Subjekt der zusammenfassenden Verbotsformel ergänzt."
+          "note": "Subjekt der zusammenfassenden Verbotsformel ergänzt.",
+          "heRef": "9:3",
+          "displayAt": 37
         },
         {
           "de": "beiden",
@@ -3313,7 +3332,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 6
         },
         {
           "de": "EIN",
@@ -3385,7 +3405,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 16
         },
         {
           "de": "EIN UNBEMAKELTER",
@@ -3432,7 +3453,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "EIN JISRAÉLIT",
@@ -3479,7 +3501,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 30
         },
         {
           "de": "EIN HURENKIND",
@@ -3526,7 +3549,8 @@
         {
           "de": "DIESE SIND",
           "he": [],
-          "note": "Subjekt der abschliessenden Wiederholung aus dem Zusammenhang."
+          "note": "Subjekt der abschliessenden Wiederholung aus dem Zusammenhang.",
+          "displayAt": 38
         },
         {
           "de": "IHREN SCHWÄGERN",
@@ -3583,7 +3607,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 3
         },
         {
           "de": "EIN",
@@ -3676,7 +3701,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 16
         },
         {
           "de": "EIN UNBEMAKELTER",
@@ -3731,7 +3757,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "EIN JISRAÉLIT",
@@ -3786,7 +3813,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "9:3",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 30
         },
         {
           "de": "EIN HURENKIND",
@@ -3840,7 +3868,9 @@
         {
           "de": "DIESE SIND",
           "he": [],
-          "note": "Ergänzter Rückverweis vor dem Schlussprädikat."
+          "note": "Ergänzter Rückverweis vor dem Schlussprädikat.",
+          "heRef": "9:3",
+          "displayAt": 37
         },
         {
           "de": "DIESEN",
@@ -4253,7 +4283,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 49
         },
         {
           "de": "eine Frau",
@@ -4293,7 +4324,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 54
         },
         {
           "de": "ist sie",
@@ -4333,7 +4365,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 58
         },
         {
           "de": "sie",
@@ -4373,7 +4406,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 63
         },
         {
           "de": "ist sie",
@@ -4413,7 +4447,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 68
         },
         {
           "de": "sie",
@@ -4443,7 +4478,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 70
         },
         {
           "de": "ist sie",
@@ -4589,7 +4625,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 87
         },
         {
           "de": "eine Witwe",
@@ -4697,7 +4734,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 101
         },
         {
           "de": "haben",
@@ -5297,7 +5335,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 87
         },
         {
           "de": "EINE WITWE",
@@ -5412,7 +5451,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 101
         },
         {
           "de": "ERHÄLT",
@@ -6357,7 +6397,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 14
         },
         {
           "de": "DARF SIE",
@@ -6386,7 +6427,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 16
         },
         {
           "de": "DIE TOCHTER",
@@ -6494,7 +6536,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "DARF SIE",
@@ -6523,7 +6566,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 32
         },
         {
           "de": "DIE TOCHTER",
@@ -6631,7 +6675,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 46
         },
         {
           "de": "DARF SIE",
@@ -6941,7 +6986,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "darf sie",
@@ -6982,7 +7028,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 14
         },
         {
           "de": "darf sie",
@@ -7030,7 +7077,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 20
         },
         {
           "de": "darf sie",
@@ -7076,7 +7124,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 25
         },
         {
           "de": "darf sie",
@@ -7152,7 +7201,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 33
         },
         {
           "de": "darf sie",
@@ -7180,7 +7230,8 @@
         {
           "de": "ist ihr Kind",
           "he": [],
-          "note": "Aus dem vorigen מת בנה elliptisch ergänztes Subjekt und Sterbeverb."
+          "note": "Aus dem vorigen מת בנה elliptisch ergänztes Subjekt und Sterbeverb.",
+          "displayAt": 35
         },
         {
           "de": "vom Leviten",
@@ -7196,7 +7247,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 36
         },
         {
           "de": "darf sie",
@@ -7248,7 +7300,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 42
         },
         {
           "de": "darf sie",
@@ -7820,7 +7873,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 4
         },
         {
           "de": "DARF SIE",
@@ -7868,7 +7922,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "DARF SIE",
@@ -7908,7 +7963,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 14
         },
         {
           "de": "DARF SIE",
@@ -7956,7 +8012,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 20
         },
         {
           "de": "DARF SIE",
@@ -7996,7 +8053,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 25
         },
         {
           "de": "DARF SIE",
@@ -8066,7 +8124,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 33
         },
         {
           "de": "DARF SIE",
@@ -8089,7 +8148,8 @@
         {
           "de": "STIRBT IHR KIND",
           "he": [],
-          "note": "Sterbeverb und Subjekt werden aus מת בנה des vorigen Falls wiederholt."
+          "note": "Sterbeverb und Subjekt werden aus מת בנה des vorigen Falls wiederholt.",
+          "displayAt": 35
         },
         {
           "de": "VOM LEVITEN,",
@@ -8100,7 +8160,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 36
         },
         {
           "de": "DARF SIE",
@@ -8142,7 +8203,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 42
         },
         {
           "de": "DARF SIE",
@@ -8225,7 +8287,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "DARF SIE",
@@ -8288,7 +8351,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 12
         },
         {
           "de": "DARF SIE",
@@ -8342,7 +8406,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 16
         },
         {
           "de": "DARF SIE",
@@ -8398,7 +8463,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 22
         },
         {
           "de": "DARF SIE",
@@ -8445,7 +8511,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 26
         },
         {
           "de": "DARF SIE",
@@ -8501,7 +8568,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 32
         },
         {
           "de": "DARF SIE",
@@ -8550,7 +8618,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 38
         },
         {
           "de": "DARF SIE",
@@ -8583,7 +8652,9 @@
         {
           "de": "STIRBT IHR KIND",
           "he": [],
-          "note": "Elliptische Wiederholung von מת בנה aus dem vorigen Fall."
+          "note": "Elliptische Wiederholung von מת בנה aus dem vorigen Fall.",
+          "heRef": "9:6",
+          "displayAt": 40
         },
         {
           "de": "VOM LEVITEN,",
@@ -8596,7 +8667,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 42
         },
         {
           "de": "DARF SIE",
@@ -8652,7 +8724,8 @@
           "de": "SO",
           "he": [],
           "heRef": "9:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 47
         },
         {
           "de": "DARF SIE",
@@ -9107,7 +9180,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 12
         },
         {
           "de": "darf sie",
@@ -9154,7 +9228,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 16
         },
         {
           "de": "darf sie",
@@ -9202,7 +9277,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 22
         },
         {
           "de": "darf sie",
@@ -9243,7 +9319,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 26
         },
         {
           "de": "darf sie",
@@ -9291,7 +9368,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 32
         },
         {
           "de": "darf sie",
@@ -9339,7 +9417,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 38
         },
         {
           "de": "darf sie",
@@ -9368,7 +9447,8 @@
         {
           "de": "ist ihr Kind",
           "he": [],
-          "note": "Subjekt und Sterbeverb aus dem vorausgehenden מת בנה elliptisch aufgenommen."
+          "note": "Subjekt und Sterbeverb aus dem vorausgehenden מת בנה elliptisch aufgenommen.",
+          "displayAt": 40
         },
         {
           "de": "von dem Leviten",
@@ -9384,7 +9464,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 42
         },
         {
           "de": "darf sie",
@@ -9438,7 +9519,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 47
         },
         {
           "de": "darf sie",
@@ -10071,7 +10153,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 15
         },
         {
           "de": "muss sie",
@@ -10270,7 +10353,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 39
         },
         {
           "de": "muss sie es zurückerstatten;",
@@ -10450,7 +10534,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 64
         },
         {
           "de": "wird sie",
@@ -10485,7 +10570,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz."
+          "note": "Die Ausgabe ergänzt eine Kopula zu dem hebräischen Nominalsatz.",
+          "displayAt": 67
         },
         {
           "de": "sie",
@@ -10620,7 +10706,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 82
         },
         {
           "de": "sie",
@@ -10642,7 +10729,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 87
         },
         {
           "de": "müssen",
@@ -10954,7 +11042,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 124
         },
         {
           "de": "darf sie",
@@ -11664,7 +11753,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 15
         },
         {
           "de": "IST SIE",
@@ -11830,7 +11920,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 39
         },
         {
           "de": "MUSS SIE ES ZURÜCKERSTATTEN.",
@@ -11968,7 +12059,8 @@
         {
           "de": "FALLS",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 61
         },
         {
           "de": "SIE",
@@ -12009,7 +12101,8 @@
         {
           "de": "FALLS",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 67
         },
         {
           "de": "SIE",
@@ -12141,7 +12234,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 87
         },
         {
           "de": "HAT",
@@ -12440,7 +12534,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 124
         },
         {
           "de": "DARF SIE",
@@ -12515,7 +12610,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:2",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "IST SIE ZU ENTFERNEN",
@@ -12600,7 +12696,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:2",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 14
         },
         {
           "de": "IST SIE ZU ENTFERNEN",
@@ -12692,7 +12789,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:2",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 25
         },
         {
           "de": "DAS",
@@ -12742,7 +12840,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:2",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "IST SIE",
@@ -13008,7 +13107,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "muss sie geschieden werden",
@@ -13037,7 +13137,8 @@
         {
           "de": "[geschah es]",
           "he": [],
-          "note": "Die Ausgabe wiederholt die im hebräischen Anschluss vorausgesetzte Aussage ausdrücklich."
+          "note": "Die Ausgabe wiederholt die im hebräischen Anschluss vorausgesetzte Aussage ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "nicht",
@@ -13080,7 +13181,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 14
         },
         {
           "de": "muss sie geschieden werden",
@@ -13219,7 +13321,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "muss sie",
@@ -13808,7 +13911,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 23
         },
         {
           "de": "muss sie geschieden werden,",
@@ -13859,7 +13963,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 28
         },
         {
           "de": "man",
@@ -13988,7 +14093,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 44
         },
         {
           "de": "muss sie geschieden werden,",
@@ -14039,7 +14145,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 49
         },
         {
           "de": "man",
@@ -14220,7 +14327,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 67
         },
         {
           "de": "man",
@@ -14298,7 +14406,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 76
         },
         {
           "de": "darf sie",
@@ -14431,7 +14540,8 @@
         {
           "de": "„und",
           "he": [],
-          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her."
+          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her.",
+          "displayAt": 97
         },
         {
           "de": "eine Frau,",
@@ -14999,7 +15109,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 23
         },
         {
           "de": "IST SIE ZU ENTFERNEN,",
@@ -15045,7 +15156,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 28
         },
         {
           "de": "MAN",
@@ -15174,7 +15286,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 44
         },
         {
           "de": "IST SIE ZU ENTFERNEN,",
@@ -15220,7 +15333,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 49
         },
         {
           "de": "MAN",
@@ -15384,7 +15498,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 67
         },
         {
           "de": "MAN",
@@ -15451,7 +15566,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 76
         },
         {
           "de": "DARF SIE",
@@ -15986,7 +16102,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 17
         },
         {
           "de": "darf sie",
@@ -16080,7 +16197,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "darf er",
@@ -16103,7 +16221,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 32
         },
         {
           "de": "man",
@@ -16807,7 +16926,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 17
         },
         {
           "de": "DARF SIE",
@@ -16902,7 +17022,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "IST IHM",
@@ -16925,7 +17046,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 32
         },
         {
           "de": "MAN",
@@ -17581,7 +17703,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 23
         },
         {
           "de": "sind ihm",
@@ -17734,7 +17857,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 45
         },
         {
           "de": "sind ihm",
@@ -18474,7 +18598,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 23
         },
         {
           "de": "SIND IHM",
@@ -18628,7 +18753,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 45
         },
         {
           "de": "SIND IHM",
@@ -18944,7 +19070,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "10:6",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 37
         },
         {
           "de": "EIN",
@@ -19143,7 +19270,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:6",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 59
         },
         {
           "de": "MACHEN SIE",
@@ -19595,7 +19723,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 37
         },
         {
           "de": "ein Knabe, der",
@@ -19685,7 +19814,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 51
         },
         {
           "de": "die Brüder",
@@ -19765,7 +19895,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 59
         },
         {
           "de": "machen sie",
@@ -20058,7 +20189,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 19
         },
         {
           "de": "macht er",
@@ -20471,7 +20603,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 19
         },
         {
           "de": "MACHT ER",
@@ -20641,7 +20774,8 @@
           "de": "SO",
           "he": [],
           "heRef": "10:8",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "MACHT ER",
@@ -20966,7 +21100,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "macht er",
@@ -21048,7 +21183,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 22
         },
         {
           "de": "ein Knabe, der",
@@ -21124,7 +21260,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 31
         },
         {
           "de": "muss diese die Chaliza vollziehen,",
@@ -21617,7 +21754,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 31
         },
         {
           "de": "IST AN DIESER DIE ḤALIÇA",
@@ -21646,7 +21784,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 34
         },
         {
           "de": "ER",
@@ -21810,13 +21949,16 @@
         {
           "de": "UND GESTORBEN IST,",
           "he": [],
-          "note": "Der Tod ist Voraussetzung der folgenden Leviratsfolgen, aber in K 10:9 nicht ausgeschrieben."
+          "note": "Der Tod ist Voraussetzung der folgenden Leviratsfolgen, aber in K 10:9 nicht ausgeschrieben.",
+          "heRef": "10:9",
+          "displayAt": 12
         },
         {
           "de": "SO",
           "he": [],
           "heRef": "10:9",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 24
         },
         {
           "de": "IST,",
@@ -22428,7 +22570,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 24
         },
         {
           "de": "muss,",
@@ -23579,7 +23722,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "erteilen diese",
@@ -23755,7 +23899,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "mit",
@@ -23933,7 +24078,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "HABEN SIE DIE ḤALIÇA",
@@ -24040,7 +24186,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 23
         },
         {
           "de": "MIT",
@@ -24279,7 +24426,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "müssen",
@@ -24341,7 +24489,8 @@
         {
           "de": "sodann",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb.",
+          "displayAt": 16
         },
         {
           "de": "erteilt",
@@ -24725,7 +24874,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "VOLLZIEHEN",
@@ -25217,7 +25367,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 12
         },
         {
           "de": "müssen",
@@ -25435,7 +25586,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 36
         },
         {
           "de": "aber",
@@ -25457,7 +25609,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 40
         },
         {
           "de": "müssen",
@@ -26333,7 +26486,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 12
         },
         {
           "de": "HABEN",
@@ -26542,7 +26696,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 40
         },
         {
           "de": "HABEN",
@@ -26654,7 +26809,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 49
         },
         {
           "de": "ABER",
@@ -26907,7 +27063,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "11:5",
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 25
         },
         {
           "de": "DIE VERMISCHTEN",
@@ -26950,7 +27107,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:5",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "DÜRFEN SIE",
@@ -27026,7 +27184,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:5",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 40
         },
         {
           "de": "ERHALTEN SIE",
@@ -27097,7 +27256,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:5",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 49
         },
         {
           "de": "BRAUCHEN SIE",
@@ -27931,7 +28091,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 25
         },
         {
           "de": "die Vertauschten",
@@ -27968,7 +28129,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 30
         },
         {
           "de": "dürfen sie",
@@ -28056,7 +28218,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 40
         },
         {
           "de": "erhalten sie",
@@ -28131,7 +28294,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 49
         },
         {
           "de": "brauchen sie",
@@ -28876,7 +29040,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "müssen diese die Chaliza erteilen,",
@@ -29058,7 +29223,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 48
         },
         {
           "de": "darf",
@@ -29995,7 +30161,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "HABEN DIESE DIE ḤALIÇA",
@@ -30143,7 +30310,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 48
         },
         {
           "de": "KANN",
@@ -30243,7 +30411,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:7",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "DARF ER",
@@ -30346,7 +30515,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:7",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 15
         },
         {
           "de": "ERHÄLT ER",
@@ -30431,7 +30601,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:7",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 24
         },
         {
           "de": "BRAUCHT ER",
@@ -30805,7 +30976,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:7",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 71
         },
         {
           "de": "MUSS",
@@ -31119,7 +31291,8 @@
           "de": "SO",
           "he": [],
           "heRef": "11:7",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 111
         },
         {
           "de": "ERHÄLT ER",
@@ -31554,7 +31727,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 5
         },
         {
           "de": "darf er",
@@ -31648,7 +31822,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 15
         },
         {
           "de": "erhält er",
@@ -31723,7 +31898,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 24
         },
         {
           "de": "braucht er",
@@ -32054,7 +32230,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 71
         },
         {
           "de": "muss",
@@ -32368,7 +32545,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 111
         },
         {
           "de": "erhält er",
@@ -32637,7 +32815,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "ist",
@@ -32666,7 +32845,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "ist",
@@ -32725,7 +32905,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 18
         },
         {
           "de": "ist",
@@ -32774,7 +32955,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 22
         },
         {
           "de": "ist",
@@ -32814,7 +32996,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "ist",
@@ -32855,7 +33038,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 32
         },
         {
           "de": "ist",
@@ -33257,7 +33441,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "IST",
@@ -33286,7 +33471,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "IST",
@@ -33335,7 +33521,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 18
         },
         {
           "de": "IST",
@@ -33383,7 +33570,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 22
         },
         {
           "de": "IST",
@@ -33419,7 +33607,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "IST",
@@ -33456,7 +33645,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 32
         },
         {
           "de": "IST",
@@ -33479,7 +33669,9 @@
         {
           "de": "ii,1",
           "he": [],
-          "note": "Deutsche Gliederungsziffer; kein K-Sachwort."
+          "note": "Deutsche Gliederungsziffer; kein K-Sachwort.",
+          "displayAt": null,
+          "heRef": "12:2"
         },
         {
           "de": "VOLLZOG SIE DIE ḤALIÇA",
@@ -33570,7 +33762,8 @@
           "de": "SO",
           "he": [],
           "heRef": "12:2",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 11
         },
         {
           "de": "IST",
@@ -33719,7 +33912,8 @@
           "de": "SO",
           "he": [],
           "heRef": "12:2",
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "IST",
@@ -34040,7 +34234,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -34182,7 +34377,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 27
         },
         {
           "de": "ist",
@@ -34217,7 +34413,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 31
         },
         {
           "de": "ist",
@@ -34277,7 +34474,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 37
         },
         {
           "de": "ist",
@@ -34466,7 +34664,8 @@
         {
           "de": "ii,2",
           "he": [],
-          "note": "Gliederungsmarke des deutschen Auszugs."
+          "note": "Gliederungsmarke des deutschen Auszugs.",
+          "displayAt": null
         },
         {
           "de": "VOLLZOG SIE DIE ḤALIÇA",
@@ -34483,7 +34682,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 31
         },
         {
           "de": "IST",
@@ -34534,7 +34734,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 35
         },
         {
           "de": "AM LINKEN",
@@ -34550,7 +34751,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 37
         },
         {
           "de": "IST",
@@ -34861,7 +35063,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 6
         },
         {
           "de": "ist",
@@ -34884,7 +35087,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 7
         },
         {
           "de": "sie",
@@ -34930,7 +35134,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "ist",
@@ -34953,7 +35158,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 14
         },
         {
           "de": "sie den Schuh ausgezogen",
@@ -35011,7 +35217,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 21
         },
         {
           "de": "sagt",
@@ -35081,7 +35288,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich."
+          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "sagte",
@@ -35109,7 +35317,8 @@
         {
           "de": "[Es heisst Deut. 25, 9]",
           "he": [],
-          "note": "Deutsche Zitaterläuterung samt Quellenangabe."
+          "note": "Deutsche Zitaterläuterung samt Quellenangabe.",
+          "displayAt": 31
         },
         {
           "de": "„Also",
@@ -35169,7 +35378,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb.",
+          "displayAt": 37
         },
         {
           "de": "sagte",
@@ -35198,7 +35408,8 @@
         {
           "de": "Eben",
           "he": [],
-          "note": "Der Druck hebt die Einschränkung oder Abstufung im Deutschen ausdrücklich hervor."
+          "note": "Der Druck hebt die Einschränkung oder Abstufung im Deutschen ausdrücklich hervor.",
+          "displayAt": 41
         },
         {
           "de": "daher",
@@ -35230,7 +35441,8 @@
         {
           "de": "[Es heisst dort:]",
           "he": [],
-          "note": "Deutsche Einleitung des wiederholten Zitats."
+          "note": "Deutsche Einleitung des wiederholten Zitats.",
+          "displayAt": 43
         },
         {
           "de": "„Also",
@@ -35532,7 +35744,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 6
         },
         {
           "de": "IST",
@@ -35596,7 +35809,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 13
         },
         {
           "de": "IST",
@@ -35660,7 +35874,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 23
         },
         {
           "de": "IST",
@@ -35758,7 +35973,8 @@
         {
           "de": "[ES HEISST:]",
           "he": [],
-          "note": "Deutsche Zitateröffnung ohne eigenes K-Sprechverb."
+          "note": "Deutsche Zitateröffnung ohne eigenes K-Sprechverb.",
+          "displayAt": 31
         },
         {
           "de": "so",
@@ -35828,7 +36044,8 @@
         {
           "de": "SOLL",
           "he": [],
-          "note": "Goldschmidt kleidet משם ראיה („von dort ein Beweis“) in eine rhetorische Frage."
+          "note": "Goldschmidt kleidet משם ראיה („von dort ein Beweis“) in eine rhetorische Frage.",
+          "displayAt": 41
         },
         {
           "de": "DIES",
@@ -36060,7 +36277,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 7
         },
         {
           "de": "ist",
@@ -36083,7 +36301,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 8
         },
         {
           "de": "eine Minderjährige",
@@ -36100,7 +36319,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "muss sie",
@@ -36161,7 +36381,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 16
         },
         {
           "de": "ist",
@@ -36328,7 +36549,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 7
         },
         {
           "de": "IST",
@@ -36351,7 +36573,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein."
+          "note": "Die Ausgabe führt den vorangestellten Fall durch eine eigene Bedingungspartikel ein.",
+          "displayAt": 9
         },
         {
           "de": "VON",
@@ -36368,7 +36591,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 10
         },
         {
           "de": "WIEDERHOLE SIE",
@@ -36407,7 +36631,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 16
         },
         {
           "de": "IST",
@@ -36678,7 +36903,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -37062,7 +37288,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge."
+          "note": "Die deutsche Partikel bezeichnet den Übergang von der Voraussetzung zur Rechtsfolge.",
+          "displayAt": 11
         },
         {
           "de": "IST",
@@ -37085,7 +37312,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der Druck fügt den Übergang zur Äußerung bzw. Entscheidung ausdrücklich hinzu."
+          "note": "Der Druck fügt den Übergang zur Äußerung bzw. Entscheidung ausdrücklich hinzu.",
+          "displayAt": 12
         },
         {
           "de": "R.",
@@ -37934,7 +38162,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Deutsches Ablaufwort vor dem nun vollzogenen Schriftzitat."
+          "note": "Deutsches Ablaufwort vor dem nun vollzogenen Schriftzitat.",
+          "displayAt": 40
         },
         {
           "de": "(v. 9)",
@@ -38307,12 +38536,14 @@
         {
           "de": "[Die Worte:]",
           "he": [],
-          "note": "Deutsche Zitateröffnung."
+          "note": "Deutsche Zitateröffnung.",
+          "displayAt": 88
         },
         {
           "de": "„Es",
           "he": [],
-          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich."
+          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich.",
+          "displayAt": 88
         },
         {
           "de": "soll",
@@ -38402,7 +38633,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich."
+          "note": "Im Hebräischen ergibt sich der Handelnde aus dem Zusammenhang. Die Übersetzung nennt ihn ausdrücklich.",
+          "displayAt": 102
         },
         {
           "de": "ist",
@@ -39100,7 +39332,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb.",
+          "displayAt": 32
         },
         {
           "de": "SPRICHT",
@@ -39166,7 +39399,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb.",
+          "displayAt": 40
         },
         {
           "de": "TRITT",
@@ -39291,7 +39525,8 @@
         {
           "de": "ALSDANN",
           "he": [],
-          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe verdeutlicht die zeitliche Abfolge durch ein zusätzliches Adverb.",
+          "displayAt": 56
         },
         {
           "de": "HEBT SIE AN",
@@ -39547,7 +39782,8 @@
         {
           "de": "DIESES",
           "he": [],
-          "note": "Die Übersetzung wiederholt den vorausgesetzten Gegenstand ausdrücklich mit einem Demonstrativpronomen."
+          "note": "Die Übersetzung wiederholt den vorausgesetzten Gegenstand ausdrücklich mit einem Demonstrativpronomen.",
+          "displayAt": 94
         },
         {
           "de": "GEBOT",

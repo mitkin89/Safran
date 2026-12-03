@@ -136,7 +136,8 @@
         {
           "de": "hiervon",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 15
         },
         {
           "de": "wird",
@@ -159,7 +160,8 @@
         {
           "de": "das Opfer",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 18
         },
         {
           "de": "untauglich.",
@@ -182,7 +184,8 @@
         {
           "de": "[vorgeschriebene]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 20
         },
         {
           "de": "Ordnung",
@@ -205,12 +208,14 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 24
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "ein Pflichtopfer,",
@@ -221,12 +226,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 26
         },
         {
           "de": "eines",
@@ -243,7 +250,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 27
         },
         {
           "de": "eines",
@@ -272,7 +280,8 @@
         {
           "de": "gibt es",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 32
         },
         {
           "de": "nur",
@@ -334,7 +343,8 @@
         {
           "de": "zu",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 40
         },
         {
           "de": "einem Ganzopfer.",
@@ -371,7 +381,8 @@
         {
           "de": "Ich",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 46
         },
         {
           "de": "bestimme",
@@ -400,12 +411,14 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 49
         },
         {
           "de": "der Unterschied",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 50
         },
         {
           "de": "zwischen",
@@ -440,7 +453,8 @@
         {
           "de": "man",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 58
         },
         {
           "de": "bei Gelübden,",
@@ -451,7 +465,8 @@
         {
           "de": "im Falle",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 55
         },
         {
           "de": "es umkommt",
@@ -492,7 +507,8 @@
         {
           "de": "im Falle",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 61
         },
         {
           "de": "es umkommt",
@@ -609,7 +625,8 @@
         {
           "de": "<folio>Fol.22</folio>",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "IST",
@@ -719,7 +736,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "IST ES UNTAUGLICH.",
@@ -766,7 +784,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 26
         },
         {
           "de": "SÜNDOPFER",
@@ -777,7 +796,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 27
         },
         {
           "de": "EINES",
@@ -788,7 +808,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 28
         },
         {
           "de": "BRANDOPFER,",
@@ -817,7 +838,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 32
         },
         {
           "de": "BRANDOPFER.",
@@ -846,7 +868,8 @@
         {
           "de": "ICH",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "NEHME",
@@ -869,7 +892,8 @@
         {
           "de": "[DARZUBRINGEN];",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 40
         },
         {
           "de": "EINE FREIWILLIGE GABE",
@@ -916,12 +940,14 @@
         {
           "de": "UNTERSCHIED",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 50
         },
         {
           "de": "GIBT ES",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 49
         },
         {
           "de": "ZWISCHEN",
@@ -956,7 +982,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 55
         },
         {
           "de": "ES VERENDET",
@@ -999,7 +1026,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 61
         },
         {
           "de": "ES VERENDET",
@@ -1194,7 +1222,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 14
         },
         {
           "de": "nur",
@@ -1219,7 +1248,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "Sündopfer",
@@ -1236,7 +1266,8 @@
         {
           "de": "enthalten waren,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 18
         },
         {
           "de": "ebenso",
@@ -1247,12 +1278,14 @@
         {
           "de": "sind,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 24
         },
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 21
         },
         {
           "de": "Ganzopfer",
@@ -1301,7 +1334,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "Ganzopfer",
@@ -1318,7 +1352,8 @@
         {
           "de": "enthalten waren,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 28
         },
         {
           "de": "gleichviel ob",
@@ -1353,7 +1388,8 @@
         {
           "de": "sind,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 33
         },
         {
           "de": "oder",
@@ -1394,7 +1430,8 @@
         {
           "de": "die Anzahl",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 41
         },
         {
           "de": "beider",
@@ -1411,7 +1448,8 @@
         {
           "de": "ist.",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 41
         }
       ],
       "unrenderedHebrew": []
@@ -1480,7 +1518,8 @@
         {
           "de": "<folio>Col.b</folio>",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "BRANDOPFER",
@@ -1497,7 +1536,8 @@
         {
           "de": "GERATEN,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 3
         },
         {
           "de": "SELBST",
@@ -1520,7 +1560,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "SIND",
@@ -1567,12 +1608,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 14
         },
         {
           "de": "NUR",
@@ -1597,7 +1640,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "SÜNDOPFER",
@@ -1614,7 +1658,8 @@
         {
           "de": "ENTHALTEN SIND.",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 18
         },
         {
           "de": "DESGLEICHEN",
@@ -1625,12 +1670,14 @@
         {
           "de": "SIND,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 24
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 21
         },
         {
           "de": "EIN BRANDOPFER",
@@ -1673,7 +1720,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "BRANDOPFER",
@@ -1690,7 +1738,8 @@
         {
           "de": "ENTHALTEN SIND,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 28
         },
         {
           "de": "EINERLEI OB",
@@ -1767,7 +1816,8 @@
         {
           "de": "IN",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 41
         },
         {
           "de": "GLEICHER",
@@ -1778,12 +1828,14 @@
         {
           "de": "ANZAHL",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 41
         },
         {
           "de": "SIND.",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 41
         }
       ],
       "unrenderedHebrew": []
@@ -1828,7 +1880,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 3
         },
         {
           "de": "Pflichtopfer",
@@ -1845,17 +1898,20 @@
         {
           "de": "sich untereinander gemischt haben.",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 4
         },
         {
           "de": "Waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 6
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "aber",
@@ -1866,7 +1922,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 6
         },
         {
           "de": "Pflichtopfer,",
@@ -1877,7 +1934,8 @@
         {
           "de": "und zwar",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "eines",
@@ -1894,7 +1952,8 @@
         {
           "de": "[Frau]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 11
         },
         {
           "de": "und eines",
@@ -1911,7 +1970,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 14
         },
         {
           "de": "zwei",
@@ -1940,7 +2000,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 18
         },
         {
           "de": "drei",
@@ -1969,12 +2030,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 23
         },
         {
           "de": "die eine Hälfte",
@@ -1991,7 +2054,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 24
         },
         {
           "de": "die andere Hälfte",
@@ -2020,7 +2084,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 28
         },
         {
           "de": "zwei",
@@ -2037,27 +2102,32 @@
         {
           "de": "oder drei von einer anderen, oder zehn von einer anderen, oder hundert von einer anderen,",
           "he": [],
-          "note": "Dieses Beispiel ist in der deutschen Fassung über die bei Kaufmann genannten Fälle hinaus ausgeführt."
+          "note": "Dieses Beispiel ist in der deutschen Fassung über die bei Kaufmann genannten Fälle hinaus ausgeführt.",
+          "displayAt": null
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 31
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 30
         },
         {
           "de": "eine den Opfern der mit den",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 30
         },
         {
           "de": "wenigsten",
@@ -2068,7 +2138,8 @@
         {
           "de": "daran Beteiligten entsprechende Anzahl",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 30
         },
         {
           "de": "tauglich.",
@@ -2079,7 +2150,8 @@
         {
           "de": "Es ist kein Unterschied,",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 32
         },
         {
           "de": "ob",
@@ -2090,7 +2162,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "aus",
@@ -2113,7 +2186,8 @@
         {
           "de": "gebrachte Opfer sind",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 33
         },
         {
           "de": "oder",
@@ -2136,7 +2210,8 @@
         {
           "de": "gebrachte,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 37
         },
         {
           "de": "ob",
@@ -2147,7 +2222,8 @@
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "von",
@@ -2170,7 +2246,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 39
         },
         {
           "de": "oder",
@@ -2236,7 +2313,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 3
         },
         {
           "de": "VON PFLICHTOPFERN",
@@ -2253,7 +2331,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "ABER",
@@ -2264,7 +2343,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 6
         },
         {
           "de": "PFLICHTOPFER",
@@ -2361,12 +2441,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 23
         },
         {
           "de": "DIE HÄLFTE",
@@ -2383,7 +2465,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 24
         },
         {
           "de": "DIE HÄLFTE",
@@ -2400,7 +2483,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "EINES",
@@ -2417,7 +2501,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 28
         },
         {
           "de": "ZWEI",
@@ -2434,22 +2519,26 @@
         {
           "de": "DREI VON DIESER UND ZEHN VON JENER UND HUNDERT VON EINER ANDEREN,",
           "he": [],
-          "note": "Dieses Beispiel ist in der deutschen Fassung über die bei Kaufmann genannten Fälle hinaus ausgeführt."
+          "note": "Dieses Beispiel ist in der deutschen Fassung über die bei Kaufmann genannten Fälle hinaus ausgeführt.",
+          "displayAt": null
         },
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 31
         },
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 31
         },
         {
           "de": "NUR",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 30
         },
         {
           "de": "DIE",
@@ -2474,7 +2563,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 33
         },
         {
           "de": "EINES",
@@ -2491,7 +2581,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 33
         },
         {
           "de": "ODER",
@@ -2520,7 +2611,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "VON",
@@ -2631,7 +2723,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 4
         },
         {
           "de": "eine Geburt,",
@@ -2654,7 +2747,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 6
         },
         {
           "de": "einen Blutausfluss,",
@@ -2665,12 +2759,14 @@
         {
           "de": "das",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 7
         },
         {
           "de": "aus",
@@ -2693,7 +2789,8 @@
         {
           "de": "Was",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 9
         },
         {
           "de": "aus verschiedenartigen",
@@ -2722,7 +2819,8 @@
         {
           "de": "Wie ist gemeint",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 13
         },
         {
           "de": "von zwei",
@@ -2811,12 +2909,14 @@
         {
           "de": "das",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 27
         },
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 27
         },
         {
           "de": "aus",
@@ -2839,7 +2939,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 29
         },
         {
           "de": "aus verschiedenartigen",
@@ -2910,7 +3011,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 42
         },
         {
           "de": "zwei",
@@ -2975,12 +3077,14 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 54
         },
         {
           "de": "kann",
           "he": [],
-          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich."
+          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "der Priester,",
@@ -3001,7 +3105,8 @@
         {
           "de": "Tier",
           "he": [],
-          "note": "Die Ausgabe nennt das Tier als Gegenstand der Wahl. Kaufmann bezieht die Wahl auf die Eigentümerin."
+          "note": "Die Ausgabe nennt das Tier als Gegenstand der Wahl. Kaufmann bezieht die Wahl auf die Eigentümerin.",
+          "displayAt": 51
         },
         {
           "de": "er will,",
@@ -3012,7 +3117,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 55
         },
         {
           "de": "Sündopfer",
@@ -3045,7 +3151,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 61
         },
         {
           "de": "Ganzopfer",
@@ -3104,7 +3211,8 @@
         {
           "de": "dargebracht werden.",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 66
         }
       ],
       "unrenderedHebrew": [
@@ -3180,17 +3288,20 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 7
         },
         {
           "de": "DIES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "EINES",
@@ -3207,7 +3318,8 @@
         {
           "de": "WAS HEISST",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 9
         },
         {
           "de": "ZWEIER",
@@ -3236,7 +3348,8 @@
         {
           "de": "WAS HEISST",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 13
         },
         {
           "de": "VON ZWEI",
@@ -3337,17 +3450,20 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 27
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 27
         },
         {
           "de": "DIES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "EINES",
@@ -3364,7 +3480,8 @@
         {
           "de": "WAS HEISST",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 29
         },
         {
           "de": "ZWEIER",
@@ -3441,7 +3558,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 42
         },
         {
           "de": "ZWEI",
@@ -3502,12 +3620,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 54
         },
         {
           "de": "KANN",
           "he": [],
-          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich."
+          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "DER PRIESTER",
@@ -3534,7 +3654,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 55
         },
         {
           "de": "SÜNDOPFER",
@@ -3561,7 +3682,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 61
         },
         {
           "de": "BRANDOPFER",
@@ -3644,7 +3766,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 4
         },
         {
           "de": "von",
@@ -3703,7 +3826,8 @@
         {
           "de": "Taubenpaare",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 11
         },
         {
           "de": "geflogen ist,",
@@ -3738,7 +3862,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "kann man",
@@ -3755,7 +3880,8 @@
         {
           "de": "wieder",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 17
         },
         {
           "de": "zu einem Paare",
@@ -3790,7 +3916,8 @@
         {
           "de": "Taubenpaare",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 21
         },
         {
           "de": "geflogen,",
@@ -3801,7 +3928,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "ist sie",
@@ -3812,7 +3940,8 @@
         {
           "de": "selbst",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 22
         },
         {
           "de": "untauglich",
@@ -3829,7 +3958,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 24
         },
         {
           "de": "eine",
@@ -3876,7 +4006,8 @@
         {
           "de": "selbst",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 26
         },
         {
           "de": "untauglich",
@@ -4043,7 +4174,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "HOLE MAN",
@@ -4090,7 +4222,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "IST SIE UNTAUGLICH",
@@ -4107,7 +4240,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 24
         },
         {
           "de": "EINE",
@@ -4172,7 +4306,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 30
         },
         {
           "de": "EINE",
@@ -4237,7 +4372,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "zwei",
@@ -4274,17 +4410,20 @@
         {
           "de": "haben",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 3
         },
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 9
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "fliegt",
@@ -4295,7 +4434,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "von denen der einen",
@@ -4312,7 +4452,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "macht sie",
@@ -4347,7 +4488,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "macht diese",
@@ -4364,7 +4506,8 @@
         {
           "de": "wieder",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 16
         },
         {
           "de": "eine",
@@ -4387,12 +4530,14 @@
         {
           "de": "nun weiter",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "hin",
@@ -4409,7 +4554,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "zurück,",
@@ -4420,17 +4566,20 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 21
         },
         {
           "de": "wieder",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 21
         },
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "hin",
@@ -4447,7 +4596,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "zurück,",
@@ -4458,7 +4608,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "hat",
@@ -4469,7 +4620,8 @@
         {
           "de": "das",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "keine",
@@ -4486,7 +4638,8 @@
         {
           "de": "mehr,",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 24
         },
         {
           "de": "denn selbst wenn",
@@ -4503,7 +4656,8 @@
         {
           "de": "alle",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 27
         },
         {
           "de": "unter einander geraten,",
@@ -4514,12 +4668,14 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 29
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "niemals",
@@ -4542,7 +4698,8 @@
         {
           "de": "[Paare, die dargebracht werden dürfen].",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 31
         }
       ],
       "unrenderedHebrew": [
@@ -4589,12 +4746,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "VON",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 1
         },
         {
           "de": "ZWEI",
@@ -4659,12 +4818,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 9
         },
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "VON DENEN DER EINEN",
@@ -4687,7 +4848,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "MACHT SIE",
@@ -4722,7 +4884,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "ZURÜCK,",
@@ -4733,7 +4896,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "MACHT SIE",
@@ -4744,7 +4908,8 @@
         {
           "de": "WIEDER",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 16
         },
         {
           "de": "EINE",
@@ -4773,12 +4938,14 @@
         {
           "de": "WEITER",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "HIN",
@@ -4795,7 +4962,8 @@
         {
           "de": "[EINE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "ZURÜCK,",
@@ -4806,7 +4974,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "ENTSTEHT",
@@ -4817,7 +4986,8 @@
         {
           "de": "DADURCH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 24
         },
         {
           "de": "KEIN",
@@ -4834,7 +5004,8 @@
         {
           "de": "MEHR,",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 24
         },
         {
           "de": "DENN AUCH WENN",
@@ -4851,7 +5022,8 @@
         {
           "de": "ALLE",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 27
         },
         {
           "de": "UNTER EINANDER GERATEN SIND,",
@@ -4862,12 +5034,14 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 29
         },
         {
           "de": "ES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "NICHT",
@@ -4932,7 +5106,8 @@
         {
           "de": "Frau",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 0
         },
         {
           "de": "ein",
@@ -4943,7 +5118,8 @@
         {
           "de": "[Paar],",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 1
         },
         {
           "de": "eine andere",
@@ -5020,12 +5196,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 14
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "fliegt",
@@ -5036,7 +5214,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "von",
@@ -5059,12 +5238,14 @@
         {
           "de": "dann wieder",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "eine von dort",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 18
         },
         {
           "de": "zur dritten,",
@@ -5075,7 +5256,8 @@
         {
           "de": "eine von dort",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 19
         },
         {
           "de": "zur vierten,",
@@ -5086,7 +5268,8 @@
         {
           "de": "eine von dort",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 20
         },
         {
           "de": "zur fünften,",
@@ -5097,7 +5280,8 @@
         {
           "de": "eine von dort",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 21
         },
         {
           "de": "zur sechsten,",
@@ -5108,7 +5292,8 @@
         {
           "de": "eine von dort",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 22
         },
         {
           "de": "zur siebenten,",
@@ -5125,7 +5310,8 @@
         {
           "de": "dann ebenso wieder",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "zurück,",
@@ -5136,7 +5322,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "wird",
@@ -5153,7 +5340,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 26
         },
         {
           "de": "Fortfliegen",
@@ -5170,7 +5358,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 28
         },
         {
           "de": "Zurückfliegen",
@@ -5205,17 +5394,20 @@
         {
           "de": "können",
           "he": [],
-          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich."
+          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich.",
+          "displayAt": 31
         },
         {
           "de": "daher",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 31
         },
         {
           "de": "überhaupt",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 33
         },
         {
           "de": "nichts",
@@ -5228,7 +5420,8 @@
         {
           "de": "[von den ihrigen darbringen],",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 31
         },
         {
           "de": "die dritte",
@@ -5245,7 +5438,8 @@
         {
           "de": "[Paar],",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 37
         },
         {
           "de": "die vierte",
@@ -5304,12 +5498,14 @@
         {
           "de": "nochmals",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 54
         },
         {
           "de": "ein gleiches",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 54
         },
         {
           "de": "Fort-",
@@ -5338,7 +5534,8 @@
         {
           "de": "wieder",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 56
         },
         {
           "de": "durch",
@@ -5349,7 +5546,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 58
         },
         {
           "de": "Fortfliegen",
@@ -5366,7 +5564,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 60
         },
         {
           "de": "Zurückfliegen",
@@ -5389,22 +5588,26 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 61
         },
         {
           "de": "können",
           "he": [],
-          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich."
+          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "nun",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "auch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 61
         },
         {
           "de": "die dritte",
@@ -5429,7 +5632,8 @@
         {
           "de": "darbringen,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 63
         },
         {
           "de": "die fünfte",
@@ -5446,7 +5650,8 @@
         {
           "de": "Paar,",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 69
         },
         {
           "de": "die sechste",
@@ -5463,7 +5668,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 74
         },
         {
           "de": "die siebente",
@@ -5480,7 +5686,8 @@
         {
           "de": "Wiederholt sich das",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 78
         },
         {
           "de": "Fort-",
@@ -5497,7 +5704,8 @@
         {
           "de": "noch einmal,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 78
         },
         {
           "de": "wird",
@@ -5508,7 +5716,8 @@
         {
           "de": "wieder",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 80
         },
         {
           "de": "durch",
@@ -5519,7 +5728,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 82
         },
         {
           "de": "Fortfliegen",
@@ -5536,7 +5746,8 @@
         {
           "de": "jedes",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 84
         },
         {
           "de": "Zurückfliegen",
@@ -5559,22 +5770,26 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 85
         },
         {
           "de": "können",
           "he": [],
-          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich."
+          "note": "Die Ausgabe macht den rechtlichen Geltungsanspruch ausdrücklich.",
+          "displayAt": 87
         },
         {
           "de": "nun",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 87
         },
         {
           "de": "auch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 85
         },
         {
           "de": "die fünfte",
@@ -5599,7 +5814,8 @@
         {
           "de": "darbringen,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 87
         },
         {
           "de": "die siebente",
@@ -5616,7 +5832,8 @@
         {
           "de": "Paare;",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 93
         },
         {
           "de": "nach einer anderen",
@@ -5639,7 +5856,8 @@
         {
           "de": "dadurch",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 98
         },
         {
           "de": "der siebenten",
@@ -5686,7 +5904,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 101
         },
         {
           "de": "unter sie alle",
@@ -5790,7 +6009,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "EINE",
@@ -5807,7 +6027,8 @@
         {
           "de": "PAAR",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 1
         },
         {
           "de": "HAT,",
@@ -5878,7 +6099,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 12
         },
         {
           "de": "EINE ANDERE",
@@ -5895,12 +6117,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 14
         },
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "VON",
@@ -5923,12 +6147,14 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "[VON DIESER]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 18
         },
         {
           "de": "ZUR DRITTEN,",
@@ -5939,12 +6165,14 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "[VON DIESER]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 19
         },
         {
           "de": "ZUR VIERTEN,",
@@ -5955,12 +6183,14 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "[VON DIESER]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 20
         },
         {
           "de": "ZUR FÜNFTEN,",
@@ -5971,12 +6201,14 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "[VON DIESER]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 21
         },
         {
           "de": "ZUR SECHSTEN",
@@ -5993,12 +6225,14 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "[VON DIESER]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 22
         },
         {
           "de": "ZUR SIEBENTEN",
@@ -6021,7 +6255,8 @@
         {
           "de": "[EBENSO]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 23
         },
         {
           "de": "ZURÜCK,",
@@ -6032,7 +6267,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "WIRD",
@@ -6043,7 +6279,8 @@
         {
           "de": "[JEDES MAL]",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 24
         },
         {
           "de": "EINE",
@@ -6122,7 +6359,8 @@
         {
           "de": "[PAAR],",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 37
         },
         {
           "de": "DIE VIERTE",
@@ -6175,17 +6413,20 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 54
         },
         {
           "de": "[ABERMALS]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 54
         },
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "FORTFLIEGT",
@@ -6202,7 +6443,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 56
         },
         {
           "de": "WIRD",
@@ -6213,7 +6455,8 @@
         {
           "de": "[WIEDERUM JEDES MAL]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 56
         },
         {
           "de": "EINE",
@@ -6248,7 +6491,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 61
         },
         {
           "de": "DIE DRITTE",
@@ -6297,7 +6541,8 @@
         {
           "de": "[PAAR],",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 69
         },
         {
           "de": "DIE SECHSTE",
@@ -6314,7 +6559,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 74
         },
         {
           "de": "DIE SIEBENTE",
@@ -6331,17 +6577,20 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 78
         },
         {
           "de": "[ABERMALS]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 78
         },
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 78
         },
         {
           "de": "FORTFLIEGT",
@@ -6358,7 +6607,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 80
         },
         {
           "de": "WIRD",
@@ -6369,7 +6619,8 @@
         {
           "de": "[WIEDERUM JEDES MAL]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 80
         },
         {
           "de": "EINE",
@@ -6404,7 +6655,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 85
         },
         {
           "de": "DIE FÜNFTE",
@@ -6435,7 +6687,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 90
         },
         {
           "de": "DIE SIEBENTE",
@@ -6458,7 +6711,8 @@
         {
           "de": "[PAARE];",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 93
         },
         {
           "de": "UND",
@@ -6469,7 +6723,8 @@
         {
           "de": "<folio>Col.b</folio>",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "MANCHE",
@@ -6498,7 +6753,8 @@
         {
           "de": "[DADURCH]",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 98
         },
         {
           "de": "KEINEN",
@@ -6527,7 +6783,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 101
         },
         {
           "de": "VON",
@@ -6637,7 +6894,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 1
         },
         {
           "de": "ein Paar",
@@ -6666,12 +6924,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 4
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "fliegt",
@@ -6688,7 +6948,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "unter das bereits gesonderte",
@@ -6699,12 +6960,14 @@
         {
           "de": "Paar,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 6
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "kann man",
@@ -6739,12 +7002,14 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 10
         },
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "wieder zurückgeflogen",
@@ -6779,12 +7044,14 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "[zu dem noch nicht gesonderten]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "geflogen,",
@@ -6847,7 +7114,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 0
         },
         {
           "de": "EINEM",
@@ -6882,7 +7150,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 4
         },
         {
           "de": "VOM UNBEZEICHNETEN",
@@ -6905,7 +7174,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "HOLE MAN",
@@ -6934,7 +7204,8 @@
         {
           "de": "[EINE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "ZURÜCKGEFLOGEN,",
@@ -6963,7 +7234,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "VON",
@@ -6980,7 +7252,8 @@
         {
           "de": "[ZU DEN ANDEREN]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "GEFLOGEN,",
@@ -7037,7 +7310,8 @@
         {
           "de": "Sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 1
         },
         {
           "de": "auf der einen Seite",
@@ -7084,12 +7358,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 6
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "fliegt",
@@ -7124,7 +7400,8 @@
         {
           "de": "hierhin",
           "he": [],
-          "note": "Die deutsche Fassung erläutert den Ort."
+          "note": "Die deutsche Fassung erläutert den Ort.",
+          "displayAt": 11
         },
         {
           "de": "und eine",
@@ -7135,12 +7412,14 @@
         {
           "de": "dorthin,",
           "he": [],
-          "note": "Die deutsche Fassung erläutert den Ort."
+          "note": "Die deutsche Fassung erläutert den Ort.",
+          "displayAt": 13
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "entsteht",
@@ -7151,7 +7430,8 @@
         {
           "de": "dadurch",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 15
         },
         {
           "de": "gar",
@@ -7186,7 +7466,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 18
         },
         {
           "de": "die,",
@@ -7265,7 +7546,8 @@
         {
           "de": "sein soll.",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 29
         },
         {
           "de": "Fliegt wieder",
@@ -7276,7 +7558,8 @@
         {
           "de": "[je eine]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "nach der Mitte",
@@ -7317,7 +7600,8 @@
         {
           "de": "auf der einen Seite",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 34
         },
         {
           "de": "werden",
@@ -7328,7 +7612,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 36
         },
         {
           "de": "Sündopfer",
@@ -7351,12 +7636,14 @@
         {
           "de": "auf der anderen",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 37
         },
         {
           "de": "als",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 39
         },
         {
           "de": "Ganzopfer.",
@@ -7373,7 +7660,8 @@
         {
           "de": "[je eine]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "zurück,",
@@ -7396,7 +7684,8 @@
         {
           "de": "Tauben",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "aus",
@@ -7533,7 +7822,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 63
         },
         {
           "de": "ihr Sündopfer",
@@ -7574,7 +7864,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 68
         },
         {
           "de": "muss sie",
@@ -7591,7 +7882,8 @@
         {
           "de": "als",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 70
         },
         {
           "de": "Ganzopfer",
@@ -7614,7 +7906,8 @@
         {
           "de": "hat sie als ihr Ganzopfer eine Turteltaube",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug."
+          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug.",
+          "displayAt": null
         },
         {
           "de": "und als ihr Sündopfer",
@@ -7646,17 +7939,20 @@
         {
           "de": "gebracht,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": null
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": null
         },
         {
           "de": "muss sie nochmals als Ganzopfer eine junge Taube bringen;",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug."
+          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug.",
+          "displayAt": null
         },
         {
           "de": "Ben",
@@ -7697,12 +7993,14 @@
         {
           "de": "Opfer,",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 80
         },
         {
           "de": "das sie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 80
         },
         {
           "de": "zuerst",
@@ -7713,7 +8011,8 @@
         {
           "de": "bestimmt hat.",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 80
         },
         {
           "de": "Hat",
@@ -7748,7 +8047,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 85
         },
         {
           "de": "müssen",
@@ -7777,7 +8077,8 @@
         {
           "de": "hat sie",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug."
+          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug.",
+          "displayAt": 88
         },
         {
           "de": "ihr Ganzopfer",
@@ -7788,7 +8089,8 @@
         {
           "de": "gebracht",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug."
+          "note": "Die deutsche Fassung ergänzt bzw. wiederholt den vorausgesetzten Fall oder den ergänzenden Vollzug.",
+          "displayAt": 88
         },
         {
           "de": "und ist gestorben,",
@@ -7799,7 +8101,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 91
         },
         {
           "de": "haben",
@@ -7876,7 +8179,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "DAS SÜNDOPFER",
@@ -7911,7 +8215,8 @@
         {
           "de": "[PAAR]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 4
         },
         {
           "de": "IN DER MITTE",
@@ -7922,17 +8227,20 @@
         {
           "de": "SICH BEFINDET,",
           "he": [],
-          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder."
+          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder.",
+          "displayAt": 5
         },
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 6
         },
         {
           "de": "[SIE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "AUS",
@@ -7967,7 +8275,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung erläutert den Ort."
+          "note": "Die deutsche Fassung erläutert den Ort.",
+          "displayAt": 11
         },
         {
           "de": "UND EINE",
@@ -7978,12 +8287,14 @@
         {
           "de": "DORT,",
           "he": [],
-          "note": "Die deutsche Fassung erläutert den Ort."
+          "note": "Die deutsche Fassung erläutert den Ort.",
+          "displayAt": 13
         },
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "IST",
@@ -8050,7 +8361,8 @@
         {
           "de": "SEI",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 24
         },
         {
           "de": "SÜNDOPFER,",
@@ -8085,7 +8397,8 @@
         {
           "de": "SEI",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 29
         },
         {
           "de": "BRANDOPFER.",
@@ -8102,7 +8415,8 @@
         {
           "de": "[SIE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "NACH DER MITTE",
@@ -8119,7 +8433,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 33
         },
         {
           "de": "SIND",
@@ -8142,7 +8457,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 34
         },
         {
           "de": "DIE ANDEREN",
@@ -8159,12 +8475,14 @@
         {
           "de": "[EINE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 36
         },
         {
           "de": "SÜNDOPFER",
@@ -8181,7 +8499,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein."
+          "note": "„Als“ führt in der deutschen Nominalfügung die Bestimmung der Opferart ein.",
+          "displayAt": 39
         },
         {
           "de": "BRANDOPFER",
@@ -8204,7 +8523,8 @@
         {
           "de": "[EINE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "ZURÜCK,",
@@ -8221,7 +8541,8 @@
         {
           "de": "[EINE]",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "AUS",
@@ -8342,7 +8663,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 62
         },
         {
           "de": "EINE FRAU",
@@ -8353,7 +8675,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 63
         },
         {
           "de": "SÜNDOPFER",
@@ -8394,7 +8717,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 68
         },
         {
           "de": "MUSS SIE",
@@ -8417,7 +8741,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 70
         },
         {
           "de": "BRANDOPFER",
@@ -8434,7 +8759,8 @@
         {
           "de": "WENN ALS BRANDOPFER EINE TURTELTAUBE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": null
         },
         {
           "de": "UND ALS SÜNDOPFER",
@@ -8466,12 +8792,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": null
         },
         {
           "de": "MUSS SIE ABERMALS EINE JUNGE TAUBE ALS BRANDOPFER BRINGEN.",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": null
         },
         {
           "de": "BEN",
@@ -8512,7 +8840,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 82
         },
         {
           "de": "EINE FRAU",
@@ -8541,7 +8870,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 85
         },
         {
           "de": "MÜSSEN",
@@ -8552,7 +8882,8 @@
         {
           "de": "IHRE",
           "he": [],
-          "note": "Das deutsche Possessiv „ihre“ benennt die Zugehörigkeit ausdrücklich. היורשין bezeichnet nur die Erben."
+          "note": "Das deutsche Possessiv „ihre“ benennt die Zugehörigkeit ausdrücklich. היורשין bezeichnet nur die Erben.",
+          "displayAt": 86
         },
         {
           "de": "ERBEN",
@@ -8575,7 +8906,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 88
         },
         {
           "de": "IHR BRANDOPFER,",
@@ -8592,7 +8924,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 91
         },
         {
           "de": "BRAUCHEN",
@@ -8603,7 +8936,8 @@
         {
           "de": "IHRE",
           "he": [],
-          "note": "Das deutsche Possessiv „ihre“ benennt die Zugehörigkeit ausdrücklich. היורשין bezeichnet nur die Erben."
+          "note": "Das deutsche Possessiv „ihre“ benennt die Zugehörigkeit ausdrücklich. היורשין bezeichnet nur die Erben.",
+          "displayAt": 92
         },
         {
           "de": "ERBEN",
@@ -8705,7 +9039,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 4
         },
         {
           "de": "der Priester",
@@ -8752,17 +9087,20 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 9
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 9
         },
         {
           "de": "eines",
@@ -8791,7 +9129,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 13
         },
         {
           "de": "zwei",
@@ -8820,7 +9159,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 17
         },
         {
           "de": "drei",
@@ -8837,7 +9177,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 19
         },
         {
           "de": "drei",
@@ -8854,17 +9195,20 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "ist,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 25
         },
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 21
         },
         {
           "de": "er",
@@ -8917,7 +9261,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 28
         },
         {
           "de": "alle",
@@ -8958,7 +9303,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 34
         },
         {
           "de": "die Hälfte",
@@ -8993,7 +9339,8 @@
         {
           "de": "dargebrachten",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 39
         },
         {
           "de": "die Hälfte",
@@ -9099,7 +9446,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 3
         },
         {
           "de": "VON DEM FALLE,",
@@ -9110,7 +9458,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 4
         },
         {
           "de": "DER PRIESTER",
@@ -9121,7 +9470,8 @@
         {
           "de": "DARUM",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 4
         },
         {
           "de": "FRAGT,",
@@ -9132,7 +9482,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "ABER",
@@ -9155,7 +9506,8 @@
         {
           "de": "DARUM",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 8
         },
         {
           "de": "FRAGT,",
@@ -9166,12 +9518,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 9
         },
         {
           "de": "ES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "EIN",
@@ -9182,7 +9536,8 @@
         {
           "de": "[PAAR]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 9
         },
         {
           "de": "VON DIESER",
@@ -9205,12 +9560,14 @@
         {
           "de": "IST,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 9
         },
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 13
         },
         {
           "de": "ZWEI",
@@ -9239,7 +9596,8 @@
         {
           "de": "ODER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 17
         },
         {
           "de": "DREI",
@@ -9256,7 +9614,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 19
         },
         {
           "de": "DREI",
@@ -9273,17 +9632,20 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "IST,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 25
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 21
         },
         {
           "de": "ER",
@@ -9336,7 +9698,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 28
         },
         {
           "de": "ALLE",
@@ -9377,12 +9740,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 34
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 34
         },
         {
           "de": "DIE HÄLFTE",
@@ -9506,7 +9871,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "eines",
@@ -9571,22 +9937,26 @@
         {
           "de": "waren,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 9
         },
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "ist,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "er",
@@ -9621,7 +9991,8 @@
         {
           "de": "tauglich",
           "he": [],
-          "note": "Kaufmann nennt nach dem ersten „Hälfte“ kein כשר. Den positiven Befund führt die deutsche Ausgabe aus."
+          "note": "Kaufmann nennt nach dem ersten „Hälfte“ kein כשר. Den positiven Befund führt die deutsche Ausgabe aus.",
+          "displayAt": 13
         },
         {
           "de": "und die Hälfte",
@@ -9638,12 +10009,14 @@
         {
           "de": "wenn alle unten, die Hälfte tauglich und die Hälfte untauglich,",
           "he": [],
-          "note": "Die Wiederholung des ganzen Falls für die Darbringung unten fehlt bei Kaufmann zwischen dem ersten Halbierungsurteil und der geteilten Darbringung."
+          "note": "Die Wiederholung des ganzen Falls für die Darbringung unten fehlt bei Kaufmann zwischen dem ersten Halbierungsurteil und der geteilten Darbringung.",
+          "displayAt": null
         },
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "die Hälfte",
@@ -9690,7 +10063,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 23
         },
         {
           "de": "die Regel:",
@@ -9701,7 +10075,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 25
         },
         {
           "de": "die Taubenpaare",
@@ -9754,7 +10129,8 @@
         {
           "de": "ein Teil",
           "he": [],
-          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“."
+          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“.",
+          "displayAt": 35
         },
         {
           "de": "nach oben",
@@ -9771,7 +10147,8 @@
         {
           "de": "ein Teil",
           "he": [],
-          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“."
+          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“.",
+          "displayAt": 36
         },
         {
           "de": "nach unten",
@@ -9788,7 +10165,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 38
         },
         {
           "de": "immer",
@@ -9823,7 +10201,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 41
         },
         {
           "de": "die Taubenpaare",
@@ -9888,7 +10267,8 @@
         {
           "de": "ein Teil",
           "he": [],
-          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“."
+          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“.",
+          "displayAt": 53
         },
         {
           "de": "nach oben",
@@ -9905,7 +10285,8 @@
         {
           "de": "ein Teil",
           "he": [],
-          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“."
+          "note": "Die Ausgabe erläutert die Verteilung mit „ein Teil“.",
+          "displayAt": 55
         },
         {
           "de": "nach unten",
@@ -9922,12 +10303,14 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 57
         },
         {
           "de": "immer",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 57
         },
         {
           "de": "der grössere Teil",
@@ -9994,7 +10377,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "EINES",
@@ -10059,17 +10443,20 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "IST,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "ER",
@@ -10104,7 +10491,8 @@
         {
           "de": "TAUGLICH",
           "he": [],
-          "note": "Das positive Urteil „tauglich“ ist im Kaufmann-Text nach dem ersten „Hälfte“ elliptisch."
+          "note": "Das positive Urteil „tauglich“ ist im Kaufmann-Text nach dem ersten „Hälfte“ elliptisch.",
+          "displayAt": 13
         },
         {
           "de": "UND DIE HÄLFTE",
@@ -10121,17 +10509,20 @@
         {
           "de": "WENN ALLE UNTEN, DIE HÄLFTE TAUGLICH UND DIE HÄLFTE UNTAUGLICH,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den entsprechenden Fall für die Darbringung unten. Diese Satzfolge fehlt bei Kaufmann."
+          "note": "Die Ausgabe wiederholt den entsprechenden Fall für die Darbringung unten. Diese Satzfolge fehlt bei Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 16
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "DIE HÄLFTE",
@@ -10184,12 +10575,14 @@
         {
           "de": "IST:",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 23
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 25
         },
         {
           "de": "DU",
@@ -10206,7 +10599,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 28
         },
         {
           "de": "TEILEN",
@@ -10271,12 +10665,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 38
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 38
         },
         {
           "de": "DIE HÄLFTE",
@@ -10305,12 +10701,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 41
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 41
         },
         {
           "de": "DU",
@@ -10333,7 +10731,8 @@
         {
           "de": "ANDERS",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 45
         },
         {
           "de": "TEILEN",
@@ -10404,12 +10803,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 57
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 57
         },
         {
           "de": "DIE MEHRHEIT",
@@ -10470,7 +10871,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "die eine",
@@ -10505,12 +10907,14 @@
         {
           "de": "hatte,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 3
         },
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 4
         },
         {
           "de": "er",
@@ -10539,7 +10943,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 8
         },
         {
           "de": "die Hälfte",
@@ -10568,7 +10973,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "alle",
@@ -10585,7 +10991,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 14
         },
         {
           "de": "die Hälfte",
@@ -10614,7 +11021,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 17
         },
         {
           "de": "die Hälfte",
@@ -10643,7 +11051,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 22
         },
         {
           "de": "beide",
@@ -10672,7 +11081,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "die Sündopfer",
@@ -10729,7 +11139,8 @@
         {
           "de": "GEHÖREN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 1
         },
         {
           "de": "DIE SÜNDOPFER",
@@ -10758,17 +11169,20 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "IST,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 8
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 4
         },
         {
           "de": "ER",
@@ -10821,7 +11235,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "ALLE",
@@ -10862,12 +11277,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 17
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 17
         },
         {
           "de": "DIE HÄLFTE",
@@ -10978,12 +11395,14 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 0
         },
         {
           "de": "ein Sündopfer-",
@@ -11000,12 +11419,14 @@
         {
           "de": "war",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 1
         },
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 2
         },
         {
           "de": "ein noch nicht gesondertes",
@@ -11016,7 +11437,8 @@
         {
           "de": "Paar",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 2
         },
         {
           "de": "und ein gesondertes,",
@@ -11027,7 +11449,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 4
         },
         {
           "de": "er",
@@ -11056,7 +11479,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 8
         },
         {
           "de": "die Hälfte",
@@ -11085,7 +11509,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "alle",
@@ -11102,7 +11527,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 14
         },
         {
           "de": "die Hälfte",
@@ -11131,7 +11557,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 17
         },
         {
           "de": "die Hälfte",
@@ -11160,7 +11587,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 22
         },
         {
           "de": "nur",
@@ -11179,7 +11607,8 @@
         {
           "de": "Paar",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 24
         },
         {
           "de": "tauglich,",
@@ -11242,12 +11671,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 0
         },
         {
           "de": "ES",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 0
         },
         {
           "de": "EIN SÜNDOPFER,",
@@ -11270,7 +11701,8 @@
         {
           "de": "[PAAR]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 2
         },
         {
           "de": "UND EIN BEZEICHNETES",
@@ -11281,12 +11713,14 @@
         {
           "de": "[PAAR]SIND,",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 3
         },
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 4
         },
         {
           "de": "ER",
@@ -11315,12 +11749,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 8
         },
         {
           "de": "DIE HÄLFTE",
@@ -11349,7 +11785,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "ALLE",
@@ -11366,12 +11803,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 14
         },
         {
           "de": "DIE HÄLFTE",
@@ -11400,12 +11839,14 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 17
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 17
         },
         {
           "de": "DIE HÄLFTE",
@@ -11434,12 +11875,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 22
         },
         {
           "de": "NUR",
@@ -11510,7 +11953,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "Sündopfertiere",
@@ -11533,12 +11977,14 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 4
         },
         {
           "de": "davon",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 6
         },
         {
           "de": "nur",
@@ -11563,7 +12009,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 6
         },
         {
           "de": "Sündopfertiere",
@@ -11580,7 +12027,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "Pflichtopfer",
@@ -11603,7 +12051,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "die Hälfte",
@@ -11632,7 +12081,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 17
         },
         {
           "de": "Sündopfertiere",
@@ -11655,7 +12105,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 21
         },
         {
           "de": "die",
@@ -11678,7 +12129,8 @@
         {
           "de": "[Tauben]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 19
         },
         {
           "de": "tauglich.",
@@ -11695,7 +12147,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 24
         },
         {
           "de": "Ganzopfertiere",
@@ -11718,7 +12171,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 27
         },
         {
           "de": "nur",
@@ -11743,7 +12197,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 29
         },
         {
           "de": "Ganzopfertiere",
@@ -11760,7 +12215,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 33
         },
         {
           "de": "Pflichtopfer",
@@ -11783,7 +12239,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 36
         },
         {
           "de": "die Hälfte",
@@ -11812,7 +12269,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 40
         },
         {
           "de": "Ganzopfertiere",
@@ -11835,7 +12293,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 44
         },
         {
           "de": "die",
@@ -11858,7 +12317,8 @@
         {
           "de": "[Tauben]",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 42
         },
         {
           "de": "tauglich,",
@@ -11917,12 +12377,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 4
         },
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 4
         },
         {
           "de": "NUR",
@@ -11947,7 +12409,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 6
         },
         {
           "de": "SÜNDOPFER",
@@ -11964,12 +12427,14 @@
         {
           "de": "SLND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 10
         },
         {
           "de": "<folio>Col.b</folio>",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "DIE",
@@ -12000,12 +12465,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 13
         },
         {
           "de": "DIE HÄLFTE",
@@ -12036,7 +12503,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 17
         },
         {
           "de": "DIE SÜNDOPFER",
@@ -12059,12 +12527,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 21
         },
         {
           "de": "DIE",
@@ -12099,12 +12569,14 @@
         {
           "de": "SIND,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 27
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 24
         },
         {
           "de": "BRANDOPFER",
@@ -12147,7 +12619,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 29
         },
         {
           "de": "BRANDOPFER",
@@ -12164,7 +12637,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 33
         },
         {
           "de": "DIE PFLICHTOPFER",
@@ -12187,12 +12661,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 36
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 36
         },
         {
           "de": "DIE HÄLFTE",
@@ -12221,7 +12697,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 40
         },
         {
           "de": "DIE BRANDOPFER",
@@ -12244,12 +12721,14 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 44
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 44
         },
         {
           "de": "DIE",
@@ -12338,7 +12817,8 @@
         {
           "de": "darzubringen,",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 4
         },
         {
           "de": "wenn ich",
@@ -12361,7 +12841,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 7
         },
         {
           "de": "sie hat",
@@ -12372,7 +12853,8 @@
         {
           "de": "nun",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "einen Knaben",
@@ -12389,7 +12871,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "muss sie",
@@ -12472,7 +12955,8 @@
         {
           "de": "nun",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "drei",
@@ -12525,7 +13009,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 26
         },
         {
           "de": "nicht",
@@ -12596,7 +13081,8 @@
         {
           "de": "vorher",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "zu fragen",
@@ -12611,7 +13097,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "muss sie",
@@ -12668,12 +13155,14 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 44
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "von",
@@ -12696,7 +13185,8 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 44
         },
         {
           "de": ",",
@@ -12705,12 +13195,14 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 46
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 46
         },
         {
           "de": "von zwei",
@@ -12731,7 +13223,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 48
         },
         {
           "de": "muss sie",
@@ -12742,7 +13235,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 49
         },
         {
           "de": "zwei",
@@ -12753,7 +13247,8 @@
         {
           "de": "Tauben",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 49
         },
         {
           "de": "bringen",
@@ -12774,7 +13269,8 @@
         {
           "de": "das für",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 51
         },
         {
           "de": "ihr Gelübde",
@@ -12785,7 +13281,8 @@
         {
           "de": "dargebrachte Opfer",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 51
         },
         {
           "de": "als solches ausdrücklich bezeichnet",
@@ -12800,7 +13297,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "muss sie",
@@ -12835,12 +13333,14 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 57
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "von",
@@ -12863,7 +13363,8 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 57
         },
         {
           "de": ",",
@@ -12872,12 +13373,14 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 59
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 59
         },
         {
           "de": "von zwei",
@@ -12894,7 +13397,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 61
         },
         {
           "de": "muss sie",
@@ -12905,7 +13409,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 62
         },
         {
           "de": "vier",
@@ -12948,7 +13453,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 65
         },
         {
           "de": "muss sie",
@@ -12983,12 +13489,14 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 70
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 70
         },
         {
           "de": "von",
@@ -13011,7 +13519,8 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 70
         },
         {
           "de": ",",
@@ -13020,12 +13529,14 @@
         {
           "de": "waren",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 72
         },
         {
           "de": "sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 72
         },
         {
           "de": "von zwei",
@@ -13042,7 +13553,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 74
         },
         {
           "de": "muss sie",
@@ -13053,7 +13565,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 75
         },
         {
           "de": "sechs",
@@ -13098,7 +13611,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 79
         },
         {
           "de": "lässt sich",
@@ -13109,7 +13623,8 @@
         {
           "de": "jetzt",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 79
         },
         {
           "de": "nicht",
@@ -13120,7 +13635,8 @@
         {
           "de": "mehr",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 79
         },
         {
           "de": "feststellen,",
@@ -13143,7 +13659,8 @@
         {
           "de": "ihm",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 81
         },
         {
           "de": "übergeben hat",
@@ -13158,7 +13675,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 82
         },
         {
           "de": "der Priester",
@@ -13181,7 +13699,8 @@
         {
           "de": "sie",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 84
         },
         {
           "de": "dargebracht",
@@ -13204,7 +13723,8 @@
         {
           "de": "jetzt",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 86
         },
         {
           "de": "nicht",
@@ -13215,7 +13735,8 @@
         {
           "de": "mehr,",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 86
         },
         {
           "de": "wie",
@@ -13232,7 +13753,8 @@
         {
           "de": "sie",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 88
         },
         {
           "de": "dargebracht hat",
@@ -13247,7 +13769,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 89
         },
         {
           "de": "muss sie",
@@ -13352,7 +13875,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 104
         },
         {
           "de": "sagte",
@@ -13381,7 +13905,8 @@
         {
           "de": "lässt sich",
           "he": [],
-          "note": "Die Anwendung des Spruches ist die deutsche Umschreibung der Gleichsetzung זה הוא שאמרו."
+          "note": "Die Anwendung des Spruches ist die deutsche Umschreibung der Gleichsetzung זה הוא שאמרו.",
+          "displayAt": 109
         },
         {
           "de": "der Ausspruch",
@@ -13392,7 +13917,8 @@
         {
           "de": "an wenden:",
           "he": [],
-          "note": "Die Anwendung des Spruches ist die deutsche Umschreibung der Gleichsetzung זה הוא שאמרו."
+          "note": "Die Anwendung des Spruches ist die deutsche Umschreibung der Gleichsetzung זה הוא שאמרו.",
+          "displayAt": 109
         },
         {
           "de": "So lange es",
@@ -13409,7 +13935,8 @@
         {
           "de": "hat",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 112
         },
         {
           "de": "es",
@@ -13420,7 +13947,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 113
         },
         {
           "de": "eine",
@@ -13437,7 +13965,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 114
         },
         {
           "de": "wenn es",
@@ -13454,7 +13983,8 @@
         {
           "de": "hat sich",
           "he": [],
-          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder."
+          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder.",
+          "displayAt": 117
         },
         {
           "de": "seine Stimme",
@@ -13477,7 +14007,8 @@
         {
           "de": "hat sich",
           "he": [],
-          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder."
+          "note": "Die Ausgabe gibt den hier vorausgesetzten Zustand durch ein eigenes deutsches Verb wieder.",
+          "displayAt": 120
         },
         {
           "de": "seine Stimme",
@@ -13494,7 +14025,8 @@
         {
           "de": "Aus",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 122
         },
         {
           "de": "seinen",
@@ -13517,7 +14049,8 @@
         {
           "de": "werden",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 124
         },
         {
           "de": "zwei",
@@ -13534,7 +14067,8 @@
         {
           "de": "aus",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 126
         },
         {
           "de": "seinen",
@@ -13599,7 +14133,8 @@
         {
           "de": "seine",
           "he": [],
-          "note": "Das deutsche Possessiv führt den Bezug von „seine Eingeweide“ fort. בני מיעיים selbst hat hier kein Possessivsuffix."
+          "note": "Das deutsche Possessiv führt den Bezug von „seine Eingeweide“ fort. בני מיעיים selbst hat hier kein Possessivsuffix.",
+          "displayAt": 134
         },
         {
           "de": "Därme",
@@ -13624,7 +14159,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 137
         },
         {
           "de": "einige",
@@ -13635,7 +14171,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 138
         },
         {
           "de": "hinzufügen,",
@@ -13658,7 +14195,8 @@
         {
           "de": "zu den himmelblauen Quasten.",
           "he": [],
-          "note": "Die Verwendung der Wolle für die himmelblauen Quasten ist im Kaufmann-Text nach צימרו nicht ausgeführt."
+          "note": "Die Verwendung der Wolle für die himmelblauen Quasten ist im Kaufmann-Text nach צימרו nicht ausgeführt.",
+          "displayAt": 139
         },
         {
           "de": "R.",
@@ -13739,7 +14277,8 @@
         {
           "de": "desto",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 153
         },
         {
           "de": "verworrener",
@@ -13816,7 +14355,8 @@
         {
           "de": "bei",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 163
         },
         {
           "de": "der Tora kundigen",
@@ -13833,7 +14373,8 @@
         {
           "de": "ist es nicht so, sondern",
           "he": [],
-          "note": "Die Überleitung „ist es nicht so, sondern“ ist in der deutschen Fassung ausdrücklich ergänzt."
+          "note": "Die Überleitung „ist es nicht so, sondern“ ist in der deutschen Fassung ausdrücklich ergänzt.",
+          "displayAt": 162
         },
         {
           "de": "je",
@@ -13864,7 +14405,8 @@
         {
           "de": "desto",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 170
         },
         {
           "de": "gesetzter werden",
@@ -13899,7 +14441,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 174
         },
         {
           "de": "Weisheit",
@@ -13922,7 +14465,8 @@
         {
           "de": "gewährt",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 177
         },
         {
           "de": "Einsicht.",
@@ -13968,7 +14512,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "EINE FRAU",
@@ -14011,7 +14556,8 @@
         {
           "de": "[DARZUBRINGEN],",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 4
         },
         {
           "de": "FALLS SIE",
@@ -14034,7 +14580,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 7
         },
         {
           "de": "EINEN KNABEN",
@@ -14051,7 +14598,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "BRINGE SIE",
@@ -14110,7 +14658,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "MUSS",
@@ -14233,7 +14782,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 37
         },
         {
           "de": "MUSS SIE",
@@ -14286,12 +14836,14 @@
         {
           "de": "DIES WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 44
         },
         {
           "de": "SIE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 44
         },
         {
           "de": "VON",
@@ -14315,12 +14867,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 46
         },
         {
           "de": "ABER",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 46
         },
         {
           "de": "VON ZWEI",
@@ -14337,7 +14891,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 48
         },
         {
           "de": "MUSS SIE",
@@ -14348,7 +14903,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 49
         },
         {
           "de": "ZWEI",
@@ -14377,7 +14933,8 @@
         {
           "de": "[PAAR]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 51
         },
         {
           "de": "BEZEICHNET,",
@@ -14388,7 +14945,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "MUSS SIE",
@@ -14423,12 +14981,14 @@
         {
           "de": "DIES WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 57
         },
         {
           "de": "SIE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "VON",
@@ -14451,17 +15011,20 @@
         {
           "de": "WAREN,",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 57
         },
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 59
         },
         {
           "de": "ABER",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 59
         },
         {
           "de": "VON ZWEI",
@@ -14478,7 +15041,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 61
         },
         {
           "de": "MUSS SIE",
@@ -14489,7 +15053,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 62
         },
         {
           "de": "VIER",
@@ -14524,7 +15089,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 65
         },
         {
           "de": "MUSS SIE",
@@ -14559,7 +15125,8 @@
         {
           "de": "DIES WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 70
         },
         {
           "de": "VON",
@@ -14582,12 +15149,14 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 72
         },
         {
           "de": "ABER",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 72
         },
         {
           "de": "VON ZWEI",
@@ -14604,7 +15173,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 74
         },
         {
           "de": "MUSS SIE",
@@ -14615,7 +15185,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 75
         },
         {
           "de": "SECHSBRINGEN.",
@@ -14628,7 +15199,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 76
         },
         {
           "de": "SIE SIE",
@@ -14671,7 +15243,8 @@
         {
           "de": "IHM",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 81
         },
         {
           "de": "GEGEBEN HAT,",
@@ -14682,7 +15255,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 82
         },
         {
           "de": "DER PRIESTER",
@@ -14705,7 +15279,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 84
         },
         {
           "de": "HERGERICHTET HAT,",
@@ -14740,7 +15315,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 88
         },
         {
           "de": "HERGERICHTETHAT,",
@@ -14751,7 +15327,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 89
         },
         {
           "de": "MUSS SIE",
@@ -14892,7 +15469,8 @@
         {
           "de": "<folio>Fol.25</folio>",
           "he": [],
-          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung."
+          "note": "Die originale Ausgabe führt hier eine Folio- oder Spaltenangabe im Haupttext. Sie gehört zur Paginierung.",
+          "displayAt": null
         },
         {
           "de": "SIE GESAGT HABEN:",
@@ -14909,7 +15487,8 @@
         {
           "de": "HAT",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 112
         },
         {
           "de": "EREINE",
@@ -14934,7 +15513,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 117
         },
         {
           "de": "SEINE STIMME",
@@ -14957,7 +15537,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 120
         },
         {
           "de": "SEINE STIMME",
@@ -14992,7 +15573,8 @@
         {
           "de": "GEBEN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 124
         },
         {
           "de": "ZWEI",
@@ -15027,7 +15609,8 @@
         {
           "de": "GEBEN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 128
         },
         {
           "de": "ZWEI",
@@ -15050,7 +15633,8 @@
         {
           "de": "GIBT",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 130
         },
         {
           "de": "EINE PAUKE,",
@@ -15067,7 +15651,8 @@
         {
           "de": "GEBEN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 132
         },
         {
           "de": "EINEN PSALTER",
@@ -15085,7 +15670,8 @@
         {
           "de": "SEINE",
           "he": [],
-          "note": "Das deutsche Possessiv führt den Bezug von „seine Eingeweide“ fort. בני מיעיים selbst hat hier kein Possessivsuffix."
+          "note": "Das deutsche Possessiv führt den Bezug von „seine Eingeweide“ fort. בני מיעיים selbst hat hier kein Possessivsuffix.",
+          "displayAt": 134
         },
         {
           "de": "DÜNNDÄRME",
@@ -15098,7 +15684,8 @@
         {
           "de": "GEBEN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 135
         },
         {
           "de": "EINE HARFE.",
@@ -15134,7 +15721,8 @@
         {
           "de": "GIBT PURPURFÄDEN.",
           "he": [],
-          "note": "Goldschmidt fügt nach der Wolle die Verwendung für Purpurfäden hinzu. Kaufmann endet hier mit צימרו."
+          "note": "Goldschmidt fügt nach der Wolle die Verwendung für Purpurfäden hinzu. Kaufmann endet hier mit צימרו.",
+          "displayAt": 139
         },
         {
           "de": "R.",
@@ -15169,7 +15757,8 @@
         {
           "de": "BEI",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 145
         },
         {
           "de": "GREISEN",
@@ -15226,7 +15815,8 @@
         {
           "de": "DESTO",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 153
         },
         {
           "de": "WIRRER,",
@@ -15293,7 +15883,8 @@
         {
           "de": "ANDERS",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Gegensatz durch „anders“."
+          "note": "Die deutsche Ausgabe ergänzt den Gegensatz durch „anders“.",
+          "displayAt": 162
         },
         {
           "de": "ABER",
@@ -15342,7 +15933,8 @@
         {
           "de": "DESTO",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 170
         },
         {
           "de": "GESETZTER WIRD",
@@ -15379,7 +15971,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 174
         },
         {
           "de": "Weisheit",

@@ -766,7 +766,8 @@
         {
           "de": "Ebenso",
           "he": [],
-          "note": "an Stelle der Wiederaufnahme aus dem vorhergehenden Fall."
+          "note": "an Stelle der Wiederaufnahme aus dem vorhergehenden Fall.",
+          "displayAt": 44
         },
         {
           "de": "muß",
@@ -904,7 +905,9 @@
         {
           "de": "2.",
           "he": [],
-          "note": "Deutsche Gliederungsziffer ohne hebräische Entsprechung."
+          "note": "Deutsche Gliederungsziffer ohne hebräische Entsprechung.",
+          "displayAt": null,
+          "heRef": "1:2"
         },
         {
           "heRef": "1:2",
@@ -2442,7 +2445,8 @@
         {
           "de": "iii,1",
           "he": [],
-          "note": "Deutsche Gliederungsziffer ohne hebräische Entsprechung."
+          "note": "Deutsche Gliederungsziffer ohne hebräische Entsprechung.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [],
@@ -2752,7 +2756,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 17
         },
         {
           "de": "jemand",
@@ -2837,7 +2842,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 32
         },
         {
           "de": "wird er,",
@@ -3179,7 +3185,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "IST ER",
@@ -4041,7 +4048,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel."
+          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel.",
+          "displayAt": 45
         },
         {
           "de": "diese",
@@ -4965,7 +4973,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 13
         },
         {
           "de": "kann er,",
@@ -5000,10 +5009,17 @@
           "note": "Die hebräische Wiederholung „zurücktreten wollen ... kann zurücktreten“ teilt sich deutsch ein einziges Vollverb."
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             14
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -5032,7 +5048,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel."
+          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel.",
+          "displayAt": 19
         },
         {
           "de": "bei",
@@ -5198,7 +5215,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 41
         },
         {
           "de": "ist er dazu berechtigt;",
@@ -5250,7 +5268,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 48
         },
         {
           "de": "sagte er",
@@ -5338,7 +5357,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 62
         },
         {
           "de": "sagten sie",
@@ -5373,7 +5393,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 67
         },
         {
           "de": "jemand sagt:",
@@ -5445,7 +5466,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 78
         },
         {
           "de": "übergebe man ihn",
@@ -5474,7 +5496,8 @@
         {
           "de": "(Sagt er aber):",
           "he": [],
-          "note": "Der neue direkte Auftrag ist im K ohne Redeeinleitung angeschlossen."
+          "note": "Der neue direkte Auftrag ist im K ohne Redeeinleitung angeschlossen.",
+          "displayAt": 81
         },
         {
           "de": "„Gebt",
@@ -5509,7 +5532,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 86
         },
         {
           "de": "übergebe man sie",
@@ -5956,7 +5980,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 13
         },
         {
           "de": "KANN ER,",
@@ -6182,7 +6207,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 41
         },
         {
           "de": "DARF ER DIES,",
@@ -6227,7 +6253,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 47
         },
         {
           "de": "DARF ER DIES",
@@ -6944,7 +6971,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 30
         },
         {
           "de": "ist er ungiltig.",
@@ -6955,7 +6983,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 31
         },
         {
           "de": "einer",
@@ -7002,7 +7031,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 39
         },
         {
           "de": "ist er ungiltig.",
@@ -7013,7 +7043,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 40
         },
         {
           "de": "zwei",
@@ -7060,7 +7091,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 48
         },
         {
           "de": "ist er ungiltig.",
@@ -7095,7 +7127,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 52
         },
         {
           "de": "einer",
@@ -7142,7 +7175,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 60
         },
         {
           "de": "ist er giltig.",
@@ -7718,7 +7752,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 30
         },
         {
           "de": "IST ER UNGÜLTIG.",
@@ -7729,7 +7764,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 31
         },
         {
           "de": "EINER",
@@ -7794,7 +7830,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 39
         },
         {
           "de": "IST ER UNGÜLTIG.",
@@ -7805,7 +7842,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 40
         },
         {
           "de": "ZWEI",
@@ -7870,7 +7908,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 48
         },
         {
           "de": "IST ER UNGÜLTIG,",
@@ -7910,7 +7949,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 52
         },
         {
           "de": "EINER",
@@ -7975,7 +8015,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 60
         },
         {
           "de": "IST ER GÜLTIG.",
@@ -8345,7 +8386,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "ist er giltig.",
@@ -8356,7 +8398,8 @@
         {
           "de": "(Ist er aber)",
           "he": [],
-          "note": "Die elliptische Bedingung wird deutsch als Satz eingeleitet."
+          "note": "Die elliptische Bedingung wird deutsch als Satz eingeleitet.",
+          "displayAt": 11
         },
         {
           "de": "am Tage",
@@ -8401,7 +8444,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "ist er ungiltig.",
@@ -8846,7 +8890,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "IST ER GÜLTIG;",
@@ -8857,7 +8902,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Der Gegensatz wird durch einen erneuten Bedingungssatz eingeleitet."
+          "note": "Der Gegensatz wird durch einen erneuten Bedingungssatz eingeleitet.",
+          "displayAt": 11
         },
         {
           "de": "AM TAGE",
@@ -8891,7 +8937,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "IST ER UNGÜLTIG,",
@@ -10656,7 +10703,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "ist er giltig.",
@@ -10685,7 +10733,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Deutsches grammatisches Vorfeldsubjekt."
+          "note": "Deutsches grammatisches Vorfeldsubjekt.",
+          "displayAt": 15
         },
         {
           "de": "muß",
@@ -11180,7 +11229,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "IST ER GÜLTIG;",
@@ -11191,7 +11241,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der Sprecher wird als Gewährsmann der Aussage eingeführt."
+          "note": "Der Sprecher wird als Gewährsmann der Aussage eingeführt.",
+          "displayAt": 11
         },
         {
           "de": "R.",
@@ -12516,7 +12567,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 11
         },
         {
           "de": "ist er ungiltig.",
@@ -12527,7 +12579,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 12
         },
         {
           "de": "aber",
@@ -12620,7 +12673,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 25
         },
         {
           "de": "ist er giltig.",
@@ -12939,7 +12993,8 @@
         {
           "de": "nämlich:",
           "he": [],
-          "note": "Deutsche Einführung der nachfolgenden K-Aufzählung."
+          "note": "Deutsche Einführung der nachfolgenden K-Aufzählung.",
+          "displayAt": 11
         },
         {
           "de": "Ihre Schwiegermutter,",
@@ -14046,7 +14101,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "jemand",
@@ -14184,7 +14240,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 28
         },
         {
           "de": "ist er",
@@ -14219,7 +14276,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 33
         },
         {
           "de": "jemand",
@@ -14359,7 +14417,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 49
         },
         {
           "de": "ist er",
@@ -14394,7 +14453,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 55
         },
         {
           "de": "jemand,",
@@ -14475,7 +14535,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 65
         },
         {
           "de": "darf er sich",
@@ -14522,7 +14583,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 71
         },
         {
           "de": "er",
@@ -14603,7 +14665,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 78
         },
         {
           "de": "ist er",
@@ -15065,7 +15128,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "JEMAND",
@@ -15203,7 +15267,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 28
         },
         {
           "de": "IST",
@@ -15248,7 +15313,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 33
         },
         {
           "de": "JEMAND",
@@ -15373,7 +15439,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 49
         },
         {
           "de": "IST DIESER",
@@ -15413,7 +15480,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 55
         },
         {
           "de": "JEMAND",
@@ -15488,7 +15556,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 65
         },
         {
           "de": "DARF ER SICH",
@@ -15535,7 +15604,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 71
         },
         {
           "de": "JEMAND",
@@ -15618,7 +15688,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 78
         },
         {
           "de": "IST ER",
@@ -16209,7 +16280,8 @@
         {
           "de": "Es ist dies",
           "he": [],
-          "note": "Die deutsche Ausgabe formuliert den Grund als selbständigen Erläuterungssatz."
+          "note": "Die deutsche Ausgabe formuliert den Grund als selbständigen Erläuterungssatz.",
+          "displayAt": 39
         },
         {
           "de": "eine fürsorgliche Bestimmung.",
@@ -16644,7 +16716,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 4
         },
         {
           "de": "MUSS ER",
@@ -16708,7 +16781,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 12
         },
         {
           "de": "SCHULDSCHEINE,",
@@ -16721,7 +16795,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "MUSS ER",
@@ -16797,7 +16872,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 24
         },
         {
           "de": "KAUFSCHEINE,",
@@ -16810,7 +16886,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "MUSS ER",
@@ -16903,7 +16980,8 @@
         {
           "de": "DIES IST",
           "he": [],
-          "note": "Der Grund wird in einem selbständigen deutschen Satz formuliert."
+          "note": "Der Grund wird in einem selbständigen deutschen Satz formuliert.",
+          "displayAt": 39
         },
         {
           "de": "EINE FÜRSORGE.",
@@ -16914,7 +16992,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der Sprecher wird im Deutschen mit einer Meinungsangabe eingeführt."
+          "note": "Der Sprecher wird im Deutschen mit einer Meinungsangabe eingeführt.",
+          "displayAt": 40
         },
         {
           "de": "R.",
@@ -16949,7 +17028,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der Sprecher wird im Deutschen mit einer Meinungsangabe eingeführt."
+          "note": "Der Sprecher wird im Deutschen mit einer Meinungsangabe eingeführt.",
+          "displayAt": 44
         },
         {
           "de": "R.",
@@ -17389,7 +17469,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "ist er,",
@@ -17503,7 +17584,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "ist er gültig.",
@@ -17514,7 +17596,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 20
         },
         {
           "de": "jemand",
@@ -17572,7 +17655,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "kann er ihn",
@@ -17715,7 +17799,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 44
         },
         {
           "de": "jemand",
@@ -18006,7 +18091,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "IST ER,",
@@ -18067,7 +18153,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 12
         },
         {
           "de": "ER IHN",
@@ -18125,7 +18212,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "IST ER GÜLTIG.",
@@ -19152,7 +19240,8 @@
         {
           "de": "DIE EINWOHNER",
           "he": [],
-          "note": "Die deutsche Fassung nennt die betroffenen Einwohner oder Insassen zusätzlich zum hebräischen Ort."
+          "note": "Die deutsche Fassung nennt die betroffenen Einwohner oder Insassen zusätzlich zum hebräischen Ort.",
+          "displayAt": 13
         },
         {
           "de": "EINER STADT,",
@@ -19771,7 +19860,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "schicke er ihn",
@@ -20157,7 +20247,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "SENDE ER IHN",
@@ -20458,7 +20549,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "setze er",
@@ -20863,7 +20955,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "BESTELLE ER",
@@ -21453,7 +21546,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 28
         },
         {
           "de": "sie gestorben sind,",
@@ -21464,7 +21558,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "muß er",
@@ -21868,7 +21963,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "SONDERE ER SIE",
@@ -21987,7 +22083,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "MUSS ER",
@@ -22048,7 +22145,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 40
         },
         {
           "de": "BRAUCHT ER",
@@ -22449,7 +22547,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "darf er",
@@ -22526,12 +22625,18 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 26,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             26,
             27
           ],
-          "note": "Die Handschrift teilt dieselbe Wortform auf zwei Indizes."
+          "note": "Die Handschrift teilt dieselbe Wortform auf zwei Indizes. Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -24252,7 +24357,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 19
         },
         {
           "de": "ER",
@@ -24428,7 +24534,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 42
         },
         {
           "de": "KANN ER",
@@ -24879,7 +24986,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 8
         },
         {
           "de": "ordnete",
@@ -25022,7 +25130,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 28
         },
         {
           "de": "ordnete",
@@ -25395,7 +25504,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 28
         },
         {
           "de": "ORDNETE",
@@ -25794,7 +25904,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 10
         },
         {
           "de": "ordnete",
@@ -26704,7 +26815,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 3
         },
         {
           "de": "zum Zwecke,",
@@ -26732,7 +26844,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 6
         },
         {
           "de": "aber",
@@ -27240,7 +27353,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "DARF ER,",
@@ -27812,7 +27926,8 @@
           "de": "so sagen",
           "he": [
             15
-          ]
+          ],
+          "note": "Die Wiedergabe als Redeeinleitung fasst den vergleichenden Anschluss כ־ („so“) und die Zuschreibung „Worte des …“ verbal zusammen."
         },
         {
           "de": "Bet-Hillel.",
@@ -27825,7 +27940,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 20
         },
         {
           "de": "sagten",
@@ -28732,7 +28848,8 @@
         {
           "de": "DIE [HEIRAT]",
           "he": [],
-          "note": "Die Ausgabe bezeichnet die Hochzeit als Objekt des Unterlassens."
+          "note": "Die Ausgabe bezeichnet die Hochzeit als Objekt des Unterlassens.",
+          "displayAt": 36
         },
         {
           "de": "GANZ",
@@ -29277,7 +29394,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "wird dieser",
@@ -29714,7 +29832,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "WIRD ER",
@@ -30148,7 +30267,8 @@
         {
           "de": "(Wenn)",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "wegen",
@@ -30951,7 +31071,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "WEGEN",
@@ -30968,7 +31089,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 11
         },
         {
           "de": "NEHME ER SIE",
@@ -31033,7 +31155,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 21
         },
         {
           "de": "NEHME ER SIE",
@@ -31086,7 +31209,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "DARF ER SIE WIEDERNEHMEN.",
@@ -31145,7 +31269,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 37
         },
         {
           "de": "NEHME ER SIE",
@@ -31198,7 +31323,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 42
         },
         {
           "de": "DARF ER SIE WIEDERNEHMEN.",
@@ -31645,7 +31771,13 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             7
           ]
@@ -31755,7 +31887,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "kann er,",
@@ -32106,7 +32239,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 13
         },
         {
           "de": "SIE",
@@ -32177,7 +32311,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "KANN ER,",
@@ -32527,7 +32662,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 16
         },
         {
           "de": "jemand",
@@ -34025,7 +34161,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 16
         },
         {
           "de": "jemand",
@@ -34795,7 +34932,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 28
         },
         {
           "de": "jemand verunreinigt,",
@@ -34823,7 +34961,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 32
         },
         {
           "de": "ist er,",
@@ -34834,7 +34973,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 31
         },
         {
           "de": "er dies",
@@ -34863,7 +35003,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 33
         },
         {
           "de": "aber vorsätzlich,",
@@ -35161,7 +35302,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "MUSS ER",
@@ -36863,7 +37005,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 13
         },
         {
           "de": "jemand",
@@ -36930,7 +37073,8 @@
         {
           "de": "(Hat er aber erst)",
           "he": [],
-          "note": "Das Kaufen in der umgekehrten Reihenfolge wird als Gegensatz wiederholt."
+          "note": "Das Kaufen in der umgekehrten Reihenfolge wird als Gegensatz wiederholt.",
+          "displayAt": 22
         },
         {
           "de": "vom",
@@ -36991,7 +37135,8 @@
         {
           "de": "Wenn jemand",
           "he": [],
-          "note": "Der Käufer wird im elliptischen neuen Fall ergänzt."
+          "note": "Der Käufer wird im elliptischen neuen Fall ergänzt.",
+          "displayAt": 30
         },
         {
           "de": "vom",
@@ -37049,7 +37194,8 @@
         {
           "de": "(Hat er aber erst)",
           "he": [],
-          "note": "Das Kaufen in umgekehrter Reihenfolge wird erneut angesetzt."
+          "note": "Das Kaufen in umgekehrter Reihenfolge wird erneut angesetzt.",
+          "displayAt": 38
         },
         {
           "de": "von",
@@ -37171,7 +37317,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 54
         },
         {
           "de": "jemand",
@@ -37237,7 +37384,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel."
+          "note": "Die Ausgabe betont den Sachverhalt durch eine zusätzliche Partikel.",
+          "displayAt": 62
         },
         {
           "de": "dann, wenn",
@@ -37457,7 +37605,8 @@
         {
           "de": "jedoch",
           "he": [],
-          "note": "Der Gegensatz wird im Deutschen zusätzlich hervorgehoben."
+          "note": "Der Gegensatz wird im Deutschen zusätzlich hervorgehoben.",
+          "displayAt": 90
         },
         {
           "de": "muß er",
@@ -37963,7 +38112,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 13
         },
         {
           "de": "JEMAND",
@@ -38019,7 +38169,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 21
         },
         {
           "de": "IST",
@@ -38042,7 +38193,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Der gegensätzliche Einkaufsfall wird durch einen Bedingungssatz eingeleitet."
+          "note": "Der gegensätzliche Einkaufsfall wird durch einen Bedingungssatz eingeleitet.",
+          "displayAt": 22
         },
         {
           "de": "VOM",
@@ -38079,7 +38231,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "IST",
@@ -38102,7 +38255,8 @@
         {
           "de": "WENN ER ES",
           "he": [],
-          "note": "Die elliptische Bedingung nennt Subjekt und Kaufgegenstand ausdrücklich."
+          "note": "Die elliptische Bedingung nennt Subjekt und Kaufgegenstand ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "VOM",
@@ -38143,7 +38297,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 37
         },
         {
           "de": "IST",
@@ -38166,7 +38321,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die umgekehrte Kauffolge wird als Bedingung ergänzt."
+          "note": "Die umgekehrte Kauffolge wird als Bedingung ergänzt.",
+          "displayAt": 38
         },
         {
           "de": "VON",
@@ -38201,7 +38357,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 45
         },
         {
           "de": "IST",
@@ -38291,7 +38448,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 54
         },
         {
           "de": "JEMAND",
@@ -38344,7 +38502,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Die Regel wird durch dies wiederaufgenommen."
+          "note": "Die Regel wird durch dies wiederaufgenommen.",
+          "displayAt": 62
         },
         {
           "de": "NUR",
@@ -38433,7 +38592,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 72
         },
         {
           "de": "GEHT",
@@ -39514,7 +39674,8 @@
         {
           "de": "(was man)",
           "he": [],
-          "note": "Die deutsche Fassung erläutert die Vorschrift ausdrücklich als Verordnung."
+          "note": "Die deutsche Fassung erläutert die Vorschrift ausdrücklich als Verordnung.",
+          "displayAt": 13
         },
         {
           "de": "um",
@@ -39735,7 +39896,8 @@
         {
           "de": "Es ist",
           "he": [],
-          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt."
+          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt.",
+          "displayAt": 59
         },
         {
           "de": "wirklicher",
@@ -39829,7 +39991,8 @@
         {
           "de": "Es ist",
           "he": [],
-          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt."
+          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt.",
+          "displayAt": 44
         },
         {
           "de": "wirklicher",
@@ -39846,7 +40009,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 61
         },
         {
           "de": "ein Armer",
@@ -39950,7 +40114,8 @@
         {
           "de": "Es ist",
           "he": [],
-          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt."
+          "note": "Der hebräische Nominalsatz wird im Deutschen mit einer Kopula ausgedrückt.",
+          "displayAt": 74
         },
         {
           "de": "wirklicher",
@@ -40855,7 +41020,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 61
         },
         {
           "de": "EIN ARMER",
@@ -42515,7 +42681,8 @@
         {
           "de": "DESGLEICHEN",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss."
+          "note": "Die deutsche Ausgabe ergänzt den Satzanschluss.",
+          "displayAt": 57
         },
         {
           "de": "BEGRÜSSE",

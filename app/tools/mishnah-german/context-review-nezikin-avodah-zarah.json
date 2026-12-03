@@ -215,7 +215,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 37
         },
         {
           "de": "sprachen sie",
@@ -1028,7 +1029,13 @@
           "note": "Das deutsche Wort vereinigt die Bestandteile der hebräischen Bezeichnung."
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -1189,7 +1196,8 @@
         {
           "de": "Dagegen",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 35
         },
         {
           "de": "ist",
@@ -2022,7 +2030,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "ist es verboten",
@@ -2167,7 +2176,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 41
         },
         {
           "de": "Teils",
@@ -2505,7 +2515,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "IST ES VERBOTEN,",
@@ -4529,7 +4540,8 @@
         {
           "de": "Man darf keine Schmucksachen für Götzen machen, Halsketten, Nasenringe oder Fingerringe. R. Elieser sagt: Für Lohn ist es erlaubt.",
           "he": [],
-          "note": "Die Liste des Götzenschmucks und R. Eliesers Erlaubnis gegen Lohn fehlen in den Kaufmann-Abschnitten 1:7–9."
+          "note": "Die Liste des Götzenschmucks und R. Eliesers Erlaubnis gegen Lohn fehlen in den Kaufmann-Abschnitten 1:7–9.",
+          "displayAt": null
         },
         {
           "de": "Man darf",
@@ -4839,7 +4851,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             39,
             40
@@ -5084,12 +5102,14 @@
         {
           "de": "viii,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF FÜR GÖTZEN KEINE SCHMUCKSACHEN FERTIGEN, HALSKETTEN, NASENRINGE UND FINGERRINGE; R. ELIE͑ZER SAGT, GEGEN BELOHNUNG SEI DIES ERLAUBT.",
           "he": [],
-          "note": "Die Liste des Götzenschmucks und R. Eliesers Erlaubnis gegen Lohn fehlen in den Kaufmann-Abschnitten 1:7–9."
+          "note": "Die Liste des Götzenschmucks und R. Eliesers Erlaubnis gegen Lohn fehlen in den Kaufmann-Abschnitten 1:7–9.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -5719,7 +5739,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 12
         },
         {
           "de": "darf",
@@ -5784,7 +5805,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 21
         },
         {
           "de": "darf",
@@ -5851,7 +5873,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 31
         },
         {
           "de": "darf",
@@ -5931,7 +5954,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 44
         },
         {
           "de": "darf",
@@ -6068,7 +6092,8 @@
         {
           "de": "i,1",
           "he": [],
-          "note": "Abschnittsziffer der deutschen Ausgabe."
+          "note": "Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -6208,7 +6233,8 @@
         {
           "de": "AUCH SONST",
           "he": [],
-          "note": "Die Übersetzung verdeutlicht den Übergang von der Frau zum allgemeinen Fall."
+          "note": "Die Übersetzung verdeutlicht den Übergang von der Frau zum allgemeinen Fall.",
+          "displayAt": 21
         },
         {
           "de": "EIN MENSCH",
@@ -6418,7 +6444,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             13
           ]
@@ -6974,7 +7006,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "ist es erlaubt.",
@@ -7064,7 +7097,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             41
           ]
@@ -7478,7 +7517,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 27
         },
         {
           "de": "SIND SIE VERBOTEN,",
@@ -7495,7 +7535,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 29
         },
         {
           "de": "SIND SIE ERLAUBT.",
@@ -7653,7 +7694,8 @@
         {
           "de": "MIT DENEN,",
           "he": [],
-          "note": "Der Dativ des Vorsatzes wird erneut gesetzt."
+          "note": "Der Dativ des Vorsatzes wird erneut gesetzt.",
+          "displayAt": 50
         },
         {
           "de": "DIE ZURÜCKKEHREN,",
@@ -8489,7 +8531,8 @@
         {
           "de": "Einst",
           "he": [],
-          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt."
+          "note": "Der Zeitpunkt wird im Deutschen eigens bestimmt.",
+          "displayAt": 3
         },
         {
           "de": "richtete",
@@ -8597,7 +8640,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 17
         },
         {
           "de": "erwiderte er",
@@ -8651,7 +8695,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 24
         },
         {
           "de": "sprach Jener",
@@ -8868,7 +8913,8 @@
         {
           "de": "darauf",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 48
         },
         {
           "de": "sprach",
@@ -8894,7 +8940,8 @@
         {
           "de": "[Der Käse ist verboten],",
           "he": [],
-          "note": "Die Ausgabe wiederholt die zuvor gestellte Frage nach dem Käseverbot."
+          "note": "Die Ausgabe wiederholt die zuvor gestellte Frage nach dem Käseverbot.",
+          "displayAt": 50
         },
         {
           "de": "weil",
@@ -8945,7 +8992,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 57
         },
         {
           "de": "sprach Jener",
@@ -9172,7 +9220,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 89
         },
         {
           "de": "sprach er",
@@ -9487,7 +9536,8 @@
         {
           "de": "DAS VERBOT",
           "he": [],
-          "note": "Die Fassung macht den Gegenstand des Strengevergleichs als Verbot ausdrücklich."
+          "note": "Die Fassung macht den Gegenstand des Strengevergleichs als Verbot ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "DES LABES",
@@ -9600,7 +9650,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Die Ausgabe nennt den im Zusammenhang vorausgesetzten Gegenstand erneut."
+          "note": "Die Ausgabe nennt den im Zusammenhang vorausgesetzten Gegenstand erneut.",
+          "displayAt": 38
         },
         {
           "de": "HAT MAN",
@@ -10630,7 +10681,8 @@
         {
           "de": "ALL",
           "he": [],
-          "note": "„All“ verstärkt die heb­räische Hinweisformel."
+          "note": "„All“ verstärkt die heb­räische Hinweisformel.",
+          "displayAt": 42
         },
         {
           "de": "DIESE",
@@ -11043,7 +11095,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 44
         },
         {
           "de": "aus",
@@ -11071,7 +11124,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 47
         },
         {
           "de": "aber",
@@ -11107,7 +11161,8 @@
         {
           "de": "Dasselbe gilt",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine eigene Geltungsformel."
+          "note": "Die Ausgabe ergänzt eine eigene Geltungsformel.",
+          "displayAt": 51
         },
         {
           "de": "hinsichtlich der Theruma.",
@@ -11424,7 +11479,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 44
         },
         {
           "de": "AUS",
@@ -11452,7 +11508,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe."
+          "note": "Deutsche Relativkonstruktion zur hebräischen Fallangabe.",
+          "displayAt": 47
         },
         {
           "de": "AUS",
@@ -11477,7 +11534,8 @@
         {
           "de": "DASSELBE GILT AUCH",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine eigene Geltungsformel."
+          "note": "Die Ausgabe ergänzt eine eigene Geltungsformel.",
+          "displayAt": 51
         },
         {
           "de": "VON DER HEBE.",
@@ -11576,7 +11634,13 @@
           ]
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             8
           ]
@@ -12446,7 +12510,8 @@
         {
           "de": "Nur wenn solche",
           "he": [],
-          "note": "Die deutsche Ausgabe führt die Objekte des Vorsatzes in einem eigenen Bedingungssatz wieder ein."
+          "note": "Die deutsche Ausgabe führt die Objekte des Vorsatzes in einem eigenen Bedingungssatz wieder ein.",
+          "displayAt": 17
         },
         {
           "de": "auf",
@@ -12491,7 +12556,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "sind sie erlaubt.",
@@ -12562,7 +12628,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 32
         },
         {
           "de": "sprachen sie",
@@ -13508,7 +13575,8 @@
         {
           "de": "d. h. nur",
           "he": [],
-          "note": "Die Ausgabe leitet ihre Erklärung des Satzes ausdrücklich ein."
+          "note": "Die Ausgabe leitet ihre Erklärung des Satzes ausdrücklich ein.",
+          "displayAt": 83
         },
         {
           "de": "das,",
@@ -13952,7 +14020,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 54
         },
         {
           "de": "NOCH ETWAS",
@@ -14482,7 +14551,8 @@
         {
           "de": "Es heißt",
           "he": [],
-          "note": "Die Ausgabe leitet das Bibelzitat eigens ein."
+          "note": "Die Ausgabe leitet das Bibelzitat eigens ein.",
+          "displayAt": 23
         },
         {
           "de": "(Deut. 12,2):",
@@ -14573,7 +14643,8 @@
         {
           "de": "Warum ist aber ein Götzenbaum verboten?",
           "he": [],
-          "note": "Die Frage nach dem Götzenbaum ist deutsch eingefügt. Kaufmann beginnt unmittelbar mit der Begründung „weil“."
+          "note": "Die Frage nach dem Götzenbaum ist deutsch eingefügt. Kaufmann beginnt unmittelbar mit der Begründung „weil“.",
+          "displayAt": 35
         },
         {
           "de": "Weil",
@@ -15118,7 +15189,8 @@
         {
           "de": "WESHALB IST DEMNACH DIE AŠERA VERBOTEN?",
           "he": [],
-          "note": "Die Frage nach dem Götzenbaum ist deutsch eingefügt. Kaufmann beginnt unmittelbar mit der Begründung „weil“."
+          "note": "Die Frage nach dem Götzenbaum ist deutsch eingefügt. Kaufmann beginnt unmittelbar mit der Begründung „weil“.",
+          "displayAt": 35
         },
         {
           "de": "WEIL",
@@ -15251,7 +15323,8 @@
         {
           "de": "[DIES HEISST:]",
           "he": [],
-          "note": "Die Ausgabe leitet die Paraphrase eigens ein."
+          "note": "Die Ausgabe leitet die Paraphrase eigens ein.",
+          "displayAt": 55
         },
         {
           "de": "WENN",
@@ -15475,7 +15548,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "darf er es",
@@ -17060,7 +17134,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 108
         },
         {
           "de": "sprach",
@@ -17131,7 +17206,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 120
         },
         {
           "de": "sprach er",
@@ -17638,7 +17714,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "bleibt man rein.",
@@ -17679,7 +17756,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 11
         },
         {
           "de": "ist man unrein.",
@@ -18032,7 +18110,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "IST MAN REIN.",
@@ -18073,7 +18152,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 11
         },
         {
           "de": "IST MAN UNREIN;",
@@ -18481,7 +18561,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 35
         },
         {
           "de": "sprachen sie",
@@ -18551,7 +18632,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 44
         },
         {
           "de": "ist es",
@@ -18740,7 +18822,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her."
+          "note": "Ein deutsches Anschlusswort stellt den Bezug zum zuvor genannten Fall her.",
+          "displayAt": 65
         },
         {
           "de": "sprachen sie",
@@ -19403,7 +19486,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 2
         },
         {
           "de": "er dürre",
@@ -19555,7 +19639,8 @@
         {
           "de": "geschah dies",
           "he": [],
-          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt."
+          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt.",
+          "displayAt": 17
         },
         {
           "de": "aber nicht",
@@ -19572,7 +19657,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "ist sie erlaubt.",
@@ -19628,7 +19714,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 2
         },
         {
           "de": "MAN SPÄNE",
@@ -19888,7 +19975,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "sind sie erlaubt",
@@ -20238,7 +20326,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 8
         },
         {
           "de": "Weintrauben",
@@ -22357,7 +22446,8 @@
         {
           "de": "geschah",
           "he": [],
-          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt."
+          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt.",
+          "displayAt": 7
         },
         {
           "de": "es",
@@ -22563,7 +22653,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 9
         },
         {
           "de": "IST ER VERBOTEN.",
@@ -22752,7 +22843,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 13
         },
         {
           "de": "sprachen sie",
@@ -22920,7 +23012,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 35
         },
         {
           "de": "sprachen jene",
@@ -23048,7 +23141,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 52
         },
         {
           "de": "würden",
@@ -25776,7 +25870,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "ist",
@@ -25828,7 +25923,8 @@
         {
           "de": "wohnen",
           "he": [],
-          "note": "Die deutsche Wohnformel wiederholt den Stadtbezug."
+          "note": "Die deutsche Wohnformel wiederholt den Stadtbezug.",
+          "displayAt": 16
         },
         {
           "de": "aber",
@@ -25896,7 +25992,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Deutsches grammatisches Vorfeldsubjekt."
+          "note": "Deutsches grammatisches Vorfeldsubjekt.",
+          "displayAt": 23
         },
         {
           "de": "braucht",
@@ -25950,7 +26047,8 @@
         {
           "de": "sondern",
           "he": [],
-          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben."
+          "note": "Der Gegensatz ist deutsch zusätzlich hervorgehoben.",
+          "displayAt": 29
         },
         {
           "de": "wenn",
@@ -26237,7 +26335,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 16
         },
         {
           "de": "ABER",
@@ -26276,7 +26375,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "IST ER VERBOTEN,",
@@ -26590,7 +26690,8 @@
         {
           "de": "Falls",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "de": "aber",
@@ -26869,7 +26970,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 11
         },
         {
           "de": "ER",
@@ -27288,7 +27390,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 28
         },
         {
           "de": "Einer",
@@ -27383,7 +27486,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 47
         },
         {
           "de": "ist,",
@@ -27661,7 +27765,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 28
         },
         {
           "de": "ER",
@@ -27932,7 +28037,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "sind sie verboten.",
@@ -27943,7 +28049,8 @@
         {
           "de": "(Ist er auf Feigen oder DatteIn gefallen, so sind sie verboten, wenn sie einen Geschmack vom Weine erhalten haben.)",
           "he": [],
-          "note": "Die deutsche Fassung nennt den in Kaufmann nicht überlieferten zusätzlichen Fall von Feigen und Datteln samt Urteil und Geschmacksbedingung."
+          "note": "Die deutsche Fassung nennt den in Kaufmann nicht überlieferten zusätzlichen Fall von Feigen und Datteln samt Urteil und Geschmacksbedingung.",
+          "displayAt": null
         },
         {
           "de": "Einst trug es sich zu,",
@@ -28042,7 +28149,8 @@
         {
           "de": "er",
           "he": [],
-          "note": "Die Ausgabe führt Boëthos als personales Subjekt der Befragung ein."
+          "note": "Die Ausgabe führt Boëthos als personales Subjekt der Befragung ein.",
+          "displayAt": 27
         },
         {
           "de": "befragte",
@@ -28327,7 +28435,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "SIND SIE VERBOTEN.",
@@ -28338,7 +28447,8 @@
         {
           "de": "IST SOLCHER AUF FEIGEN ODER AUF DATTELN GEKOMMEN, SO SIND SIE, WENN ER EINEN [VERBESSERNDEN] GESCHMACK VERLEIHT, VERBOTEN.",
           "he": [],
-          "note": "Die deutsche Fassung nennt den in Kaufmann nicht überlieferten zusätzlichen Fall von Feigen und Datteln samt Urteil und Geschmacksbedingung."
+          "note": "Die deutsche Fassung nennt den in Kaufmann nicht überlieferten zusätzlichen Fall von Feigen und Datteln samt Urteil und Geschmacksbedingung.",
+          "displayAt": null
         },
         {
           "de": "EINST",
@@ -28435,7 +28545,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 27
         },
         {
           "de": "FRAGTE",
@@ -29319,7 +29430,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "ist",
@@ -29453,7 +29565,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 30
         },
         {
           "de": "Einer",
@@ -29791,7 +29904,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "IST ER ERLAUBT;",
@@ -29987,7 +30101,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 30
         },
         {
           "de": "JEMAND",
@@ -30297,7 +30412,8 @@
         {
           "de": "Haben zwei von vier Brüdern zwei Schwestern geheiratet und es sterben die mit den Schwestern Verheirateten, so müssen letztere die Chaliza vollziehen und dürfen nicht in Leviratsehe genommen werden. Haben sie dieselben voreilig geehelicht, so müssen sie dieselben wieder entlassen. R. Elieser sagt: Nach Bet-Schammai dürfen sie dieselben behalten, und nach Bet-Hillel müssen sie dieselben entlassen.",
           "he": [],
-          "note": "Der gesamte deutsche Abschnitt entspricht inhaltlich Jevamot 3,1 (vier Brüder, zwei Schwestern, Chaliza); dieser Text hat keinen Wortbezug zur hiesigen Kaufmann-Einheit."
+          "note": "Der gesamte deutsche Abschnitt entspricht inhaltlich Jevamot 3,1 (vier Brüder, zwei Schwestern, Chaliza); dieser Text hat keinen Wortbezug zur hiesigen Kaufmann-Einheit.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -30884,7 +31000,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Deutsche Kopula im hebräischen Nominalsatz."
+          "note": "Deutsche Kopula im hebräischen Nominalsatz.",
+          "displayAt": 10
         },
         {
           "de": "aber",
@@ -31586,7 +31703,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 51
         },
         {
           "de": "man",
@@ -33470,7 +33588,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 7
         },
         {
           "de": "EINE HÖLZERNE,",
@@ -33554,7 +33673,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 16
         },
         {
           "de": "EINE IRDENE,",
@@ -33709,7 +33829,8 @@
         {
           "de": "was",
           "he": [],
-          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt."
+          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt.",
+          "displayAt": 9
         },
         {
           "de": "ausgekocht wird,",
@@ -33726,7 +33847,8 @@
         {
           "de": "was man",
           "he": [],
-          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt."
+          "note": "Das im Vorsatz genannte Prädikat bzw. sein Objekt wird zur elliptischen Fortsetzung ergänzt.",
+          "displayAt": 11
         },
         {
           "de": "im Feuer",

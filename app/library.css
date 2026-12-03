@@ -3545,6 +3545,9 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #rOut .mgi-conflict::after{content:"·";color:var(--diff-color,#d78b55);font:700 .65em/1 system-ui,sans-serif;vertical-align:super;margin-inline-start:.08em}
 .mgi-hit{background:var(--accent)!important;color:var(--bg)!important;border-radius:3px}
 .mgi-notice,.mgi-open{font:.55em/1.6 system-ui,sans-serif;margin:.4em 0;direction:ltr}
+#rOut .mgi-grid.mgi-has-section{flex-wrap:wrap}
+.mgi-grid > .mgi-section-notes{flex:0 0 100%;min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:start}
+.mgi-section-notes details{margin:.15em 0}
 .mgi-open p{white-space:normal}.mgi-open summary{cursor:pointer}
 #inscrPanel .lhead #inTitle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #inscrPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }

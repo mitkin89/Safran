@@ -559,7 +559,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 21
         },
         {
           "de": "bewirken",
@@ -1086,7 +1087,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 9
         },
         {
           "de": "versöhnen",
@@ -1738,7 +1740,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "versöhnen",
@@ -1784,7 +1787,13 @@
           "note": "„Neumond/Neumondtag“ gibt die feste Bezeichnung ראש חודש (Monatsanfang) in einem Substantiv wieder."
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             14
           ]
@@ -2242,7 +2251,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 80
         },
         {
           "de": "sagten sie",
@@ -2299,7 +2309,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 87
         },
         {
           "de": "sagte er",
@@ -2322,7 +2333,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 90
         },
         {
           "de": "sagten sie",
@@ -2407,7 +2419,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 99
         },
         {
           "de": "sagte er",
@@ -3024,7 +3037,8 @@
         {
           "de": "[DIE WEISEN]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 80
         },
         {
           "de": "SPRACHEN",
@@ -3091,7 +3105,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 90
         },
         {
           "de": "ENTGEGNETEN SIE",
@@ -3727,7 +3742,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 60
         },
         {
           "de": "sagten sie",
@@ -3744,7 +3760,8 @@
         {
           "de": "Wie ist es,",
           "he": [],
-          "note": "Die Ausgabe setzt eine ausdrückliche Frageformel oder Satzeinleitung."
+          "note": "Die Ausgabe setzt eine ausdrückliche Frageformel oder Satzeinleitung.",
+          "displayAt": 62
         },
         {
           "de": "hat",
@@ -3795,7 +3812,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 67
         },
         {
           "de": "sagte er",
@@ -3818,7 +3836,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 70
         },
         {
           "de": "sagten sie",
@@ -3997,7 +4016,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 91
         },
         {
           "de": "sagte er",
@@ -4303,7 +4323,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 32
         },
         {
           "de": "MEHR",
@@ -4484,7 +4505,8 @@
         {
           "de": "[DIE WEISEN]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 60
         },
         {
           "de": "SPRACHEN",
@@ -6244,7 +6266,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein."
+          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein.",
+          "displayAt": 5
         },
         {
           "de": "nämlich",
@@ -6778,7 +6801,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein."
+          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein.",
+          "displayAt": 5
         },
         {
           "de": "JEMAND WUSSTE,",
@@ -6993,7 +7017,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein."
+          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein.",
+          "displayAt": 30
         },
         {
           "de": "ER WUSSTE,",
@@ -7430,7 +7455,8 @@
         {
           "de": "Dazu gehören",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "ferner",
@@ -8294,7 +8320,8 @@
         {
           "de": "(Geht er",
           "he": [],
-          "note": "Der deutsche Text wiederholt das Gehen als Prädikat auch in der elliptischen Kurzwegklausel."
+          "note": "Der deutsche Text wiederholt das Gehen als Prädikat auch in der elliptischen Kurzwegklausel.",
+          "displayAt": 24
         },
         {
           "de": "aber) den kürzeren",
@@ -8310,7 +8337,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 25
         },
         {
           "de": "ist er frei.",
@@ -8617,7 +8645,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 23
         },
         {
           "de": "IST ER SCHULDIG,",
@@ -8639,7 +8668,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 25
         },
         {
           "de": "IST ER FREI.",
@@ -8793,7 +8823,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein."
+          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein.",
+          "displayAt": 7
         },
         {
           "de": "Jemand",
@@ -8992,7 +9023,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein."
+          "note": "Die deutsche Ausgabe leitet die hebräische Fallbeschreibung ausdrücklich als Bedingung ein.",
+          "displayAt": 7
         },
         {
           "de": "JEMAND",
@@ -9192,7 +9224,8 @@
         {
           "de": "(Es heißt",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "in Lev. 5,2:)",
@@ -9212,7 +9245,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 4
         },
         {
           "de": "es wird",
@@ -9235,12 +9269,14 @@
         {
           "de": "dies lehrt:)",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor."
+          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor.",
+          "displayAt": 6
         },
         {
           "de": "beim",
@@ -9366,7 +9402,8 @@
         {
           "de": "(Es heißt das.:)",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "„es wird",
@@ -9401,12 +9438,14 @@
         {
           "de": "(dies lehrt:)",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor."
+          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor.",
+          "displayAt": 23
         },
         {
           "de": "beim",
@@ -9522,7 +9561,8 @@
         {
           "de": "Der Ausdruck",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "„es wird vergessen“",
@@ -9676,7 +9716,8 @@
         {
           "de": "[ES HEISST:]",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "das Kriechtier",
@@ -9692,7 +9733,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 4
         },
         {
           "de": "es",
@@ -9816,7 +9858,8 @@
         {
           "de": "[ES HEISST:]",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "und es",
@@ -9952,7 +9995,8 @@
         {
           "de": "[ES HEISST]",
           "he": [],
-          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich."
+          "note": "Die deutsche Fassung kennzeichnet die Schriftworte bzw. die folgende Erklärung ausdrücklich.",
+          "displayAt": 36
         },
         {
           "de": "ZWEIMAL",
@@ -10158,7 +10202,8 @@
         {
           "de": "ferner:",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 8
         },
         {
           "de": "„dass ich gegessen habe“",
@@ -10197,7 +10242,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "„ich schwöre,",
@@ -10246,7 +10292,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "ist er schuldig.",
@@ -10257,7 +10304,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 18
         },
         {
           "de": "die Worte",
@@ -10280,7 +10328,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 21
         },
         {
           "de": "sagten sie",
@@ -10370,7 +10419,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 34
         },
         {
           "de": "sagte",
@@ -10478,7 +10528,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 45
         },
         {
           "de": "„ich schwöre,",
@@ -10536,7 +10587,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 50
         },
         {
           "de": "ist er",
@@ -10565,7 +10617,8 @@
         {
           "de": "(Sagt er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 54
         },
         {
           "de": "„ich schwöre,",
@@ -10636,7 +10689,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 61
         },
         {
           "de": "ist er",
@@ -10841,7 +10895,8 @@
         {
           "de": "[WENN ER GESAGT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "EIN SCHWUR,",
@@ -11008,7 +11063,8 @@
         {
           "de": "R. A͑QIBA",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 34
         },
         {
           "de": "ERWIDERTE",
@@ -11238,7 +11294,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "ist er",
@@ -11267,7 +11324,8 @@
         {
           "de": "(Hatte er aber gesagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 14
         },
         {
           "de": "„ich schwöre,",
@@ -11350,7 +11408,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "ist er",
@@ -11480,7 +11539,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "ist er",
@@ -11509,7 +11569,8 @@
         {
           "de": "(Sagt er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 10
         },
         {
           "de": "„ich schwöre,",
@@ -11585,7 +11646,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "ist er",
@@ -11751,7 +11813,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 13
         },
         {
           "de": "ist er frei.",
@@ -11762,7 +11825,8 @@
         {
           "de": "Dagegen, (wenn er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 14
         },
         {
           "de": "„ich schwöre,",
@@ -11827,7 +11891,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "ist er schuldig.",
@@ -12056,7 +12121,9 @@
         {
           "de": "[WENN JEMAND GESAGT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "heRef": "3:3",
+          "displayAt": 0
         },
         {
           "de": "EIN SCHWUR,",
@@ -12124,7 +12191,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "3:3",
+          "displayAt": 7
         },
         {
           "de": "IST ER",
@@ -12157,7 +12226,9 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die Ausgabe hebt den Wechsel zum Gegenfall ausdrücklich hervor."
+          "note": "Die Ausgabe hebt den Wechsel zum Gegenfall ausdrücklich hervor.",
+          "heRef": "3:3",
+          "displayAt": 10
         },
         {
           "de": "EIN SCHWUR,",
@@ -12225,7 +12296,9 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich."
+          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich.",
+          "heRef": "3:3",
+          "displayAt": 16
         },
         {
           "de": "GETRUNKEN HAT,",
@@ -12237,7 +12310,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "3:3",
+          "displayAt": 17
         },
         {
           "de": "IST ER",
@@ -12279,7 +12354,8 @@
         {
           "de": "[WENN JEMAND GESAGT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 0
         },
         {
           "de": "EIN SCHWUR,",
@@ -12389,7 +12465,8 @@
         {
           "de": "[WENN JEMAND GESAGT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 14
         },
         {
           "de": "EIN SCHWUR,",
@@ -12770,7 +12847,8 @@
         {
           "de": "(Etwas)",
           "he": [],
-          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich."
+          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "geben,",
@@ -12989,7 +13067,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 53
         },
         {
           "de": "sagte",
@@ -13137,7 +13216,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 73
         },
         {
           "de": "sagte er",
@@ -13166,7 +13246,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 77
         },
         {
           "de": "sagte er",
@@ -13844,7 +13925,8 @@
         {
           "de": "JENER",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 73
         },
         {
           "de": "ERWIDERTE:",
@@ -13868,7 +13950,8 @@
         {
           "de": "DIESER",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 77
         },
         {
           "de": "ENTGEGNETE:",
@@ -14034,7 +14117,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "ist er frei.",
@@ -14045,7 +14129,8 @@
         {
           "de": "(Schwört er),",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "ein Gebot",
@@ -14091,7 +14176,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "ist er frei.",
@@ -14167,7 +14253,8 @@
         {
           "de": "Es sagte nämlich R. Jehuda ben Bethera:",
           "he": [],
-          "note": "Diese zweite Einführung des Lehrers steht nicht in Kaufmann. Parma und Cambridge wiederholen ausdrücklich „R. Jehuda ben Betera sagte“."
+          "note": "Diese zweite Einführung des Lehrers steht nicht in Kaufmann. Parma und Cambridge wiederholen ausdrücklich „R. Jehuda ben Betera sagte“.",
+          "displayAt": 22
         },
         {
           "de": "Wenn",
@@ -14327,7 +14414,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 45
         },
         {
           "de": "sagten sie",
@@ -14560,7 +14648,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "IST ER FREI;",
@@ -14606,7 +14695,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "IST ER FREI.",
@@ -14682,7 +14772,8 @@
         {
           "de": "DENN R. JEHUDA B. BETHERA SAGTE:",
           "he": [],
-          "note": "Diese zweite Einführung des Lehrers steht nicht in Kaufmann. Parma und Cambridge wiederholen ausdrücklich „R. Jehuda ben Betera sagte“."
+          "note": "Diese zweite Einführung des Lehrers steht nicht in Kaufmann. Parma und Cambridge wiederholen ausdrücklich „R. Jehuda ben Betera sagte“.",
+          "displayAt": 22
         },
         {
           "de": "WENN",
@@ -14985,7 +15076,8 @@
         {
           "de": "WENN NÄMLICH JEMAND GESCHWOREN HAT, EINE SOLCHE ZU UNTERLASSEN, UND SIE NICHT UNTERLASSEN HAT, IST ER FREI.",
           "he": [],
-          "note": "Paraphrase der schon vorher genannten Regel über den Eid, ein Gebot zu versäumen; in K steht sie hier nicht noch einmal. Auch Parma und Cambridge enden mit dem Gegensatz von negativer und positiver Eidesform, ohne diese erneute Anwendung."
+          "note": "Paraphrase der schon vorher genannten Regel über den Eid, ein Gebot zu versäumen; in K steht sie hier nicht noch einmal. Auch Parma und Cambridge enden mit dem Gegensatz von negativer und positiver Eidesform, ohne diese erneute Anwendung.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -15737,7 +15829,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert."
+          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert.",
+          "displayAt": 4
         },
         {
           "de": "Einer schwört,",
@@ -15867,7 +15960,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "er beschwört,",
@@ -16034,7 +16128,8 @@
         {
           "de": "(und sie erwidern:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 47
         },
         {
           "de": "„wir schwören,",
@@ -16069,7 +16164,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 50
         },
         {
           "de": "es schwört Jemand,",
@@ -16151,7 +16247,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 63
         },
         {
           "de": "ist",
@@ -16357,7 +16454,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert."
+          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert.",
+          "displayAt": 4
         },
         {
           "de": "JEMAND",
@@ -16402,7 +16500,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert."
+          "note": "Der hebräische generische Partizipialsatz wird im Deutschen als Bedingung formuliert.",
+          "displayAt": 9
         },
         {
           "de": "ER",
@@ -16499,7 +16598,8 @@
         {
           "de": "FERNER,",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 23
         },
         {
           "de": "WENN",
@@ -16632,7 +16732,8 @@
         {
           "de": "FERNER,",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 43
         },
         {
           "de": "WENN",
@@ -16712,7 +16813,8 @@
         {
           "de": "FERNER,",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 50
         },
         {
           "de": "WENN",
@@ -16881,7 +16983,9 @@
         {
           "de": "[SAGT JEMAND:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "heRef": "3:9",
+          "displayAt": 0
         },
         {
           "de": "EIN SCHWUR,",
@@ -16956,12 +17060,16 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "3:9",
+          "displayAt": 7
         },
         {
           "de": "IST",
           "he": [],
-          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung."
+          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung.",
+          "heRef": "3:9",
+          "displayAt": 7
         },
         {
           "de": "DER ERSTE",
@@ -17020,7 +17128,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "3:9",
+          "displayAt": 14
         },
         {
           "de": "HAT ER",
@@ -17079,7 +17189,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "3:9",
+          "displayAt": 20
         },
         {
           "de": "HAT ER",
@@ -17237,7 +17349,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "ist",
@@ -17445,7 +17558,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "bei Männern",
@@ -17467,7 +17581,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "hinsichtlich Entfernter",
@@ -17489,7 +17604,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "bei",
@@ -17522,7 +17638,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "vor",
@@ -17574,7 +17691,8 @@
         {
           "de": "(doch muss der Schwur)",
           "he": [],
-          "note": "Der deutsche Text ergänzt zum hebräischen „aus dem Mund seiner selbst“ das Aussprechen bzw. Hervorkommen des Eides."
+          "note": "Der deutsche Text ergänzt zum hebräischen „aus dem Mund seiner selbst“ das Aussprechen bzw. Hervorkommen des Eides.",
+          "displayAt": 16
         },
         {
           "de": "durch",
@@ -17987,7 +18105,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 5
         },
         {
           "de": "hinsichtlich Entfernter",
@@ -18009,7 +18128,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 7
         },
         {
           "de": "bei",
@@ -18042,7 +18162,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Alternativen und ihre Gleichstellung ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "vor",
@@ -18094,7 +18215,8 @@
         {
           "de": "(doch muss der Schwur)",
           "he": [],
-          "note": "Der deutsche Text ergänzt zum hebräischen „aus dem Mund seiner selbst“ das Aussprechen bzw. Hervorkommen des Eides."
+          "note": "Der deutsche Text ergänzt zum hebräischen „aus dem Mund seiner selbst“ das Aussprechen bzw. Hervorkommen des Eides.",
+          "displayAt": 16
         },
         {
           "de": "durch",
@@ -18254,7 +18376,8 @@
         {
           "de": "In welcher Weise? Sagt er:",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "„ich habe",
@@ -18322,7 +18445,8 @@
         {
           "de": "(darauf sagt ein Anderer):",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 40
         },
         {
           "de": "„ich",
@@ -18356,7 +18480,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 44
         },
         {
           "de": "ist er schuldig.",
@@ -18650,7 +18775,8 @@
         {
           "de": "[SAGTE JEMAND:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "ICH HABE",
@@ -18714,7 +18840,8 @@
         {
           "de": "[UND ALS EIN ANDERER ZU IHM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 40
         },
         {
           "de": "ICH",
@@ -18837,7 +18964,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Regel kennzeichnet die Beschränkung mit einem zusätzlichen „nur“."
+          "note": "Die deutsche Regel kennzeichnet die Beschränkung mit einem zusätzlichen „nur“.",
+          "displayAt": 6
         },
         {
           "de": "bei Nicht-Verwandten,",
@@ -18860,7 +18988,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "Die deutsche Regel kennzeichnet die Beschränkung mit einem zusätzlichen „nur“."
+          "note": "Die deutsche Regel kennzeichnet die Beschränkung mit einem zusätzlichen „nur“.",
+          "displayAt": 9
         },
         {
           "de": "bei",
@@ -18923,7 +19052,8 @@
         {
           "de": "(es gilt sowohl)",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "vor",
@@ -19003,7 +19133,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "aber durch",
@@ -19076,7 +19207,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 35
         },
         {
           "de": "die Worte",
@@ -19388,7 +19520,8 @@
         {
           "de": "SOWOHL",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "VOR",
@@ -19462,7 +19595,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "ABER AUS DEM MUNDE",
@@ -19677,7 +19811,9 @@
         {
           "de": "SOWOHL",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "heRef": "4:2",
+          "displayAt": 1
         },
         {
           "de": "BEI",
@@ -19752,7 +19888,9 @@
         {
           "de": "ABER,",
           "he": [],
-          "note": "Die Ausgabe hebt den Wechsel zum Gegenfall ausdrücklich hervor."
+          "note": "Die Ausgabe hebt den Wechsel zum Gegenfall ausdrücklich hervor.",
+          "heRef": "4:2",
+          "displayAt": 9
         },
         {
           "de": "WENN",
@@ -19764,7 +19902,9 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor."
+          "note": "Die deutsche Fassung hebt die Einbeziehung in die Regel ausdrücklich hervor.",
+          "heRef": "4:2",
+          "displayAt": 12
         },
         {
           "de": "IN DIESER HINSICHT",
@@ -19783,7 +19923,9 @@
         {
           "de": "VORLAG.",
           "he": [],
-          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung."
+          "note": "Der deutsche Satzbau setzt eine Kopula oder ein Existenzverb für die hebräische Nominalfügung.",
+          "heRef": "4:2",
+          "displayAt": 12
         }
       ],
       "unrenderedHebrew": [
@@ -20171,7 +20313,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "Jemand",
@@ -20215,7 +20358,8 @@
         {
           "de": "(sie aber sagen:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 7
         },
         {
           "de": "„wir schwören,",
@@ -20304,7 +20448,8 @@
         {
           "de": "(worauf Jener sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 21
         },
         {
           "de": "„ich",
@@ -20456,7 +20601,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 40
         },
         {
           "de": "sind sie frei;",
@@ -20783,7 +20929,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "JEMAND",
@@ -20827,7 +20974,8 @@
         {
           "de": "[UND SIE IHM ERWIDERT HABEN:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 7
         },
         {
           "de": "EIN SCHWUR,",
@@ -20928,7 +21076,8 @@
         {
           "de": "[UND ALS ER ZU IHNEN SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 21
         },
         {
           "de": "ICH",
@@ -20993,7 +21142,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "ER",
@@ -21075,7 +21225,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 40
         },
         {
           "de": "SIND SIE FREI,",
@@ -21150,7 +21301,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 47
         },
         {
           "de": "ER",
@@ -21320,7 +21472,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "4:4",
+          "displayAt": 3
         },
         {
           "de": "SIND",
@@ -21346,7 +21500,9 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "heRef": "4:4",
+          "displayAt": 5
         },
         {
           "de": "NACHEINANDER,",
@@ -21361,7 +21517,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "4:4",
+          "displayAt": 8
         },
         {
           "de": "IST",
@@ -21387,7 +21545,9 @@
         {
           "de": "UND DER ANDERE FREI;",
           "he": [],
-          "note": "K urteilt nur „der erste ist schuldig“ und formuliert die Befreiung des anderen nicht eigens."
+          "note": "K urteilt nur „der erste ist schuldig“ und formuliert die Befreiung des anderen nicht eigens.",
+          "heRef": "4:4",
+          "displayAt": 9
         },
         {
           "de": "HAT",
@@ -21434,7 +21594,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "4:4",
+          "displayAt": 14
         },
         {
           "de": "IST",
@@ -21490,7 +21652,9 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung."
+          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung.",
+          "heRef": "4:4",
+          "displayAt": 20
         },
         {
           "de": "ZUERST",
@@ -21539,7 +21703,9 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "heRef": "4:4",
+          "displayAt": 26
         },
         {
           "de": "SIND",
@@ -21586,7 +21752,9 @@
         {
           "de": "JEDE",
           "he": [],
-          "note": "Die deutsche Fassung nennt den Bezugsgegenstand bzw. erklärt dessen Bedeutung."
+          "note": "Die deutsche Fassung nennt den Bezugsgegenstand bzw. erklärt dessen Bedeutung.",
+          "heRef": "4:4",
+          "displayAt": 32
         },
         {
           "de": "VON BEIDEN",
@@ -21706,7 +21874,8 @@
         {
           "de": "(hat)",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "Einer",
@@ -22076,7 +22245,8 @@
         {
           "de": "(Darauf sagen sie:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 16
         },
         {
           "de": "„wir schwören,",
@@ -22155,7 +22325,8 @@
         {
           "de": "(Sagen sie aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 26
         },
         {
           "de": "„wir schwören,",
@@ -22288,7 +22459,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "„ich",
@@ -22353,7 +22525,8 @@
         {
           "de": "ein Verwahrgut von",
           "he": [],
-          "note": "Die deutsche Ausgabe erklärt die Getreideforderung ausdrücklich als Verwahrung."
+          "note": "Die deutsche Ausgabe erklärt die Getreideforderung ausdrücklich als Verwahrung.",
+          "displayAt": 57
         },
         {
           "de": "Weizen,",
@@ -22382,7 +22555,8 @@
         {
           "de": "(hierauf sagen sie:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 60
         },
         {
           "de": "„wir schwören,",
@@ -22458,7 +22632,8 @@
         {
           "de": "(Sagen sie aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 70
         },
         {
           "de": "„wir schwören,",
@@ -22775,7 +22950,8 @@
         {
           "de": "[UND SIE IHM ERWIDERT HABEN:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 16
         },
         {
           "de": "EIN SCHWUR,",
@@ -22854,7 +23030,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 26
         },
         {
           "de": "EIN SCHWUR,",
@@ -22988,7 +23165,8 @@
         {
           "de": "[WENN ER ZU IHNEN GESAGT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "ICH",
@@ -23076,7 +23254,8 @@
         {
           "de": "[UND SIE IHM ERWIDERT HABEN:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 60
         },
         {
           "de": "EIN SCHWUR,",
@@ -23152,7 +23331,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 70
         },
         {
           "de": "EIN SCHWUR,",
@@ -23279,7 +23459,9 @@
         {
           "de": "[SAGTE JEMAND:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "heRef": "4:6",
+          "displayAt": 0
         },
         {
           "de": "ICH",
@@ -23433,12 +23615,16 @@
         {
           "de": "ER",
           "he": [],
-          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte."
+          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte.",
+          "heRef": "4:6",
+          "displayAt": 22
         },
         {
           "de": "MEINE TOCHTER",
           "he": [],
-          "note": "K hat hier keine eigene Wiederholung der Vergewaltigung/Verführung der Tochter; das deutsche Satzpaar nennt die Tochter zweimal."
+          "note": "K hat hier keine eigene Wiederholung der Vergewaltigung/Verführung der Tochter; das deutsche Satzpaar nennt die Tochter zweimal.",
+          "heRef": "4:6",
+          "displayAt": 22
         },
         {
           "de": "VERFÜHRTHAT,",
@@ -26453,7 +26639,8 @@
         {
           "de": "denn",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 20
         },
         {
           "de": "nur, wenn",
@@ -26837,7 +27024,8 @@
         {
           "de": "(Sagt er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "„bei Himmel",
@@ -26878,7 +27066,8 @@
         {
           "de": "Beschwört er sie",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "beim",
@@ -27048,7 +27237,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 36
         },
         {
           "de": "die Worte",
@@ -27124,7 +27314,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 47
         },
         {
           "de": "die Worte",
@@ -27270,7 +27461,8 @@
         {
           "de": "(Sagt man:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 66
         },
         {
           "de": "„Er schlage dich",
@@ -27535,7 +27727,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein."
+          "note": "Der deutsche Satz führt die Bedingung, Wiedergabe oder Rechtsfolge ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "BEI",
@@ -27906,7 +28099,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 66
         },
         {
           "de": "ER SCHLAGE DICH",
@@ -28143,7 +28337,8 @@
         {
           "de": "sowohl",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung."
+          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung.",
+          "displayAt": 9
         },
         {
           "de": "vor",
@@ -28224,7 +28419,8 @@
         {
           "de": "(wenn aber)",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "aus dem Munde",
@@ -28297,7 +28493,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 27
         },
         {
           "de": "die Worte",
@@ -28770,7 +28967,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "AUS DEM MUNDE",
@@ -29174,7 +29372,8 @@
         {
           "de": "(er erwidert darauf:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "„ich schwöre,",
@@ -29254,7 +29453,8 @@
         {
           "de": "(worauf Jener sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 21
         },
         {
           "de": "„ich",
@@ -29374,7 +29574,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 36
         },
         {
           "de": "ist er",
@@ -29637,7 +29838,9 @@
         {
           "de": "ZWEI",
           "he": [],
-          "note": "K nennt Geld/Silber in Schekeln (Plural). Die deutsche Ausgabe führt den traditionellen Mindestbetrag zwei ausdrücklich an."
+          "note": "K nennt Geld/Silber in Schekeln (Plural). Die deutsche Ausgabe führt den traditionellen Mindestbetrag zwei ausdrücklich an.",
+          "heRef": "5:1",
+          "displayAt": 63
         },
         {
           "de": "ŠEQEL.",
@@ -29669,7 +29872,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 3
         },
         {
           "de": "JEMAND",
@@ -29734,7 +29938,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "EIN SCHWUR,",
@@ -29873,7 +30078,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 28
         },
         {
           "de": "JENER",
@@ -30227,7 +30433,8 @@
         {
           "de": "(und er erwiderte:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 12
         },
         {
           "de": "„ich schwöre,",
@@ -30268,7 +30475,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 16
         },
         {
           "de": "ist er",
@@ -30297,7 +30505,8 @@
         {
           "de": "(Sagte er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 20
         },
         {
           "de": "„ich schwöre,",
@@ -30378,12 +30587,14 @@
         {
           "de": "(u. s. w.)“;",
           "he": [],
-          "note": "K hat noch ausdrücklich „und nicht dir“. H fasst die weitere Wiederholung in „u. s. w.“ zusammen, G endet ohne sie."
+          "note": "K hat noch ausdrücklich „und nicht dir“. H fasst die weitere Wiederholung in „u. s. w.“ zusammen, G endet ohne sie.",
+          "displayAt": 29
         },
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 30
         },
         {
           "de": "ist er",
@@ -30420,12 +30631,14 @@
         {
           "de": "R. Elieser sagt: Nur wenn er den Schwur am Ende gesagt hat. R. Simon sagt: Nur wenn er bei Jedem den Schwur wiederholt hat.",
           "he": [],
-          "note": "Die Ausgabe schiebt nach der ersten Reihe die besonderen Auffassungen von R. Elieser und R. Simon ein; bei K folgt unmittelbar der nächste Anspruch. Parma und Cambridge nennen hier die Auffassungen beider Lehrer in derselben Folge wie die deutschen Ausgaben."
+          "note": "Die Ausgabe schiebt nach der ersten Reihe die besonderen Auffassungen von R. Elieser und R. Simon ein; bei K folgt unmittelbar der nächste Anspruch. Parma und Cambridge nennen hier die Auffassungen beider Lehrer in derselben Folge wie die deutschen Ausgaben.",
+          "displayAt": null
         },
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 35
         },
         {
           "de": "„gib",
@@ -30492,7 +30705,8 @@
         {
           "de": "(und er erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 45
         },
         {
           "de": "„ich schwöre,",
@@ -30533,7 +30747,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 49
         },
         {
           "de": "ist er",
@@ -30562,7 +30777,8 @@
         {
           "de": "(Erwidert er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 53
         },
         {
           "de": "„ich schwöre,",
@@ -30635,7 +30851,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 62
         },
         {
           "de": "ist er",
@@ -30672,7 +30889,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 67
         },
         {
           "de": "„gib",
@@ -30731,7 +30949,8 @@
         {
           "de": "(und er erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 75
         },
         {
           "de": "„ich schwöre,",
@@ -30772,7 +30991,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 79
         },
         {
           "de": "ist er",
@@ -30801,7 +31021,8 @@
         {
           "de": "(Erwidert er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 83
         },
         {
           "de": "„ich schwöre,",
@@ -30860,7 +31081,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 90
         },
         {
           "de": "ist er",
@@ -31104,7 +31326,8 @@
         {
           "de": "[UND ER IHNEN ERWIDERT HAT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 12
         },
         {
           "de": "EIN SCHWUR,",
@@ -31174,7 +31397,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "EIN SCHWUR,",
@@ -31275,12 +31499,14 @@
         {
           "de": "R. ELIÊ͑ZER SAGT, NUR WENN ER DEN SCHWUR ZULETZT GESPROCHEN HAT; R. ŠIMO͑N SAGT, NUR WENN ER BEI JEDEM BESONDERS EINEN SCHWUR GESPROCHEN HAT.",
           "he": [],
-          "note": "Die Ausgabe schiebt nach der ersten Reihe die besonderen Auffassungen von R. Elieser und R. Simon ein; bei K folgt unmittelbar der nächste Anspruch. Parma und Cambridge nennen hier die Auffassungen beider Lehrer in derselben Folge wie die deutschen Ausgaben."
+          "note": "Die Ausgabe schiebt nach der ersten Reihe die besonderen Auffassungen von R. Elieser und R. Simon ein; bei K folgt unmittelbar der nächste Anspruch. Parma und Cambridge nennen hier die Auffassungen beider Lehrer in derselben Folge wie die deutschen Ausgaben.",
+          "displayAt": null
         },
         {
           "de": "[WENN JEMAND ZU EINEM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 35
         },
         {
           "de": "GIB",
@@ -31353,7 +31579,8 @@
         {
           "de": "[UND DIESER ERWIDERTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 45
         },
         {
           "de": "EIN SCHWUR,",
@@ -31423,7 +31650,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "EIN SCHWUR,",
@@ -31551,7 +31779,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 67
         },
         {
           "de": "GIB",
@@ -31610,7 +31839,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 75
         },
         {
           "de": "EIN SCHWUR,",
@@ -31674,7 +31904,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 83
         },
         {
           "de": "EIN SCHWUR,",
@@ -31982,7 +32213,8 @@
         {
           "de": "(Darauf sagt Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 10
         },
         {
           "de": "„ich",
@@ -32013,7 +32245,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "ist er schuldig.",
@@ -32355,7 +32588,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Deutscher Anschluss der eingeschobenen Lehrmeinung."
+          "note": "Deutscher Anschluss der eingeschobenen Lehrmeinung.",
+          "displayAt": 16
         },
         {
           "de": "R.",
@@ -32621,7 +32855,8 @@
         {
           "de": "(Darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 8
         },
         {
           "de": "„ich",
@@ -32650,7 +32885,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "ist er schuldig.",
@@ -32661,7 +32897,8 @@
         {
           "de": "(Sagte er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 13
         },
         {
           "de": "„ich habe",
@@ -32718,7 +32955,8 @@
         {
           "de": "(Darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 19
         },
         {
           "de": "„ich",
@@ -32747,7 +32985,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 23
         },
         {
           "de": "ist er frei.",
@@ -32758,7 +32997,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "„dein Ochs",
@@ -32850,7 +33090,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 37
         },
         {
           "de": "ist er schuldig.",
@@ -32861,7 +33102,8 @@
         {
           "de": "(Sagt aber Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 38
         },
         {
           "de": "„dein Ochs",
@@ -32920,7 +33162,8 @@
         {
           "de": "(darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "„ich",
@@ -32949,7 +33192,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 50
         },
         {
           "de": "ist er frei.",
@@ -33088,7 +33332,8 @@
         {
           "de": "(darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 66
         },
         {
           "de": "„ich",
@@ -33117,7 +33362,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 70
         },
         {
           "de": "ist er schuldig.",
@@ -33280,7 +33526,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 90
         },
         {
           "de": "ist er frei.",
@@ -33548,7 +33795,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "ICH HABE",
@@ -33647,7 +33895,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "DEIN",
@@ -33767,7 +34016,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 38
         },
         {
           "de": "DEIN OCHS",
@@ -33882,7 +34132,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "JEMAND",
@@ -34052,7 +34303,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 71
         },
         {
           "de": "ZU EINEM",
@@ -34409,7 +34661,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung."
+          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung.",
+          "displayAt": 8
         },
         {
           "de": "wenn",
@@ -34473,7 +34726,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "„ich habe",
@@ -34502,7 +34756,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 19
         },
         {
           "de": "„du hast",
@@ -34528,7 +34783,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "ist er frei.",
@@ -34539,7 +34795,8 @@
         {
           "de": "(Sagt aber Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 32
         },
         {
           "de": "„zwei",
@@ -34574,7 +34831,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 37
         },
         {
           "de": "„du hast",
@@ -34614,7 +34872,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 43
         },
         {
           "de": "„ich habe",
@@ -34660,7 +34919,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 49
         },
         {
           "de": "ist er frei.",
@@ -34671,7 +34931,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 50
         },
         {
           "de": "„ich habe",
@@ -34740,7 +35001,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 60
         },
         {
           "de": "„du hast",
@@ -34769,7 +35031,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 63
         },
         {
           "de": "„du hast",
@@ -34979,7 +35242,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 13
         },
         {
           "de": "IST ER FREI.",
@@ -34996,7 +35260,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "ICH HABE",
@@ -35025,7 +35290,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 19
         },
         {
           "de": "DU HAST",
@@ -35051,7 +35317,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "IST ER FREI;",
@@ -35062,7 +35329,8 @@
         {
           "de": "WENN ABERI:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 32
         },
         {
           "de": "ICH HABE",
@@ -35097,7 +35365,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 37
         },
         {
           "de": "DU HAST",
@@ -35126,7 +35395,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 42
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -35137,7 +35407,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 43
         },
         {
           "de": "ICH HABE",
@@ -35160,7 +35431,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "DU HAST",
@@ -35183,7 +35455,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 49
         },
         {
           "de": "IST ER FREI;",
@@ -35194,7 +35467,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 50
         },
         {
           "de": "ICH HABE",
@@ -35217,7 +35491,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 53
         },
         {
           "de": "DU HAST",
@@ -35252,7 +35527,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 59
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -35263,7 +35539,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 60
         },
         {
           "de": "DU HAST",
@@ -35286,7 +35563,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 63
         },
         {
           "de": "DU HAST",
@@ -35321,7 +35599,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 69
         },
         {
           "de": "IST ER FREI,",
@@ -35436,7 +35715,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung."
+          "note": "Die Ausgabe ergänzt eine Verknüpfung oder Einleitung zur Aufzählung.",
+          "displayAt": 3
         },
         {
           "de": "der Andere erwidert",
@@ -35494,7 +35774,8 @@
         {
           "de": "(und dieser erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "„ich habe sie",
@@ -35533,7 +35814,8 @@
         {
           "de": "(Erwidert er aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 14
         },
         {
           "de": "„du hattest",
@@ -35556,7 +35838,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "ist er schuldig.",
@@ -35567,7 +35850,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 18
         },
         {
           "de": "„ich habe",
@@ -35678,7 +35962,8 @@
         {
           "de": "(und dieser erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 35
         },
         {
           "de": "„ich habe sie",
@@ -35893,7 +36178,8 @@
         {
           "de": "[ER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "ICH HABE SIE",
@@ -35932,7 +36218,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "DU HAST",
@@ -35955,7 +36242,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -35966,7 +36254,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 18
         },
         {
           "de": "ICH HABE",
@@ -36106,7 +36395,8 @@
         {
           "de": "[ER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 35
         },
         {
           "de": "ICH HABE SIE",
@@ -36251,7 +36541,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 4
         },
         {
           "de": "„du hast",
@@ -36286,7 +36577,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "ist dieser frei.",
@@ -36297,7 +36589,8 @@
         {
           "de": "(Sagt aber Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 11
         },
         {
           "de": "„ich habe",
@@ -36331,7 +36624,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "„du hast",
@@ -36386,7 +36680,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "ist dieser schuldig,",
@@ -36426,7 +36721,8 @@
         {
           "de": "(Sagt Jemand:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 29
         },
         {
           "de": "„ich habe",
@@ -36455,7 +36751,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "„du hast",
@@ -36490,7 +36787,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 39
         },
         {
           "de": "ist dieser frei.",
@@ -36501,7 +36799,8 @@
         {
           "de": "(Sagt Jener aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 40
         },
         {
           "de": "„ich habe",
@@ -36530,7 +36829,8 @@
         {
           "de": "(und dieser erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 44
         },
         {
           "de": "„du hast",
@@ -36565,7 +36865,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 50
         },
         {
           "de": "ist dieser schuldig,",
@@ -36959,7 +37260,8 @@
         {
           "de": "Gesteht er",
           "he": [],
-          "note": "Der nachfolgende deutsche Satz ergänzt das Geständnis oder Bestreiten aus der parallelen Klausel."
+          "note": "Der nachfolgende deutsche Satz ergänzt das Geständnis oder Bestreiten aus der parallelen Klausel.",
+          "displayAt": 106
         },
         {
           "de": "einen Teil",
@@ -36976,12 +37278,14 @@
         {
           "de": "ein,",
           "he": [],
-          "note": "Der nachfolgende deutsche Satz ergänzt das Geständnis oder Bestreiten aus der parallelen Klausel."
+          "note": "Der nachfolgende deutsche Satz ergänzt das Geständnis oder Bestreiten aus der parallelen Klausel.",
+          "displayAt": 106
         },
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 108
         },
         {
           "de": "ist er",
@@ -37196,7 +37500,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 4
         },
         {
           "de": "DU HAST",
@@ -37231,7 +37536,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 10
         },
         {
           "de": "IST ER FREI;",
@@ -37242,7 +37548,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "ICH HABE",
@@ -37276,7 +37583,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "DU HAST",
@@ -37331,7 +37639,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "IST ER SCHULDIG,",
@@ -37371,7 +37680,8 @@
         {
           "de": "[WENN JEMAND ZU EINEM SAGT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 29
         },
         {
           "de": "ICH HABE",
@@ -37400,7 +37710,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "DU HAST",
@@ -37435,7 +37746,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 39
         },
         {
           "de": "IST ER FREI;",
@@ -37446,7 +37758,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 40
         },
         {
           "de": "ICH HABE",
@@ -37475,7 +37788,8 @@
         {
           "de": "[UND DIESER IHM ERWIDERT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 44
         },
         {
           "de": "DU HAST",
@@ -37510,7 +37824,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 50
         },
         {
           "de": "IST ER SCHULDIG,",
@@ -37545,7 +37860,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 54
         },
         {
           "de": "ER VON IHM",
@@ -37626,7 +37942,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "JEMAND",
@@ -37839,7 +38156,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 92
         },
         {
           "de": "ER VON IHM",
@@ -38005,7 +38323,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 105
         },
         {
           "de": "IST ER SCHULDIG,",
@@ -38768,7 +39087,8 @@
         {
           "de": "WEGEN DIESES",
           "he": [],
-          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte."
+          "note": "Das deutsche Subjekt bzw. Objekt erläutert das im Kontext Gemeinte.",
+          "displayAt": 18
         },
         {
           "de": "BRAUCHT",
@@ -39351,7 +39671,8 @@
         {
           "de": "oder:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "„ich habe",
@@ -39460,7 +39781,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 66
         },
         {
           "de": "ist er frei.",
@@ -39488,7 +39810,8 @@
         {
           "de": "„(die Frucht reichte)",
           "he": [],
-          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein."
+          "note": "Die deutsche Fassung setzt die in K nur vorausgesetzte Handlung oder ihren Gegenstand ausdrücklich ein.",
+          "displayAt": 69
         },
         {
           "de": "bis an",
@@ -39517,7 +39840,8 @@
         {
           "de": "„nur",
           "he": [],
-          "note": "Die Wertung der Höhe „nur/auch“ wird in der Ausgabe eigens betont."
+          "note": "Die Wertung der Höhe „nur/auch“ wird in der Ausgabe eigens betont.",
+          "displayAt": 73
         },
         {
           "de": "bis ans",
@@ -39534,7 +39858,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 75
         },
         {
           "de": "ist dieser schuldig.",
@@ -39707,7 +40032,8 @@
         {
           "de": "[WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "JEMAND",
@@ -39937,7 +40263,8 @@
         {
           "de": "[WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 47
         },
         {
           "de": "JEMAND",
@@ -40091,7 +40418,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 67
         },
         {
           "de": "DER EINE",
@@ -40144,7 +40472,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 75
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -40414,7 +40743,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "ist dieser frei.",
@@ -40425,7 +40755,8 @@
         {
           "de": "(Sagt Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 27
         },
         {
           "de": "„ich habe dir",
@@ -40570,7 +40901,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 45
         },
         {
           "de": "ist dieser schuldig.",
@@ -40581,7 +40913,8 @@
         {
           "de": "(Sagt der Schuldner:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "„du hast mir",
@@ -40731,7 +41064,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 64
         },
         {
           "de": "ist dieser frei.",
@@ -40742,7 +41076,8 @@
         {
           "de": "(Sagt aber der Schuldner:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 66
         },
         {
           "de": "„du hast mir",
@@ -40892,7 +41227,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 84
         },
         {
           "de": "ist dieser schuldig.",
@@ -41054,7 +41390,8 @@
         {
           "de": "[GELD]",
           "he": [],
-          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich."
+          "note": "Die Ausgabe nennt den aus dem Zusammenhang bekannten Gegenstand ausdrücklich.",
+          "displayAt": 0
         },
         {
           "de": "AUF",
@@ -41230,7 +41567,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "IST ERFREI;",
@@ -41241,7 +41579,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 27
         },
         {
           "de": "ICH HABE DIR",
@@ -41374,7 +41713,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 45
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -41385,7 +41725,8 @@
         {
           "de": "[WENN DER EINE SAGT:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "DU HAST MIR",
@@ -41513,7 +41854,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 64
         },
         {
           "de": "IST ERFREI;",
@@ -41524,7 +41866,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein."
+          "note": "Die deutsche Ausgabe leitet die Verknüpfung, Alternative oder Gegenbedingung ausdrücklich ein.",
+          "displayAt": 66
         },
         {
           "de": "DU HAST MIR",
@@ -41652,7 +41995,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 84
         },
         {
           "de": "IST ER SCHULDIG.",
@@ -42159,7 +42503,8 @@
         {
           "de": "Auf welche Weise?",
           "he": [],
-          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels."
+          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels.",
+          "displayAt": 48
         },
         {
           "de": "Er sagt",
@@ -42446,7 +42791,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "ER",
@@ -42657,7 +43003,8 @@
         {
           "de": "WENN ZUM BEISPIEL",
           "he": [],
-          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels."
+          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels.",
+          "displayAt": 48
         },
         {
           "de": "DIESER",
@@ -43026,7 +43373,8 @@
         {
           "de": "Auf weiche Weise?",
           "he": [],
-          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels."
+          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels.",
+          "displayAt": 33
         },
         {
           "de": "Er sagt",
@@ -43168,7 +43516,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 2
         },
         {
           "de": "ZEUGEN BEKUNDEN,",
@@ -43347,7 +43696,8 @@
         {
           "de": "WENN ZUM BEISPIEL",
           "he": [],
-          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels."
+          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels.",
+          "displayAt": 33
         },
         {
           "de": "DIESER SAGT:",
@@ -43687,7 +44037,8 @@
         {
           "de": "Auf welche Weise?",
           "he": [],
-          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels."
+          "note": "Der deutsche Text hat hier eine eigene Einleitung des Beispiels.",
+          "displayAt": 32
         },
         {
           "de": "Er sagt",
@@ -43822,7 +44173,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 2
         },
         {
           "de": "ZEUGEN BEKUNDEN,",
@@ -44329,7 +44681,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 25
         },
         {
           "de": "schwört",
@@ -44404,7 +44757,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede."
+          "note": "Eine deutsche Einleitung verdeutlicht den Anschluss an die vorige Rede.",
+          "displayAt": 34
         },
         {
           "de": "die Worte",
@@ -46655,7 +47009,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "ER",
@@ -46836,7 +47191,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "JEMAND",
@@ -47036,7 +47392,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 74
         },
         {
           "de": "ER",
@@ -47389,7 +47746,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "ein",
@@ -47917,7 +48275,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 82
         },
         {
           "de": "empfängt er",
@@ -48061,7 +48420,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "EIN EINZELNER",
@@ -48580,7 +48940,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 82
         },
         {
           "de": "ERHÄLT ER",
@@ -48793,7 +49154,8 @@
         {
           "de": "(und der Andere erwidert:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 19
         },
         {
           "de": "„ich will,",
@@ -49174,7 +49536,8 @@
         {
           "de": "UND ERWIDERT JENER:",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 19
         },
         {
           "de": "ICH WILL,",
@@ -50076,7 +50439,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 16
         },
         {
           "de": "„er ist gebrochen worden!“,",
@@ -50129,7 +50493,8 @@
         {
           "de": "(oder er sagt.:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 25
         },
         {
           "de": "„er ist gefangen worden!“,",
@@ -50182,7 +50547,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 34
         },
         {
           "de": "„er ist gestohlen worden!“,",
@@ -50238,7 +50604,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 43
         },
         {
           "de": "„er ist verloren gegangen!“,",
@@ -50291,7 +50658,8 @@
         {
           "de": "(darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 52
         },
         {
           "de": "„ich",
@@ -50320,7 +50688,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 56
         },
         {
           "de": "ist er frei.",
@@ -50483,7 +50852,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 16
         },
         {
           "de": "ER HABE EINEN BRUCH ERLITTEN,",
@@ -50535,7 +50905,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 25
         },
         {
           "de": "ER SEI GEFANGEN WORDEN,",
@@ -50587,7 +50958,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 34
         },
         {
           "de": "ER SEI GESTOHLEN WORDEN,",
@@ -50642,7 +51014,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 43
         },
         {
           "de": "ER SEI ABHANDEN GEKOMMEN,",
@@ -50925,7 +51298,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 23
         },
         {
           "de": "ist er frei.",
@@ -50936,7 +51310,8 @@
         {
           "de": "(Fragt Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "„wo",
@@ -51040,7 +51415,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 37
         },
         {
           "de": "muss er",
@@ -51132,7 +51508,8 @@
         {
           "de": "(Fragt Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "„wo",
@@ -51542,7 +51919,8 @@
         {
           "de": "[WENN ER ZU IHM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "WO",
@@ -51651,7 +52029,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 37
         },
         {
           "de": "MUSS ER",
@@ -51737,7 +52116,8 @@
         {
           "de": "[WENN ER ZU IHM SAGTE:]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "WO",
@@ -51836,7 +52216,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 59
         },
         {
           "de": "MUSS ER",
@@ -52074,7 +52455,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "muss er",
@@ -52403,7 +52785,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "MUSS ER",
@@ -52483,7 +52866,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "ER,",
@@ -52746,7 +53130,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "„er ist gebrochen worden!“,",
@@ -52799,7 +53184,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "„er ist gefangen worden!“,",
@@ -52852,7 +53238,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "„er ist gestohlen worden!“,",
@@ -52905,7 +53292,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 42
         },
         {
           "de": "„er ist verloren gegangen!“",
@@ -52958,7 +53346,8 @@
         {
           "de": "(darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 51
         },
         {
           "de": "„ich",
@@ -52987,7 +53376,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 55
         },
         {
           "de": "ist er frei.",
@@ -53138,7 +53528,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 15
         },
         {
           "de": "ER HABE EINEN BRÜCH ERLITTEN,",
@@ -53190,7 +53581,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 24
         },
         {
           "de": "ER SEI GEFANGEN WORDEN,",
@@ -53242,7 +53634,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 33
         },
         {
           "de": "ER SEI GESTOHLEN WORDEN,",
@@ -53294,7 +53687,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 42
         },
         {
           "de": "ER SEI ABHANDEN GEKOMMEN,",
@@ -53577,7 +53971,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 23
         },
         {
           "de": "ist er schuldig.",
@@ -53673,7 +54068,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 37
         },
         {
           "de": "„er ist gebrochen worden!“,",
@@ -53737,7 +54133,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "„er ist gestohlen worden!“,",
@@ -53760,7 +54157,8 @@
         {
           "de": "(oder er sagt:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 49
         },
         {
           "de": "„er ist verloren gegangen!“",
@@ -53783,7 +54181,8 @@
         {
           "de": "(darauf Jener:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 52
         },
         {
           "de": "„ich",
@@ -53813,7 +54212,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 56
         },
         {
           "de": "ist er frei.",
@@ -53824,7 +54224,8 @@
         {
           "de": "(Sagt dieser aber:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 57
         },
         {
           "de": "„er ist gestorben“",
@@ -53914,7 +54315,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 70
         },
         {
           "de": "ist er schuldig.",
@@ -53925,7 +54327,8 @@
         {
           "de": "(Sagt dieser:)",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 71
         },
         {
           "de": "„er ist verloren gegangen“",
@@ -54012,7 +54415,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 84
         },
         {
           "de": "ist er frei.",
@@ -54023,7 +54427,8 @@
         {
           "de": "Dies ist die Regel: Wer lügt (und dadurch) von Schuld zur Schuld oder von Freiheit zur Freiheit oder von Freiheit zur Schuld (kommt), der ist frei; (wenn er aber dadurch) von Schuld zur Freiheit (kommt), so ist er schuldig.",
           "he": [],
-          "note": "Die deutschen Ausgaben stellen eine weitere ausführliche Regel für den Wechsel zwischen Haftung und Befreiung vor die abschließende Regel über Erleichterung und Erschwerung. K hat allein die letztere. Auch Parma und Cambridge enden mit der kurzen Regel über Erleichterung und Erschwerung."
+          "note": "Die deutschen Ausgaben stellen eine weitere ausführliche Regel für den Wechsel zwischen Haftung und Befreiung vor die abschließende Regel über Erleichterung und Erschwerung. K hat allein die letztere. Auch Parma und Cambridge enden mit der kurzen Regel über Erleichterung und Erschwerung.",
+          "displayAt": null
         },
         {
           "de": "[Dies ist",
@@ -54081,7 +54486,8 @@
         {
           "de": "wer",
           "he": [],
-          "note": "Die Übersetzung ergänzt das bereits im parallelen Ausspruch Genannte."
+          "note": "Die Übersetzung ergänzt das bereits im parallelen Ausspruch Genannte.",
+          "displayAt": 93
         },
         {
           "de": "aber",
@@ -54333,7 +54739,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich."
+          "note": "Der deutsche Satzbau bezeichnet die Bedingung ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "JEMAND",
@@ -54445,7 +54852,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 37
         },
         {
           "de": "ER HABE EINEN BRUCH ERLITTEN,",
@@ -54519,7 +54927,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 46
         },
         {
           "de": "ER SEI GESTOHLEN WORDEN,",
@@ -54547,7 +54956,8 @@
         {
           "de": "[ODER ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 49
         },
         {
           "de": "ER SEI ABHANDEN GEKOMMEN,",
@@ -54622,7 +55032,8 @@
         {
           "de": "[WENN ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 57
         },
         {
           "de": "ER SEI VERENDET,",
@@ -54726,7 +55137,8 @@
         {
           "de": "[WENN ER ERWIDERTE,]",
           "he": [],
-          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein."
+          "note": "Die deutsche Ausgabe nennt die Sprecher ausdrücklich oder leitet eine hebräische Direktrede ein.",
+          "displayAt": 71
         },
         {
           "de": "ER SEI ABHANDEN GEKOMMEN",
@@ -54831,7 +55243,8 @@
         {
           "de": "DLE REGEL HIERBEI IST: WER STATT EINES FALLES, WEGEN DESSEN ER SCHULDIG IST, EINEN FALL, WEGEN DESSEN ER SCHULDIG IST, ODER STATT EINES FALLES, WEGEN DESSEN ER FREI IST, EINEN FALL, WEGEN DESSEN ER FREI IST, ODER STATT EINES FALLES, WEGEN DESSEN ER FREI IST, EINEN FALL, WEGEN DESSEN ER SCHULDIG IST, ANGIBT, IST FREI; WENN STATT EINES FALLES, WEGEN DESSEN ER SCHULDIG IST, EINEN FALL, WEGEN DESSEN ER FREI IST, SO IST ER SCHULDIG.",
           "he": [],
-          "note": "Die deutschen Ausgaben stellen eine weitere ausführliche Regel für den Wechsel zwischen Haftung und Befreiung vor die abschließende Regel über Erleichterung und Erschwerung. K hat allein die letztere. Auch Parma und Cambridge enden mit der kurzen Regel über Erleichterung und Erschwerung."
+          "note": "Die deutschen Ausgaben stellen eine weitere ausführliche Regel für den Wechsel zwischen Haftung und Befreiung vor die abschließende Regel über Erleichterung und Erschwerung. K hat allein die letztere. Auch Parma und Cambridge enden mit der kurzen Regel über Erleichterung und Erschwerung.",
+          "displayAt": null
         },
         {
           "de": "DIE REGEL",
@@ -54888,7 +55301,8 @@
         {
           "de": "WER DURCH SEIN SCHWÖREN",
           "he": [],
-          "note": "Die Übersetzung ergänzt das bereits im parallelen Ausspruch Genannte."
+          "note": "Die Übersetzung ergänzt das bereits im parallelen Ausspruch Genannte.",
+          "displayAt": 93
         },
         {
           "de": "SICH",

@@ -346,7 +346,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "ist sie angetraut.",
@@ -475,7 +476,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 28
         },
         {
           "de": "ist sie",
@@ -498,7 +500,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 30
         },
         {
           "de": "sie",
@@ -549,7 +552,8 @@
         {
           "de": "(Wenn er aber gesagt hat): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 35
         },
         {
           "de": "von jetzt ab",
@@ -626,7 +630,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 45
         },
         {
           "de": "ist sie angetraut",
@@ -649,7 +654,8 @@
         {
           "de": "Ist sie die Tochter eines Israeliten und er ein Priester oder",
           "he": [],
-          "note": "Die zusätzliche Paarung Israelitin/Priester fehlt an dieser Stelle der aktiven Kaufmann-Lesart."
+          "note": "Die zusätzliche Paarung Israelitin/Priester fehlt an dieser Stelle der aktiven Kaufmann-Lesart.",
+          "displayAt": null
         },
         {
           "de": "sie",
@@ -682,7 +688,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "darf sie",
@@ -1050,7 +1057,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "IST SIE",
@@ -1198,7 +1206,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 30
         },
         {
           "de": "SIE",
@@ -1231,7 +1240,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 33
         },
         {
           "de": "DARF SIE",
@@ -1254,7 +1264,8 @@
         {
           "de": "WENN [ER GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 35
         },
         {
           "de": "VON JETZT AB",
@@ -1325,7 +1336,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 45
         },
         {
           "de": "IST SIE ANGETRAUT",
@@ -1348,7 +1360,8 @@
         {
           "de": "IST SIE DIE TOCHTER EINES JISRAÉLITEN UND ER PRIESTER ODER",
           "he": [],
-          "note": "Die zusätzliche Paarung Israelitin/Priester steht an dieser Stelle nicht in Kaufmanns aktiver Textschicht."
+          "note": "Die zusätzliche Paarung Israelitin/Priester steht an dieser Stelle nicht in Kaufmanns aktiver Textschicht.",
+          "displayAt": null
         },
         {
           "de": "DIE TOCHTER",
@@ -1376,7 +1389,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "DARF SIE",
@@ -1805,7 +1819,8 @@
         {
           "de": "(Wenn er gesagt hat): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 16
         },
         {
           "de": "unter",
@@ -1869,7 +1884,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "ist sie,",
@@ -1880,7 +1896,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 24
         },
         {
           "de": "er",
@@ -1956,7 +1973,8 @@
         {
           "de": "(Sagt er): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 34
         },
         {
           "de": "unter",
@@ -2049,7 +2067,8 @@
         {
           "de": "(Sagt er): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 45
         },
         {
           "de": "unter",
@@ -2160,7 +2179,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 59
         },
         {
           "de": "ist sie",
@@ -2562,7 +2582,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "MIT",
@@ -2626,7 +2647,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "IST SIE",
@@ -2642,7 +2664,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 24
         },
         {
           "de": "ER",
@@ -2712,7 +2735,8 @@
         {
           "de": "SAGTE ER:",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 34
         },
         {
           "de": "MIT",
@@ -2805,7 +2829,8 @@
         {
           "de": "WENN:",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 45
         },
         {
           "de": "MIT",
@@ -2909,7 +2934,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 59
         },
         {
           "de": "IST SIE",
@@ -3249,7 +3275,8 @@
         {
           "de": "(Sagt er): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "unter",
@@ -3301,7 +3328,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "ist sie,",
@@ -3377,7 +3405,8 @@
         {
           "de": "(Sagt er): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 28
         },
         {
           "de": "unter",
@@ -3459,7 +3488,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 38
         },
         {
           "de": "er",
@@ -3487,7 +3517,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 41
         },
         {
           "de": "ist sie",
@@ -3809,7 +3840,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 12
         },
         {
           "de": "MIT",
@@ -3867,7 +3899,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 23
         },
         {
           "de": "IST SIE",
@@ -3948,7 +3981,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 28
         },
         {
           "de": "MIT",
@@ -4054,7 +4088,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 41
         },
         {
           "de": "IST SIE",
@@ -4951,7 +4986,8 @@
         {
           "de": "BEI DIESER",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "HEISST ES:",
@@ -5818,7 +5854,8 @@
         {
           "de": "oder:",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 39
         },
         {
           "de": "„…",
@@ -5861,7 +5898,8 @@
         {
           "de": "oder:",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 43
         },
         {
           "de": "„…",
@@ -5944,7 +5982,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "ist sie",
@@ -6074,7 +6113,8 @@
         {
           "de": "Wenn aber die Frau des andern schwanger war, und die Frucht schon erkennbar war, so haben seine Worte Bestand, und wenn sie ein Mädchen gebiert, ist dieses angetraut.",
           "he": [],
-          "note": "Die gesamte Ausnahme für die bereits erkennbare Schwangerschaft fehlt hier im Kaufmann-Text."
+          "note": "Die gesamte Ausnahme für die bereits erkennbare Schwangerschaft fehlt hier im Kaufmann-Text.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -6713,7 +6753,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "IST SIE",
@@ -6844,7 +6885,8 @@
         {
           "de": "(IST ABER DIE FRAU SCHWANGER UND DIE GEBURT BEMERKBAR, SIND SEINE WORTE GÜLTIG, UND WENN SIE EIN MÄDCHEN GEBIERT, IHM ANGETRAUT.)",
           "he": [],
-          "note": "Die ganze Ausnahme für eine erkennbare Schwangerschaft fehlt im Kaufmann-Text."
+          "note": "Die ganze Ausnahme für eine erkennbare Schwangerschaft fehlt im Kaufmann-Text.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -7228,7 +7270,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "ist sie,",
@@ -7239,7 +7282,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 14
         },
         {
           "de": "er",
@@ -7328,7 +7372,8 @@
         {
           "de": "(Wenn jemand zu einer Frau gesagt hat): „(Du seist mir angetraut)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 25
         },
         {
           "de": "unter",
@@ -7372,7 +7417,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 31
         },
         {
           "de": "ist sie,",
@@ -7383,7 +7429,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 30
         },
         {
           "de": "der Vater",
@@ -7489,7 +7536,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "belehrt man",
@@ -7808,7 +7856,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "IST SIE,",
@@ -7819,7 +7868,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 14
         },
         {
           "de": "ER",
@@ -8178,7 +8228,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "ist er beglaubt.",
@@ -8189,7 +8240,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "einer",
@@ -8236,7 +8288,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "müssen",
@@ -8569,7 +8622,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "IST ER GLAUBHAFT.",
@@ -8580,7 +8634,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "EINER",
@@ -8998,7 +9053,8 @@
         {
           "de": "oder:",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 4
         },
         {
           "de": "„Ich habe sie",
@@ -9044,7 +9100,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "ist er,",
@@ -9100,7 +9157,8 @@
         {
           "de": "(Wenn er sagt):",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "„Ich habe sie",
@@ -9174,7 +9232,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "ist er",
@@ -9197,7 +9256,8 @@
         {
           "de": "(Wenn er sagt):",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 21
         },
         {
           "de": "„Sie war gefangen,",
@@ -9214,7 +9274,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "ist er,",
@@ -9277,7 +9338,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 31
         },
         {
           "de": "jemand",
@@ -9332,7 +9394,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 39
         },
         {
           "de": "ist er beglaubt,",
@@ -9343,7 +9406,8 @@
         {
           "de": "wenn aber:",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 41
         },
         {
           "de": "„Ich",
@@ -9907,7 +9971,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "IST ER GLAUBHAFT;",
@@ -9918,7 +9983,8 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "ICH HABE",
@@ -9992,7 +10058,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "IST ER",
@@ -10015,7 +10082,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 21
         },
         {
           "de": "SIE WAR GEFANGEN",
@@ -10032,7 +10100,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "IST ER,",
@@ -10686,7 +10755,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "sind",
@@ -10726,10 +10796,17 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 31,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             31
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -10796,7 +10873,8 @@
         {
           "de": "(Wenn er sagt):",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 47
         },
         {
           "de": "„Ich habe",
@@ -10935,7 +11013,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 67
         },
         {
           "de": "sind",
@@ -10975,10 +11054,17 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 69,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             69
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -11342,7 +11428,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "sind",
@@ -11388,7 +11475,8 @@
         {
           "de": "Wenn sie sagt:",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 13
         },
         {
           "de": "„Du hast mich angetraut.“,",
@@ -11429,7 +11517,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 18
         },
         {
           "de": "sind",
@@ -11544,7 +11633,8 @@
           "de": "so",
           "he": [],
           "heRef": "3:11",
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "sind",
@@ -11604,7 +11694,8 @@
           "de": "Ihm",
           "he": [],
           "heRef": "3:11",
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "sind",
@@ -11983,7 +12074,8 @@
         {
           "de": "SAGT SIE:",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 13
         },
         {
           "de": "DU HAST DIR MICH ANGETRAUT,",
@@ -12404,7 +12496,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 29
         },
         {
           "de": "sind",
@@ -12455,7 +12548,8 @@
         {
           "de": "Ihm",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "sind",
@@ -13191,7 +13285,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 14
         },
         {
           "de": "die Tochter eines Priesters",
@@ -13345,7 +13440,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 35
         },
         {
           "de": "eine Witwe",
@@ -13447,7 +13543,8 @@
         {
           "de": "In",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 49
         },
         {
           "de": "allen",
@@ -13557,7 +13654,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 67
         },
         {
           "de": "jemand",
@@ -13613,7 +13711,8 @@
         {
           "de": "In",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 76
         },
         {
           "de": "allen",
@@ -13714,7 +13813,8 @@
         {
           "de": "Beim",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 92
         },
         {
           "de": "Kind",
@@ -14231,7 +14331,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 14
         },
         {
           "de": "EINE PRIESTERSTOCHTER,",
@@ -14371,7 +14472,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 35
         },
         {
           "de": "EINE WITWE",
@@ -14475,7 +14577,8 @@
         {
           "de": "IN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 49
         },
         {
           "de": "JEDEM",
@@ -14578,7 +14681,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 67
         },
         {
           "de": "JEMAND",
@@ -14619,7 +14723,8 @@
         {
           "de": "IN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 76
         },
         {
           "de": "JEDEM",
@@ -14959,7 +15064,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "ein Bastard",
@@ -14982,7 +15088,8 @@
         {
           "de": "dann",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -15004,7 +15111,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "man ihn",
@@ -15260,7 +15368,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "DAS HURENKIND",
@@ -17831,7 +17940,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "muß er",
@@ -17902,7 +18012,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 12
         },
         {
           "de": "ihrer Mutter,",
@@ -17991,7 +18102,8 @@
         {
           "de": "Wenn (er)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 26
         },
         {
           "de": "eine Levitin",
@@ -18015,7 +18127,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 28
         },
         {
           "de": "fügt man",
@@ -18329,7 +18442,8 @@
         {
           "de": "BEI",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 26
         },
         {
           "de": "EINER LEVITIN",
@@ -19618,7 +19732,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "ein Israelit",
@@ -19669,7 +19784,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "aber ein Entweihter",
@@ -20231,7 +20347,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "EIN JISRAÉLIT",
@@ -20282,7 +20399,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "ABER EIN ENTWEIHTER",
@@ -20449,7 +20567,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "4:7",
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 5
         },
         {
           "de": "EIN JISRAÉLIT",
@@ -20503,7 +20622,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "4:7",
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "EIN PROSELYT",
@@ -20566,7 +20686,8 @@
           "de": "WENN",
           "he": [],
           "heRef": "4:7",
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 18
         },
         {
           "de": "ABER",
@@ -21047,7 +21168,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 5
         },
         {
           "de": "ein Israelit",
@@ -21098,7 +21220,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "ein Proselyt",
@@ -21155,7 +21278,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 18
         },
         {
           "de": "aber",
@@ -21218,7 +21342,8 @@
         {
           "de": "Dies gilt",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "sowohl",
@@ -21283,7 +21408,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 35
         },
         {
           "de": "muß",
@@ -21522,7 +21648,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "ist er",
@@ -21608,7 +21735,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "sind sie",
@@ -21786,7 +21914,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "IST ER",
@@ -22339,7 +22468,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 20
         },
         {
           "de": "es",
@@ -22458,7 +22588,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 33
         },
         {
           "de": "eine Frau",
@@ -22608,7 +22739,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 52
         },
         {
           "de": "es",
@@ -23284,7 +23416,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 33
         },
         {
           "de": "EINE FRAU",
@@ -23871,7 +24004,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "muß",
@@ -23935,7 +24069,8 @@
         {
           "de": "(Wenn er sagt):",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 31
         },
         {
           "de": "„Sie ist gestorben,",
@@ -23963,7 +24098,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 34
         },
         {
           "de": "muß er",
@@ -24347,7 +24483,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "BRAUCHT",
@@ -24411,7 +24548,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 31
         },
         {
           "de": "SIE IST GESTORBEN",
@@ -24439,7 +24577,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 34
         },
         {
           "de": "MUSS ER",
@@ -24714,7 +24853,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "muß er",
@@ -24767,7 +24907,8 @@
         {
           "de": "(Wenn er sagt):",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 17
         },
         {
           "de": "„Sie ist gestorben,",
@@ -24795,7 +24936,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "muß er",
@@ -25032,7 +25174,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "MUSS ER",
@@ -25085,7 +25228,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 17
         },
         {
           "de": "SIE IST GESTORBEN",
@@ -25113,7 +25257,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "MUSS ER",
@@ -25556,7 +25701,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 27
         },
         {
           "de": "darf er",
@@ -25681,7 +25827,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 43
         },
         {
           "de": "sie",
@@ -25703,7 +25850,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 45
         },
         {
           "de": "schläft",
@@ -26135,7 +26283,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 27
         },
         {
           "de": "DARF ER",
@@ -26254,7 +26403,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 45
         },
         {
           "de": "SCHLAFE",
@@ -28531,7 +28681,8 @@
         {
           "de": "und bete zu dem, dem der Reichtum und die Güter gehören;",
           "he": [],
-          "note": "Die Aufforderung zum Gebet an den Eigentümer von Reichtum und Gütern fehlt in der Kaufmann-Rede."
+          "note": "Die Aufforderung zum Gebet an den Eigentümer von Reichtum und Gütern fehlt in der Kaufmann-Rede.",
+          "displayAt": null
         },
         {
           "de": "denn",
@@ -28634,7 +28785,8 @@
         {
           "de": "R. Simon, der Sohn Eliësers,",
           "he": [],
-          "note": "Die deutsche Fassung nennt Rabbi Simon und seinen Vater. Bei Kaufmann steht hier nur „er pflegte zu sagen“."
+          "note": "Die deutsche Fassung nennt Rabbi Simon und seinen Vater. Bei Kaufmann steht hier nur „er pflegte zu sagen“.",
+          "displayAt": 102
         },
         {
           "de": "sagt:",
@@ -28739,7 +28891,8 @@
         {
           "de": "Und",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 120
         },
         {
           "de": "sie",
@@ -29084,7 +29237,8 @@
         {
           "de": "R. Jehuda sagt in seinem Namen: Eseltreiber sind meist frevelhaft, Kamelführer meist ehrlich, Schiffer meist fromm. Der beste unter den Ärzten verfällt der Hölle, und der ehrlichste unter den Schlächtern ist ein Genosse Amaleks.",
           "he": [],
-          "note": "Der Spruch über die Berufsgruppen, Ärzte und Schlächter samt Zuschreibung an Rabbi Jehuda fehlt in der Kaufmann-Fassung."
+          "note": "Der Spruch über die Berufsgruppen, Ärzte und Schlächter samt Zuschreibung an Rabbi Jehuda fehlt in der Kaufmann-Fassung.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -29257,7 +29411,8 @@
         {
           "de": "Bei",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 187
         },
         {
           "de": "jedem",
@@ -29403,7 +29558,8 @@
         {
           "de": "Bei",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 215
         },
         {
           "de": "der Tora",
@@ -29537,7 +29693,8 @@
         {
           "de": "(Jes. 40, 31):",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die genaue biblische Fundstelle hinzu."
+          "note": "Die deutsche Ausgabe fügt die genaue biblische Fundstelle hinzu.",
+          "displayAt": 234
         },
         {
           "de": "„Und die auf",
@@ -29596,7 +29753,8 @@
         {
           "de": "(Ps. 92, 15):",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die genaue biblische Fundstelle hinzu."
+          "note": "Die deutsche Ausgabe fügt die genaue biblische Fundstelle hinzu.",
+          "displayAt": 251
         },
         {
           "de": "„Noch",
@@ -31093,7 +31251,8 @@
         {
           "de": "UND FLEHE ZU DEM, DEM DER REICHTUM UND DIE GÜTER GEHÖREN,",
           "he": [],
-          "note": "Die Aufforderung zum Gebet an den Eigentümer von Reichtum und Gütern fehlt in der Kaufmann-Rede."
+          "note": "Die Aufforderung zum Gebet an den Eigentümer von Reichtum und Gütern fehlt in der Kaufmann-Rede.",
+          "displayAt": null
         },
         {
           "de": "DENN",
@@ -31192,7 +31351,8 @@
         {
           "de": "R. ŠIMO͑N B. ELEA͑ZAR",
           "he": [],
-          "note": "Die deutsche Fassung nennt Rabbi Simon und seinen Vater. Bei Kaufmann steht hier nur „er pflegte zu sagen“."
+          "note": "Die deutsche Fassung nennt Rabbi Simon und seinen Vater. Bei Kaufmann steht hier nur „er pflegte zu sagen“.",
+          "displayAt": 102
         },
         {
           "de": "SAGTE:",
@@ -31583,7 +31743,8 @@
         {
           "de": "R. JEHUDA SAGTE IN SEINEM NAMEN: ESELTREIBER SIND MEIST FREVELHAFT, KAMELTREIBER SIND MEIST EHRLICH, SCHIFFER SIND MEIST FROMM. DER BESTE UNTER DEN ÄRZTEN FÜR DAS FEGEFEUER UND DER EHRLICHSTE UNTER DEN SCHLÄCHTERN IST EIN GESELLSCHAFTER A͑MALEQS.",
           "he": [],
-          "note": "Der Spruch über die Berufsgruppen, Ärzte und Schlächter samt Zuschreibung an Rabbi Jehuda fehlt in der Kaufmann-Fassung."
+          "note": "Der Spruch über die Berufsgruppen, Ärzte und Schlächter samt Zuschreibung an Rabbi Jehuda fehlt in der Kaufmann-Fassung.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -31666,7 +31827,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 177
         },
         {
           "de": "IHREM",
@@ -31944,7 +32106,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 219
         },
         {
           "de": "BEHÜTET",

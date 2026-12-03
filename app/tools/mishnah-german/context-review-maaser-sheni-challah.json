@@ -1003,7 +1003,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 5
         },
         {
           "de": "es",
@@ -1044,7 +1045,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 8
         },
         {
           "de": "es",
@@ -1146,7 +1148,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 20
         },
         {
           "de": "es",
@@ -1400,7 +1403,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DEN ZEHNTEN",
@@ -1423,7 +1427,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 5
         },
         {
           "de": "ER",
@@ -1458,7 +1463,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 8
         },
         {
           "de": "ER",
@@ -1555,7 +1561,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 20
         },
         {
           "de": "FEHLERFREI,",
@@ -2064,7 +2071,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "wird",
@@ -2119,7 +2127,8 @@
         {
           "de": "Von",
           "he": [],
-          "note": "Deutscher Neubeginn des elliptischen Falles."
+          "note": "Deutscher Neubeginn des elliptischen Falles.",
+          "displayAt": 16
         },
         {
           "de": "zugemachten",
@@ -2319,7 +2328,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -2376,7 +2386,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "IST",
@@ -2437,7 +2448,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Deutscher Neubeginn des elliptischen Falls."
+          "note": "Deutscher Neubeginn des elliptischen Falls.",
+          "displayAt": 16
         },
         {
           "de": "GESCHLOSSENEN",
@@ -2599,7 +2611,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 40
         },
         {
           "de": "DARF ER",
@@ -2941,7 +2954,8 @@
         {
           "de": "Von",
           "he": [],
-          "note": "Deutsche Einführung des Getränkefalls."
+          "note": "Deutsche Einführung des Getränkefalls.",
+          "displayAt": 11
         },
         {
           "de": "offenen",
@@ -3012,7 +3026,8 @@
         {
           "de": "(Kauft man)",
           "he": [],
-          "note": "Ergänzte Handlung aus dem Anfang des Abschnitts."
+          "note": "Ergänzte Handlung aus dem Anfang des Abschnitts.",
+          "displayAt": 24
         },
         {
           "de": "Körbe",
@@ -3061,7 +3076,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 30
         },
         {
           "de": "wird",
@@ -3143,7 +3159,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -3200,7 +3217,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "IST",
@@ -3229,7 +3247,8 @@
         {
           "de": "VON",
           "he": [],
-          "note": "Deutsche Einführung des Getränkefalls."
+          "note": "Deutsche Einführung des Getränkefalls.",
+          "displayAt": 11
         },
         {
           "de": "OFFENEN",
@@ -3735,7 +3754,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "hat er",
@@ -3793,7 +3813,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "muss",
@@ -3822,7 +3843,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "müssen",
@@ -3943,7 +3965,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -4085,7 +4108,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "IST",
@@ -4115,7 +4139,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 21
         },
         {
           "de": "VORSÄTZLICH,",
@@ -4126,7 +4151,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 22
         },
         {
           "de": "MUSS ER SIE",
@@ -4185,7 +4211,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 28
         },
         {
           "de": "LASSE ER SIE VERFAULEN.",
@@ -4398,7 +4425,8 @@
         {
           "de": "wenn aber",
           "he": [],
-          "note": "Deutscher konditionaler Gegensatzanschluss."
+          "note": "Deutscher konditionaler Gegensatzanschluss.",
+          "displayAt": 6
         },
         {
           "de": "mit Wissen,",
@@ -4409,7 +4437,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "muss es",
@@ -4439,7 +4468,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 10
         },
         {
           "de": "wenn",
@@ -4543,7 +4573,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -4572,7 +4603,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 3
         },
         {
           "de": "IST",
@@ -4602,7 +4634,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 6
         },
         {
           "de": "VORSÄTZLICH,",
@@ -4613,7 +4646,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "MUSS ER ES",
@@ -5240,7 +5274,8 @@
         {
           "de": "In so fern man",
           "he": [],
-          "note": "Die Ausgabe löst die nominale Regel in einen Fallsatz auf."
+          "note": "Die Ausgabe löst die nominale Regel in einen Fallsatz auf.",
+          "displayAt": 32
         },
         {
           "de": "etwas",
@@ -5369,7 +5404,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -5457,7 +5493,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 11
         },
         {
           "de": "VERZEHRE MAN",
@@ -5592,7 +5629,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 28
         },
         {
           "de": "VERZEHRE MAN",
@@ -5621,7 +5659,8 @@
         {
           "de": "HAT MAN",
           "he": [],
-          "note": "Deutsche Umformung der Summenregel in einen Bedingungssatz."
+          "note": "Deutsche Umformung der Summenregel in einen Bedingungssatz.",
+          "displayAt": 38
         },
         {
           "de": "FÜR DAS GELD",
@@ -5697,7 +5736,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 41
         },
         {
           "de": "VERZEHRE MAN",
@@ -6185,7 +6225,8 @@
         {
           "de": "nämlich nur",
           "he": [],
-          "note": "Deutscher erläuternder Anschluss zur Gebrauchsregel."
+          "note": "Deutscher erläuternder Anschluss zur Gebrauchsregel.",
+          "displayAt": 7
         },
         {
           "de": "das",
@@ -6390,7 +6431,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 42
         },
         {
           "de": "Honig",
@@ -6432,7 +6474,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 45
         },
         {
           "de": "wird das",
@@ -6471,7 +6514,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 48
         },
         {
           "de": "Fische",
@@ -6524,7 +6568,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 57
         },
         {
           "de": "rechnet man",
@@ -6547,7 +6592,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 62
         },
         {
           "de": "man",
@@ -6594,7 +6640,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 64
         },
         {
           "de": "wird der erhöhete Wert",
@@ -6650,7 +6697,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 71
         },
         {
           "de": "wird",
@@ -6685,7 +6733,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 78
         },
         {
           "de": "wird es",
@@ -7046,7 +7095,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 42
         },
         {
           "de": "HONIG",
@@ -7088,7 +7138,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 45
         },
         {
           "de": "WIRD DER MEHRWERT",
@@ -7111,7 +7162,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 48
         },
         {
           "de": "FISCHE",
@@ -7164,7 +7216,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 55
         },
         {
           "de": "WIRD DER MEHRWERT",
@@ -7187,7 +7240,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 62
         },
         {
           "de": "MAN",
@@ -7234,7 +7288,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 65
         },
         {
           "de": "GEHÖRT",
@@ -7872,7 +7927,8 @@
         {
           "de": "Nicht also;",
           "he": [],
-          "note": "Die Ausgabe weist die Analogie ausdrücklich zurück."
+          "note": "Die Ausgabe weist die Analogie ausdrücklich zurück.",
+          "displayAt": 28
         },
         {
           "de": "wenn",
@@ -8080,7 +8136,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -8692,7 +8749,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Der Deutsche leitet den Inhalt der Lehre als Nebensatz ein."
+          "note": "Der Deutsche leitet den Inhalt der Lehre als Nebensatz ein.",
+          "displayAt": 10
         },
         {
           "de": "alle",
@@ -8829,7 +8887,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "BOCKSHORNKLEE",
@@ -8881,7 +8940,8 @@
         {
           "de": "BOCKSHORNKLEE",
           "he": [],
-          "note": "Das Subjekt wird im Deutschen wiederholt."
+          "note": "Das Subjekt wird im Deutschen wiederholt.",
+          "displayAt": 5
         },
         {
           "de": "VON",
@@ -9411,7 +9471,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "soll man sie",
@@ -9486,7 +9547,8 @@
         {
           "de": "Wicken",
           "he": [],
-          "note": "Die Pflanzenbezeichnung wird deutsch wiederholt."
+          "note": "Die Pflanzenbezeichnung wird deutsch wiederholt.",
+          "displayAt": 17
         },
         {
           "de": "von תרומה,",
@@ -9769,7 +9831,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WICKEN",
@@ -9828,7 +9891,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel."
+          "note": "Deutsche Einleitung des Bedingungssatzes; die hebräische Handlung steht ohne Bedingungspartikel.",
+          "displayAt": 5
         },
         {
           "de": "MAN SIE",
@@ -9863,7 +9927,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 12
         },
         {
           "de": "MUSS MAN SIE,",
@@ -9874,7 +9939,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der Lehrmeinung."
+          "note": "Deutscher Anschluss der Lehrmeinung.",
+          "displayAt": 9
         },
         {
           "de": "R.",
@@ -9961,7 +10027,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der Lehrmeinung."
+          "note": "Deutscher Anschluss der Lehrmeinung.",
+          "displayAt": 18
         },
         {
           "de": "DIE SCHULE",
@@ -10420,7 +10487,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "ist",
@@ -10524,7 +10592,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "geht es nach",
@@ -10647,7 +10716,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -10694,7 +10764,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 8
         },
         {
           "de": "IST",
@@ -10782,7 +10853,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "BERECHNE MAN",
@@ -11170,7 +11242,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "bringt man",
@@ -11459,7 +11532,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -11512,7 +11586,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "BRINGE MAN",
@@ -12124,7 +12199,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DIE SCHULE",
@@ -12621,7 +12697,8 @@
         {
           "de": "Er kann",
           "he": [],
-          "note": "Die Geldangaben der Gegenmeinung sind hebräisch ohne extra Modalverb."
+          "note": "Die Geldangaben der Gegenmeinung sind hebräisch ohne extra Modalverb.",
+          "displayAt": 14
         },
         {
           "de": "für einen Sekel",
@@ -12777,7 +12854,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -13434,7 +13512,8 @@
         {
           "de": "Er kann",
           "he": [],
-          "note": "Die elliptische Zahlenfolge wird mit einem Modalverb ausgeführt."
+          "note": "Die elliptische Zahlenfolge wird mit einem Modalverb ausgeführt.",
+          "displayAt": 14
         },
         {
           "de": "einen Sekel",
@@ -13498,7 +13577,8 @@
         {
           "de": "Man könne",
           "he": [],
-          "note": "Modalverb zur nominalen Mengenangabe."
+          "note": "Modalverb zur nominalen Mengenangabe.",
+          "displayAt": 22
         },
         {
           "de": "drei",
@@ -13739,7 +13819,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -14466,7 +14547,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -14513,7 +14595,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 7
         },
         {
           "de": "HINTERLEGE ER",
@@ -15656,7 +15739,8 @@
         {
           "de": "warum",
           "he": [],
-          "note": "Deutscher Anschluss der rhetorischen Frage."
+          "note": "Deutscher Anschluss der rhetorischen Frage.",
+          "displayAt": 27
         },
         {
           "de": "sollen wir",
@@ -15875,7 +15959,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -16465,7 +16550,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 9
         },
         {
           "de": "kann er",
@@ -16608,7 +16694,8 @@
         {
           "de": "Jedoch",
           "he": [],
-          "note": "Zur Kennzeichnung des deutschen Gegensatzes ergänzt."
+          "note": "Zur Kennzeichnung des deutschen Gegensatzes ergänzt.",
+          "displayAt": 27
         },
         {
           "de": "soll er",
@@ -16709,7 +16796,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -16781,7 +16869,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 9
         },
         {
           "de": "SPRECHE ER",
@@ -17165,7 +17254,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 4
         },
         {
           "de": "kann er sprechen:",
@@ -17218,7 +17308,8 @@
         {
           "de": "Ist aber",
           "he": [],
-          "note": "Deutscher Übergang zum umgekehrten Ortsfall."
+          "note": "Deutscher Übergang zum umgekehrten Ortsfall.",
+          "displayAt": 12
         },
         {
           "de": "Geld",
@@ -17252,7 +17343,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 16
         },
         {
           "de": "kann er sprechen:",
@@ -17399,7 +17491,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "BEFINDEN SICH",
@@ -17442,7 +17535,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 4
         },
         {
           "de": "SPRECHE ER:",
@@ -17501,7 +17595,8 @@
         {
           "de": "BEFINDET SICH",
           "he": [],
-          "note": "Ergänzte deutsche Prädikation zur Ortsangabe."
+          "note": "Ergänzte deutsche Prädikation zur Ortsangabe.",
+          "displayAt": 12
         },
         {
           "de": "DAS GELD",
@@ -17530,7 +17625,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 16
         },
         {
           "de": "SPRECHE ER:",
@@ -17913,7 +18009,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "GELD",
@@ -18590,7 +18687,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "muss",
@@ -19268,7 +19366,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN [FÜR DIE VERZEHNTUNG]",
@@ -19308,7 +19407,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "MUSS",
@@ -19442,7 +19542,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 24
         },
         {
           "de": "MUSS",
@@ -19471,7 +19572,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der zitierten Lehre."
+          "note": "Deutscher Anschluss der zitierten Lehre.",
+          "displayAt": 21
         },
         {
           "de": "DIE SCHULE",
@@ -20323,7 +20425,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "gilt",
@@ -20605,7 +20708,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -20688,7 +20792,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "GILT",
@@ -20841,7 +20946,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutsche Einleitung der Lehrmeinung."
+          "note": "Deutsche Einleitung der Lehrmeinung.",
+          "displayAt": 30
         },
         {
           "de": "DIE SCHULE",
@@ -21395,7 +21501,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 23
         },
         {
           "de": "ist ihr innerer Raum",
@@ -21513,7 +21620,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "VON DEN ZELLEN,",
@@ -21584,7 +21692,8 @@
         {
           "de": "VON DENEN,",
           "he": [],
-          "note": "Deutscher Rückverweis auf die Kammern."
+          "note": "Deutscher Rückverweis auf die Kammern.",
+          "displayAt": 9
         },
         {
           "de": "DIE",
@@ -21649,7 +21758,8 @@
         {
           "de": "VON DENEN,",
           "he": [],
-          "note": "Deutscher Rückverweis auf die dritte Gruppe der Kammern."
+          "note": "Deutscher Rückverweis auf die dritte Gruppe der Kammern.",
+          "displayAt": 17
         },
         {
           "de": "DIE",
@@ -22174,7 +22284,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "sagt",
@@ -22405,7 +22516,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -22518,7 +22630,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 21
         },
         {
           "de": "MUSS ER,",
@@ -22529,7 +22642,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der Lehrmeinung."
+          "note": "Deutscher Anschluss der Lehrmeinung.",
+          "displayAt": 17
         },
         {
           "de": "DIE SCHULE",
@@ -23416,7 +23530,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -23468,7 +23583,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 4
         },
         {
           "de": "LÖSE MAN ES AUS;",
@@ -23569,7 +23685,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 26
         },
         {
           "de": "IST JA",
@@ -24152,7 +24269,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "darf man ihn auslösen.",
@@ -24264,7 +24382,8 @@
         {
           "de": "XI.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -24321,7 +24440,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 5
         },
         {
           "de": "IST ES",
@@ -24405,7 +24525,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 17
         },
         {
           "de": "IST ES,",
@@ -24791,7 +24912,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "sind sie,",
@@ -24860,7 +24982,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "sind sie,",
@@ -24948,7 +25071,8 @@
         {
           "de": "Eben so",
           "he": [],
-          "note": "Deutscher Übergang zur nächsten Rechtsfolge."
+          "note": "Deutscher Übergang zur nächsten Rechtsfolge.",
+          "displayAt": 24
         },
         {
           "de": "geht er,",
@@ -25053,7 +25177,8 @@
         {
           "de": "Ebenso",
           "he": [],
-          "note": "Deutscher Übergang zur dritten Rechtsfolge."
+          "note": "Deutscher Übergang zur dritten Rechtsfolge.",
+          "displayAt": 34
         },
         {
           "de": "kann man",
@@ -25173,7 +25298,8 @@
         {
           "de": "XII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -25214,7 +25340,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "WERDEN SIE,",
@@ -25281,7 +25408,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 15
         },
         {
           "de": "WERDEN SIE,",
@@ -26055,7 +26183,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 38
         },
         {
           "de": "bleibt",
@@ -26167,7 +26296,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 54
         },
         {
           "de": "bleibt",
@@ -26232,7 +26362,8 @@
         {
           "de": "XIII.",
           "he": [],
-          "note": "Römische Abschnittsziffer der deutschen Ausgabe."
+          "note": "Römische Abschnittsziffer der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DIE SCHULE",
@@ -26330,7 +26461,13 @@
           ]
         },
         {
-          "de": "DIESE WORTE",
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das deutsche Demonstrativwort verweist auf die zuvor besprochenen Bestimmungen. Kaufmann nennt „Worte“ ohne eigenes Demonstrativpronomen."
+        },
+        {
+          "de": "WORTE",
           "he": [
             14,
             15
@@ -26497,7 +26634,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz."
+          "note": "Korrelat zum vorausgehenden deutschen Bedingungssatz.",
+          "displayAt": 38
         },
         {
           "de": "BLEIBT",
@@ -27646,7 +27784,8 @@
         {
           "de": "und Geld",
           "he": [],
-          "note": "Geld bzw. Münze erläutert das Geschäft des Wechslers."
+          "note": "Geld bzw. Münze erläutert das Geschäft des Wechslers.",
+          "displayAt": 12
         },
         {
           "de": "wie",
@@ -27926,7 +28065,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung der Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung der Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN DARF",
@@ -28909,7 +29049,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "BIETET",
@@ -29776,7 +29917,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer ist Teil der Ausgabe."
+          "note": "Die römische Ziffer ist Teil der Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN KANN SICH",
@@ -30416,7 +30558,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -31214,7 +31357,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -31932,7 +32076,8 @@
         {
           "de": "Eben so,",
           "he": [],
-          "note": "Eben so führt den analogen Fall ein."
+          "note": "Eben so führt den analogen Fall ein.",
+          "displayAt": 15
         },
         {
           "de": "wenn Jemand",
@@ -32046,7 +32191,13 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 31,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             31
           ]
@@ -32134,7 +32285,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -33272,7 +33424,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung der Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung der Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -33992,7 +34145,8 @@
         {
           "de": "Wenn man",
           "he": [],
-          "note": "Das Finden wird in den deutschen Nebensätzen zusätzlich grammatisch entfaltet."
+          "note": "Das Finden wird in den deutschen Nebensätzen zusätzlich grammatisch entfaltet.",
+          "displayAt": 14
         },
         {
           "de": "aber",
@@ -34095,7 +34249,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "ALLES",
@@ -34479,7 +34634,13 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 7,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             7
           ]
@@ -34707,7 +34868,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FINDET MAN",
@@ -35641,7 +35803,8 @@
         {
           "de": "XI.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FINDET MAN",
@@ -35995,7 +36158,8 @@
         {
           "de": "DASS",
           "he": [],
-          "note": "DASS führt die indirekte Rede ein."
+          "note": "DASS führt die indirekte Rede ein.",
+          "displayAt": 45
         },
         {
           "de": "ES",
@@ -36468,7 +36632,8 @@
         {
           "de": "XII.",
           "he": [],
-          "note": "Die römische Ziffer gliedert die Ausgabe."
+          "note": "Die römische Ziffer gliedert die Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -36648,7 +36813,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN leitet den letzten Gegenfall als Bedingung ein."
+          "note": "WENN leitet den letzten Gegenfall als Bedingung ein.",
+          "displayAt": 21
         },
         {
           "de": "ES",
@@ -36936,7 +37102,8 @@
         {
           "de": "Die Verordnung beim Weinberge gilt nach der als Halacha rezipierten Ansicht, auch bei jedem Fruchtbaum, die ersten drei Jahre nach der Anpflanzung, darf man nämlich keine Baumfrucht oder den Ertrag des Weinberges geniessen. Die Frucht des vierten Jahres, wird wie zweiter Zehnt in Jerusalem verzehrt, oder vorher durch Geld ausgelöst.,",
           "he": [],
-          "note": "Die eingebettete deutsche Erläuterung über Fruchtbäume, die ersten drei Jahre und die Verwertung des Ertrags im vierten Jahr steht zusätzlich im deutschen Quellentext."
+          "note": "Die eingebettete deutsche Erläuterung über Fruchtbäume, die ersten drei Jahre und die Verwertung des Ertrags im vierten Jahr steht zusätzlich im deutschen Quellentext.",
+          "displayAt": null
         },
         {
           "de": "muss man",
@@ -38062,7 +38229,8 @@
         {
           "de": "Erst",
           "he": [],
-          "note": "„Erst“ betont den von R. Jose genannten Zeitpunkt."
+          "note": "„Erst“ betont den von R. Jose genannten Zeitpunkt.",
+          "displayAt": 44
         },
         {
           "de": "nach Zerstörung",
@@ -38221,7 +38389,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "[FRÜHER]",
@@ -38975,7 +39144,8 @@
         {
           "de": "Beides",
           "he": [],
-          "note": "Das Deutsche fasst die zuvor genannten beiden Regeln unter „Beides“ zusammen."
+          "note": "Das Deutsche fasst die zuvor genannten beiden Regeln unter „Beides“ zusammen.",
+          "displayAt": 14
         },
         {
           "de": "findet statt.",
@@ -39155,7 +39325,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "BEIM",
@@ -39184,7 +39355,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "„Wie“ führt den im Deutschen eingeschobenen Redebegleitsatz ein."
+          "note": "„Wie“ führt den im Deutschen eingeschobenen Redebegleitsatz ein.",
+          "displayAt": 2
         },
         {
           "de": "DIE SCHULE",
@@ -39759,7 +39931,8 @@
         {
           "de": "Dann",
           "he": [],
-          "note": "Die zeitliche Abfolge wird eigens gekennzeichnet."
+          "note": "Die zeitliche Abfolge wird eigens gekennzeichnet.",
+          "displayAt": 22
         },
         {
           "de": "legt er",
@@ -39923,7 +40096,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "IN WELCHER WEISE",
@@ -40073,7 +40247,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "Der Übergang zum nächsten Handlungsschritt wird eigens angezeigt."
+          "note": "Der Übergang zum nächsten Handlungsschritt wird eigens angezeigt.",
+          "displayAt": 22
         },
         {
           "de": "HINTERLEGE MAN",
@@ -40559,7 +40734,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FRÜCHTE",
@@ -41379,7 +41555,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "AM TAGE VOR",
@@ -41635,7 +41812,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "„Wie“ leitet den eingeschobenen Redebegleitsatz ein."
+          "note": "„Wie“ leitet den eingeschobenen Redebegleitsatz ein.",
+          "displayAt": 37
         },
         {
           "de": "DIE SCHULE",
@@ -41968,7 +42146,8 @@
         {
           "de": "Es wäre",
           "he": [],
-          "note": "Die hebräische Gleichsetzung beider Fälle ist ein Nominalsatz. Das Deutsche setzt ein unpersönliches Subjekt mit Kopula."
+          "note": "Die hebräische Gleichsetzung beider Fälle ist ein Nominalsatz. Das Deutsche setzt ein unpersönliches Subjekt mit Kopula.",
+          "displayAt": 19
         },
         {
           "de": "ganz",
@@ -42043,7 +42222,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -42116,7 +42296,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ leitet den deutschen Nachsatz ein."
+          "note": "„So“ leitet den deutschen Nachsatz ein.",
+          "displayAt": 12
         },
         {
           "de": "MUSS ER",
@@ -42133,7 +42314,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "„Wie“ führt den eingeschobenen Redebegleitsatz ein."
+          "note": "„Wie“ führt den eingeschobenen Redebegleitsatz ein.",
+          "displayAt": 9
         },
         {
           "de": "DIE SCHULE",
@@ -42502,7 +42684,8 @@
         {
           "de": "Dies geschah",
           "he": [],
-          "note": "Der deutsche Satz nimmt die bisherige Praxis durch ein eigenes „Dies geschah“ auf."
+          "note": "Der deutsche Satz nimmt die bisherige Praxis durch ein eigenes „Dies geschah“ auf.",
+          "displayAt": 19
         },
         {
           "de": "bis",
@@ -42537,7 +42720,8 @@
         {
           "de": "Dass",
           "he": [],
-          "note": "Das Deutsche fügt die Konjunktion zur Einführung des Lehrinhalts ein."
+          "note": "Das Deutsche fügt die Konjunktion zur Einführung des Lehrinhalts ein.",
+          "displayAt": 24
         },
         {
           "de": "alle",
@@ -42654,7 +42838,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -42803,7 +42988,8 @@
         {
           "de": "DASS",
           "he": [],
-          "note": "Die Konjunktion führt den Inhalt des Lehrsatzes ein."
+          "note": "Die Konjunktion führt den Inhalt des Lehrsatzes ein.",
+          "displayAt": 24
         },
         {
           "de": "ALLE",
@@ -43259,7 +43445,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Der deutsche Inhaltssatz nach „Einst geschah es“ benötigt eine eigene Konjunktion. Das ב vor Rabban gehört zur hebräischen Beispielformel."
+          "note": "Der deutsche Inhaltssatz nach „Einst geschah es“ benötigt eine eigene Konjunktion. Das ב vor Rabban gehört zur hebräischen Beispielformel.",
+          "displayAt": 10
         },
         {
           "de": "Rabban",
@@ -43300,7 +43487,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Der deutsche Erzähler verbindet die Äußerung durch ein zeitliches Adverb."
+          "note": "Der deutsche Erzähler verbindet die Äußerung durch ein zeitliches Adverb.",
+          "displayAt": 16
         },
         {
           "de": "sprach",
@@ -43511,7 +43699,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Der deutsche Erzähler verbindet die Äußerung durch ein zeitliches Adverb."
+          "note": "Der deutsche Erzähler verbindet die Äußerung durch ein zeitliches Adverb.",
+          "displayAt": 42
         },
         {
           "de": "sprach",
@@ -43671,7 +43860,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -43760,7 +43950,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die Übersetzung bezeichnet den Anschluss der Äußerung eigens als zeitliche Folge."
+          "note": "Die Übersetzung bezeichnet den Anschluss der Äußerung eigens als zeitliche Folge.",
+          "displayAt": 16
         },
         {
           "de": "SPRACH",
@@ -43984,7 +44175,8 @@
         {
           "de": "ALSDANN",
           "he": [],
-          "note": "Die Übersetzung bezeichnet den Anschluss der Äußerung eigens als zeitliche Folge."
+          "note": "Die Übersetzung bezeichnet den Anschluss der Äußerung eigens als zeitliche Folge.",
+          "displayAt": 42
         },
         {
           "de": "SPRACH",
@@ -44807,7 +44999,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "ZUR VESPERZEIT",
@@ -45421,7 +45614,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Der deutsche Folgesatz nach „deutet an“ erhält eine zusätzliche Konjunktion."
+          "note": "Der deutsche Folgesatz nach „deutet an“ erhält eine zusätzliche Konjunktion.",
+          "displayAt": 5
         },
         {
           "de": "wenn",
@@ -45591,7 +45785,8 @@
         {
           "de": "nicht",
           "he": [],
-          "note": "Vor „vom Haftenden“ wird die bereits geltende Verneinung auf Deutsch ausdrücklich wiederholt. Kaufmann führt das Glied nur mit ו weiter."
+          "note": "Vor „vom Haftenden“ wird die bereits geltende Verneinung auf Deutsch ausdrücklich wiederholt. Kaufmann führt das Glied nur mit ו weiter.",
+          "displayAt": 27
         },
         {
           "de": "vom",
@@ -45815,7 +46010,8 @@
         {
           "de": "XI.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "Genau nach",
@@ -45892,7 +46088,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ leitet den Nachsatz im Deutschen ausdrücklich ein."
+          "note": "„So“ leitet den Nachsatz im Deutschen ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "KANN",
@@ -46948,7 +47145,8 @@
         {
           "de": "XII.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "Ich habe",
@@ -47718,7 +47916,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Das deutsche „so“ stellt den Anschluss zwischen Bitte und erfüllter Pflicht her."
+          "note": "Das deutsche „so“ stellt den Anschluss zwischen Bitte und erfüllter Pflicht her.",
+          "displayAt": 11
         },
         {
           "de": "tue",
@@ -48023,7 +48222,8 @@
         {
           "de": "XIII.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "Blicke herab",
@@ -48546,7 +48746,8 @@
         {
           "de": "Dass",
           "he": [],
-          "note": "Das Deutsche führt den Inhalt des abgeleiteten Lehrsatzes durch einen Nebensatz ein."
+          "note": "Das Deutsche führt den Inhalt des abgeleiteten Lehrsatzes durch einen Nebensatz ein.",
+          "displayAt": 2
         },
         {
           "de": "echte",
@@ -48811,7 +49012,8 @@
         {
           "de": "XIV.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "HIERAUS",
@@ -48828,7 +49030,8 @@
         {
           "de": "DASS",
           "he": [],
-          "note": "Die Übersetzung leitet den Inhalt des abgeleiteten Lehrsatzes mit einer Konjunktion ein."
+          "note": "Die Übersetzung leitet den Inhalt des abgeleiteten Lehrsatzes mit einer Konjunktion ein.",
+          "displayAt": 2
         },
         {
           "de": "JISRAÉLITEN",
@@ -49459,7 +49662,8 @@
         {
           "de": "XV.",
           "he": [],
-          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe."
+          "note": "Die römische Ziffer stammt aus der Gliederung dieser Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "JOḤANAN",
@@ -50038,7 +50242,8 @@
         {
           "de": "dem",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 26
         },
         {
           "de": "Darbringen der Pflichtgarbe",
@@ -50151,7 +50356,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 35
         },
         {
           "de": "bleiben sie unerlaubt,",
@@ -50445,7 +50651,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 32
         },
         {
           "de": "WERDEN SIE DURCH",
@@ -50480,7 +50687,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 35
         },
         {
           "de": "SIND SIE",
@@ -51041,10 +51249,17 @@
           "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
         },
         {
-          "de": "so behauptet",
+          "de": "so",
+          "he": [],
+          "displayAt": 28,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "behauptet",
           "he": [
             28
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -51073,7 +51288,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 33
         },
         {
           "de": "wer",
@@ -51186,7 +51402,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -51245,7 +51462,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "GESÄUERTES",
@@ -51262,7 +51480,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "IST ER",
@@ -51492,7 +51711,8 @@
         {
           "de": "DEM",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 37
         },
         {
           "de": "SEIEN",
@@ -52003,7 +52223,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FOLGENDES",
@@ -52533,7 +52754,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FOLGENDES",
@@ -52836,7 +53058,8 @@
         {
           "de": "was anfangs Teig und zuletzt schwammig, oder",
           "he": [],
-          "note": "Der zusätzliche Fall eines zunächst festen, am Ende schwammigen Teigs fehlt bei Kaufmann."
+          "note": "Der zusätzliche Fall eines zunächst festen, am Ende schwammigen Teigs fehlt bei Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "anfangs",
@@ -52928,7 +53151,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "TEIG",
@@ -53243,7 +53467,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "Bet",
@@ -53303,7 +53528,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 9
         },
         {
           "de": "Bet",
@@ -53403,7 +53629,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "aber",
@@ -53419,7 +53646,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "sind sie pflichtig.",
@@ -53459,7 +53687,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MEHL IN KOCHENDES WASSER [GESCHÜTTET],",
@@ -53476,7 +53705,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 1
         },
         {
           "de": "DER SCHULE",
@@ -53552,7 +53782,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 9
         },
         {
           "de": "DER SCHULE",
@@ -53670,7 +53901,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "FÜR DEN",
@@ -53956,7 +54188,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "ist es,",
@@ -54050,7 +54283,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -54087,7 +54321,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 4
         },
         {
           "de": "IST ER",
@@ -54162,7 +54397,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "IST ER,",
@@ -55120,7 +55356,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "HUNDETEIGIST,",
@@ -55315,7 +55552,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "IST ES",
@@ -56154,7 +56392,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 38
         },
         {
           "de": "sind seine Worte",
@@ -56224,7 +56463,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WEGEN",
@@ -56541,7 +56781,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 38
         },
         {
           "de": "HAT ER",
@@ -56799,7 +57040,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "erklärt sie",
@@ -56942,7 +57184,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "R.",
@@ -56970,7 +57213,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 13
         },
         {
           "de": "R.",
@@ -57395,7 +57639,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "VOM AUSLANDE",
@@ -58286,7 +58531,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "EINE FRAU",
@@ -58606,7 +58852,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 49
         },
         {
           "de": "ABER",
@@ -58847,7 +59094,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 6
         },
         {
           "de": "sind sie frei",
@@ -59009,7 +59257,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -59058,7 +59307,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 6
         },
         {
           "de": "SIND SIE",
@@ -59493,7 +59743,8 @@
         {
           "de": "In diesem Falle",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "ist",
@@ -59763,7 +60014,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -59792,7 +60044,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 3
         },
         {
           "de": "IST DIES KEINE",
@@ -59851,7 +60104,8 @@
         {
           "de": "EBENSO",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 17
         },
         {
           "de": "IST",
@@ -60226,7 +60480,8 @@
         {
           "de": "sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 5
         },
         {
           "de": "zusammen,",
@@ -60271,7 +60526,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "sind sie pflichtig.",
@@ -60390,7 +60646,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FÜNF",
@@ -61209,7 +61466,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DAS QUANTUM",
@@ -61771,7 +62029,8 @@
         {
           "de": "Wenn man",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 9
         },
         {
           "de": "einen",
@@ -61811,7 +62070,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "nimmt man",
@@ -61978,7 +62238,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -62001,7 +62262,8 @@
         {
           "de": "[DIE TEIGHEBE]",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 3
         },
         {
           "de": "KANN",
@@ -62048,7 +62310,8 @@
         {
           "de": "HAT MAN",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 10
         },
         {
           "de": "REINEN",
@@ -62077,7 +62340,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "NEHME MAN",
@@ -62545,7 +62809,8 @@
         {
           "de": "sobald",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "man",
@@ -62882,7 +63147,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "IST,",
@@ -63278,7 +63544,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "darf sie",
@@ -63376,7 +63643,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "IST",
@@ -63411,7 +63679,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "IST ER FREI,",
@@ -63445,7 +63714,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "IST ER PFLICHTIG.",
@@ -63486,7 +63756,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "DARF SIE",
@@ -63520,7 +63791,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "MUSS SIE",
@@ -63883,7 +64155,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "ist er frei,",
@@ -63965,7 +64238,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "HAT SIE",
@@ -64006,7 +64280,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 6
         },
         {
           "de": "IST ER PFLICHTIG;",
@@ -64029,7 +64304,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "IST ER PFLICHTIG.",
@@ -64040,7 +64316,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 10
         },
         {
           "de": "SIE IHN",
@@ -64127,7 +64404,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "IST ER FREI,",
@@ -64509,12 +64787,14 @@
         {
           "de": "Aber",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 16
         },
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "man sie,",
@@ -64653,7 +64933,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "EBENSO",
@@ -64672,7 +64953,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 2
         },
         {
           "de": "JEMAND",
@@ -64781,7 +65063,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "ER SIE",
@@ -64859,7 +65142,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "SIND SIE ZEHNTFREI,",
@@ -65142,7 +65426,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 6
         },
         {
           "de": "ist dieser frei",
@@ -65165,7 +65450,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 9
         },
         {
           "de": "er es",
@@ -65241,7 +65527,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 19
         },
         {
           "de": "Einer",
@@ -65370,7 +65657,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -65422,7 +65710,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 6
         },
         {
           "de": "IST DIESER",
@@ -65469,7 +65758,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "IST ER,",
@@ -65480,7 +65770,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 12
         },
         {
           "de": "BEVOR",
@@ -65517,7 +65808,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 19
         },
         {
           "de": "JEMAND",
@@ -65552,7 +65844,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 27
         },
         {
           "de": "IST ER,",
@@ -66027,7 +66320,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -66080,7 +66374,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "IST ER FREI;",
@@ -66097,7 +66392,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "IST ER PFLICHTIG;",
@@ -66125,7 +66421,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 14
         },
         {
           "de": "IST ER PFLICHTIG,",
@@ -66483,7 +66780,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "ist er,",
@@ -66602,7 +66900,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "ist man",
@@ -66722,7 +67021,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -66774,7 +67074,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 11
         },
         {
           "de": "IST ER,",
@@ -66879,7 +67180,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 24
         },
         {
           "de": "IST ER",
@@ -67229,7 +67531,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "kann man,",
@@ -67371,7 +67674,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -67469,7 +67773,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 17
         },
         {
           "de": "ENTNEHME ER,",
@@ -67556,7 +67861,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 22
         },
         {
           "de": "ENTNEHME ER",
@@ -67794,7 +68100,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 3
         },
         {
           "de": "abgepflückte",
@@ -67875,7 +68182,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "kann man,",
@@ -68071,7 +68379,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DESGLEICHEN",
@@ -68089,7 +68398,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 2
         },
         {
           "de": "GEPFLÜCKTE",
@@ -68201,7 +68511,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "ENTNEHME ER",
@@ -68236,7 +68547,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 25
         },
         {
           "de": "ENTNEHME MAN",
@@ -68596,7 +68908,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "ist er,",
@@ -68670,7 +68983,8 @@
         {
           "de": "dem",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 19
         },
         {
           "de": "aber",
@@ -68698,7 +69012,8 @@
         {
           "de": "dass",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "טבל",
@@ -68734,7 +69049,8 @@
         {
           "de": "Das gilt nur von",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 26
         },
         {
           "de": "Gleichartigem,",
@@ -68819,7 +69135,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -68887,7 +69204,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "IST ER,",
@@ -68977,7 +69295,8 @@
         {
           "de": "DEM",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 19
         },
         {
           "de": "SO IST,",
@@ -69295,7 +69614,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "sind solche",
@@ -69395,7 +69715,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 18
         },
         {
           "de": "sie",
@@ -69547,7 +69868,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 12
         },
         {
           "de": "SIND",
@@ -69628,7 +69950,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 19
         },
         {
           "de": "SIND SIE,",
@@ -69639,7 +69962,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 18
         },
         {
           "de": "AUS",
@@ -70046,7 +70370,8 @@
         {
           "de": "II.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WELCHE",
@@ -70453,7 +70778,8 @@
         {
           "de": "Ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 9
         },
         {
           "de": "etwas,",
@@ -70487,7 +70813,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "werden sie zusammengerechnet,",
@@ -70556,7 +70883,8 @@
         {
           "de": "III.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -70620,7 +70948,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 8
         },
         {
           "de": "WERDEN SIE",
@@ -70672,7 +71001,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 13
         },
         {
           "de": "WERDEN SIE VEREINIGT,",
@@ -70959,7 +71289,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 9
         },
         {
           "de": "sagt",
@@ -71028,7 +71359,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 15
         },
         {
           "de": "Jemand",
@@ -71063,7 +71395,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "erklärt",
@@ -71109,7 +71442,8 @@
         {
           "de": "Sie",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ist",
@@ -71149,7 +71483,8 @@
         {
           "de": "IV.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -71207,7 +71542,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 10
         },
         {
           "de": "ENTNEHME MAN,",
@@ -71218,7 +71554,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 7
         },
         {
           "de": "R.",
@@ -71270,7 +71607,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 15
         },
         {
           "de": "JEMAND",
@@ -71320,7 +71658,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 19
         },
         {
           "de": "R.",
@@ -71603,7 +71942,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "spricht",
@@ -71734,7 +72074,8 @@
         {
           "de": "V.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -71854,7 +72195,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 16
         },
         {
           "de": "IST ER",
@@ -71865,7 +72207,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 14
         },
         {
           "de": "R.",
@@ -72330,7 +72673,8 @@
         {
           "de": "VI.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "MAN",
@@ -72826,7 +73170,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "verpflichtet",
@@ -72919,7 +73264,8 @@
         {
           "de": "Man müsse",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 17
         },
         {
           "de": "zwei",
@@ -73127,7 +73473,8 @@
         {
           "de": "VII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -73173,7 +73520,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 7
         },
         {
           "de": "UNTERLIEGEN",
@@ -73190,7 +73538,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 5
         },
         {
           "de": "R.",
@@ -73768,7 +74117,8 @@
         {
           "de": "Es giebt",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 3
         },
         {
           "de": "drei",
@@ -73791,7 +74141,8 @@
         {
           "de": "Vom",
           "he": [],
-          "note": "Die Ausgabe bezeichnet den Ausgangspunkt des ersten Gebiets ausdrücklich mit „vom“. ארץ steht hier ohne Herkunftspräposition."
+          "note": "Die Ausgabe bezeichnet den Ausgangspunkt des ersten Gebiets ausdrücklich mit „vom“. ארץ steht hier ohne Herkunftspräposition.",
+          "displayAt": 6
         },
         {
           "de": "eigentlichen",
@@ -74200,7 +74551,8 @@
         {
           "de": "Sonst",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 62
         },
         {
           "de": "darf man sie",
@@ -74308,7 +74660,8 @@
         {
           "de": "VIII.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -74331,7 +74684,8 @@
         {
           "de": "ES GIBT",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 3
         },
         {
           "de": "DREI",
@@ -74354,7 +74708,8 @@
         {
           "de": "VOM",
           "he": [],
-          "note": "Die Ausgabe bezeichnet den Ausgangspunkt des ersten Gebiets ausdrücklich mit „vom“. ארץ steht hier ohne Herkunftspräposition."
+          "note": "Die Ausgabe bezeichnet den Ausgangspunkt des ersten Gebiets ausdrücklich mit „vom“. ארץ steht hier ohne Herkunftspräposition.",
+          "displayAt": 6
         },
         {
           "de": "JISRAÉLLAND",
@@ -75256,7 +75611,8 @@
         {
           "de": "IX.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "FOLGENDES",
@@ -75462,7 +75818,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 29
         },
         {
           "de": "R.",
@@ -76053,7 +76410,8 @@
         {
           "de": "X.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "NITHAJ",
@@ -77308,7 +77666,8 @@
         {
           "de": "XI.",
           "he": [],
-          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe."
+          "note": "Die römische Ziffer bezeichnet den Abschnitt der deutschen Ausgabe.",
+          "displayAt": null
         },
         {
           "de": "DER SOHN",
@@ -77637,7 +77996,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 42
         },
         {
           "de": "MAN",

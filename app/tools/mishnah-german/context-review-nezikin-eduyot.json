@@ -78,7 +78,8 @@
         {
           "de": "(Sie gelten für unrein)",
           "he": [],
-          "note": "Die Ausgabe erläutert den vorausgesetzten Beginn der rituellen Unreinheit."
+          "note": "Die Ausgabe erläutert den vorausgesetzten Beginn der rituellen Unreinheit.",
+          "displayAt": 9
         },
         {
           "de": "rückwärts die Zeit",
@@ -275,7 +276,8 @@
         {
           "de": "sie gilt",
           "he": [],
-          "note": "Die Ausgabe erläutert den vorausgesetzten Beginn der rituellen Unreinheit."
+          "note": "Die Ausgabe erläutert den vorausgesetzten Beginn der rituellen Unreinheit.",
+          "displayAt": 30
         },
         {
           "de": "dagegen",
@@ -482,7 +484,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 56
         },
         {
           "de": "von der",
@@ -1095,7 +1098,8 @@
         {
           "de": "(Ein Teig)",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 2
         },
         {
           "de": "aus einem Kab",
@@ -1129,7 +1133,8 @@
         {
           "de": "(Erst",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 6
         },
         {
           "de": "einer)",
@@ -2700,7 +2705,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 6
         },
         {
           "de": "der Mehrheit,",
@@ -3101,7 +3107,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 6
         },
         {
           "de": "DER MEHRHEIT",
@@ -3557,7 +3564,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 11
         },
         {
           "de": "der Mehrheit,",
@@ -3763,7 +3771,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 11
         },
         {
           "de": "DER MEHRHEIT",
@@ -4590,7 +4599,8 @@
         {
           "de": "Man",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "darf",
@@ -4821,7 +4831,8 @@
         {
           "de": "DLE SCHULE",
           "he": [],
-          "note": "Kaufmann nennt Schammai selbst, die deutsche Edition macht ihn hier erneut zum Schulsprecher."
+          "note": "Kaufmann nennt Schammai selbst, die deutsche Edition macht ihn hier erneut zum Schulsprecher.",
+          "displayAt": 18
         },
         {
           "de": "ŠAMMAJS",
@@ -4998,7 +5009,8 @@
         {
           "de": "Er",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "muss",
@@ -5057,7 +5069,8 @@
         {
           "de": "Er",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "kann",
@@ -5522,7 +5535,8 @@
         {
           "de": "Er",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "muss",
@@ -5575,7 +5589,8 @@
         {
           "de": "Er",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "kann",
@@ -6926,7 +6941,8 @@
         {
           "de": "(ebenso wenn sie sagt:)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 17
         },
         {
           "de": "„mein Mann",
@@ -7044,7 +7060,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "sagten",
@@ -7174,7 +7191,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "haben",
@@ -7240,7 +7258,8 @@
         {
           "de": "Diese Frau",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 61
         },
         {
           "de": "kann heiraten",
@@ -7313,7 +7332,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 71
         },
         {
           "de": "sagten",
@@ -7403,7 +7423,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 84
         },
         {
           "de": "sagten",
@@ -7487,7 +7508,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 95
         },
         {
           "de": "sagten",
@@ -7616,7 +7638,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 113
         },
         {
           "de": "haben",
@@ -7842,7 +7865,8 @@
         {
           "de": "HIERZU",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 20
         },
         {
           "de": "SAGTE",
@@ -8049,7 +8073,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "TRAT",
@@ -8212,7 +8237,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 71
         },
         {
           "de": "SPRACH",
@@ -8457,7 +8483,8 @@
         {
           "de": "IN DIESER",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 103
         },
         {
           "de": "SCHREIBT",
@@ -8521,7 +8548,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 113
         },
         {
           "de": "TRAT",
@@ -8724,10 +8752,17 @@
           ]
         },
         {
-          "de": "So nach",
+          "de": "So",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "nach",
           "he": [
             15
-          ]
+          ],
+          "note": "„Nach“ gibt die hebräische Wendung כדברי („gemäß den Worten von“) verkürzt wieder."
         },
         {
           "de": "Bet-Hillel.",
@@ -8740,7 +8775,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "sagten",
@@ -9044,7 +9080,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 66
         },
         {
           "de": "haben",
@@ -9410,7 +9447,8 @@
         {
           "de": "ALS",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 51
         },
         {
           "de": "VORSORGENDE INSTITUTION",
@@ -9500,7 +9538,8 @@
         {
           "de": "DARAUF",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 66
         },
         {
           "de": "TRAT",
@@ -9656,10 +9695,17 @@
           ]
         },
         {
-          "de": "so nach",
+          "de": "so",
+          "he": [],
+          "displayAt": 5,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "nach",
           "he": [
             5
-          ]
+          ],
+          "note": "„Nach“ gibt die hebräische Wendung כדברי („gemäß den Worten von“) verkürzt wieder."
         },
         {
           "de": "Bet-Hillel.",
@@ -9735,7 +9781,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "sagten",
@@ -9768,7 +9815,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "sagten",
@@ -9863,7 +9911,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 42
         },
         {
           "de": "sagten",
@@ -9930,7 +9979,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "sagten",
@@ -10077,7 +10127,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 68
         },
         {
           "de": "haben",
@@ -10612,7 +10663,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 68
         },
         {
           "de": "TRAT",
@@ -11693,7 +11745,8 @@
         {
           "de": "(Der Ausspruch:)",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 28
         },
         {
           "de": "„Wir haben",
@@ -11716,7 +11769,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 30
         },
         {
           "de": "kein",
@@ -11736,7 +11790,8 @@
         {
           "de": "die Haut",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 31
         },
         {
           "de": "muss",
@@ -12022,7 +12077,8 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 31
         },
         {
           "de": "IST",
@@ -12186,7 +12242,8 @@
         {
           "de": "(Geld)",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 14
         },
         {
           "de": "lieh",
@@ -12383,7 +12440,8 @@
         {
           "de": "(Er bezeugte endlich),",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 45
         },
         {
           "de": "dass",
@@ -12634,7 +12692,8 @@
         {
           "de": "GELD",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 14
         },
         {
           "de": "ZU VERLEIHEN,",
@@ -14116,7 +14175,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die Übersetzung ergänzt den Titel vor Josua."
+          "note": "Die Übersetzung ergänzt den Titel vor Josua.",
+          "displayAt": 12
         },
         {
           "de": "Josua",
@@ -14253,7 +14313,8 @@
         {
           "de": "(Ferner erklärte er:)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 28
         },
         {
           "de": "Wer",
@@ -14361,7 +14422,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 38
         },
         {
           "de": "ist er schuldig.",
@@ -14372,7 +14434,8 @@
         {
           "de": "(Endlich entschied er:)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 39
         },
         {
           "de": "Heronische",
@@ -14409,7 +14472,8 @@
         {
           "de": "R. Elieser b. Zadok sagt: Auch wenn sie ein Flüssiger trägt, bleiben sie rein,",
           "he": [],
-          "note": "Zusatz gegenüber Kaufmann: Die deutsche Fassung unterscheidet Totenzelt und Tragen durch einen Flussbehafteten und nennt Elieser ben Zadoks Gegenurteil. Kaufmann nennt direkt die Reinheit wegen der unfertigen Arbeit."
+          "note": "Zusatz gegenüber Kaufmann: Die deutsche Fassung unterscheidet Totenzelt und Tragen durch einen Flussbehafteten und nennt Elieser ben Zadoks Gegenurteil. Kaufmann nennt direkt die Reinheit wegen der unfertigen Arbeit.",
+          "displayAt": null
         },
         {
           "de": "weil",
@@ -14544,7 +14608,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der Titel Rabbi steht im Kaufmann-Text vor Josua nicht eigens."
+          "note": "Der Titel Rabbi steht im Kaufmann-Text vor Josua nicht eigens.",
+          "displayAt": 12
         },
         {
           "de": "JEHOŠUA͑",
@@ -14817,12 +14882,14 @@
         {
           "de": "WENN ABER EIN FLUSSBEHAFTETER SIE TRÄGT, UNREIN.",
           "he": [],
-          "note": "Der Zelt- und Tragefall sowie der nachgetragene Spruch des Elieser ben Zadok gehören zur längeren deutschen Textfassung."
+          "note": "Der Zelt- und Tragefall sowie der nachgetragene Spruch des Elieser ben Zadok gehören zur längeren deutschen Textfassung.",
+          "displayAt": null
         },
         {
           "de": "R. ELIE͑ZER B. ÇADOQ SAGT, AUCH WENN EIN FLUSSBEHAFTETER SIE TRÄGT, SEIEN SIE REIN,",
           "he": [],
-          "note": "Der Zelt- und Tragefall sowie der nachgetragene Spruch des Elieser ben Zadok gehören zur längeren deutschen Textfassung."
+          "note": "Der Zelt- und Tragefall sowie der nachgetragene Spruch des Elieser ben Zadok gehören zur längeren deutschen Textfassung.",
+          "displayAt": null
         },
         {
           "de": "WEIL",
@@ -15597,7 +15664,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 31
         },
         {
           "de": "ein Wiesel",
@@ -15967,7 +16035,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 31
         },
         {
           "de": "EIN WIESEL",
@@ -16219,7 +16288,8 @@
         {
           "de": "(Er sagte nämlich,)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 14
         },
         {
           "de": "dass",
@@ -16317,7 +16387,8 @@
         {
           "de": "Hierin",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 27
         },
         {
           "de": "stimmte man",
@@ -16681,7 +16752,8 @@
         {
           "de": "HIERBEI",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 27
         },
         {
           "de": "PFLICHTETE MAN",
@@ -17428,7 +17500,8 @@
         {
           "de": "Es gibt",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 3
         },
         {
           "de": "fünf",
@@ -17723,7 +17796,8 @@
         {
           "de": "(So viele Tage wie)",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 47
         },
         {
           "de": "vom",
@@ -18532,7 +18606,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Fall als Alternative."
+          "note": "Die deutsche Fassung formuliert den Fall als Alternative.",
+          "displayAt": 44
         },
         {
           "de": "überdacht er",
@@ -18596,7 +18671,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 52
         },
         {
           "de": "erklärt",
@@ -18838,7 +18914,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 82
         },
         {
           "de": "ist er rein.",
@@ -19879,7 +19956,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 112
         },
         {
           "de": "SIND SIE NICHT VERUNREINIGEND.",
@@ -20411,7 +20489,8 @@
         {
           "de": "[ZUR BERÜHRUNG]",
           "he": [],
-          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
+          "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung.",
+          "displayAt": 22
         },
         {
           "de": "DES ENTSUNDIGUNGSWASSERS",
@@ -20707,7 +20786,13 @@
           "note": "Die Ausgabe ergänzt die aus dem Zusammenhang erschlossene Handlung."
         },
         {
-          "de": "dies die Worte",
+          "de": "dies",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             20
           ]
@@ -20874,7 +20959,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 11
         },
         {
           "de": "VON FÜNF",
@@ -21139,7 +21225,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 10
         },
         {
           "de": "die Midras-Unreinheit.",
@@ -21469,7 +21556,8 @@
         {
           "de": "ist es",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 7
         },
         {
           "de": "aber von Leder,",
@@ -21581,7 +21669,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 20
         },
         {
           "de": "aber",
@@ -22023,7 +22112,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 21
         },
         {
           "de": "darf",
@@ -22050,7 +22140,8 @@
         {
           "de": "(weil derselbe Mund, der es verbietet, es wieder erlauben kann.",
           "he": [],
-          "note": "Die deutsche Ausgabe ergänzt den Rechtsgrund mit dem verbietenden und erlaubenden Mund; er steht nicht im Kaufmann-Abschnitt."
+          "note": "Die deutsche Ausgabe ergänzt den Rechtsgrund mit dem verbietenden und erlaubenden Mund; er steht nicht im Kaufmann-Abschnitt.",
+          "displayAt": null
         },
         {
           "de": "Sind aber",
@@ -22103,7 +22194,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 30
         },
         {
           "de": "darf",
@@ -22326,7 +22418,8 @@
         {
           "de": "DENN DER MUND, DER ES VERBOTEN MACHT, MACHT ES AUCH ERLAUBT,",
           "he": [],
-          "note": "Die in der deutschen Fassung gedruckte Begründung „der Mund …“ fehlt bei Kaufmann."
+          "note": "Die in der deutschen Fassung gedruckte Begründung „der Mund …“ fehlt bei Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "WENN ABER",
@@ -22500,7 +22593,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "ein Unreiner",
@@ -22529,7 +22623,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 12
         },
         {
           "de": "ein Reiner",
@@ -22558,7 +22653,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "Unreines",
@@ -22610,7 +22706,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "Reines",
@@ -22781,7 +22878,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 43
         },
         {
           "de": "erklärt",
@@ -22921,7 +23019,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 8
         },
         {
           "de": "DER UNREINE",
@@ -23375,7 +23474,8 @@
         {
           "de": "diese",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 14
         },
         {
           "de": "erklärt",
@@ -23554,7 +23654,8 @@
         {
           "de": "DIESE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 14
         },
         {
           "de": "SIND",
@@ -23769,7 +23870,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "gestehen",
@@ -24067,7 +24169,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 20
         },
         {
           "de": "PFLICHTEN",
@@ -24474,7 +24577,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 41
         },
         {
           "de": "sagten sie",
@@ -26738,12 +26842,14 @@
         {
           "de": "(Wenn ein Vieh am Festtage geboren wurde, so stimmen Alle überein, dass es erlaubt ist,",
           "he": [],
-          "note": "Der Satz zum am Festtag geborenen Vieh fehlt in Kaufmanns Abschnitt, der mit dem Schlachten von Wild beginnt."
+          "note": "Der Satz zum am Festtag geborenen Vieh fehlt in Kaufmanns Abschnitt, der mit dem Schlachten von Wild beginnt.",
+          "displayAt": null
         },
         {
           "de": "bei einem Küchlein aber, das am Festtag aus dem Ei gekrochen, stimmen alle überein, dass es verboten ist.)",
           "he": [],
-          "note": "Der zusätzliche Fall des geschlüpften Küchleins steht nicht im Kaufmann-Text."
+          "note": "Der zusätzliche Fall des geschlüpften Küchleins steht nicht im Kaufmann-Text.",
+          "displayAt": null
         },
         {
           "de": "Wenn Jemand",
@@ -27034,12 +27140,14 @@
         {
           "de": "EIN AM FESTE GEBORENES VIEH IST, WIE ALLE ÜBEREINSTIMMEN, ERLAUBT;",
           "he": [],
-          "note": "Die vollständige Aussage über das am Festtag geborene Vieh steht vor dem bei Kaufmann bezeugten Fall des Schlachtens."
+          "note": "Die vollständige Aussage über das am Festtag geborene Vieh steht vor dem bei Kaufmann bezeugten Fall des Schlachtens.",
+          "displayAt": null
         },
         {
           "de": "EIN AUS DEM EI GEKROCHENES KÜCHLEIN IST, WIE ALLE ÜBEREINSTIMMEN, VERBOTEN.",
           "he": [],
-          "note": "Das Urteil über das ausgeschlüpfte Küken hat keine Entsprechung im Kaufmann-Abschnitt."
+          "note": "Das Urteil über das ausgeschlüpfte Küken hat keine Entsprechung im Kaufmann-Abschnitt.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -27396,7 +27504,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "gilt",
@@ -27461,7 +27570,8 @@
         {
           "de": "Sind",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 16
         },
         {
           "de": "alle",
@@ -27550,7 +27660,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 29
         },
         {
           "de": "gilt",
@@ -27605,7 +27716,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "gilt als",
@@ -27784,7 +27896,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 16
         },
         {
           "de": "ALLE",
@@ -28049,7 +28162,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "gilt",
@@ -28096,7 +28210,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "gilt als",
@@ -28461,7 +28576,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "gilt",
@@ -28939,7 +29055,8 @@
         {
           "de": "Man",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "muss",
@@ -29163,7 +29280,8 @@
         {
           "de": "(das Öl ist unrein)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 38
         },
         {
           "de": "wenn es reicht,",
@@ -29251,7 +29369,8 @@
         {
           "de": "(Es bleibt unrein)",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 50
         },
         {
           "de": "wenn es reicht,",
@@ -29317,7 +29436,8 @@
         {
           "de": "Schon",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 57
         },
         {
           "de": "wenn",
@@ -29380,7 +29500,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 65
         },
         {
           "de": "es",
@@ -30151,7 +30272,8 @@
         {
           "de": "Schon",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 11
         },
         {
           "de": "durch eine Peruta",
@@ -31168,7 +31290,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 65
         },
         {
           "de": "NUR",
@@ -31409,22 +31532,26 @@
         {
           "de": "Haben sie die Chaliza vollzogen, so erklären Bet-Schammai dieselben für ungeeignet, Priester zu heiraten; nach Bet-Hillel aber sind dieselben hierzu geeignet.",
           "he": [],
-          "note": "Der deutsche Abschnitt fährt mit Chaliza und Eignung zur Priesterehe fort. Kaufmann endet mit dem Verbot Bet Hillels."
+          "note": "Der deutsche Abschnitt fährt mit Chaliza und Eignung zur Priesterehe fort. Kaufmann endet mit dem Verbot Bet Hillels.",
+          "displayAt": null
         },
         {
           "de": "Sind sie in die Leviratsehe getreten, so erklären sie Bet-Schammai für geeignet und Bet-Hillel für ungeeignet (zu einer Priester-Ehe).",
           "he": [],
-          "note": "Die Beurteilung einer nach vollzogener Leviratsehe möglichen Priesterehe steht nur in der deutschen Fassung."
+          "note": "Die Beurteilung einer nach vollzogener Leviratsehe möglichen Priesterehe steht nur in der deutschen Fassung.",
+          "displayAt": null
         },
         {
           "de": "Wiewohl die Einen Manche (zur Ehe) für ungeeignet erklären, welche die Andern für geeignet halten, so hielt sich dennoch das Haus Schammai’s nicht zurück, Frauen vom Hause Hillels zu heiraten, und ebenso vermied nicht das Haus Hillels, Frauen vom Hause Schammai’s zu heiraten.",
           "he": [],
-          "note": "Der Bericht über die gegenseitigen Eheschließungen beider Schulen fehlt hier im Zeugen Kaufmann."
+          "note": "Der Bericht über die gegenseitigen Eheschließungen beider Schulen fehlt hier im Zeugen Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "Auch hinsichtlich alles Reinen und Unreinen, wobei die Einen für rein erklärten, was die Anderen für unrein hielten, haben die Einen kein Bedenken getragen, die Geräte der Anderen zur Bereitung von Reinem zu gebrauchen.",
           "he": [],
-          "note": "Die gegenseitige Verwendung von Geräten für Reines ist ein weiterer Absatz ohne Entsprechung im Kaufmann-Abschnitt."
+          "note": "Die gegenseitige Verwendung von Geräten für Reines ist ein weiterer Absatz ohne Entsprechung im Kaufmann-Abschnitt.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -31524,22 +31651,26 @@
         {
           "de": "HABEN SIE DIE ḤALIÇA VOLLZOGEN, SO IST [DIE WITWE] NACH DER SCHULE ŠAMMAJS FÜR DIE PRIESTERSCHAFTUNGEEIGNET UND NACH DER SCHULE HILLELS GEEIGNET.",
           "he": [],
-          "note": "Die Chaliza und ihre Folgen für die Priesterehe stehen nach dem Ende des Kaufmann-Abschnitts."
+          "note": "Die Chaliza und ihre Folgen für die Priesterehe stehen nach dem Ende des Kaufmann-Abschnitts.",
+          "displayAt": null
         },
         {
           "de": "HABEN SIE DIE SCHWAGEREHE VOLLZOGEN, SO SIND SIE NACH DER SCHULE ŠAMMAJS GEEIGNETUND NACH DER SCHULE HILLELS UNGEEIGNET.",
           "he": [],
-          "note": "Die weiteren Folgen der vollzogenen Schwagerehe sind bei Kaufmann hier nicht überliefert."
+          "note": "Die weiteren Folgen der vollzogenen Schwagerehe sind bei Kaufmann hier nicht überliefert.",
+          "displayAt": null
         },
         {
           "de": "UND OBGLEICH DIE EINEN ALS UNGEEIGNET ERKLÄRTEN, WAS DIE ANDEREN ALS GEEIGNET ERKLÄRTEN, UNTERLIESSEN ES [ANGEHÖRIGE DER] SCHULE ŠAMMAJS DENNOCH NICHT, FRAUEN [AUS FAMILIEN] DER SCHULE HILLELS, ODER [ANGEHÖRIGE DER] SCHULE HILLELS, FRAUEN [AUS FAMILIEN] DER SCHULE ŠAMMAJS ZU HEIRATEN.",
           "he": [],
-          "note": "Der Bericht über die Ehepraxis der beiden Schulen fehlt hier im Zeugen Kaufmann."
+          "note": "Der Bericht über die Ehepraxis der beiden Schulen fehlt hier im Zeugen Kaufmann.",
+          "displayAt": null
         },
         {
           "de": "UND OBGLEICH BEI [FRAGEN ÜBER] REINHEIT UND UNREINHEIT DIE EINEN ALS REIN ERKLÄRTEN, WAS DIE ANDEREN ALS UNREIN ERKLÄRTEN, SO UNTERLIESS ES DENNOCH WEDER DIE EINE NOCH DIE ANDERE, BEI DER BEREITUNG VON REINEN [SPEISEN] SICH AUF DIE ANDERE ZU VERLASSEN.",
           "he": [],
-          "note": "Die Darstellung des Vertrauens beider Schulen in Reinheitsfragen fehlt hier bei Kaufmann."
+          "note": "Die Darstellung des Vertrauens beider Schulen in Reinheitsfragen fehlt hier bei Kaufmann.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -32504,7 +32635,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 14
         },
         {
           "de": "eine",
@@ -32609,7 +32741,8 @@
         {
           "de": "Bei",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 27
         },
         {
           "de": "einem leinenen Kleide",
@@ -33322,7 +33455,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "zwei",
@@ -33448,7 +33582,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 41
         },
         {
           "de": "das Zeugnis",
@@ -33778,7 +33913,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 22
         },
         {
           "de": "ZWEI",
@@ -34662,10 +34798,17 @@
           ]
         },
         {
-          "de": "so nach",
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "nach",
           "he": [
             32
-          ]
+          ],
+          "note": "„Nach“ gibt die hebräische Wendung כדברי („gemäß den Worten von“) verkürzt wieder."
         },
         {
           "de": "Bet-Schammai;",
@@ -34678,7 +34821,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 35
         },
         {
           "de": "Bet-Hillel",
@@ -34849,7 +34993,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "ist",
@@ -34939,10 +35084,17 @@
           ]
         },
         {
-          "de": "so nach",
+          "de": "so",
+          "he": [],
+          "displayAt": 66,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "nach",
           "he": [
             66
-          ]
+          ],
+          "note": "„Nach“ gibt die hebräische Wendung כדברי („gemäß den Worten von“) verkürzt wieder."
         },
         {
           "de": "Bet-Schammai.",
@@ -35388,7 +35540,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 35
         },
         {
           "de": "DER SCHULE",
@@ -36045,7 +36198,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich."
+          "note": "Der deutsche Satz macht das implizite Subjekt ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "darf",
@@ -37589,7 +37743,8 @@
         {
           "de": "Das Buch",
           "he": [],
-          "note": "Die Angabe „Buch“ erläutert den Titel Kohelet."
+          "note": "Die Angabe „Buch“ erläutert den Titel Kohelet.",
+          "displayAt": 11
         },
         {
           "de": "Kohelet",
@@ -37715,7 +37870,8 @@
         {
           "de": "nach",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 32
         },
         {
           "de": "Bet-Hillel",
@@ -37918,7 +38074,8 @@
         {
           "de": "[DAS BUCH]",
           "he": [],
-          "note": "Der Zusatz bestimmt Qoheleth ausdrücklich als Buch."
+          "note": "Der Zusatz bestimmt Qoheleth ausdrücklich als Buch.",
+          "displayAt": 11
         },
         {
           "de": "QOHELETH",
@@ -39325,7 +39482,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 6
         },
         {
           "de": "sagten sie",
@@ -39423,7 +39581,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "sagte er",
@@ -39788,7 +39947,8 @@
         {
           "de": "Endlich",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 67
         },
         {
           "de": "hatte",
@@ -39983,7 +40143,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 92
         },
         {
           "de": "sagte er",
@@ -40026,7 +40187,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 96
         },
         {
           "de": "Taten sie ihn in den Bann;",
@@ -40159,7 +40321,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 118
         },
         {
           "de": "an Weisheit",
@@ -40225,7 +40388,8 @@
         {
           "de": "Den",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 128
         },
         {
           "de": "Elieser,",
@@ -40933,7 +41097,8 @@
         {
           "de": "[DAS",
           "he": [],
-          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt."
+          "note": "Die Ausgabe ergänzt das aus dem Zusammenhang erschlossene Objekt.",
+          "displayAt": 71
         },
         {
           "de": "FLUCHWASSER]TRINKEN;",
@@ -41236,7 +41401,8 @@
         {
           "de": "DER",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 121
         },
         {
           "de": "A͑QABJA",
@@ -41567,7 +41733,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "sprach er",
@@ -41626,7 +41793,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "erwiderte er:",
@@ -41876,7 +42044,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 57
         },
         {
           "de": "sprach er",
@@ -41920,7 +42089,8 @@
         {
           "de": "Jener sagte:",
           "he": [],
-          "note": "Die Ausgabe ergänzt einen Sprecherwechsel vor der Frage „Hast du vielleicht …“."
+          "note": "Die Ausgabe ergänzt einen Sprecherwechsel vor der Frage „Hast du vielleicht …“.",
+          "displayAt": 63
         },
         {
           "de": "Hast Du",
@@ -41955,7 +42125,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 66
         },
         {
           "de": "antwortete dieser:",
@@ -41972,7 +42143,8 @@
         {
           "de": "allein",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 69
         },
         {
           "de": "deine Taten",
@@ -42419,7 +42591,8 @@
         {
           "de": "HIERAUF",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 51
         },
         {
           "de": "SPRACH DIESER",
@@ -42488,7 +42661,8 @@
         {
           "de": "DIESER SPRACH:",
           "he": [],
-          "note": "Die deutsche Ausgabe fügt die Sprecherangabe vor der Frage ein."
+          "note": "Die deutsche Ausgabe fügt die Sprecherangabe vor der Frage ein.",
+          "displayAt": 63
         },
         {
           "de": "HAST DU",
@@ -42762,7 +42936,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 33
         },
         {
           "de": "sei",
@@ -43368,7 +43543,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "sprächen Jene",
@@ -43385,7 +43561,8 @@
         {
           "de": "Man",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 27
         },
         {
           "de": "kann",
@@ -43572,7 +43749,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 50
         },
         {
           "de": "erwiderte er",
@@ -44904,7 +45082,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 41
         },
         {
           "de": "sprach er",
@@ -45092,7 +45271,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 66
         },
         {
           "de": "sprachen sie",
@@ -45115,7 +45295,8 @@
         {
           "de": "Wohl",
           "he": [],
-          "note": "Der deutsche Zusatz betont die Aussage."
+          "note": "Der deutsche Zusatz betont die Aussage.",
+          "displayAt": 70
         },
         {
           "de": "kannst du",
@@ -45419,7 +45600,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 109
         },
         {
           "de": "sprach er",
@@ -45602,7 +45784,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich."
+          "note": "Die Ausgabe macht die zeitliche Abfolge ausdrücklich.",
+          "displayAt": 134
         },
         {
           "de": "sprachen sie",
@@ -45625,7 +45808,8 @@
         {
           "de": "Mit Recht",
           "he": [],
-          "note": "Der deutsche Zusatz betont die Aussage."
+          "note": "Der deutsche Zusatz betont die Aussage.",
+          "displayAt": 137
         },
         {
           "de": "kannst du",
@@ -46144,7 +46328,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 205
         },
         {
           "de": "ist es",
@@ -46183,7 +46368,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 208
         },
         {
           "de": "ist es rein.",
@@ -46543,7 +46729,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 258
         },
         {
           "de": "ist es rein;",
@@ -46736,7 +46923,8 @@
         {
           "de": "dagegen",
           "he": [],
-          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus."
+          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus.",
+          "displayAt": 280
         },
         {
           "de": "ist",
@@ -48553,7 +48741,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 194
         },
         {
           "de": "AN",
@@ -48646,7 +48835,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 205
         },
         {
           "de": "IST ES",
@@ -48690,7 +48880,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 208
         },
         {
           "de": "IST ES REIN.",
@@ -49064,7 +49255,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 258
         },
         {
           "de": "IST ES REIN,",
@@ -49242,7 +49434,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich."
+          "note": "Die deutsche Fassung eröffnet die Folgerung ausdrücklich.",
+          "displayAt": 279
         },
         {
           "de": "IST ES REIN,",
@@ -49835,7 +50028,8 @@
         {
           "de": "[es ist]",
           "he": [],
-          "note": "Die deutsche Nominalaussage benötigt eine Kopula."
+          "note": "Die deutsche Nominalaussage benötigt eine Kopula.",
+          "displayAt": 27
         },
         {
           "de": "nur",
@@ -50748,7 +50942,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "EREIGNETE SICH",
@@ -51062,7 +51257,8 @@
         {
           "de": "ELNST",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 10
         },
         {
           "de": "EREIGNETE SICH",
@@ -52362,7 +52558,8 @@
         {
           "de": "HLERZU",
           "he": [],
-          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis."
+          "note": "Der deutsche Satz ergänzt eine Einleitung oder einen Rückverweis.",
+          "displayAt": 21
         },
         {
           "de": "SAGTE",
@@ -52778,7 +52975,8 @@
         {
           "de": "[Nur]",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 35
         },
         {
           "de": "bis",
@@ -52891,7 +53089,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "erklärte man",
@@ -53479,7 +53678,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein."
+          "note": "Die Ausgabe leitet den Nachsatz ausdrücklich ein.",
+          "displayAt": 53
         },
         {
           "de": "INTERKALIERTEN SIE",
@@ -54342,7 +54542,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 22
         },
         {
           "de": "SOLCHEGESTORBEN IST,",
@@ -54491,7 +54692,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert die Bestimmung."
+          "note": "Die deutsche Fassung präzisiert die Bestimmung.",
+          "displayAt": 42
         },
         {
           "de": "VORSORGLICHE BESTIMMUNG",
@@ -55864,7 +56066,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "WURDE",
@@ -55974,7 +56177,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 48
         },
         {
           "de": "SPRACHEN",
@@ -56302,7 +56506,8 @@
         {
           "de": "während",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen."
+          "note": "Die deutsche Fassung ergänzt die Verknüpfung der Aussagen.",
+          "displayAt": 13
         },
         {
           "de": "die ‘Issah",
@@ -56358,7 +56563,8 @@
         {
           "de": "Hierauf",
           "he": [],
-          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich."
+          "note": "Die deutsche Fassung nennt den zeitlichen Bezug ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "sagte",
@@ -56375,7 +56581,8 @@
         {
           "de": "(Simon ben)",
           "he": [],
-          "note": "Mischnajot ergänzt Simon ben in Klammern. Bei Kaufmann spricht Rabban Gamliel."
+          "note": "Mischnajot ergänzt Simon ben in Klammern. Bei Kaufmann spricht Rabban Gamliel.",
+          "displayAt": 21
         },
         {
           "de": "Gamliel:",
@@ -56706,7 +56913,8 @@
         {
           "de": "ŠIMO͑N B.",
           "he": [],
-          "note": "Der im Deutschen vollständig genannte Šimo͑n b. Gamliél steht gegenüber Rabban Gamliel bei Kaufmann."
+          "note": "Der im Deutschen vollständig genannte Šimo͑n b. Gamliél steht gegenüber Rabban Gamliel bei Kaufmann.",
+          "displayAt": 21
         },
         {
           "de": "GAMLIÉL",
@@ -58922,7 +59130,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu."
+          "note": "Die deutsche Fassung fügt einen Grad oder eine Einschränkung hinzu.",
+          "displayAt": 61
         },
         {
           "de": "nahe zu bringen,",
@@ -58969,7 +59178,8 @@
         {
           "de": "[Er kommt],",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 68
         },
         {
           "de": "um",
@@ -59004,7 +59214,8 @@
         {
           "de": "[Elija kommt]",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz."
+          "note": "Die Ausgabe wiederholt den Bezug aus dem vorangehenden Satz.",
+          "displayAt": 73
         },
         {
           "de": "nicht",

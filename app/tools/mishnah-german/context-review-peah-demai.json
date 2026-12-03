@@ -3136,7 +3136,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Auch führt einen weiteren erlaubten Vorgang ein."
+          "note": "Auch führt einen weiteren erlaubten Vorgang ein.",
+          "displayAt": 18
         },
         {
           "de": "kann man",
@@ -3283,10 +3284,17 @@
           ]
         },
         {
-          "de": "So lehrt",
+          "de": "So",
+          "he": [],
+          "displayAt": 36,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "lehrt",
           "he": [
             36
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -4292,7 +4300,8 @@
         {
           "de": "Ebenso",
           "he": [],
-          "note": "„Ebenso“ ersetzt im Deutschen das erneut vorausgesetzte Freisein."
+          "note": "„Ebenso“ ersetzt im Deutschen das erneut vorausgesetzte Freisein.",
+          "displayAt": 25
         },
         {
           "de": "alle",
@@ -4326,7 +4335,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "„Auch“ schließt im Deutschen das letzte Listenglied an."
+          "note": "„Auch“ schließt im Deutschen das letzte Listenglied an.",
+          "displayAt": 32
         },
         {
           "de": "alle",
@@ -5133,7 +5143,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "„Wenn“ macht den Wegverlust zum Bedingungssatz."
+          "note": "„Wenn“ macht den Wegverlust zum Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "eine Kleinigkeit davon",
@@ -5350,7 +5361,8 @@
         {
           "de": "Das ist",
           "he": [],
-          "note": "„Das ist“ leitet die Zuschreibung an R. Meïr als eigenen Satz ein."
+          "note": "„Das ist“ leitet die Zuschreibung an R. Meïr als eigenen Satz ein.",
+          "displayAt": 41
         },
         {
           "de": "der Ausspruch",
@@ -6273,7 +6285,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "„Auch“ leitet die nächste Aussage ein."
+          "note": "„Auch“ leitet die nächste Aussage ein.",
+          "displayAt": 17
         },
         {
           "de": "ist",
@@ -6359,7 +6372,8 @@
         {
           "de": "ferner auch die Frucht,",
           "he": [],
-          "note": "Die Ausgabe wiederholt den Gegenstand und verknüpft damit die nächsten Ausnahmen."
+          "note": "Die Ausgabe wiederholt den Gegenstand und verknüpft damit die nächsten Ausnahmen.",
+          "displayAt": 24
         },
         {
           "de": "die man",
@@ -6643,7 +6657,8 @@
         {
           "de": "WAS",
           "he": [],
-          "note": "WAS ergänzt ein unbestimmtes Subjekt des Herkunftssatzes."
+          "note": "WAS ergänzt ein unbestimmtes Subjekt des Herkunftssatzes.",
+          "displayAt": 15
         },
         {
           "de": "AUS KEZIB",
@@ -8045,12 +8060,18 @@
           ]
         },
         {
-          "de": "So urteilt",
+          "de": "So",
+          "he": [],
+          "displayAt": 26,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "urteilt",
           "he": [
             26,
             27
           ],
-          "note": "דב und ר׳ bilden zusammen die verkürzte Sprecherformel דברי."
+          "note": "דב und ר׳ bilden zusammen die verkürzte Sprecherformel דברי. Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -8897,7 +8918,8 @@
         {
           "de": "SIND",
           "he": [],
-          "note": "Die Übersetzung formt das Thema der Berge zu einem Existenzsatz um."
+          "note": "Die Übersetzung formt das Thema der Berge zu einem Existenzsatz um.",
+          "displayAt": 12
         },
         {
           "de": "BERGE",
@@ -10752,7 +10774,8 @@
         {
           "de": "macht er aber",
           "he": [],
-          "note": "Der deutsche Satz ergänzt die bei שתי גורנות vorausgesetzte Handlung des Aufteilens."
+          "note": "Der deutsche Satz ergänzt die bei שתי גורנות vorausgesetzte Handlung des Aufteilens.",
+          "displayAt": 41
         },
         {
           "de": "zwei",
@@ -11520,7 +11543,8 @@
         {
           "de": "Beide",
           "he": [],
-          "note": "Beide konkretisiert das hebräische Pluralsubjekt."
+          "note": "Beide konkretisiert das hebräische Pluralsubjekt.",
+          "displayAt": 9
         },
         {
           "de": "gingen",
@@ -11557,7 +11581,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Das deutsche Zeitadverb verbindet die Erzählhandlungen."
+          "note": "Das deutsche Zeitadverb verbindet die Erzählhandlungen.",
+          "displayAt": 13
         },
         {
           "de": "sprach",
@@ -11706,7 +11731,8 @@
         {
           "de": "Dass wenn",
           "he": [],
-          "note": "Die deutsche Einführung macht die folgende Lehre ausdrücklich zum Inhalt des Berichts."
+          "note": "Die deutsche Einführung macht die folgende Lehre ausdrücklich zum Inhalt des Berichts.",
+          "displayAt": 33
         },
         {
           "de": "Jemand",
@@ -11813,7 +11839,8 @@
         {
           "de": "macht er aber",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Handlung, die bei שתי גרנות vorausgesetzt ist."
+          "note": "Die Ausgabe wiederholt die Handlung, die bei שתי גרנות vorausgesetzt ist.",
+          "displayAt": 46
         },
         {
           "de": "zwei",
@@ -13697,7 +13724,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung macht die Benutzung zum Bedingungssatz."
+          "note": "Die deutsche Fassung macht die Benutzung zum Bedingungssatz.",
+          "displayAt": 14
         },
         {
           "de": "man",
@@ -14263,7 +14291,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "„Auch“ hebt den zugelassenen Fall eigens hervor."
+          "note": "„Auch“ hebt den zugelassenen Fall eigens hervor.",
+          "displayAt": 23
         },
         {
           "de": "derjenige, welcher",
@@ -14306,7 +14335,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "„Da“ verbindet die Einrede mit dem Vorhergehenden."
+          "note": "„Da“ verbindet die Einrede mit dem Vorhergehenden.",
+          "displayAt": 28
         },
         {
           "de": "machten",
@@ -14649,7 +14679,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Goldschmidt gibt den ersten Satz als Bedingung der anschließenden Frage."
+          "note": "Goldschmidt gibt den ersten Satz als Bedingung der anschließenden Frage.",
+          "displayAt": 32
         },
         {
           "de": "ER",
@@ -15334,7 +15365,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "„Da“ verbindet den Einwand mit der vorigen Aussage."
+          "note": "„Da“ verbindet den Einwand mit der vorigen Aussage.",
+          "displayAt": 43
         },
         {
           "de": "entgegneten",
@@ -16728,7 +16760,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "„Wenn“ führt den Fall als ausdrückliche Bedingung ein."
+          "note": "„Wenn“ führt den Fall als ausdrückliche Bedingung ein.",
+          "displayAt": 4
         },
         {
           "de": "dasjenige,",
@@ -16805,7 +16838,8 @@
         {
           "de": "Wenn jedoch,",
           "he": [],
-          "note": "Der zweite, gegenüber Kaufmann in der Reihenfolge vertauschte Fall wird im Deutschen ausdrücklich angeschlossen."
+          "note": "Der zweite, gegenüber Kaufmann in der Reihenfolge vertauschte Fall wird im Deutschen ausdrücklich angeschlossen.",
+          "displayAt": 4
         },
         {
           "de": "was gewöhnlich",
@@ -17093,7 +17127,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN formuliert die Maßangabe als ausdrückliche Bedingung."
+          "note": "WENN formuliert die Maßangabe als ausdrückliche Bedingung.",
+          "displayAt": 10
         },
         {
           "de": "MAN",
@@ -18289,7 +18324,13 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             8
           ]
@@ -18309,7 +18350,8 @@
         {
           "de": "Er gebe",
           "he": [],
-          "note": "Die Ausgabe ergänzt im hebräischen Nominalsatz ausdrücklich die Handlung des Gebens."
+          "note": "Die Ausgabe ergänzt im hebräischen Nominalsatz ausdrücklich die Handlung des Gebens.",
+          "displayAt": 10
         },
         {
           "de": "von",
@@ -20577,7 +20619,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Nur hebt die Eingrenzung des folgenden Rechtssatzes hervor."
+          "note": "Nur hebt die Eingrenzung des folgenden Rechtssatzes hervor.",
+          "displayAt": 44
         },
         {
           "de": "dann,",
@@ -20999,7 +21042,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "NUR verdeutlicht die Einschränkung."
+          "note": "NUR verdeutlicht die Einschränkung.",
+          "displayAt": 44
         },
         {
           "de": "DANN,",
@@ -21500,7 +21544,8 @@
         {
           "de": "Eine Ackerfläche,",
           "he": [],
-          "note": "Die deutsche Ausgabe wiederholt die zuvor genannte Ackerfläche."
+          "note": "Die deutsche Ausgabe wiederholt die zuvor genannte Ackerfläche.",
+          "displayAt": 11
         },
         {
           "de": "die",
@@ -21546,7 +21591,8 @@
         {
           "de": "Wenn sie",
           "he": [],
-          "note": "Die Ausgabe formt die Maßangabe zu einem Bedingungssatz um."
+          "note": "Die Ausgabe formt die Maßangabe zu einem Bedingungssatz um.",
+          "displayAt": 16
         },
         {
           "de": "sechs",
@@ -24505,7 +24551,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "WIE leitet die deutsche Einschaltung zur Sprecherangabe ein."
+          "note": "WIE leitet die deutsche Einschaltung zur Sprecherangabe ein.",
+          "displayAt": 17
         },
         {
           "de": "DIE SCHULE",
@@ -25505,7 +25552,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN leitet die neue Situation im Deutschen als Bedingung ein."
+          "note": "WENN leitet die neue Situation im Deutschen als Bedingung ein.",
+          "displayAt": 26
         },
         {
           "de": "ER",
@@ -26953,7 +27001,8 @@
         {
           "de": "Bringt er sie",
           "he": [],
-          "note": "Der Übersetzer wiederholt die Übergabe der Früchte vor dem neuen Empfänger."
+          "note": "Der Übersetzer wiederholt die Übergabe der Früchte vor dem neuen Empfänger.",
+          "displayAt": 24
         },
         {
           "de": "zu",
@@ -27111,7 +27160,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "WENN ABER leitet den Gegensatz des nächsten Falles ausdrücklich als Bedingung ein."
+          "note": "WENN ABER leitet den Gegensatz des nächsten Falles ausdrücklich als Bedingung ein.",
+          "displayAt": 11
         },
         {
           "de": "ZU EINEM MÜLLER,",
@@ -27205,7 +27255,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Konjunktion führt den nächsten, hebräisch nur durch אצל bezeichneten Fall ein."
+          "note": "Die deutsche Konjunktion führt den nächsten, hebräisch nur durch אצל bezeichneten Fall ein.",
+          "displayAt": 24
         },
         {
           "de": "BEI",
@@ -28308,7 +28359,8 @@
         {
           "de": "Weil",
           "he": [],
-          "note": "„Weil“ führt die Begründung ausdrücklich ein."
+          "note": "„Weil“ führt die Begründung ausdrücklich ein.",
+          "displayAt": 20
         },
         {
           "de": "sie",
@@ -28605,7 +28657,8 @@
         {
           "de": "WEIL",
           "he": [],
-          "note": "WEIL macht den Begründungszusammenhang ausdrücklich."
+          "note": "WEIL macht den Begründungszusammenhang ausdrücklich.",
+          "displayAt": 20
         },
         {
           "de": "SIE",
@@ -28652,7 +28705,8 @@
         {
           "de": "JEDOCH",
           "he": [],
-          "note": "JEDOCH hebt das begrenzte Zugeständnis hervor."
+          "note": "JEDOCH hebt das begrenzte Zugeständnis hervor.",
+          "displayAt": 26
         },
         {
           "de": "PFLICHTET",
@@ -32090,7 +32144,8 @@
         {
           "de": "(Heiligt er)",
           "he": [],
-          "note": "Die Klammer wiederholt die zuvor genannte Weihung."
+          "note": "Die Klammer wiederholt die zuvor genannte Weihung.",
+          "displayAt": 5
         },
         {
           "de": "Garben",
@@ -32270,7 +32325,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Übersetzung ergänzt den Konditionalanschluss der parallelen Fälle."
+          "note": "Die Übersetzung ergänzt den Konditionalanschluss der parallelen Fälle.",
+          "displayAt": 5
         },
         {
           "de": "ALS GARBEN",
@@ -32310,7 +32366,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Übersetzung ergänzt den Konditionalanschluss der parallelen Fälle."
+          "note": "Die Übersetzung ergänzt den Konditionalanschluss der parallelen Fälle.",
+          "displayAt": 9
         },
         {
           "de": "ALS HALMGETREIDE",
@@ -32949,7 +33006,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN wiederholt die gemeinsame konditionale Einleitung."
+          "note": "WENN wiederholt die gemeinsame konditionale Einleitung.",
+          "displayAt": 11
         },
         {
           "de": "NACHDEM SIE",
@@ -33382,7 +33440,13 @@
           ]
         },
         {
-          "de": "so urteilt",
+          "de": "so",
+          "he": [],
+          "displayAt": 12,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "urteilt",
           "he": [
             12
           ]
@@ -34124,7 +34188,8 @@
         {
           "de": "Was",
           "he": [],
-          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen."
+          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen.",
+          "displayAt": 26
         },
         {
           "de": "am innern Teile",
@@ -34163,7 +34228,8 @@
         {
           "de": "Was",
           "he": [],
-          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen."
+          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen.",
+          "displayAt": 31
         },
         {
           "de": "am Rücken",
@@ -34216,7 +34282,8 @@
         {
           "de": "Was",
           "he": [],
-          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen."
+          "note": "Die Ausgabe ergänzt die vorausgesetzte Fallformel zum Herabfallen.",
+          "displayAt": 37
         },
         {
           "de": "an der Spitze",
@@ -34547,7 +34614,8 @@
         {
           "de": "WAS",
           "he": [],
-          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft."
+          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft.",
+          "displayAt": 26
         },
         {
           "de": "VON DER INNENSEITE",
@@ -34592,7 +34660,8 @@
         {
           "de": "WAS",
           "he": [],
-          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft."
+          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft.",
+          "displayAt": 31
         },
         {
           "de": "ABER",
@@ -34656,7 +34725,8 @@
         {
           "de": "WAS",
           "he": [],
-          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft."
+          "note": "Die Ausgabe wiederholt, dass die folgende Bestimmung das Herabfallende betrifft.",
+          "displayAt": 37
         },
         {
           "de": "VON DEN",
@@ -36078,7 +36148,13 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 50,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             50
           ]
@@ -36401,7 +36477,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 22
         },
         {
           "de": "ER DIESEN",
@@ -36652,7 +36729,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 47
         },
         {
           "de": "R.",
@@ -38807,7 +38885,8 @@
         {
           "de": "Sagt er aber,",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Redehandlung für den zweiten Fall."
+          "note": "Die Ausgabe wiederholt die Redehandlung für den zweiten Fall.",
+          "displayAt": 17
         },
         {
           "de": "von",
@@ -39130,12 +39209,14 @@
         {
           "de": "[SAGTE ER ABER:]",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 17
         },
         {
           "de": "‘VON",
           "he": [],
-          "note": "VON setzt die Bitte um Beschaffung aus der Rede fort."
+          "note": "VON setzt die Bitte um Beschaffung aus der Rede fort.",
+          "displayAt": 17
         },
         {
           "de": "JENEM",
@@ -39176,7 +39257,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 21
         },
         {
           "de": "ER,",
@@ -39742,7 +39824,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 30
         },
         {
           "de": "er erwidert:",
@@ -39972,7 +40055,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 13
         },
         {
           "de": "EINER",
@@ -40453,7 +40537,8 @@
         {
           "de": "oder",
           "he": [],
-          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her."
+          "note": "Die deutsche Fassung stellt den Anschluss oder Gegensatz ausdrücklich her.",
+          "displayAt": 10
         },
         {
           "de": "das meinige ist",
@@ -42560,7 +42645,8 @@
         {
           "de": "Wasser",
           "he": [],
-          "note": "Wasser ist der aus der historischen Bewässerungsdeutung ergänzte Gegenstand."
+          "note": "Wasser ist der aus der historischen Bewässerungsdeutung ergänzte Gegenstand.",
+          "displayAt": 1
         },
         {
           "de": "mittelst Wasserräder",
@@ -42574,7 +42660,8 @@
         {
           "de": "nach dem Erntefelde",
           "he": [],
-          "note": "Das Erntefeld wird als Ziel der Bewässerung ausdrücklich genannt."
+          "note": "Das Erntefeld wird als Ziel der Bewässerung ausdrücklich genannt.",
+          "displayAt": 1
         },
         {
           "de": "hinleiten,das",
@@ -42587,7 +42674,13 @@
           "note": "Hinleiten,das vereint die umstrittene verbale Sachdeutung und die Einleitung der Sprecherformel."
         },
         {
-          "de": "ist der Ausspruch des",
+          "de": "ist",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die Übersetzung ergänzt die Kopula in der nominalen Zuschreibung."
+        },
+        {
+          "de": "der Ausspruch des",
           "he": [
             3
           ]
@@ -43035,7 +43128,8 @@
         {
           "de": "Dies sind die",
           "he": [],
-          "note": "Der deutsche Einleitungssatz entfaltet die elliptische Sprecherformel."
+          "note": "Der deutsche Einleitungssatz entfaltet die elliptische Sprecherformel.",
+          "displayAt": 16
         },
         {
           "de": "Worte des",
@@ -43947,7 +44041,8 @@
         {
           "de": "Nur",
           "he": [],
-          "note": "Nur betont die Einschränkung."
+          "note": "Nur betont die Einschränkung.",
+          "displayAt": 36
         },
         {
           "de": "dann,",
@@ -44431,7 +44526,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "NUR verdeutlicht die Einschränkung."
+          "note": "NUR verdeutlicht die Einschränkung.",
+          "displayAt": 36
         },
         {
           "de": "DANN,",
@@ -45968,7 +46064,8 @@
         {
           "de": "DIE,",
           "he": [],
-          "note": "Das Pronomen nimmt den Gegenstand Garbe erneut auf."
+          "note": "Das Pronomen nimmt den Gegenstand Garbe erneut auf.",
+          "displayAt": 13
         },
         {
           "de": "DIE",
@@ -46573,7 +46670,8 @@
         {
           "de": "Sammelt man sie",
           "he": [],
-          "note": "Die Ausgabe wiederholt die Handlung des Garbensammelns im Parallelfall."
+          "note": "Die Ausgabe wiederholt die Handlung des Garbensammelns im Parallelfall.",
+          "displayAt": 39
         },
         {
           "de": "für einen Ort,",
@@ -46958,7 +47056,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN leitet den elliptischen Gegenfall ein."
+          "note": "WENN leitet den elliptischen Gegenfall ein.",
+          "displayAt": 39
         },
         {
           "de": "NACH EINEM ORTE,",
@@ -47767,7 +47866,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 24
         },
         {
           "de": "DAS,",
@@ -48396,7 +48496,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "jener",
@@ -48944,7 +49045,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 39
         },
         {
           "de": "DAS,",
@@ -49410,7 +49512,13 @@
           "note": "Die deutsche Kopula vervollständigt den Vergleich."
         },
         {
-          "de": "Dies sind die Worte",
+          "de": "Dies sind",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             15
           ]
@@ -50096,7 +50204,13 @@
           ]
         },
         {
-          "de": "Dies sind die Worte",
+          "de": "Dies sind",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Worte",
           "he": [
             7
           ]
@@ -50139,7 +50253,8 @@
         {
           "de": "Man kann",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "von Einem",
@@ -51474,7 +51589,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "ist",
@@ -53629,7 +53745,8 @@
         {
           "de": "Giebt man aber",
           "he": [],
-          "note": "Das Verb der Absonderung wird für den nächsten elliptisch formulierten Fall ergänzt."
+          "note": "Das Verb der Absonderung wird für den nächsten elliptisch formulierten Fall ergänzt.",
+          "displayAt": 17
         },
         {
           "de": "von",
@@ -53711,7 +53828,8 @@
         {
           "de": "Wenn er",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "von",
@@ -54056,7 +54174,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 17
         },
         {
           "de": "VON",
@@ -54144,7 +54263,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "VON",
@@ -54750,7 +54870,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Anschluss der elliptischen Aussage ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "VON",
@@ -58804,7 +58925,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Das deutsche Zeitadverb ordnet die aufeinanderfolgenden Redebeiträge."
+          "note": "Das deutsche Zeitadverb ordnet die aufeinanderfolgenden Redebeiträge.",
+          "displayAt": 19
         },
         {
           "de": "fragte",
@@ -58906,7 +59028,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Das deutsche Zeitadverb ordnet die aufeinanderfolgenden Redebeiträge."
+          "note": "Das deutsche Zeitadverb ordnet die aufeinanderfolgenden Redebeiträge.",
+          "displayAt": 37
         },
         {
           "de": "versetzte er:",
@@ -59436,7 +59559,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "DA gliedert die Redebeiträge zeitlich."
+          "note": "DA gliedert die Redebeiträge zeitlich.",
+          "displayAt": 37
         },
         {
           "de": "SPRACH ER",
@@ -64223,7 +64347,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "„Auch“ schließt die Zehnten an die zuvor genannte Hebe an."
+          "note": "„Auch“ schließt die Zehnten an die zuvor genannte Hebe an.",
+          "displayAt": 14
         },
         {
           "de": "die Zehnten",
@@ -68605,7 +68730,8 @@
         {
           "de": "Aber",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang oder Gegensatz ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang oder Gegensatz ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "nachdem",
@@ -69169,7 +69295,8 @@
         {
           "de": "(Fügt er hinzu):",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 10
         },
         {
           "de": "Sie seien",
@@ -69233,7 +69360,8 @@
         {
           "de": "(Sagt er:)",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 18
         },
         {
           "de": "Sie sind",
@@ -69267,7 +69395,8 @@
         {
           "de": "(Fügt er hinzu:)",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 22
         },
         {
           "de": "Sie sind",
@@ -69481,7 +69610,8 @@
         {
           "de": "SAGT ER,",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 10
         },
         {
           "de": "SIE SEIEN",
@@ -69550,7 +69680,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 18
         },
         {
           "de": "SIE SIND",
@@ -69579,7 +69710,8 @@
         {
           "de": "[SAGT ER,]",
           "he": [],
-          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen."
+          "note": "Der elliptische Anschluss wird ausdrücklich mit einer deutschen Redeeinleitung versehen.",
+          "displayAt": 22
         },
         {
           "de": "SIE SEIEN",
@@ -70763,7 +70895,8 @@
         {
           "de": "z. B.",
           "he": [],
-          "note": "Die deutsche Abkürzung führt Beispiele für Namen an."
+          "note": "Die deutsche Abkürzung führt Beispiele für Namen an.",
+          "displayAt": 20
         },
         {
           "de": "שפכוני",
@@ -74200,7 +74333,8 @@
         {
           "de": "dies sind die",
           "he": [],
-          "note": "Die Ausgabe entfaltet die kurze hebräische Sprecherangabe als vollständigen Satz."
+          "note": "Die Ausgabe entfaltet die kurze hebräische Sprecherangabe als vollständigen Satz.",
+          "displayAt": 11
         },
         {
           "de": "Worte des",
@@ -75488,7 +75622,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Da führt die Begründung erzählerisch ein."
+          "note": "Da führt die Begründung erzählerisch ein.",
+          "displayAt": 12
         },
         {
           "de": "sprach",
@@ -75511,7 +75646,8 @@
         {
           "de": "Es heisst",
           "he": [],
-          "note": "Die Ausgabe führt das Schriftzitat ausdrücklich ein."
+          "note": "Die Ausgabe führt das Schriftzitat ausdrücklich ein.",
+          "displayAt": 15
         },
         {
           "de": "(Deuteron. 24, 21):",
@@ -75637,7 +75773,8 @@
         {
           "de": "»Es steht aber auch geschrieben",
           "he": [],
-          "note": "Die Ausgabe führt das Schriftzitat ausdrücklich ein."
+          "note": "Die Ausgabe führt das Schriftzitat ausdrücklich ein.",
+          "displayAt": 28
         },
         {
           "de": "(Levit. 19, 9):",
@@ -75741,7 +75878,8 @@
         {
           "de": "Weil",
           "he": [],
-          "note": "Weil führt die anschließende Auslegung ein."
+          "note": "Weil führt die anschließende Auslegung ein.",
+          "displayAt": 42
         },
         {
           "de": "die Armen",
@@ -77442,7 +77580,8 @@
         {
           "de": "Für das Pflücken und Abernten der Früchte von den Bäumen gibt es verschiedene Ausdrücke. Das Pflücken überhaupt heisst ארה, bei Getreide קצר, bei Weinbeeren בצר, bei Feigen נודר und bei Oliven מוסק.?",
           "he": [],
-          "note": "Der deutsche Haupttext fügt eine Erläuterung der verschiedenen hebräischen Ernteverben ein. Sie hat hier keine eigene Kaufmann-Entsprechung."
+          "note": "Der deutsche Haupttext fügt eine Erläuterung der verschiedenen hebräischen Ernteverben ein. Sie hat hier keine eigene Kaufmann-Entsprechung.",
+          "displayAt": null
         },
         {
           "de": "—",
@@ -78104,7 +78243,8 @@
         {
           "de": "Doch",
           "he": [],
-          "note": "Doch verdeutlicht die Einschränkung."
+          "note": "Doch verdeutlicht die Einschränkung.",
+          "displayAt": 18
         },
         {
           "de": "darf man ihnen",
@@ -81850,7 +81990,8 @@
         {
           "de": "Wer",
           "he": [],
-          "note": "Die Einleitung der ersten Mengenregel wird im Deutschen beim zweiten Fall wiederholt."
+          "note": "Die Einleitung der ersten Mengenregel wird im Deutschen beim zweiten Fall wiederholt.",
+          "displayAt": 32
         },
         {
           "de": "Speise",
@@ -81884,7 +82025,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Einleitung der ersten Mengenregel wird im Deutschen beim zweiten Fall wiederholt."
+          "note": "Die Einleitung der ersten Mengenregel wird im Deutschen beim zweiten Fall wiederholt.",
+          "displayAt": 35
         },
         {
           "de": "nehme",
@@ -82239,7 +82381,8 @@
         {
           "de": "WER",
           "he": [],
-          "note": "WER nimmt den Berechtigten der ersten Regel nochmals auf."
+          "note": "WER nimmt den Berechtigten der ersten Regel nochmals auf.",
+          "displayAt": 32
         },
         {
           "de": "ZU",
@@ -82850,7 +82993,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Auch schließt den letzten Fall an."
+          "note": "Auch schließt den letzten Fall an.",
+          "displayAt": 36
         },
         {
           "de": "darf man",
@@ -83900,12 +84044,14 @@
         {
           "de": "So ist’s auch mit dem Richter, der nach der Wahrheit ein Urteil fällt.— Wer weder lahm, noch blind, noch hinkend ist, und sich doch stellt, als wäre er es, der erlebt es noch, dass er es wirklich wird. Denn es heisst (Proverb. 11,27): » Wer Böses sucht, über den wird es kommen«.",
           "he": [],
-          "note": "Die deutsche Fassung erweitert hier um den gerecht urteilenden Richter und die vorgetäuschte Behinderung mit weiteren Schriftworten. Kaufmann fährt mit dem Bestechungsfall fort."
+          "note": "Die deutsche Fassung erweitert hier um den gerecht urteilenden Richter und die vorgetäuschte Behinderung mit weiteren Schriftworten. Kaufmann fährt mit dem Bestechungsfall fort.",
+          "displayAt": null
         },
         {
           "de": "Auch heisst es (Deuter. 16,20): »Gerechtigkeit,« Gerechtigkeit, sollst Du nachstreben!",
           "he": [],
-          "note": "Die Ausgabe leitet ein weiteres, im Kaufmann-Abschnitt nicht ausgeschriebenes Schriftwort ein."
+          "note": "Die Ausgabe leitet ein weiteres, im Kaufmann-Abschnitt nicht ausgeschriebenes Schriftwort ein.",
+          "displayAt": null
         },
         {
           "de": "Jeder Richter,",
@@ -84412,7 +84558,8 @@
         {
           "de": "DESGLEICHEN EIN RICHTER, DER EIN RICHTIGES URTEIL DER WAHRHEIT WEGEN FÄLLT. WER NICHT LAHM, BLIND ODER HINKEND IST UND SICH SO STELLT, STIRBT NICHT AUS ALTERSSCHWÄCHE, OHNE ES WIRKLICH GEWORDEN ZU SEIN, DENN ES HEISST: Gerechtigkeit, nur Gerechtigkeit sollst du nachstreben.",
           "he": [],
-          "note": "Die zusätzlichen Ausführungen über die gerechte Rechtsprechung und die vorgetäuschte Behinderung samt Belegwort stehen hier nicht im indexierten Kaufmann-Text."
+          "note": "Die zusätzlichen Ausführungen über die gerechte Rechtsprechung und die vorgetäuschte Behinderung samt Belegwort stehen hier nicht im indexierten Kaufmann-Text.",
+          "displayAt": null
         },
         {
           "de": "DER RICHTER",
@@ -85321,7 +85468,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "DAS,",
@@ -86001,7 +86149,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "DASJENIGE,",
@@ -86654,7 +86803,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Die Übersetzung ergänzt den Gegenstand aus dem besprochenen Fall."
+          "note": "Die Übersetzung ergänzt den Gegenstand aus dem besprochenen Fall.",
+          "displayAt": 39
         },
         {
           "de": "soll er",
@@ -87646,7 +87796,8 @@
         {
           "de": "SODANN",
           "he": [],
-          "note": "SODANN gliedert die Folge der Handlungen."
+          "note": "SODANN gliedert die Folge der Handlungen.",
+          "displayAt": 18
         },
         {
           "de": "LASSE ER",
@@ -88570,7 +88721,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den zeitlichen oder logischen Anschluss ausdrücklich.",
+          "displayAt": 40
         },
         {
           "de": "DASJENIGE,",
@@ -88942,7 +89094,8 @@
         {
           "de": "(Sagt er):",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 12
         },
         {
           "de": "Von diesem",
@@ -89000,7 +89153,8 @@
         {
           "de": "(Sagt er):",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 19
         },
         {
           "de": "Ihre Zehnten",
@@ -89166,7 +89320,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 12
         },
         {
           "de": "VON DIESEM",
@@ -89219,7 +89374,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 19
         },
         {
           "de": "DIE ZEHNTE",
@@ -89898,7 +90054,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt."
+          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt.",
+          "displayAt": 7
         },
         {
           "de": "HUNDERT TEILE",
@@ -89961,7 +90118,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt."
+          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt.",
+          "displayAt": 14
         },
         {
           "de": "HUNDERT TEILE",
@@ -90032,7 +90190,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt."
+          "note": "Die Vermischung wird im Hebräischen beim Nebeneinander der Mengen vorausgesetzt und im Deutschen eigens ausgedrückt.",
+          "displayAt": 22
         },
         {
           "de": "HUNDERT TEILE",
@@ -90648,7 +90807,8 @@
         {
           "de": "Sagte er aber:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 23
         },
         {
           "de": "Ein",
@@ -90757,12 +90917,14 @@
         {
           "de": "Sprach er jedoch:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 39
         },
         {
           "de": "Aus",
           "he": [],
-          "note": "„Aus“ verdeutlicht den Bezug der deutschen Angabe."
+          "note": "„Aus“ verdeutlicht den Bezug der deutschen Angabe.",
+          "displayAt": 39
         },
         {
           "de": "einer",
@@ -90830,7 +90992,8 @@
         {
           "de": "Sagte er,",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 52
         },
         {
           "de": "von",
@@ -90914,7 +91077,8 @@
         {
           "de": "Sprach er:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 64
         },
         {
           "de": "Ein",
@@ -91189,7 +91353,8 @@
         {
           "de": "SAGTE ER:",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 23
         },
         {
           "de": "EINES",
@@ -91303,7 +91468,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 39
         },
         {
           "de": "EINES",
@@ -91405,7 +91571,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 52
         },
         {
           "de": "EINES",
@@ -91509,7 +91676,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein."
+          "note": "Die deutsche Übersetzung führt die nächste elliptische Benennung mit eigenen Redewörtern ein.",
+          "displayAt": 64
         },
         {
           "de": "EIN",

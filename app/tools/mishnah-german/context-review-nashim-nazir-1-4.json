@@ -297,7 +297,8 @@
         {
           "de": "[wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 11
         },
         {
           "de": "„ich will",
@@ -339,12 +340,14 @@
         {
           "de": "[wenn er sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 14
         },
         {
           "de": "„ich will",
           "he": [],
-          "note": "Die Ausgabe nimmt die Verbform der Selbstverpflichtung bei den Ersatznamen ausdrücklich wieder auf."
+          "note": "Die Ausgabe nimmt die Verbform der Selbstverpflichtung bei den Ersatznamen ausdrücklich wieder auf.",
+          "displayAt": 14
         },
         {
           "de": "Nasik,",
@@ -390,7 +393,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 20
         },
         {
           "de": "„ich will sein",
@@ -499,7 +503,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 35
         },
         {
           "de": "„mir",
@@ -528,7 +533,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 39
         },
         {
           "de": "sagt",
@@ -551,7 +557,8 @@
         {
           "de": "er ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 40
         },
         {
           "de": "ein Nasir,",
@@ -896,7 +903,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 11
         },
         {
           "de": "ICH WILL",
@@ -938,7 +946,8 @@
         {
           "de": "[SAGTE ER:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 14
         },
         {
           "de": "NAZIQ,",
@@ -979,7 +988,8 @@
         {
           "de": "[SAGTE JEMAND:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 20
         },
         {
           "de": "ICH WILL",
@@ -1093,7 +1103,8 @@
         {
           "de": "[SAGTE JEMAND:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 34
         },
         {
           "de": "ICH NEHME",
@@ -1599,7 +1610,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 18
         },
         {
           "de": "„ich",
@@ -1807,7 +1819,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 48
         },
         {
           "de": "das Haar ihm",
@@ -1927,7 +1940,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 63
         },
         {
           "de": "das Haar ihm",
@@ -2633,7 +2647,8 @@
         {
           "de": "[wenn er sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 16
         },
         {
           "de": "„von hier",
@@ -2690,7 +2705,8 @@
         {
           "de": "[Wenn er sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 23
         },
         {
           "de": "„ich will",
@@ -2833,7 +2849,8 @@
         {
           "de": "[Wenn er sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 39
         },
         {
           "de": "„ich",
@@ -4208,7 +4225,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "forscht man",
@@ -4324,7 +4342,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "betrachtet man",
@@ -4591,7 +4610,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "FRAGE MAN",
@@ -4698,7 +4718,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "ERACHTE MAN",
@@ -4931,7 +4952,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "schätzt man ab,",
@@ -4992,7 +5014,8 @@
         {
           "de": "wenn es",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "weniger",
@@ -5266,7 +5289,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "SCHÄTZE MAN,",
@@ -5323,7 +5347,8 @@
         {
           "de": "SIND ES",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 13
         },
         {
           "de": "WENIGER",
@@ -5587,7 +5612,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "zählt er",
@@ -5644,7 +5670,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 10
         },
         {
           "de": "sagte",
@@ -5871,7 +5898,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "ABSOLVIERE ER",
@@ -5924,7 +5952,8 @@
         {
           "de": "EINST",
           "he": [],
-          "note": "Die Ausgabe führt die Erzählung mit einer zusätzlichen Zeitangabe ein."
+          "note": "Die Ausgabe führt die Erzählung mit einer zusätzlichen Zeitangabe ein.",
+          "displayAt": 14
         },
         {
           "de": "EREIGNETE SICH",
@@ -6159,7 +6188,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 8
         },
         {
           "de": "sagt",
@@ -6178,7 +6208,8 @@
         {
           "de": "er ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 9
         },
         {
           "de": "ein Nasir,",
@@ -6221,7 +6252,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 15
         },
         {
           "de": "sagte",
@@ -6275,7 +6307,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 23
         },
         {
           "de": "meinten sie",
@@ -7043,7 +7076,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 20
         },
         {
           "de": "sagt",
@@ -7062,7 +7096,8 @@
         {
           "de": "er ist",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 21
         },
         {
           "de": "ein Nasir,",
@@ -7105,7 +7140,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 27
         },
         {
           "de": "sagte",
@@ -7159,7 +7195,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 35
         },
         {
           "de": "meinten sie",
@@ -8055,7 +8092,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 24
         },
         {
           "de": "sagten",
@@ -8458,7 +8496,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 24
         },
         {
           "de": "ENTSCHIEDEN",
@@ -8900,7 +8939,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 15
         },
         {
           "de": "„ich",
@@ -9053,7 +9093,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 31
         },
         {
           "de": "„ich",
@@ -9592,7 +9633,8 @@
         {
           "de": "[SAGTE ER,]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 15
         },
         {
           "de": "ER",
@@ -9681,7 +9723,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die Übersetzung führt das Votum mit „wie/nach“ ausdrücklich als Meinung eines Lehrers ein."
+          "note": "Die Übersetzung führt das Votum mit „wie/nach“ ausdrücklich als Meinung eines Lehrers ein.",
+          "displayAt": 27
         },
         {
           "de": "R.",
@@ -9710,7 +9753,8 @@
         {
           "de": "[SAGTE ER,]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 31
         },
         {
           "de": "ER",
@@ -9877,7 +9921,8 @@
         {
           "de": "NACH",
           "he": [],
-          "note": "Die Übersetzung führt das Votum mit „wie/nach“ ausdrücklich als Meinung eines Lehrers ein."
+          "note": "Die Übersetzung führt das Votum mit „wie/nach“ ausdrücklich als Meinung eines Lehrers ein.",
+          "displayAt": 56
         },
         {
           "de": "R.",
@@ -10177,7 +10222,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "dürfen sie,",
@@ -10239,7 +10285,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "müssen sie",
@@ -10503,7 +10550,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "KÖNNEN SIE,",
@@ -10856,7 +10904,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "muss",
@@ -10948,7 +10997,8 @@
         {
           "de": "dies sind",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 22
         },
         {
           "de": "die Worte",
@@ -10983,7 +11033,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 28
         },
         {
           "de": "braucht",
@@ -11296,7 +11347,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "HAT",
@@ -11726,7 +11778,8 @@
         {
           "de": "Wird ihm",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt beim zweiten Fall Geburt und Dativ."
+          "note": "Die deutsche Fassung wiederholt beim zweiten Fall Geburt und Dativ.",
+          "displayAt": 11
         },
         {
           "de": "eine Tochter",
@@ -11759,7 +11812,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "ist er kein",
@@ -11788,7 +11842,8 @@
         {
           "de": "[„ich will Nasir sein,]",
           "he": [],
-          "note": "Die Ausgabe bezeichnet das elliptisch vorausgesetzte Nasirat ausdrücklich."
+          "note": "Die Ausgabe bezeichnet das elliptisch vorausgesetzte Nasirat ausdrücklich.",
+          "displayAt": 18
         },
         {
           "de": "wenn ich sehen werde,",
@@ -12316,7 +12371,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 11
         },
         {
           "de": "EINE TOCHTER,",
@@ -12339,7 +12395,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "IST ER KEIN",
@@ -12491,7 +12548,8 @@
           "de": "SO",
           "he": [],
           "heRef": "2:8",
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 2
         },
         {
           "de": "IST ER KEIN",
@@ -12574,7 +12632,8 @@
           "de": "SO",
           "he": [],
           "heRef": "2:8",
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "BIN ICH",
@@ -12615,7 +12674,8 @@
           "de": "SO",
           "he": [],
           "heRef": "2:8",
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "BIN ICH",
@@ -13030,7 +13090,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 2
         },
         {
           "de": "ist er kein",
@@ -13112,7 +13173,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "bin ich",
@@ -13147,7 +13209,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "bin ich",
@@ -13645,7 +13708,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "muss er",
@@ -13699,7 +13763,8 @@
         {
           "de": "[Wenn er sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 23
         },
         {
           "de": "„ich will",
@@ -13818,7 +13883,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "unterbricht er",
@@ -14180,7 +14246,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "BEENDIGE ER",
@@ -14219,7 +14286,8 @@
         {
           "de": "WENN [ER ABER GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 23
         },
         {
           "de": "ICH WILL,",
@@ -14330,7 +14398,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 38
         },
         {
           "de": "UNTERBRECHE ER",
@@ -14610,7 +14679,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "hat er,",
@@ -14621,7 +14691,8 @@
         {
           "de": "falls",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "ihm",
@@ -14712,7 +14783,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "stösst er",
@@ -14973,7 +15045,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 14
         },
         {
           "de": "HAT ER,",
@@ -14984,7 +15057,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 9
         },
         {
           "de": "IHM",
@@ -15033,7 +15107,8 @@
         {
           "de": "WENN ABER",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "NACH",
@@ -15050,7 +15125,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "SIND",
@@ -15270,7 +15346,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "schert er sich",
@@ -15337,7 +15414,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "hat er",
@@ -15359,7 +15437,8 @@
         {
           "de": "[Wenn jemand aber sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 13
         },
         {
           "de": "„ich will",
@@ -15399,7 +15478,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "hat er,",
@@ -15626,7 +15706,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "SCHERE ER SICH",
@@ -15681,7 +15762,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "HAT ER SEINER PFLICHT GENÜGT;",
@@ -15692,7 +15774,8 @@
         {
           "de": "[WENN ER ABER GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 13
         },
         {
           "de": "ICH WILL",
@@ -15727,7 +15810,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "HAT ER,",
@@ -16042,7 +16126,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "schert er sich",
@@ -16152,7 +16237,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "kann er sich",
@@ -16243,7 +16329,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "hat er",
@@ -16787,7 +16874,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 4
         },
         {
           "de": "SCHERE ER SICH",
@@ -16886,7 +16974,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "SCHERE ER SICH",
@@ -16948,7 +17037,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 32
         },
         {
           "de": "HAT ER SEINER PFLICHT GENÜGT.",
@@ -17056,7 +17146,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 49
         },
         {
           "de": "SCHERE ER SICH",
@@ -17118,7 +17209,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 60
         },
         {
           "de": "HAT ER SEINER PFLICHT GENÜGT,",
@@ -17376,7 +17468,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "stösst er",
@@ -17454,7 +17547,8 @@
         {
           "de": "Wenn aber jemand sagt:„",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 17
         },
         {
           "de": "ich will",
@@ -17523,7 +17617,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "stösst er",
@@ -17727,7 +17822,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "SIND",
@@ -17788,7 +17884,8 @@
         {
           "de": "[WENN ER ABER GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 17
         },
         {
           "de": "ICH WILL",
@@ -17852,7 +17949,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 24
         },
         {
           "de": "SIND",
@@ -18075,7 +18173,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "stösst er",
@@ -18190,7 +18289,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "stösst er",
@@ -18463,7 +18563,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 7
         },
         {
           "de": "SIND",
@@ -18558,7 +18659,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 21
         },
         {
           "de": "SIND",
@@ -18844,7 +18946,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "werden,",
@@ -18994,7 +19097,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "werden sie",
@@ -19381,7 +19485,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 12
         },
         {
           "de": "WERDEN",
@@ -19528,7 +19633,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 22
         },
         {
           "de": "WERDEN SIE",
@@ -19601,7 +19707,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 34
         },
         {
           "de": "AM",
@@ -20045,7 +20152,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "sagt",
@@ -20064,7 +20172,8 @@
         {
           "de": "er muss",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 15
         },
         {
           "de": "[nur noch]",
@@ -20122,7 +20231,8 @@
         {
           "de": "er muss",
           "he": [],
-          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung."
+          "note": "Kopula oder Hilfsverb für eine hebräische Nominalfügung.",
+          "displayAt": 20
         },
         {
           "de": "das Nasirat",
@@ -20222,7 +20332,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 35
         },
         {
           "de": "will ich",
@@ -20513,7 +20624,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 71
         },
         {
           "de": "sagte",
@@ -21701,7 +21813,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 17
         },
         {
           "de": "sagt",
@@ -22098,7 +22211,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 18
         },
         {
           "de": "HAT SICH,",
@@ -22196,7 +22310,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 27
         },
         {
           "de": "IN",
@@ -22645,7 +22760,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "ist",
@@ -22700,7 +22816,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "ist",
@@ -22761,7 +22878,8 @@
         {
           "de": "Wenn jemand sagt:",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 22
         },
         {
           "de": "„ich will",
@@ -22880,7 +22998,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 34
         },
         {
           "de": "„ich will",
@@ -22938,7 +23057,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 40
         },
         {
           "de": "kann er",
@@ -22978,7 +23098,8 @@
         {
           "de": "[Wenn sie aber sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 45
         },
         {
           "de": "„ich will",
@@ -23036,7 +23157,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 52
         },
         {
           "de": "kann er",
@@ -23562,7 +23684,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "SIND",
@@ -23612,7 +23735,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 19
         },
         {
           "de": "IST",
@@ -23647,7 +23771,8 @@
         {
           "de": "WENN JEMAND GESAGT HAT:",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 22
         },
         {
           "de": "ICH WILL",
@@ -23755,7 +23880,8 @@
         {
           "de": "WENN [JEMAND GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 34
         },
         {
           "de": "ICH WILL",
@@ -23813,7 +23939,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 40
         },
         {
           "de": "KANN ER",
@@ -23853,7 +23980,8 @@
         {
           "de": "[WENN EINE FRAU GESAGT HAT:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 45
         },
         {
           "de": "ICH WILL",
@@ -23911,7 +24039,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 52
         },
         {
           "de": "KANN ER",
@@ -24000,7 +24129,8 @@
           "de": "SO",
           "he": [],
           "heRef": "4:2",
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "KANN ER",
@@ -24044,7 +24174,8 @@
           "de": "[WENN EINE FRAU GESAGT HAT:]",
           "he": [],
           "heRef": "4:2",
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 10
         },
         {
           "de": "ICH WILL",
@@ -24109,7 +24240,8 @@
           "de": "SO",
           "he": [],
           "heRef": "4:2",
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "KANN ER",
@@ -24314,7 +24446,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 5
         },
         {
           "de": "kann er",
@@ -24357,7 +24490,8 @@
         {
           "de": "[Wenn sie aber sagt:]",
           "he": [],
-          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein."
+          "note": "Die Ausgabe führt die folgende wörtliche Rede ausdrücklich mit einem zusätzlichen Redeverb ein.",
+          "displayAt": 10
         },
         {
           "de": "„ich will",
@@ -24413,7 +24547,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 16
         },
         {
           "de": "kann er",
@@ -24697,7 +24832,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "ihr Gatte",
@@ -24818,7 +24954,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "erhält",
@@ -24910,7 +25047,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 39
         },
         {
           "de": "erhält sie",
@@ -25193,7 +25331,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 15
         },
         {
           "de": "IHR MANN",
@@ -25304,7 +25443,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 28
         },
         {
           "de": "ERHÄLT",
@@ -25390,7 +25530,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 39
         },
         {
           "de": "ERHÄLT SIE",
@@ -25757,7 +25898,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "kann",
@@ -25862,7 +26004,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "muss",
@@ -26005,7 +26148,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 40
         },
         {
           "de": "fällt es",
@@ -26033,7 +26177,8 @@
         {
           "de": "hatte sie",
           "he": [],
-          "note": "Das Deutsche wiederholt die aus dem vorhergehenden Glied vorausgesetzte Handlung im zweiten Fall."
+          "note": "Das Deutsche wiederholt die aus dem vorhergehenden Glied vorausgesetzte Handlung im zweiten Fall.",
+          "displayAt": 42
         },
         {
           "de": "aber",
@@ -26055,7 +26200,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 46
         },
         {
           "de": "wird",
@@ -26626,7 +26772,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 15
         },
         {
           "de": "KANN",
@@ -26715,7 +26862,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 23
         },
         {
           "de": "IST",
@@ -26849,7 +26997,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 40
         },
         {
           "de": "FÄLLT ES",
@@ -26879,7 +27028,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 43
         },
         {
           "de": "ABER",
@@ -26901,7 +27051,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 46
         },
         {
           "de": "IST",
@@ -27421,7 +27572,8 @@
         {
           "de": "sobald",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 11
         },
         {
           "de": "auch nur",
@@ -27945,7 +28097,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 6
         },
         {
           "de": "KANN",
@@ -28633,7 +28786,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "er sich geschoren",
@@ -28662,7 +28816,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "er widerspricht",
@@ -28691,7 +28846,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 21
         },
         {
           "de": "er",
@@ -28725,7 +28881,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 25
         },
         {
           "de": "muss",
@@ -28871,7 +29028,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 42
         },
         {
           "de": "fällt es",
@@ -28899,7 +29057,8 @@
         {
           "de": "hatte er",
           "he": [],
-          "note": "Das Deutsche wiederholt die aus dem vorhergehenden Glied vorausgesetzte Handlung im zweiten Fall."
+          "note": "Das Deutsche wiederholt die aus dem vorhergehenden Glied vorausgesetzte Handlung im zweiten Fall.",
+          "displayAt": 45
         },
         {
           "de": "über",
@@ -28922,7 +29081,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 48
         },
         {
           "de": "muss",
@@ -29506,7 +29666,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 12
         },
         {
           "de": "ER SICH GESCHORENHAT",
@@ -29535,7 +29696,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 16
         },
         {
           "de": "ER WIDERSPROCHEN HAT",
@@ -29593,7 +29755,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 25
         },
         {
           "de": "IST",
@@ -29723,7 +29886,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 42
         },
         {
           "de": "FÄLLT ES",
@@ -29753,7 +29917,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 45
         },
         {
           "de": "BEZEICHNETES,",
@@ -29764,7 +29929,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung."
+          "note": "„So“ kennzeichnet die Folge der vorangestellten Bedingung.",
+          "displayAt": 48
         },
         {
           "de": "IST",
@@ -30381,7 +30547,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "[z. B.]",
@@ -30543,7 +30710,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Zeitlicher Anschluss der deutschen Fassung."
+          "note": "Zeitlicher Anschluss der deutschen Fassung.",
+          "displayAt": 30
         },
         {
           "de": "sagte",
@@ -30713,7 +30881,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "er",
@@ -31168,7 +31337,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 14
         },
         {
           "de": "SEIN VATER",
@@ -31453,7 +31623,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich."
+          "note": "Die deutsche Fassung formuliert den Übergang zwischen den Fällen ausdrücklich.",
+          "displayAt": 53
         },
         {
           "de": "ER",

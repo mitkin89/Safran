@@ -976,7 +976,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "Die Ausgabe unterstreicht den abschließenden Imperativ mit nur."
+          "note": "Die Ausgabe unterstreicht den abschließenden Imperativ mit nur.",
+          "displayAt": 30
         },
         {
           "de": "DIE EHRFURCHT",
@@ -1888,7 +1889,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "Das Urteil wird vorangestellt pronominal aufgenommen."
+          "note": "Das Urteil wird vorangestellt pronominal aufgenommen.",
+          "displayAt": 20
         },
         {
           "de": "SAGTEN SIE",
@@ -4589,7 +4591,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 3
         },
         {
           "de": "ich",
@@ -4667,7 +4670,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 11
         },
         {
           "de": "wenn",
@@ -4747,7 +4751,8 @@
         {
           "de": "TRETE",
           "he": [],
-          "note": "Die Ausgabe ergänzt die Handlung des Eintretens."
+          "note": "Die Ausgabe ergänzt die Handlung des Eintretens.",
+          "displayAt": 3
         },
         {
           "de": "ICH",
@@ -9795,7 +9800,8 @@
         {
           "de": "viel Gelehrten-Vereinigung, viel Weisheit; viel Beratung, viel Einsicht; viel Wohltätigkeit, viel Frieden.",
           "he": [],
-          "note": "Die Ausgabe ergänzt einen Spruch über mehr Schule/Weisheit, Beratung/Einsicht und Wohltätigkeit/Frieden, die bei Kaufmann fehlen."
+          "note": "Die Ausgabe ergänzt einen Spruch über mehr Schule/Weisheit, Beratung/Einsicht und Wohltätigkeit/Frieden, die bei Kaufmann fehlen.",
+          "displayAt": null
         },
         {
           "de": "Wer",
@@ -10450,7 +10456,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 31
         },
         {
           "de": "Elieser,",
@@ -11338,7 +11345,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 31
         },
         {
           "de": "ELIEZER",
@@ -11483,7 +11491,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 53
         },
         {
           "de": "ELIE͑ZER",
@@ -11558,7 +11567,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 61
         },
         {
           "de": "JEHOŠUA͑",
@@ -11593,7 +11603,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 66
         },
         {
           "de": "JOSE",
@@ -11624,7 +11635,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 69
         },
         {
           "de": "ŠIMO͑N",
@@ -11660,7 +11672,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 74
         },
         {
           "de": "ELEA͑ZAR",
@@ -12297,7 +12310,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 38
         },
         {
           "de": "sprach er",
@@ -12326,7 +12340,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 44
         },
         {
           "de": "Eleasar’s,",
@@ -12635,7 +12650,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 85
         },
         {
           "de": "Einer",
@@ -12789,7 +12805,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 105
         },
         {
           "de": "sprach er",
@@ -12818,7 +12835,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R."
+          "note": "Die deutsche Fassung ergänzt die Anrede bzw. den Titel R.",
+          "displayAt": 111
         },
         {
           "de": "Eleasar’s,",
@@ -13178,7 +13196,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 38
         },
         {
           "de": "SPRACH ER",
@@ -13285,7 +13304,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "„Ferner“ kennzeichnet die Fortsetzung der Spruchreihe."
+          "note": "„Ferner“ kennzeichnet die Fortsetzung der Spruchreihe.",
+          "displayAt": 51
         },
         {
           "de": "SPRACH ER",
@@ -13670,7 +13690,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 105
         },
         {
           "de": "SPRACH ER",
@@ -16256,7 +16277,8 @@
         {
           "de": "wisse aber, dass die Belohnung der Gerechten im zukünftigen Leben erfolgt.",
           "he": [],
-          "note": "Die abschließende Zusage der Belohnung in der zukünftigen Welt fehlt hier bei Kaufmann."
+          "note": "Die abschließende Zusage der Belohnung in der zukünftigen Welt fehlt hier bei Kaufmann.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -16448,7 +16470,8 @@
         {
           "de": "DOCH WISSE, DASS DIE BELOHNUNG DER GERECHTEN ERST IN DER ZUKÜNFTIGEN WELT ERFOLGT.",
           "he": [],
-          "note": "Die abschließende Zusage der Belohnung in der zukünftigen Welt fehlt hier bei Kaufmann."
+          "note": "Die abschließende Zusage der Belohnung in der zukünftigen Welt fehlt hier bei Kaufmann.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -16710,7 +16733,8 @@
         {
           "de": "An einem Ort, wo Staub,",
           "he": [],
-          "note": "Die Ausgabe nennt einen Ort und ergänzt Staub vor den hebräischen Bezeichnungen für Moder und Würmer."
+          "note": "Die Ausgabe nennt einen Ort und ergänzt Staub vor den hebräischen Bezeichnungen für Moder und Würmer.",
+          "displayAt": 33
         },
         {
           "de": "Moder",
@@ -17055,7 +17079,8 @@
         {
           "de": "NACH EINEM ORTE, WO STAUB,",
           "he": [],
-          "note": "Die Ausgabe nennt einen Ort und ergänzt Staub vor den hebräischen Bezeichnungen für Moder und Würmer."
+          "note": "Die Ausgabe nennt einen Ort und ergänzt Staub vor den hebräischen Bezeichnungen für Moder und Würmer.",
+          "displayAt": 33
         },
         {
           "de": "MODER",
@@ -17613,7 +17638,8 @@
         {
           "de": "Hieraus kann ich dies nur Betreffs Zweier beweisen ; woher weiß ich, dass selbst Einem, der sitzt und sich mit der Tora beschäftigt, der Heilige, gebenedeit sei er, Lohn bestimmt? Da es heißt (Thr. 3,28): Er sitzt einsam und ist beruhigt, denn er legt ihm (Lohn) auf.",
           "he": [],
-          "note": "Die zweite Frage über den allein Lernenden samt Zitat aus Klgl 3,28 fehlt bei Kaufmann in diesem Abschnitt."
+          "note": "Die zweite Frage über den allein Lernenden samt Zitat aus Klgl 3,28 fehlt bei Kaufmann in diesem Abschnitt.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -18095,7 +18121,8 @@
         {
           "de": "ICH WEISS DIES ALSO VON ZWEIEN, WOHER, DASS SELBST WENN EINER DASITZT UND SICH MIT DER TORA BEFASST, DER HEILIGE, GEPRIESEN SEI ER, IHM EINEN LOHN FESTSETZE? ES HEISST:er sitzt einsam und schweigt, denn es ist ihm auferlegt.",
           "he": [],
-          "note": "Die zweite Frage über den allein Lernenden samt Zitat aus Klgl 3,28 fehlt bei Kaufmann in diesem Abschnitt."
+          "note": "Die zweite Frage über den allein Lernenden samt Zitat aus Klgl 3,28 fehlt bei Kaufmann in diesem Abschnitt.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -24426,7 +24453,8 @@
         {
           "de": "Die Überlieferung",
           "he": [],
-          "note": "Die Überlieferung als Zaun um die Tora ist in Kaufmann nicht genannt; dort bildet der Zehnt diesen Zaun."
+          "note": "Die Überlieferung als Zaun um die Tora ist in Kaufmann nicht genannt; dort bildet der Zehnt diesen Zaun.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -24604,7 +24632,8 @@
         {
           "de": "DIE ÜBERLIEFERUNGIST",
           "he": [],
-          "note": "Die Überlieferung als Zaun um die Tora ist in Kaufmann nicht genannt; dort bildet der Zehnt diesen Zaun."
+          "note": "Die Überlieferung als Zaun um die Tora ist in Kaufmann nicht genannt; dort bildet der Zehnt diesen Zaun.",
+          "displayAt": 11
         },
         {
           "de": "EIN ZAUN",
@@ -26965,7 +26994,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Deutsches grammatisches Vorfeldsubjekt."
+          "note": "Deutsches grammatisches Vorfeldsubjekt.",
+          "displayAt": 63
         },
         {
           "de": "kommt",
@@ -26994,7 +27024,8 @@
         {
           "de": "wie es heißt (Jer. 17, 6): „Und er ist wie ein Strauch in der Steppe und sieht nicht, dass Gutes kommt, und er weilt in der Dürre der Wüste, in salzigem Lande, das nicht bewohnbar ist.“",
           "he": [],
-          "note": "Das Jeremiazitat über das Gewächs in der Steppe (Jer 17,6) ist in der deutschen Ausgabe zusätzlich vollständig eingefügt."
+          "note": "Das Jeremiazitat über das Gewächs in der Steppe (Jer 17,6) ist in der deutschen Ausgabe zusätzlich vollständig eingefügt.",
+          "displayAt": null
         },
         {
           "de": "Jeder aber,",
@@ -27176,7 +27207,8 @@
         {
           "de": "wie es heißt (das. 17, 8):. „Und er ist wie ein Baum, der gepflanzt am Wasser und an einen Fluss seine Wurzeln hinstreckt, und er sieht nicht, wenn Hitze kommt, sein Laub bleibt frisch, im Jahre der Dürre sorgt er nicht und hört nie auf Frucht zu tragen.“",
           "he": [],
-          "note": "Der Schriftbeleg über den am Wasser gepflanzten Baum (Jer 17,8) fehlt im Kaufmann-Text dieses Spruchs."
+          "note": "Der Schriftbeleg über den am Wasser gepflanzten Baum (Jer 17,8) fehlt im Kaufmann-Text dieses Spruchs.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -27626,7 +27658,8 @@
         {
           "de": "WIE ES HEISSTer ist wie ein einsamer Baum in der Steppe und sieht nicht, daß Gutes eintrifft, er wohnt an ausgedöRRTEN Stätten in der Wüste, in salzigem und unbewohntem Lande.",
           "he": [],
-          "note": "Das Jeremiazitat über das Gewächs in der Steppe (Jer 17,6) ist in der deutschen Ausgabe zusätzlich vollständig eingefügt."
+          "note": "Das Jeremiazitat über das Gewächs in der Steppe (Jer 17,6) ist in der deutschen Ausgabe zusätzlich vollständig eingefügt.",
+          "displayAt": null
         },
         {
           "de": "WOMIT",
@@ -27801,7 +27834,8 @@
         {
           "de": "WIE ES HEISST:er ist wie ein Baum, der am Wasser gepflanzt ist und seine Wurzeln nach dem Bache hinstreckt, der nicht merkt, wenn Hitze kommt, dessen Laub frischgrün bleibt, der auch in dürren Jahren unbesorgt ist und nicht ablôßt, Früchte zu tragen.",
           "he": [],
-          "note": "Der Schriftbeleg über den am Wasser gepflanzten Baum (Jer 17,8) fehlt im Kaufmann-Text dieses Spruchs."
+          "note": "Der Schriftbeleg über den am Wasser gepflanzten Baum (Jer 17,8) fehlt im Kaufmann-Text dieses Spruchs.",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [
@@ -28446,7 +28480,8 @@
         {
           "de": "„Heil dir“ in dieser Welt, „und wohl dir“ in der zukünftigen Welt.",
           "he": [],
-          "note": "Die wiederholte Auslegung des Heil-Rufs auf diese und die zukünftige Welt fehlt im Kaufmann-Abschnitt."
+          "note": "Die wiederholte Auslegung des Heil-Rufs auf diese und die zukünftige Welt fehlt im Kaufmann-Abschnitt.",
+          "displayAt": null
         },
         {
           "de": "Wer",
@@ -28873,7 +28908,8 @@
         {
           "de": "Heil dir, AUF DIESER WELT; du hast es gut, IN DER ZUKÜNFTIGEN WELT.",
           "he": [],
-          "note": "Die wiederholte Auslegung des Heil-Rufs auf diese und die zukünftige Welt fehlt im Kaufmann-Abschnitt."
+          "note": "Die wiederholte Auslegung des Heil-Rufs auf diese und die zukünftige Welt fehlt im Kaufmann-Abschnitt.",
+          "displayAt": null
         },
         {
           "de": "WER",
@@ -30378,7 +30414,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 11
         },
         {
           "de": "wer lernt,",
@@ -30577,7 +30614,8 @@
         {
           "de": "Somit lernst du:",
           "he": [],
-          "note": "Die Schlussformel „Somit lernst du“ fehlt vor Kaufmanns Anwendung des Kronenspruches."
+          "note": "Die Schlussformel „Somit lernst du“ fehlt vor Kaufmanns Anwendung des Kronenspruches.",
+          "displayAt": 40
         },
         {
           "de": "Wer",
@@ -30612,7 +30650,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 44
         },
         {
           "de": "nimmt",
@@ -30687,7 +30726,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung."
+          "note": "Die deutsche Fassung formuliert die vorangestellte Fallbeschreibung als Bedingung.",
+          "displayAt": 3
         },
         {
           "de": "JEMAND LERNT,",
@@ -30747,7 +30787,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 11
         },
         {
           "de": "WENN",
@@ -30972,7 +31013,8 @@
         {
           "de": "DU LERNST ALSO:",
           "he": [],
-          "note": "Die Schlussformel „Somit lernst du“ fehlt vor Kaufmanns Anwendung des Kronenspruches."
+          "note": "Die Schlussformel „Somit lernst du“ fehlt vor Kaufmanns Anwendung des Kronenspruches.",
+          "displayAt": 40
         },
         {
           "de": "WER",
@@ -31425,7 +31467,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 8
         },
         {
           "de": "befreit",
@@ -31503,7 +31546,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 17
         },
         {
           "de": "ist",
@@ -32150,7 +32194,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 8
         },
         {
           "de": "wird sie",
@@ -32208,7 +32253,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 16
         },
         {
           "de": "wird sie",
@@ -32731,7 +32777,8 @@
         {
           "de": "SEI",
           "he": [],
-          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat."
+          "note": "Die deutsche Nominalkonstruktion ergänzt das Prädikat.",
+          "displayAt": 8
         },
         {
           "de": "DEMÜTIG",
@@ -32802,7 +32849,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 21
         },
         {
           "de": "WIDER DICH;",
@@ -32866,7 +32914,8 @@
         {
           "de": "DER",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 30
         },
         {
           "de": "DIR",
@@ -33602,7 +33651,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 3
         },
         {
           "de": "sei",
@@ -34750,7 +34800,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der Titel R. vor Mathia fehlt bei Kaufmann."
+          "note": "Der Titel R. vor Mathia fehlt bei Kaufmann.",
+          "displayAt": 11
         },
         {
           "de": "Mathia,",
@@ -34946,7 +34997,8 @@
         {
           "de": "R.",
           "he": [],
-          "note": "Der Titel R. vor Mathia fehlt bei Kaufmann."
+          "note": "Der Titel R. vor Mathia fehlt bei Kaufmann.",
+          "displayAt": 11
         },
         {
           "de": "MATHJA",
@@ -35455,7 +35507,8 @@
         {
           "de": "doch",
           "he": [],
-          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus."
+          "note": "Die Ausgabe stellt den Gegensatz oder die Alternative ausdrücklich heraus.",
+          "displayAt": 15
         },
         {
           "de": "besser",
@@ -36541,7 +36594,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 14
         },
         {
           "de": "wer",
@@ -38036,7 +38090,8 @@
         {
           "de": "der",
           "he": [],
-          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss."
+          "note": "Die Übersetzung ergänzt ein Subjekt oder einen deutschen Satzanschluss.",
+          "displayAt": 26
         },
         {
           "de": "einst",
@@ -41349,7 +41404,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 57
         },
         {
           "de": "nie",
@@ -41855,7 +41911,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort."
+          "note": "Deutsche Satzverbindung ohne eigenes Kaufmann-Wort.",
+          "displayAt": 57
         },
         {
           "de": "NIE",
@@ -41993,7 +42050,8 @@
         {
           "de": "Es sind folgende:",
           "he": [],
-          "note": "Die Ausgabe leitet die Aufzählung ausdrücklich ein."
+          "note": "Die Ausgabe leitet die Aufzählung ausdrücklich ein.",
+          "displayAt": 5
         },
         {
           "de": "Der Schlund",
@@ -43689,7 +43747,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche Einleitung des Bedingungssatzes."
+          "note": "Deutsche Einleitung des Bedingungssatzes.",
+          "displayAt": 8
         },
         {
           "de": "MANCHE",
@@ -46555,7 +46614,8 @@
         {
           "de": "(wer will)",
           "he": [],
-          "note": "Der Wille wird aus dem ersten Fall wiederholt."
+          "note": "Der Wille wird aus dem ersten Fall wiederholt.",
+          "displayAt": 12
         },
         {
           "de": "dass",
@@ -46628,7 +46688,8 @@
         {
           "de": "(wer will)",
           "he": [],
-          "note": "Der Wille wird aus dem ersten Fall wiederholt."
+          "note": "Der Wille wird aus dem ersten Fall wiederholt.",
+          "displayAt": 20
         },
         {
           "de": "dass er gebe",
@@ -46663,7 +46724,8 @@
         {
           "de": "(wer will)",
           "he": [],
-          "note": "Der Wille wird aus dem ersten Fall wiederholt."
+          "note": "Der Wille wird aus dem ersten Fall wiederholt.",
+          "displayAt": 24
         },
         {
           "de": "dass er",
@@ -46831,7 +46893,8 @@
         {
           "de": "MANCHER WÜNSCHT,",
           "he": [],
-          "note": "Der Wille wird aus dem ersten Fall wiederholt."
+          "note": "Der Wille wird aus dem ersten Fall wiederholt.",
+          "displayAt": 12
         },
         {
           "de": "DASS",
@@ -48553,7 +48616,8 @@
         {
           "de": "Das ist",
           "he": [],
-          "note": "Die Ausgabe stellt den beispielhaften Streit mit einer Hinweisformel voran."
+          "note": "Die Ausgabe stellt den beispielhaften Streit mit einer Hinweisformel voran.",
+          "displayAt": 20
         },
         {
           "de": "der Streit",
@@ -51527,91 +51591,106 @@
           "de": "Derselbe spricht ferner:",
           "he": [],
           "note": "Die Sprecherformel fehlt mit dem gesamten Altersspruch; die Nachbarworte über Jehuda ben Tema werden nicht doppelt belegt.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "Fünf Jahre alt zu Mikra,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "zehn Jahre alt zu Mischna,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "dreizehn Jahre alt zu Gebotsübungen,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "fünfzehn Jahre alt zum Talmud,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "achtzehn Jahre alt zum Trauhimmel,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "zwanzig Jahre alt zum Erstreben,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "dreißig Jahre alt zur Kraft,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "vierzig Jahre alt zur Einsicht,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "fünfzig Jahre alt zum Rate,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "sechzig Jahre alt zum Alter,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "siebzig Jahre alt zum Greisenalter,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "achtzig Jahre alt zum hohen Alter",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "neunzig Jahre alt zum Niedergebeugtsein,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "hundert Jahre alt wie gestorben und aus der Welt fort gegangen und geschwunden.",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [],
@@ -51687,91 +51766,106 @@
           "de": "ER SAGTE FERNER:",
           "he": [],
           "note": "Die Sprecherformel der Altersreihe hat in Kaufmann zwischen den beiden Nachbarsprüchen keine Entsprechung.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT FÜNF JAHREN FÜR [DAS STUDIUM DER] SCHRIFT,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT ZEHN FÜR [DAS STUDIUM DER] MIŠNA,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT DREIZEHN FÜR [DIE PFLICHT DER] GESETZESÜBUNG,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT FÜNFZEHN FÜR [DAS STUDIUM DES] TALMUD,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT ACHTZEHN FÜR DIE HEIRAT,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT ZWANZIG FÜR DAS STREBEN,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT DREISSIG VOLLKRAFT,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT VIERZIG ELNSICHT,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT FÜNFZIG RATVERMÖGEN,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT SECHZIG DAS ALTER,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT SIEBZIG DAS GREISENALTER,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT ACHTZIG DAS HOHE ALTER,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT NEUNZIG GEBÜCKT,",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         },
         {
           "de": "MIT HUNDERT IST MAN WIE TOT UND DER WELT ENTZOGEN.",
           "he": [],
           "note": "Der deutsche Altersspruch steht zwischen Jehuda ben Temas Gebet (5:20) und Ben Bag Bägs Lehrspruch (5:22). Im Kaufmann-Text fehlt die ganze Altersreihe.",
-          "heRef": "5:20"
+          "heRef": "5:20",
+          "displayAt": null
         }
       ],
       "unrenderedHebrew": [],

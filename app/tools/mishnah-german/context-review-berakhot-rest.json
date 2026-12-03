@@ -336,7 +336,8 @@
         {
           "de": "(den Abschnitt Schema)",
           "he": [],
-          "note": "Der Klammerzusatz bestimmt den in der Tora gelesenen Abschnitt näher."
+          "note": "Der Klammerzusatz bestimmt den in der Tora gelesenen Abschnitt näher.",
+          "displayAt": 1
         },
         {
           "de": "liest,",
@@ -395,7 +396,8 @@
         {
           "de": "darauf",
           "he": [],
-          "note": "„darauf“ erläutert, worauf der Lesende seinen Sinn richtet."
+          "note": "„darauf“ erläutert, worauf der Lesende seinen Sinn richtet.",
+          "displayAt": 7
         },
         {
           "de": "gerichtet hat,",
@@ -406,7 +408,8 @@
         {
           "de": "(die Pflicht des Schema-Lesens zu erfüllen, oder [wie Andere meinen] die Worte gehörig zu lesen)",
           "he": [],
-          "note": "Längere reine Klammererläuterung des Übersetzers mit zwei Alternativdeutungen; kein zusätzlicher Kaufmann-Wortbestand, daher bewusst keine Wortanker."
+          "note": "Längere reine Klammererläuterung des Übersetzers mit zwei Alternativdeutungen; kein zusätzlicher Kaufmann-Wortbestand, daher bewusst keine Wortanker.",
+          "displayAt": 7
         },
         {
           "de": "der Pflicht entledigt,",
@@ -459,7 +462,8 @@
         {
           "de": "Jemanden",
           "he": [],
-          "note": "Die deutsche Fassung nennt den unbestimmten Adressaten des Grüßens."
+          "note": "Die deutsche Fassung nennt den unbestimmten Adressaten des Grüßens.",
+          "displayAt": 16
         },
         {
           "de": "aus",
@@ -489,7 +493,8 @@
         {
           "de": "(ihm den Gruß)",
           "he": [],
-          "note": "Die eingeklammerte Formulierung nennt Adressat und Gegenstand des Erwiderns ausdrücklich."
+          "note": "Die eingeklammerte Formulierung nennt Adressat und Gegenstand des Erwiderns ausdrücklich.",
+          "displayAt": 19
         },
         {
           "de": "erwidern,",
@@ -512,7 +517,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "„nur“ macht die Einschränkung auf den Fall der Furcht ausdrücklich."
+          "note": "„nur“ macht die Einschränkung auf den Fall der Furcht ausdrücklich.",
+          "displayAt": 22
         },
         {
           "de": "aus",
@@ -529,7 +535,8 @@
         {
           "de": "(bei Lebensgefahr)",
           "he": [],
-          "note": "Diese Auslegung bestimmt die Art der Furcht als Lebensgefahr."
+          "note": "Diese Auslegung bestimmt die Art der Furcht als Lebensgefahr.",
+          "displayAt": 23
         },
         {
           "de": "und erwiedert",
@@ -540,12 +547,14 @@
         {
           "de": "den Gruss.",
           "he": [],
-          "note": "Der Gruß als Objekt von משיב wird an dieser Stelle erst im Deutschen ausdrücklich genannt."
+          "note": "Der Gruß als Objekt von משיב wird an dieser Stelle erst im Deutschen ausdrücklich genannt.",
+          "displayAt": 24
         },
         {
           "de": "Dies ist",
           "he": [],
-          "note": "Die deutschen Zeigewörter und Kopula führen die Zuschreibung דברי ein."
+          "note": "Die deutschen Zeigewörter und Kopula führen die Zuschreibung דברי ein.",
+          "displayAt": 25
         },
         {
           "de": "der Ansspruch",
@@ -622,7 +631,8 @@
         {
           "de": "blosser",
           "he": [],
-          "note": "„blosser“ verstärkt die Gegenüberstellung von Furcht und Ehrerbietung."
+          "note": "„blosser“ verstärkt die Gegenüberstellung von Furcht und Ehrerbietung.",
+          "displayAt": 37
         },
         {
           "de": "Ehrerbietung;",
@@ -645,7 +655,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "„auch“ hebt die Erlaubnis in der zweiten Situation hervor."
+          "note": "„auch“ hebt die Erlaubnis in der zweiten Situation hervor.",
+          "displayAt": 40
         },
         {
           "de": "aus",
@@ -998,7 +1009,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN macht die vorausgesetzte Situation ausdrücklich zu einem Bedingungssatz; היה selbst ist eine Vergangenheitsform von „sein“. "
+          "note": "WENN macht die vorausgesetzte Situation ausdrücklich zu einem Bedingungssatz; היה selbst ist eine Vergangenheitsform von „sein“. ",
+          "displayAt": 0
         },
         {
           "de": "JEMAND",
@@ -1064,7 +1076,8 @@
         {
           "de": "DIES",
           "he": [],
-          "note": "DIES nennt den Gegenstand der Absicht ausdrücklich. Kaufmann nennt als Objekt das eigene Herz."
+          "note": "DIES nennt den Gegenstand der Absicht ausdrücklich. Kaufmann nennt als Objekt das eigene Herz.",
+          "displayAt": 7
         },
         {
           "de": "BEABSICHTIGT,",
@@ -1117,7 +1130,8 @@
         {
           "de": "EINEN GRUSS",
           "he": [],
-          "note": "Das hebräische Verb משיב steht hier ohne ein ausgedrücktes Objekt „einen Gruß“."
+          "note": "Das hebräische Verb משיב steht hier ohne ein ausgedrücktes Objekt „einen Gruß“.",
+          "displayAt": 19
         },
         {
           "de": "ERWIDERN;",
@@ -1140,7 +1154,8 @@
         {
           "de": "NUR",
           "he": [],
-          "note": "NUR betont die Einschränkung auf die Furcht."
+          "note": "NUR betont die Einschränkung auf die Furcht.",
+          "displayAt": 22
         },
         {
           "de": "AUS",
@@ -1169,7 +1184,8 @@
         {
           "de": "EINEN GRUSS",
           "he": [],
-          "note": "Das Objekt des Erwiderns wird im Deutschen ausgeschrieben."
+          "note": "Das Objekt des Erwiderns wird im Deutschen ausgeschrieben.",
+          "displayAt": 24
         },
         {
           "de": "ERWIDERN",
@@ -1268,7 +1284,8 @@
         {
           "de": "EINEN GRUSS",
           "he": [],
-          "note": "Als Objekt zu משיב wird der Gruß vom Übersetzer ausdrücklich genannt."
+          "note": "Als Objekt zu משיב wird der Gruß vom Übersetzer ausdrücklich genannt.",
+          "displayAt": 35
         },
         {
           "de": "ERWIDERN,",
@@ -1317,7 +1334,8 @@
         {
           "de": "SEINEN",
           "he": [],
-          "note": "Goldschmidt ergänzt den Besitzer des Grußes; שלום hat kein Possessivsuffix."
+          "note": "Goldschmidt ergänzt den Besitzer des Grußes; שלום hat kein Possessivsuffix.",
+          "displayAt": 43
         },
         {
           "de": "GRUSS",
@@ -2127,7 +2145,8 @@
         {
           "de": "das Joch",
           "he": [],
-          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt."
+          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt.",
+          "displayAt": 47
         },
         {
           "de": "des Himmelreiches",
@@ -2166,7 +2185,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "„erst“ verstärkt die neue Stufe der zeitlichen Reihenfolge; תחילה steht nur bei der ersten Übernahme."
+          "note": "„erst“ verstärkt die neue Stufe der zeitlichen Reihenfolge; תחילה steht nur bei der ersten Übernahme.",
+          "displayAt": 50
         },
         {
           "de": "das",
@@ -2183,7 +2203,8 @@
         {
           "de": "Warum steht",
           "he": [],
-          "note": "Der Übersetzer wiederholt den Fragesatz, den Kaufmann für die zweite Gegenüberstellung auslässt."
+          "note": "Der Übersetzer wiederholt den Fragesatz, den Kaufmann für die zweite Gegenüberstellung auslässt.",
+          "displayAt": 56
         },
         {
           "de": "והיה",
@@ -2254,7 +2275,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Das Gegensatzsignal „aber“ verdeutlicht den Wechsel zum letzten Abschnitt."
+          "note": "Das Gegensatzsignal „aber“ verdeutlicht den Wechsel zum letzten Abschnitt.",
+          "displayAt": 66
         },
         {
           "de": "ויאמר",
@@ -2709,7 +2731,8 @@
         {
           "de": "[STELLEN]",
           "he": [],
-          "note": "Die eingeklammerte Bezeichnung STELLEN erklärt den Verweis אלו."
+          "note": "Die eingeklammerte Bezeichnung STELLEN erklärt den Verweis אלו.",
+          "displayAt": 0
         },
         {
           "de": "SIND",
@@ -2762,7 +2785,8 @@
         {
           "de": "SEGENSSPRUCHE",
           "he": [],
-          "note": "SEGENSSPRUCHE wiederholt die zuvor genannte ברכה bei der elliptischen Ordnungszahl."
+          "note": "SEGENSSPRUCHE wiederholt die zuvor genannte ברכה bei der elliptischen Ordnungszahl.",
+          "displayAt": 8
         },
         {
           "de": "UND ‘HÖRE",
@@ -2773,7 +2797,8 @@
         {
           "de": "JISRAÉL’,",
           "he": [],
-          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel."
+          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel.",
+          "displayAt": 9
         },
         {
           "de": "ZWISCHEN",
@@ -2790,7 +2815,8 @@
         {
           "de": "JISRAÉL’",
           "he": [],
-          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel."
+          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel.",
+          "displayAt": 11
         },
         {
           "de": "UND",
@@ -2807,7 +2833,8 @@
         {
           "de": "IHR",
           "he": [],
-          "note": "Das abgekürzte Zitat enthält kein Wort für IHR."
+          "note": "Das abgekürzte Zitat enthält kein Wort für IHR.",
+          "displayAt": 14
         },
         {
           "de": "HÖREN",
@@ -2818,7 +2845,8 @@
         {
           "de": "WERDET’,",
           "he": [],
-          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat."
+          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat.",
+          "displayAt": 14
         },
         {
           "de": "ZWISCHEN",
@@ -2835,7 +2863,8 @@
         {
           "de": "IHR",
           "he": [],
-          "note": "Das abgekürzte Zitat enthält kein Wort für IHR."
+          "note": "Das abgekürzte Zitat enthält kein Wort für IHR.",
+          "displayAt": 18
         },
         {
           "de": "HÖREN",
@@ -2846,7 +2875,8 @@
         {
           "de": "WERDET’",
           "he": [],
-          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat."
+          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat.",
+          "displayAt": 18
         },
         {
           "de": "UND ‘ER SPRACH’,",
@@ -2971,7 +3001,8 @@
         {
           "de": "DER ABSCHNITT",
           "he": [],
-          "note": "Die Gattungsbezeichnung „Abschnitt“ erläutert das hebräische Zitat."
+          "note": "Die Gattungsbezeichnung „Abschnitt“ erläutert das hebräische Zitat.",
+          "displayAt": 40
         },
         {
           "de": "‘HÖRE",
@@ -2982,7 +3013,8 @@
         {
           "de": "JISRAÉL’",
           "he": [],
-          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel."
+          "note": "Der Text zitiert nur das Stichwort שמע. Der deutsche Titel ergänzt die Anrede Israel.",
+          "displayAt": 40
         },
         {
           "de": "GEHT",
@@ -2993,7 +3025,8 @@
         {
           "de": "[DEM ABSCHNITTE]",
           "he": [],
-          "note": "Die Gattungsbezeichnung „Abschnitt“ erläutert das hebräische Zitat."
+          "note": "Die Gattungsbezeichnung „Abschnitt“ erläutert das hebräische Zitat.",
+          "displayAt": 41
         },
         {
           "de": "‘WENN",
@@ -3004,7 +3037,8 @@
         {
           "de": "IHR",
           "he": [],
-          "note": "Das abgekürzte Zitat enthält kein Wort für IHR."
+          "note": "Das abgekürzte Zitat enthält kein Wort für IHR.",
+          "displayAt": 43
         },
         {
           "de": "HÖREN",
@@ -3016,7 +3050,8 @@
         {
           "de": "WERDET’",
           "he": [],
-          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat."
+          "note": "WERDET ergänzt die finite Verbform im deutschen Zitat.",
+          "displayAt": 43
         },
         {
           "de": "DESHALB",
@@ -3052,7 +3087,8 @@
         {
           "de": "DAS JOCH",
           "he": [],
-          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt."
+          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt.",
+          "displayAt": 47
         },
         {
           "de": "DER HIMMLISCHEN",
@@ -3107,7 +3143,8 @@
         {
           "de": "UND [DER ABSCHNITT]",
           "he": [],
-          "note": "UND [DER ABSCHNITT] macht den Übergang in der elliptischen Reihe der Zitate ausdrücklich."
+          "note": "UND [DER ABSCHNITT] macht den Übergang in der elliptischen Reihe der Zitate ausdrücklich.",
+          "displayAt": 56
         },
         {
           "de": "‘WENN",
@@ -3118,7 +3155,8 @@
         {
           "de": "IHR",
           "he": [],
-          "note": "IHR ergänzt das Subjekt im verkürzten Titel."
+          "note": "IHR ergänzt das Subjekt im verkürzten Titel.",
+          "displayAt": 58
         },
         {
           "de": "HÖREN",
@@ -3129,12 +3167,14 @@
         {
           "de": "WERDET’",
           "he": [],
-          "note": "WERDET ergänzt die finite Verbform des verkürzt zitierten Verses."
+          "note": "WERDET ergänzt die finite Verbform des verkürzt zitierten Verses.",
+          "displayAt": 58
         },
         {
           "de": "[DEM ABSCHNITT]",
           "he": [],
-          "note": "[DEM ABSCHNITT] benennt den Titel ausdrücklich; der Dativ trägt die Beziehung des ל־."
+          "note": "[DEM ABSCHNITT] benennt den Titel ausdrücklich; der Dativ trägt die Beziehung des ל־.",
+          "displayAt": 59
         },
         {
           "de": "‘ER SPRACH’",
@@ -3145,7 +3185,8 @@
         {
           "de": "DESHALB,",
           "he": [],
-          "note": "DESHALB wiederholt die Begründungsformel der vorausgehenden Frage."
+          "note": "DESHALB wiederholt die Begründungsformel der vorausgehenden Frage.",
+          "displayAt": 60
         },
         {
           "de": "WEIL",
@@ -3165,7 +3206,8 @@
         {
           "de": "SOWOHL",
           "he": [],
-          "note": "SOWOHL eröffnet die deutsche Doppelkonjunktion; der hebräische Tagesausdruck hat keine eigene einleitende Partikel."
+          "note": "SOWOHL eröffnet die deutsche Doppelkonjunktion; der hebräische Tagesausdruck hat keine eigene einleitende Partikel.",
+          "displayAt": 64
         },
         {
           "de": "AM TAGE",
@@ -3188,7 +3230,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "ABER verdeutlicht die Gegenüberstellung der beiden Titel."
+          "note": "ABER verdeutlicht die Gegenüberstellung der beiden Titel.",
+          "displayAt": 66
         },
         {
           "de": "NUR",
@@ -3562,7 +3605,8 @@
         {
           "de": "es",
           "he": [],
-          "note": "Das deutsche Akkusativobjekt „es“ nimmt das Schema auf. השמיע hat hier kein pronominales Objekt."
+          "note": "Das deutsche Akkusativobjekt „es“ nimmt das Schema auf. השמיע hat hier kein pronominales Objekt.",
+          "displayAt": 4
         },
         {
           "de": "seinem Ohre",
@@ -3585,7 +3629,8 @@
         {
           "de": "(seiner Pflicht)",
           "he": [],
-          "note": "In Klammern benennt die Ausgabe die Pflicht, von der יצא die Entbindung aussagt."
+          "note": "In Klammern benennt die Ausgabe die Pflicht, von der יצא die Entbindung aussagt.",
+          "displayAt": 6
         },
         {
           "de": "entledigt.",
@@ -3670,7 +3715,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "„wie“ leitet den deutschen Einschub zur Sprecherangabe ein."
+          "note": "„wie“ leitet den deutschen Einschub zur Sprecherangabe ein.",
+          "displayAt": 18
         },
         {
           "de": "R.",
@@ -4112,7 +4158,8 @@
         {
           "de": "ES",
           "he": [],
-          "note": "Das deutsche ES ergänzt das Objekt des Hörbarmachens."
+          "note": "Das deutsche ES ergänzt das Objekt des Hörbarmachens.",
+          "displayAt": 4
         },
         {
           "de": "SEINEM OHRE",
@@ -4171,7 +4218,8 @@
         {
           "de": "ES",
           "he": [],
-          "note": "ES greift das Lesestück wieder auf; קרא steht ohne ausdrücklich genanntes Objekt."
+          "note": "ES greift das Lesestück wieder auf; קרא steht ohne ausdrücklich genanntes Objekt.",
+          "displayAt": 12
         },
         {
           "de": "GELESEN",
@@ -4212,7 +4260,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "WIE leitet den deutschen Einschub zur Sprecherangabe ein."
+          "note": "WIE leitet den deutschen Einschub zur Sprecherangabe ein.",
+          "displayAt": 18
         },
         {
           "de": "R.",
@@ -4241,7 +4290,8 @@
         {
           "de": "UND WIE",
           "he": [],
-          "note": "UND WIE fügt die zweite Sprecherangabe in den deutschen Vergleich ein."
+          "note": "UND WIE fügt die zweite Sprecherangabe in den deutschen Vergleich ein.",
+          "displayAt": 22
         },
         {
           "de": "R.",
@@ -4717,7 +4767,8 @@
         {
           "de": "DAS ŠEMA͑",
           "he": [],
-          "note": "DAS ŠEMA͑ benennt das Objekt der Lesung. Kaufmann hat hier nur das Verb קורין."
+          "note": "DAS ŠEMA͑ benennt das Objekt der Lesung. Kaufmann hat hier nur das Verb קורין.",
+          "displayAt": 1
         },
         {
           "de": "LESEN,",
@@ -4734,7 +4785,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "ABER stellt einen ausdrücklichen Gegensatz her, wo Kaufmann einen Relativsatz anschließt."
+          "note": "ABER stellt einen ausdrücklichen Gegensatz her, wo Kaufmann einen Relativsatz anschließt.",
+          "displayAt": 8
         },
         {
           "de": "SO",
@@ -5210,7 +5262,8 @@
         {
           "de": "ersten",
           "he": [],
-          "note": "„ersten“ spezifiziert die erzählte Hochzeitsnacht; hier steht בלילה שנשא ohne Ordnungszahl."
+          "note": "„ersten“ spezifiziert die erzählte Hochzeitsnacht; hier steht בלילה שנשא ohne Ordnungszahl.",
+          "displayAt": 18
         },
         {
           "de": "Brautnacht",
@@ -5223,7 +5276,8 @@
         {
           "de": "(Schema)",
           "he": [],
-          "note": "Der Klammerzusatz nennt das nur aus dem Zusammenhang bekannte Objekt der Lesung."
+          "note": "Der Klammerzusatz nennt das nur aus dem Zusammenhang bekannte Objekt der Lesung.",
+          "displayAt": 17
         },
         {
           "de": "gelesen habe.",
@@ -5234,7 +5288,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "„Da“ fügt einen erzählenden Übergang zur Rede hinzu."
+          "note": "„Da“ fügt einen erzählenden Übergang zur Rede hinzu.",
+          "displayAt": 20
         },
         {
           "de": "sprachen",
@@ -5245,7 +5300,8 @@
         {
           "de": "seine Schüler",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 20
         },
         {
           "de": "zu ihm:",
@@ -5262,7 +5318,8 @@
         {
           "de": "unser Lehrer,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 23
         },
         {
           "de": "uns",
@@ -5340,7 +5397,8 @@
         {
           "de": "mag",
           "he": [],
-          "note": "Das Modalverb „mag“ gibt Gamliels Ablehnung als Willensäußerung wieder."
+          "note": "Das Modalverb „mag“ gibt Gamliels Ablehnung als Willensäußerung wieder.",
+          "displayAt": 33
         },
         {
           "de": "euch",
@@ -5369,7 +5427,8 @@
         {
           "de": "auch nur",
           "he": [],
-          "note": "„auch nur“ unterstreicht die Kürze der Zeitangabe."
+          "note": "„auch nur“ unterstreicht die Kürze der Zeitangabe.",
+          "displayAt": 39
         },
         {
           "de": "auf",
@@ -5392,7 +5451,8 @@
         {
           "de": "das Joch",
           "he": [],
-          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt."
+          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt.",
+          "displayAt": 37
         },
         {
           "de": "des Himmelreiches",
@@ -5750,7 +5810,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "NOCH kennzeichnet die Fortdauer, für die keine eigene Partikel steht."
+          "note": "NOCH kennzeichnet die Fortdauer, für die keine eigene Partikel steht.",
+          "displayAt": 10
         },
         {
           "de": "NICHT",
@@ -5831,7 +5892,8 @@
         {
           "de": "ERSTEN",
           "he": [],
-          "note": "Die Übersetzung ergänzt ERSTEN bei der erzählten Nacht, an der er heiratete."
+          "note": "Die Übersetzung ergänzt ERSTEN bei der erzählten Nacht, an der er heiratete.",
+          "displayAt": 18
         },
         {
           "de": "NACHT",
@@ -5842,7 +5904,8 @@
         {
           "de": "DAS ŠEMA͑",
           "he": [],
-          "note": "Das Objekt des Lesens wird aus dem Zusammenhang als DAS ŠEMA͑ ergänzt."
+          "note": "Das Objekt des Lesens wird aus dem Zusammenhang als DAS ŠEMA͑ ergänzt.",
+          "displayAt": 17
         },
         {
           "de": "LAS,",
@@ -5859,7 +5922,8 @@
         {
           "de": "SEINE SCHÜLER",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 20
         },
         {
           "de": "ZU IHM:",
@@ -5870,7 +5934,8 @@
         {
           "de": "MEISTER,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 23
         },
         {
           "de": "DU HAST UNS",
@@ -5881,7 +5946,8 @@
         {
           "de": "JA",
           "he": [],
-          "note": "Die Modalpartikel JA macht die vorausgesetzte Zustimmung ausdrücklich. Die hebräische negative Frage hat im Deutschen die Form einer positiven Aussage."
+          "note": "Die Modalpartikel JA macht die vorausgesetzte Zustimmung ausdrücklich. Die hebräische negative Frage hat im Deutschen die Form einer positiven Aussage.",
+          "displayAt": 23
         },
         {
           "de": "GELEHRT,",
@@ -5972,12 +6038,14 @@
         {
           "de": "JOCH",
           "he": [],
-          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt."
+          "note": "Die Vorlage nennt hier das Königtum. Das Bild vom Joch wird in der Übersetzung ergänzt.",
+          "displayAt": 37
         },
         {
           "de": "AUCH NUR",
           "he": [],
-          "note": "AUCH NUR verstärkt die Zeitangabe."
+          "note": "AUCH NUR verstärkt die Zeitangabe.",
+          "displayAt": 40
         },
         {
           "de": "EINE",
@@ -6238,7 +6306,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "„Da“ gliedert den Dialog als Erzählfortsetzung."
+          "note": "„Da“ gliedert den Dialog als Erzählfortsetzung.",
+          "displayAt": 5
         },
         {
           "de": "sprachen",
@@ -6249,7 +6318,8 @@
         {
           "de": "seine Schüler",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 5
         },
         {
           "de": "zu ihm:",
@@ -6266,7 +6336,8 @@
         {
           "de": "unser Lehrer,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 8
         },
         {
           "de": "uns",
@@ -6508,7 +6579,8 @@
         {
           "de": "A1S",
           "he": [],
-          "note": "A1S führt in der gedruckten deutschen Syntax die Erzählung als Nebensatz ein; vor רחץ steht keine Konjunktion."
+          "note": "A1S führt in der gedruckten deutschen Syntax die Erzählung als Nebensatz ein; vor רחץ steht keine Konjunktion.",
+          "displayAt": 0
         },
         {
           "de": "ER",
@@ -6567,7 +6639,8 @@
         {
           "de": "SEINE SCHÜLER",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 5
         },
         {
           "de": "ZU IHM:",
@@ -6578,7 +6651,8 @@
         {
           "de": "MEISTER,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 8
         },
         {
           "de": "DU HAST UNS",
@@ -6589,7 +6663,8 @@
         {
           "de": "JA",
           "he": [],
-          "note": "JA verdeutlicht die erwartete Zustimmung in der deutschen Aussage. Kaufmann formuliert den Einwand als negative Frage."
+          "note": "JA verdeutlicht die erwartete Zustimmung in der deutschen Aussage. Kaufmann formuliert den Einwand als negative Frage.",
+          "displayAt": 8
         },
         {
           "de": "GELEHRT,",
@@ -6933,7 +7008,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "„Da“ verbindet im Deutschen Erzählung und Rede."
+          "note": "„Da“ verbindet im Deutschen Erzählung und Rede.",
+          "displayAt": 6
         },
         {
           "de": "sprachen",
@@ -6944,7 +7020,8 @@
         {
           "de": "seine Schüler",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 6
         },
         {
           "de": "zu ihm:",
@@ -6961,7 +7038,8 @@
         {
           "de": "unser Lehrer,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 9
         },
         {
           "de": "uns",
@@ -7325,7 +7403,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "UND verbindet die zwei deutschen Erzählhandlungen; vor קיבל steht keine eigene Konjunktion."
+          "note": "UND verbindet die zwei deutschen Erzählhandlungen; vor קיבל steht keine eigene Konjunktion.",
+          "displayAt": 3
         },
         {
           "de": "ER",
@@ -7354,7 +7433,8 @@
         {
           "de": "SEINE SCHÜLER",
           "he": [],
-          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“."
+          "note": "Die Übersetzung benennt die Sprecher als seine Schüler. Kaufmann hat nur das unbestimmte Pluralverb „sie sagten“.",
+          "displayAt": 6
         },
         {
           "de": "ZU IHM:",
@@ -7365,7 +7445,8 @@
         {
           "de": "MEISTER,",
           "he": [],
-          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein."
+          "note": "Die Übersetzung fügt die Anrede an den Lehrer in die direkte Rede ein.",
+          "displayAt": 9
         },
         {
           "de": "DU HAST UNS",
@@ -7376,7 +7457,8 @@
         {
           "de": "JA",
           "he": [],
-          "note": "Die deutsche Modalpartikel JA macht die erwartete Zustimmung ausdrücklich. Kaufmann fragt mit לא."
+          "note": "Die deutsche Modalpartikel JA macht die erwartete Zustimmung ausdrücklich. Kaufmann fragt mit לא.",
+          "displayAt": 9
         },
         {
           "de": "GELEHRT,",
@@ -7411,7 +7493,8 @@
         {
           "de": "[DEN TOD VON]",
           "he": [],
-          "note": "Die Klammer präzisiert den Anlass der Kondolenz; Kaufmann nennt nach על unmittelbar die Sklaven."
+          "note": "Die Klammer präzisiert den Anlass der Kondolenz; Kaufmann nennt nach על unmittelbar die Sklaven.",
+          "displayAt": 14
         },
         {
           "de": "SKLAVEN",
@@ -7693,7 +7776,8 @@
         {
           "de": "auch",
           "he": [],
-          "note": "„auch“ hebt die Erlaubnis in der ersten Nacht hervor."
+          "note": "„auch“ hebt die Erlaubnis in der ersten Nacht hervor.",
+          "displayAt": 6
         },
         {
           "de": "in der",
@@ -7812,7 +7896,8 @@
         {
           "de": "ihn",
           "he": [],
-          "note": "Das deutsche Objektpronomen „ihn“ nimmt den Namen wieder auf. יטול hat kein Objektsuffix."
+          "note": "Das deutsche Objektpronomen „ihn“ nimmt den Namen wieder auf. יטול hat kein Objektsuffix.",
+          "displayAt": 20
         },
         {
           "de": "sich anmassen.</p>",
@@ -8019,7 +8104,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "AUCH unterstreicht die Erlaubnis für die erste Nacht."
+          "note": "AUCH unterstreicht die Erlaubnis für die erste Nacht.",
+          "displayAt": 6
         },
         {
           "de": "IN DER",
@@ -8078,7 +8164,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "ABER führt die abweichende Stellungnahme ausdrücklich als Gegensatz ein."
+          "note": "ABER führt die abweichende Stellungnahme ausdrücklich als Gegensatz ein.",
+          "displayAt": 13
         },
         {
           "de": "SAGT,",
@@ -8141,7 +8228,8 @@
         {
           "de": "IHN",
           "he": [],
-          "note": "IHN nimmt den Ruf nochmals auf; יטול hat kein ausgedrücktes Objekt."
+          "note": "IHN nimmt den Ruf nochmals auf; יטול hat kein ausgedrücktes Objekt.",
+          "displayAt": 20
         },
         {
           "de": "SICH BEILEGEN.",
@@ -8411,7 +8499,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "„noch“ bestimmt die Dauer des Aufgebahrtseins näher."
+          "note": "„noch“ bestimmt die Dauer des Aufgebahrtseins näher.",
+          "displayAt": 2
         },
         {
           "de": "vor sich",
@@ -8446,7 +8535,8 @@
         {
           "de": "vom Gebet",
           "he": [],
-          "note": "Die deutsche Aufzählung schiebt das Gebet zwischen das Schema und die Tephillin ein."
+          "note": "Die deutsche Aufzählung schiebt das Gebet zwischen das Schema und die Tephillin ein.",
+          "displayAt": null
         },
         {
           "de": "und von",
@@ -8499,7 +8589,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "„ferner“ ist eine deutsche Gliederung der Aufzählung."
+          "note": "„ferner“ ist eine deutsche Gliederung der Aufzählung.",
+          "displayAt": 14
         },
         {
           "de": "die vor",
@@ -8534,12 +8625,14 @@
         {
           "de": "gehen,",
           "he": [],
-          "note": "Die Ortsangabe שלאחר enthält kein Verb des Gehens."
+          "note": "Die Ortsangabe שלאחר enthält kein Verb des Gehens.",
+          "displayAt": 18
         },
         {
           "de": "sofern",
           "he": [],
-          "note": "„sofern“ löst den Zusammenhang mit der Bedarfsangabe in einen Bedingungssatz auf."
+          "note": "„sofern“ löst den Zusammenhang mit der Bedarfsangabe in einen Bedingungssatz auf.",
+          "displayAt": 24
         },
         {
           "de": "sie",
@@ -8550,7 +8643,8 @@
         {
           "de": "zum Dienst",
           "he": [],
-          "note": "„zum Dienst“ erläutert die Art des Bedarfs der Träger."
+          "note": "„zum Dienst“ erläutert die Art des Bedarfs der Träger.",
+          "displayAt": 24
         },
         {
           "de": "der Bahre",
@@ -8633,7 +8727,8 @@
         {
           "de": "(zum Lesen des Schema)",
           "he": [],
-          "note": "Die Klammer benennt den Gegenstand der Verpflichtung aus dem vorausgehenden Kontext."
+          "note": "Die Klammer benennt den Gegenstand der Verpflichtung aus dem vorausgehenden Kontext.",
+          "displayAt": 33
         },
         {
           "de": "verpflichtet.",
@@ -8652,7 +8747,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "„aber“ markiert den Wechsel zur gemeinsamen Gebetsregel."
+          "note": "„aber“ markiert den Wechsel zur gemeinsamen Gebetsregel.",
+          "displayAt": 34
         },
         {
           "de": "sind frei",
@@ -8990,7 +9086,8 @@
         {
           "de": "VOM GEBETE",
           "he": [],
-          "note": "Das Gebet erscheint hier als weiteres Glied der deutschen Aufzählung."
+          "note": "Das Gebet erscheint hier als weiteres Glied der deutschen Aufzählung.",
+          "displayAt": null
         },
         {
           "de": "UND VON",
@@ -9112,12 +9209,14 @@
         {
           "de": "SICH BEFINDEN,",
           "he": [],
-          "note": "SICH BEFINDEN verbalisiert die Ortsangabe; ein eigenes hebräisches Verb steht hier nicht."
+          "note": "SICH BEFINDEN verbalisiert die Ortsangabe; ein eigenes hebräisches Verb steht hier nicht.",
+          "displayAt": 22
         },
         {
           "de": "FALLS MAN",
           "he": [],
-          "note": "FALLS MAN baut den nominalen Bedarfsausdruck zu einer deutschen Bedingung aus."
+          "note": "FALLS MAN baut den nominalen Bedarfsausdruck zu einer deutschen Bedingung aus.",
+          "displayAt": 24
         },
         {
           "de": "SIE",
@@ -9158,12 +9257,14 @@
         {
           "de": "SICH BEFINDEN,",
           "he": [],
-          "note": "Das Verb SICH BEFINDEN ist im Deutschen zur Ortsangabe ergänzt."
+          "note": "Das Verb SICH BEFINDEN ist im Deutschen zur Ortsangabe ergänzt.",
+          "displayAt": 29
         },
         {
           "de": "AUCH FALLS MAN",
           "he": [],
-          "note": "AUCH FALLS MAN formuliert den Gegensatz als ausdrücklichen Bedingungssatz. Kaufmann wiederholt nur die positive Bedarfsformel."
+          "note": "AUCH FALLS MAN formuliert den Gegensatz als ausdrücklichen Bedingungssatz. Kaufmann wiederholt nur die positive Bedarfsformel.",
+          "displayAt": 31
         },
         {
           "de": "SIE",
@@ -9497,7 +9598,8 @@
         {
           "de": "noch",
           "he": [],
-          "note": "„noch“ betont, wie viel Zeit bis zur Ankunft bleibt."
+          "note": "„noch“ betont, wie viel Zeit bis zur Ankunft bleibt.",
+          "displayAt": 6
         },
         {
           "de": "anfangen",
@@ -9606,7 +9708,8 @@
         {
           "de": "(bei doppelten Reihen)",
           "he": [],
-          "note": "Die Klammer erklärt, unter welcher räumlichen Voraussetzung zwischen inneren und äußeren Teilnehmern unterschieden wird."
+          "note": "Die Klammer erklärt, unter welcher räumlichen Voraussetzung zwischen inneren und äußeren Teilnehmern unterschieden wird.",
+          "displayAt": 19
         },
         {
           "de": "die inneren",
@@ -9949,7 +10052,8 @@
         {
           "de": "SOBALD",
           "he": [],
-          "note": "SOBALD verdeutlicht die zeitliche Folge. קברו ist ein finites Verb ohne temporale Konjunktion."
+          "note": "SOBALD verdeutlicht die zeitliche Folge. קברו ist ein finites Verb ohne temporale Konjunktion.",
+          "displayAt": 0
         },
         {
           "de": "SIE",
@@ -10800,7 +10904,8 @@
         {
           "de": "unrein",
           "he": [],
-          "note": "„unrein“ erläutert die rituelle Folge des קרי, ohne dass hier ein eigenes Adjektiv für Unreinheit steht."
+          "note": "„unrein“ erläutert die rituelle Folge des קרי, ohne dass hier ein eigenes Adjektiv für Unreinheit steht.",
+          "displayAt": 1
         },
         {
           "de": "ist,",
@@ -10823,7 +10928,8 @@
         {
           "de": "(das Schema)",
           "he": [],
-          "note": "Die Klammer benennt ausdrücklich, was der Betroffene innerlich rezitiert."
+          "note": "Die Klammer benennt ausdrücklich, was der Betroffene innerlich rezitiert.",
+          "displayAt": 2
         },
         {
           "de": "und",
@@ -10888,7 +10994,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "„nur“ formuliert die Beschränkung auf den nachträglichen Segensspruch ausdrücklich."
+          "note": "„nur“ formuliert die Beschränkung auf den nachträglichen Segensspruch ausdrücklich.",
+          "displayAt": 13
         },
         {
           "de": "die Benedictionen",
@@ -11142,7 +11249,8 @@
         {
           "de": "[DAS ŠEMA͑]",
           "he": [],
-          "note": "Die eingeklammerte Bezeichnung benennt den nur vorausgesetzten Gegenstand der inneren Rezitation."
+          "note": "Die eingeklammerte Bezeichnung benennt den nur vorausgesetzten Gegenstand der inneren Rezitation.",
+          "displayAt": 2
         },
         {
           "de": "IN SEINEM HERZEN",
@@ -11608,7 +11716,8 @@
         {
           "de": "unrein",
           "he": [],
-          "note": "„unrein“ erläutert die kultische Bedeutung von בעל קרי; ein gesondertes hebräisches Wort für Unreinheit steht hier nicht."
+          "note": "„unrein“ erläutert die kultische Bedeutung von בעל קרי; ein gesondertes hebräisches Wort für Unreinheit steht hier nicht.",
+          "displayAt": 6
         },
         {
           "de": "sei,",
@@ -11673,7 +11782,8 @@
         {
           "de": "und noch",
           "he": [],
-          "note": "„und noch“ verbindet die Verben und hebt die verbleibende Zeit hervor. Kaufmann leitet ausdrücklich mit אם „wenn“ ein."
+          "note": "„und noch“ verbindet die Verben und hebt die verbleibende Zeit hervor. Kaufmann leitet ausdrücklich mit אם „wenn“ ein.",
+          "displayAt": 15
         },
         {
           "de": "heraufkommen,",
@@ -11838,7 +11948,8 @@
         {
           "de": "(frisches)",
           "he": [],
-          "note": "Der Klammerzusatz bezeichnet die Qualität des hinzuzugießenden Wassers."
+          "note": "Der Klammerzusatz bezeichnet die Qualität des hinzuzugießenden Wassers.",
+          "displayAt": 42
         },
         {
           "de": "Wasser",
@@ -11869,7 +11980,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "„aber“ leitet im Deutschen den Übergang zur Abstandsfrage ein."
+          "note": "„aber“ leitet im Deutschen den Übergang zur Abstandsfrage ein.",
+          "displayAt": 43
         },
         {
           "de": "soll man sich",
@@ -11887,7 +11999,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "„und“ verbindet die Bezugsgrößen im Deutschen ausdrücklich."
+          "note": "„und“ verbindet die Bezugsgrößen im Deutschen ausdrücklich.",
+          "displayAt": 46
         },
         {
           "de": "von",
@@ -11904,7 +12017,8 @@
         {
           "de": "überhaupt",
           "he": [],
-          "note": "„überhaupt“ verdeutlicht die Erweiterung der Abstandsfrage."
+          "note": "„überhaupt“ verdeutlicht die Erweiterung der Abstandsfrage.",
+          "displayAt": 47
         },
         {
           "de": "entfernen?",
@@ -12261,7 +12375,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "WENN macht aus der hebräischen Situationsbeschreibung einen ausdrücklichen Bedingungssatz."
+          "note": "WENN macht aus der hebräischen Situationsbeschreibung einen ausdrücklichen Bedingungssatz.",
+          "displayAt": 0
         },
         {
           "de": "JEMAND",
@@ -12316,7 +12431,8 @@
         {
           "de": "[DAS GEBET]",
           "he": [],
-          "note": "Die Klammer benennt das Objekt der Unterbrechung ausdrücklich."
+          "note": "Die Klammer benennt das Objekt der Unterbrechung ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "NICHT",
@@ -12345,7 +12461,8 @@
         {
           "de": "ES.",
           "he": [],
-          "note": "ES greift das Gebet wieder auf; יקצר hat kein ausdrücklich genanntes Objekt."
+          "note": "ES greift das Gebet wieder auf; יקצר hat kein ausdrücklich genanntes Objekt.",
+          "displayAt": 10
         },
         {
           "de": "WER",
@@ -12386,7 +12503,8 @@
         {
           "de": "NOCH",
           "he": [],
-          "note": "NOCH hebt den verbleibenden Zeitraum hervor."
+          "note": "NOCH hebt den verbleibenden Zeitraum hervor.",
+          "displayAt": 18
         },
         {
           "de": "VOR",
@@ -12425,7 +12543,8 @@
         {
           "de": "DAS ŠEMA͑",
           "he": [],
-          "note": "DAS ŠEMA͑ erläutert, was gelesen wird. Kaufmann hat nur den Infinitiv mit ו־."
+          "note": "DAS ŠEMA͑ erläutert, was gelesen wird. Kaufmann hat nur den Infinitiv mit ו־.",
+          "displayAt": 17
         },
         {
           "de": "LESEN",
@@ -12559,7 +12678,8 @@
         {
           "de": "[FRISCHES]",
           "he": [],
-          "note": "Die Klammer fügt die Beschreibung der Wasserqualität hinzu."
+          "note": "Die Klammer fügt die Beschreibung der Wasserqualität hinzu.",
+          "displayAt": 42
         },
         {
           "de": "WASSER",
@@ -12596,7 +12716,8 @@
         {
           "de": "UND",
           "he": [],
-          "note": "UND verbindet die Bezugsgrößen im Deutschen ausdrücklich."
+          "note": "UND verbindet die Bezugsgrößen im Deutschen ausdrücklich.",
+          "displayAt": 46
         },
         {
           "de": "VOM",
@@ -12825,7 +12946,8 @@
         {
           "de": "ihr",
           "he": [],
-          "note": "„ihr“ verdeutlicht den Bezug auf die Frau. נידה trägt kein Possessivsuffix."
+          "note": "„ihr“ verdeutlicht den Bezug auf die Frau. נידה trägt kein Possessivsuffix.",
+          "displayAt": 9
         },
         {
           "de": "Monatliches",
@@ -12872,7 +12994,8 @@
         {
           "de": "sie davon",
           "he": [],
-          "note": "„sie davon“ nennt die betroffenen Personen und die Verpflichtung nochmals. פוטר steht ohne Objekt und Präpositionalergänzung."
+          "note": "„sie davon“ nennt die betroffenen Personen und die Verpflichtung nochmals. פוטר steht ohne Objekt und Präpositionalergänzung.",
+          "displayAt": 14
         },
         {
           "de": "frei.",
@@ -13090,7 +13213,8 @@
         {
           "de": "SIE DAVON.",
           "he": [],
-          "note": "SIE DAVON nennt die betroffenen Personen und das Bad als Bezug. פוטר trägt keine Objektsuffixe oder Präpositionalergänzung."
+          "note": "SIE DAVON nennt die betroffenen Personen und das Bad als Bezug. פוטר trägt keine Objektsuffixe oder Präpositionalergänzung.",
+          "displayAt": 14
         }
       ],
       "unrenderedHebrew": [
@@ -13308,7 +13432,8 @@
         {
           "de": "ist Pflicht",
           "he": [],
-          "note": "Die Quelle ergänzt die Verpflichtung zum Gebet im hebräischen Nominalsatz."
+          "note": "Die Quelle ergänzt die Verpflichtung zum Gebet im hebräischen Nominalsatz.",
+          "displayAt": 0
         },
         {
           "de": "bis",
@@ -13450,7 +13575,8 @@
         {
           "de": "darf man",
           "he": [],
-          "note": "Die deutsche Fassung formuliert die zeitliche Erlaubnis im elliptischen Satz ausdrücklich."
+          "note": "Die deutsche Fassung formuliert die zeitliche Erlaubnis im elliptischen Satz ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "den ganzen",
@@ -13467,7 +13593,8 @@
         {
           "de": "verrichten.",
           "he": [],
-          "note": "Der deutsche Satz ergänzt das Verb des Gebetvollzugs."
+          "note": "Der deutsche Satz ergänzt das Verb des Gebetvollzugs.",
+          "displayAt": 25
         },
         {
           "de": "(R.",
@@ -13715,7 +13842,8 @@
         {
           "de": "[HAT ZEIT]",
           "he": [],
-          "note": "Die deutsche Zeitangabe ergänzt das fehlende Prädikat."
+          "note": "Die deutsche Zeitangabe ergänzt das fehlende Prädikat.",
+          "displayAt": 2
         },
         {
           "de": "BIS",
@@ -13776,7 +13904,8 @@
         {
           "de": "[HAT ZEIT]",
           "he": [],
-          "note": "Der hebräische Satz nennt nur die Zeitgrenze. Das Prädikat ist deutsch eingefügt."
+          "note": "Der hebräische Satz nennt nur die Zeitgrenze. Das Prädikat ist deutsch eingefügt.",
+          "displayAt": 12
         },
         {
           "de": "BIS ZUM",
@@ -13862,7 +13991,8 @@
         {
           "de": "[HAT ZEIT]",
           "he": [],
-          "note": "Der in Klammern ergänzte deutsche Prädikatsausdruck macht die Zeitregel explizit."
+          "note": "Der in Klammern ergänzte deutsche Prädikatsausdruck macht die Zeitregel explizit.",
+          "displayAt": 26
         },
         {
           "de": "DEN GANZEN",
@@ -14299,7 +14429,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Der Adressat des Dankes wird auf Deutsch ausdrücklich benannt."
+          "note": "Der Adressat des Dankes wird auf Deutsch ausdrücklich benannt.",
+          "displayAt": 31
         },
         {
           "de": "für",
@@ -14977,7 +15108,8 @@
         {
           "de": "Segenssprüche,",
           "he": [],
-          "note": "Die Quelle ergänzt das Bezugswort des elliptischen Zahlenausdrucks."
+          "note": "Die Quelle ergänzt das Bezugswort des elliptischen Zahlenausdrucks.",
+          "displayAt": 7
         },
         {
           "de": "R.",
@@ -15077,7 +15209,8 @@
         {
           "de": "blos",
           "he": [],
-          "note": "Die Übersetzung unterstreicht den Gegensatz zur Vollform."
+          "note": "Die Übersetzung unterstreicht den Gegensatz zur Vollform.",
+          "displayAt": 27
         },
         {
           "de": "den Inhalt",
@@ -15408,7 +15541,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 22
         },
         {
           "de": "BETE ER",
@@ -15439,7 +15573,8 @@
         {
           "de": "SO BETE ER",
           "he": [],
-          "note": "Der Nachsatz wiederholt auf Deutsch die bereits genannte Gebetshandlung. Im zweiten hebräischen Nachsatz steht nur מעין שמונה עשרה."
+          "note": "Der Nachsatz wiederholt auf Deutsch die bereits genannte Gebetshandlung. Im zweiten hebräischen Nachsatz steht nur מעין שמונה עשרה.",
+          "displayAt": 27
         },
         {
           "de": "DEN AUSZUG",
@@ -15739,7 +15874,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "Das einschränkende Adverb ist eine deutsche Zuspitzung."
+          "note": "Das einschränkende Adverb ist eine deutsche Zuspitzung.",
+          "displayAt": 5
         },
         {
           "de": "als",
@@ -15774,7 +15910,8 @@
         {
           "de": "andächtiges",
           "he": [],
-          "note": "Das Adjektiv beschreibt die innere Haltung des Flehenden. Kaufmann hat für diese Bestimmung kein eigenes Wort."
+          "note": "Das Adjektiv beschreibt die innere Haltung des Flehenden. Kaufmann hat für diese Bestimmung kein eigenes Wort.",
+          "displayAt": 8
         },
         {
           "de": "Flehen.",
@@ -15901,7 +16038,8 @@
         {
           "de": "auf",
           "he": [],
-          "note": "Die Präposition macht die adverbiale Stellung der folgenden Wendung im Deutschen ausdrücklich."
+          "note": "Die Präposition macht die adverbiale Stellung der folgenden Wendung im Deutschen ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "jedem",
@@ -15922,7 +16060,8 @@
         {
           "de": "seien",
           "he": [],
-          "note": "Der Wunsch wird im hebräischen Nominalsatz ohne Kopula formuliert."
+          "note": "Der Wunsch wird im hebräischen Nominalsatz ohne Kopula formuliert.",
+          "displayAt": 28
         },
         {
           "de": "ihre Bedürfnisse",
@@ -16392,7 +16531,8 @@
         {
           "de": "MÖGEN",
           "he": [],
-          "note": "Das Deutsche setzt ein Verb für den Wunsch des hebräischen Nominalsatzes."
+          "note": "Das Deutsche setzt ein Verb für den Wunsch des hebräischen Nominalsatzes.",
+          "displayAt": 28
         },
         {
           "de": "IHRE BEDÜRFNISSE",
@@ -16403,7 +16543,8 @@
         {
           "de": "AUF",
           "he": [],
-          "note": "Die deutsche Präposition macht die adverbiale Stellung der folgenden Wendung ausdrücklich."
+          "note": "Die deutsche Präposition macht die adverbiale Stellung der folgenden Wendung ausdrücklich.",
+          "displayAt": 25
         },
         {
           "de": "ALLEN",
@@ -16430,7 +16571,8 @@
         {
           "de": "SEIN.",
           "he": [],
-          "note": "Deutscher Infinitiv der Kopula im Wunschsatz."
+          "note": "Deutscher Infinitiv der Kopula im Wunschsatz.",
+          "displayAt": 29
         },
         {
           "de": "GEPRIESEN SEIST",
@@ -16714,7 +16856,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile.",
+          "displayAt": 12
         },
         {
           "de": "wenn",
@@ -16788,7 +16931,8 @@
         {
           "de": "zu Jerusalem)",
           "he": [],
-          "note": "Jerusalem wird zur Ortsbestimmung ergänzt."
+          "note": "Jerusalem wird zur Ortsbestimmung ergänzt.",
+          "displayAt": 22
         }
       ],
       "unrenderedHebrew": [
@@ -17279,7 +17423,8 @@
         {
           "de": "UND BETE;",
           "he": [],
-          "note": "Das Gebet nach dem Absteigen ist aus dem Zusammenhang ausdrücklich ergänzt."
+          "note": "Das Gebet nach dem Absteigen ist aus dem Zusammenhang ausdrücklich ergänzt.",
+          "displayAt": 4
         },
         {
           "de": "KANN",
@@ -17302,7 +17447,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 9
         },
         {
           "de": "WENDE ER",
@@ -17319,7 +17465,8 @@
         {
           "de": "[GEN JERUŠALEM];",
           "he": [],
-          "note": "Das angegebene Ziel ist im hebräischen Satz über das Wenden des Gesichts ungenannt."
+          "note": "Das angegebene Ziel ist im hebräischen Satz über das Wenden des Gesichts ungenannt.",
+          "displayAt": 9
         },
         {
           "de": "KANN",
@@ -17354,7 +17501,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 18
         },
         {
           "de": "RICHTE ER",
@@ -17700,7 +17848,8 @@
         {
           "de": "wird",
           "he": [],
-          "note": "Das Deutsche setzt ein Verb für den Vollzug des Gebets ein."
+          "note": "Das Deutsche setzt ein Verb für den Vollzug des Gebets ein.",
+          "displayAt": 6
         },
         {
           "de": "nur",
@@ -17713,7 +17862,8 @@
         {
           "de": "verrichtet",
           "he": [],
-          "note": "Das deutsche Passiv ergänzt die Gebetshandlung im hebräischen Nominalsatz."
+          "note": "Das deutsche Passiv ergänzt die Gebetshandlung im hebräischen Nominalsatz.",
+          "displayAt": 6
         },
         {
           "de": "in einer Gemeindeversammlung",
@@ -17784,7 +17934,8 @@
         {
           "de": "R. Elasar:",
           "he": [],
-          "note": "Die Übersetzung löst das Possessivsuffix von משמו („in seinem Namen“) durch die ausdrückliche Nennung des R. Elasar auf. Ein zweiter Eigenname fehlt im Hebräischen."
+          "note": "Die Übersetzung löst das Possessivsuffix von משמו („in seinem Namen“) durch die ausdrückliche Nennung des R. Elasar auf. Ein zweiter Eigenname fehlt im Hebräischen.",
+          "displayAt": 21
         },
         {
           "de": "Überall,",
@@ -18078,7 +18229,8 @@
         {
           "de": "SEI",
           "he": [],
-          "note": "Deutsche Kopula für einen hebräischen Nominalsatz."
+          "note": "Deutsche Kopula für einen hebräischen Nominalsatz.",
+          "displayAt": 5
         },
         {
           "de": "NUR",
@@ -18552,7 +18704,8 @@
         {
           "de": "dann erst",
           "he": [],
-          "note": "Die deutsche Quelle betont die zeitliche Folge von Warten und Beten."
+          "note": "Die deutsche Quelle betont die zeitliche Folge von Warten und Beten.",
+          "displayAt": 13
         },
         {
           "de": "zu beten,",
@@ -18569,7 +18722,8 @@
         {
           "de": "zuvor",
           "he": [],
-          "note": "Die Quelle präzisiert den Zeitpunkt der Sammlung."
+          "note": "Die Quelle präzisiert den Zeitpunkt der Sammlung.",
+          "displayAt": 15
         },
         {
           "de": "ihren Sinn",
@@ -18641,7 +18795,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile.",
+          "displayAt": 25
         },
         {
           "de": "wenn",
@@ -19016,7 +19171,8 @@
         {
           "de": "DANN",
           "he": [],
-          "note": "Die zeitliche Abfolge wird ausdrücklich bezeichnet."
+          "note": "Die zeitliche Abfolge wird ausdrücklich bezeichnet.",
+          "displayAt": 13
         },
         {
           "de": "ZU BETEN,",
@@ -19033,7 +19189,8 @@
         {
           "de": "ZUVOR",
           "he": [],
-          "note": "Die deutsche Fassung präzisiert den Zeitpunkt."
+          "note": "Die deutsche Fassung präzisiert den Zeitpunkt.",
+          "displayAt": 15
         },
         {
           "de": "IHR HERZ",
@@ -19344,7 +19501,8 @@
         {
           "de": "der Benediktion über",
           "he": [],
-          "note": "Die Quelle benennt den Segensspruch, dessen Titel im Hebräischen mit der Präposition ב ansetzt."
+          "note": "Die Quelle benennt den Segensspruch, dessen Titel im Hebräischen mit der Präposition ב ansetzt.",
+          "displayAt": 3
         },
         {
           "de": "die Auferstehung",
@@ -19399,7 +19557,8 @@
         {
           "de": "Segensspruch",
           "he": [],
-          "note": "Die Gattungsbezeichnung zum Titel חונן הדעת ist ergänzt."
+          "note": "Die Gattungsbezeichnung zum Titel חונן הדעת ist ergänzt.",
+          "displayAt": 10
         },
         {
           "de": "Chonen",
@@ -19452,7 +19611,8 @@
         {
           "de": "(die Habdalah)",
           "he": [],
-          "note": "Die Klammer nennt den Bezug des bereits durch „sie“ übersetzten Objektsuffixes in אומרה."
+          "note": "Die Klammer nennt den Bezug des bereits durch „sie“ übersetzten Objektsuffixes in אומרה.",
+          "displayAt": 15
         },
         {
           "de": "als eine",
@@ -19700,7 +19860,8 @@
         {
           "de": "[SEGEN]",
           "he": [],
-          "note": "Der hebräische Segensanfang wird im Deutschen um die Gattungsbezeichnung ergänzt."
+          "note": "Der hebräische Segensanfang wird im Deutschen um die Gattungsbezeichnung ergänzt.",
+          "displayAt": 10
         },
         {
           "de": "‘DER",
@@ -20085,7 +20246,8 @@
         {
           "de": "(beim Vorbeten)",
           "he": [],
-          "note": "Die Klammer bestimmt die Situation des Sprechers."
+          "note": "Die Klammer bestimmt die Situation des Sprechers.",
+          "displayAt": 0
         },
         {
           "de": "spricht:",
@@ -20158,7 +20320,8 @@
         {
           "de": "oder:",
           "he": [],
-          "note": "Vor dem ersten מודים steht im Kaufmann-Text kein weiteres Bindewort."
+          "note": "Vor dem ersten מודים steht im Kaufmann-Text kein weiteres Bindewort.",
+          "displayAt": 10
         },
         {
           "de": "»Wir danken,",
@@ -20217,7 +20380,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 18
         },
         {
           "de": "trete",
@@ -20246,7 +20410,8 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile."
+          "note": "Die deutsche Konjunktion verbindet im Kaufmann-Text unverbundene Satzteile.",
+          "displayAt": 21
         },
         {
           "de": "sei",
@@ -20287,7 +20452,8 @@
         {
           "de": "muss",
           "he": [],
-          "note": "„Muss“ formuliert die liturgische Vorschrift ausdrücklich. מתחיל sagt hier nur, dass der Vorbeter beginnt."
+          "note": "„Muss“ formuliert die liturgische Vorschrift ausdrücklich. מתחיל sagt hier nur, dass der Vorbeter beginnt.",
+          "displayAt": 28
         },
         {
           "de": "dieser",
@@ -20538,7 +20704,8 @@
         {
           "de": "ODER:",
           "he": [],
-          "note": "Vor מודים steht kein weiteres Bindewort im Kaufmann-Text."
+          "note": "Vor מודים steht kein weiteres Bindewort im Kaufmann-Text.",
+          "displayAt": 10
         },
         {
           "de": "‘WIR DANKEN,",
@@ -20919,7 +21086,8 @@
         {
           "de": "(zum Segensspruch)",
           "he": [],
-          "note": "Die Klammer erklärt den liturgischen Zweck der erhobenen Hände."
+          "note": "Die Klammer erklärt den liturgischen Zweck der erhobenen Hände.",
+          "displayAt": 17
         },
         {
           "de": "erheben.",
@@ -20980,7 +21148,8 @@
         {
           "de": "(den Segen erteilen)",
           "he": [],
-          "note": "Die Klammer erläutert die Geste des Priestersegens."
+          "note": "Die Klammer erläutert die Geste des Priestersegens.",
+          "displayAt": 24
         },
         {
           "de": "und",
@@ -20997,7 +21166,8 @@
         {
           "de": "(ohne Irrung)",
           "he": [],
-          "note": "Diese Erläuterung nennt den vorausgesetzten störungsfreien Fortgang des Gebets."
+          "note": "Diese Erläuterung nennt den vorausgesetzten störungsfreien Fortgang des Gebets.",
+          "displayAt": 27
         },
         {
           "de": "zurückkehren",
@@ -21008,12 +21178,14 @@
         {
           "de": "könne,",
           "he": [],
-          "note": "Die Quelle formuliert die in der Sicherheit vorausgesetzte Fähigkeit zusätzlich durch ein Modalverb."
+          "note": "Die Quelle formuliert die in der Sicherheit vorausgesetzte Fähigkeit zusätzlich durch ein Modalverb.",
+          "displayAt": 27
         },
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 29
         },
         {
           "de": "ist es ihm gestattet.",
@@ -21459,7 +21631,8 @@
           "de": "SAGT JEMAND ‘DIE GUTEN PREISEN DICH’, SO IST DIES HÄRESIE.",
           "he": [],
           "note": "Zusatz im deutschen Quellabschnitt 5:4 zwischen den Gebetsformeln und dem Vorbeterfall von Kaufmann 5:3. Die Aussage steht mit fast identischem deutschem Wortlaut bei Goldschmidt, Megilla 4:9 (האומר יברכוך טובים הרי זו דרך המינות). In Berachot fehlt sie bei Kaufmann.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": null
         },
         {
           "de": "WENN JEMAND",
@@ -21500,7 +21673,8 @@
           "de": "SO",
           "he": [],
           "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
-          "heRef": "5:3"
+          "heRef": "5:3",
+          "displayAt": 18
         },
         {
           "de": "TRETE",
@@ -21673,7 +21847,8 @@
         {
           "de": "[DEM SEGEN]",
           "he": [],
-          "note": "Der priesterliche Segen wird im Deutschen ergänzt."
+          "note": "Der priesterliche Segen wird im Deutschen ergänzt.",
+          "displayAt": 6
         },
         {
           "de": "DER PRIESTER,",
@@ -21702,7 +21877,8 @@
         {
           "de": "ANDERER",
           "he": [],
-          "note": "Die Identität des einzigen Priesters wird durch „anderer“ verdeutlicht."
+          "note": "Die Identität des einzigen Priesters wird durch „anderer“ verdeutlicht.",
+          "displayAt": 13
         },
         {
           "de": "PRIESTER",
@@ -21731,7 +21907,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 17
         },
         {
           "de": "ERHEBE ER",
@@ -21816,12 +21993,14 @@
         {
           "de": "KANN,",
           "he": [],
-          "note": "Das deutsche Modalverb verdeutlicht die mit אבטחתו vorausgesetzte Fähigkeit."
+          "note": "Das deutsche Modalverb verdeutlicht die mit אבטחתו vorausgesetzte Fähigkeit.",
+          "displayAt": 27
         },
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 29
         },
         {
           "de": "DARF ER",
@@ -21832,7 +22011,8 @@
         {
           "de": "DIES.",
           "he": [],
-          "note": "Das deutsche Demonstrativobjekt verweist auf die zuvor geschilderte Handlung. רשיי hat kein Objektsuffix."
+          "note": "Das deutsche Demonstrativobjekt verweist auf die zuvor geschilderte Handlung. רשיי hat kein Objektsuffix.",
+          "displayAt": 29
         }
       ],
       "unrenderedHebrew": [
@@ -22181,7 +22361,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Das Hebräische eröffnet den Fall mit dem substantivierten Partizip und schließt וטעה an. Das Deutsche setzt einen Bedingungssatz."
+          "note": "Das Hebräische eröffnet den Fall mit dem substantivierten Partizip und schließt וטעה an. Das Deutsche setzt einen Bedingungssatz.",
+          "displayAt": 0
         },
         {
           "de": "der Betende",
@@ -22198,7 +22379,8 @@
         {
           "de": "ist es",
           "he": [],
-          "note": "Das Deutsche ergänzt Kopula und Subjekt zum hebräischen Nominalsatz."
+          "note": "Das Deutsche ergänzt Kopula und Subjekt zum hebräischen Nominalsatz.",
+          "displayAt": 2
         },
         {
           "de": "ihm",
@@ -22241,7 +22423,8 @@
         {
           "de": "(Vorbeter),",
           "he": [],
-          "note": "Die Klammer erläutert den Amtstitel שליח ציבור, den das Kompositum bereits wiedergibt."
+          "note": "Die Klammer erläutert den Amtstitel שליח ציבור, den das Kompositum bereits wiedergibt.",
+          "displayAt": 6
         },
         {
           "de": "eine",
@@ -22330,7 +22513,8 @@
         {
           "de": "wenn er",
           "he": [],
-          "note": "Der deutsche Text macht aus dem Beten einen zusätzlichen temporalen Nebensatz."
+          "note": "Der deutsche Text macht aus dem Beten einen zusätzlichen temporalen Nebensatz.",
+          "displayAt": 23
         },
         {
           "de": "für",
@@ -22353,7 +22537,8 @@
         {
           "de": "voraus",
           "he": [],
-          "note": "Die deutsche Quelle deutet die anschließenden Worte ausdrücklich als Vorhersage."
+          "note": "Die deutsche Quelle deutet die anschließenden Worte ausdrücklich als Vorhersage.",
+          "displayAt": 26
         },
         {
           "de": "za sagen",
@@ -22425,7 +22610,8 @@
         {
           "de": "das?",
           "he": [],
-          "note": "Das Demonstrativobjekt der Frage ist deutsch ergänzt."
+          "note": "Das Demonstrativobjekt der Frage ist deutsch ergänzt.",
+          "displayAt": 35
         },
         {
           "de": "Er erwiederte:",
@@ -22500,7 +22686,8 @@
         {
           "de": "(der Kranke)",
           "he": [],
-          "note": "Die Klammer legt das männliche Pronomen als Verweis auf den Kranken aus."
+          "note": "Die Klammer legt das männliche Pronomen als Verweis auf den Kranken aus.",
+          "displayAt": 44
         },
         {
           "de": "angenommen ist,",
@@ -22523,7 +22710,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 48
         },
         {
           "de": "weiss",
@@ -22918,7 +23106,8 @@
         {
           "de": "IST ES",
           "he": [],
-          "note": "Die deutsche Quelle ergänzt Kopula und Subjekt im Nominalsatz."
+          "note": "Die deutsche Quelle ergänzt Kopula und Subjekt im Nominalsatz.",
+          "displayAt": 2
         },
         {
           "de": "EIN",
@@ -22941,7 +23130,8 @@
         {
           "de": "GESCHIEHT ES",
           "he": [],
-          "note": "Die deutsche Fassung wiederholt den Fehlervorgang in einem eigenen Prädikat."
+          "note": "Die deutsche Fassung wiederholt den Fehlervorgang in einem eigenen Prädikat.",
+          "displayAt": 6
         },
         {
           "de": "DEM VORBETER,",
@@ -22954,7 +23144,8 @@
         {
           "de": "SO IST DIES",
           "he": [],
-          "note": "Das Deutsche formuliert den hebräischen nominalen Nachsatz mit demonstrativem Subjekt und Kopula."
+          "note": "Das Deutsche formuliert den hebräischen nominalen Nachsatz mit demonstrativem Subjekt und Kopula.",
+          "displayAt": 9
         },
         {
           "de": "EIN",
@@ -23043,7 +23234,8 @@
         {
           "de": "WENN ER",
           "he": [],
-          "note": "Das Deutsche gliedert die beiden Partizipien in einen Temporalsatz und das gewohnheitsmäßige Sagen auf."
+          "note": "Das Deutsche gliedert die beiden Partizipien in einen Temporalsatz und das gewohnheitsmäßige Sagen auf.",
+          "displayAt": 23
         },
         {
           "de": "FÜR",
@@ -23133,7 +23325,8 @@
         {
           "de": "DIES?",
           "he": [],
-          "note": "Ein ausdrückliches Demonstrativobjekt fehlt neben יודע."
+          "note": "Ein ausdrückliches Demonstrativobjekt fehlt neben יודע.",
+          "displayAt": 35
         },
         {
           "de": "ER ERWIDERTE:",
@@ -23174,7 +23367,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 42
         },
         {
           "de": "WEISS",
@@ -23224,7 +23418,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort."
+          "note": "„So“ kennzeichnet den Nachsatz der Bedingung ohne selbständiges Kaufmann-Wort.",
+          "displayAt": 48
         },
         {
           "de": "WEISS",
@@ -23711,7 +23906,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 9
         },
         {
           "de": "die",
@@ -23781,7 +23977,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 19
         },
         {
           "de": "die Frucht",
@@ -23836,7 +24033,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 27
         },
         {
           "de": "die Frucht",
@@ -23903,7 +24101,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 37
         },
         {
           "de": "Speise",
@@ -23963,7 +24162,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 45
         },
         {
           "de": "Frucht",
@@ -24012,7 +24212,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 52
         },
         {
           "de": "allerlei",
@@ -24692,7 +24893,8 @@
         {
           "de": "[MAN SPRECHE]",
           "he": [],
-          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung."
+          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung.",
+          "displayAt": 52
         },
         {
           "de": "‘DER",
@@ -24951,7 +25153,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 4
         },
         {
           "de": "die Frucht",
@@ -24986,7 +25189,8 @@
         {
           "de": "wer",
           "he": [],
-          "note": "Die deutsche Parallelklausel wiederholt das unbestimmte Subjekt."
+          "note": "Die deutsche Parallelklausel wiederholt das unbestimmte Subjekt.",
+          "displayAt": 8
         },
         {
           "de": "dagegen über",
@@ -25011,7 +25215,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen."
+          "note": "Die deutsche Anrede in der zweiten Person ergänzt „du“. Das hebräische Partizip nennt den Schöpfer ohne Personalpronomen.",
+          "displayAt": 11
         },
         {
           "de": "die",
@@ -25037,7 +25242,8 @@
         {
           "de": "gesprochen,",
           "he": [],
-          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung."
+          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung.",
+          "displayAt": 11
         },
         {
           "de": "genügt",
@@ -25343,7 +25549,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 7
         },
         {
           "de": "HAT ER SEINER PFLICHT GENÜGT;",
@@ -25354,7 +25561,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel."
+          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel.",
+          "displayAt": 8
         },
         {
           "de": "ÜBER",
@@ -25400,7 +25608,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 14
         },
         {
           "de": "HAT ER SEINER PFLICHT",
@@ -25822,7 +26031,8 @@
         {
           "de": "Über Milch, über Käse, über Eier, spricht man: »Schehakol«.",
           "he": [],
-          "note": "Zusätzliche Reihe mit Milch, Käse und Eiern samt Sprechformel. Nach der zweiten Formel folgt in den Transkriptionen von Kaufmann, Parma und Cambridge unmittelbar Jehudas Ausspruch."
+          "note": "Zusätzliche Reihe mit Milch, Käse und Eiern samt Sprechformel. Nach der zweiten Formel folgt in den Transkriptionen von Kaufmann, Parma und Cambridge unmittelbar Jehudas Ausspruch.",
+          "displayAt": null
         },
         {
           "de": "R.",
@@ -26503,7 +26713,8 @@
         {
           "de": "Wer",
           "he": [],
-          "note": "Der deutsche Relativsatz führt den Handelnden als Subjekt ein. Bei Kaufmann sind zunächst die vor ihm befindlichen Arten Subjekt."
+          "note": "Der deutsche Relativsatz führt den Handelnden als Subjekt ein. Bei Kaufmann sind zunächst die vor ihm befindlichen Arten Subjekt.",
+          "displayAt": 0
         },
         {
           "de": "mehrere",
@@ -26544,7 +26755,8 @@
         {
           "de": "wie",
           "he": [],
-          "note": "Die deutsche Einleitung macht die im Hebräischen durch Nebeneinanderstellung ausgedrückte Einbettung des Lehrerspruchs ausdrücklich."
+          "note": "Die deutsche Einleitung macht die im Hebräischen durch Nebeneinanderstellung ausgedrückte Einbettung des Lehrerspruchs ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "R.",
@@ -26599,7 +26811,8 @@
         {
           "de": "eine",
           "he": [],
-          "note": "Das deutsche „eine“ nennt die aus den vorhandenen Arten ausgewählte Möglichkeit ausdrücklich. Im Hebräischen folgt auf יש die Angabe ממין שבעה ohne eigenes Zahlwort für eins."
+          "note": "Das deutsche „eine“ nennt die aus den vorhandenen Arten ausgewählte Möglichkeit ausdrücklich. Im Hebräischen folgt auf יש die Angabe ממין שבעה ohne eigenes Zahlwort für eins.",
+          "displayAt": 12
         },
         {
           "de": "ist,",
@@ -26840,7 +27053,8 @@
         {
           "de": "WER",
           "he": [],
-          "note": "Der deutsche Relativsatz führt den Handelnden als Subjekt ein. Bei Kaufmann sind zunächst die vor ihm befindlichen Arten Subjekt."
+          "note": "Der deutsche Relativsatz führt den Handelnden als Subjekt ein. Bei Kaufmann sind zunächst die vor ihm befindlichen Arten Subjekt.",
+          "displayAt": 0
         },
         {
           "de": "MEHRERE",
@@ -26881,7 +27095,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Die deutsche Einleitung macht die im Hebräischen durch Nebeneinanderstellung ausgedrückte Einbettung des Lehrerspruchs ausdrücklich."
+          "note": "Die deutsche Einleitung macht die im Hebräischen durch Nebeneinanderstellung ausgedrückte Einbettung des Lehrerspruchs ausdrücklich.",
+          "displayAt": 8
         },
         {
           "de": "R.",
@@ -26918,7 +27133,8 @@
         {
           "de": "EINE",
           "he": [],
-          "note": "Das deutsche „eine“ nennt die aus den vorhandenen Arten ausgewählte Möglichkeit ausdrücklich. Im Hebräischen folgt auf יש die Angabe ממין שבעה ohne eigenes Zahlwort für eins."
+          "note": "Das deutsche „eine“ nennt die aus den vorhandenen Arten ausgewählte Möglichkeit ausdrücklich. Im Hebräischen folgt auf יש die Angabe ממין שבעה ohne eigenes Zahlwort für eins.",
+          "displayAt": 12
         },
         {
           "de": "VON DEN",
@@ -27299,7 +27515,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 5
         },
         {
           "de": "befreit man",
@@ -27310,7 +27527,8 @@
         {
           "de": "dadurch",
           "he": [],
-          "note": "Der Übersetzer verweist ausdrücklich auf die Wirkung des ersten Segens."
+          "note": "Der Übersetzer verweist ausdrücklich auf die Wirkung des ersten Segens.",
+          "displayAt": 5
         },
         {
           "de": "den Wein",
@@ -27369,7 +27587,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 15
         },
         {
           "de": "befreit man",
@@ -27416,7 +27635,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 23
         },
         {
           "de": "befreit man",
@@ -27435,7 +27655,8 @@
         {
           "de": "(spricht man dagegen den Segen)",
           "he": [],
-          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung."
+          "note": "Das Deutsche ergänzt die im parallelen Satz vorausgesetzte Segenshandlung.",
+          "displayAt": 27
         },
         {
           "de": "über",
@@ -27452,7 +27673,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 29
         },
         {
           "de": "befreit man",
@@ -27831,7 +28053,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 5
         },
         {
           "de": "ENTHEBT ER",
@@ -27896,7 +28119,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 15
         },
         {
           "de": "ENTHEBT ER",
@@ -27949,7 +28173,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 23
         },
         {
           "de": "ENTHEBT ER",
@@ -27968,7 +28193,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel."
+          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel.",
+          "displayAt": 27
         },
         {
           "de": "ÜBER",
@@ -27985,7 +28211,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 29
         },
         {
           "de": "ENTHEBT ER",
@@ -28306,17 +28533,20 @@
         {
           "de": "Mehrere",
           "he": [],
-          "note": "Das Deutsche macht die Mehrzahl der Sitzenden als Personenangabe ausdrücklich. Kaufmann hat nur eine Verbform im Plural."
+          "note": "Das Deutsche macht die Mehrzahl der Sitzenden als Personenangabe ausdrücklich. Kaufmann hat nur eine Verbform im Plural.",
+          "displayAt": 1
         },
         {
           "de": "zu essen,",
           "he": [],
-          "note": "Der Zweck des Zusammensitzens ist aus der Mahlzeit erschlossen."
+          "note": "Der Zweck des Zusammensitzens ist aus der Mahlzeit erschlossen.",
+          "displayAt": 1
         },
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 5
         },
         {
           "de": "spricht",
@@ -28354,7 +28584,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Die deutsche Gegenüberstellung von Sitzen und Lagern erhält hier eine ausdrückliche Konjunktion."
+          "note": "Die deutsche Gegenüberstellung von Sitzen und Lagern erhält hier eine ausdrückliche Konjunktion.",
+          "displayAt": 7
         },
         {
           "de": "herum,",
@@ -28365,7 +28596,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 9
         },
         {
           "de": "spricht ihn",
@@ -28425,7 +28657,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 19
         },
         {
           "de": "spricht",
@@ -28457,7 +28690,8 @@
         {
           "de": "geschieht dies aber",
           "he": [],
-          "note": "Die deutsche Einleitung führt den zweiten Zeitpunkt als ausdrücklichen Gegenfall ein. Hebräisch folgt unmittelbar „nach der Mahlzeit“."
+          "note": "Die deutsche Einleitung führt den zweiten Zeitpunkt als ausdrücklichen Gegenfall ein. Hebräisch folgt unmittelbar „nach der Mahlzeit“.",
+          "displayAt": 21
         },
         {
           "de": "nach",
@@ -28498,7 +28732,8 @@
         {
           "de": "derselbe",
           "he": [],
-          "note": "Die Übersetzung führt die Identität des Sprechenden aus. ואומ׳ setzt das Subjekt des vorangehenden Satzes voraus."
+          "note": "Die Übersetzung führt die Identität des Sprechenden aus. ואומ׳ setzt das Subjekt des vorangehenden Satzes voraus.",
+          "displayAt": 26
         },
         {
           "de": "spricht",
@@ -28509,7 +28744,8 @@
         {
           "de": "ihn",
           "he": [],
-          "note": "Bei „spricht ihn“ nennt die Übersetzung den vorherigen Segen nochmals als Objekt. Bei Kaufmann steht hier ואומ׳ ohne Objektsuffix."
+          "note": "Bei „spricht ihn“ nennt die Übersetzung den vorherigen Segen nochmals als Objekt. Bei Kaufmann steht hier ואומ׳ ohne Objektsuffix.",
+          "displayAt": 26
         },
         {
           "de": "über",
@@ -28833,12 +29069,14 @@
         {
           "de": "[BEI TISCH],",
           "he": [],
-          "note": "Die Tischsituation ist ein eingeklammerter Kontextzusatz zu „saßen“."
+          "note": "Die Tischsituation ist ein eingeklammerter Kontextzusatz zu „saßen“.",
+          "displayAt": 1
         },
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 5
         },
         {
           "de": "SPRECHE",
@@ -28876,7 +29114,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 9
         },
         {
           "de": "SPRECHE",
@@ -28942,7 +29181,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 19
         },
         {
           "de": "SPRECHE",
@@ -28974,7 +29214,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel."
+          "note": "Die deutsche Satzfügung macht die Bedingung ausdrücklich. Vor dem hebräischen Hauptsatz steht keine eigene Bedingungspartikel.",
+          "displayAt": 21
         },
         {
           "de": "NACH",
@@ -28991,7 +29232,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 24
         },
         {
           "de": "SPRECHE",
@@ -29014,7 +29256,8 @@
         {
           "de": "DERSELBE",
           "he": [],
-          "note": "Das Subjekt von ואומ׳ ist aus dem Vordersatz zu erschließen. „Derselbe“ macht die Identität ausdrücklich."
+          "note": "Das Subjekt von ואומ׳ ist aus dem Vordersatz zu erschließen. „Derselbe“ macht die Identität ausdrücklich.",
+          "displayAt": 26
         },
         {
           "de": "SPRECHE",
@@ -29333,7 +29576,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 6
         },
         {
           "de": "spricht man den Segen",
@@ -29374,7 +29618,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die deutsche Kopula verbindet „das Brod“ mit „Nebensache“. Kaufmann hat einen Nominalsatz."
+          "note": "Die deutsche Kopula verbindet „das Brod“ mit „Nebensache“. Kaufmann hat einen Nominalsatz.",
+          "displayAt": 13
         },
         {
           "de": "dabei",
@@ -29385,7 +29630,8 @@
         {
           "de": "nur",
           "he": [],
-          "note": "„Nur“ verstärkt den untergeordneten Rang der Beigabe."
+          "note": "„Nur“ verstärkt den untergeordneten Rang der Beigabe.",
+          "displayAt": 13
         },
         {
           "de": "Nebensache.",
@@ -29402,7 +29648,8 @@
         {
           "de": "ist",
           "he": [],
-          "note": "Die Kopula macht die hebräische nominale Wendung זה הכלל zum deutschen Satz."
+          "note": "Die Kopula macht die hebräische nominale Wendung זה הכלל zum deutschen Satz.",
+          "displayAt": 16
         },
         {
           "de": "die",
@@ -29413,7 +29660,8 @@
         {
           "de": "allgemeine",
           "he": [],
-          "note": "Der allgemeine Geltungsbereich der Regel wird durch das deutsche Adjektiv ausdrücklich gemacht."
+          "note": "Der allgemeine Geltungsbereich der Regel wird durch das deutsche Adjektiv ausdrücklich gemacht.",
+          "displayAt": 16
         },
         {
           "de": "Regel:",
@@ -29436,7 +29684,8 @@
         {
           "de": "da",
           "he": [],
-          "note": "Die deutsche Existenzformulierung fügt „da“ hinzu."
+          "note": "Die deutsche Existenzformulierung fügt „da“ hinzu.",
+          "displayAt": 18
         },
         {
           "de": "ist",
@@ -29722,7 +29971,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 6
         },
         {
           "de": "SPRECHE ER DEN SEGEN",
@@ -29763,7 +30013,8 @@
         {
           "de": "IST",
           "he": [],
-          "note": "Im hebräischen Nominalsatz steht keine eigene Kopula."
+          "note": "Im hebräischen Nominalsatz steht keine eigene Kopula.",
+          "displayAt": 13
         },
         {
           "de": "EINE ZUKOST.",
@@ -29786,7 +30037,8 @@
         {
           "de": "IST:",
           "he": [],
-          "note": "In זה הכלל steht kein ausdrückliches Kopulaverb."
+          "note": "In זה הכלל steht kein ausdrückliches Kopulaverb.",
+          "displayAt": 16
         },
         {
           "de": "BEI",
@@ -30194,7 +30446,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 4
         },
         {
           "de": "spricht er",
@@ -30214,7 +30467,8 @@
         {
           "de": "die",
           "he": [],
-          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Kaufmann hat die artikellose Zahlverbindung שלוש ברכות."
+          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Kaufmann hat die artikellose Zahlverbindung שלוש ברכות.",
+          "displayAt": 6
         },
         {
           "de": "drei",
@@ -30229,7 +30483,13 @@
           ]
         },
         {
-          "de": "Dies ist die Meinung",
+          "de": "Dies ist",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Einleitung nimmt den vorigen Ausspruch auf. Die Zuschreibung beginnt in Kaufmann mit „Worte des …“."
+        },
+        {
+          "de": "die Meinung",
           "he": [
             8
           ]
@@ -30273,7 +30533,8 @@
         {
           "de": "der den Inhalt von den dreien hat.",
           "he": [],
-          "note": "Zusätzlicher Wortlaut gegenüber Kaufmann und Parma, die nur ברכה אחת („ein Segensspruch“) bieten. Die Cambridge-Transkription liest anschließend □ עין שלש mit einer Lücke. Die deutschen Wörter erläutern die Fassung „aus den dreien“ und haben keinen Wortanker im Kaufmann-Text."
+          "note": "Zusätzlicher Wortlaut gegenüber Kaufmann und Parma, die nur ברכה אחת („ein Segensspruch“) bieten. Die Cambridge-Transkription liest anschließend □ עין שלש mit einer Lücke. Die deutschen Wörter erläutern die Fassung „aus den dreien“ und haben keinen Wortanker im Kaufmann-Text.",
+          "displayAt": 13
         },
         {
           "de": "R.",
@@ -30428,7 +30689,8 @@
         {
           "de": "(Gepriesen sei)",
           "he": [],
-          "note": "Die Klammer ergänzt den sonst üblichen Anfang eines Segens. Der zitierte hebräische Ausspruch beginnt bei בורא."
+          "note": "Die Klammer ergänzt den sonst üblichen Anfang eines Segens. Der zitierte hebräische Ausspruch beginnt bei בורא.",
+          "displayAt": 38
         },
         {
           "de": "der",
@@ -30463,7 +30725,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die Abkürzung zeigt eine fortgesetzte Formel an. Der hebräische Abschnitt endet mit וחסרונן."
+          "note": "Die Abkürzung zeigt eine fortgesetzte Formel an. Der hebräische Abschnitt endet mit וחסרונן.",
+          "displayAt": 41
         }
       ],
       "unrenderedHebrew": [
@@ -30834,7 +31097,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht."
+          "note": "„So“ kennzeichnet im Deutschen die Folge der vorangehenden Bedingung. Ein eigenes Folgewort steht hier im Hebräischen nicht.",
+          "displayAt": 4
         },
         {
           "de": "SPRECHE ER",
@@ -30854,7 +31118,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Kaufmann hat die artikellose Zahlverbindung שלוש ברכות."
+          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Kaufmann hat die artikellose Zahlverbindung שלוש ברכות.",
+          "displayAt": 6
         },
         {
           "de": "DREI",
@@ -30912,7 +31177,8 @@
         {
           "de": "AUS DEN DREI GEZOGENEN",
           "he": [],
-          "note": "Zusätzlicher Wortlaut gegenüber Kaufmann und Parma, die nur ברכה אחת („ein Segensspruch“) bieten. Die Cambridge-Transkription liest anschließend □ עין שלש mit einer Lücke. Die deutschen Wörter erläutern die Fassung „aus den dreien“ und haben keinen Wortanker im Kaufmann-Text."
+          "note": "Zusätzlicher Wortlaut gegenüber Kaufmann und Parma, die nur ברכה אחת („ein Segensspruch“) bieten. Die Cambridge-Transkription liest anschließend □ עין שלש mit einer Lücke. Die deutschen Wörter erläutern die Fassung „aus den dreien“ und haben keinen Wortanker im Kaufmann-Text.",
+          "displayAt": 13
         },
         {
           "de": "SEGENSSPRUCH;",
@@ -30977,7 +31243,8 @@
         {
           "de": "IST,",
           "he": [],
-          "note": "Die Kopula ist in der hebräischen Nominalfügung והוא מזונו implizit."
+          "note": "Die Kopula ist in der hebräischen Nominalfügung והוא מזונו implizit.",
+          "displayAt": 22
         },
         {
           "de": "SPRECHE ER",
@@ -30988,7 +31255,8 @@
         {
           "de": "DIE",
           "he": [],
-          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Im Hebräischen steht eine artikellose Zahlverbindung."
+          "note": "Der deutsche Artikel bestimmt die Gruppe der drei Segenssprüche. Im Hebräischen steht eine artikellose Zahlverbindung.",
+          "displayAt": 25
         },
         {
           "de": "DREI",
@@ -31037,7 +31305,8 @@
         {
           "de": "[DEN SEGEN]",
           "he": [],
-          "note": "In den eckigen Klammern benennt Goldschmidt die Art des folgenden Spruches."
+          "note": "In den eckigen Klammern benennt Goldschmidt die Art des folgenden Spruches.",
+          "displayAt": 31
         },
         {
           "de": "‘ALLES",
@@ -31483,7 +31752,8 @@
         {
           "de": "(einander zum Tischsegensspruch nach der Mahlzeit aufzufordern).",
           "he": [],
-          "note": "Die Klammer erläutert den zuvor genannten Ritualnamen."
+          "note": "Die Klammer erläutert den zuvor genannten Ritualnamen.",
+          "displayAt": 4
         },
         {
           "de": "Wenn Einer",
@@ -31560,7 +31830,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Die Liste fährt bei Kaufmann unmittelbar mit dem Aufwärter fort."
+          "note": "Die Liste fährt bei Kaufmann unmittelbar mit dem Aufwärter fort.",
+          "displayAt": 15
         },
         {
           "de": "wenn",
@@ -31596,7 +31867,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt die folgende Person als Bedingung ein."
+          "note": "Die Ausgabe führt die folgende Person als Bedingung ein.",
+          "displayAt": 18
         },
         {
           "de": "ein Samaritaner",
@@ -31607,7 +31879,8 @@
         {
           "de": "dabei ist,",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Aussage über die Anwesenheit des Samaritaners."
+          "note": "Die Ausgabe ergänzt eine Aussage über die Anwesenheit des Samaritaners.",
+          "displayAt": 18
         },
         {
           "de": "spricht man die Simun-Formel.",
@@ -31720,7 +31993,8 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Die Liste fährt bei Kaufmann unmittelbar mit dem Aufwärter fort."
+          "note": "Die Liste fährt bei Kaufmann unmittelbar mit dem Aufwärter fort.",
+          "displayAt": 34
         },
         {
           "de": "mit",
@@ -32243,7 +32517,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Die Ausgabe gliedert die Aufzählung durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe gliedert die Aufzählung durch ein zusätzliches Adverb.",
+          "displayAt": 15
         },
         {
           "de": "DER TISCHDIENER,",
@@ -32381,7 +32656,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Die Ausgabe gliedert die Aufzählung durch ein zusätzliches Adverb."
+          "note": "Die Ausgabe gliedert die Aufzählung durch ein zusätzliches Adverb.",
+          "displayAt": 34
         },
         {
           "de": "DER TISCHDIENER,",
@@ -32642,7 +32918,8 @@
         {
           "de": "(Speise)",
           "he": [],
-          "note": "Die Ausgabe nennt ausdrücklich den Gegenstand der Mengenfrage."
+          "note": "Die Ausgabe nennt ausdrücklich den Gegenstand der Mengenfrage.",
+          "displayAt": 7
         },
         {
           "de": "ist es erforderlich?",
@@ -32884,7 +33161,8 @@
         {
           "de": "[MUSS MAN GEGESSEN HABEN],",
           "he": [],
-          "note": "Goldschmidt ergänzt in Klammern das Essen, auf dessen Mindestmaß die Frage zielt."
+          "note": "Goldschmidt ergänzt in Klammern das Essen, auf dessen Mindestmaß die Frage zielt.",
+          "displayAt": 7
         },
         {
           "de": "UM ZUM GEMEINSAMEN TISCHSEGEN MITGERECHNET ZU WERDEN?",
@@ -33715,12 +33993,14 @@
         {
           "de": "(für die Speisen,",
           "he": [],
-          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker."
+          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker.",
+          "displayAt": 4
         },
         {
           "de": "die wir genossen)!",
           "he": [],
-          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker."
+          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker.",
+          "displayAt": 4
         },
         {
           "de": "Sind drei",
@@ -33737,7 +34017,8 @@
         {
           "de": "(der spricht),",
           "he": [],
-          "note": "Die deutsche Einladung spezifiziert, wer spricht; die hebräische Wendung zählt nur den zusätzlichen Teilnehmer."
+          "note": "Die deutsche Einladung spezifiziert, wer spricht; die hebräische Wendung zählt nur den zusätzlichen Teilnehmer.",
+          "displayAt": 6
         },
         {
           "de": "so sagt er:",
@@ -33754,7 +34035,8 @@
         {
           "de": "(u. s. w.)",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 8
         },
         {
           "de": "Bei Zehn",
@@ -33789,7 +34071,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 11
         },
         {
           "de": "Sind Zehn",
@@ -33818,7 +34101,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 16
         },
         {
           "de": "(Es ist gleichviel ob",
@@ -33854,7 +34138,8 @@
         {
           "de": "anwesend sind.",
           "he": [],
-          "note": "Die Ausgabe ergänzt ausdrücklich die Anwesenheit der gezählten Teilnehmer."
+          "note": "Die Ausgabe ergänzt ausdrücklich die Anwesenheit der gezählten Teilnehmer.",
+          "displayAt": 21
         },
         {
           "de": "—",
@@ -33899,7 +34184,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 24
         },
         {
           "de": "Sind Hundert",
@@ -33931,7 +34217,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 30
         },
         {
           "de": "Bei Tausend",
@@ -33978,7 +34265,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 37
         },
         {
           "de": "Sind Tausend",
@@ -34007,7 +34295,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 41
         },
         {
           "de": "Bei Zehntausend",
@@ -34060,12 +34349,14 @@
         {
           "de": "der zwischen den Cherubim thront",
           "he": [],
-          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker."
+          "note": "Deutsche Ausformulierung der Formel, an dieser Kaufmann-Position nicht vorhanden; kein Wortanker.",
+          "displayAt": 50
         },
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 50
         },
         {
           "de": "Sind Zehntausend",
@@ -34094,7 +34385,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter."
+          "note": "Die deutsche Ausgabe verweist mit „u. s. w.“ auf den weiteren Wortlaut; Kaufmann gibt an dieser Stelle nur die Anfangswörter.",
+          "displayAt": 54
         },
         {
           "de": "Nach der Weise,",
@@ -34129,7 +34421,8 @@
         {
           "de": "(Z. B.:)",
           "he": [],
-          "note": "Die Ausgabe kennzeichnet die folgende Antwort ausdrücklich als Beispiel."
+          "note": "Die Ausgabe kennzeichnet die folgende Antwort ausdrücklich als Beispiel.",
+          "displayAt": 61
         },
         {
           "de": "Gepriesen sei",
@@ -34182,7 +34475,8 @@
         {
           "de": "zwischen",
           "he": [],
-          "note": "Das deutsche räumliche Bild präzisiert, wo der Thronende sitzt. In der Kaufmann-Folge יושב הכרובים steht dafür keine ausdrückliche Präposition."
+          "note": "Das deutsche räumliche Bild präzisiert, wo der Thronende sitzt. In der Kaufmann-Folge יושב הכרובים steht dafür keine ausdrückliche Präposition.",
+          "displayAt": 69
         },
         {
           "de": "den Cherubim",
@@ -34287,7 +34581,8 @@
         {
           "de": "(Psalm 68, 27):",
           "he": [],
-          "note": "Quellenangabe zum Schriftzitat."
+          "note": "Quellenangabe zum Schriftzitat.",
+          "displayAt": 82
         },
         {
           "de": "In Versammlungen",
@@ -34316,7 +34611,8 @@
         {
           "de": "ihr",
           "he": [],
-          "note": "Die Ausgabe fügt zur Anrede ein Pronomen hinzu."
+          "note": "Die Ausgabe fügt zur Anrede ein Pronomen hinzu.",
+          "displayAt": 87
         },
         {
           "de": "vom Ursprunge",
@@ -34337,7 +34633,8 @@
         {
           "de": "Allein",
           "he": [],
-          "note": "Die Ausgabe führt Akibas abweichende Meinung mit einem ausdrücklichen Gegensatz ein."
+          "note": "Die Ausgabe führt Akibas abweichende Meinung mit einem ausdrücklichen Gegensatz ein.",
+          "displayAt": 89
         },
         {
           "de": "R.",
@@ -34392,7 +34689,8 @@
         {
           "de": "ihrer",
           "he": [],
-          "note": "Die deutsche Genitivkonstruktion ergänzt ein Pronomen für die gezählten Anwesenden."
+          "note": "Die deutsche Genitivkonstruktion ergänzt ein Pronomen für die gezählten Anwesenden.",
+          "displayAt": 97
         },
         {
           "de": "Viele",
@@ -34422,7 +34720,8 @@
         {
           "de": "(der Vorbeter):",
           "he": [],
-          "note": "Die Klammer bestimmt den Sprecher näher."
+          "note": "Die Klammer bestimmt den Sprecher näher.",
+          "displayAt": 100
         },
         {
           "de": "Preiset",
@@ -35505,17 +35804,20 @@
         {
           "de": "DER ÜBER DEN KHERUBIM THRONT,",
           "he": [],
-          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert."
+          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert.",
+          "displayAt": 50
         },
         {
           "de": "FÜR DIE SPEISE,",
           "he": [],
-          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert."
+          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert.",
+          "displayAt": 44
         },
         {
           "de": "DIE WIR GEGESSEN HABEN,",
           "he": [],
-          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert."
+          "note": "Erste Instanz ist eine deutsche Formelexpansion ohne entsprechende Kaufmann-Wörter in der Einladung; zweite Antwortinstanz separat korrekt verankert.",
+          "displayAt": 44
         },
         {
           "de": "PREISEN.",
@@ -35628,7 +35930,8 @@
         {
           "de": "ÜBER",
           "he": [],
-          "note": "Das deutsche räumliche Bild präzisiert, wo der Thronende sitzt. In der Kaufmann-Folge יושב הכרובים steht dafür keine ausdrückliche Präposition."
+          "note": "Das deutsche räumliche Bild präzisiert, wo der Thronende sitzt. In der Kaufmann-Folge יושב הכרובים steht dafür keine ausdrückliche Präposition.",
+          "displayAt": 68
         },
         {
           "de": "DEN KHERUBIM",
@@ -35750,7 +36053,8 @@
         {
           "de": "ihr",
           "he": [],
-          "note": "Die deutsche Ausgabe macht die Angeredeten ausdrücklich."
+          "note": "Die deutsche Ausgabe macht die Angeredeten ausdrücklich.",
+          "displayAt": 87
         },
         {
           "de": "am",
@@ -35857,7 +36161,8 @@
         {
           "de": "STETS:",
           "he": [],
-          "note": "Goldschmidt macht mit „stets“ die Gleichheit beider Fälle ausdrücklich."
+          "note": "Goldschmidt macht mit „stets“ die Gleichheit beider Fälle ausdrücklich.",
+          "displayAt": 100
         },
         {
           "de": "PREISET",
@@ -36139,7 +36444,8 @@
         {
           "de": "vor dem Simun)",
           "he": [],
-          "note": "Die Ausgabe spezifiziert den Zeitpunkt der Trennung."
+          "note": "Die Ausgabe spezifiziert den Zeitpunkt der Trennung.",
+          "displayAt": 5
         },
         {
           "de": "zu teilen,",
@@ -36186,7 +36492,8 @@
         {
           "de": "und so",
           "he": [],
-          "note": "„Und so“ führt im Deutschen die Obergrenze als Fortsetzung ein; Kaufmann schließt sie mit עד an."
+          "note": "„Und so“ führt im Deutschen die Obergrenze als Fortsetzung ein; Kaufmann schließt sie mit עד an.",
+          "displayAt": 12
         },
         {
           "de": "bis",
@@ -36850,7 +37157,8 @@
         {
           "de": "können,",
           "he": [],
-          "note": "„Können“ deutet die Sichtbarkeit als Voraussetzung aus; das hebräische Partizip sagt unmittelbar „sehen“."
+          "note": "„Können“ deutet die Sichtbarkeit als Voraussetzung aus; das hebräische Partizip sagt unmittelbar „sehen“.",
+          "displayAt": 8
         },
         {
           "de": "verbinden sich",
@@ -36873,7 +37181,8 @@
         {
           "de": "dies",
           "he": [],
-          "note": "Die deutsche Fassung erweitert das kurze לאו zu „dies nicht der Fall ist“."
+          "note": "Die deutsche Fassung erweitert das kurze לאו zu „dies nicht der Fall ist“.",
+          "displayAt": 17
         },
         {
           "de": "nicht",
@@ -36884,12 +37193,14 @@
         {
           "de": "der Fall ist,",
           "he": [],
-          "note": "Die deutsche Fassung erweitert das kurze לאו zu „dies nicht der Fall ist“."
+          "note": "Die deutsche Fassung erweitert das kurze לאו zu „dies nicht der Fall ist“.",
+          "displayAt": 17
         },
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "spricht",
@@ -36992,10 +37303,17 @@
           ]
         },
         {
-          "de": "so sagt",
+          "de": "so",
+          "he": [],
+          "displayAt": 32,
+          "note": "Das deutsche „so“ verweist auf den vorangegangenen Rechtssatz und eröffnet die Zuschreibung an den Sprecher."
+        },
+        {
+          "de": "sagt",
           "he": [
             32
-          ]
+          ],
+          "note": "Die deutsche Ausgabe formuliert die nominale Zuschreibung „Worte des …“ als Verb."
         },
         {
           "de": "R.",
@@ -37030,7 +37348,8 @@
         {
           "de": "(auch ohne dies)",
           "he": [],
-          "note": "Die Klammer ergänzt die Folgerung aus der Gegenmeinung der Weisen."
+          "note": "Die Klammer ergänzt die Folgerung aus der Gegenmeinung der Weisen.",
+          "displayAt": 37
         },
         {
           "de": "den Segen sprechen.",
@@ -37418,7 +37737,8 @@
         {
           "de": "KÖNNEN;",
           "he": [],
-          "note": "„Können“ deutet die Sichtbarkeit als Voraussetzung aus; das hebräische Partizip sagt unmittelbar „sehen“."
+          "note": "„Können“ deutet die Sichtbarkeit als Voraussetzung aus; das hebräische Partizip sagt unmittelbar „sehen“.",
+          "displayAt": 8
         },
         {
           "de": "WENN",
@@ -37429,7 +37749,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "אם wird durch „wenn“ wiedergegeben; das adversative „aber“ setzt die Ausgabe hinzu."
+          "note": "אם wird durch „wenn“ wiedergegeben; das adversative „aber“ setzt die Ausgabe hinzu.",
+          "displayAt": 16
         },
         {
           "de": "NICHT,",
@@ -37440,7 +37761,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 19
         },
         {
           "de": "SPRECHEN",
@@ -37589,7 +37911,8 @@
         {
           "de": "WOHL.",
           "he": [],
-          "note": "Die Ausgabe hebt die bejahende Gegenmeinung mit „wohl“ hervor."
+          "note": "Die Ausgabe hebt die bejahende Gegenmeinung mit „wohl“ hervor.",
+          "displayAt": 37
         }
       ],
       "unrenderedHebrew": [
@@ -37856,12 +38179,14 @@
         {
           "de": "(an Feiertagen)",
           "he": [],
-          "note": "Die Klammer nennt den Anlass, den das Hebräische hier voraussetzt."
+          "note": "Die Klammer nennt den Anlass, den das Hebräische hier voraussetzt.",
+          "displayAt": 13
         },
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 11
         },
         {
           "de": "über",
@@ -37917,7 +38242,8 @@
         {
           "de": "Erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 23
         },
         {
           "de": "über",
@@ -38175,7 +38501,8 @@
         {
           "de": "BESTEHEN",
           "he": [],
-          "note": "„Bestehen“ ist ein deutsches Prädikat zur Wiedergabe der hebräischen Nominalkonstruktion."
+          "note": "„Bestehen“ ist ein deutsches Prädikat zur Wiedergabe der hebräischen Nominalkonstruktion.",
+          "displayAt": 2
         },
         {
           "de": "ZWISCHEN",
@@ -38240,7 +38567,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 11
         },
         {
           "de": "DEN SEGEN",
@@ -38251,7 +38579,8 @@
         {
           "de": "[ZUR WEIHE]",
           "he": [],
-          "note": "Die eingeklammerte Zweckangabe erläutert den Segen über den Tag."
+          "note": "Die eingeklammerte Zweckangabe erläutert den Segen über den Tag.",
+          "displayAt": 13
         },
         {
           "de": "DES TAGES,",
@@ -38312,7 +38641,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 22
         },
         {
           "de": "DEN SEGEN",
@@ -38349,7 +38679,8 @@
         {
           "de": "[ZUR WEIHE]",
           "he": [],
-          "note": "Die eingeklammerte Zweckangabe erläutert den Segen über den Tag."
+          "note": "Die eingeklammerte Zweckangabe erläutert den Segen über den Tag.",
+          "displayAt": 29
         },
         {
           "de": "DES TAGES.",
@@ -38534,7 +38865,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 3
         },
         {
           "de": "die Hände",
@@ -38596,7 +38928,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 13
         },
         {
           "de": "den Becher",
@@ -38814,7 +39147,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 3
         },
         {
           "de": "WASCHE MAN",
@@ -38875,7 +39209,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 13
         },
         {
           "de": "SCHENKE MAN",
@@ -39503,12 +39838,14 @@
         {
           "de": "(nach dem Essen)",
           "he": [],
-          "note": "Zeitangabe zum Kehren der Stube; die hebräische Anweisung beginnt unmittelbar mit dem Kehren."
+          "note": "Zeitangabe zum Kehren der Stube; die hebräische Anweisung beginnt unmittelbar mit dem Kehren.",
+          "displayAt": 3
         },
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 3
         },
         {
           "de": "die Stube,",
@@ -39570,7 +39907,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 13
         },
         {
           "de": "die Hände",
@@ -39801,7 +40139,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 3
         },
         {
           "de": "FEGE MAN",
@@ -39865,7 +40204,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 13
         },
         {
           "de": "WASCHE MAN",
@@ -40147,12 +40487,14 @@
         {
           "de": "Segen",
           "he": [],
-          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand."
+          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand.",
+          "displayAt": 3
         },
         {
           "de": "über",
           "he": [],
-          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand."
+          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand.",
+          "displayAt": 3
         },
         {
           "de": "Licht,",
@@ -40200,7 +40542,8 @@
         {
           "de": "über",
           "he": [],
-          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand."
+          "note": "Die Ausgabe setzt vor die hebräische Aufzählung ausdrücklich einen Segen bzw. dessen Gegenstand.",
+          "displayAt": 10
         },
         {
           "de": "Licht,",
@@ -40247,7 +40590,8 @@
         {
           "de": "(die Formel):",
           "he": [],
-          "note": "Die Klammer führt die folgenden Worte als zu sprechende Formel ein."
+          "note": "Die Klammer führt die folgenden Worte als zu sprechende Formel ein.",
+          "displayAt": 16
         },
         {
           "de": "Der",
@@ -40616,7 +40960,8 @@
         {
           "de": "[MAN SPRECHE]",
           "he": [],
-          "note": "Goldschmidt führt den Segenswortlaut mit einer ergänzten Sprechanweisung ein."
+          "note": "Goldschmidt führt den Segenswortlaut mit einer ergänzten Sprechanweisung ein.",
+          "displayAt": 17
         },
         {
           "de": "‘DASS ER",
@@ -41408,7 +41753,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Die Ausgabe verbindet die zweite Regel mit „auch“. Die Digital-Mishnah-Transkription zeigt vor אין ein gestrichenes ו; die gültige Wortfolge hat hier keine Konjunktion."
+          "note": "Die Ausgabe verbindet die zweite Regel mit „auch“. Die Digital-Mishnah-Transkription zeigt vor אין ein gestrichenes ו; die gültige Wortfolge hat hier keine Konjunktion.",
+          "displayAt": 26
         },
         {
           "de": "SPRECHE MAN",
@@ -42087,7 +42433,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der zitierten Lehrmeinung im eingeschobenen Nebensatz."
+          "note": "Deutscher Anschluss der zitierten Lehrmeinung im eingeschobenen Nebensatz.",
+          "displayAt": 7
         },
         {
           "de": "DIE SCHULE",
@@ -42189,7 +42536,8 @@
         {
           "de": "[NACHTRÄGLICH]",
           "he": [],
-          "note": "„Nachträglich“ benennt ausdrücklich die Situation des vergessenen Segens."
+          "note": "„Nachträglich“ benennt ausdrücklich die Situation des vergessenen Segens.",
+          "displayAt": 20
         },
         {
           "de": "SPRECHEN?",
@@ -42546,7 +42894,8 @@
         {
           "de": "(den Speisenden)",
           "he": [],
-          "note": "Die Klammer identifiziert den Personenkreis von להן."
+          "note": "Die Klammer identifiziert den Personenkreis von להן.",
+          "displayAt": 1
         },
         {
           "de": "Wein",
@@ -42594,7 +42943,8 @@
         {
           "de": "voll",
           "he": [],
-          "note": "Die Ausgabe beschreibt die Füllung des Bechers; im hebräischen Wortlaut ist nur von dem Becher die Rede."
+          "note": "Die Ausgabe beschreibt die Füllung des Bechers; im hebräischen Wortlaut ist nur von dem Becher die Rede.",
+          "displayAt": 9
         },
         {
           "de": "da,",
@@ -42698,7 +43048,8 @@
         {
           "de": "erst",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 25
         },
         {
           "de": "über",
@@ -43167,7 +43518,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Das deutsche Konditionalglied stellt die hebräische Situationsangabe als Bedingung dar."
+          "note": "Das deutsche Konditionalglied stellt die hebräische Situationsangabe als Bedingung dar.",
+          "displayAt": 0
         },
         {
           "de": "IHNEN",
@@ -43208,7 +43560,8 @@
         {
           "de": "SIE",
           "he": [],
-          "note": "Das Subjekt „sie“ wird für das deutsche Besitzverb aus den anfangs erwähnten Empfängern erschlossen. Kaufmann hat hier eine Orts- und Existenzaussage."
+          "note": "Das Subjekt „sie“ wird für das deutsche Besitzverb aus den anfangs erwähnten Empfängern erschlossen. Kaufmann hat hier eine Orts- und Existenzaussage.",
+          "displayAt": 5
         },
         {
           "de": "NUR",
@@ -43251,7 +43604,8 @@
         {
           "de": "WIE",
           "he": [],
-          "note": "Deutscher Anschluss der zitierten Lehrmeinung im eingeschobenen Nebensatz."
+          "note": "Deutscher Anschluss der zitierten Lehrmeinung im eingeschobenen Nebensatz.",
+          "displayAt": 12
         },
         {
           "de": "DIE SCHULE",
@@ -43274,7 +43628,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 13
         },
         {
           "de": "ÜBER",
@@ -43347,7 +43702,8 @@
         {
           "de": "ZUERST",
           "he": [],
-          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb."
+          "note": "Die Ausgabe macht den ersten Schritt der Reihenfolge ausdrücklich; vor diesem Glied steht in Kaufmann kein entsprechendes Adverb.",
+          "displayAt": 24
         },
         {
           "de": "DEN SEGEN",
@@ -43748,7 +44104,8 @@
         {
           "de": "das Volk",
           "he": [],
-          "note": "„Volk“ erläutert den Namen Israel."
+          "note": "„Volk“ erläutert den Namen Israel.",
+          "displayAt": 5
         },
         {
           "de": "Israel",
@@ -43825,7 +44182,8 @@
         {
           "de": "(Wer sieht)",
           "he": [],
-          "note": "Hoffmann wiederholt für den zweiten Fall das am Satzanfang ausgedrückte Sehen."
+          "note": "Hoffmann wiederholt für den zweiten Fall das am Satzanfang ausgedrückte Sehen.",
+          "displayAt": 13
         },
         {
           "de": "einen Ort,",
@@ -44131,7 +44489,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum deutschen konditionalen Satzanfang."
+          "note": "Korrelat zum deutschen konditionalen Satzanfang.",
+          "displayAt": 6
         },
         {
           "de": "SPRECHE ER:",
@@ -44190,7 +44549,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Goldschmidt eröffnet den elliptischen zweiten Fall noch einmal mit einer Bedingung."
+          "note": "Goldschmidt eröffnet den elliptischen zweiten Fall noch einmal mit einer Bedingung.",
+          "displayAt": 13
         },
         {
           "de": "EINEN ORT,",
@@ -44229,7 +44589,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Korrelat zum erneut eingeführten deutschen Bedingungssatz."
+          "note": "Korrelat zum erneut eingeführten deutschen Bedingungssatz.",
+          "displayAt": 18
         },
         {
           "de": "SPRECHE ER:",
@@ -44687,7 +45048,8 @@
         {
           "de": "und Allmacht",
           "he": [],
-          "note": "Zweites deutsches Substantiv zur Auslegung derselben Kraft; Kaufmann nennt nur כוחו."
+          "note": "Zweites deutsches Substantiv zur Auslegung derselben Kraft; Kaufmann nennt nur כוחו.",
+          "displayAt": 13
         },
         {
           "de": "die Welt",
@@ -44872,7 +45234,8 @@
         {
           "de": "Nämlich,",
           "he": [],
-          "note": "Deutscher Anschluss der zeitlichen Einschränkung."
+          "note": "Deutscher Anschluss der zeitlichen Einschränkung.",
+          "displayAt": 44
         },
         {
           "de": "wenn",
@@ -44913,7 +45276,8 @@
         {
           "de": "(befruchtenden)",
           "he": [],
-          "note": "Erläuterndes deutsches Adjektiv zum Regen."
+          "note": "Erläuterndes deutsches Adjektiv zum Regen.",
+          "displayAt": 49
         },
         {
           "de": "Regen,",
@@ -45516,7 +45880,8 @@
         {
           "de": "UND DESSEN MACHT",
           "he": [],
-          "note": "Goldschmidts zweite Formulierung wiederholt כוחו; Kaufmann hat nur ein Kraftwort."
+          "note": "Goldschmidts zweite Formulierung wiederholt כוחו; Kaufmann hat nur ein Kraftwort.",
+          "displayAt": 13
         },
         {
           "de": "DIE",
@@ -45527,7 +45892,8 @@
         {
           "de": "GANZE",
           "he": [],
-          "note": "„Ganz“ verdeutlicht die Reichweite der Aussage; im Kaufmann-Text steht vor עולם kein כל."
+          "note": "„Ganz“ verdeutlicht die Reichweite der Aussage; im Kaufmann-Text steht vor עולם kein כל.",
+          "displayAt": 15
         },
         {
           "de": "WELT",
@@ -45712,7 +46078,8 @@
         {
           "de": "DIES NUR,",
           "he": [],
-          "note": "Deutsche Verdeutlichung der Einschränkung „zur Zeit, da“."
+          "note": "Deutsche Verdeutlichung der Einschränkung „zur Zeit, da“.",
+          "displayAt": 44
         },
         {
           "de": "WENN",
@@ -46346,7 +46713,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz."
+          "note": "Deutsches Korrelat zum vorausgehenden Bedingungssatz.",
+          "displayAt": 6
         },
         {
           "de": "sagt man:",
@@ -46378,7 +46746,8 @@
         {
           "de": "u. s. w.",
           "he": [],
-          "note": "Quellseitige Abkürzung der nicht ausgeschriebenen Segensformel."
+          "note": "Quellseitige Abkürzung der nicht ausgeschriebenen Segensformel.",
+          "displayAt": 8
         },
         {
           "de": "—",
@@ -46420,7 +46789,8 @@
         {
           "de": "dessen",
           "he": [],
-          "note": "Der deutsche Rückverweis gehört zur erklärenden Rede von den Folgen."
+          "note": "Der deutsche Rückverweis gehört zur erklärenden Rede von den Folgen.",
+          "displayAt": 16
         },
         {
           "de": "gute",
@@ -46433,7 +46803,8 @@
         {
           "de": "Folgen,",
           "he": [],
-          "note": "Die zeitliche Deutung als Folgen wird im Deutschen hinzugefügt."
+          "note": "Die zeitliche Deutung als Folgen wird im Deutschen hinzugefügt.",
+          "displayAt": 16
         },
         {
           "de": "und über",
@@ -46465,7 +46836,8 @@
         {
           "de": "dessen",
           "he": [],
-          "note": "Der deutsche Possessivverweis erläutert das Verhältnis zum vorangehenden Guten."
+          "note": "Der deutsche Possessivverweis erläutert das Verhältnis zum vorangehenden Guten.",
+          "displayAt": 22
         },
         {
           "de": "üble",
@@ -46476,7 +46848,8 @@
         {
           "de": "Folgen.",
           "he": [],
-          "note": "Der übersetzte Text spricht ausdrücklich von Folgen, Kaufmann wiederholt nur „über das Böse“."
+          "note": "Der übersetzte Text spricht ausdrücklich von Folgen, Kaufmann wiederholt nur „über das Böse“.",
+          "displayAt": 22
         },
         {
           "de": "—",
@@ -46539,7 +46912,8 @@
         {
           "de": "Wenn Einer,",
           "he": [],
-          "note": "Hoffmann führt den im Beispiel Handelnden eigens ein."
+          "note": "Hoffmann führt den im Beispiel Handelnden eigens ein.",
+          "displayAt": 31
         },
         {
           "de": "dessen Frau",
@@ -46574,7 +46948,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Der Wille wird Gott zugeschrieben, ohne dass sein Name hier im hebräischen Satz steht."
+          "note": "Der Wille wird Gott zugeschrieben, ohne dass sein Name hier im hebräischen Satz steht.",
+          "displayAt": 35
         },
         {
           "de": "gefallen,",
@@ -46639,12 +47014,14 @@
         {
           "de": "Oder,",
           "he": [],
-          "note": "Hoffmann kündigt das zweite Beispiel ausdrücklich als Alternative an."
+          "note": "Hoffmann kündigt das zweite Beispiel ausdrücklich als Alternative an.",
+          "displayAt": 44
         },
         {
           "de": "es",
           "he": [],
-          "note": "Das Vorfeld-„es“ eröffnet die deutsche Erzählung mit nachgestelltem Subjekt „Jemand“."
+          "note": "Das Vorfeld-„es“ eröffnet die deutsche Erzählung mit nachgestelltem Subjekt „Jemand“.",
+          "displayAt": 44
         },
         {
           "de": "kommt",
@@ -46673,7 +47050,8 @@
         {
           "de": "grosses",
           "he": [],
-          "note": "Der hebräische Text bezeichnet einen Laut von Schreien; ein Größenadjektiv ist nicht ausgedrückt."
+          "note": "Der hebräische Text bezeichnet einen Laut von Schreien; ein Größenadjektiv ist nicht ausgedrückt.",
+          "displayAt": 48
         },
         {
           "de": "Geschrei",
@@ -46702,7 +47080,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Der deutsche Text nennt den im hebräischen Segenswunsch vorausgesetzten Gott ausdrücklich."
+          "note": "Der deutsche Text nennt den im hebräischen Segenswunsch vorausgesetzten Gott ausdrücklich.",
+          "displayAt": 52
         },
         {
           "de": "gefallen,",
@@ -47300,7 +47679,8 @@
         {
           "de": "LEBEN, BESTEHEN UND",
           "he": [],
-          "note": "Goldschmidt führt weitere Glieder der Segensformel an; Kaufmann nennt hier nur das Erreichen dieses Zeitpunkts."
+          "note": "Goldschmidt führt weitere Glieder der Segensformel an; Kaufmann nennt hier nur das Erreichen dieses Zeitpunkts.",
+          "displayAt": 8
         },
         {
           "de": "ZU",
@@ -47347,7 +47727,8 @@
         {
           "de": "DAS",
           "he": [],
-          "note": "Goldschmidt baut die Beziehungsangabe מעין zu einem deutschen Relativsatz aus."
+          "note": "Goldschmidt baut die Beziehungsangabe מעין zu einem deutschen Relativsatz aus.",
+          "displayAt": 14
         },
         {
           "de": "MIT",
@@ -47384,7 +47765,8 @@
         {
           "de": "DAS",
           "he": [],
-          "note": "Das deutsche Relativpronomen leitet die Umschreibung von מעין ein."
+          "note": "Das deutsche Relativpronomen leitet die Umschreibung von מעין ein.",
+          "displayAt": 20
         },
         {
           "de": "MIT",
@@ -47449,7 +47831,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die deutschen Bedingungen kennzeichnen den Beispielsatz ausdrücklich."
+          "note": "Die deutschen Bedingungen kennzeichnen den Beispielsatz ausdrücklich.",
+          "displayAt": 30
         },
         {
           "de": "SEINE FRAU",
@@ -47484,7 +47867,8 @@
         {
           "de": "[GOTT]",
           "he": [],
-          "note": "Der im Wunsch vorausgesetzte Adressat wird im Deutschen genannt."
+          "note": "Der im Wunsch vorausgesetzte Adressat wird im Deutschen genannt.",
+          "displayAt": 35
         },
         {
           "de": "WOHLGEFÄLLIG",
@@ -47555,7 +47939,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Deutsche konditionale Einleitung des zweiten Falles."
+          "note": "Deutsche konditionale Einleitung des zweiten Falles.",
+          "displayAt": 43
         },
         {
           "de": "ER SICH",
@@ -47623,7 +48008,8 @@
         {
           "de": "[GOTT]",
           "he": [],
-          "note": "Auch hier enthält der hebräische Wunsch keinen Gottesnamen."
+          "note": "Auch hier enthält der hebräische Wunsch keinen Gottesnamen.",
+          "displayAt": 52
         },
         {
           "de": "WOHLGEFÄLLIG",
@@ -47928,7 +48314,8 @@
         {
           "de": "Gebet",
           "he": [],
-          "note": "Das Bezugswort des bloßen Zahlworts אחת wird im Deutschen wiederholt."
+          "note": "Das Bezugswort des bloßen Zahlworts אחת wird im Deutschen wiederholt.",
+          "displayAt": 4
         },
         {
           "de": "beim Eintreten",
@@ -48013,7 +48400,8 @@
         {
           "de": "nämlich",
           "he": [],
-          "note": "Der Übersetzer kennzeichnet den Satz als Erklärung."
+          "note": "Der Übersetzer kennzeichnet den Satz als Erklärung.",
+          "displayAt": 17
         },
         {
           "de": "für das Vergangene",
@@ -49227,7 +49615,8 @@
         {
           "de": "Jedermann",
           "he": [],
-          "note": "Der allgemeine Träger der Pflicht wird genannt; bei Kaufmann beginnt der Satz unmittelbar mit חייב."
+          "note": "Der allgemeine Träger der Pflicht wird genannt; bei Kaufmann beginnt der Satz unmittelbar mit חייב.",
+          "displayAt": 0
         },
         {
           "de": "ist verpflichtet",
@@ -49256,7 +49645,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Der deutsche Text nennt den Empfänger des Dankes ausdrücklich."
+          "note": "Der deutsche Text nennt den Empfänger des Dankes ausdrücklich.",
+          "displayAt": 1
         },
         {
           "de": "zu danken,",
@@ -49285,7 +49675,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Auch beim zweiten Danken ergänzt die Übersetzung den Adressaten."
+          "note": "Auch beim zweiten Danken ergänzt die Übersetzung den Adressaten.",
+          "displayAt": 6
         },
         {
           "de": "dankt.",
@@ -49302,7 +49693,8 @@
         {
           "de": "(Dent. 6,5):",
           "he": [],
-          "note": "Buch-, Kapitel- und Versangabe des deutschen Herausgebers."
+          "note": "Buch-, Kapitel- und Versangabe des deutschen Herausgebers.",
+          "displayAt": 9
         },
         {
           "de": "Du sollst",
@@ -49379,7 +49771,8 @@
         {
           "de": "heisst:",
           "he": [],
-          "note": "Die deutsche Fassung führt die Auslegung mit einem Verb ein."
+          "note": "Die deutsche Fassung führt die Auslegung mit einem Verb ein.",
+          "displayAt": 21
         },
         {
           "de": "Mit beiden",
@@ -49432,7 +49825,8 @@
         {
           "de": "heisst:",
           "he": [],
-          "note": "Deutsches Gliederungssignal für die anschließende Auslegung."
+          "note": "Deutsches Gliederungssignal für die anschließende Auslegung.",
+          "displayAt": 29
         },
         {
           "de": "Selbst wenn",
@@ -49482,7 +49876,8 @@
         {
           "de": "heisst:",
           "he": [],
-          "note": "Die angeführte Wendung wird durch ein deutsches Erläuterungsverb angeschlossen."
+          "note": "Die angeführte Wendung wird durch ein deutsches Erläuterungsverb angeschlossen.",
+          "displayAt": 37
         },
         {
           "de": "Mit",
@@ -49541,7 +49936,8 @@
         {
           "de": "heisst:",
           "he": [],
-          "note": "Deutsche Einleitung der zweiten Auslegung."
+          "note": "Deutsche Einleitung der zweiten Auslegung.",
+          "displayAt": 43
         },
         {
           "de": "Bei jedem",
@@ -49565,7 +49961,8 @@
         {
           "de": "Gott",
           "he": [],
-          "note": "Der Übersetzer identifiziert das hebräische Pronomen הוא ausdrücklich mit Gott."
+          "note": "Der Übersetzer identifiziert das hebräische Pronomen הוא ausdrücklich mit Gott.",
+          "displayAt": 47
         },
         {
           "de": "dir",
@@ -49656,7 +50053,8 @@
         {
           "de": "(des Tempels);",
           "he": [],
-          "note": "Die Ortsangabe der Klammer verdeutlicht, wessen Tor gemeint ist."
+          "note": "Die Ortsangabe der Klammer verdeutlicht, wessen Tor gemeint ist.",
+          "displayAt": 63
         },
         {
           "de": "denn es",
@@ -49720,7 +50118,8 @@
         {
           "de": "nicht",
           "he": [],
-          "note": "Die deutsche Wiederholung der Verneinung macht ihren Geltungsbereich in der Aufzählung ausdrücklich."
+          "note": "Die deutsche Wiederholung der Verneinung macht ihren Geltungsbereich in der Aufzählung ausdrücklich.",
+          "displayAt": 76
         },
         {
           "de": "mit Schuhen,",
@@ -49731,7 +50130,8 @@
         {
           "de": "nicht",
           "he": [],
-          "note": "Wiederholte Verneinung im Deutschen; Kaufmann setzt die Liste mit ו־ fort."
+          "note": "Wiederholte Verneinung im Deutschen; Kaufmann setzt die Liste mit ו־ fort.",
+          "displayAt": 77
         },
         {
           "de": "mit einem Geldgürtel,",
@@ -49742,7 +50142,8 @@
         {
           "de": "nicht",
           "he": [],
-          "note": "Wiederholte deutsche Verneinung des Betretens."
+          "note": "Wiederholte deutsche Verneinung des Betretens.",
+          "displayAt": 78
         },
         {
           "de": "mit Staub",
@@ -49789,7 +50190,8 @@
         {
           "de": "darauf",
           "he": [],
-          "note": "Deutscher ausdrücklicher Rückverweis auf den Tempelberg."
+          "note": "Deutscher ausdrücklicher Rückverweis auf den Tempelberg.",
+          "displayAt": 84
         },
         {
           "de": "noch viel weniger.",
@@ -49848,7 +50250,8 @@
         {
           "de": "(gelobt sei der Gott Israels),",
           "he": [],
-          "note": "Wortlaut der von Hoffmann erklärend vervollständigten Segensformel."
+          "note": "Wortlaut der von Hoffmann erklärend vervollständigten Segensformel.",
+          "displayAt": 92
         },
         {
           "de": "von",
@@ -49865,7 +50268,8 @@
         {
           "de": "(Ewigkeit).",
           "he": [],
-          "note": "Deutsche Bedeutungsangabe zu „Welt“; im Text steht nur einmal עולם."
+          "note": "Deutsche Bedeutungsangabe zu „Welt“; im Text steht nur einmal עולם.",
+          "displayAt": 94
         },
         {
           "de": "Als",
@@ -49876,7 +50280,8 @@
         {
           "de": "aber",
           "he": [],
-          "note": "Der deutsche Gegensatzanschluss wird eigens gesetzt."
+          "note": "Der deutsche Gegensatzanschluss wird eigens gesetzt.",
+          "displayAt": 95
         },
         {
           "de": "die Gottesleugner",
@@ -49968,7 +50373,8 @@
         {
           "de": "Auch",
           "he": [],
-          "note": "Deutscher Anschluss der zweiten Anordnung; Kaufmann beginnt erneut mit התקינו."
+          "note": "Deutscher Anschluss der zweiten Anordnung; Kaufmann beginnt erneut mit התקינו.",
+          "displayAt": 109
         },
         {
           "de": "verordnete man,",
@@ -50003,7 +50409,8 @@
         {
           "de": "Gottes",
           "he": [],
-          "note": "Hoffmann macht den Referenten von השם („der Name“) ausdrücklich."
+          "note": "Hoffmann macht den Referenten von השם („der Name“) ausdrücklich.",
+          "displayAt": 116
         },
         {
           "de": "begrüsse,",
@@ -50022,7 +50429,8 @@
         {
           "de": "(Rut 2, 4):",
           "he": [],
-          "note": "Deutsche Stellenangabe zum Mischna-Zitat."
+          "note": "Deutsche Stellenangabe zum Mischna-Zitat.",
+          "displayAt": 117
         },
         {
           "de": "Da",
@@ -50122,7 +50530,8 @@
         {
           "de": "(Richter 6, 12):",
           "he": [],
-          "note": "Deutsche Stellenangabe zum Zitat."
+          "note": "Deutsche Stellenangabe zum Zitat.",
+          "displayAt": 131
         },
         {
           "de": "Gott",
@@ -50139,7 +50548,8 @@
         {
           "de": "du",
           "he": [],
-          "note": "Im Deutschen steht vor der Anrede ein zusätzliches Pronomen."
+          "note": "Im Deutschen steht vor der Anrede ein zusätzliches Pronomen.",
+          "displayAt": 134
         },
         {
           "de": "starker",
@@ -50162,12 +50572,14 @@
         {
           "de": "ferner",
           "he": [],
-          "note": "Zusätzliches deutsches Übergangswort; ו־ steht bereits als „und“."
+          "note": "Zusätzliches deutsches Übergangswort; ו־ steht bereits als „und“.",
+          "displayAt": 136
         },
         {
           "de": "(Sprüche 23, 22):",
           "he": [],
-          "note": "Herkunftsangabe der deutschen Ausgabe."
+          "note": "Herkunftsangabe der deutschen Ausgabe.",
+          "displayAt": 136
         },
         {
           "de": "Verachte",
@@ -50202,7 +50614,8 @@
         {
           "de": "und endlich (Psalm 119, 126):",
           "he": [],
-          "note": "Der Übergang zum nächsten Beleg samt Verweis wird deutsch ergänzt; Kaufmann setzt unmittelbar mit עת ein."
+          "note": "Der Übergang zum nächsten Beleg samt Verweis wird deutsch ergänzt; Kaufmann setzt unmittelbar mit עת ein.",
+          "displayAt": 142
         },
         {
           "de": "In einer Zeit",
@@ -50213,7 +50626,8 @@
         {
           "de": "wo es galt",
           "he": [],
-          "note": "Der Übersetzer führt die Erläuterung zur Zeit mit einem neuen Relativsatz ein."
+          "note": "Der Übersetzer führt die Erläuterung zur Zeit mit einem neuen Relativsatz ein.",
+          "displayAt": 143
         },
         {
           "de": "für Gott",
@@ -50242,7 +50656,8 @@
         {
           "de": "welches",
           "he": [],
-          "note": "Deutscher Relativanschluss vor der Nennung Rabbi Natans."
+          "note": "Deutscher Relativanschluss vor der Nennung Rabbi Natans.",
+          "displayAt": 149
         },
         {
           "de": "R.",
@@ -50286,7 +50701,8 @@
         {
           "de": "weil",
           "he": [],
-          "note": "Die Kausalverknüpfung macht die Deutung der invertierten Zitathälften ausdrücklich."
+          "note": "Die Kausalverknüpfung macht die Deutung der invertierten Zitathälften ausdrücklich.",
+          "displayAt": 152
         },
         {
           "de": "es Zeit war",
@@ -51279,7 +51695,8 @@
         {
           "de": "DER MENSCH",
           "he": [],
-          "note": "Die deutsche Übersetzung nennt den Träger der Pflicht. Der hebräische Satz beginnt mit חייב ohne ausdrückliches Substantiv."
+          "note": "Die deutsche Übersetzung nennt den Träger der Pflicht. Der hebräische Satz beginnt mit חייב ohne ausdrückliches Substantiv.",
+          "displayAt": 0
         },
         {
           "de": "MUSS",
@@ -51392,7 +51809,8 @@
         {
           "de": "&c.",
           "he": [],
-          "note": "Der deutsche Herausgeber kürzt die anschließenden Bestandteile des Zitats ab."
+          "note": "Der deutsche Herausgeber kürzt die anschließenden Bestandteile des Zitats ab.",
+          "displayAt": 16
         },
         {
           "de": "Mit",
@@ -51519,7 +51937,8 @@
         {
           "de": "DIR",
           "he": [],
-          "note": "Neben „deine Seele“ wird der Betroffene als zusätzlicher Dativ genannt."
+          "note": "Neben „deine Seele“ wird der Betroffene als zusätzlicher Dativ genannt.",
+          "displayAt": 33
         },
         {
           "de": "DEINE SEELE",
@@ -51713,7 +52132,8 @@
         {
           "de": "[DES TEMPELS],",
           "he": [],
-          "note": "Goldschmidt erläutert, zu welcher Anlage das Osttor gehört."
+          "note": "Goldschmidt erläutert, zu welcher Anlage das Osttor gehört.",
+          "displayAt": 63
         },
         {
           "de": "WEIL ES",
@@ -51819,7 +52239,8 @@
         {
           "de": "FERNER",
           "he": [],
-          "note": "Zusätzliches Gliederungswort beim neuen Verbot."
+          "note": "Zusätzliches Gliederungswort beim neuen Verbot.",
+          "displayAt": 81
         },
         {
           "de": "NICHT",
@@ -51842,7 +52263,8 @@
         {
           "de": "WAS",
           "he": [],
-          "note": "Die deutsche Übersetzung formuliert einen Relativsatz für den Schluss vom Leichten auf das Schwere."
+          "note": "Die deutsche Übersetzung formuliert einen Relativsatz für den Schluss vom Leichten auf das Schwere.",
+          "displayAt": 85
         },
         {
           "de": "VOM LEICHTEREN",
@@ -51859,7 +52281,8 @@
         {
           "de": "[ZU SCHLIESSEN],",
           "he": [],
-          "note": "Goldschmidt ergänzt das Verb des rabbinischen Schlussverfahrens, dessen zwei Vergleichsglieder in מקל וחומר ausdrücklich genannt sind."
+          "note": "Goldschmidt ergänzt das Verb des rabbinischen Schlussverfahrens, dessen zwei Vergleichsglieder in מקל וחומר ausdrücklich genannt sind.",
+          "displayAt": 86
         },
         {
           "de": "ZUM AUSSPUCKEN.",
@@ -51909,7 +52332,8 @@
         {
           "de": "ZU SAGEN:",
           "he": [],
-          "note": "Kaufmann hat היו, ohne darauf folgendes Sprechverb. Die Übersetzung führt zur folgenden Formel ausdrücklich „sagen“ ein."
+          "note": "Kaufmann hat היו, ohne darauf folgendes Sprechverb. Die Übersetzung führt zur folgenden Formel ausdrücklich „sagen“ ein.",
+          "displayAt": 92
         },
         {
           "de": "‘BIS IN",
@@ -51935,7 +52359,8 @@
         {
           "de": "ABER",
           "he": [],
-          "note": "Das deutsche „aber“ verdeutlicht den Gegensatz zu dem älteren Brauch."
+          "note": "Das deutsche „aber“ verdeutlicht den Gegensatz zu dem älteren Brauch.",
+          "displayAt": 95
         },
         {
           "de": "DIE MINÄER",
@@ -52030,7 +52455,8 @@
         {
           "de": "AUCH",
           "he": [],
-          "note": "Zusätzlicher deutscher Anschluss der zweiten Anordnung."
+          "note": "Zusätzlicher deutscher Anschluss der zweiten Anordnung.",
+          "displayAt": 109
         },
         {
           "de": "AN,",
@@ -52229,12 +52655,14 @@
         {
           "de": "FERNER HEISST ES:",
           "he": [],
-          "note": "Das zusätzliche deutsche Zitat-Signal steht vor עת; Kaufmann setzt hier ohne ואומר fort."
+          "note": "Das zusätzliche deutsche Zitat-Signal steht vor עת; Kaufmann setzt hier ohne ואומר fort.",
+          "displayAt": 142
         },
         {
           "de": "da",
           "he": [],
-          "note": "Der deutsche Kausalsatz verknüpft die Zitatglieder ausdrücklich."
+          "note": "Der deutsche Kausalsatz verknüpft die Zitatglieder ausdrücklich.",
+          "displayAt": 142
         },
         {
           "de": "es galt",
@@ -52300,7 +52728,8 @@
         {
           "de": "WEIL",
           "he": [],
-          "note": "Goldschmidt kennzeichnet die umgekehrte Reihenfolge der Zitathälften als Begründung."
+          "note": "Goldschmidt kennzeichnet die umgekehrte Reihenfolge der Zitathälften als Begründung.",
+          "displayAt": 152
         },
         {
           "de": "ES GALT,",

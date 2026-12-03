@@ -257,7 +257,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 17
         },
         {
           "de": "IST",
@@ -517,7 +518,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 3
         },
         {
           "de": "GEHT",
@@ -576,7 +578,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 8
         },
         {
           "de": "GEHT",
@@ -1089,7 +1092,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 14
         },
         {
           "de": "KÖNNEN",
@@ -2042,7 +2046,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 15
         },
         {
           "de": "KANN,",
@@ -3134,7 +3139,8 @@
         {
           "de": "DA",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 71
         },
         {
           "de": "SPRACH",
@@ -3696,7 +3702,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 14
         },
         {
           "de": "HAT",
@@ -3727,7 +3734,8 @@
         {
           "de": "[SAGT ER:]",
           "he": [],
-          "note": "Deutscher Redeeinsatz."
+          "note": "Deutscher Redeeinsatz.",
+          "displayAt": 16
         },
         {
           "de": "SOLLEN",
@@ -3750,7 +3758,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 22
         },
         {
           "de": "SIND SIE,",
@@ -4039,7 +4048,8 @@
         {
           "de": "ES",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 45
         },
         {
           "de": "HEISST:ihr",
@@ -4523,7 +4533,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 12
         },
         {
           "de": "KANN ER ES",
@@ -4614,7 +4625,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 22
         },
         {
           "de": "KANN ER ES AUFHEBEN,",
@@ -4715,7 +4727,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 31
         },
         {
           "de": "KANN",
@@ -5448,7 +5461,9 @@
         {
           "de": "[SAGT SIE: QONAM]",
           "he": [],
-          "note": "Ergänzter deutscher wiederholter Formelkopf."
+          "note": "Ergänzter deutscher wiederholter Formelkopf.",
+          "heRef": "11:2",
+          "displayAt": 14
         },
         {
           "de": "SEIEN",
@@ -5495,7 +5510,8 @@
           "de": "SO",
           "he": [],
           "note": "Deutscher Anschluss des Nachsatzes.",
-          "heRef": "11:2"
+          "heRef": "11:2",
+          "displayAt": 18
         },
         {
           "de": "HOLE",
@@ -5555,7 +5571,9 @@
         {
           "de": "[SAGT SIE: QONAM]",
           "he": [],
-          "note": "Ergänzter deutscher Formelkopf."
+          "note": "Ergänzter deutscher Formelkopf.",
+          "heRef": "11:2",
+          "displayAt": 22
         },
         {
           "de": "SEIEN",
@@ -5602,7 +5620,8 @@
           "de": "SO",
           "he": [],
           "note": "Deutscher Anschluss des Nachsatzes.",
-          "heRef": "11:2"
+          "heRef": "11:2",
+          "displayAt": 27
         },
         {
           "de": "KANN",
@@ -5972,7 +5991,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 6
         },
         {
           "de": "KANN",
@@ -6059,7 +6079,8 @@
         {
           "de": "[SAGT JEMAND:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 16
         },
         {
           "de": "QONAM,",
@@ -6113,7 +6134,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 20
         },
         {
           "de": "KÖNNEN",
@@ -6150,12 +6172,14 @@
         {
           "de": "WENN ABER:",
           "he": [],
-          "note": "Deutscher Fallwechsel."
+          "note": "Deutscher Fallwechsel.",
+          "displayAt": 24
         },
         {
           "de": "DASS",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 24
         },
         {
           "de": "DIESE",
@@ -6213,7 +6237,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 29
         },
         {
           "de": "ERHALTEN",
@@ -6552,7 +6577,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 17
         },
         {
           "de": "KANN",
@@ -6586,7 +6612,8 @@
         {
           "de": "[SAGT SIE:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 19
         },
         {
           "de": "DASS",
@@ -6627,7 +6654,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 25
         },
         {
           "de": "BRAUCHT",
@@ -7620,7 +7648,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 11
         },
         {
           "de": "IST,",
@@ -7631,7 +7660,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 7
         },
         {
           "de": "ER",
@@ -8124,7 +8154,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 9
         },
         {
           "de": "KANN ER ES",
@@ -8146,7 +8177,8 @@
         {
           "de": "[SAGT ER,]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 11
         },
         {
           "de": "ER",
@@ -8251,7 +8283,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 23
         },
         {
           "de": "KANN ER ES",
@@ -8459,7 +8492,8 @@
         {
           "de": "viii",
           "he": [],
-          "note": "Deutscher Abschnittsmarker ohne K-Wort."
+          "note": "Deutscher Abschnittsmarker ohne K-Wort.",
+          "displayAt": null
         },
         {
           "de": "WENN",
@@ -8553,7 +8587,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 8
         },
         {
           "de": "SPRECHE",
@@ -9021,7 +9056,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 6
         },
         {
           "de": "SIE",
@@ -9086,7 +9122,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 21
         },
         {
           "de": "KANN ER,",
@@ -9194,7 +9231,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 27
         },
         {
           "de": "KANN",
@@ -9228,7 +9266,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 29
         },
         {
           "de": "SIE",
@@ -9374,7 +9413,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 48
         },
         {
           "de": "SIE",
@@ -9421,7 +9461,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 58
         },
         {
           "de": "KANN",
@@ -11025,7 +11066,8 @@
         {
           "de": "WENN",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 8
         },
         {
           "de": "SIE SAGT:",
@@ -11281,7 +11323,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 35
         },
         {
           "de": "BRINGE",
@@ -11316,7 +11359,8 @@
         {
           "de": "[SAGT SIE:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 38
         },
         {
           "de": "DER HIMMEL",
@@ -11356,7 +11400,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 41
         },
         {
           "de": "ERFOLGE DIES",
@@ -11385,7 +11430,8 @@
         {
           "de": "[SAGT SIE:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 45
         },
         {
           "de": "ICH",
@@ -11426,7 +11472,8 @@
         {
           "de": "SO",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 48
         },
         {
           "de": "HEBE ER",
@@ -11841,7 +11888,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 17
         },
         {
           "de": "sind",
@@ -12119,7 +12167,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 3
         },
         {
           "de": "fällt",
@@ -12192,7 +12241,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 8
         },
         {
           "de": "fällt",
@@ -12732,7 +12782,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 14
         },
         {
           "de": "heben",
@@ -13675,7 +13726,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 10
         },
         {
           "de": "sagt",
@@ -14266,7 +14318,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 10
         },
         {
           "de": "sagt",
@@ -14324,7 +14377,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 15
         },
         {
           "de": "nur",
@@ -14420,7 +14474,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 26
         },
         {
           "de": "sagte",
@@ -14636,7 +14691,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 47
         },
         {
           "de": "sagte",
@@ -14891,7 +14947,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 71
         },
         {
           "de": "wendete",
@@ -14943,7 +15000,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 77
         },
         {
           "de": "zwei",
@@ -15016,7 +15074,8 @@
         {
           "de": "Da",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 85
         },
         {
           "de": "antwortete",
@@ -15500,7 +15559,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 14
         },
         {
           "de": "hat",
@@ -15536,7 +15596,8 @@
         {
           "de": "Erklärt er aber:",
           "he": [],
-          "note": "Deutscher wiederholter Redeeinsatz."
+          "note": "Deutscher wiederholter Redeeinsatz.",
+          "displayAt": 17
         },
         {
           "de": "„sie",
@@ -15565,7 +15626,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 21
         },
         {
           "de": "sagt",
@@ -15630,7 +15692,8 @@
         {
           "de": "Es",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 27
         },
         {
           "de": "sagte",
@@ -15829,7 +15892,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 43
         },
         {
           "de": "entgegneten",
@@ -15852,7 +15916,8 @@
         {
           "de": "es heisst aber",
           "he": [],
-          "note": "Deutscher Zitateinsatz."
+          "note": "Deutscher Zitateinsatz.",
+          "displayAt": 45
         },
         {
           "de": "(Num. 30, 14):",
@@ -15897,7 +15962,8 @@
         {
           "de": "solche",
           "he": [],
-          "note": "Das Deutsche wiederholt einen Bezug aus dem vorangehenden Satz."
+          "note": "Das Deutsche wiederholt einen Bezug aus dem vorangehenden Satz.",
+          "displayAt": 50
         },
         {
           "de": "[Gelübde],",
@@ -16329,7 +16395,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 9
         },
         {
           "de": "sie",
@@ -16369,7 +16436,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 12
         },
         {
           "de": "kann man es",
@@ -16447,7 +16515,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 19
         },
         {
           "de": "sie",
@@ -16487,7 +16556,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 22
         },
         {
           "de": "kann man es",
@@ -16846,7 +16916,8 @@
         {
           "de": "[wenn sie z. B. sagt:]",
           "he": [],
-          "note": "Ergänzter deutscher Redeeinsatz."
+          "note": "Ergänzter deutscher Redeeinsatz.",
+          "displayAt": 9
         },
         {
           "de": "„wenn",
@@ -16946,7 +17017,8 @@
         {
           "de": "Darauf",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 19
         },
         {
           "de": "sagte",
@@ -17252,7 +17324,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 5
         },
         {
           "de": "sie sagt:",
@@ -17341,7 +17414,8 @@
         {
           "de": "[Wenn sie sagt:]",
           "he": [],
-          "note": "Ergänzter deutscher Redeeinsatz."
+          "note": "Ergänzter deutscher Redeeinsatz.",
+          "displayAt": 14
         },
         {
           "de": "„die",
@@ -17386,7 +17460,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 18
         },
         {
           "de": "darf",
@@ -17444,7 +17519,8 @@
         {
           "de": "[Wenn sie sagt:]",
           "he": [],
-          "note": "Ergänzter deutscher Redeeinsatz."
+          "note": "Ergänzter deutscher Redeeinsatz.",
+          "displayAt": 22
         },
         {
           "de": "„Die",
@@ -17489,7 +17565,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 27
         },
         {
           "de": "kann",
@@ -17607,7 +17684,8 @@
         {
           "de": "Dies",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 38
         },
         {
           "de": "die",
@@ -17893,7 +17971,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 6
         },
         {
           "de": "kann",
@@ -17980,7 +18059,8 @@
         {
           "de": "[Wenn jemand sagt:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 16
         },
         {
           "de": "„Konam,",
@@ -18040,7 +18120,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 20
         },
         {
           "de": "dürfen sie",
@@ -18085,7 +18166,8 @@
         {
           "de": "[Wenn jemand sagt: „Konam,]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 24
         },
         {
           "de": "dass",
@@ -18154,7 +18236,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 29
         },
         {
           "de": "dürfen",
@@ -18510,7 +18593,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 17
         },
         {
           "de": "kann",
@@ -18544,7 +18628,8 @@
         {
           "de": "[Wenn sie sagt: „Konam,]",
           "he": [],
-          "note": "Ergänzter Formelkopf."
+          "note": "Ergänzter Formelkopf.",
+          "displayAt": 19
         },
         {
           "de": "dass",
@@ -18585,7 +18670,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 25
         },
         {
           "de": "braucht",
@@ -19026,7 +19112,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 6
         },
         {
           "de": "seine",
@@ -19073,7 +19160,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 10
         },
         {
           "de": "sie",
@@ -19149,7 +19237,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 15
         },
         {
           "de": "sie",
@@ -19219,7 +19308,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 20
         },
         {
           "de": "sie sich durch",
@@ -19278,7 +19368,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 28
         },
         {
           "de": "sie sich",
@@ -19616,7 +19707,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 11
         },
         {
           "de": "ist",
@@ -19679,7 +19771,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 15
         },
         {
           "de": "ist",
@@ -19759,7 +19852,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 20
         },
         {
           "de": "sie sagt:",
@@ -20107,7 +20201,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 9
         },
         {
           "de": "kann er sie",
@@ -20129,7 +20224,8 @@
         {
           "de": "Wenn jemand sagt:",
           "he": [],
-          "note": "Deutscher wiederholter Redeeinsatz."
+          "note": "Deutscher wiederholter Redeeinsatz.",
+          "displayAt": 11
         },
         {
           "de": "„ich",
@@ -20241,7 +20337,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 21
         },
         {
           "de": "sagt",
@@ -20509,7 +20606,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 8
         },
         {
           "de": "kann",
@@ -21051,7 +21149,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 6
         },
         {
           "de": "sie",
@@ -21109,7 +21208,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 21
         },
         {
           "de": "kann er",
@@ -21193,7 +21293,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 23
         },
         {
           "de": "sie ein Gelübde getan,",
@@ -21238,7 +21339,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 27
         },
         {
           "de": "kann",
@@ -21277,7 +21379,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 29
         },
         {
           "de": "sie",
@@ -21427,7 +21530,8 @@
         {
           "de": "Wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 48
         },
         {
           "de": "sie",
@@ -21528,7 +21632,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 58
         },
         {
           "de": "kann",
@@ -21978,7 +22083,8 @@
         {
           "de": "1)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 4
         },
         {
           "de": "eine Mannbare,",
@@ -22012,7 +22118,8 @@
         {
           "de": "2)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 7
         },
         {
           "de": "ein Mädchen,",
@@ -22069,7 +22176,8 @@
         {
           "de": "3)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 11
         },
         {
           "de": "ein Mädchen,",
@@ -22132,7 +22240,8 @@
         {
           "de": "4)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 16
         },
         {
           "de": "eine Mannbare,",
@@ -22167,7 +22276,8 @@
         {
           "de": "5)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 19
         },
         {
           "de": "ein Mädchen,",
@@ -22214,7 +22324,8 @@
         {
           "de": "6)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 23
         },
         {
           "de": "ein Mädchen,",
@@ -22284,7 +22395,8 @@
         {
           "de": "7)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 28
         },
         {
           "de": "ein Mädchen,",
@@ -22360,7 +22472,8 @@
         {
           "de": "8)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 34
         },
         {
           "de": "eine Mannbare,",
@@ -22394,7 +22507,8 @@
         {
           "de": "9)",
           "he": [],
-          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache."
+          "note": "Die Ausgabe ergänzt eine Erläuterung zur bezeichneten Sache.",
+          "displayAt": 37
         },
         {
           "de": "ein Mädchen,",
@@ -23266,7 +23380,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 8
         },
         {
           "de": "sie erklärt:",
@@ -23533,7 +23648,8 @@
         {
           "de": "wenn",
           "he": [],
-          "note": "Die Ausgabe führt den Fall als Bedingung ein."
+          "note": "Die Ausgabe führt den Fall als Bedingung ein.",
+          "displayAt": 31
         },
         {
           "de": "sie erklärt:",
@@ -23573,7 +23689,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 35
         },
         {
           "de": "muss",
@@ -23626,7 +23743,8 @@
         {
           "de": "[wenn sie erklärt:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 38
         },
         {
           "de": "„der Himmel",
@@ -23676,7 +23794,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 41
         },
         {
           "de": "sucht man es",
@@ -23711,7 +23830,8 @@
         {
           "de": "[wenn sie erklärt:]",
           "he": [],
-          "note": "Ergänzter Redeeinsatz."
+          "note": "Ergänzter Redeeinsatz.",
+          "displayAt": 45
         },
         {
           "de": "„ich",
@@ -23752,7 +23872,8 @@
         {
           "de": "so",
           "he": [],
-          "note": "Deutscher Anschluss des Nachsatzes."
+          "note": "Deutscher Anschluss des Nachsatzes.",
+          "displayAt": 48
         },
         {
           "de": "soll er",
