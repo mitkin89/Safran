@@ -355,6 +355,20 @@ function create(host) {
     const key = title + ' ' + chap;
     return [...entries(key, v).map(e => item(e, { verse: v == null })), ...tuEntries(key, v).map(e => tuItem(e, { verse: v == null }))];
   }
+  // Für die Gliederung: wie viele COS-/TUAT-Texte berühren die Verse eines Abschnitts (spans: [Kapitel*10000+Vers, …])?
+  // null, solange die Daten laden; danach meldet „safran:olcounts“, dass neu gezählt werden kann
+  window.__anetCountFor = (title, spans) => {
+    if (!TANAKH.has(title) || !spans?.length) return 0;
+    if (!data()) { load().then(() => window.dispatchEvent(new Event('safran:olcounts'))).catch(() => {}); return null; }
+    const ids = new Set(), hit = (e, lo, hi) => { const a = e[0] || 0, b = e[0] === 0 ? 9999 : (e[1] || e[0]); return a <= hi && b >= lo; };
+    for (const [lo, hi] of spans) for (let c = Math.floor(lo / 10000); c <= Math.floor(hi / 10000); c++) {
+      const l = c === Math.floor(lo / 10000) ? lo % 10000 : 0, h = c === Math.floor(hi / 10000) ? hi % 10000 : 9999;
+      for (const e of data().refs[title + ' ' + c] || []) if (hit(e, l, h)) ids.add('c' + e[2]);
+      for (const e of tuat().r[title + ' ' + c] || []) if (hit(e, l, h)) ids.add('t' + e[2]);
+    }
+    return ids.size;
+  };
+  window.__anetOpen = () => { if ($('#anetPanel').hidden) open(); };
   // Verdrahtung
   document.addEventListener('click',e=>{
     const site=e.target.closest('[data-an-site]');if(!site)return;

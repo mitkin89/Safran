@@ -896,6 +896,7 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .alt .pc { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 #olBody .olp .olmap { margin-inline-start: auto; font-size: 11px; padding: 0 6px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); white-space: nowrap; }
 #olBody .olp .olmap:hover { background: var(--accent); color: var(--bg); }
+#olBody .olp .olmap + .olmap { margin-inline-start: 4px; }
 #mapInfo .olrs { margin: 2px 0 8px; }
 #mapInfo .olr { padding: 1px 4px; border-radius: 4px; cursor: pointer; font-size: 12.5px; }
 #mapInfo .olr:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }

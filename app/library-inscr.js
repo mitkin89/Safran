@@ -273,6 +273,20 @@ function create(host) {
     const v = rowVerse(label), active=new Set(v==null?[]:hits(book(),secChap(),v).map(h=>data().refs[h.i][1]));
     host.$$('#inBody .inE').forEach(el => el.classList.toggle('cur',active.has(el.dataset.id)));
   }
+  // Für die Gliederung: Zahl der Inschriften, deren Edition Verse dieses Abschnitts nennt (spans wie in der Gliederung)
+  window.__inscrCountFor = (title, spans) => {
+    if (!spans?.length) return 0;
+    if (!data()) { load().then(() => window.dispatchEvent(new Event('safran:olcounts'))).catch(() => {}); return null; }
+    const xs = index().get(normBook(title)); if (!xs) return 0;
+    const ids = new Set();
+    for (const { p, i } of xs) {
+      if (p.node || p.jt || !/^\d+$/.test(p.a)) continue;
+      const c = +p.a, a = c * 10000 + (p.b ?? 0), b = c * 10000 + (p.b == null ? 9999 : p.b2);
+      if (spans.some(([lo, hi]) => a <= hi && b >= lo)) ids.add(data().refs[i][1]);
+    }
+    return ids.size;
+  };
+  window.__inscrOpen = () => { if ($('#inscrPanel').hidden) open(); };
   function open() { syncButton(); if (!available() || !bookHas()) catalog = true; $('#inscrPanel').hidden = false; render(); return true; }
   function refresh() { syncButton(); if (!$('#inscrPanel').hidden) { if (!bookHas()) catalog = true; render(); } markRows(); }
   if ($('#inscrPanel')) {
