@@ -2202,6 +2202,1126 @@
           "provenience": "Borsippa (mod. Birs Nimrud)"
         }
       ]
+    },
+    "T0009": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "zwei in bogazkoy gefundene versione",
+      "reference": "TUAT I/1, S. 124, Einleitung"
+    },
+    "T0011": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "alle tafeln stammen aus ugarit, dem heut",
+      "reference": "TUAT I/2, S. 131, Einleitung"
+    },
+    "T0012": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ramses !i ist zum großten teil durch abschriften auftontafeln aus bogazkoy erhalten.",
+      "reference": "TUAT I/2, S. 135, Einleitung"
+    },
+    "T0013": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ramses !i ist zum großten teil durch abschriften auftontafeln aus bogazkoy erhalten.",
+      "reference": "TUAT I/2, S. 135, Einleitung"
+    },
+    "T0015": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "keilschrifttafel aus dem archiv im sudflugel des konigspalastes in ugarit, rs i7.23",
+      "reference": "TUAT I/2, S. 154, Einleitung"
+    },
+    "T0016": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "keilschrifttafel aus dem archiv im sudflugel des konigspalastes in ugarit, rs i7.23",
+      "reference": "TUAT I/2, S. 154, Einleitung"
+    },
+    "T0017": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "3i 3· der text stammt aus ninive.",
+      "reference": "TUAT I/2, S. 155, Einleitung"
+    },
+    "T0018": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus ninive und gehor",
+      "reference": "TUAT I/2, S. 158, Einleitung"
+    },
+    "T0020": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus ninive.",
+      "reference": "TUAT I/2, S. 177, Einleitung"
+    },
+    "T0022": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eheabsprache keilschrifttafel aus nippur, zeit: ii",
+      "reference": "TUAT I/3, S. 197, Einleitung"
+    },
+    "T0023": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eheschließung keilschrifttafel aus girsu, zeit: ii",
+      "reference": "TUAT I/3, S. 197, Einleitung"
+    },
+    "T0025": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der ehefrau nach dem tode des ehemannes keilschrifttafel aus girsu, zeit: sc",
+      "reference": "TUAT I/3, S. 198, Einleitung"
+    },
+    "T0026": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "es aufziehvertrages durch die erben des vertragschließenden keilschrifttafel aus girsu, zeit: sc",
+      "reference": "TUAT I/3, S. 199, Einleitung"
+    },
+    "T0027": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "sklavenkauf keilschrifttafel aus umma, zeit: ii",
+      "reference": "TUAT I/3, S. 199, Einleitung"
+    },
+    "T0028": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "verkauf eines sohnes keilschrifttafel aus nippur, zeit: ii",
+      "reference": "TUAT I/3, S. 200, Einleitung"
+    },
+    "T0029": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "erbsohns zur adoption durch den kaufer betreffend keilschrifttafel aus girsu, zeit: ii",
+      "reference": "TUAT I/3, S. 200, Einleitung"
+    },
+    "T0030": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "burgschaft gegen entlaufen eines sklaven keilschrifttafel aus nippur, zeit: ii",
+      "reference": "TUAT I/3, S. 201, Einleitung"
+    },
+    "T0032": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "1mengen, gewandern und stoffen anlaßlich einer freilassunga keilschrifttafel aus girsu, zeit: ii",
+      "reference": "TUAT I/3, S. 202, Einleitung"
+    },
+    "T0035": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "verpflichtungsschein keilschrifttafel aus umma, zeit: ak",
+      "reference": "TUAT I/3, S. 203, Einleitung"
+    },
+    "T0036": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "leistungsversprechen keilschrifttafel aus nippur, zeit: ii",
+      "reference": "TUAT I/3, S. 204, Einleitung"
+    },
+    "T0037": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "nspflichtiges silberdarlehen in gestalt eines realvertrages keilschrifttafel aus nippur, zeit: ii",
+      "reference": "TUAT I/3, S. 204, Einleitung"
+    },
+    "T0038": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "stalt eines realvertrages mit zinsantichretischem feldpfand keilschrifttafel aus umma, zeit: ii",
+      "reference": "TUAT I/3, S. 205, Einleitung"
+    },
+    "T0039": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "stalt eines realvertrages mit zinsantichretischem feldpfand keilschrifttafel aus umma, zeit: ii",
+      "reference": "TUAT I/3, S. 205, Einleitung"
+    },
+    "T0040": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "vindikation eines feldes keilschrifttafel aus umma, zeit: ii",
+      "reference": "TUAT I/3, S. 205, Einleitung"
+    },
+    "T0041": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "inventar von erbgut mitteilungsvermerk keilschrifttafel aus nippur, zeit: ak",
+      "reference": "TUAT I/3, S. 206, Einleitung"
+    },
+    "T0043": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ortstausch in alalach keilschrifttafel aus alalach aus dem 1",
+      "reference": "TUAT I/3, S. 210, Einleitung"
+    },
+    "T0049": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "kauf einer sklavin in alalach keilschrifttafel aus alalach aus dem i",
+      "reference": "TUAT I/3, S. 213, Einleitung"
+    },
+    "T0052": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ugarit keilschrifttafel aus dem zentralarchiv des konigspalastes in ugarit, rs i 5.9",
+      "reference": "TUAT I/3, S. 214, Einleitung"
+    },
+    "T0106": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "er wurde i895 (?)wahrscheinlich in tello gefunden (siehe j.",
+      "reference": "TUAT I/4, S. 308, Einleitung"
+    },
+    "T0118": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "van der meer stammt aus susa und befin",
+      "reference": "TUAT I/4, S. 348, Einleitung"
+    },
+    "T0120": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "sargon von akkad im westland aus einem in nippur gefundenen sammelt",
+      "reference": "TUAT I/4, S. 354, Einleitung"
+    },
+    "T0122": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "jachdun-lim von mari am mittelmeer aus einer in mari gefundenen backste",
+      "reference": "TUAT I/4, S. 355, Einleitung"
+    },
+    "T0123": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "von assyrien im westland aus einer in assur gefundenen steinta",
+      "reference": "TUAT I/4, S. 356, Einleitung"
+    },
+    "T0124": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "die textvertreter stammen teils aus assur, teils au",
+      "reference": "TUAT I/4, S. 356, Einleitung"
+    },
+    "T0133": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eine in assur gefundene marmorpe",
+      "reference": "TUAT I/4, S. 367, Einleitung"
+    },
+    "T0154": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "fundort ninive? text h.w",
+      "reference": "TUAT I/4, S. 387, Einleitung"
+    },
+    "T0157": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "aus dem prisma ninive a asarhaddons gefunden in ninive.",
+      "reference": "TUAT I/4, S. 393, Einleitung"
+    },
+    "T0158": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "aus der asarhaddon-inschrift asbbe fundort assur.",
+      "reference": "TUAT I/4, S. 397, Einleitung"
+    },
+    "T0159": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "a fundort ninive.",
+      "reference": "TUAT I/4, S. 398, Einleitung"
+    },
+    "T0160": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "a fundort ninive.",
+      "reference": "TUAT I/4, S. 398, Einleitung"
+    },
+    "T0161": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "aus dem prisma b assurbanipals fundort ninive.",
+      "reference": "TUAT I/4, S. 399, Einleitung"
+    },
+    "T0196": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "quarzit, von der man 1905 am ptah-tempel in memphis fragmente gefunden hat;",
+      "reference": "TUAT I/6, S. 534, Einleitung"
+    },
+    "T0207": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die in susa neu entdeckte statue d",
+      "reference": "TUAT I/6, S. 609, Einleitung"
+    },
+    "T0219": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "es wurde bei den deutschen grabungen von 1882-1894 in sendschirli gefunden.",
+      "reference": "TUAT I/6, S. 631, Einleitung"
+    },
+    "T0237": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus girsu (tello) u",
+      "reference": "TUAT II/1, S. 22, Einleitung"
+    },
+    "T0239": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus girsu (tello) u",
+      "reference": "TUAT II/1, S. 23, Einleitung"
+    },
+    "T0243": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die texte stammen aus nippur und befin",
+      "reference": "TUAT II/1, S. 27, Einleitung"
+    },
+    "T0244": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "71: 3 n-t 296 (herkunft: nippur;",
+      "reference": "TUAT II/1, S. 31, Einleitung"
+    },
+    "T0245": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die texte stammen aus nibru.",
+      "reference": "TUAT II/1, S. 32, Einleitung"
+    },
+    "T0246": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die texte stammen aus nippur und befin",
+      "reference": "TUAT II/1, S. 34, Einleitung"
+    },
+    "T0281": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "fragment einer keilalphabet-tafel aus dem archiv von ras ibn hani (rih 78/",
+      "reference": "TUAT II/1, S. 94, Einleitung"
+    },
+    "T0303": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus nibru und gehor",
+      "reference": "TUAT II/2, S. 168, Einleitung"
+    },
+    "T0311": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "(herkunft: sippar? altbabyl",
+      "reference": "TUAT II/2, S. 199, Einleitung"
+    },
+    "T0390": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die keilschrifttafel wurde in uruk in sudmes",
+      "reference": "TUAT II/3, S. 432, Einleitung"
+    },
+    "T0402": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "herkunft wohl girsu (tello)?",
+      "reference": "TUAT II/4, S. 463, Einleitung"
+    },
+    "T0405": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der text stammt aus susa (heutige",
+      "reference": "TUAT II/4, S. 465, Einleitung"
+    },
+    "T0449": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "des ersten hofes, vor dem 7· pylon des amuntempels in karnak gefunden;",
+      "reference": "TUAT II/4, S. 548, Einleitung"
+    },
+    "T0534": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "(herkunft: nibru, universi",
+      "reference": "TUAT II/5, S. 646, Einleitung"
+    },
+    "T0544": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "außer den texten aus ur stammen die tafeln aus nibru (abgesehe",
+      "reference": "TUAT II/5, S. 700, Einleitung"
+    },
+    "T0548": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "3· außer den textzeugen aus ur stammen alle hier genannten aus nibru;",
+      "reference": "TUAT II/5, S. 715, Einleitung"
+    },
+    "T0645": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die texte stammen aus nibru.",
+      "reference": "TUAT III/1, S. 39, Einleitung"
+    },
+    "T0650": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "samtliche textexemplare stammen aus nibru.",
+      "reference": "TUAT III/1, S. 43, Einleitung"
+    },
+    "T0661": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "r r5· die tafeln stammen alle aus nibru.",
+      "reference": "TUAT III/1, S. 77, Einleitung"
+    },
+    "T0664": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "dem an erster stelle genannten textzeugen stammen die texte alle aus nibru.",
+      "reference": "TUAT III/1, S. 98, Einleitung"
+    },
+    "T0690": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "herkunft: girsu (stadtsta",
+      "reference": "TUAT III/3, S. 355, Einleitung"
+    },
+    "T0696": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die texte stammen alle aus nibru und befin",
+      "reference": "TUAT III/3, S. 402, Einleitung"
+    },
+    "T0700": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die oben genannten texte stammen alle aus nibru und befin",
+      "reference": "TUAT III/3, S. 435, Einleitung"
+    },
+    "T0708": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "59 zeugen stammen aus nippur, die ubri",
+      "reference": "TUAT III/3, S. 540, Einleitung"
+    },
+    "T0775": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "uberliefert auf einem in sippar ausgegrabenen tonzyli",
+      "reference": "TUAT EL, S. 17, Einleitung"
+    },
+    "T0782": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "museum london aufbewahrte text aus den koniglichen archiven in ninive wurde zul",
+      "reference": "TUAT EL, S. 25, Einleitung"
+    },
+    "T0846": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eheabsprache und ahndung des bruchs derselben keilschrifttafel aus girsu aus der z",
+      "reference": "TUAT.NF 1, S. 2, Einleitung"
+    },
+    "T0847": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "klage auf zahlung des scheidegeldes keilschrifttafel aus girsu aus der z",
+      "reference": "TUAT.NF 1, S. 3, Einleitung"
+    },
+    "T0849": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "sklavenfreilassung zwecks verschaffung eines erben keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 4, Einleitung"
+    },
+    "T0851": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "gestellungsburgschaft keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 6, Einleitung"
+    },
+    "T0854": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "darlehensurkunde (darlehen mit gewinnbeteiligung) keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 8, Einleitung"
+    },
+    "T0855": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "tempeldarlehen mit einredeverzicht gesiegelte keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 9, Einleitung"
+    },
+    "T0858": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "personenkaufurkunde keilschrifttafel aus girsu aus der a",
+      "reference": "TUAT.NF 1, S. 11, Einleitung"
+    },
+    "T0859": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "anfechtung der sklaveneigenschaft keilschrifttafel aus girsu aus der z",
+      "reference": "TUAT.NF 1, S. 12, Einleitung"
+    },
+    "T0861": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "feldpachturkunde (drittelpacht) keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 13, Einleitung"
+    },
+    "T0862": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "en versorgungsfeldes gegen entschadigungszahlung gesiegelte keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 1, S. 14, Einleitung"
+    },
+    "T0863": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "prozeß wegen nichterfullung eines werkvertrages keilschrifttafel aus girsu aus der z",
+      "reference": "TUAT.NF 1, S. 15, Einleitung"
+    },
+    "T0864": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "nachlasses eines kaufmanns durch die verwaltung keilschrifttafel aus umma aus der z",
+      "reference": "TUAT.NF 1, S. 16, Einleitung"
+    },
+    "T0873": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "fur einen kaufmann aus umma vierkolumnige keilschrifttafel aus umma aus der z",
+      "reference": "TUAT.NF 1, S. 21, Einleitung"
+    },
+    "T0875": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "wolle in den webereien von umma keilschrifttafel aus umma aus der z",
+      "reference": "TUAT.NF 1, S. 24, Einleitung"
+    },
+    "T0936": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "1911 bei den ausgrabungen der deutschen orient-gesellschaft in assur gefunden.",
+      "reference": "TUAT.NF 1, S. 69, Einleitung"
+    },
+    "T0939": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eine kaufurkunde uber grundbesitz aus nimrud/kalchu de",
+      "reference": "TUAT.NF 1, S. 71, Einleitung"
+    },
+    "T0942": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eine kaufurkunde uber funf sklaven aus nimrud/kalchu wi",
+      "reference": "TUAT.NF 1, S. 74, Einleitung"
+    },
+    "T0943": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ein als kaufurkunde formulierter ehevertrag aus nimrud/kalchu di",
+      "reference": "TUAT.NF 1, S. 74, Einleitung"
+    },
+    "T0953": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "den britischen ausgrabungen im sogenannten fort shalmaneser in kalchu gefunden und wird",
+      "reference": "TUAT.NF 1, S. 82, Einleitung"
+    },
+    "T0972": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "697, wurde zusammen mit rund 2000 weiteren tafeln in babylon gefunden.",
+      "reference": "TUAT.NF 1, S. 97, Einleitung"
+    },
+    "T0973": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "43 publizierte urkunde wurde bei raubgrabungen in uruk gefunden",
+      "reference": "TUAT.NF 1, S. 98, Einleitung"
+    },
+    "T0975": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "museum aufbewahrten urkunden bm 42301 und bm 42311+ wurden in sippar gefunden.",
+      "reference": "TUAT.NF 1, S. 100, Einleitung"
+    },
+    "T0976": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die von raubgrabern in uruk gefundene tafel yb",
+      "reference": "TUAT.NF 1, S. 101, Einleitung"
+    },
+    "T0979": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die tafel stammt aus dem sudbabylonischen larsa und datie",
+      "reference": "TUAT.NF 1, S. 104, Einleitung"
+    },
+    "T0982": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "sie stammt sicher aus babylon und ist u",
+      "reference": "TUAT.NF 1, S. 107, Einleitung"
+    },
+    "T0983": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "koldewey in babylon ausgegrabene tafel tr",
+      "reference": "TUAT.NF 1, S. 109, Einleitung"
+    },
+    "T0997": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "fundort: ras ibn hani, nordpala",
+      "reference": "TUAT.NF 1, S. 120, Einleitung"
+    },
+    "T1047": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "in susa gefundene siegelab",
+      "reference": "TUAT.NF 1, S. 221, Einleitung"
+    },
+    "T1139": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "er großen zahl von steingefaßfragmenten rekonstruieren, die in nippur gefunden wurden.",
+      "reference": "TUAT.NF 2, S. 11, Einleitung"
+    },
+    "T1152": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "die textzeugen a und d stammen aus assur, b aus ch",
+      "reference": "TUAT.NF 2, S. 27, Einleitung"
+    },
+    "T1157": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "die tafel stammt wohl aus babylon, ihr schr",
+      "reference": "TUAT.NF 2, S. 40, Einleitung"
+    },
+    "T1199": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "chatti betreffs der kaufleute von ura auf vier keilschrifttafeln aus ugarit uberliefe",
+      "reference": "TUAT.NF 2, S. 171, Einleitung"
+    },
+    "T1202": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit (kunsthan",
+      "reference": "TUAT.NF 2, S. 174, Einleitung"
+    },
+    "T1221": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "geblieben ist und einen verstandlichen text liefert, ist in susa gefunden worden.",
+      "reference": "TUAT.NF 2, S. 283, Einleitung"
+    },
+    "T1222": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "hier ausgewahlte inschrift wurde in susa auf mehreren sandsteinplatten gefunden, die teil",
+      "reference": "TUAT.NF 2, S. 287, Einleitung"
+    },
+    "T1275": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "als richter keilschrifttafel mit brieflicher anweisung in sumerischer sprache aus girsu (23.",
+      "reference": "TUAT.NF 3, S. 6, Einleitung"
+    },
+    "T1276": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "anschließender freilassung keilschrifttafel mit brieflicher anweisung in akkadischer sprache aus girsu (23.",
+      "reference": "TUAT.NF 3, S. 6, Einleitung"
+    },
+    "T1277": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "arbeitskraften betreffend keilschrifttafel mit brieflicher anweisung in akkadischer sprache aus girsu (23.",
+      "reference": "TUAT.NF 3, S. 7, Einleitung"
+    },
+    "T1281": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eines kaufmanns keilschrifttafel mit brieflicher anweisung in sumerischer sprache aus girsu (23.",
+      "reference": "TUAT.NF 3, S. 10, Einleitung"
+    },
+    "T1287": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "arbeitskrafteanforderung keilschrifttafel mit brieflicher anweisung in sumerischer sprache aus umma (21.",
+      "reference": "TUAT.NF 3, S. 12, Einleitung"
+    },
+    "T1288": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "einen baumeister keilschrifttafel mit brieflicher anweisung in sumerischer sprache aus girsu (21.",
+      "reference": "TUAT.NF 3, S. 13, Einleitung"
+    },
+    "T1289": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "feldbearbeitung gesiegelte keilschrifttafel mit brieflicher anweisung in akkadischer sprache aus uruk (21.",
+      "reference": "TUAT.NF 3, S. 13, Einleitung"
+    },
+    "T1293": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "handlungsaufforderung einer ehefrau keilschrifttafel mit brief in sumerischer sprache aus umma (21.",
+      "reference": "TUAT.NF 3, S. 15, Einleitung"
+    },
+    "T1295": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "r spatbabylonischen abschrift fragment einer mehrkolumnigen keilschrifttafel aus babylon aus spatb",
+      "reference": "TUAT.NF 3, S. 19, Einleitung"
+    },
+    "T1414": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "chiera stehenden amerikanischen grabungskampagne 1927/28 in nuzi entdeckt wurde.",
+      "reference": "TUAT.NF 3, S. 104, Einleitung"
+    },
+    "T1446": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "in kalchu gefunden.",
+      "reference": "TUAT.NF 3, S. 124, Einleitung"
+    },
+    "T1465": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "3), wurde in den koniglichen archiven aus ninive gefunden",
+      "reference": "TUAT.NF 3, S. 136, Einleitung"
+    },
+    "T1469": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "39), stammt aus kalchu und kann",
+      "reference": "TUAT.NF 3, S. 139, Einleitung"
+    },
+    "T1474": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "105), entstammt der koniglichen korrespondenz aus ninive und ist a",
+      "reference": "TUAT.NF 3, S. 142, Einleitung"
+    },
+    "T1504": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "der brief stammt aus sippar, der abse",
+      "reference": "TUAT.NF 3, S. 161, Einleitung"
+    },
+    "T1505": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "vat 3137 vat 3137 gehort zu einem privatarchiv aus babylon, dessen w",
+      "reference": "TUAT.NF 3, S. 162, Einleitung"
+    },
+    "T1510": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "(5-8)als ich sie freilich in (privat-)hausern in uruk entdeckte, habe ic",
+      "reference": "TUAT.NF 3, S. 164, Einleitung"
+    },
+    "T1511": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die tafel wurde in larsa ausgegrab",
+      "reference": "TUAT.NF 3, S. 165, Einleitung"
+    },
+    "T1523": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ct 51, 72 in kopie veroffentlicht, stammt aus babylon und ist n",
+      "reference": "TUAT.NF 3, S. 171, Einleitung"
+    },
+    "T1608": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ras ibn hani;",
+      "reference": "TUAT.NF 3, S. 284, Einleitung"
+    },
+    "T1639": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "auch hier einzeltexte, die bei den englischen grabungen in amarna gefunden wurden.",
+      "reference": "TUAT.NF 3, S. 325, Einleitung"
+    },
+    "T1659": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "das folgende textbeispiel aus ptolemaischer zeit stammt aus elephantine.",
+      "reference": "TUAT.NF 3, S. 344, Einleitung"
+    },
+    "T1728": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "zusammen mit anderen beschworungen auf einer mehrkolumnigen keilschrifttafel aus schuruppak uberliefe",
+      "reference": "TUAT.NF 4, S. 3, Einleitung"
+    },
+    "T1734": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "kischkanu-beschworung keilschrifttafel mit beschworung in sumerischer sprache aus susa (23.",
+      "reference": "TUAT.NF 4, S. 7, Einleitung"
+    },
+    "T1735": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "gegen damonen vierkolumnige keilschrifttafel mit beschworung in akkadischer sprache aus nippur (23.",
+      "reference": "TUAT.NF 4, S. 8, Einleitung"
+    },
+    "T1739": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "en mit zwei weiteren beschworungen auf einer mehrkolumnigen keilschrifttafel aus nippur (21.",
+      "reference": "TUAT.NF 4, S. 12, Einleitung"
+    },
+    "T1741": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "beschworung gegen eine augenkrankheit keilschrifttafel aus nippur (21.",
+      "reference": "TUAT.NF 4, S. 14, Einleitung"
+    },
+    "T1742": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ritualanweisung keilschrifttafel aus nippur (21.",
+      "reference": "TUAT.NF 4, S. 14, Einleitung"
+    },
+    "T1793": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der zweikolumnigen tafel wurden im hof in der nordwestecke des assur-tempels i",
+      "reference": "TUAT.NF 4, S. 96, Einleitung"
+    },
+    "T1799": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "haupttextzeuge ist die fast vollstandig erhaltene tafel w 23264 aus uruk, veroffen",
+      "reference": "TUAT.NF 4, S. 111, Einleitung"
+    },
+    "T1801": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "tafeln mit einzelbeschworungen sind aus uruk und chuzi",
+      "reference": "TUAT.NF 4, S. 122, Einleitung"
+    },
+    "T1802": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die publikation zweier seleukidenzeitlicher tafeln aus uruk durch e.",
+      "reference": "TUAT.NF 4, S. 125, Einleitung"
+    },
+    "T1826": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ras ibn hani, nordpala",
+      "reference": "TUAT.NF 4, S. 245, Einleitung"
+    },
+    "T1827": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ras ibn hani, nordpala",
+      "reference": "TUAT.NF 4, S. 246, Einleitung"
+    },
+    "T1954": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "zwei pharmazeutisch-therapeutische anweisungen keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 5, S. 5, Einleitung"
+    },
+    "T1955": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eine behandlungsvorschrift mit krankheitsangabe keilschrifttafel aus nippur aus der z",
+      "reference": "TUAT.NF 5, S. 5, Einleitung"
+    },
+    "T1968": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "der vierten tafel zahlreiche manuskripte der vierten tafel sind aus ninive, nimrud,",
+      "reference": "TUAT.NF 5, S. 18, Einleitung"
+    },
+    "T1973": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "mit der publikation der spatbabylonischen tontafel w 23292 aus uruk als sptu",
+      "reference": "TUAT.NF 5, S. 26, Einleitung"
+    },
+    "T1987": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "vier kolumnen umfassende tafel (k 2354+) wurde in ninive gefunden und befin",
+      "reference": "TUAT.NF 5, S. 48, Einleitung"
+    },
+    "T1991": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ite drei kolumnen aufweisende fragment einer neuassyrischen tafel aus assur wird heut",
+      "reference": "TUAT.NF 5, S. 54, Einleitung"
+    },
+    "T1994": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ein kommentar zu diesem text wurde ebenfalls in uruk gefunden (s.",
+      "reference": "TUAT.NF 5, S. 59, Einleitung"
+    },
+    "T1996": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "die in der bibliothek des assurbanipal in ninive gefunden und von f",
+      "reference": "TUAT.NF 5, S. 61, Einleitung"
+    },
+    "T2001": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "zwei inhaltlich sehr ahnliche tafeln wurden in assur gefunden",
+      "reference": "TUAT.NF 5, S. 66, Einleitung"
+    },
+    "T2066": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "haus des beschworungspriesters in assur gefunden wurde (a",
+      "reference": "TUAT.NF 5, S. 136, Einleitung"
+    },
+    "T2080": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "aus einer neubabylonischen tafel aus sippar mit sehr",
+      "reference": "TUAT.NF 5, S. 154, Einleitung"
+    },
+    "T2082": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "›haus des beschworungspriesters‹ in assur gefunden worden.",
+      "reference": "TUAT.NF 5, S. 157, Einleitung"
+    },
+    "T2098": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "einiges spricht dafur, daß sie in uruk gefunden wurde, en",
+      "reference": "TUAT.NF 5, S. 173, Einleitung"
+    },
+    "T2099": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": ", vollstandig erhaltene kommentartafel 11n-t3 wurde 1972-73 in nippur gefunden.",
+      "reference": "TUAT.NF 5, S. 175, Einleitung"
+    },
+    "T2151": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "stammt moglicherweise aus dem gleichen grab wie der papyrus ebers in theben/west.",
+      "reference": "TUAT.NF 5, S. 247, Einleitung"
+    },
+    "T2178": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "einen brief an einen gott darstellen.352) er stammt aus saqqara und datie",
+      "reference": "TUAT.NF 5, S. 314, Einleitung"
+    },
+    "T2246": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "mehreren bronzenen grundungsfiguren und steinernen grundungstafeln aus susa.",
+      "reference": "TUAT.NF 6, S. 10, Einleitung"
+    },
+    "T2271": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "cm wurde in raum 6 des ischtar-tempels in assur gefunden und befin",
+      "reference": "TUAT.NF 6, S. 27, Einleitung"
+    },
+    "T2305": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "grabinschriften assurbelkalas alter palast in assur: gruft ii",
+      "reference": "TUAT.NF 6, S. 68, Einleitung"
+    },
+    "T2306": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "e und koniginnen 17.1.1 grabinschriften assurbelkalas alter palast in assur: gruft ii",
+      "reference": "TUAT.NF 6, S. 68, Einleitung"
+    },
+    "T2321": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: emar, tempel d",
+      "reference": "TUAT.NF 6, S. 79, Einleitung"
+    },
+    "T2322": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: emar.",
+      "reference": "TUAT.NF 6, S. 80, Einleitung"
+    },
+    "T2323": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: emar, tempel m",
+      "reference": "TUAT.NF 6, S. 81, Einleitung"
+    },
+    "T2457": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "fragmente dieser inschrift haben sich vielfach in susa gefunden, und zwar",
+      "reference": "TUAT.NF 6, S. 285, Einleitung"
+    },
+    "T2481": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "binschriften ingo kottsieper mit der neugefundenen totenkultstele aus zincirli hat das k",
+      "reference": "TUAT.NF 6, S. 321, Einleitung"
+    },
+    "T2600": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "hymne ist auf einer einkolumnigen keilschrifttafel der altbabylonischen zeit aus larsa?14) uberl",
+      "reference": "TUAT.NF 7, S. 4, Einleitung"
+    },
+    "T2624": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "ni 13088 – stammt aus nippur und wurde",
+      "reference": "TUAT.NF 7, S. 96, Einleitung"
+    },
+    "T2629": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, buyukkal",
+      "reference": "TUAT.NF 7, S. 105, Einleitung"
+    },
+    "T2630": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, buyukkal",
+      "reference": "TUAT.NF 7, S. 108, Einleitung"
+    },
+    "T2631": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, buyukkal",
+      "reference": "TUAT.NF 7, S. 110, Einleitung"
+    },
+    "T2633": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, tempel 1",
+      "reference": "TUAT.NF 7, S. 115, Einleitung"
+    },
+    "T2634": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, tempel 1",
+      "reference": "TUAT.NF 7, S. 117, Einleitung"
+    },
+    "T2636": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: bogazkoy, tempel 1",
+      "reference": "TUAT.NF 7, S. 124, Einleitung"
+    },
+    "T2648": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: theben-west, et-",
+      "reference": "TUAT.NF 7, S. 148, Einleitung"
+    },
+    "T2665": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "– fundort: theben, vermutli",
+      "reference": "TUAT.NF 7, S. 164, Einleitung"
+    },
+    "T2666": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "– fundort: theben, vermutli",
+      "reference": "TUAT.NF 7, S. 164, Einleitung"
+    },
+    "T2668": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: theben-west, dei",
+      "reference": "TUAT.NF 7, S. 165, Einleitung"
+    },
+    "T2672": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: theben-west, dei",
+      "reference": "TUAT.NF 7, S. 170, Einleitung"
+    },
+    "T2681": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "hymnus und gebet an ptah fundort: theben-west, tal",
+      "reference": "TUAT.NF 7, S. 180, Einleitung"
+    },
+    "T2710": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: saqqara, 1825.",
+      "reference": "TUAT.NF 7, S. 211, Einleitung"
+    },
+    "T2722": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: theben- west, de",
+      "reference": "TUAT.NF 7, S. 230, Einleitung"
+    },
+    "T2736": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: saqqara, tierfrie",
+      "reference": "TUAT.NF 7, S. 263, Einleitung"
+    },
+    "T2739": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: theben-west, nor",
+      "reference": "TUAT.NF 7, S. 267, Einleitung"
+    },
+    "T2740": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: saqqara – datieru",
+      "reference": "TUAT.NF 7, S. 268, Einleitung"
+    },
+    "T2741": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "fundort: armant, begrabni",
+      "reference": "TUAT.NF 7, S. 269, Einleitung"
+    },
+    "T2769": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "eine weitere tafel kommt vermutlich aus sippar, die vier",
+      "reference": "TUAT.NF 8, S. 45, Einleitung"
+    },
+    "T2773": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "der haupttextzeuge, eine große sechskolumnige tafel aus ninive, ist wege",
+      "reference": "TUAT.NF 8, S. 75, Einleitung"
+    },
+    "T2822": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "die erste setne-erzahlung der angeblich in theben gefundene papyrus",
+      "reference": "TUAT.NF 8, S. 387, Einleitung"
+    },
+    "T2877": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "den randern beschadigte tafel hs 197 wurde in nippur in der ka",
+      "reference": "TUAT.NF 9, S. 33, Einleitung"
+    },
+    "T2886": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "eine verteilungsaufgabe aus schuruppak keilschrifttafel aus schuruppak (26.",
+      "reference": "TUAT.NF 9, S. 66, Einleitung"
+    },
+    "T2890": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "hier ubersetzte fragment gehort zu einer einkolumnigen tafel aus uruk (tell war",
+      "reference": "TUAT.NF 9, S. 73, Einleitung"
+    },
+    "T2902": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "collection des british museum, london, und stammt entweder aus babylon oder aus",
+      "reference": "TUAT.NF 9, S. 97, Einleitung"
+    },
+    "T2919": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 116, Einleitung"
+    },
+    "T2920": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 119, Einleitung"
+    },
+    "T2921": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 121, Einleitung"
+    },
+    "T2924": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: sippar-amnanum (",
+      "reference": "TUAT.NF 9, S. 125, Einleitung"
+    },
+    "T2925": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: sippar.56) – auf",
+      "reference": "TUAT.NF 9, S. 126, Einleitung"
+    },
+    "T2926": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 126, Einleitung"
+    },
+    "T2933": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 131, Einleitung"
+    },
+    "T2934": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– herkunft: nippur.",
+      "reference": "TUAT.NF 9, S. 132, Einleitung"
+    },
+    "T2936": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "aus lexikalischen listen zwei untere stucke von keilschrifttafeln aus babylon (wahrsche",
+      "reference": "TUAT.NF 9, S. 135, Einleitung"
+    },
+    "T2937": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed); stated as probable or with several witnesses",
+      "evidence": "eine beschworung oberes stuck einer keilschrifttafel aus babylon (wahrsche",
+      "reference": "TUAT.NF 9, S. 136, Einleitung"
+    },
+    "T2945": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ninive, biblioth",
+      "reference": "TUAT.NF 9, S. 157, Einleitung"
+    },
+    "T2948": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– manuskript b: fundort: nippur.",
+      "reference": "TUAT.NF 9, S. 163, Einleitung"
+    },
+    "T2967": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "das steueraufkommen der stadt scharrabanu text: die 1893 in nippur ausgegrabene keilschr",
+      "reference": "TUAT.NF 9, S. 183, Einleitung"
+    },
+    "T2990": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 244, Einleitung"
+    },
+    "T2992": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 246, Einleitung"
+    },
+    "T2993": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 246, Einleitung"
+    },
+    "T2995": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 248, Einleitung"
+    },
+    "T2996": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 250, Einleitung"
+    },
+    "T2998": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 252, Einleitung"
+    },
+    "T2999": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 253, Einleitung"
+    },
+    "T3005": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ras ibn hani, nordpala",
+      "reference": "TUAT.NF 9, S. 262, Einleitung"
+    },
+    "T3006": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, torberei",
+      "reference": "TUAT.NF 9, S. 263, Einleitung"
+    },
+    "T3008": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 265, Einleitung"
+    },
+    "T3011": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, westeing",
+      "reference": "TUAT.NF 9, S. 271, Einleitung"
+    },
+    "T3012": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, konigspa",
+      "reference": "TUAT.NF 9, S. 272, Einleitung"
+    },
+    "T3013": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 272, Einleitung"
+    },
+    "T3015": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, konigspa",
+      "reference": "TUAT.NF 9, S. 275, Einleitung"
+    },
+    "T3016": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, konigspa",
+      "reference": "TUAT.NF 9, S. 276, Einleitung"
+    },
+    "T3017": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 277, Einleitung"
+    },
+    "T3019": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, maison d",
+      "reference": "TUAT.NF 9, S. 279, Einleitung"
+    },
+    "T3020": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, konigspa",
+      "reference": "TUAT.NF 9, S. 280, Einleitung"
+    },
+    "T3021": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "– fundort: ugarit, untersta",
+      "reference": "TUAT.NF 9, S. 280, Einleitung"
+    },
+    "T3040": {
+      "reason": "Findspot stated in the TUAT introduction (manually reviewed)",
+      "evidence": "einer stele des men-cheper-re im bildfeld dieser stele aus karnak (heute im",
+      "reference": "TUAT.NF 9, S. 305, Einleitung"
     }
   },
   "cdli": {

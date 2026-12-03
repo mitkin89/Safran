@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-03",
- "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge; beginnt auf einer Seite ein neuer Beitrag, entscheidet die Stellung des Namens auf der Seite; Verweise auf Anmerkungen („n.“) sind nicht übernommen. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Gesamtregister TUAT III/6 (S. 1321–1353) und Register der Ergänzungslieferung (S. 215–218) Seite für Seite am Seitenbild nachgelesen: Namen korrigiert, fehlende Einträge nachgetragen. TUAT.NF hat kein Namensregister: Personen und Gottheiten dort automatisch aus Titel und Einleitung des Beitrags gesucht (Abgleich mit den Namen aus den Registern von COS und TUAT I–III, ohne Ortsnamen und Autorennamen), Beleg „Einleitung“.",
+ "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge; beginnt auf einer Seite ein neuer Beitrag, entscheidet die Stellung des Namens auf der Seite; Verweise auf Anmerkungen („n.“) sind nicht übernommen. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Gesamtregister TUAT III/6 (S. 1321–1353) und Register der Ergänzungslieferung (S. 215–218) Seite für Seite am Seitenbild nachgelesen: Namen korrigiert, fehlende Einträge nachgetragen. TUAT.NF hat kein Namensregister: Personen und Gottheiten dort automatisch aus Titel und Einleitung des Beitrags gesucht (Abgleich mit den Namen aus den Registern von COS und TUAT I–III, ohne Ortsnamen und Autorennamen), Beleg „Einleitung“. COS-Registerverweise auf Seiten, auf denen zwei Beiträge zusammentreffen, wurden am Seitenbild geklärt; Datierungen in COS IV am Seitenbild aus den Einleitungen gelesen. Biblische Namen, die das Register nur wegen eines Vergleichs in der Einleitung oder einer Anmerkung des Herausgebers nennt (z. B. „Saul und David“ bei COS 1.75), sind nicht übernommen.",
  "texts": {
   "1.1": {
    "date": "um 1291–1279 v.",
@@ -826,6 +826,11 @@
   "1.30": {
    "persons": [
     {
+     "name": "Hardedef",
+     "kind": "Person",
+     "src": "COS I, S. 49, Register"
+    },
+    {
      "name": "Imhotep",
      "kind": "Person",
      "src": "COS I, S. 49, Register"
@@ -849,11 +854,6 @@
   },
   "1.31": {
    "persons": [
-    {
-     "name": "Hardedef",
-     "kind": "Person",
-     "src": "COS I, S. 49, Register"
-    },
     {
      "name": "Intef",
      "kind": "Herrscher",
@@ -1032,6 +1032,11 @@
      "src": "COS I, S. 66, Register"
     },
     {
+     "name": "Khety (Akhtoi)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 66, Register"
+    },
+    {
      "name": "Sesostris I",
      "kind": "Herrscher",
      "src": "COS I, S. 66, Register"
@@ -1107,6 +1112,11 @@
      "src": "COS I, S. 69, Register"
     },
     {
+     "name": "Khahetepre",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
      "name": "Khaneferre",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
@@ -1137,6 +1147,11 @@
      "src": "COS I, S. 69, Register"
     },
     {
+     "name": "Merikare",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
      "name": "Merisekhemre",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
@@ -1157,6 +1172,16 @@
      "src": "COS I, S. 69, Register"
     },
     {
+     "name": "Pepi II, Pepy",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
+     "name": "Sa Re Teti",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
      "name": "Sahure",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
@@ -1168,6 +1193,11 @@
     },
     {
      "name": "Sekennenre",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
+     "name": "Sekhemre-[///]tawy",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
     },
@@ -1188,6 +1218,11 @@
     },
     {
      "name": "Sekhemre-wadjkhau",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
+     "name": "Sekhemre-wahkhau",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
     },
@@ -1258,7 +1293,7 @@
     {
      "name": "Djeser-Teti",
      "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
+     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Djedefre",
@@ -1266,19 +1301,9 @@
      "src": "COS I, S. 71, Register"
     },
     {
-     "name": "Djedy (Djedkare)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
-    },
-    {
      "name": "Hudjefa",
      "kind": "Herrscher",
      "src": "COS I, S. 71, Register"
-    },
-    {
-     "name": "Ka[//]kaure",
-     "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
     },
     {
      "name": "Kaefre",
@@ -1291,9 +1316,14 @@
      "src": "COS I, S. 71, Register"
     },
     {
+     "name": "Khakaure (Senusert III)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 71, Register"
+    },
+    {
      "name": "Khakhepere (Senusert II)",
      "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
+     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Khufu",
@@ -1304,6 +1334,11 @@
      "name": "Maakare",
      "kind": "Herrscher",
      "src": "COS I, S. 71, Register"
+    },
+    {
+     "name": "Meni (Menes)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
     },
     {
      "name": "Menkahor",
@@ -1341,9 +1376,14 @@
      "src": "COS I, S. 71, Register"
     },
     {
+     "name": "Nebkaure (Amenemhet II)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 71, Register"
+    },
+    {
      "name": "Nebpehryre (Ahmose)",
      "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
+     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Neferkare (Pepy II)",
@@ -1351,12 +1391,12 @@
      "src": "COS I, S. 71, Register"
     },
     {
-     "name": "Neferkare-nebi",
+     "name": "Neferkasokar",
      "kind": "Herrscher",
-     "src": "COS I, S. 70, Register"
+     "src": "COS I, S. 71, Register"
     },
     {
-     "name": "Neferkasokar",
+     "name": "Nimaare (Amenemhet III)",
      "kind": "Herrscher",
      "src": "COS I, S. 71, Register"
     },
@@ -1402,6 +1442,11 @@
     },
     {
      "name": "Unas",
+     "kind": "Herrscher",
+     "src": "COS I, S. 71, Register"
+    },
+    {
+     "name": "Userkaef",
      "kind": "Herrscher",
      "src": "COS I, S. 71, Register"
     },
@@ -1543,11 +1588,6 @@
      "name": "Khahetepre",
      "kind": "Herrscher",
      "src": "COS I, S. 72, Register"
-    },
-    {
-     "name": "Khakaure (Senusert III)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Khamudy",
@@ -1700,16 +1740,6 @@
      "src": "COS I, S. 72, Register"
     },
     {
-     "name": "Nebkaure (Amenemhet II)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 71, Register"
-    },
-    {
-     "name": "Nebpehryre (Ahmose)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 71, Register"
-    },
-    {
      "name": "Nebsenre",
      "kind": "Herrscher",
      "src": "COS I, S. 73, Register"
@@ -1748,11 +1778,6 @@
      "name": "Neferkasokar",
      "kind": "Herrscher",
      "src": "COS I, S. 72, Register"
-    },
-    {
-     "name": "Nimaare (Amenemhet III)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Nitikerty",
@@ -1918,11 +1943,6 @@
      "name": "Unas",
      "kind": "Herrscher",
      "src": "COS I, S. 72, Register"
-    },
-    {
-     "name": "Userkaef",
-     "kind": "Herrscher",
-     "src": "COS I, S. 71, Register"
     },
     {
      "name": "Userkaf",
@@ -2094,11 +2114,6 @@
      "name": "Hori",
      "kind": "Person",
      "src": "COS I, S. 89, Register"
-    },
-    {
-     "name": "Joseph",
-     "kind": "Person",
-     "src": "COS I, S. 85, Register"
     },
     {
      "name": "Kagab",
@@ -2283,11 +2298,6 @@
      "src": "COS I, S. 99, Register"
     },
     {
-     "name": "Nebkaure (Amenemhet II)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 104, Register"
-    },
-    {
      "name": "Rensi",
      "kind": "Person",
      "src": "COS I, S. 98, Register"
@@ -2330,6 +2340,11 @@
     {
      "name": "Khakheparre-sonb",
      "kind": "Person",
+     "src": "COS I, S. 104, Register"
+    },
+    {
+     "name": "Nebkaure (Amenemhet II)",
+     "kind": "Herrscher",
      "src": "COS I, S. 104, Register"
     },
     {
@@ -2846,6 +2861,14 @@
     {
      "name": "Heptad",
      "src": "COS I, S. 162, Register"
+    },
+    {
+     "name": "Stormgod",
+     "src": "COS I, S. 162, Register"
+    },
+    {
+     "name": "Sungod",
+     "src": "COS I, S. 162, Register"
     }
    ]
   },
@@ -3047,6 +3070,10 @@
      "src": "COS I, S. 181, Register"
     },
     {
+     "name": "Mt. Tapazzili, GN",
+     "src": "COS I, S. 182, Register"
+    },
+    {
      "name": "Sungod",
      "src": "COS I, S. 181, Register"
     }
@@ -3084,10 +3111,6 @@
     {
      "name": "Halmassuit",
      "src": "COS I, S. 183, Register"
-    },
-    {
-     "name": "Mt. Tapazzili, GN",
-     "src": "COS I, S. 182, Register"
     },
     {
      "name": "Stormgod of Nesa",
@@ -3346,24 +3369,8 @@
   "1.75": {
    "persons": [
     {
-     "name": "Aaron",
-     "kind": "Person",
-     "src": "COS I, S. 193, Register"
-    },
-    {
-     "name": "David",
-     "kind": "Herrscher",
-     "name_de": "David",
-     "src": "COS I, S. 192, Register"
-    },
-    {
      "name": "Kurunta",
      "kind": "Person",
-     "src": "COS I, S. 192, Register"
-    },
-    {
-     "name": "Saul",
-     "kind": "Herrscher",
      "src": "COS I, S. 192, Register"
     },
     {
@@ -3403,11 +3410,6 @@
     {
      "name": "Sun Goddess of Arinna",
      "src": "COS I, S. 193, Register"
-    },
-    {
-     "name": "Yahweh",
-     "name_de": "JHWH",
-     "src": "COS I, S. 192, Register"
     }
    ]
   },
@@ -3685,6 +3687,11 @@
   "1.80": {
    "persons": [
     {
+     "name": "Ammurapi'",
+     "kind": "Herrscher",
+     "src": "COS I, S. 215, Register"
+    },
+    {
      "name": "Puduhepa",
      "kind": "Herrscherin",
      "src": "COS I, S. 215, Register"
@@ -3927,11 +3934,6 @@
     {
      "name": "Belshazzar",
      "kind": "Herrscher",
-     "src": "COS I, S. 285, Register"
-    },
-    {
-     "name": "Daniel",
-     "kind": "Person",
      "src": "COS I, S. 285, Register"
     },
     {
@@ -4184,11 +4186,6 @@
      "kind": "Herrscher",
      "name_de": "Kyros",
      "src": "COS I, S. 310, Register"
-    },
-    {
-     "name": "Hillesba'l",
-     "kind": "Person",
-     "src": "COS I, S. 309, Register"
     },
     {
      "name": "Jeroboam",
@@ -4523,11 +4520,6 @@
      "src": "COS I, S. 358, Register"
     },
     {
-     "name": "Niqmepa",
-     "kind": "Herrscher",
-     "src": "COS I, S. 357, Register"
-    },
-    {
      "name": "SDN-w-RDN",
      "kind": "Herrscher",
      "src": "COS I, S. 358, Register"
@@ -4731,14 +4723,6 @@
    ]
   },
   "1.111": {
-   "persons": [
-    {
-     "name": "Moses",
-     "kind": "Person",
-     "name_de": "Mose",
-     "src": "COS I, S. 391, Register"
-    }
-   ],
    "deities": [
     {
      "name": "Anshar",
@@ -4819,11 +4803,6 @@
     {
      "name": "Usmu",
      "src": "COS I, S. 399, Register"
-    },
-    {
-     "name": "Yahweh",
-     "name_de": "JHWH",
-     "src": "COS I, S. 391, Register"
     }
    ]
   },
@@ -4860,10 +4839,6 @@
     {
      "name": "Hayyashum",
      "src": "COS I, S. 403, Register"
-    },
-    {
-     "name": "Igigi; Igigi-gods",
-     "src": "COS I, S. 402, Register"
     },
     {
      "name": "Ua-ildak",
@@ -5080,6 +5055,11 @@
   },
   "1.117": {
    "deities": [
+    {
+     "name": "Anu, Anum",
+     "name_de": "Anu",
+     "src": "COS I, S. 418, Register"
+    },
     {
      "name": "Igigi; Igigi-gods",
      "src": "COS I, S. 418, Register"
@@ -5323,10 +5303,6 @@
     {
      "name": "Ninurta",
      "src": "COS I, S. 440, Register"
-    },
-    {
-     "name": "Stormgod",
-     "src": "COS I, S. 439, Register"
     }
    ]
   },
@@ -5463,11 +5439,6 @@
    "date_orig": "14th century BCE",
    "date_src": "COS I, S. 449, Einleitung",
    "persons": [
-    {
-     "name": "Adam",
-     "kind": "Person",
-     "src": "COS I, S. 449, Register"
-    },
     {
      "name": "Adapa",
      "kind": "Person",
@@ -6359,6 +6330,11 @@
      "src": "COS I, S. 464, Register"
     },
     {
+     "name": "Ninurta-tukulti-Ashur",
+     "kind": "Herrscher",
+     "src": "COS I, S. 465, Register"
+    },
+    {
      "name": "Samani",
      "kind": "Herrscher",
      "src": "COS I, S. 463, Register"
@@ -6716,6 +6692,11 @@
      "src": "COS I, S. 469, Register"
     },
     {
+     "name": "Sumulael, Sumu-la-el",
+     "kind": "Herrscher",
+     "src": "COS I, S. 470, Register"
+    },
+    {
      "name": "Utu-hegal",
      "kind": "Herrscher",
      "src": "COS I, S. 469, Register"
@@ -6770,6 +6751,10 @@
      "src": "COS I, S. 470, Register"
     },
     {
+     "name": "Ninkarak, Ninkarrak",
+     "src": "COS I, S. 468, Register"
+    },
+    {
      "name": "Nudimmud",
      "src": "COS I, S. 469, Register"
     }
@@ -6791,17 +6776,17 @@
      "src": "COS I, S. 471, Register"
     },
     {
-     "name": "Sumulael, Sumu-la-el",
-     "kind": "Herrscher",
-     "src": "COS I, S. 470, Register"
-    },
-    {
      "name": "Tukulti-Ninurta (I)",
      "kind": "Herrscher",
      "src": "COS I, S. 470, Register"
     }
    ],
    "deities": [
+    {
+     "name": "Anu, Anum",
+     "name_de": "Anu",
+     "src": "COS I, S. 470, Register"
+    },
     {
      "name": "Assur, GN",
      "src": "COS I, S. 470, Register"
@@ -7088,6 +7073,10 @@
     {
      "name": "Shakkan (cattle)",
      "src": "COS I, S. 481, Register"
+    },
+    {
+     "name": "Sirish",
+     "src": "COS I, S. 481, Register"
     }
    ]
   },
@@ -7102,10 +7091,6 @@
      "name": "Shamash",
      "name_de": "Schamasch",
      "src": "COS I, S. 482, Register"
-    },
-    {
-     "name": "Sirish",
-     "src": "COS I, S. 481, Register"
     }
    ]
   },
@@ -7128,10 +7113,6 @@
     {
      "name": "Mami",
      "src": "COS I, S. 495, Register"
-    },
-    {
-     "name": "Sarpanitu(m)",
-     "src": "COS I, S. 492, Register"
     },
     {
      "name": "Shamash",
@@ -7893,11 +7874,6 @@
    "date_src": "COS I, S. 569, Einleitung",
    "persons": [
     {
-     "name": "Noah",
-     "kind": "Person",
-     "src": "COS I, S. 569, Register"
-    },
-    {
      "name": "Ziusudra",
      "kind": "Herrscher",
      "src": "COS I, S. 569, Register"
@@ -8319,11 +8295,6 @@
    "date_src": "COS II, S. 25, Einleitung",
    "deities": [
     {
-     "name": "Amun-Re",
-     "name_de": "Amun-Re",
-     "src": "COS II, S. 25, Register"
-    },
-    {
      "name": "An",
      "src": "COS II, S. 25, Register"
     },
@@ -8375,10 +8346,6 @@
    ],
    "deities": [
     {
-     "name": "Bast, Bastet",
-     "src": "COS II, S. 28, Register"
-    },
-    {
      "name": "Horus",
      "name_de": "Horus",
      "src": "COS II, S. 27, Register"
@@ -8413,11 +8380,19 @@
      "src": "COS II, S. 30, Register"
     },
     {
+     "name": "Bast, Bastet",
+     "src": "COS II, S. 28, Register"
+    },
+    {
      "name": "Behdetite",
      "src": "COS II, S. 29, Register"
     },
     {
      "name": "Khons",
+     "src": "COS II, S. 30, Register"
+    },
+    {
+     "name": "Mut-Bastet",
      "src": "COS II, S. 30, Register"
     },
     {
@@ -9205,6 +9180,11 @@
    ],
    "deities": [
     {
+     "name": "Ea",
+     "name_de": "Ea",
+     "src": "COS II, S. 126, Register"
+    },
+    {
      "name": "Runza",
      "src": "COS II, S. 126, Register"
     },
@@ -9225,6 +9205,11 @@
    "date_src": "COS II, S. 126, Einleitung",
    "persons": [
     {
+     "name": "Halparantiya",
+     "kind": "Herrscher",
+     "src": "COS II, S. 127, Register"
+    },
+    {
      "name": "Muwatali",
      "kind": "Herrscher",
      "src": "COS II, S. 127, Register"
@@ -9244,11 +9229,6 @@
   },
   "2.22B": {
    "persons": [
-    {
-     "name": "Halparantiya",
-     "kind": "Herrscher",
-     "src": "COS II, S. 127, Register"
-    },
     {
      "name": "Huli",
      "kind": "Herrscher",
@@ -9311,7 +9291,19 @@
   "2.25": {
    "date": "um 600 v.",
    "date_orig": "ca. 600 BCE.",
-   "date_src": "COS II, S. 139, Einleitung"
+   "date_src": "COS II, S. 139, Einleitung",
+   "persons": [
+    {
+     "name": "Amminadab",
+     "kind": "Herrscher",
+     "src": "COS II, S. 139, Register"
+    },
+    {
+     "name": "Hissal'il",
+     "kind": "Herrscher",
+     "src": "COS II, S. 139, Register"
+    }
+   ]
   },
   "2.26": {
    "date": "spätes 6. Jh. v.",
@@ -9321,6 +9313,12 @@
     {
      "name": "Ammon, EN",
      "kind": "Person",
+     "src": "COS II, S. 140, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Baal, Ba'al",
      "src": "COS II, S. 140, Register"
     }
    ]
@@ -9399,6 +9397,14 @@
    ],
    "deities": [
     {
+     "name": "Ba'al Semed",
+     "src": "COS II, S. 148, Register"
+    },
+    {
+     "name": "Ba'al Hammon",
+     "src": "COS II, S. 148, Register"
+    },
+    {
      "name": "Rakib-El",
      "src": "COS II, S. 148, Register"
     }
@@ -9427,20 +9433,12 @@
    ],
    "deities": [
     {
-     "name": "Ba'al Semed",
-     "src": "COS II, S. 148, Register"
-    },
-    {
      "name": "Ba'al Shamem",
      "src": "COS II, S. 150, Register"
     },
     {
      "name": "Baal, Ba'al",
      "src": "COS II, S. 149, Register"
-    },
-    {
-     "name": "Ba'al Hammon",
-     "src": "COS II, S. 148, Register"
     },
     {
      "name": "Ba'al KRNTRYs",
@@ -9494,6 +9492,11 @@
      "name": "Attarsamak",
      "kind": "Herrscher",
      "src": "COS II, S. 152, Register"
+    },
+    {
+     "name": "Hadad-Yith'i",
+     "kind": "Herrscher",
+     "src": "COS II, S. 153, Register"
     }
    ],
    "deities": [
@@ -9513,11 +9516,6 @@
    "date_orig": "ninth century BCE",
    "date_src": "COS II, S. 153, Einleitung",
    "persons": [
-    {
-     "name": "Hadad-Yith'i",
-     "kind": "Herrscher",
-     "src": "COS II, S. 153, Register"
-    },
     {
      "name": "Sas-nuri",
      "kind": "Herrscher",
@@ -9732,6 +9730,11 @@
      "src": "COS II, S. 164, Register"
     },
     {
+     "name": "Ya'ir",
+     "kind": "Herrscher",
+     "src": "COS II, S. 164, Register"
+    },
+    {
      "name": "Ysd",
      "kind": "Herrscher",
      "src": "COS II, S. 164, Register"
@@ -9795,6 +9798,16 @@
    "date_src": "COS II, S. 171, Einleitung",
    "persons": [
     {
+     "name": "Ashyahu, Ashyaw",
+     "kind": "Herrscher",
+     "src": "COS II, S. 171, Register"
+    },
+    {
+     "name": "Yaw'asah",
+     "kind": "Person",
+     "src": "COS II, S. 171, Register"
+    },
+    {
      "name": "Yehallel",
      "kind": "Person",
      "src": "COS II, S. 171, Register"
@@ -9843,6 +9856,13 @@
    "date": "Ende 8. Jh. v.",
    "date_orig": "end of the eighth century BCE",
    "date_src": "COS II, S. 174, Einleitung",
+   "persons": [
+    {
+     "name": "Abbiryahu",
+     "kind": "Person",
+     "src": "COS II, S. 174, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Yahweh",
@@ -9893,6 +9913,11 @@
      "name": "Harbek",
      "kind": "Person",
      "src": "COS II, S. 176, Register"
+    },
+    {
+     "name": "Pausiri",
+     "kind": "Person",
+     "src": "COS II, S. 176, Register"
     }
    ],
    "deities": [
@@ -9908,7 +9933,17 @@
    "date_src": "COS II, S. 176, Einleitung",
    "persons": [
     {
+     "name": "Abdamra",
+     "kind": "Person",
+     "src": "COS II, S. 176, Register"
+    },
+    {
      "name": "Geshem",
+     "kind": "Herrscher",
+     "src": "COS II, S. 176, Register"
+    },
+    {
+     "name": "Kainu",
      "kind": "Herrscher",
      "src": "COS II, S. 176, Register"
     },
@@ -9924,6 +9959,11 @@
    "date_orig": "late eighth-century BCE",
    "date_src": "COS II, S. 179, Einleitung",
    "persons": [
+    {
+     "name": "Oniyahu",
+     "kind": "Person",
+     "src": "COS II, S. 179, Register"
+    },
     {
      "name": "Uriyahu",
      "kind": "Person",
@@ -9964,6 +10004,11 @@
      "name": "Ahirom",
      "kind": "Herrscher",
      "src": "COS II, S. 181, Register"
+    },
+    {
+     "name": "Ittoba'l",
+     "kind": "Herrscher",
+     "src": "COS II, S. 181, Register"
     }
    ]
   },
@@ -9972,6 +10017,11 @@
    "date_orig": "fifth century BCE",
    "date_src": "COS II, S. 181, Einleitung",
    "persons": [
+    {
+     "name": "Eshmun'azor",
+     "kind": "Herrscher",
+     "src": "COS II, S. 182, Register"
+    },
     {
      "name": "Tabnit",
      "kind": "Herrscher",
@@ -9990,11 +10040,6 @@
    "date_orig": "mid-fifth century BCE.",
    "date_src": "COS II, S. 182, Einleitung",
    "persons": [
-    {
-     "name": "Eshmun'azor",
-     "kind": "Herrscher",
-     "src": "COS II, S. 182, Register"
-    },
     {
      "name": "Tabnit",
      "kind": "Herrscher",
@@ -10052,7 +10097,7 @@
     {
      "name": "Si'gabbar",
      "kind": "Person",
-     "src": "COS II, S. 185, Register"
+     "src": "COS II, S. 184, Register"
     }
    ],
    "deities": [
@@ -10168,7 +10213,14 @@
   "2.63": {
    "date": "5. Jh. v.",
    "date_orig": "Fifth Century BCE",
-   "date_src": "COS II, S. 189, Einleitung"
+   "date_src": "COS II, S. 189, Einleitung",
+   "persons": [
+    {
+     "name": "Peteese",
+     "kind": "Person",
+     "src": "COS II, S. 189, Register"
+    }
+   ]
   },
   "2.64": {
    "date": "5. Jh. v.",
@@ -10262,6 +10314,10 @@
      "src": "COS II, S. 191, Register"
     },
     {
+     "name": "Hubalu",
+     "src": "COS II, S. 192, Register"
+    },
+    {
      "name": "Manotu",
      "src": "COS II, S. 191, Register"
     },
@@ -10325,10 +10381,6 @@
     }
    ],
    "deities": [
-    {
-     "name": "Hubalu",
-     "src": "COS II, S. 192, Register"
-    },
     {
      "name": "Qaysha",
      "src": "COS II, S. 192, Register"
@@ -10840,7 +10892,19 @@
   "2.84": {
    "date": "1100–1050 v.",
    "date_orig": "1100-1050 BCE",
-   "date_src": "COS II, S. 221, Einleitung"
+   "date_src": "COS II, S. 221, Einleitung",
+   "persons": [
+    {
+     "name": "Abd-Labit, Abd-Labi't",
+     "kind": "Person",
+     "src": "COS II, S. 221, Register"
+    },
+    {
+     "name": "Abd-L'T",
+     "kind": "Person",
+     "src": "COS II, S. 221, Register"
+    }
+   ]
   },
   "2.85": {
    "date": "10. Jh. v.",
@@ -10860,6 +10924,14 @@
    "date_src": "COS II, S. 222, Einleitung",
    "deities": [
     {
+     "name": "Ba'l Qudsh",
+     "src": "COS II, S. 223, Register"
+    },
+    {
+     "name": "Padrishisha'",
+     "src": "COS II, S. 223, Register"
+    },
+    {
      "name": "Sasm",
      "src": "COS II, S. 223, Register"
     }
@@ -10871,16 +10943,8 @@
    "date_src": "COS II, S. 223, Einleitung",
    "deities": [
     {
-     "name": "Ba'l Qudsh",
-     "src": "COS II, S. 223, Register"
-    },
-    {
      "name": "El",
      "name_de": "El",
-     "src": "COS II, S. 223, Register"
-    },
-    {
-     "name": "Padrishisha'",
      "src": "COS II, S. 223, Register"
     }
    ]
@@ -10969,6 +11033,13 @@
    "date": "um 2017–1985 v.",
    "date_orig": "ca. 2017-1985 BCE.",
    "date_src": "COS II, S. 246, Einleitung",
+   "persons": [
+    {
+     "name": "Ibshi-Erra",
+     "kind": "Herrscher",
+     "src": "COS II, S. 246, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Enlil",
@@ -10989,6 +11060,10 @@
     }
    ],
    "deities": [
+    {
+     "name": "An",
+     "src": "COS II, S. 247, Register"
+    },
     {
      "name": "Nanna",
      "src": "COS II, S. 247, Register"
@@ -11066,6 +11141,10 @@
    ],
    "deities": [
     {
+     "name": "An",
+     "src": "COS II, S. 248, Register"
+    },
+    {
      "name": "Dagan",
      "name_de": "Dagan",
      "src": "COS II, S. 248, Register"
@@ -11130,6 +11209,11 @@
    "persons": [
     {
      "name": "Kudur-mabuk",
+     "kind": "Herrscher",
+     "src": "COS II, S. 251, Register"
+    },
+    {
+     "name": "Shimti-shilhak",
      "kind": "Herrscher",
      "src": "COS II, S. 251, Register"
     },
@@ -11253,7 +11337,23 @@
    ]
   },
   "2.107B": {
+   "persons": [
+    {
+     "name": "Sin-le'i",
+     "kind": "Person",
+     "src": "COS II, S. 257, Register"
+    }
+   ],
    "deities": [
+    {
+     "name": "Anu, Anum",
+     "name_de": "Anu",
+     "src": "COS II, S. 257, Register"
+    },
+    {
+     "name": "Mardu/Amurrum",
+     "src": "COS II, S. 257, Register"
+    },
     {
      "name": "Marduk",
      "name_de": "Marduk",
@@ -11265,7 +11365,23 @@
    "date": "um 1749–1712 v.",
    "date_orig": "ca. 1749-1712 BCE",
    "date_src": "COS II, S. 257, Einleitung",
+   "persons": [
+    {
+     "name": "Itur-ashdum",
+     "kind": "Person",
+     "src": "COS II, S. 257, Register"
+    },
+    {
+     "name": "Shuba-ilan",
+     "kind": "Person",
+     "src": "COS II, S. 257, Register"
+    }
+   ],
    "deities": [
+    {
+     "name": "An",
+     "src": "COS II, S. 257, Register"
+    },
     {
      "name": "Ashratum",
      "src": "COS II, S. 257, Register"
@@ -11546,6 +11662,11 @@
    "date_src": "COS II, S. 272, Einleitung",
    "persons": [
     {
+     "name": "Adad-nerari (III)",
+     "kind": "Herrscher",
+     "src": "COS II, S. 272, Register"
+    },
+    {
      "name": "Atarsumki",
      "kind": "Herrscher",
      "src": "COS II, S. 272, Register"
@@ -11634,6 +11755,11 @@
    "date_orig": "772 BCE",
    "date_src": "COS II, S. 283, Einleitung",
    "persons": [
+    {
+     "name": "Adad-nerari (III)",
+     "kind": "Herrscher",
+     "src": "COS II, S. 283, Register"
+    },
     {
      "name": "Hadiyani",
      "kind": "Herrscher",
@@ -11989,6 +12115,11 @@
      "src": "COS II, S. 329, Register"
     },
     {
+     "name": "Ir-Addu",
+     "kind": "Herrscher",
+     "src": "COS II, S. 329, Register"
+    },
+    {
      "name": "Yarimlim",
      "kind": "Herrscher",
      "src": "COS II, S. 329, Register"
@@ -12023,11 +12154,6 @@
      "name": "Abban",
      "kind": "Herrscher",
      "src": "COS II, S. 331, Register"
-    },
-    {
-     "name": "Ir-Addu",
-     "kind": "Herrscher",
-     "src": "COS II, S. 329, Register"
     },
     {
      "name": "Niqmepa",
@@ -12206,6 +12332,10 @@
      "src": "COS II, S. 337, Register"
     },
     {
+     "name": "Ninkarak, Ninkarrak",
+     "src": "COS II, S. 353, Register"
+    },
+    {
      "name": "Ninlil",
      "src": "COS II, S. 352, Register"
     },
@@ -12259,15 +12389,7 @@
    ],
    "deities": [
     {
-     "name": "Anun(n)a, Anunnaki",
-     "src": "COS II, S. 353, Register"
-    },
-    {
      "name": "Assur, GN",
-     "src": "COS II, S. 353, Register"
-    },
-    {
-     "name": "Ninkarak, Ninkarrak",
      "src": "COS II, S. 353, Register"
     }
    ]
@@ -12349,6 +12471,11 @@
     {
      "name": "Marduk-sapik-zeri",
      "kind": "Herrscher",
+     "src": "COS II, S. 368, Register"
+    },
+    {
+     "name": "Marduk-sum-ukin",
+     "kind": "Person",
      "src": "COS II, S. 368, Register"
     },
     {
@@ -12450,11 +12577,6 @@
      "src": "COS II, S. 369, Register"
     },
     {
-     "name": "Marduk-sum-ukin",
-     "kind": "Person",
-     "src": "COS II, S. 368, Register"
-    },
-    {
      "name": "Nawarari",
      "kind": "Person (weibl.)",
      "src": "COS II, S. 369, Register"
@@ -12484,7 +12606,10 @@
      "kind": "Herrscher",
      "src": "COS II, S. 369, Register"
     }
-   ]
+   ],
+   "date": "mittlere Bronzezeit",
+   "date_orig": "This Middle Bronze Age (Level VII) text",
+   "date_src": "COS II, S. 368, Einleitung"
   },
   "2.137": {
    "persons": [
@@ -12539,7 +12664,10 @@
      "name": "Enki, E'a",
      "src": "COS II, S. 377, Register"
     }
-   ]
+   ],
+   "date": "mittlere Bronzezeit",
+   "date_orig": "This Middle Bronze Age (Level VII) document",
+   "date_src": "COS II, S. 369, Einleitung"
   },
   "2.138A": {
    "date": "um 2112–2095 v.",
@@ -12570,7 +12698,20 @@
   "2.139A": {
    "date": "um 2094–2047 v.",
    "date_orig": "ca. 2094-2047 BCE",
-   "date_src": "COS II, S. 388, Einleitung"
+   "date_src": "COS II, S. 388, Einleitung",
+   "persons": [
+    {
+     "name": "Sulgi",
+     "kind": "Herrscher",
+     "src": "COS II, S. 388, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Ninsi'ana, Ninsianna",
+     "src": "COS II, S. 388, Register"
+    }
+   ]
   },
   "2.139B": {
    "deities": [
@@ -12594,6 +12735,10 @@
    "deities": [
     {
      "name": "Inanna",
+     "src": "COS II, S. 390, Register"
+    },
+    {
+     "name": "Ninsi'ana, Ninsianna",
      "src": "COS II, S. 390, Register"
     }
    ]
@@ -12644,6 +12789,13 @@
    "date": "neusumerische Zeit",
    "date_orig": "royal inscription of neo-Sumerian date",
    "date_src": "COS II, S. 395, Einleitung",
+   "persons": [
+    {
+     "name": "Enlil-alsha",
+     "kind": "Person",
+     "src": "COS II, S. 395, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Enlil",
@@ -12805,6 +12957,10 @@
     {
      "name": "An",
      "src": "COS II, S. 409, Register"
+    },
+    {
+     "name": "Ba'u",
+     "src": "COS II, S. 408, Register"
     },
     {
      "name": "Enlil",
@@ -13251,7 +13407,17 @@
   "3.4": {
    "persons": [
     {
+     "name": "Amon-Re, Amun-Re",
+     "kind": "Herrscher",
+     "src": "COS III, S. 16, Register"
+    },
+    {
      "name": "Bakenptah",
+     "kind": "Person",
+     "src": "COS III, S. 16, Register"
+    },
+    {
+     "name": "Kekemwer",
      "kind": "Person",
      "src": "COS III, S. 16, Register"
     },
@@ -13346,13 +13512,18 @@
      "src": "COS III, S. 22, Register"
     },
     {
-     "name": "Ptolemy Eucharistos",
+     "name": "Ptolemy VIII",
      "kind": "Herrscher",
      "src": "COS III, S. 22, Register"
     },
     {
-     "name": "Ptolemy VIII",
-     "kind": "Herrscher",
+     "name": "Sobekmon",
+     "kind": "Person",
+     "src": "COS III, S. 22, Register"
+    },
+    {
+     "name": "Tapanebtepten",
+     "kind": "Person (weibl.)",
      "src": "COS III, S. 22, Register"
     }
    ],
@@ -13910,6 +14081,13 @@
      "kind": "Person",
      "src": "COS III, S. 46, Register"
     }
+   ],
+   "deities": [
+    {
+     "name": "Ea",
+     "name_de": "Ea",
+     "src": "COS III, S. 46, Register"
+    }
    ]
   },
   "3.26": {
@@ -14081,6 +14259,10 @@
    ],
    "deities": [
     {
+     "name": "Fate-deities",
+     "src": "COS III, S. 68, Register"
+    },
+    {
      "name": "Telipinu",
      "src": "COS III, S. 68, Register"
     }
@@ -14121,6 +14303,10 @@
     },
     {
      "name": "Miyatanzipa",
+     "src": "COS III, S. 69, Register"
+    },
+    {
+     "name": "Telipinu",
      "src": "COS III, S. 69, Register"
     }
    ]
@@ -14193,6 +14379,11 @@
      "name": "Semakyahu",
      "kind": "Person",
      "src": "COS III, S. 80, Register"
+    },
+    {
+     "name": "Shemaiah, Shemayahu",
+     "kind": "Person",
+     "src": "COS III, S. 80, Register"
     }
    ],
    "deities": [
@@ -14263,6 +14454,11 @@
   "3.43L": {
    "persons": [
     {
+     "name": "Gemariah, Gemaryahu",
+     "kind": "Person",
+     "src": "COS III, S. 85, Register"
+    },
+    {
      "name": "Malkiyahu",
      "kind": "Person",
      "src": "COS III, S. 85, Register"
@@ -14297,6 +14493,11 @@
   },
   "3.45A": {
    "persons": [
+    {
+     "name": "Ma'abu",
+     "kind": "Person",
+     "src": "COS III, S. 89, Register"
+    },
     {
      "name": "Tarriyelli",
      "kind": "Herrscher",
@@ -14347,6 +14548,11 @@
   "3.45N": {
    "persons": [
     {
+     "name": "Ammurapi'",
+     "kind": "Herrscher",
+     "src": "COS III, S. 99, Register"
+    },
+    {
      "name": "NMY",
      "kind": "Person",
      "src": "COS III, S. 99, Register"
@@ -14371,6 +14577,11 @@
    "persons": [
     {
      "name": "Uzzinu",
+     "kind": "Person",
+     "src": "COS III, S. 105, Register"
+    },
+    {
+     "name": "Uriyahu",
      "kind": "Person",
      "src": "COS III, S. 105, Register"
     }
@@ -14601,11 +14812,6 @@
      "src": "COS III, S. 116, Register"
     },
     {
-     "name": "Esther",
-     "kind": "Person (weibl.)",
-     "src": "COS III, S. 117, Register"
-    },
-    {
      "name": "Hananiah",
      "kind": "Person",
      "src": "COS III, S. 116, Register"
@@ -14620,11 +14826,6 @@
      "name": "Mauziah",
      "kind": "Person",
      "src": "COS III, S. 116, Register"
-    },
-    {
-     "name": "Mordecai",
-     "kind": "Person",
-     "src": "COS III, S. 117, Register"
     },
     {
      "name": "Nathan",
@@ -14948,6 +15149,11 @@
      "kind": "Person",
      "name_de": "Sanballat",
      "src": "COS III, S. 130, Register"
+    },
+    {
+     "name": "Shelemiah",
+     "kind": "Person",
+     "src": "COS III, S. 130, Register"
     }
    ],
    "deities": [
@@ -14969,11 +15175,6 @@
     },
     {
      "name": "Jedaniah, Jedania",
-     "kind": "Person",
-     "src": "COS III, S. 130, Register"
-    },
-    {
-     "name": "Shelemiah",
      "kind": "Person",
      "src": "COS III, S. 130, Register"
     }
@@ -15345,11 +15546,6 @@
      "src": "COS III, S. 168, Register"
     },
     {
-     "name": "Azariah, Azaryahu",
-     "kind": "Person",
-     "src": "COS III, S. 168, Register"
-    },
-    {
      "name": "Jedaniah, Jedania",
      "kind": "Person",
      "src": "COS III, S. 166, Register"
@@ -15382,6 +15578,11 @@
    "date_orig": "456 BCE",
    "date_src": "COS III, S. 168, Einleitung",
    "persons": [
+    {
+     "name": "Azariah, Azaryahu",
+     "kind": "Person",
+     "src": "COS III, S. 168, Register"
+    },
     {
      "name": "Jehohen",
      "kind": "Person (weibl.)",
@@ -15589,6 +15790,11 @@
    "date_src": "COS III, S. 201, Einleitung",
    "persons": [
     {
+     "name": "Ananu",
+     "kind": "Person",
+     "src": "COS III, S. 201, Register"
+    },
+    {
      "name": "Apapa",
      "kind": "Herrscherin",
      "src": "COS III, S. 201, Register"
@@ -15601,6 +15807,12 @@
     {
      "name": "Niqmaddu, Niqmadu",
      "kind": "Herrscher",
+     "src": "COS III, S. 201, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Baal, Ba'al",
      "src": "COS III, S. 201, Register"
     }
    ]
@@ -15872,6 +16084,11 @@
      "name": "Salluah",
      "kind": "Person (weibl.)",
      "src": "COS III, S. 216, Register"
+    },
+    {
+     "name": "Uriah",
+     "kind": "Person",
+     "src": "COS III, S. 217, Register"
     }
    ]
   },
@@ -15879,11 +16096,6 @@
    "persons": [
     {
      "name": "Petekhnum",
-     "kind": "Person",
-     "src": "COS III, S. 217, Register"
-    },
-    {
-     "name": "Uriah",
      "kind": "Person",
      "src": "COS III, S. 217, Register"
     }
@@ -16052,6 +16264,11 @@
      "src": "COS III, S. 239, Register"
     },
     {
+     "name": "Maya",
+     "kind": "Person",
+     "src": "COS III, S. 239, Register"
+    },
+    {
      "name": "Peya",
      "kind": "Person",
      "src": "COS III, S. 239, Register"
@@ -16105,7 +16322,10 @@
      "kind": "Herrscher",
      "src": "COS III, S. 241, Register"
     }
-   ]
+   ],
+   "date": "Amarnazeit",
+   "date_orig": "The Amarna archive preserved three letters from Labʾayu",
+   "date_src": "COS III, S. 241, Einleitung"
   },
   "3.93": {
    "date": "Amarnazeit",
@@ -16265,7 +16485,10 @@
      "kind": "Person",
      "src": "COS III, S. 251, Register"
     }
-   ]
+   ],
+   "date": "mittelbabylonische Zeit",
+   "date_orig": "This text comes from the Middle Babylonian level (Level IV)",
+   "date_src": "COS III, S. 251, Einleitung"
   },
   "3.101C": {
    "persons": [
@@ -16435,6 +16658,11 @@
    "date_src": "COS III, S. 257, Einleitung",
    "persons": [
     {
+     "name": "Ba'al-azki",
+     "kind": "Person",
+     "src": "COS III, S. 257, Register"
+    },
+    {
      "name": "Kabityanu",
      "kind": "Person",
      "src": "COS III, S. 257, Register"
@@ -16483,6 +16711,11 @@
    "date_orig": "709 BCE",
    "date_src": "COS III, S. 258, Einleitung",
    "persons": [
+    {
+     "name": "Nabdi-Yau",
+     "kind": "Person",
+     "src": "COS III, S. 258, Register"
+    },
     {
      "name": "Summa-ilani",
      "kind": "Person",
@@ -16598,7 +16831,19 @@
   "3.116": {
    "date": "664 v.",
    "date_orig": "664 BCE.",
-   "date_src": "COS III, S. 263, Einleitung"
+   "date_src": "COS III, S. 263, Einleitung",
+   "persons": [
+    {
+     "name": "Hammaya",
+     "kind": "Person (weibl.)",
+     "src": "COS III, S. 263, Register"
+    },
+    {
+     "name": "Munahima",
+     "kind": "Person (weibl.)",
+     "src": "COS III, S. 263, Register"
+    }
+   ]
   },
   "3.117": {
    "date": "652 v.",
@@ -16607,6 +16852,11 @@
    "persons": [
     {
      "name": "Lu-ahhe",
+     "kind": "Person",
+     "src": "COS III, S. 264, Register"
+    },
+    {
+     "name": "Marduk-eriba",
      "kind": "Person",
      "src": "COS III, S. 264, Register"
     },
@@ -16622,11 +16872,6 @@
    "date_orig": "649 BCE",
    "date_src": "COS III, S. 264, Einleitung",
    "persons": [
-    {
-     "name": "Marduk-eriba",
-     "kind": "Person",
-     "src": "COS III, S. 264, Register"
-    },
     {
      "name": "Natan-yau",
      "kind": "Person",
@@ -16662,6 +16907,16 @@
    "date_orig": "ca. 1600 BCE",
    "date_src": "COS III, S. 269, Einleitung",
    "persons": [
+    {
+     "name": "Irpa-Addu",
+     "kind": "Person",
+     "src": "COS III, S. 269, Register"
+    },
+    {
+     "name": "Mar-Hanuta",
+     "kind": "Person",
+     "src": "COS III, S. 269, Register"
+    },
     {
      "name": "Sumu-la-ilu",
      "kind": "Person (weibl.)",
@@ -16721,11 +16976,6 @@
   "3.123": {
    "persons": [
     {
-     "name": "Abraham, Abram",
-     "kind": "Person",
-     "src": "COS III, S. 271, Register"
-    },
-    {
      "name": "Akkaiti",
      "kind": "Person (weibl.)",
      "src": "COS III, S. 272, Register"
@@ -16759,11 +17009,6 @@
      "name": "Samas-usur",
      "kind": "Person",
      "src": "COS III, S. 272, Register"
-    },
-    {
-     "name": "Sarah",
-     "kind": "Person (weibl.)",
-     "src": "COS III, S. 271, Register"
     },
     {
      "name": "Silla",
@@ -16897,6 +17142,11 @@
   "3.131": {
    "persons": [
     {
+     "name": "Aba-indasa",
+     "kind": "Person",
+     "src": "COS III, S. 296, Register"
+    },
+    {
      "name": "Irmu",
      "kind": "Person",
      "src": "COS III, S. 296, Register"
@@ -16971,6 +17221,11 @@
      "src": "COS III, S. 299, Register"
     },
     {
+     "name": "Ur-Gula",
+     "kind": "Person",
+     "src": "COS III, S. 299, Register"
+    },
+    {
      "name": "Ur-Nuska",
      "kind": "Person",
      "src": "COS III, S. 299, Register"
@@ -16988,7 +17243,17 @@
    "date_src": "COS III, S. 300, Einleitung",
    "persons": [
     {
+     "name": "Kug-pad",
+     "kind": "Person",
+     "src": "COS III, S. 300, Register"
+    },
+    {
      "name": "Nammah",
+     "kind": "Person",
+     "src": "COS III, S. 300, Register"
+    },
+    {
+     "name": "Ur-Enlila, Ur-Enlil",
      "kind": "Person",
      "src": "COS III, S. 300, Register"
     }
@@ -17012,6 +17277,16 @@
     {
      "name": "Isagani",
      "kind": "Person (weibl.)",
+     "src": "COS III, S. 300, Register"
+    },
+    {
+     "name": "Inim-Sara",
+     "kind": "Person",
+     "src": "COS III, S. 300, Register"
+    },
+    {
+     "name": "Ur-ensahara",
+     "kind": "Person",
      "src": "COS III, S. 300, Register"
     },
     {
@@ -17148,6 +17423,11 @@
      "src": "COS III, S. 303, Register"
     },
     {
+     "name": "Adda-kala",
+     "kind": "Person",
+     "src": "COS III, S. 303, Register"
+    },
+    {
      "name": "Ur-ga",
      "kind": "Person",
      "src": "COS III, S. 303, Register"
@@ -17159,11 +17439,6 @@
    "date_orig": "ca. 2029 BCE",
    "date_src": "COS III, S. 303, Einleitung",
    "persons": [
-    {
-     "name": "Adda-kala",
-     "kind": "Person",
-     "src": "COS III, S. 303, Register"
-    },
     {
      "name": "Pussa",
      "kind": "Person (weibl.)",
@@ -17283,6 +17558,11 @@
      "name": "Ur-Iskur",
      "kind": "Person",
      "src": "COS III, S. 306, Register"
+    },
+    {
+     "name": "Ur-Sin, Ur-suena",
+     "kind": "Person",
+     "src": "COS III, S. 306, Register"
     }
    ]
   },
@@ -17395,6 +17675,11 @@
   },
   "3.145": {
    "persons": [
+    {
+     "name": "Inim-[...]",
+     "kind": "Person",
+     "src": "COS III, S. 316, Register"
+    },
     {
      "name": "Nig-urum",
      "kind": "Person",
@@ -46068,7 +46353,10 @@
      "name": "Amun",
      "src": "COS IV, S. 265, Register"
     }
-   ]
+   ],
+   "date": "Regierungszeit Amenhoteps III.",
+   "date_orig": "Rib-Adda to the Pharaoh of Egypt (Amenhotep III)",
+   "date_src": "COS IV, S. 265, Einleitung"
   },
   "4.39": {
    "persons": [
@@ -46631,7 +46919,10 @@
      "name": "Uduran",
      "src": "COS IV, S. 191, Register"
     }
-   ]
+   ],
+   "date": "um 644–643 v.",
+   "date_orig": "dating to the eponym of Šamaš-da’’inanni (perhaps 644–643 BCE)",
+   "date_src": "COS IV, S. 182, Einleitung"
   },
   "4.89": {
    "persons": [
@@ -46963,7 +47254,10 @@
      "src": "COS IV, S. 263, Register",
      "kind": "Person"
     }
-   ]
+   ],
+   "date": "15. Jh. v.",
+   "date_orig": "All the cuneiform texts date from the 15th century BCE",
+   "date_src": "COS IV, S. 262, Einleitung"
   },
   "4.83": {
    "persons": [
@@ -46992,7 +47286,10 @@
      "src": "COS IV, S. 267, Register",
      "kind": "Herrscher"
     }
-   ]
+   ],
+   "date": "Neues Reich",
+   "date_orig": "letters authored by the pharaoh during the New Kingdom",
+   "date_src": "COS IV, S. 267, Einleitung"
   },
   "4.31": {
    "persons": [
@@ -47227,7 +47524,10 @@
      "name": "Ninšiku",
      "src": "COS IV, S. 199, Register"
     }
-   ]
+   ],
+   "date": "714 v.",
+   "date_orig": "(714 BCE)",
+   "date_src": "COS IV, S. 182, Einleitung"
   },
   "4.58": {
    "persons": [
@@ -47289,7 +47589,10 @@
      "src": "COS IV, S. 236, Register",
      "kind": "Herrscher"
     }
-   ]
+   ],
+   "date": "Zimri-Lim, Jahr 1",
+   "date_orig": "dated this letter to Zimri-Lim year 1",
+   "date_src": "COS IV, S. 236, Einleitung"
   },
   "4.29": {
    "persons": [
@@ -47791,7 +48094,10 @@
      "src": "COS IV, S. 5, Register",
      "kind": "Herrscher"
     }
-   ]
+   ],
+   "date": "1479–1425 v.",
+   "date_orig": "(1479–1425 BCE)",
+   "date_src": "COS IV, S. 5, Einleitung"
   },
   "4.88N": {
    "deities": [
@@ -47988,7 +48294,10 @@
      "src": "COS IV, S. 238, Register",
      "kind": "Person"
     }
-   ]
+   ],
+   "date": "frühe Regierungszeit Zimri-Lims",
+   "date_orig": "during the early reign of Zimri-Lim",
+   "date_src": "COS IV, S. 238, Einleitung"
   },
   "4.32C": {
    "deities": [
@@ -48267,7 +48576,10 @@
      "src": "COS IV, S. 262, Register",
      "kind": "Person"
     }
-   ]
+   ],
+   "date": "15. Jh. v.",
+   "date_orig": "All the cuneiform texts date from the 15th century BCE",
+   "date_src": "COS IV, S. 262, Einleitung"
   },
   "4.88F": {
    "persons": [
@@ -48675,7 +48987,10 @@
      "src": "COS IV, S. 242, Register",
      "kind": "Herrscher"
     }
-   ]
+   ],
+   "date": "Beginn der Regierungszeit Zimri-Lims",
+   "date_orig": "Zimri-Lim, the new king at Mari",
+   "date_src": "COS IV, S. 242, Einleitung"
   },
   "4.17": {
    "persons": [
@@ -48913,7 +49228,10 @@
      "src": "COS IV, S. 235, Register",
      "kind": "Person"
     }
-   ]
+   ],
+   "date": "frühe Regierungszeit Zimri-Lims",
+   "date_orig": "one of the earliest letters from Zimri-Lim’s reign",
+   "date_src": "COS IV, S. 235, Einleitung"
   },
   "4.74": {
    "persons": [
@@ -49925,7 +50243,7 @@
     {
      "name": "El",
      "name_de": "El",
-     "src": "COS II, S. 141, Register"
+     "src": "COS II, S. 140, Register"
     },
     {
      "name": "Shagar",
@@ -49940,7 +50258,14 @@
   "2.47D": {
    "date": "Ende des 8. Jh. v.",
    "date_orig": "end of eighth century BCE",
-   "date_src": "COS II, S. 173, Einleitung"
+   "date_src": "COS II, S. 173, Einleitung",
+   "deities": [
+    {
+     "name": "El",
+     "name_de": "El",
+     "src": "COS II, S. 173, Register"
+    }
+   ]
   },
   "2.114E": {
    "date": "797 v. oder später",
@@ -61432,12 +61757,6 @@
      "kind": "Person",
      "src": "COS III, S. 68, Register"
     }
-   ],
-   "deities": [
-    {
-     "name": "Fate-deities",
-     "src": "COS III, S. 68, Register"
-    }
    ]
   },
   "3.124": {
@@ -61500,6 +61819,11 @@
      "src": "COS I, S. 70, Register"
     },
     {
+     "name": "Djeser-Teti",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
+    },
+    {
      "name": "Djadjay",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
@@ -61516,6 +61840,16 @@
     },
     {
      "name": "Djedkare",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
+    },
+    {
+     "name": "Djedy (Djedkare)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
+    },
+    {
+     "name": "Ka[//]kaure",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
     },
@@ -61545,12 +61879,12 @@
      "src": "COS I, S. 70, Register"
     },
     {
-     "name": "Khufu",
+     "name": "Khakhepere (Senusert II)",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
     },
     {
-     "name": "Meni (Menes)",
+     "name": "Khufu",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
     },
@@ -61595,6 +61929,11 @@
      "src": "COS I, S. 70, Register"
     },
     {
+     "name": "Mon[tuhotep]",
+     "kind": "Herrscher",
+     "src": "COS I, S. 69, Register"
+    },
+    {
      "name": "Nebhepetre (Montuhotep II)",
      "kind": "Herrscher",
      "src": "COS I, S. 69, Register"
@@ -61606,6 +61945,11 @@
     },
     {
      "name": "Nebkaure (Amenemhet II)",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
+    },
+    {
+     "name": "Nebpehryre (Ahmose)",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
     },
@@ -61631,6 +61975,11 @@
     },
     {
      "name": "Neferkare-Khenedu",
+     "kind": "Herrscher",
+     "src": "COS I, S. 70, Register"
+    },
+    {
+     "name": "Neferkare-nebi",
      "kind": "Herrscher",
      "src": "COS I, S. 70, Register"
     },
@@ -61859,12 +62208,6 @@
      "src": "COS III, S. 249, Register"
     },
     {
-     "name": "Solomon",
-     "kind": "Herrscher",
-     "name_de": "Salomo",
-     "src": "COS III, S. 249, Register"
-    },
-    {
      "name": "Yarimlim",
      "kind": "Herrscher",
      "src": "COS III, S. 249, Register"
@@ -62000,6 +62343,11 @@
      "src": "COS II, S. 399, Register"
     },
     {
+     "name": "Bur-Sin",
+     "kind": "Herrscher",
+     "src": "COS II, S. 399, Register"
+    },
+    {
      "name": "Dagania",
      "kind": "Person",
      "src": "COS II, S. 399, Register"
@@ -62020,8 +62368,23 @@
      "src": "COS II, S. 399, Register"
     },
     {
+     "name": "Iku(n)-mishar",
+     "kind": "Person",
+     "src": "COS II, S. 399, Register"
+    },
+    {
+     "name": "Ih-iddinam",
+     "kind": "Person",
+     "src": "COS II, S. 399, Register"
+    },
+    {
      "name": "Illatia",
      "kind": "Person",
+     "src": "COS II, S. 399, Register"
+    },
+    {
+     "name": "Ipiq-Adad",
+     "kind": "Herrscher",
      "src": "COS II, S. 399, Register"
     },
     {
@@ -62194,6 +62557,13 @@
    ]
   },
   "3.40": {
+   "persons": [
+    {
+     "name": "Ehal-Tessup",
+     "kind": "Person",
+     "src": "COS III, S. 69, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Alawayammi",
@@ -62217,6 +62587,10 @@
    "deities": [
     {
      "name": "Amon",
+     "src": "COS III, S. 100, Register"
+    },
+    {
+     "name": "Ba'lu Sapunu",
      "src": "COS III, S. 100, Register"
     }
    ]
@@ -62278,6 +62652,11 @@
     {
      "name": "Amun",
      "src": "COS II, S. 24, Register"
+    },
+    {
+     "name": "Amun-Re",
+     "name_de": "Amun-Re",
+     "src": "COS II, S. 25, Register"
     },
     {
      "name": "Astart, Astar, Astarte",
@@ -62436,11 +62815,6 @@
   "1.116": {
    "deities": [
     {
-     "name": "Anu, Anum",
-     "name_de": "Anu",
-     "src": "COS I, S. 418, Register"
-    },
-    {
      "name": "Ishtar, Istar",
      "name_de": "Ischtar",
      "src": "COS I, S. 418, Register"
@@ -62459,8 +62833,8 @@
   "3.45Q": {
    "persons": [
     {
-     "name": "Ari-Tesub",
-     "kind": "Herrscher",
+     "name": "Hayya'il",
+     "kind": "Person",
      "src": "COS III, S. 100, Register"
     },
     {
@@ -62508,7 +62882,10 @@
      "kind": "Herrscher",
      "src": "COS III, S. 239, Register"
     }
-   ]
+   ],
+   "date": "Amarnazeit",
+   "date_orig": "one of the earliest letters of the Amarna archive",
+   "date_src": "COS III, S. 239, Einleitung"
   },
   "2.114H": {
    "persons": [
@@ -62531,13 +62908,6 @@
    ]
   },
   "2.101B": {
-   "persons": [
-    {
-     "name": "Shimti-shilhak",
-     "kind": "Herrscher",
-     "src": "COS II, S. 251, Register"
-    }
-   ],
    "deities": [
     {
      "name": "Ashimbabbar",
@@ -62569,7 +62939,17 @@
   "2.46": {
    "persons": [
     {
+     "name": "Abd'alga",
+     "kind": "Person",
+     "src": "COS II, S. 166, Register"
+    },
+    {
      "name": "Atlah",
+     "kind": "Person",
+     "src": "COS II, S. 166, Register"
+    },
+    {
+     "name": "Awsalahi",
      "kind": "Person",
      "src": "COS II, S. 166, Register"
     },
@@ -62599,7 +62979,15 @@
   "3.45U": {
    "deities": [
     {
+     "name": "Anatu, Anat",
+     "src": "COS III, S. 104, Register"
+    },
+    {
      "name": "Attartu",
+     "src": "COS III, S. 104, Register"
+    },
+    {
+     "name": "Ba'lu Sapunu",
      "src": "COS III, S. 104, Register"
     }
    ]
@@ -62804,11 +63192,6 @@
   "2.143": {
    "persons": [
     {
-     "name": "Enlil-alsha",
-     "kind": "Person",
-     "src": "COS II, S. 395, Register"
-    },
-    {
      "name": "Lugal-murube",
      "kind": "Person",
      "src": "COS II, S. 395, Register"
@@ -62919,6 +63302,10 @@
     {
      "name": "Sungod",
      "src": "COS III, S. 51, Register"
+    },
+    {
+     "name": "Tesub, Tessub",
+     "src": "COS III, S. 51, Register"
     }
    ]
   },
@@ -63021,6 +63408,13 @@
      "kind": "Person",
      "src": "COS III, S. 45, Register"
     }
+   ],
+   "deities": [
+    {
+     "name": "Ea",
+     "name_de": "Ea",
+     "src": "COS III, S. 45, Register"
+    }
    ]
   },
   "1.104": {
@@ -63032,6 +63426,11 @@
     },
     {
      "name": "Niqmaddu, Niqmadu",
+     "kind": "Herrscher",
+     "src": "COS I, S. 357, Register"
+    },
+    {
+     "name": "Niqmepa",
      "kind": "Herrscher",
      "src": "COS I, S. 357, Register"
     }
@@ -63133,6 +63532,10 @@
     {
      "name": "Inshushinak",
      "src": "COS II, S. 389, Register"
+    },
+    {
+     "name": "Meslamta-e'a",
+     "src": "COS II, S. 389, Register"
     }
    ]
   },
@@ -63204,12 +63607,6 @@
      "kind": "Person",
      "src": "COS II, S. 257, Register"
     }
-   ],
-   "deities": [
-    {
-     "name": "Mardu/Amurrum",
-     "src": "COS II, S. 257, Register"
-    }
    ]
   },
   "3.24": {
@@ -63236,6 +63633,13 @@
    ]
   },
   "3.141": {
+   "persons": [
+    {
+     "name": "Ur-Sin, Ur-suena",
+     "kind": "Person",
+     "src": "COS III, S. 311, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Ninurta",
@@ -63254,6 +63658,11 @@
      "name": "Petethouty",
      "kind": "Person",
      "src": "COS III, S. 23, Register"
+    },
+    {
+     "name": "Ptolemy Eucharistos",
+     "kind": "Herrscher",
+     "src": "COS III, S. 22, Register"
     }
    ],
    "deities": [
@@ -63320,7 +63729,7 @@
     {
      "name": "Yahweh",
      "name_de": "JHWH",
-     "src": "COS III, S. 79, Register"
+     "src": "COS III, S. 78, Register"
     }
    ]
   },
@@ -63341,6 +63750,18 @@
    ]
   },
   "3.43G": {
+   "persons": [
+    {
+     "name": "Azariah, Azaryahu",
+     "kind": "Person",
+     "src": "COS III, S. 84, Register"
+    },
+    {
+     "name": "Gedaliah, Gedalyahu",
+     "kind": "Person",
+     "src": "COS III, S. 84, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Yahweh",
@@ -63348,6 +63769,91 @@
      "src": "COS III, S. 83, Register"
     }
    ]
+  },
+  "3.45G": {
+   "persons": [
+    {
+     "name": "Abdimeki",
+     "kind": "Person",
+     "src": "COS III, S. 93, Register"
+    },
+    {
+     "name": "Akayu",
+     "kind": "Person",
+     "src": "COS III, S. 93, Register"
+    }
+   ]
+  },
+  "3.45C": {
+   "persons": [
+    {
+     "name": "Ahatumilki",
+     "kind": "Person",
+     "src": "COS III, S. 90, Register"
+    }
+   ]
+  },
+  "3.45W": {
+   "persons": [
+    {
+     "name": "Anani, Anabi'",
+     "kind": "Person",
+     "src": "COS III, S. 105, Register"
+    }
+   ]
+  },
+  "3.45P": {
+   "persons": [
+    {
+     "name": "Ari-Tesub",
+     "kind": "Herrscher",
+     "src": "COS III, S. 100, Register"
+    }
+   ]
+  },
+  "1.144": {
+   "deities": [
+    {
+     "name": "Igigi; Igigi-gods",
+     "src": "COS I, S. 475, Register"
+    },
+    {
+     "name": "MuUissu",
+     "src": "COS I, S. 475, Register"
+    }
+   ]
+  },
+  "2.102C": {
+   "deities": [
+    {
+     "name": "Ninsi'ana, Ninsianna",
+     "src": "COS II, S. 253, Register"
+    }
+   ]
+  },
+  "3.45T": {
+   "persons": [
+    {
+     "name": "Shibti-ba'lu",
+     "kind": "Person",
+     "src": "COS III, S. 104, Register"
+    },
+    {
+     "name": "Tiptiba'lu",
+     "kind": "Person",
+     "src": "COS III, S. 104, Register"
+    }
+   ]
+  },
+  "4.52": {
+   "date": "Regierungszeit Zimri-Lims",
+   "date_orig": "during the Reign of Zimri-Lim",
+   "date_src": "COS IV, S. 234, Einleitung"
+  },
+  "4.79D": {
+   "date": "15. Jh. v.",
+   "date_orig": "All the cuneiform texts date from the 15th century BCE",
+   "date_src": "COS IV, S. 262, Einleitung"
   }
  }
 }
