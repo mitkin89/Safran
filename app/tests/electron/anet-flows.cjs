@@ -27,6 +27,7 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");await js("document.querySelector('#anAll').click()");
  // The UI separates provenance evidence from coordinate references and discloses gaps.
  await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
+ assert(await js("(async()=>{const d=document.querySelector('#anBody [data-cos-id=\\'1.111\\'] .anSources'),s=d.querySelector('summary'),row=d.closest('.anE,.anG')||d.parentElement,rel=()=>{const x=s.getBoundingClientRect(),y=row.getBoundingClientRect();return {top:x.top-y.top,left:x.left-y.left}},a=rel();d.open=true;await new Promise(r=>requestAnimationFrame(r));const b=rel();d.open=false;return Math.abs(a.top-b.top)<1&&Math.abs(a.left-b.left)<1})()"),'ⓘ bleibt beim Aufklappen an seiner Stelle');
  await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
  assert(await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources a[data-url=\"https://cdli.earth/artifacts/365278\"]')!==null"),'Enuma elish now has a specific manuscript record');
  assert(await js("!/konkreter Objekt|specific object/.test(document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').textContent)"),'A verified manuscript no longer has the missing-evidence warning');

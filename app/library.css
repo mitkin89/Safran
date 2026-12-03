@@ -3563,10 +3563,14 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anSources > summary { cursor:pointer; color:var(--accent); }
 /* kompakter: Ortsnachweise hinter ⓘ, Lesetexte als 📖-Knopf, Kopieren nur beim Darüberfahren */
 .anInfo { display:inline; margin:0; }
-.anInfo > summary { display:inline-block; list-style:none; cursor:pointer; color:var(--muted, #9aa0a6); padding:0 3px; border-radius:6px; }
+.anInfo > summary { display:inline; list-style:none; cursor:pointer; color:var(--muted, #9aa0a6); padding:0 3px; border-radius:6px; }
 .anInfo > summary::-webkit-details-marker { display:none; }
 .anInfo > summary:hover, .anInfo[open] > summary { color:var(--accent); }
-.anInfo[open] { display:block; margin:4px 0 2px; padding:4px 8px; border-left:2px solid var(--line); }
+/* geöffnet: ⓘ bleibt an seiner Stelle hinter dem Titel, der Inhalt steht als Kasten darunter */
+.anInfo[open] { display:inline; }
+.anInfo[open] > :not(summary) { display:block; margin:0; padding:2px 8px; border-left:2px solid var(--line); }
+.anInfo[open] > summary + * { margin-top:4px; padding-top:4px; }
+.anInfo[open] > :last-child { margin-bottom:2px; padding-bottom:4px; }
 .anRead { font-size:.85em; padding:2px 7px; border:1px solid var(--line); border-radius:999px; background:var(--chip); color:var(--accent); cursor:pointer; white-space:nowrap; text-decoration:none; }
 .anRead:hover { background:var(--card); }
 #anMap, #inMap { position:relative; }
