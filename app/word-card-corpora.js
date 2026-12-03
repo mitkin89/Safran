@@ -43,9 +43,11 @@ function create(D,{GM,Forms,Morph}){
   const heads=new Set((D.mishnah?.roots[root]||[]).map(fold));
   return [...heads].flatMap(head=>extra(head,false).filter(r=>r.corpus==='Mishnah'&&r.root===root));
  }
- // Renderings are grouped regardless of case and of punctuation at the edges ("die Chaliza", "Die Chaliza", "der Chaliza." → two groups, not four);
- // Goldschmidt's capitals are shown in normal case as in the interlinear line (nouns and transliterated names capitalised).
+ // Renderings are grouped by their core words: case, punctuation, and articles or small function words at the edges that only reflect the
+ // German sentence ("die/der Chaliza", "und Chaliza", "durch Chaliza") do not make a different rendering. The exact wordings
+ // stay with the group as variants. Goldschmidt's capitals are shown in normal case as in the interlinear line.
  const EDGE=/^[\s.,;:!?·"“”„‚‘’«»()\[\]]+|[\s.,;:!?·"“”„‚‘’«»()\[\]]+$/g;
+ const FUNCTION_WORDS=new Set('der die das den dem des dieser diese dieses diesem diesen ein eine einen einem einer eines und oder durch mit zu zum zur im in ins am an auf von vom bei beim für aus nach über unter vor als wie so auch'.split(' '));
  function recase(text){
   const letters=text.match(/\p{L}/gu)||[];
   if(!letters.length||letters.filter(c=>c===c.toUpperCase()).length<letters.length*.8)return text;
@@ -53,16 +55,25 @@ function create(D,{GM,Forms,Morph}){
   return text.replace(/[\p{L}\p{M}]+/gu,w=>{if(w!==w.toUpperCase()||w.length<2)return w;const l=w.toLowerCase(),bare=l.normalize('NFC').replace(/\p{M}/gu,'');return nouns.has(bare)||/[^a-zäöüß]/.test(bare)?l[0].toUpperCase()+l.slice(1):l;});
  }
  const renderingLabel=(text,edition)=>{const t=String(text).replace(EDGE,'').replace(/\s+/g,' ');return edition===1?recase(t):t;};
+ function core(label){
+  const words=label.replace(/[.,;:!?·"“”„‚‘’«»()\[\]]/g,' ').split(/\s+/).filter(Boolean);
+  // only at the edges: "Erteilung der Chaliza" keeps its inner article
+  const fn=w=>w==='…'||FUNCTION_WORDS.has(w.toLowerCase());let a=0,b=words.length;
+  while(a<b&&fn(words[a]))a++;while(b>a&&fn(words[b-1]))b--;
+  return a<b?words.slice(a,b).join(' '):words.join(' ');
+ }
  function mishnahRenderings(hits,edition){
   const groups=new Map();
   for(const hit of hits){
    const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
    if(parts.some(part=>!part))continue;
-   const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),text=labels.join(' ⇄ '),key=text.toLowerCase();
-   if(!groups.has(key))groups.set(key,{hits:[],labels:new Map()});
-   const g=groups.get(key);g.hits.push(hit);g.labels.set(text,(g.labels.get(text)||0)+1);
+   const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),cores=labels.map(core);
+   const text=cores.join(' ⇄ '),key=text.toLowerCase(),exact=labels.join(' ⇄ ');
+   if(!groups.has(key))groups.set(key,{hits:[],labels:new Map(),variants:new Map()});
+   const g=groups.get(key);g.hits.push(hit);g.labels.set(text,(g.labels.get(text)||0)+1);g.variants.set(exact,(g.variants.get(exact)||0)+1);
   }
-  return [...groups.values()].map(g=>[[...g.labels].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?1:-1))[0][0],g.hits]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
+  const top=m=>[...m].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?1:-1));
+  return [...groups.values()].map(g=>[top(g.labels)[0][0],g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  function base(ctx){
   if(!ctx.mdl)return [];

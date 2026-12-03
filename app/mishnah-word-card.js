@@ -20,9 +20,9 @@ window.MishnahWordCard = (() => {
   const rest=total-slices.reduce((sum,g)=>sum+g.n,0);
   if(rest)slices.push({k:'rest',t:t('Andere'),n:rest,c:0});
   const ring=window.WordCardChart.ring(slices,total,state.root||state.ctx.head,title,esc,num,percent);
-  const rows=(state.allRenderings?groups:groups.slice(0,10)).map(([text,hits],i)=>{
+  const rows=(state.allRenderings?groups:groups.slice(0,10)).map(([text,hits,variants=[]],i)=>{
    const open=state.rendering===text,n=hits.length;
-   return `<button type="button" class="wcTrR can c${i<7?i+1:0}" data-m-rendering="${esc(text)}" aria-expanded="${open}"><span>${open?'▾':'›'}</span><i class="sw"></i><bdi class="f">${esc(text)}</bdi><span class="b"><i style="width:${100*n/groups[0][1].length}%"></i></span><small class="n">${num(n)}</small><small class="p">${percent(n)}</small></button>${open?state.refs(hits):''}`;
+   return `<button type="button" class="wcTrR can c${i<7?i+1:0}" data-m-rendering="${esc(text)}" aria-expanded="${open}"><span>${open?'▾':'›'}</span><i class="sw"></i><bdi class="f">${esc(text)}</bdi><span class="b"><i style="width:${100*n/groups[0][1].length}%"></i></span><small class="n">${num(n)}</small><small class="p">${percent(n)}</small></button>${open?(variants.length>1||variants[0]?.[0]!==text?`<p class="muted mhVariants">${esc(t('Genauer Wortlaut'))}: ${variants.map(([v,c])=>`<bdi>${esc(v)}</bdi> ${num(c)}`).join(' · ')}</p>`:'')+state.refs(hits):''}`;
   }).join('');
   const more=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
   return `<section class="wcSec mhCardTranslations"><h4>${esc(title)}</h4><div class="wcTrTabs">${tabs}</div><p class="muted">${esc(I18N.t('{} von {} Belegen mit wortweise geprüfter Einzelzuordnung',num(total),num(state.hits.length)))}</p>${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}</section>`;

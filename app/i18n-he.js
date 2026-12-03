@@ -10,6 +10,7 @@ window.I18N_HE = {
     "Wurzel": "שורש",
     "Grundform": "ערך מילוני",
     "Alle Grundformen": "כל הערכים",
+    "Genauer Wortlaut": "הנוסח המדויק",
     "Wurzelsuche nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon (Westminster).": "חיפוש שורש לפי הפניות מפורשות לשורשים במילון Open Scriptures (Westminster).",
     "Wortzuordnung nicht angewendet: {}": "שיוך המילים לא הוחל: {}",
     "Quellstand der Wortzuordnung fehlt": "חסרה חתימת המקור של שיוך המילים",

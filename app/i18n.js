@@ -487,6 +487,7 @@
     "Wortform": "Word form",
     "Grundform": "Lemma",
     "Alle Grundformen": "All lemmas",
+    "Genauer Wortlaut": "Exact wording",
     "Grundform (wo belegt)": "Lemma (where annotated)",
     "Safran (KI-Kontextprüfung)": "Safran (AI context review)",
     "Safran (KI-Kontextprüfung mit SEDRA)": "Safran (AI context review with SEDRA)",
