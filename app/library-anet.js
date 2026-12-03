@@ -225,7 +225,8 @@ function create(host) {
       // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
       const ctxHay = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3]].join(' ') : ''; }; // Datierung und Namen
       const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4], ctxHay('c', c)].join(' '); };
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
+      // Übersetzer (t[3]) werden nicht durchsucht: Namen meinen Personen im Text
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
@@ -299,7 +300,7 @@ function create(host) {
     const key = chapterKey(), body = $('#anBody'), title = $('#anTitle'), fi = $('#anFilter');
     $('#anAll').hidden = !key; // ohne Bibelkapitel gibt es nur den Katalog
     $('#anAll').classList.toggle('on', catalog); $('#anAll').textContent = I18N.t(catalog ? 'Zum Kapitel' : 'Alle Texte');
-    fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, TUAT III/4, Römer, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
+    fi.placeholder = I18N.t(catalog ? 'Katalog filtern (z. B. Gilgamesch, Marduk, TUAT III/4, CTH 321) …' : 'Kapitel filtern (z. B. Traum, Motiv, Akkadisch, 1.93) …');
     if (fi.value !== (catalog ? qCat : qChap)) fi.value = catalog ? qCat : qChap;
     $('#anGrp').hidden = catalog;
     $$('#anGrp button').forEach(b => b.classList.toggle('on', b.dataset.grp === grp));
