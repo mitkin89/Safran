@@ -44,7 +44,12 @@ function create(host) {
   // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
   const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
   const CAL={'2.82':[['Sefire I',CAL_T(13200,222)],['Sefire II',CAL_T(13200,223)],['Sefire III',CAL_T(13200,224)]],'2.33':[['Bar-Hadad',CAL_T(13200,201)]],'2.35':[['Zakkur',CAL_T(13200,202)]],
-    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]]};
+    '2.38':[['Bar-Rakib',CAL_T(13200,216)]],'2.34':[['Tell Fekheriye',CAL_T(11200,2)]],'2.39':[['Tel Dan',CAL_T(13250)]],
+    // Nerab, Bukān und Elephantine/Saqqara (TAD) – Dateinummern aus CALs Textverzeichnis, Stichproben geprüft 2026-12-03 (Sam'alisches, also Hadad und Panamuwa, hat CAL nicht)
+    '2.59':[['Nerab 2',CAL_T(13200,226)]],'3.89':[['Bukān',CAL_T(14200)]],'3.54':[['TAD A1.1',CAL_T(21550,101)]],
+    ...Object.fromEntries([['3.46',1],['3.47',2],['3.48',3],['3.50',5],['3.51',7],['3.52',9],['3.53',10]].map(([c,n])=>[c,[['TAD A4.'+n,CAL_T(23550,400+n)]]])),
+    ...Object.fromEntries([['3.59',1],['3.60',2],['3.61',3],['3.62',4],['3.63',6],['3.66',9]].map(([c,n])=>[c,[['TAD B2.'+n,CAL_T(23302,200+n)]]])),
+    ...Object.fromEntries([['3.70',2],['3.74',6],['3.76',8],['3.77',9],['3.80',12]].map(([c,n])=>[c,[['TAD B3.'+n,CAL_T(23303,300+n)]]]))};
   // Lesetexte aus den eigenen Daten: Greßmann, AOT² (1926, deutsche Übersetzung) und Sachau 1911 (Text und Übersetzung), beide bei archive.org
   function ownReads(cos){
     const out=[],t=tuat();
