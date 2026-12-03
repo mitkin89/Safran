@@ -1,0 +1,705 @@
+{
+ "_note": "Frei lesbare Ausgaben je COS-Nummer (Übersetzung bzw. Umschrift). Aus der Liste des Nutzers 2026-12-03; nicht übernommen: Links auf eine unerlaubte PDF-Kopie von ANET (1969) und AOT²-Links (stehen schon als 📖 AOT² in den eigenen Daten).",
+ "cos": {
+  "1.24": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/DestructionMankind.pdf"
+   }
+  ],
+  "1.28": [
+   {
+    "short": "Scharff",
+    "edition": "Alexander Scharff, Ägyptische Sonnenlieder",
+    "where": "Der große Hymnus an Aton",
+    "lang": "Deutsch",
+    "url": "https://oi-idb-static.uchicago.edu/multimedia/2374/scharff_sonnenlieder_1922.pdf#page=34"
+   }
+  ],
+  "1.38": [
+   {
+    "short": "UCL",
+    "edition": "University College London, Digital Egypt",
+    "where": "Tale of Sanehat",
+    "lang": "Englisch",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/sanehat/text.html"
+   }
+  ],
+  "1.43": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/Peasant.pdf"
+   }
+  ],
+  "1.57": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 2, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/20"
+   }
+  ],
+  "1.60": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 8, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/80"
+   }
+  ],
+  "1.72": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 1, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/10"
+   }
+  ],
+  "1.76": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 3, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/30"
+   }
+  ],
+  "1.77": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 6, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/60"
+   }
+  ],
+  "1.89": [
+   {
+    "short": "Livius",
+    "edition": "Livius",
+    "where": "The Prayer of Nabonidus (4QPrNab)",
+    "lang": "Englisch",
+    "url": "https://www.livius.org/sources/content/dss/4q242-prayer-of-nabonidus/"
+   }
+  ],
+  "1.138": [
+   {
+    "short": "Livius",
+    "edition": "Livius",
+    "where": "The Weidner Chronicle",
+    "lang": "Englisch",
+    "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-19-weidner-chronicle/"
+   }
+  ],
+  "1.150": [
+   {
+    "short": "Livius",
+    "edition": "Livius",
+    "where": "The Dynastic Prophecy",
+    "lang": "Englisch",
+    "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/dynastic-prophecy/"
+   }
+  ],
+  "1.166": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr222",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section2/tr222.htm"
+   }
+  ],
+  "1.178": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr592",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr592.htm"
+   }
+  ],
+  "1.180": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr532",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr532.htm"
+   }
+  ],
+  "1.181": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr531",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr531.htm"
+   }
+  ],
+  "1.182": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr535",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr535.htm"
+   }
+  ],
+  "1.183": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr533",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr533.htm"
+   }
+  ],
+  "1.185": [
+   {
+    "short": "ETCSL",
+    "edition": "University of Oxford, ETCSL",
+    "where": "tr513",
+    "lang": "Englisch",
+    "url": "https://etcsl.orinst.ox.ac.uk/section5/tr513.htm"
+   }
+  ],
+  "2.1": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/urkIV-001.pdf"
+   }
+  ],
+  "2.2B": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/GebelBarkalTuthmosisIII.pdf"
+   }
+  ],
+  "2.2C": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/ArmantTuthmosisIII.pdf"
+   }
+  ],
+  "2.4A": [
+   {
+    "short": "OIP 107",
+    "edition": "University of Chicago, The Battle Reliefs of King Sety I",
+    "where": "S. 3 ff., Tafeln 2–8",
+    "lang": "Englisch",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip107.pdf#page=27"
+   }
+  ],
+  "2.4C": [
+   {
+    "short": "OIP 107",
+    "edition": "University of Chicago, The Battle Reliefs of King Sety I",
+    "where": "S. 27 ff., Tafeln 9–14",
+    "lang": "Englisch",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip107.pdf#page=51"
+   }
+  ],
+  "2.4E": [
+   {
+    "short": "OIP 107",
+    "edition": "University of Chicago, The Battle Reliefs of King Sety I",
+    "where": "S. 103 ff., Tafeln 33–36",
+    "lang": "Englisch",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip107.pdf#page=127"
+   }
+  ],
+  "2.4F": [
+   {
+    "short": "OIP 107",
+    "edition": "University of Chicago, The Battle Reliefs of King Sety I",
+    "where": "S. 87 ff., Tafeln 27–32",
+    "lang": "Englisch",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip107.pdf#page=111"
+   }
+  ],
+  "2.4G": [
+   {
+    "short": "OIP 107",
+    "edition": "University of Chicago, The Battle Reliefs of King Sety I",
+    "where": "S. 79 ff., Tafeln 22–26",
+    "lang": "Englisch",
+    "url": "https://isac-assets.s3.amazonaws.com/isac-publications/oip107.pdf#page=103"
+   }
+  ],
+  "2.5A": [
+   {
+    "short": "Breasted",
+    "edition": "J. H. Breasted, Ancient Records of Egypt 3",
+    "where": "S. 135 · Schlacht bei Kadesch, Gedicht, §§ 305–315",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/ancient-records-of-egypt-vol-3-breasted/page/n162/mode/1up"
+   }
+  ],
+  "2.5B": [
+   {
+    "short": "Breasted",
+    "edition": "J. H. Breasted, Ancient Records of Egypt 3",
+    "where": "S. 142 · Schlacht bei Kadesch, Bulletin, §§ 316–327",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/ancient-records-of-egypt-vol-3-breasted/page/n169/mode/1up"
+   }
+  ],
+  "2.7": [
+   {
+    "short": "Breasted",
+    "edition": "J. H. Breasted, Ancient Records of Egypt 4",
+    "where": "S. 418 · Pije-Stele, datierter Text ab § 815",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/ancient-records-of-egypt-vol-4_202011/page/n440/mode/1up"
+   }
+  ],
+  "2.16": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 5, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/50"
+   }
+  ],
+  "2.18": [
+   {
+    "short": "Hittite Online",
+    "edition": "University of Texas at Austin, Hittite Online",
+    "where": "Lektion 7, Abschnitt Translation",
+    "lang": "Englisch",
+    "url": "https://lrc.la.utexas.edu/eieol/hitol/70"
+   }
+  ],
+  "2.23": [
+   {
+    "short": "Gaß",
+    "edition": "Erasmus Gaß, Die Moabiter",
+    "where": "S. 7–10, Inschrift und Übersetzung (Leseprobe des Verlags)",
+    "lang": "Deutsch",
+    "url": "https://d-nb.info/1279504811/34#page=17"
+   },
+   {
+    "short": "WiBiLex",
+    "edition": "WiBiLex, Mescha / Mescha-Stele",
+    "where": "Abschnitt 2.1",
+    "lang": "Deutsch",
+    "url": "https://www.die-bibel.de/ressourcen/wibilex/altes-testament/mescha-mescha-stele"
+   }
+  ],
+  "2.27": [
+   {
+    "short": "Blum",
+    "edition": "Erhard Blum",
+    "where": "Abschnitt 4, S. 44 ff.",
+    "lang": "Deutsch",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110417944/pdf#page=52"
+   }
+  ],
+  "2.28": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#133"
+   }
+  ],
+  "2.29": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11444"
+   }
+  ],
+  "2.30": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Deutsch",
+    "url": "https://deaps.osu.edu/text_objects/11464"
+   }
+  ],
+  "2.31": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11466"
+   }
+  ],
+  "2.32": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Deutsch",
+    "url": "https://deaps.osu.edu/text_objects/11450"
+   }
+  ],
+  "2.35": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11642"
+   }
+  ],
+  "2.39": [
+   {
+    "short": "Renz",
+    "edition": "Johannes Renz",
+    "where": "S. 657, Zeilen 3–9",
+    "lang": "Deutsch",
+    "url": "https://edoc.hu-berlin.de/server/api/core/bitstreams/f25176cc-bf14-46a8-ad5c-6b7ef3b2e6d2/content#page=32"
+   }
+  ],
+  "2.42": [
+   {
+    "short": "Hanson",
+    "edition": "K. C. Hanson",
+    "where": "Ekron Inscription",
+    "lang": "Englisch",
+    "url": "https://www.kchanson.com/ANCDOCS/westsem/ekron.html"
+   }
+  ],
+  "2.47A": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#163"
+   }
+  ],
+  "2.54": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#75"
+   }
+  ],
+  "2.55": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11441"
+   }
+  ],
+  "2.56": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11453"
+   }
+  ],
+  "2.57": [
+   {
+    "short": "DEAPS",
+    "edition": "Ohio State University, DEAPS",
+    "where": "Text and Translation",
+    "lang": "Englisch",
+    "url": "https://deaps.osu.edu/text_objects/11454"
+   }
+  ],
+  "2.58": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=23&lang=en&page=Esempi#146"
+   }
+  ],
+  "2.85": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#126"
+   }
+  ],
+  "2.118I": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Zylinder aus Dur-Šarrukin",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=68"
+   }
+  ],
+  "2.118J": [
+   {
+    "short": "Frame",
+    "edition": "Grant Frame, Orientalia 68",
+    "where": "Inschrift von Tang-i Var",
+    "lang": "Englisch",
+    "url": "https://oracc.museum.upenn.edu/saao/aebp/downloads/frame_orns68_1999_text.pdf#page=5"
+   }
+  ],
+  "2.119A": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Merodach-Baladan",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=124"
+   }
+  ],
+  "2.119B": [
+   {
+    "short": "Oracc",
+    "edition": "ORACC, RINAP",
+    "where": "Sanherib Nr. 4 (Rassam-Zylinder), Hiskija von Juda und Jerusalem ab Z. 49",
+    "lang": "Englisch",
+    "url": "https://oracc.museum.upenn.edu/rinap/rinap3/Q003478/html"
+   }
+  ],
+  "2.119C": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Lachisch, Reliefbeischrift",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=206"
+   }
+  ],
+  "2.119E": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Bavian-Inschrift, §§ 339–341",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=159"
+   }
+  ],
+  "2.123A": [
+   {
+    "short": "Livius",
+    "edition": "Livius",
+    "where": "The Sippar Cylinder of Nabonidus",
+    "lang": "Englisch",
+    "url": "https://www.livius.org/sources/content/nabonidus-cylinder-from-sippar/"
+   }
+  ],
+  "2.124": [
+   {
+    "short": "Livius",
+    "edition": "Livius",
+    "where": "Cyrus Cylinder",
+    "lang": "Englisch",
+    "url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/"
+   }
+  ],
+  "2.131": [
+   {
+    "short": "Avalon",
+    "edition": "Yale Law School, Avalon Project",
+    "where": "Code of Hammurabi",
+    "lang": "Englisch",
+    "url": "https://avalon.law.yale.edu/ancient/hamcode.asp"
+   }
+  ],
+  "3.1B": [
+   {
+    "short": "Heqanakht",
+    "edition": "Translations and Interpretations of the Heqanakht Letters",
+    "where": "Übersetzungen der Briefe",
+    "lang": "Englisch",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A1639286/FULLTEXT01.pdf#page=3"
+   }
+  ],
+  "3.9": [
+   {
+    "short": "Breasted",
+    "edition": "J. H. Breasted, Ancient Records of Egypt 4",
+    "where": "S. 220 · Haremsverschwörung, Papyri Rollin und Lee, §§ 454 ff.",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/ancient-records-of-egypt-vol-4_202011/page/n247/mode/1up"
+   }
+  ],
+  "3.42A": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#77"
+   }
+  ],
+  "3.43I": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "Inschrift mit Umschrift",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=8&lang=en&page=Esempi#165"
+   }
+  ],
+  "3.92A": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 286, S. 860",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n872/mode/2up"
+   }
+  ],
+  "3.92B": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 289, S. 874",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n886/mode/2up"
+   }
+  ],
+  "3.92C": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 292, S. 881",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n893/mode/2up"
+   }
+  ],
+  "3.92D": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 17, S. 132",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n144/mode/2up"
+   }
+  ],
+  "3.92E": [
+   {
+    "short": "Oracc",
+    "edition": "ORACC, Amarna Letters",
+    "where": "EA 362, Rib-Addi an den Pharao",
+    "lang": "Englisch",
+    "url": "https://oracc.museum.upenn.edu/aemw/amarna/P270873"
+   }
+  ],
+  "3.92F": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 253, S. 810",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n822/mode/2up"
+   }
+  ],
+  "3.92G": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 254, S. 812",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n824/mode/2up"
+   }
+  ],
+  "3.146": [
+   {
+    "short": "Nederhof",
+    "edition": "University of St Andrews, Mark-Jan Nederhof",
+    "where": "Übersetzung und Umschrift",
+    "lang": "Englisch",
+    "url": "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/Dispute.pdf"
+   }
+  ],
+  "4.41": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Rassam-Zylinder (Prisma A)",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=298"
+   }
+  ],
+  "4.42": [
+   {
+    "short": "Luckenbill",
+    "edition": "D. D. Luckenbill, Ancient Records of Assyria and Babylonia II",
+    "where": "Sargons Brief an Aššur",
+    "lang": "Englisch",
+    "url": "https://isac-idb-static.uchicago.edu/multimedia/1105/ancient_records_assyria2.pdf#page=81"
+   }
+  ],
+  "4.80": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 1, S. 61",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n73/mode/2up"
+   }
+  ],
+  "4.81": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 74, S. 374",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n386/mode/2up"
+   }
+  ],
+  "4.83": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 162, S. 655",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n667/mode/2up"
+   }
+  ],
+  "4.84": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 185, S. 699",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n711/mode/2up"
+   }
+  ],
+  "4.86": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon, Die El-Amarna-Tafeln I",
+    "where": "EA 333, S. 947",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/n959/mode/2up"
+   }
+  ]
+ }
+}

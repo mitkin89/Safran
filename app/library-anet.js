@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -39,7 +39,7 @@ function create(host) {
     return (sites.length?siteSources(cosIds,tuIds):'')+readLinks(cosIds,tuIds);
   }
   // Lesetexte unter den Nachweisen: nur Links, die zu einem bestimmten Text führen (Übersetzung bzw. Umschrift), als eigener Knopf 📖
-  const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/.*\/tr\d+\.htm/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
+  const READ=[[/^https:\/\/etcsl\.orinst\.ox\.ac\.uk\/(.*\/tr\d+\.htm|proverbs\/t\.[\d.]+\.html)/,'ETCSL','Englische Übersetzung (ETCSL)'],[/^https:\/\/oracc\.museum\.upenn\.edu\/.+\/[PQX]\d{6}/,'Oracc','Umschrift und englische Übersetzung (Oracc)'],
     [/^https:\/\/elephantine\.smb\.museum\/objects\/object\.php\?o=\d+/,'Elephantine','Umschrift und Übersetzung (Elephantine-Datenbank, Berlin)'],[/^https:\/\/cdli\.earth\/artifacts\/\d+/,'CDLI','Umschrift (CDLI), selten mit Übersetzung'],[/^https:\/\/tla\.digital\//,'TLA','Text im Thesaurus Linguae Aegyptiae']];
   // Altaramäische Inschriften im Comprehensive Aramaic Lexicon (Umschrift, Wörter mit Lexikon verknüpft; geprüft 2026-12-02)
   const CAL_T=(f,sub)=>'https://cal.huc.edu/get_a_chapter.php?file='+f+(sub?'&sub='+sub:'')+'&cset=T';
@@ -60,10 +60,14 @@ function create(host) {
     const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
     const cand=[];for(const id of cosIds)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
     for(const entry of entries)for(const link of entry.links)cand.push(link);
+    // Frei lesbare Ausgaben aus anet-reads.js: ETCSL/Oracc laufen durch die gemeinsame Erkennung, alle anderen bekommen ihren Kurznamen
+    const extra=[];for(const id of cosIds)for(const [short,ed,where,lang,url] of (window.ANET_READS||{})[id]||[]){const label=[ed,where].filter(Boolean).join(' · ');if(READ.some(([re])=>re.test(window.AnetExternal.current(url))))cand.push({url,label});else extra.push([short,label,lang,url]);}
     const seen=new Set(),hits=[],out=[];
     for(const link of cand){const url=window.AnetExternal.current(link.url),r=READ.find(([re])=>re.test(url));if(!r)continue;if(seen.has(url))continue;seen.add(url);hits.push([r,url,link.label]);}
     for(const [r,url,label] of hits){const same=hits.filter(h=>h[0]===r).length>1,sub=same?String(label).split(' · ').filter(x=>x&&!/^CDLI|^Oracc|^ETCSL|^P\d{6}$|—/.test(x))[0]||'':'';
       out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+label)+'">📖 '+esc(r[1])+(sub?' '+esc(sub):'')+'</a>');}
+    const xseen=new Set();for(const [short,label,lang,url] of extra){if(xseen.has(url)||!window.AnetExternal.allowed(url))continue;xseen.add(url);
+      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(lang==='Deutsch'?'Deutsche Übersetzung':lang==='Englisch'?'Englische Übersetzung':'Übersetzung')+' · '+label)+'">📖 '+esc(short)+'</a>');}
     for(const id of cosIds)out.push(...ownReads(id));
     return out.length?' '+out.join(' '):'';
   }
@@ -92,6 +96,8 @@ function create(host) {
   const covers = (e, v) => v == null || e[0] === 0 || (e[0] <= v && v <= e[1]);
   // Einträge eines Kapitels (optional nur die, die einen Vers berühren); null = Daten noch nicht geladen
   function entries(key, v) { const d = data(); if (!d) return null; return (d.refs[key] || []).filter(e => covers(e, v)); }
+  // Suchvergleich: ohne Diakritika, sch/sh/š → s, ß → ss, ä/ae usw. gleich
+  const fold = x => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u').replace(/sch|sh/g, 's').replace(/[ʾʿ'’`]/g, '').replace(/ḫ|kh/g, 'h');
   const docOf = id => (data()?.docs[id]) || ['', '', '', '', '', 0];
   const verseLabel = e => e[0] === 0 ? I18N.t('ganzes Kapitel') : e[1] === 999 ? I18N.t('ab V. {}', e[0]) : e[1] > e[0] ? `${e[0]}–${e[1]}` : String(e[0]);
   // Sprachen und Bände verständlich machen
@@ -175,6 +181,13 @@ function create(host) {
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
+  // COS-Text als Katalogeintrag: Nummer, Titel, Sprache, Zahl der Bibelstellen, deutsche Fassung in TUAT
+  function cosItem(c) {
+    const d = docOf(c), n = (revIndex().get(c) || []).length;
+    const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
+    return `<div class="anE cosE" data-cos-ids="${esc(c)}"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(d[0])}</span> ${siteButtons([c])}</div>`
+      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div></div>`;
+  }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
   let rev = null;
   const revIndex = () => { if (rev) return rev; rev = new Map(); for (const [key, arr] of Object.entries(data().refs)) for (const e of arr) (rev.get(e[2]) || rev.set(e[2], []).get(e[2])).push([key, e]); return rev; };
@@ -196,19 +209,32 @@ function create(host) {
   // „Alle Texte“: Katalog von TUAT und TUAT.NF, nach Band gruppiert; mit Filter als Trefferliste
   function renderCatalog() {
     if (cosView) return renderCosRefs(cosView);
-    const body = $('#anBody'), q = qCat.toLowerCase();
-    $('#anTitle').textContent = I18N.t('TUAT · Alle Texte'); $('#anWhole').hidden = true;
+    const body = $('#anBody'), q = qCat.toLowerCase(), qf = fold(qCat);
+    $('#anTitle').textContent = I18N.t('TUAT und COS · Alle Texte'); $('#anWhole').hidden = true;
     const ids = Object.keys(tuat().t);
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return [t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), tuWhere(t)].join(' ').toLowerCase().includes(q); });
-      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', hit.length))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (hit.length ? hit.slice(0, 400).map(catItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
+      // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
+      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4]].join(' '); };
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t)].join(' ')).includes(qf); });
+      // COS-Texte ohne TUAT-Gegenstück, die passen
+      const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
+      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
+      const n = hit.length + cosHit.length;
+      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(cosItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
     const bands = []; for (const id of ids) { const b = tuText(id)[0]; if (!bands.length || bands[bands.length - 1][0] !== b) bands.push([b, []]); bands[bands.length - 1][1].push(id); }
-    body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length))}</p>`
-      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
-    body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', bands[+d.dataset.i][1].map(catItem).join('')); } }));
+    // COS I–IV (nach Band: 1 = kanonische, 2 = monumentale, 3 = Archivtexte, 4 = Nachträge)
+    const COSV = [['1', 'I', 'Canonical Compositions'], ['2', 'II', 'Monumental Inscriptions'], ['3', 'III', 'Archival Documents'], ['4', 'IV', 'Supplements']];
+    const cnum = c => c.split('.').map(Number), csort = (a, b) => { const x = cnum(a), y = cnum(b); for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+    const cosBands = COSV.map(([k, r, name]) => [k, r, name, Object.keys(data().docs).filter(c => c.split('.')[0] === k).sort(csort)]).filter(b => b[3].length);
+    body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF, {} in COS · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length, Object.keys(data().docs).length))}</p>`
+      + `<h4 class="anCatH">TUAT · TUAT.NF</h4>`
+      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('')
+      + `<h4 class="anCatH" title="${esc(I18N.t('The Context of Scripture, hg. von W. W. Hallo und K. L. Younger'))}">COS · The Context of Scripture</h4>`
+      + cosBands.map(([k, r, name, xs], i) => `<details class="tuBand cosBand" data-c="${i}"><summary><b>COS ${esc(r)}</b> <span class="muted">${esc(name)} · ${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
+    body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', d.dataset.c != null ? cosBands[+d.dataset.c][3].map(cosItem).join('') : bands[+d.dataset.i][1].map(catItem).join('')); } }));
   }
   // Gleiche Einträge mit verschiedenen Versen zusammenfassen: { e, vs: [[v1, v2], …] }
   function merge(list) { const m = new Map(); for (const e of list) { const k = e.slice(2).join('|'); const g = m.get(k); if (g) g.vs.push([e[0], e[1]]); else m.set(k, { e, vs: [[e[0], e[1]]] }); } return [...m.values()]; }
