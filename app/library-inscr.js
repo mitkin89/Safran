@@ -182,6 +182,12 @@ function create(host) {
     const w = x.c === 'HLE' ? BOOK + (pg.length ? ', ' + t('S. {}', pg.join(', ')) : '') : x.intro ? `${x.c} ${x.vol}${pg.length ? ', ' + t('S. {}', pg.join(', ')) : ''}` : (o.w || '').split(' · ').filter(z => z !== (tr(x, 'site') || x.site)).join(' · ');
     return [w, here && here.length ? t('zitiert:') + ' ' + here.map(r => r[2]).join(' · ') : ''].filter(Boolean).map(esc).join(' · ');
   }
+  // Erwähnte Personen nach dem Namensregister der Edition (CIIP; IJO III: biblische Gestalten); lange Listen gekürzt, ganz im Tooltip
+  function pnLine(id) {
+    const x = insOf(id), pn = (en() && x.pn_en) || x.pn; if (!pn || !pn.length) return '';
+    const show = pn.slice(0, 6).join(', ') + (pn.length > 6 ? ' ' + t('und {} weitere', pn.length - 6) : '');
+    return `<span class="inPn" title="${esc(t('Personen laut Namensregister der Edition') + (pn.length > 6 ? ': ' + pn.join(', ') : ''))}">${esc(t('Personen:'))} ${esc(show)}</span>`;
+  }
   function onlineHtml(id) {
     const labels = { volume:'Editionsband / Vorschau (Zugang ggf. erforderlich)', digital:'Digitale Edition / Datensatz', museum:'Museum / digitalisierte Sammlung', preview:'Verlagsleseprobe (Auszug)' };
     const all = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
@@ -207,11 +213,11 @@ function create(host) {
     const pg = [...new Set(here.map(r => r[3]).filter(Boolean))];
     return `<div class="anE inE" data-id="${esc(id)}" data-vs="${esc(here.map(r => vsOf(parse(r[0] || '')) || '').filter(Boolean).join(','))}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}>`
       + `<div class="anH${vs ? '' : ' nov'}">${vs ? `<span class="anVs">${vs}</span>` : ''}<span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div>`
-      + `<div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, here, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
+      + `<div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, here, pg), pnLine(id), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, here)}</div>`;
   }
   const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
     return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t(CORP[k.split(' ')[0]] || '') + ' – ' + t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : abbr(k)).join(', ')}`; };
-  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
+  const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, ...(x.pn || []), ...(x.pn_en || []), x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
   const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
   function renderSection() {
     const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();

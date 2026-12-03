@@ -921,6 +921,17 @@ for k,v in INS.items():
   if CROSS.get(k): ins[k]['x']=sorted(CROSS[k],key=lambda z:(z.split()[0],[int(t) if t.isdigit() else 0 for t in z.split()[1:]]))
 fix={'Mishnah Moed Katan 3:8':'Mishnah Moed Katan 3:8-9','Mishnah Eduyot 5:6':'Mishnah Eduyot 5:6-7'}
 refs=[[fix.get(r['ref'],r['ref']) if r['ins'].startswith('JIGRE') else r['ref'],r['ins'],re.sub(r'\s+',' ',r['raw']).strip(' ,(;'),r.get('page')]+([1] if r.get('o') else []) for r in REFS]
+# ---- Erwähnte Personen: CIIP aus dem kumulativen Namensregister (Bd. VI/2), IJO III aus dem Register „Biblical figures, angels and demons“ ----
+from names_index import ciip_names
+_PN=ciip_names(os.path.join(SRC,'negev2.txt'))
+_IJO3PN={'Syr76':['David','Ramiel','Ugrit'],'Syr96':['Mose'],'Syr97':['Mose'],'Syr98':['Mose'],'Syr99':['Mose','Levi'],'Syr100':['Salomo'],
+ 'Syr102':['Aaron'],'Syr103':['David','Samuel','Hanna (?)'],'Syr104':['Ahasveros','Ester','Mordechai'],'Syr105':['Elija'],'Syr106':['Hiël']}
+_IJO3PN_EN={'Mose':'Moses','Salomo':'Solomon','Hanna (?)':'Hannah (?)','Ahasveros':'Ahasuerus','Ester':'Esther','Elija':'Elijah','Hiël':'Hiel'}
+_np=0
+for _k,_x in ins.items():
+  if _x['c']=='CIIP' and not _x.get('intro') and _PN.get(_x['n']): _x['pn']=_PN[_x['n']]; _np+=1
+  if _x['c']=='IJO' and _x.get('sig') in _IJO3PN: _x['pn']=_IJO3PN[_x['sig']]; _x['pn_en']=[_IJO3PN_EN.get(z,z) for z in _x['pn']]; _np+=1
+print('Einträge mit Personen aus Registern:',_np)
 # ---- Datierung: CIIP-Titel enden auf die Datierung der Edition („…, 1 c. BCE-1 c. CE“) -> eigenes Feld, deutsch ohne „Chr.“ ----
 _DT=re.compile(r',\s*((?:ca\.\s*|late\s+|later\s+|early\s+|before\s+|mid\s+|(?:2nd|second|1st|first)\s+half\s+of\s+)*(?:I|\d+)[^,]*?\b(?:BCE|CE|BC|AD|c\.)[\s()?.]*)$')
 def _de_date(d):
