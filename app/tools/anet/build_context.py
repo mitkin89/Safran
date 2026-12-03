@@ -21,7 +21,7 @@ for k,e in K.items():
         r=rec(e)
         if r: out['c'][k]=r
 byKey={}
-for i,t in T.items(): byKey.setdefault(f'{t[0]} {t[1]}',i)
+for i,t in sorted(T.items(),key=lambda x:x[1][5]): byKey.setdefault(f'{t[0]} {t[1]}',i)  # bei gleicher Seite: der Text vor der Abschnittsüberschrift
 for k,e in K.items():
     if k.startswith('TUAT') and k in byKey:
         r=rec(e)

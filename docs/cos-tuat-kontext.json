@@ -1081,11 +1081,6 @@
      "name": "Re",
      "name_de": "Re",
      "src": "COS I, S. 68, Register"
-    },
-    {
-     "name": "Thoth",
-     "name_de": "Thot",
-     "src": "COS I, S. 68, Register"
     }
    ]
   },
@@ -4074,7 +4069,7 @@
     },
     {
      "name": "Els",
-     "src": "COS I, S. 299, Register"
+     "src": "COS I, S. 300, Register"
     },
     {
      "name": "Nikkal",
@@ -4087,10 +4082,6 @@
     {
      "name": "Rasap",
      "src": "COS I, S. 299, Register"
-    },
-    {
-     "name": "Shalim",
-     "src": "COS I, S. 300, Register"
     },
     {
      "name": "Shapash",
@@ -6368,11 +6359,6 @@
      "src": "COS I, S. 464, Register"
     },
     {
-     "name": "Ninurta-tukulti-Ashur",
-     "kind": "Herrscher",
-     "src": "COS I, S. 465, Register"
-    },
-    {
      "name": "Samani",
      "kind": "Herrscher",
      "src": "COS I, S. 463, Register"
@@ -6455,11 +6441,6 @@
      "src": "COS I, S. 463, Register"
     },
     {
-     "name": "Sulili",
-     "kind": "Herrscher",
-     "src": "COS I, S. 463, Register"
-    },
-    {
      "name": "Tiglath-pileser (I)",
      "kind": "Herrscher",
      "src": "COS I, S. 465, Register"
@@ -6478,11 +6459,6 @@
      "name": "Tudiya",
      "kind": "Herrscher",
      "src": "COS I, S. 463, Register"
-    },
-    {
-     "name": "Tukulti-Ninurta (I)",
-     "kind": "Herrscher",
-     "src": "COS I, S. 464, Register"
     },
     {
      "name": "Tukulti-Ninurta (II)",
@@ -6792,10 +6768,6 @@
      "name": "Nabu",
      "name_de": "Nabu",
      "src": "COS I, S. 470, Register"
-    },
-    {
-     "name": "Ninkarak, Ninkarrak",
-     "src": "COS I, S. 468, Register"
     },
     {
      "name": "Nudimmud",
@@ -8446,10 +8418,6 @@
     },
     {
      "name": "Khons",
-     "src": "COS II, S. 30, Register"
-    },
-    {
-     "name": "Mut-Bastet",
      "src": "COS II, S. 30, Register"
     },
     {
@@ -15882,11 +15850,6 @@
   "3.87H": {
    "persons": [
     {
-     "name": "Ahio",
-     "kind": "Person",
-     "src": "COS III, S. 215, Register"
-    },
-    {
      "name": "Ahutab",
      "kind": "Person",
      "src": "COS III, S. 215, Register"
@@ -17049,11 +17012,6 @@
     {
      "name": "Isagani",
      "kind": "Person (weibl.)",
-     "src": "COS III, S. 300, Register"
-    },
-    {
-     "name": "Ur-ensahara",
-     "kind": "Person",
      "src": "COS III, S. 300, Register"
     },
     {
@@ -19661,9 +19619,6 @@
    ]
   },
   "TUAT I/1 39": {
-   "date": "2. Jh. v.",
-   "date_orig": "2. Jahrhundert v. Chr.",
-   "date_src": "TUAT I/1, S. 39, Einleitung",
    "persons": [
     {
      "name": "Ahab",
@@ -20626,8 +20581,8 @@
    ]
   },
   "TUAT I/3 200": {
-   "date": "7 v.",
-   "date_orig": "7 v. Chr.",
+   "date": "um 2027 v.",
+   "date_orig": "Ibbi-Sin (ca. 2027 v. Chr.)",
    "date_src": "TUAT I/3, S. 200, Einleitung",
    "persons": [
     {
@@ -20992,8 +20947,8 @@
    ]
   },
   "TUAT I/3 206": {
-   "date": "59 v.",
-   "date_orig": "59 v. Chr.",
+   "date": "um 2340–2159 v.",
+   "date_orig": "Akkade-Zeit (ca. 2340-2159 v. Chr.)",
    "date_src": "TUAT I/3, S. 206, Einleitung",
    "persons": [
     {
@@ -21170,8 +21125,8 @@
    ]
   },
   "TUAT I/3 210": {
-   "date": "270–1240 v.",
-   "date_orig": "270-1240 v. Chr.",
+   "date": "um 1270–1240 v.",
+   "date_orig": "Regierungszeit König Ammistamrus II. (etwa 1270-1240 v. Chr.)",
    "date_src": "TUAT I/3, S. 210, Einleitung",
    "persons": [
     {
@@ -21317,8 +21272,8 @@
    ]
   },
   "TUAT I/3 213": {
-   "date": "7. Jh. v.",
-   "date_orig": "7. Jahrhundert v. Chr.",
+   "date": "17. Jh. v.",
+   "date_orig": "aus dem 17. Jahrhundert v. Chr.",
    "date_src": "TUAT I/3, S. 213, Einleitung",
    "persons": [
     {
@@ -21379,8 +21334,8 @@
    ]
   },
   "TUAT I/3 214": {
-   "date": "330 v.",
-   "date_orig": "330 v. Chr.",
+   "date": "um 1360–1330 v.",
+   "date_orig": "Regierungszeit Niqmaddus II. (etwa 1360-1330 v. Chr.)",
    "date_src": "TUAT I/3, S. 214, Einleitung",
    "persons": [
     {
@@ -21702,8 +21657,8 @@
    ]
   },
   "TUAT I/3 220": {
-   "date": "192 v.",
-   "date_orig": "192 v. Chr.",
+   "date": "1192 v.",
+   "date_orig": "1192 v. Chr.",
    "date_src": "TUAT I/3, S. 220, Einleitung",
    "persons": [
     {
@@ -27206,8 +27161,8 @@
    ]
   },
   "TUAT I/5 471": {
-   "date": "295 v.",
-   "date_orig": "295 v.Chr.",
+   "date": "um 1330–1295 v.",
+   "date_orig": "Mursili II. (er regierte etwa 1330-1295 v.Chr.)",
    "date_src": "TUAT I/5, S. 471, Einleitung",
    "persons": [
     {
@@ -27361,8 +27316,8 @@
    ]
   },
   "TUAT I/5 492": {
-   "date": "200 v.",
-   "date_orig": "200 v. Chr.",
+   "date": "um 1220–1200 v.",
+   "date_orig": "Suppiluliama II. (regierte etwa 1220-1200 v. Chr.)",
    "date_src": "TUAT I/5, S. 492, Einleitung",
    "persons": [
     {
@@ -28391,8 +28346,8 @@
    ]
   },
   "TUAT I/6 626": {
-   "date": "5 v.",
-   "date_orig": "5v. Chr.",
+   "date": "um 785 v.",
+   "date_orig": "ungefähr aus dem Jahre 785 v. Chr.",
    "date_src": "TUAT I/6, S. 626, Einleitung",
    "persons": [
     {
@@ -29152,8 +29107,8 @@
    ]
   },
   "TUAT II/1 102": {
-   "date": "3 v.",
-   "date_orig": "3 v.Chr.",
+   "date": "1439–1413 v.",
+   "date_orig": "Regierungszeit Amenophis' II. (1439-1413 v.Chr.)",
    "date_src": "TUAT II/1, S. 102, Einleitung",
    "persons": [
     {
@@ -29179,8 +29134,8 @@
    ]
   },
   "TUAT II/1 111": {
-   "date": "3–1403 v.",
-   "date_orig": "3-1403 v. Chr.",
+   "date": "1413–1403 v.",
+   "date_orig": "Regierung Thutmosis' IV. (1413-1403 v. Chr.)",
    "date_src": "TUAT II/1, S. 111, Einleitung",
    "deities": [
     {
@@ -29221,8 +29176,8 @@
    ]
   },
   "TUAT II/1 12": {
-   "date": "24 v.",
-   "date_orig": "24 v. Chr.",
+   "date": "um 2143–2124 v.",
+   "date_orig": "Gudea von Lagasch (ca. 2143-2124 v. Chr.)",
    "date_src": "TUAT II/1, S. 12, Einleitung",
    "persons": [
     {
@@ -29730,8 +29685,8 @@
    ]
   },
   "TUAT II/1 46": {
-   "date": "100 v.",
-   "date_orig": "100 v. Chr.",
+   "date": "um 1100 v.",
+   "date_orig": "um 1100 v. Chr.",
    "date_src": "TUAT II/1, S. 46, Einleitung",
    "persons": [
     {
@@ -30255,8 +30210,8 @@
    ]
   },
   "TUAT II/1 89": {
-   "date": "695 v.",
-   "date_orig": "695 v. Chr.",
+   "date": "um 1717–1695 v.",
+   "date_orig": "Zimri-Lim, König von Mari (ca. 1717-1695 v. Chr.)",
    "date_src": "TUAT II/1, S. 89, Einleitung",
    "persons": [
     {
@@ -30363,8 +30318,8 @@
    ]
   },
   "TUAT II/1 92": {
-   "date": "695 v.",
-   "date_orig": "695 v. Chr.",
+   "date": "1717–1695 v.",
+   "date_orig": "Zimri-Lim, König von Mari (1717-1695 v. Chr.)",
    "date_src": "TUAT II/1, S. 92, Einleitung",
    "persons": [
     {
@@ -32450,8 +32405,8 @@
    ]
   },
   "TUAT II/4 489": {
-   "date": "245 v.",
-   "date_orig": "245 v.Chr.",
+   "date": "1274–1245 v.",
+   "date_orig": "Salmanassar I. (1274-1245 v.Chr.)",
    "date_src": "TUAT II/4, S. 489, Einleitung",
    "persons": [
     {
@@ -32587,8 +32542,8 @@
    ]
   },
   "TUAT II/4 497": {
-   "date": "307–1282 v.",
-   "date_orig": "307-1282 v.Chr.",
+   "date": "um 1307–1282 v.",
+   "date_orig": "etwa von 1307-1282 v.Chr.",
    "date_src": "TUAT II/4, S. 497, Einleitung",
    "persons": [
     {
@@ -32676,8 +32631,8 @@
    ]
   },
   "TUAT II/4 501": {
-   "date": "8. Jh. v.",
-   "date_orig": "8. Jh. v. Chr.",
+   "date": "18. Jh. v.",
+   "date_orig": "im 18. Jh. v. Chr.",
    "date_src": "TUAT II/4, S. 501, Einleitung",
    "persons": [
     {
@@ -34715,8 +34670,8 @@
    ]
   },
   "TUAT II/5 752": {
-   "date": "759 v.",
-   "date_orig": "759 v. Chr.",
+   "date": "um 1782–1759 v.",
+   "date_orig": "Zimrilim von Mari (etwa 1782-1759 v. Chr.)",
    "date_src": "TUAT II/5, S. 752, Einleitung",
    "persons": [
     {
@@ -35339,8 +35294,8 @@
    ]
   },
   "TUAT II/6 884": {
-   "date": "3. Jh. v.",
-   "date_orig": "3 Jh. v. Chr.",
+   "date": "13. Jh. v.",
+   "date_orig": "19. Dyn., 13. Jh. v. Chr.",
    "date_src": "TUAT II/6, S. 884, Einleitung"
   },
   "TUAT II/6 885": {
@@ -35349,8 +35304,8 @@
    "date_src": "TUAT II/6, S. 885, Einleitung"
   },
   "TUAT II/6 886": {
-   "date": "3. Jh. v.",
-   "date_orig": "3. Jh. v. Chr.",
+   "date": "Ende des 13. Jh. v.",
+   "date_orig": "Ende 13. Jh. v. Chr.",
    "date_src": "TUAT II/6, S. 886, Einleitung",
    "persons": [
     {
@@ -38593,8 +38548,8 @@
    ]
   },
   "TUAT III/5 930": {
-   "date": "40 v.",
-   "date_orig": "40 v. Chr.",
+   "date": "1144–1140 v.",
+   "date_orig": "Regierungszeit des Königs Ramses V. (1144-1140 v. Chr.)",
    "date_src": "TUAT III/5, S. 930, Einleitung",
    "persons": [
     {
@@ -38774,8 +38729,8 @@
    ]
   },
   "TUAT III/5 991": {
-   "date": "500 v.",
-   "date_orig": "500 v. Chr.",
+   "date": "ab um 1500 v.",
+   "date_orig": "im Neuen Reich (ab ca. 1500 v. Chr.)",
    "date_src": "TUAT III/5, S. 991, Einleitung",
    "persons": [
     {
