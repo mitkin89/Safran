@@ -288,8 +288,12 @@ test('Berakhot word reviews bind both editions and every projected finding to th
   }
   for(const ref of new Set([r.ref,...Object.keys(r.crossUnitSources||{})]))assert(M.project(v,ref,book.crossUnitSources).wordReviewed);
  }
- const contextOnly=loadBook('Mishnah Ketubot').versions.hoffmann;
- assert(contextOnly.units['1:1'].contextReview);assert(!contextOnly.units['1:1'].wordReview);
+ const context=reviews.find(r=>r.version==='hoffmann'&&r.ref==='1:1');
+ const contextOnly={units:{'1:1':{
+  he:book.versions.hoffmann.units['1:1'].he,
+  groups:context.groups,
+  contextReview:{unrenderedHebrew:context.unrenderedHebrew}
+ }}};
  assert.equal(M.project(contextOnly,'1:1').wordReviewed,false);
 });
 
@@ -301,4 +305,33 @@ test('A mixed projection retains the word review status of each contributing Ger
  const projected=M.project(v,'1:1',{'1:1':{he:['א']}});
  assert.equal(projected.wordReviewed,false);
  assert.deepEqual(projected.groups.map(g=>g.wordReviewed),[true,false]);
+});
+
+test('Nazir distinguishes the older context findings, the German reading and the Kaufmann word',()=>{
+ const env={window:{}},title='Mishnah Nazir';
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),env);
+ const book=env.window.MISHNAH_GERMAN_BOOKS[title];
+ for(const [key,originRef,reading]of [['hoffmann','4:2','bestehen bleibt.'],['goldschmidt','4:1','BLEIBT BESTEHEN.']]){
+  const projection=M.project(book.versions[key],'4:2',book.crossUnitSources);
+  assert.equal(projection.he[9],'בטל');
+  const group=M.displayPlan(projection).find(g=>g.de===reading);
+  assert.equal(group.originRef,originRef);
+  assert.equal(group.wordReviewed,true);
+  assert.equal(group.he.length,0);
+  assert.deepEqual(Array.from(group.candidateHe),[9]);
+  assert.equal(group.placement,'candidate');
+  assert.match(group.note,/Aufhebung/);
+ }
+ const relocated=M.project(book.versions.hoffmann,'9:3',book.crossUnitSources);
+ assert(relocated.groups.some(g=>g.originRef==='9:4'&&g.de==='Nechemja'&&g.he.includes(68)));
+ assert(!relocated.contextReview.unrenderedHebrew.some(x=>x.he.includes(68)),'A word translated in 9:4 is fully accounted for at 9:3');
+ assert(relocated.contextReview.unrenderedHebrew.some(x=>x.originRef==='9:4'&&x.he.includes(55)),'The accusative marker in the same clause is implicit');
+ const gold=book.versions.goldschmidt.units['8:1'];
+ const offering=gold.groups.filter(g=>g.he.includes(15)||g.he.includes(16));
+ assert.deepEqual(Array.from(offering,g=>[g.de,Array.from(g.he)]),[['EIN OPFER',[15]],['DER UNREINHEIT',[16]]]);
+ const shave=gold.groups.find(g=>g.de.includes('SCHEREN'));
+ assert.equal(shave.he.length,0);
+ assert.match(shave.note,/Schur/);
+ const missing=gold.wordReview.unrenderedHebrew.flatMap(x=>Array.from(x.he));
+ assert(missing.includes(73)&&missing.includes(237),'Goldschmidt ends before the deceased partner and Ben Zoma');
 });

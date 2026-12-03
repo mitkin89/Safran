@@ -3,18 +3,18 @@
     "books": 63,
     "units": 4181,
     "contextReviewedUnits": 2588,
-    "wordReviewedUnits": 2010,
+    "wordReviewedUnits": 2588,
     "germanWords": 362528,
-    "mappedGermanWords": 254744,
-    "reviewedGermanWords": 215092
+    "mappedGermanWords": 248015,
+    "reviewedGermanWords": 215484
   },
   "goldschmidt": {
     "books": 50,
     "units": 3041,
     "contextReviewedUnits": 2468,
-    "wordReviewedUnits": 1936,
+    "wordReviewedUnits": 2468,
     "germanWords": 239735,
-    "mappedGermanWords": 188256,
-    "reviewedGermanWords": 186886
+    "mappedGermanWords": 184115,
+    "reviewedGermanWords": 187115
   }
 }

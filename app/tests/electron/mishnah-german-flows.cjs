@@ -104,6 +104,15 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('10:1')&&e.textContent.includes('שני')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„EIN“')`),'one German witness in source 10:1 is shown at Kaufmann’s two in 10:2');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
+   if(title==='Mishnah Nazir'&&c===3){
+    const word='.mgi-grid[data-mgi-ref="4:2"] [data-vocalized-word="4:2|9"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Nazir 4:2 word card at בטל');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`document.querySelector('${finding}')`,'Nazir disagreement over whether the vow stands');
+    assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('4:1')&&e.textContent.includes('בטל')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„BLEIBT BESTEHEN.“')`),'Goldschmidt 4:1 retains its separate source reference on Kaufmann 4:2');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
    if(title==='Mishnah Yevamot'&&c===0){
     for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent.toUpperCase()===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
     await waitFor("document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"] .mhw,.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"].mhw')",'Hebrew cards remain available beside German text and quoted context notes');
@@ -117,10 +126,16 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"4:6\"] .mgi-piece[data-mgi-version=goldschmidt]')].some(g=>g.title.includes('Quellabschnitt 4:5'))"),'source numbering retained');
    }
    if(title==='Mishnah Yevamot'&&c===13){
-    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"14:4\"] .mgi-piece')].some(g=>g.title.includes('Quellabschnitt 14:5'))"),'Yevamot German14:5 displays at real K14:4');
+    const brothers='.mgi-grid[data-mgi-ref="14:4"] .mgi-piece[data-mgi-origin-ref="14:5"]';
+    for(const version of ['hoffmann','goldschmidt'])for(const [text,anchor]of [['VOLLSINNIGE','42'],['BRÜDER','41']]){
+     assert(await js(`[...document.querySelectorAll('${brothers}[data-mgi-version="${version}"]')].some(p=>p.textContent.toUpperCase()===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)}&&p.title.includes('Quellabschnitt 14:5'))`),version+' Yevamot 14:5 keeps the reordered '+text+' at Kaufmann 14:4 word '+anchor);
+    }
    }
    if(title==='Mishnah Sotah'&&c===8){
-    assert(await js("[...document.querySelectorAll('.mgi-grid[data-mgi-ref=\"9:2\"] .mgi-piece[data-mgi-version=hoffmann]')].some(g=>g.title.includes('Quellabschnitt 9:4'))"),'Sotah source9:4 displays at actual K9:2');
+    const measure='.mgi-grid[data-mgi-ref="9:2"] .mgi-piece[data-mgi-version="hoffmann"][data-mgi-origin-ref="9:4"]';
+    for(const [text,anchor]of [['Von seinem Nabel an.','72'],['Von seiner Nase an.','76']]){
+     assert(await js(`[...document.querySelectorAll('${measure}')].some(p=>p.textContent===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)}&&p.title.includes('Quellabschnitt 9:4'))`),'Sotah 9:4 preserves the anatomical point of measurement at Kaufmann 9:2 word '+anchor);
+    }
     assert(await js("![...document.querySelectorAll('#rOut p.mgi-open')].some(p=>/Kein Kaufmann-Wortbezug.*:\\s*$/.test(p.textContent))"),'No misleading empty missing-K notices');
    }
    chapters++;

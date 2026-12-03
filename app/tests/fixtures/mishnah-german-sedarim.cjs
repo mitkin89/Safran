@@ -53,7 +53,9 @@ module.exports={
       "Mishnah Gittin",
       "Mishnah Kiddushin"
     ],
+    "wordReviewed": true,
     "units": 1110,
+    "unitsByEdition": {"hoffmann": 578, "goldschmidt": 532},
     "words": 105566,
     "chapters": 71
   },

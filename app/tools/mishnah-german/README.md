@@ -11,11 +11,13 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 **Moed, all 88 chapters.** The 681 Mischnajot and 638 Goldschmidt source sections contain 93,958 German main-text tokens. Each edition has its own word review and records both unresolved readings and omissions. [Tractate counts and register](word-review-moed.md)
 
+**Nashim, all 71 chapters.** The 578 Mischnajot and 532 Goldschmidt sections contain 105,566 German main-text tokens. Each word review is bound to the corresponding edition and Kaufmann witness. [Chapters, source differences and open readings](word-review-nashim.md)
+
 **Nezikin, all 73 chapters.** Both editions cover all ten tractates. The 674 Mischnajot and 644 Goldschmidt source sections contain 121,627 German main-text tokens. Pirkei Avot ends with chapter 5 in these sources. [Tractate counts, source differences and open readings](word-review-nezikin.md)
 
 This is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
-`reviewed-prefixes.json` records the initial bounded pilots. The earlier Zeraim context review covered the 711 German source sections then available. The ten additional Goldschmidt imports (598 source sections) subsequently received their own word reviews. Existing context reviews and the historical `zeraim-context-audit.json` snapshot are preserved. The Moed context snapshot records the 1,267 source sections and 90,013 tokens available before the Shekalim import. The 1,110 Nashim sections (105,566 tokens) retain their context reviews. The initial context findings for Avot 1:1 and 1:11 are preserved alongside the word reviews. See `context-review-zeraim.md`, `context-review-moed.md` and `context-review-nashim.md` for the earlier findings.
+`reviewed-prefixes.json` records the initial bounded pilots. The earlier Zeraim context review covered the 711 German source sections then available. The ten additional Goldschmidt imports (598 source sections) subsequently received their own word reviews. Existing context reviews and the historical `zeraim-context-audit.json` snapshot are preserved. The Moed context snapshot records the 1,267 source sections and 90,013 tokens available before the Shekalim import. The 1,110 Nashim sections retain their original context reviews alongside the word reviews. The initial context findings for Avot 1:1 and 1:11 are preserved alongside the word reviews. See `context-review-zeraim.md`, `context-review-moed.md` and `context-review-nashim.md` for the earlier findings.
 
 An explicit `heRef` handles established differences in section numbering. Groups stay in their original German source unit and reconstruct that source verbatim, but are displayed only at their intended Kaufmann reference. Every foreign target requires `crossUnitSources`, exact target word arrays and a SHA-256 binding checked against the authoritative Kaufmann witness. For example, Goldschmidt's final ship/raft passage in 4:5 is displayed at Kaufmann Berakhot 4:6; it is not falsely reported missing and is not copied into a new German source unit. UI highlighting uses the target unit's own word indices.
 
@@ -39,7 +41,7 @@ python3 app/tools/mishnah-german/build.py
 node app/tools/mishnah-german/apply-context-reviews.cjs
 node app/tools/mishnah-german/audit-zeraim-context.cjs --require-word-reviewed --require-applied
 node app/tools/mishnah-german/audit-moed-context.cjs --require-word-reviewed --require-applied
-node app/tools/mishnah-german/audit-nashim-context.cjs --require-complete --require-applied
+node app/tools/mishnah-german/audit-nashim-context.cjs --require-word-reviewed --require-applied
 node app/tools/mishnah-german/audit-nezikin-context.cjs --require-word-reviewed --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
 ```
@@ -67,13 +69,13 @@ SAFRAN_SMOKE_MISHNAH_GERMAN=1 SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER=2 npm run test:s
 
 Seder `1` selects the 75-chapter Zeraim check. Seder `3` selects the 71-chapter Nashim check, including source sections without an identically numbered Kaufmann unit. Seder `4` selects all 73 Nezikin chapters. All checks also exercise the bounded Berakhot/Peah scenarios for independent German selection, shared highlighting, explicit differences and narrow layout. Book and chapter identifiers are checked before accepting each rendered result.
 
-Targeted independent semantic audits for Nashim and a manifest of the final review hashes are preserved in [semantic-qa-nashim](semantic-qa-nashim/README.md). They record pre-correction findings as well as their resolution; they are not an exhaustive second review of every confirmed link.
+The historical Nashim audits document an independent second reading of selected context findings, the resulting corrections and the checksums of the corrected context files before the word reviews were added. [Context review audit records](semantic-qa-nashim/README.md)
 
 ## Current coverage
 
-- hoffmann has 254,744/362,528 German tokens linked and 2,588 whole units context-reviewed, including 2,010 with a separate word review. 215,092 tokens are in reviewed groups.
-- goldschmidt has 188,256/239,735 German tokens linked and 2,468 whole units context-reviewed, including 1,936 with a separate word review. 186,886 tokens are in reviewed groups.
-- Zeraim, Moed and Nezikin contain 3,946 word-reviewed source sections. The further 1,110 context-reviewed sections in Nashim have their own coverage report.
+- hoffmann has 248,015/362,528 German tokens linked and 2,588 whole units context-reviewed, including 2,588 with a separate word review. 215,484 tokens are in reviewed groups.
+- goldschmidt has 184,115/239,735 German tokens linked and 2,468 whole units context-reviewed, including 2,468 with a separate word review. 187,115 tokens are in reviewed groups.
+- Zeraim, Moed, Nashim and Nezikin contain 5,056 word-reviewed source sections across both editions.
 
 ## Word placement and word-card findings
 
