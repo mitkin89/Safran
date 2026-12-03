@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-03",
- "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Götterregister III/6 (S. 1321–1329) am Seitenbild nachgelesen und korrigiert; übrige Registerseiten über Korrekturregeln für typische Texterkennungsfehler bereinigt.",
+ "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Gesamtregister TUAT III/6 (S. 1321–1353) und Register der Ergänzungslieferung (S. 215–218) Seite für Seite am Seitenbild nachgelesen: Namen korrigiert, fehlende Einträge nachgetragen.",
  "texts": {
   "1.1": {
    "date": "um 1291–1279 v.",
@@ -19203,24 +19203,9 @@
   "TUAT EL 109": {
    "persons": [
     {
-     "name": "Amenophis",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT EL, S. 111, Register"
-    },
-    {
      "name": "Cheti",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 116, Register"
-    },
-    {
-     "name": "Hattusili",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT EL, S. 111, Register"
-    },
-    {
-     "name": "Manchaparria, siehe: Thutmosis",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT EL, S. 111, Register"
     },
     {
      "name": "Nibmueri-Nachte",
@@ -19228,12 +19213,12 @@
      "src": "TUAT EL, S. 117, Register"
     },
     {
-     "name": "Salmanassar",
+     "name": "Salmanassar III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 111, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 111, Register"
     },
@@ -19241,6 +19226,16 @@
      "name": "Wentuj-amane",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 121, Register"
+    },
+    {
+     "name": "Ramses VI.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 126, Register"
+    },
+    {
+     "name": "Amenophis III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 126, Register"
     }
    ],
    "deities": [
@@ -19261,7 +19256,7 @@
      "src": "TUAT EL, S. 140, Register"
     },
     {
-     "name": "Mut qo",
+     "name": "Mut",
      "src": "TUAT EL, S. 142, Register"
     },
     {
@@ -19280,7 +19275,7 @@
    "date_src": "TUAT EL, S. 11, Einleitung",
    "persons": [
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 11, Register"
     },
@@ -19290,17 +19285,7 @@
      "src": "TUAT EL, S. 11, Register"
     },
     {
-     "name": "Psammetich",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT EL, S. 11, Register"
-    },
-    {
-     "name": "Ramses",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT EL, S. 11, Register"
-    },
-    {
-     "name": "Sethos",
+     "name": "Psammetich II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 11, Register"
     }
@@ -19335,7 +19320,7 @@
   "TUAT EL 13": {
    "deities": [
     {
-     "name": "Adad, siehe auch: Hadad",
+     "name": "Adad",
      "src": "TUAT EL, S. 14, Register"
     },
     {
@@ -19371,7 +19356,11 @@
      "src": "TUAT EL, S. 14, Register"
     },
     {
-     "name": "Geb 17I Schamasch",
+     "name": "Geb",
+     "src": "TUAT EL, S. 14, Register"
+    },
+    {
+     "name": "Schamasch",
      "src": "TUAT EL, S. 14, Register"
     }
    ]
@@ -19389,9 +19378,19 @@
      "src": "TUAT EL, S. 144, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 143, Register"
+    },
+    {
+     "name": "Sethos I.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 144, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 144, Register"
     }
    ],
    "deities": [
@@ -19443,7 +19442,7 @@
      "src": "TUAT EL, S. 165, Register"
     },
     {
-     "name": "Hasael I77- I79>",
+     "name": "Hasael",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 150, Register"
     },
@@ -19473,9 +19472,14 @@
      "src": "TUAT EL, S. 165, Register"
     },
     {
-     "name": "Sethos",
+     "name": "Sethos II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 147, Register"
+    },
+    {
+     "name": "Amenophis IV.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 153, Register"
     }
    ],
    "deities": [
@@ -19502,6 +19506,10 @@
     {
      "name": "Seth",
      "src": "TUAT EL, S. 149, Register"
+    },
+    {
+     "name": "Isis",
+     "src": "TUAT EL, S. 148, Register"
     }
    ]
   },
@@ -19523,12 +19531,12 @@
      "src": "TUAT EL, S. 16, Register"
     },
     {
-     "name": "Nebukadnezar II. I I, IJ-I",
+     "name": "Nebukadnezar II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 16, Register"
     },
     {
-     "name": "Sargon",
+     "name": "Sargon I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 16, Register"
     }
@@ -19539,11 +19547,15 @@
      "src": "TUAT EL, S. 16, Register"
     },
     {
-     "name": "Geb 17I Schamasch",
+     "name": "Geb",
      "src": "TUAT EL, S. 16, Register"
     },
     {
-     "name": "Sin q",
+     "name": "Sin",
+     "src": "TUAT EL, S. 16, Register"
+    },
+    {
+     "name": "Schamasch",
      "src": "TUAT EL, S. 16, Register"
     }
    ]
@@ -19551,7 +19563,7 @@
   "TUAT EL 166": {
    "persons": [
     {
-     "name": "Psammetich",
+     "name": "Psammetich II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 166, Register"
     },
@@ -19579,7 +19591,7 @@
      "src": "TUAT EL, S. 168, Register"
     },
     {
-     "name": "Ptai;I-Naunet",
+     "name": "Ptah-Naunet",
      "src": "TUAT EL, S. 172, Register"
     },
     {
@@ -19613,6 +19625,10 @@
     {
      "name": "Thot",
      "src": "TUAT EL, S. 173, Register"
+    },
+    {
+     "name": "Isis",
+     "src": "TUAT EL, S. 172, Register"
     }
    ]
   },
@@ -19627,11 +19643,16 @@
      "name": "Schagarakti-Schurijasch",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 17, Register"
+    },
+    {
+     "name": "Qudur-Enlil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 17, Register"
     }
    ],
    "deities": [
     {
-     "name": "Adad, siehe auch: Hadad",
+     "name": "Adad",
      "src": "TUAT EL, S. 20, Register"
     },
     {
@@ -19647,7 +19668,11 @@
      "src": "TUAT EL, S. 18, Register"
     },
     {
-     "name": "Geb 17I Schamasch",
+     "name": "Geb",
+     "src": "TUAT EL, S. 17, Register"
+    },
+    {
+     "name": "Schamasch",
      "src": "TUAT EL, S. 17, Register"
     }
    ]
@@ -19660,7 +19685,7 @@
      "src": "TUAT EL, S. 177, Register"
     },
     {
-     "name": "Ahasja/ Ahasjahu",
+     "name": "Ahasja/Ahasjahu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 177, Register"
     },
@@ -19675,7 +19700,7 @@
      "src": "TUAT EL, S. 177, Register"
     },
     {
-     "name": "Hattusili",
+     "name": "Hattusili I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 177, Register"
     },
@@ -19693,11 +19718,16 @@
      "name": "Joram",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 177, Register"
+    },
+    {
+     "name": "Israel",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 177, Register"
     }
    ],
    "deities": [
     {
-     "name": "Hadad, siehe auch: Adad",
+     "name": "Hadad",
      "src": "TUAT EL, S. 178, Register"
     }
    ]
@@ -19733,7 +19763,7 @@
      "src": "TUAT EL, S. 187, Register"
     },
     {
-     "name": "Sin q",
+     "name": "Sin",
      "src": "TUAT EL, S. 187, Register"
     }
    ]
@@ -19754,11 +19784,16 @@
      "name": "Sanherib",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 190, Register"
+    },
+    {
+     "name": "Ikausu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 190, Register"
     }
    ],
    "deities": [
     {
-     "name": "Baal-Zebu!",
+     "name": "Baal-Zebul",
      "src": "TUAT EL, S. 190, Register"
     },
     {
@@ -19778,6 +19813,11 @@
      "name": "Eschmunjaton",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 193, Register"
+    },
+    {
+     "name": "Baalpilles",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 193, Register"
     }
    ],
    "deities": [
@@ -19790,7 +19830,7 @@
   "TUAT EL 194": {
    "persons": [
     {
-     "name": "Arkasuma/ Arkesimas",
+     "name": "Arkasuma/Arkesimas",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 196, Register"
     },
@@ -19810,7 +19850,7 @@
      "src": "TUAT EL, S. 196, Register"
     },
     {
-     "name": "Natrbjemi/ Apollodotos",
+     "name": "Natrbjemi/Apollodotos",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 196, Register"
     },
@@ -19818,6 +19858,16 @@
      "name": "Pigerse/Pixadoros",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 194, Register"
+    },
+    {
+     "name": "Ijera/Hieron",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 196, Register"
+    },
+    {
+     "name": "Kesindelis",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 196, Register"
     }
    ],
    "deities": [
@@ -19826,7 +19876,7 @@
      "src": "TUAT EL, S. 194, Register"
     },
     {
-     "name": "Arkazuma/ Arkezimas",
+     "name": "Arkazuma/Arkezimas",
      "src": "TUAT EL, S. 194, Register"
     },
     {
@@ -19842,7 +19892,7 @@
   "TUAT EL 200": {
    "deities": [
     {
-     "name": "Mar, siehe auch: EI vom Libanon",
+     "name": "Mar",
      "src": "TUAT EL, S. 200, Register"
     }
    ]
@@ -19853,7 +19903,7 @@
    "date_src": "TUAT EL, S. 201, Einleitung",
    "deities": [
     {
-     "name": "EI, vom Libanon, siehe auch: Mar",
+     "name": "El, vom Libanon",
      "src": "TUAT EL, S. 201, Register"
     }
    ]
@@ -19873,11 +19923,11 @@
      "src": "TUAT EL, S. 206, Register"
     },
     {
-     "name": "EI, von Ugarit",
+     "name": "El, von Ugarit",
      "src": "TUAT EL, S. 203, Register"
     },
     {
-     "name": "Jarich I Yarih",
+     "name": "Jarich/Yarih",
      "src": "TUAT EL, S. 203, Register"
     },
     {
@@ -19897,7 +19947,7 @@
      "src": "TUAT EL, S. 205, Register"
     },
     {
-     "name": "Hila!",
+     "name": "Hilal",
      "src": "TUAT EL, S. 205, Register"
     }
    ]
@@ -19945,6 +19995,11 @@
      "name": "Urad-Nabu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 22, Register"
+    },
+    {
+     "name": "Sin-schar-ischkun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 23, Register"
     }
    ],
    "deities": [
@@ -19969,15 +20024,23 @@
      "src": "TUAT EL, S. 22, Register"
     },
     {
-     "name": "Geb 17I Schamasch",
+     "name": "Geb",
      "src": "TUAT EL, S. 22, Register"
     },
     {
-     "name": "Sin q",
+     "name": "Sin",
      "src": "TUAT EL, S. 22, Register"
     },
     {
      "name": "Taschmetu(m)",
+     "src": "TUAT EL, S. 22, Register"
+    },
+    {
+     "name": "Ischtar",
+     "src": "TUAT EL, S. 22, Register"
+    },
+    {
+     "name": "Schamasch",
      "src": "TUAT EL, S. 22, Register"
     }
    ]
@@ -20021,6 +20084,11 @@
      "name": "Chani",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 25, Register"
+    },
+    {
+     "name": "Hammurapi",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 25, Register"
     }
    ]
   },
@@ -20044,6 +20112,13 @@
      "name": "Assur",
      "src": "TUAT EL, S. 27, Register"
     }
+   ],
+   "persons": [
+    {
+     "name": "Iddin-Assur",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 27, Register"
+    }
    ]
   },
   "TUAT EL 28": {
@@ -20065,7 +20140,7 @@
    ],
    "deities": [
     {
-     "name": "Adad, siehe auch: Hadad",
+     "name": "Adad",
      "src": "TUAT EL, S. 29, Register"
     },
     {
@@ -20087,6 +20162,11 @@
     },
     {
      "name": "Talia",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 30, Register"
+    },
+    {
+     "name": "Ischtar-lamassi",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 30, Register"
     }
@@ -20122,11 +20202,21 @@
      "name": "Laqep",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 32, Register"
+    },
+    {
+     "name": "Tabatu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 32, Register"
+    },
+    {
+     "name": "Urasch-schum-ischkun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 32, Register"
     }
    ],
    "deities": [
     {
-     "name": "Anu(m) q",
+     "name": "Anu(m)",
      "src": "TUAT EL, S. 33, Register"
     },
     {
@@ -20142,7 +20232,7 @@
   "TUAT EL 34": {
    "deities": [
     {
-     "name": "Adad, siehe auch: Hadad",
+     "name": "Adad",
      "src": "TUAT EL, S. 43, Register"
     },
     {
@@ -20150,7 +20240,7 @@
      "src": "TUAT EL, S. 45, Register"
     },
     {
-     "name": "Anu(m) q",
+     "name": "Anu(m)",
      "src": "TUAT EL, S. 35, Register"
     },
     {
@@ -20162,7 +20252,7 @@
      "src": "TUAT EL, S. 48, Register"
     },
     {
-     "name": "Geb 17I Schamasch",
+     "name": "Geb",
      "src": "TUAT EL, S. 37, Register"
     },
     {
@@ -20174,22 +20264,51 @@
      "src": "TUAT EL, S. 43, Register"
     },
     {
-     "name": "Sin q",
+     "name": "Sin",
      "src": "TUAT EL, S. 48, Register"
+    },
+    {
+     "name": "Igigu/i",
+     "src": "TUAT EL, S. 35, Register"
+    },
+    {
+     "name": "Ischtar",
+     "src": "TUAT EL, S. 35, Register"
+    },
+    {
+     "name": "Schamasch",
+     "src": "TUAT EL, S. 37, Register"
+    }
+   ],
+   "persons": [
+    {
+     "name": "Etana",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 34, Register"
     }
    ]
   },
   "TUAT EL 51": {
    "persons": [
     {
-     "name": "Sargon",
+     "name": "Sargon I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 55, Register"
+    },
+    {
+     "name": "Adapa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 51, Register"
+    },
+    {
+     "name": "Etana",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 51, Register"
     }
    ],
    "deities": [
     {
-     "name": "Anu(m) q",
+     "name": "Anu(m)",
      "src": "TUAT EL, S. 52, Register"
     },
     {
@@ -20197,12 +20316,16 @@
      "src": "TUAT EL, S. 53, Register"
     },
     {
-     "name": "Ea I I, 33, 48, p",
+     "name": "Ea",
      "src": "TUAT EL, S. 52, Register"
     },
     {
      "name": "Gizzida",
      "src": "TUAT EL, S. 53, Register"
+    },
+    {
+     "name": "Südwind",
+     "src": "TUAT EL, S. 51, Register"
     }
    ]
   },
@@ -20219,8 +20342,14 @@
      "src": "TUAT EL, S. 56, Register"
     },
     {
-     "name": "Sargon",
+     "name": "Sargon I.",
      "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 56, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Ischtar",
      "src": "TUAT EL, S. 56, Register"
     }
    ]
@@ -20238,15 +20367,19 @@
      "src": "TUAT EL, S. 59, Register"
     },
     {
-     "name": "Sargon",
+     "name": "Sargon I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 58, Register"
     }
    ],
    "deities": [
     {
-     "name": "Anu(m) q",
+     "name": "Anu(m)",
      "src": "TUAT EL, S. 60, Register"
+    },
+    {
+     "name": "Ischtar",
+     "src": "TUAT EL, S. 58, Register"
     }
    ]
   },
@@ -20262,7 +20395,7 @@
   "TUAT EL 65": {
    "persons": [
     {
-     "name": "Hattusili",
+     "name": "Hattusili III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 66, Register"
     },
@@ -20282,7 +20415,7 @@
      "src": "TUAT EL, S. 65, Register"
     },
     {
-     "name": "Suooiluliuma",
+     "name": "Suooiluliuma I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 65, Register"
     },
@@ -20314,6 +20447,11 @@
      "name": "Zartummanni",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 67, Register"
+    },
+    {
+     "name": "Hattusili III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT EL, S. 67, Register"
     }
    ]
   },
@@ -20340,12 +20478,12 @@
      "src": "TUAT EL, S. 68, Register"
     },
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 68, Register"
     },
     {
-     "name": "Suooiluliuma",
+     "name": "Suooiluliuma I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 68, Register"
     },
@@ -20364,7 +20502,7 @@
   "TUAT EL 70": {
    "persons": [
     {
-     "name": "Anuwanda",
+     "name": "Anuwanda I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 70, Register"
     },
@@ -20378,7 +20516,7 @@
   "TUAT EL 72": {
    "persons": [
     {
-     "name": "Anuwanda",
+     "name": "Anuwanda I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 72, Register"
     },
@@ -20392,7 +20530,7 @@
   "TUAT EL 73": {
    "persons": [
     {
-     "name": "Anuwanda",
+     "name": "Anuwanda I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT EL, S. 73, Register"
     },
@@ -20472,6 +20610,10 @@
     {
      "name": "Teschob/Teschub",
      "src": "TUAT EL, S. 83, Register"
+    },
+    {
+     "name": "Ischchara",
+     "src": "TUAT EL, S. 85, Register"
     }
    ]
   },
@@ -20534,6 +20676,10 @@
     },
     {
      "name": "Thot",
+     "src": "TUAT EL, S. 94, Register"
+    },
+    {
+     "name": "Isis",
      "src": "TUAT EL, S. 94, Register"
     }
    ]
@@ -20813,6 +20959,14 @@
     {
      "name": "Enlil",
      "src": "TUAT I/1, S. 39, Register"
+    },
+    {
+     "name": "Zababa",
+     "src": "TUAT I/1, S. 42, Register"
+    },
+    {
+     "name": "Zarpanitu/Zerbanitu",
+     "src": "TUAT I/1, S. 76, Register"
     }
    ]
   },
@@ -20856,7 +21010,7 @@
   "TUAT I/1 96": {
    "persons": [
     {
-     "name": "Niqmaddu",
+     "name": "Niqmaddu II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/1, S. 111, Register"
     }
@@ -20865,7 +21019,7 @@
   "TUAT I/2 131": {
    "persons": [
     {
-     "name": "Niqmaddu",
+     "name": "Niqmaddu II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 131, Register"
     },
@@ -20873,6 +21027,11 @@
      "name": "Tawananna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 134, Register"
+    },
+    {
+     "name": "Addu-Merari",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 131, Register"
     }
    ],
    "deities": [
@@ -20900,19 +21059,24 @@
    "date_src": "TUAT I/2, S. 135, Einleitung",
    "persons": [
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 136, Register"
     },
     {
-     "name": "Sethos",
+     "name": "Sethos I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 136, Register"
     },
     {
-     "name": "Suppiluliuma",
+     "name": "Suppiluliuma I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 136, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 135, Register"
     }
    ],
    "deities": [
@@ -20930,12 +21094,12 @@
      "src": "TUAT I/2, S. 144, Register"
     },
     {
-     "name": "Mcn-maat-Rc (Sethos",
+     "name": "Mcn-maat-Rc (Sethos I.)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 145, Register"
     },
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 146, Register"
     },
@@ -20950,17 +21114,17 @@
      "src": "TUAT I/2, S. 144, Register"
     },
     {
-     "name": "Ramses Mcri-Amun (Ramses",
+     "name": "Ramses Meri-Amun (Ramses II.)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 143, Register"
     },
     {
-     "name": "Sethos",
+     "name": "Sethos I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 145, Register"
     },
     {
-     "name": "Suppiluliuma",
+     "name": "Suppiluliuma I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 145, Register"
     },
@@ -20968,6 +21132,16 @@
      "name": "Tiliteschub",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 144, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 143, Register"
+    },
+    {
+     "name": "User-maat-Re Setep en-Re (Ramses II.)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 143, Register"
     }
    ],
    "deities": [
@@ -21008,7 +21182,7 @@
   "TUAT I/2 155": {
    "persons": [
     {
-     "name": "Assurnirari",
+     "name": "Assurnirari V.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 155, Register"
     },
@@ -21062,6 +21236,18 @@
     {
      "name": "Sin",
      "src": "TUAT I/2, S. 156, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/2, S. 157, Register"
+    },
+    {
+     "name": "Zababa",
+     "src": "TUAT I/2, S. 157, Register"
+    },
+    {
+     "name": "Zarpanitu/Zerbanitu",
+     "src": "TUAT I/2, S. 157, Register"
     }
    ]
   },
@@ -21073,7 +21259,7 @@
      "src": "TUAT I/2, S. 158, Register"
     },
     {
-     "name": "Assurnirari",
+     "name": "Assurnirari V.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 158, Register"
     },
@@ -21114,6 +21300,10 @@
     },
     {
      "name": "Sin",
+     "src": "TUAT I/2, S. 158, Register"
+    },
+    {
+     "name": "Sebetti/Siebengottheit/götter/Sibitti",
      "src": "TUAT I/2, S. 158, Register"
     }
    ]
@@ -21237,7 +21427,7 @@
      "src": "TUAT I/2, S. 172, Register"
     },
     {
-     "name": "Saturn",
+     "name": "Satum",
      "src": "TUAT I/2, S. 160, Register"
     },
     {
@@ -21259,6 +21449,18 @@
     {
      "name": "Alle Götter",
      "src": "TUAT I/2, S. 174, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/2, S. 161, Register"
+    },
+    {
+     "name": "Sebetti/Siebengottheit/götter/Sibitti",
+     "src": "TUAT I/2, S. 171, Register"
+    },
+    {
+     "name": "Zarpanitu/Zerbanitu",
+     "src": "TUAT I/2, S. 170, Register"
     }
    ]
   },
@@ -21276,6 +21478,11 @@
     },
     {
      "name": "Jauta",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 177, Register"
+    },
+    {
+     "name": "Qedar",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 177, Register"
     }
@@ -21304,6 +21511,10 @@
     {
      "name": "Sin",
      "src": "TUAT I/2, S. 177, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/2, S. 177, Register"
     }
    ]
   },
@@ -21315,7 +21526,7 @@
      "src": "TUAT I/2, S. 179, Register"
     },
     {
-     "name": "Assurnirari",
+     "name": "Assurnirari V.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 178, Register"
     },
@@ -21331,6 +21542,11 @@
     },
     {
      "name": "Mati'ilu/Mati'-Il",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/2, S. 178, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/2, S. 178, Register"
     }
@@ -21403,6 +21619,18 @@
     {
      "name": "Kdʾb",
      "src": "TUAT I/2, S. 180, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/2, S. 179, Register"
+    },
+    {
+     "name": "Sebetti/Siebengottheit/götter/Sibitti",
+     "src": "TUAT I/2, S. 180, Register"
+    },
+    {
+     "name": "Zarpanitu/Zerbanitu",
+     "src": "TUAT I/2, S. 179, Register"
     }
    ]
   },
@@ -21675,6 +21903,11 @@
      "name": "Urgagia",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 201, Register"
+    },
+    {
+     "name": "Alala",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 201, Register"
     }
    ]
   },
@@ -21784,6 +22017,11 @@
      "name": "Urkalla",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 203, Register"
+    },
+    {
+     "name": "Lugalanne",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 203, Register"
     }
    ]
   },
@@ -21838,7 +22076,7 @@
      "src": "TUAT I/3, S. 204, Register"
     },
     {
-     "name": "Zalzabg",
+     "name": "Zalzalag",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 204, Register"
     }
@@ -21932,17 +22170,12 @@
      "src": "TUAT I/3, S. 207, Register"
     },
     {
-     "name": "[ssur-Sin",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT I/3, S. 206, Register"
-    },
-    {
-     "name": "Lugak-Un-ga",
+     "name": "Lugak-Un-gá",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 207, Register"
     },
     {
-     "name": "Lugal-GAR.I.IS-ta",
+     "name": "Lugal-GAR.LIŠ-ta",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 207, Register"
     },
@@ -22000,6 +22233,11 @@
      "name": "Urlula",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 206, Register"
+    },
+    {
+     "name": "Urnigar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 206, Register"
     }
    ],
    "deities": [
@@ -22012,7 +22250,7 @@
   "TUAT I/3 208": {
    "persons": [
     {
-     "name": "Hattuschili",
+     "name": "Hattuschili I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 208, Register"
     },
@@ -22050,6 +22288,16 @@
      "name": "Zizatta",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 208, Register"
+    },
+    {
+     "name": "Askalija",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 209, Register"
+    },
+    {
+     "name": "Pulli",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 208, Register"
     }
    ],
    "deities": [
@@ -22070,7 +22318,7 @@
      "src": "TUAT I/3, S. 210, Register"
     },
     {
-     "name": "Ammischtamru/Ammistamru",
+     "name": "Ammischtamru/Ammistamru II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 210, Register"
     },
@@ -22140,6 +22388,16 @@
      "name": "Turuganu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 211, Register"
+    },
+    {
+     "name": "Atriaddu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 211, Register"
+    },
+    {
+     "name": "Chapeatschechirnie",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 211, Register"
     }
    ],
    "deities": [
@@ -22160,7 +22418,7 @@
      "src": "TUAT I/3, S. 212, Register"
     },
     {
-     "name": "Challarnanu",
+     "name": "Challamanu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 212, Register"
     },
@@ -22185,7 +22443,7 @@
      "src": "TUAT I/3, S. 212, Register"
     },
     {
-     "name": "MTTMR",
+     "name": "MṬTMR",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 212, Register"
     },
@@ -22217,22 +22475,22 @@
      "src": "TUAT I/3, S. 213, Register"
     },
     {
-     "name": "J:ITIN",
+     "name": "ḪTIN",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 213, Register"
     },
     {
-     "name": "JNI;IM",
+     "name": "JNḤM",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 213, Register"
     },
     {
-     "name": "Niqmaddu",
+     "name": "Niqmaddu II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 213, Register"
     },
     {
-     "name": "SNT",
+     "name": "ṢNT",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 213, Register"
     },
@@ -22243,6 +22501,16 @@
     },
     {
      "name": "Urija",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 213, Register"
+    },
+    {
+     "name": "ʿBDMLK",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 213, Register"
+    },
+    {
+     "name": "Zunna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 213, Register"
     }
@@ -22264,27 +22532,27 @@
      "src": "TUAT I/3, S. 214, Register"
     },
     {
-     "name": "KU",
+     "name": "KLI",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     },
     {
-     "name": "MNf:IM",
+     "name": "MNḤM",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     },
     {
-     "name": "Niqmaddu",
+     "name": "Niqmaddu II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     },
     {
-     "name": "PLGN",
+     "name": "PLǴN",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     },
     {
-     "name": "PRQDS",
+     "name": "PRQDŠ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     },
@@ -22295,6 +22563,16 @@
     },
     {
      "name": "TLDN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 214, Register"
+    },
+    {
+     "name": "ḪNN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 214, Register"
+    },
+    {
+     "name": "ṬKRN",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 214, Register"
     }
@@ -22323,17 +22601,17 @@
      "src": "TUAT I/3, S. 215, Register"
     },
     {
-     "name": "ADLI)N",
+     "name": "ADLḎN",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 215, Register"
     },
     {
-     "name": "Alj.NY",
+     "name": "AḪNY",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 215, Register"
     },
     {
-     "name": "GL",
+     "name": "ḪTB",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 215, Register"
     },
@@ -22353,17 +22631,7 @@
      "src": "TUAT I/3, S. 215, Register"
     },
     {
-     "name": "PTPT",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT I/3, S. 215, Register"
-    },
-    {
-     "name": "TB'M",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT I/3, S. 215, Register"
-    },
-    {
-     "name": "YJ:)RD",
+     "name": "YḎRD",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 215, Register"
     },
@@ -22374,6 +22642,46 @@
     },
     {
      "name": "YRM",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "ʿMNR",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "BʾLZ",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "DMRY",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "ḪNN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "NṢDN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "PL",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "ŠTY",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 215, Register"
+    },
+    {
+     "name": "ṬPḪLN",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 215, Register"
     }
@@ -22405,13 +22713,23 @@
      "name": "WRT",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 216, Register"
+    },
+    {
+     "name": "ALKBL",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 216, Register"
+    },
+    {
+     "name": "AḪN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 216, Register"
     }
    ]
   },
   "TUAT I/3 217": {
    "persons": [
     {
-     "name": "'BDYR!j",
+     "name": "ʿBDYRḤ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 217, Register"
     },
@@ -22421,7 +22739,7 @@
      "src": "TUAT I/3, S. 217, Register"
     },
     {
-     "name": "J:IGBY",
+     "name": "ḪGBY",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 217, Register"
     },
@@ -22439,6 +22757,16 @@
      "name": "YKY",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 217, Register"
+    },
+    {
+     "name": "MTBʾL",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 217, Register"
+    },
+    {
+     "name": "TLMYN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 217, Register"
     }
    ]
   },
@@ -22451,6 +22779,11 @@
     },
     {
      "name": "RMTRD",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 218, Register"
+    },
+    {
+     "name": "PRǴṬ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 218, Register"
     }
@@ -22487,6 +22820,16 @@
      "name": "Chanau",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 219, Register"
+    },
+    {
+     "name": "ḪTY",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 219, Register"
+    },
+    {
+     "name": "KBLBN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 219, Register"
     }
    ],
    "deities": [
@@ -22502,17 +22845,22 @@
    "date_src": "TUAT I/3, S. 220, Einleitung",
    "persons": [
     {
-     "name": "Cha-ern-ipet",
+     "name": "Cha-em-ipet",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 220, Register"
     },
     {
-     "name": "Ramses",
+     "name": "Ramses IX.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 220, Register"
     },
     {
-     "name": "Ramses heqa-Iunu (Ramses",
+     "name": "Ramses heqa-Iunu (Ramses III.)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 220, Register"
+    },
+    {
+     "name": "User-maat-Re Meri-Amun (Ramses III.)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 220, Register"
     }
@@ -22531,7 +22879,7 @@
   "TUAT I/3 221": {
    "persons": [
     {
-     "name": "An-re-bi",
+     "name": "An-re-kai",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 222, Register"
     },
@@ -22541,7 +22889,7 @@
      "src": "TUAT I/3, S. 222, Register"
     },
     {
-     "name": "Cha-ern-ipet",
+     "name": "Cha-em-ipet",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 221, Register"
     },
@@ -22609,6 +22957,11 @@
      "name": "Tai-Mut-nefer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 223, Register"
+    },
+    {
+     "name": "Anti Ta-ent-Nephthys",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 223, Register"
     }
    ],
    "deities": [
@@ -22653,6 +23006,11 @@
     },
     {
      "name": "Ren-nefer/Na-nefer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 224, Register"
+    },
+    {
+     "name": "Mer-Iunu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 224, Register"
     }
@@ -22712,9 +23070,14 @@
      "src": "TUAT I/3, S. 226, Register"
     },
     {
-     "name": "Wer-That",
+     "name": "Wer-Thot",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 226, Register"
+    },
+    {
+     "name": "Mer-Iunu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 225, Register"
     }
    ],
    "deities": [
@@ -22868,9 +23231,19 @@
      "src": "TUAT I/3, S. 228, Register"
     },
     {
-     "name": "\\Vcn-nefer",
+     "name": "Wen-nefer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 229, Register"
+    },
+    {
+     "name": "Anch-Hor",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 228, Register"
+    },
+    {
+     "name": "Meri-es Amun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 228, Register"
     }
    ],
    "deities": [
@@ -22933,6 +23306,11 @@
      "name": "Sche-Neith",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 231, Register"
+    },
+    {
+     "name": "Pa-ker",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 231, Register"
     }
    ],
    "deities": [
@@ -22957,7 +23335,7 @@
      "src": "TUAT I/3, S. 232, Register"
     },
     {
-     "name": "Berenike",
+     "name": "Berenike II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 232, Register"
     },
@@ -22967,7 +23345,7 @@
      "src": "TUAT I/3, S. 232, Register"
     },
     {
-     "name": "Ptolemaios III. Euergeres",
+     "name": "Ptolemaios III. Euergetes I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 232, Register"
     }
@@ -23004,17 +23382,22 @@
      "src": "TUAT I/3, S. 239, Register"
     },
     {
-     "name": "Arsinoe",
+     "name": "Arsinoe II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 239, Register"
     },
     {
-     "name": "Berenike",
+     "name": "Berenike I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 239, Register"
     },
     {
-     "name": "Ptolemaios I. Soter",
+     "name": "Berenike II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 239, Register"
+    },
+    {
+     "name": "Ptolemaios I. Soter I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 239, Register"
     },
@@ -23024,7 +23407,7 @@
      "src": "TUAT I/3, S. 239, Register"
     },
     {
-     "name": "Ptolemaios III. Euergeres",
+     "name": "Ptolemaios III. Euergetes I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 237, Register"
     },
@@ -23037,6 +23420,16 @@
      "name": "Pyrra",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 239, Register"
+    },
+    {
+     "name": "Arsinoe III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 238, Register"
+    },
+    {
+     "name": "Ptolemaios IV. Philopator",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 237, Register"
     }
    ],
    "deities": [
@@ -23097,7 +23490,7 @@
   "TUAT I/3 248": {
    "persons": [
     {
-     "name": "Jerobeam",
+     "name": "Jerobeam II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 248, Register"
     },
@@ -23175,6 +23568,11 @@
      "name": "Raga",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 249, Register"
+    },
+    {
+     "name": "Eljascha",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 249, Register"
     }
    ],
    "deities": [
@@ -23244,7 +23642,7 @@
   "TUAT I/3 253": {
    "persons": [
     {
-     "name": "Dareios/Darius",
+     "name": "Dareios/Darius II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 253, Register"
     },
@@ -23292,7 +23690,7 @@
      "src": "TUAT I/3, S. 254, Register"
     },
     {
-     "name": "Dareios/Darius",
+     "name": "Dareios/Darius II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 254, Register"
     },
@@ -23315,6 +23713,11 @@
      "name": "Widranga",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 255, Register"
+    },
+    {
+     "name": "Yahohanan",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 255, Register"
     }
    ],
    "deities": [
@@ -23324,6 +23727,10 @@
     },
     {
      "name": "Hnub",
+     "src": "TUAT I/3, S. 254, Register"
+    },
+    {
+     "name": "Yahu",
      "src": "TUAT I/3, S. 254, Register"
     }
    ]
@@ -23388,6 +23795,12 @@
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 256, Register"
     }
+   ],
+   "deities": [
+    {
+     "name": "Yahu",
+     "src": "TUAT I/3, S. 256, Register"
+    }
    ]
   },
   "TUAT I/3 257": {
@@ -23398,6 +23811,12 @@
     {
      "name": "Hoschea, Sohn des Nattun",
      "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 257, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Yahu",
      "src": "TUAT I/3, S. 257, Register"
     }
    ]
@@ -23435,7 +23854,7 @@
      "src": "TUAT I/3, S. 258, Register"
     },
     {
-     "name": "Dareios/Darius",
+     "name": "Dareios/Darius II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 258, Register"
     },
@@ -23554,6 +23973,11 @@
      "src": "TUAT I/3, S. 263, Register"
     },
     {
+     "name": "Miptahyah",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 261, Register"
+    },
+    {
      "name": "Nathan, Sohn des 'Ananyah",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 263, Register"
@@ -23592,13 +24016,18 @@
      "name": "Yedanyah, Sohn Nathans",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 260, Register"
+    },
+    {
+     "name": "Reʿibel",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 263, Register"
     }
    ]
   },
   "TUAT I/3 264": {
    "persons": [
     {
-     "name": "Bodesehrnun",
+     "name": "Bodeschmun",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 264, Register"
     },
@@ -23623,7 +24052,7 @@
   "TUAT I/3 268": {
    "persons": [
     {
-     "name": "Banu Ghadbirn und Dharrnat",
+     "name": "Banu Ghadbim und Dharrnat",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 269, Register"
     },
@@ -23839,6 +24268,16 @@
      "name": "Yaf'an",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 273, Register"
+    },
+    {
+     "name": "Yadaʾab Yagul",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 273, Register"
+    },
+    {
+     "name": "Yaqihmalik",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 273, Register"
     }
    ]
   },
@@ -23905,6 +24344,11 @@
      "name": "Zabyan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 275, Register"
+    },
+    {
+     "name": "Yaqihmalik",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 275, Register"
     }
    ],
    "deities": [
@@ -23927,7 +24371,7 @@
      "src": "TUAT I/3, S. 276, Register"
     },
     {
-     "name": "Basilurn",
+     "name": "Basilum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 276, Register"
     },
@@ -23998,6 +24442,16 @@
      "name": "Yada'ab",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 279, Register"
+    },
+    {
+     "name": "ʿAmm",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 279, Register"
+    },
+    {
+     "name": "Hilal",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/3, S. 279, Register"
     }
    ],
    "deities": [
@@ -24044,7 +24498,7 @@
      "src": "TUAT I/3, S. 282, Register"
     },
     {
-     "name": "Chaulivat",
+     "name": "Chauliyat",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/3, S. 281, Register"
     }
@@ -24180,6 +24634,11 @@
     },
     {
      "name": "Urnansche",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 292, Register"
+    },
+    {
+     "name": "Urgigirsag",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 292, Register"
     }
@@ -24384,6 +24843,11 @@
      "name": "Umma",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 312, Register"
+    },
+    {
+     "name": "Luʾenna",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 312, Register"
     }
    ],
    "deities": [
@@ -24409,6 +24873,11 @@
    "persons": [
     {
      "name": "Nilunutum",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 313, Register"
+    },
+    {
+     "name": "Luʾenna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 313, Register"
     }
@@ -24552,6 +25021,11 @@
      "name": "Sumu'el",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 320, Register"
+    },
+    {
+     "name": "Nuraddu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 320, Register"
     }
    ],
    "deities": [
@@ -24637,7 +25111,7 @@
      "src": "TUAT I/4, S. 336, Register"
     },
     {
-     "name": "Baburn",
+     "name": "Babum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 331, Register"
     },
@@ -24667,7 +25141,7 @@
      "src": "TUAT I/4, S. 335, Register"
     },
     {
-     "name": "Chablurn",
+     "name": "Chablum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 335, Register"
     },
@@ -24757,11 +25231,6 @@
      "src": "TUAT I/4, S. 331, Register"
     },
     {
-     "name": "[schu'il",
-     "kind": "Person/Volk (Register trennt nicht)",
-     "src": "TUAT I/4, S. 334, Register"
-    },
-    {
      "name": "Jarlagab",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 335, Register"
@@ -24792,7 +25261,7 @@
      "src": "TUAT I/4, S. 335, Register"
     },
     {
-     "name": "Laba'[sch]um",
+     "name": "Labaʾ[sch]um",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 332, Register"
     },
@@ -24858,6 +25327,11 @@
     },
     {
      "name": "Mesannepada",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 332, Register"
+    },
+    {
+     "name": "Meskiagnunna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 332, Register"
     },
@@ -25007,12 +25481,12 @@
      "src": "TUAT I/4, S. 335, Register"
     },
     {
-     "name": "Vrnammu",
+     "name": "Urnammu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 335, Register"
     },
     {
-     "name": "Vrnigina",
+     "name": "Urnigina",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 335, Register"
     },
@@ -25022,12 +25496,12 @@
      "src": "TUAT I/4, S. 336, Register"
     },
     {
-     "name": "Urnungala/Vrlugala",
+     "name": "Urnungala/Urlugala",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 332, Register"
     },
     {
-     "name": "Vrur",
+     "name": "Urur",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 334, Register"
     },
@@ -25047,9 +25521,59 @@
      "src": "TUAT I/4, S. 336, Register"
     },
     {
-     "name": "Zugagip",
+     "name": "Zuqaqip",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 331, Register"
+    },
+    {
+     "name": "Arwium",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 331, Register"
+    },
+    {
+     "name": "Atab",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 331, Register"
+    },
+    {
+     "name": "Enme(r)kar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 332, Register"
+    },
+    {
+     "name": "Erraʾimitti",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 336, Register"
+    },
+    {
+     "name": "Kubaba",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 334, Register"
+    },
+    {
+     "name": "Mesche",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 332, Register"
+    },
+    {
+     "name": "Naramsuen",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 334, Register"
+    },
+    {
+     "name": "Sinmager",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 336, Register"
+    },
+    {
+     "name": "Urutu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 335, Register"
+    },
+    {
+     "name": "Usiwatar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 334, Register"
     }
    ],
    "deities": [
@@ -25295,7 +25819,7 @@
      "src": "TUAT I/4, S. 354, Register"
     },
     {
-     "name": "Sargon vonAkkad",
+     "name": "Sargon von Akkad",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 354, Register"
     }
@@ -25353,6 +25877,11 @@
      "name": "Schamschi-Adad I.(V.)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 356, Register"
+    },
+    {
+     "name": "Achlamäer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 357, Register"
     }
    ]
   },
@@ -25364,7 +25893,7 @@
      "src": "TUAT I/4, S. 358, Register"
     },
     {
-     "name": "Assurnasirpal",
+     "name": "Assurnasirpal II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 358, Register"
     },
@@ -25408,7 +25937,7 @@
      "src": "TUAT I/4, S. 361, Register"
     },
     {
-     "name": "Assurnasirpal",
+     "name": "Assurnasirpal II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 360, Register"
     },
@@ -25448,7 +25977,7 @@
      "src": "TUAT I/4, S. 360, Register"
     },
     {
-     "name": "Maiz:ier",
+     "name": "Maizäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 360, Register"
     },
@@ -25458,7 +25987,7 @@
      "src": "TUAT I/4, S. 361, Register"
     },
     {
-     "name": "Salmanassar",
+     "name": "Salmanassar III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 360, Register"
     },
@@ -25471,6 +26000,21 @@
      "name": "Tyrer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 360, Register"
+    },
+    {
+     "name": "Aduni-baal/Adunubaʾli",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 361, Register"
+    },
+    {
+     "name": "Amoriter",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 360, Register"
+    },
+    {
+     "name": "Araber",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 361, Register"
     }
    ],
    "deities": [
@@ -25480,6 +26024,10 @@
     },
     {
      "name": "Sin",
+     "src": "TUAT I/4, S. 360, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT I/4, S. 360, Register"
     }
    ]
@@ -25502,7 +26050,7 @@
      "src": "TUAT I/4, S. 363, Register"
     },
     {
-     "name": "Salmanassar",
+     "name": "Salmanassar III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 363, Register"
     },
@@ -25531,7 +26079,7 @@
      "src": "TUAT I/4, S. 364, Register"
     },
     {
-     "name": "Hamatiier",
+     "name": "Hamatäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 364, Register"
     },
@@ -25605,17 +26153,17 @@
   "TUAT I/4 367": {
    "persons": [
     {
-     "name": "Adad-narari",
+     "name": "Adad-narari III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 367, Register"
     },
     {
-     "name": "Assurnasirpal",
+     "name": "Assurnasirpal II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 367, Register"
     },
     {
-     "name": "Ba'lirnanzir",
+     "name": "Baʾlimanzir",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 367, Register"
     },
@@ -25639,7 +26187,7 @@
   "TUAT I/4 368": {
    "persons": [
     {
-     "name": "Adad-narari",
+     "name": "Adad-narari III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 368, Register"
     },
@@ -25658,7 +26206,7 @@
   "TUAT I/4 369": {
    "persons": [
     {
-     "name": "Adad-narari",
+     "name": "Adad-narari III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 369, Register"
     },
@@ -25697,12 +26245,12 @@
      "src": "TUAT I/4, S. 372, Register"
     },
     {
-     "name": "Chatteier",
+     "name": "Chattäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 372, Register"
     },
     {
-     "name": "Daeliilu",
+     "name": "Dadiilu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 371, Register"
     },
@@ -25747,7 +26295,7 @@
      "src": "TUAT I/4, S. 372, Register"
     },
     {
-     "name": "Samsi",
+     "name": "Šamši",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 372, Register"
     },
@@ -25800,12 +26348,31 @@
      "name": "Zabibe",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 371, Register"
+    },
+    {
+     "name": "Rachianu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 371, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 370, Register"
+    },
+    {
+     "name": "Uschchitta",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 371, Register"
     }
    ],
    "deities": [
     {
      "name": "Arzijau",
      "src": "TUAT I/4, S. 371, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/4, S. 372, Register"
     }
    ]
   },
@@ -25825,6 +26392,26 @@
      "name": "Rukibti/u",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 373, Register"
+    },
+    {
+     "name": "Araber",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 373, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 373, Register"
+    },
+    {
+     "name": "Rachianu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 373, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 373, Register"
     }
    ]
   },
@@ -25841,7 +26428,7 @@
      "src": "TUAT I/4, S. 374, Register"
     },
     {
-     "name": "Chatteier",
+     "name": "Chattäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 374, Register"
     },
@@ -25871,12 +26458,17 @@
      "src": "TUAT I/4, S. 374, Register"
     },
     {
-     "name": "Samsi",
+     "name": "Šamši",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 374, Register"
     },
     {
      "name": "Temäer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 374, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 374, Register"
     }
@@ -25960,12 +26552,27 @@
      "src": "TUAT I/4, S. 375, Register"
     },
     {
-     "name": "Vrik",
+     "name": "Urik",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 375, Register"
     },
     {
-     "name": "Uschchini",
+     "name": "Uschchitti",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 375, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 375, Register"
+    },
+    {
+     "name": "Matanbiʾil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 375, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 375, Register"
     }
@@ -26014,9 +26621,19 @@
      "src": "TUAT I/4, S. 376, Register"
     },
     {
-     "name": "Vrik",
+     "name": "Urik",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 376, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 376, Register"
+    },
+    {
+     "name": "Rachianu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 377, Register"
     }
    ],
    "deities": [
@@ -26034,7 +26651,7 @@
      "src": "TUAT I/4, S. 379, Register"
     },
     {
-     "name": "Awri",
+     "name": "Azuri",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 380, Register"
     },
@@ -26049,7 +26666,7 @@
      "src": "TUAT I/4, S. 378, Register"
     },
     {
-     "name": "Daeliilu",
+     "name": "Dadiilu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 378, Register"
     },
@@ -26099,7 +26716,7 @@
      "src": "TUAT I/4, S. 378, Register"
     },
     {
-     "name": "Rc'c",
+     "name": "Reʾe",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 379, Register"
     },
@@ -26114,12 +26731,12 @@
      "src": "TUAT I/4, S. 379, Register"
     },
     {
-     "name": "Samsi",
+     "name": "Šamši",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 380, Register"
     },
     {
-     "name": "Sargon li.",
+     "name": "Sargon II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 378, Register"
     },
@@ -26164,7 +26781,7 @@
      "src": "TUAT I/4, S. 378, Register"
     },
     {
-     "name": "Vrik",
+     "name": "Urik",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 378, Register"
     },
@@ -26175,6 +26792,26 @@
     },
     {
      "name": "Zabibe",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 378, Register"
+    },
+    {
+     "name": "Araber",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 380, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 379, Register"
+    },
+    {
+     "name": "Marsimani",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 380, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 378, Register"
     }
@@ -26199,8 +26836,14 @@
      "src": "TUAT I/4, S. 381, Register"
     },
     {
-     "name": "Sargon li.",
+     "name": "Sargon II.",
      "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 381, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT I/4, S. 381, Register"
     }
    ]
@@ -26218,7 +26861,7 @@
      "src": "TUAT I/4, S. 382, Register"
     },
     {
-     "name": "Sargon li.",
+     "name": "Sargon II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 382, Register"
     }
@@ -26247,7 +26890,7 @@
      "src": "TUAT I/4, S. 383, Register"
     },
     {
-     "name": "Rc'c",
+     "name": "Reʾe",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 383, Register"
     },
@@ -26257,12 +26900,22 @@
      "src": "TUAT I/4, S. 383, Register"
     },
     {
-     "name": "Samsi",
+     "name": "Šamši",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 383, Register"
     },
     {
-     "name": "Sargon li.",
+     "name": "Sargon II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 383, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 383, Register"
+    },
+    {
+     "name": "Schilkanni",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 383, Register"
     }
@@ -26289,6 +26942,11 @@
      "name": "Jaubi'di",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 385, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 385, Register"
     }
    ]
   },
@@ -26311,6 +26969,16 @@
     },
     {
      "name": "Tamudi",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 386, Register"
+    },
+    {
+     "name": "Chanunu (Hanun)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 386, Register"
+    },
+    {
+     "name": "Marsimani",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 386, Register"
     }
@@ -26388,7 +27056,7 @@
      "src": "TUAT I/4, S. 388, Register"
     },
     {
-     "name": "Silbe!",
+     "name": "Silbel",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 390, Register"
     },
@@ -26498,6 +27166,10 @@
     {
      "name": "Nebo",
      "src": "TUAT I/4, S. 393, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/4, S. 393, Register"
     }
    ]
   },
@@ -26564,12 +27236,22 @@
      "src": "TUAT I/4, S. 397, Register"
     },
     {
-     "name": "Silbe!",
+     "name": "Silbel",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 397, Register"
     },
     {
      "name": "Taharqa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 397, Register"
+    },
+    {
+     "name": "Mamasse",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 397, Register"
+    },
+    {
+     "name": "Qausch-gabri",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 397, Register"
     }
@@ -26635,6 +27317,11 @@
      "name": "Sandascharme",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 400, Register"
+    },
+    {
+     "name": "Aduni-baal/Adunubaʾli",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 400, Register"
     }
    ],
    "deities": [
@@ -26675,7 +27362,7 @@
      "src": "TUAT I/4, S. 403, Register"
     },
     {
-     "name": "Nebukadnezar",
+     "name": "Nebukadnezar II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 403, Register"
     },
@@ -26688,6 +27375,16 @@
      "name": "Ug-ba-ru",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 404, Register"
+    },
+    {
+     "name": "Araber",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 403, Register"
+    },
+    {
+     "name": "Zedekia",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 403, Register"
     }
    ],
    "deities": [
@@ -26918,7 +27615,7 @@
      "src": "TUAT I/4, S. 417, Register"
     },
     {
-     "name": "Jesaja/jesajahu",
+     "name": "Jesaja/Jesajahu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 416, Register"
     },
@@ -26961,6 +27658,11 @@
      "name": "Josabad",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 416, Register"
+    },
+    {
+     "name": "Matthanja/hu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
     },
     {
      "name": "Mijamin",
@@ -27048,7 +27750,7 @@
      "src": "TUAT I/4, S. 418, Register"
     },
     {
-     "name": "Sebadjalhu",
+     "name": "Sebadja/hu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 418, Register"
     },
@@ -27088,12 +27790,12 @@
      "src": "TUAT I/4, S. 416, Register"
     },
     {
-     "name": "Sillern",
+     "name": "Sillem",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 418, Register"
     },
     {
-     "name": "Sirneon",
+     "name": "Simeon",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 418, Register"
     },
@@ -27116,6 +27818,66 @@
      "name": "Tobia/jahu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 418, Register"
+    },
+    {
+     "name": "Ahia/Ahiajahu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 411, Register"
+    },
+    {
+     "name": "Ahiram",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 411, Register"
+    },
+    {
+     "name": "Benajahu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 415, Register"
+    },
+    {
+     "name": "Kebar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 413, Register"
+    },
+    {
+     "name": "Malchia",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 416, Register"
+    },
+    {
+     "name": "Malchijahu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 416, Register"
+    },
+    {
+     "name": "Michaja/hu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
+    },
+    {
+     "name": "Minjamin",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
+    },
+    {
+     "name": "Naeman",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
+    },
+    {
+     "name": "Nethaneel",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
+    },
+    {
+     "name": "Saul",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 412, Register"
+    },
+    {
+     "name": "Sethur",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 417, Register"
     }
    ]
   },
@@ -27175,7 +27937,7 @@
      "src": "TUAT I/4, S. 448, Register"
     },
     {
-     "name": "Babyionier",
+     "name": "Babylonier",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 428, Register"
     },
@@ -27190,7 +27952,7 @@
      "src": "TUAT I/4, S. 431, Register"
     },
     {
-     "name": "Darios/Darius",
+     "name": "Darios/Darius I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 419, Register"
     },
@@ -27210,7 +27972,7 @@
      "src": "TUAT I/4, S. 443, Register"
     },
     {
-     "name": "Halelita",
+     "name": "Haldita",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 441, Register"
     },
@@ -27350,9 +28112,24 @@
      "src": "TUAT I/4, S. 437, Register"
     },
     {
-     "name": "Vinna",
+     "name": "Vivana",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/4, S. 440, Register"
+    },
+    {
+     "name": "Armenier",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 431, Register"
+    },
+    {
+     "name": "Gaumata",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 425, Register"
+    },
+    {
+     "name": "Martiya",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/4, S. 430, Register"
     }
    ],
    "deities": [
@@ -27377,12 +28154,12 @@
   "TUAT I/5 455": {
    "persons": [
     {
-     "name": "Hattuschili",
+     "name": "Hattuschili I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 455, Register"
     },
     {
-     "name": "Sargon vonAkkad",
+     "name": "Sargon von Akkad",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 459, Register"
     },
@@ -27450,6 +28227,10 @@
     {
      "name": "Adallur/Adalur",
      "src": "TUAT I/5, S. 458, Register"
+    },
+    {
+     "name": "Wettergott, Herr von Arruzza",
+     "src": "TUAT I/5, S. 462, Register"
     }
    ]
   },
@@ -27471,7 +28252,7 @@
      "src": "TUAT I/5, S. 466, Register"
     },
     {
-     "name": "Hattuschili",
+     "name": "Hattuschili I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 465, Register"
     },
@@ -27554,6 +28335,11 @@
      "name": "Zinwaseli",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 468, Register"
+    },
+    {
+     "name": "Ammuna",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 466, Register"
     }
    ]
   },
@@ -27593,7 +28379,7 @@
      "src": "TUAT I/5, S. 477, Register"
     },
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 471, Register"
     },
@@ -27608,7 +28394,7 @@
      "src": "TUAT I/5, S. 475, Register"
     },
     {
-     "name": "Suppiluliuma",
+     "name": "Suppiluliuma I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 471, Register"
     },
@@ -27647,7 +28433,7 @@
      "src": "TUAT I/5, S. 481, Register"
     },
     {
-     "name": "Hattusili",
+     "name": "Hattusili III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 481, Register"
     },
@@ -27662,7 +28448,7 @@
      "src": "TUAT I/5, S. 482, Register"
     },
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 481, Register"
     },
@@ -27718,27 +28504,27 @@
    "date_src": "TUAT I/5, S. 492, Einleitung",
    "persons": [
     {
-     "name": "Hattusili",
+     "name": "Hattusili III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 492, Register"
     },
     {
-     "name": "Mursili",
+     "name": "Mursili II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 494, Register"
     },
     {
-     "name": "Suppiluliama",
+     "name": "Suppiluliama II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 494, Register"
     },
     {
-     "name": "Suppiluliu/ama",
+     "name": "Suppiluliu/ama II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 494, Register"
     },
     {
-     "name": "Tuthalija/Tuthaliya",
+     "name": "Tuthalija/Tuthaliya IV.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 493, Register"
     }
@@ -27752,7 +28538,7 @@
      "src": "TUAT I/5, S. 496, Register"
     },
     {
-     "name": "Hammurapi li., König von Ugarit",
+     "name": "Hammurapi II., König von Ugarit",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 496, Register"
     },
@@ -27762,7 +28548,12 @@
      "src": "TUAT I/5, S. 496, Register"
     },
     {
-     "name": "Niqmepa'",
+     "name": "Niqmepa' III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 496, Register"
+    },
+    {
+     "name": "Archalbu II. von Ugarit",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 496, Register"
     }
@@ -27781,7 +28572,12 @@
      "src": "TUAT I/5, S. 497, Register"
     },
     {
-     "name": "Niqmepa'",
+     "name": "Niqmepa' II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 497, Register"
+    },
+    {
+     "name": "Niqmepa' V.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 497, Register"
     }
@@ -27795,7 +28591,7 @@
      "src": "TUAT I/5, S. 498, Register"
     },
     {
-     "name": "Harnmurabi",
+     "name": "Hammurabi",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 498, Register"
     },
@@ -27931,6 +28727,16 @@
      "name": "Labaja",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 514, Register"
+    },
+    {
+     "name": "Milki-Lim",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 514, Register"
+    },
+    {
+     "name": "Puru",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 515, Register"
     }
    ]
   },
@@ -27969,6 +28775,11 @@
      "name": "Rianap",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 517, Register"
+    },
+    {
+     "name": "Geluhepa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 518, Register"
     }
    ]
   },
@@ -27978,13 +28789,24 @@
      "name": "Gilija",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/5, S. 519, Register"
+    },
+    {
+     "name": "Geluhepa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/5, S. 519, Register"
+    }
+   ],
+   "deities": [
+    {
+     "name": "Teschuba",
+     "src": "TUAT I/5, S. 519, Register"
     }
    ]
   },
   "TUAT I/6 525": {
    "persons": [
     {
-     "name": "Apophis, König der IIyksos",
+     "name": "Apophis, König der Hyksos",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 530, Register"
     },
@@ -27997,6 +28819,11 @@
      "name": "Ka-mose",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 525, Register"
+    },
+    {
+     "name": "Aamu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 528, Register"
     }
    ],
    "deities": [
@@ -28062,7 +28889,7 @@
   "TUAT I/6 541": {
    "persons": [
     {
-     "name": "Amenophis",
+     "name": "Amenophis I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 542, Register"
     },
@@ -28072,9 +28899,24 @@
      "src": "TUAT I/6, S. 543, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 542, Register"
+    },
+    {
+     "name": "Thutmosis II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 543, Register"
+    },
+    {
+     "name": "Thutmosis III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 543, Register"
+    },
+    {
+     "name": "Thutmosis IV.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 543, Register"
     }
    ],
    "deities": [
@@ -28099,7 +28941,7 @@
   "TUAT I/6 544": {
    "persons": [
     {
-     "name": "Djeelchiu",
+     "name": "Djedchiu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 551, Register"
     },
@@ -28117,6 +28959,11 @@
      "name": "Pcnt-weret",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 551, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 545, Register"
     }
    ],
    "deities": [
@@ -28140,7 +28987,7 @@
    "date_src": "TUAT I/6, S. 552, Einleitung",
    "persons": [
     {
-     "name": "Scheschonq",
+     "name": "Scheschonq I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 552, Register"
     },
@@ -28148,6 +28995,11 @@
      "name": "Sisak",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 552, Register"
+    },
+    {
+     "name": "Rehabeam",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 553, Register"
     }
    ],
    "deities": [
@@ -28265,6 +29117,16 @@
      "name": "Tefnachte",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 560, Register"
+    },
+    {
+     "name": "Anch-Hor",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 581, Register"
+    },
+    {
+     "name": "Ma",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 564, Register"
     }
    ],
    "deities": [
@@ -28315,13 +29177,17 @@
     {
      "name": "Sokar",
      "src": "TUAT I/6, S. 574, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT I/6, S. 578, Register"
     }
    ]
   },
   "TUAT I/6 585": {
    "persons": [
     {
-     "name": "Psammetich",
+     "name": "Psammetich II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 586, Register"
     },
@@ -28394,7 +29260,7 @@
      "src": "TUAT I/6, S. 594, Register"
     },
     {
-     "name": "Psammetich",
+     "name": "Psammetich I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 595, Register"
     },
@@ -28402,6 +29268,11 @@
      "name": "Taharqa",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 595, Register"
+    },
+    {
+     "name": "Udja-ren-es",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 600, Register"
     }
    ],
    "deities": [
@@ -28427,7 +29298,7 @@
      "src": "TUAT I/6, S. 606, Register"
     },
     {
-     "name": "Darios/Darius",
+     "name": "Darios/Darius I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 608, Register"
     },
@@ -28437,7 +29308,7 @@
      "src": "TUAT I/6, S. 603, Register"
     },
     {
-     "name": "Psammetich",
+     "name": "Psammetich III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 606, Register"
     },
@@ -28465,7 +29336,7 @@
   "TUAT I/6 609": {
    "persons": [
     {
-     "name": "Darios/Darius",
+     "name": "Darios/Darius I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 609, Register"
     },
@@ -28498,7 +29369,7 @@
   "TUAT I/6 613": {
    "persons": [
     {
-     "name": "Alexander",
+     "name": "Alexander IV.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 614, Register"
     },
@@ -28518,12 +29389,12 @@
      "src": "TUAT I/6, S. 614, Register"
     },
     {
-     "name": "Ptolemaios I. Soter",
+     "name": "Ptolemaios I. Soter I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 613, Register"
     },
     {
-     "name": "Xcrxes",
+     "name": "Xerxes",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 616, Register"
     }
@@ -28570,7 +29441,7 @@
   "TUAT I/6 620": {
    "persons": [
     {
-     "name": "Hoschaejahu",
+     "name": "Hoschaʿjahu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 620, Register"
     },
@@ -28595,7 +29466,7 @@
      "src": "TUAT I/6, S. 622, Register"
     },
     {
-     "name": "Babyionier",
+     "name": "Babylonier",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 624, Register"
     },
@@ -28605,7 +29476,7 @@
      "src": "TUAT I/6, S. 624, Register"
     },
     {
-     "name": "Elnatan/Einathan",
+     "name": "Elnatan/Elnathan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 621, Register"
     },
@@ -28691,6 +29562,10 @@
     {
      "name": "Sahar",
      "src": "TUAT I/6, S. 627, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/6, S. 627, Register"
     }
    ]
   },
@@ -28713,6 +29588,11 @@
      "name": "Panammu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 628, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 629, Register"
     }
    ]
   },
@@ -28736,13 +29616,29 @@
     {
      "name": "Rakibʾel",
      "src": "TUAT I/6, S. 630, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/6, S. 630, Register"
     }
    ]
   },
   "TUAT I/6 631": {
    "date": "730 v.",
    "date_orig": "730 v. Chr.",
-   "date_src": "TUAT I/6, S. 631, Einleitung"
+   "date_src": "TUAT I/6, S. 631, Einleitung",
+   "persons": [
+    {
+     "name": "Kilamu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 631, Register"
+    },
+    {
+     "name": "Tiglatpileser III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 631, Register"
+    }
+   ]
   },
   "TUAT I/6 632": {
    "date": "730 v.",
@@ -28822,6 +29718,11 @@
      "src": "TUAT I/6, S. 640, Register"
     },
     {
+     "name": "Mopsos",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 642, Register"
+    },
+    {
      "name": "Schamasch-Nuri",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 635, Register"
@@ -28857,8 +29758,12 @@
      "src": "TUAT I/6, S. 643, Register"
     },
     {
-     "name": "Sawl",
+     "name": "Šawl",
      "src": "TUAT I/6, S. 637, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT I/6, S. 645, Register"
     }
    ]
   },
@@ -28994,7 +29899,7 @@
   "TUAT I/6 660": {
    "persons": [
     {
-     "name": "Dhamaryaela'",
+     "name": "Dhamaryadaʿ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 661, Register"
     },
@@ -29099,7 +30004,7 @@
      "src": "TUAT I/6, S. 665, Register"
     },
     {
-     "name": "Min:ier",
+     "name": "Minäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 664, Register"
     },
@@ -29188,7 +30093,7 @@
      "src": "TUAT I/6, S. 667, Register"
     },
     {
-     "name": "Hattusili",
+     "name": "Hattusili III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 813, Register"
     },
@@ -29198,7 +30103,12 @@
      "src": "TUAT I/6, S. 666, Register"
     },
     {
-     "name": "Massa'",
+     "name": "ḪZMYN",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 2161, Register"
+    },
+    {
+     "name": "Massaʾ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 666, Register"
     },
@@ -29236,6 +30146,11 @@
      "name": "Yada\"ab Ghailan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/6, S. 666, Register"
+    },
+    {
+     "name": "Yaʿdhirʾil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT I/6, S. 667, Register"
     }
    ],
    "deities": [
@@ -29348,7 +30263,7 @@
      "src": "TUAT II/1, S. 100, Register"
     },
     {
-     "name": "SRY",
+     "name": "ŠRY",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 100, Register"
     },
@@ -29367,6 +30282,10 @@
     {
      "name": "Yerah",
      "src": "TUAT II/1, S. 101, Register"
+    },
+    {
+     "name": "TRMN",
+     "src": "TUAT II/1, S. 101, Register"
     }
    ]
   },
@@ -29376,12 +30295,12 @@
    "date_src": "TUAT II/1, S. 102, Einleitung",
    "persons": [
     {
-     "name": "Amenemhet",
+     "name": "Amenemhet I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 102, Register"
     },
     {
-     "name": "Amenophis",
+     "name": "Amenophis II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 102, Register"
     },
@@ -29427,7 +30346,7 @@
      "src": "TUAT II/1, S. 122, Register"
     },
     {
-     "name": "Psammetich",
+     "name": "Psammetich II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 118, Register"
     }
@@ -29445,7 +30364,7 @@
    "date_src": "TUAT II/1, S. 12, Einleitung",
    "persons": [
     {
-     "name": "Arna'uschumg,1lanna",
+     "name": "Amaʾuschumgalanna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 14, Register"
     }
@@ -29482,6 +30401,16 @@
      "name": "Seti",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 127, Register"
+    },
+    {
+     "name": "Amun-em-uja",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 124, Register"
+    },
+    {
+     "name": "Pa-ih",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 125, Register"
     }
    ],
    "deities": [
@@ -29508,7 +30437,7 @@
      "src": "TUAT II/1, S. 130, Register"
     },
     {
-     "name": "Ramses",
+     "name": "Ramses IV.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 129, Register"
     },
@@ -29520,7 +30449,7 @@
    ],
    "deities": [
     {
-     "name": "Amenophis",
+     "name": "Amenophis I.",
      "src": "TUAT II/1, S. 130, Register"
     }
    ]
@@ -29540,6 +30469,13 @@
    ]
   },
   "TUAT II/1 132": {
+   "persons": [
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 132, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Horus",
@@ -29562,7 +30498,7 @@
   "TUAT II/1 138": {
    "persons": [
     {
-     "name": "Bilearn, der Sohn Beors",
+     "name": "Bileam, der Sohn Beors",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 138, Register"
     }
@@ -29594,7 +30530,7 @@
    ],
    "deities": [
     {
-     "name": "Ta'lab von Riyam/um",
+     "name": "Taʾlab von Riyam/um",
      "src": "TUAT II/1, S. 149, Register"
     }
    ]
@@ -29639,6 +30575,11 @@
      "name": "Scha'irum Autar",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 152, Register"
+    },
+    {
+     "name": "Haiwum",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 153, Register"
     }
    ]
   },
@@ -29682,7 +30623,7 @@
      "src": "TUAT II/1, S. 18, Register"
     },
     {
-     "name": "Naramsueni 334",
+     "name": "Naramsuen",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 18, Register"
     }
@@ -29699,7 +30640,7 @@
      "src": "TUAT II/1, S. 19, Register"
     },
     {
-     "name": "Naramsueni 334",
+     "name": "Naramsuen",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 19, Register"
     },
@@ -29819,7 +30760,7 @@
    "date_src": "TUAT II/1, S. 31, Einleitung",
    "persons": [
     {
-     "name": "Sargon vonAkkad",
+     "name": "Sargon von Akkad",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 31, Register"
     },
@@ -29910,11 +30851,11 @@
      "src": "TUAT II/1, S. 38, Register"
     },
     {
-     "name": "Sakan",
+     "name": "Šakan",
      "src": "TUAT II/1, S. 44, Register"
     },
     {
-     "name": "Sumugan/Sumukan/Sumuqan I }I",
+     "name": "Sumugan/Sumukan/Sumuqan",
      "src": "TUAT II/1, S. 44, Register"
     },
     {
@@ -29929,7 +30870,7 @@
    "date_src": "TUAT II/1, S. 46, Einleitung",
    "persons": [
     {
-     "name": "Aqq ullanu",
+     "name": "Aqqullanu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 50, Register"
     },
@@ -29944,7 +30885,7 @@
      "src": "TUAT II/1, S. 51, Register"
     },
     {
-     "name": "Tiglatpileser",
+     "name": "Tiglatpileser I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 46, Register"
     }
@@ -29981,6 +30922,14 @@
     {
      "name": "Enlil",
      "src": "TUAT II/1, S. 48, Register"
+    },
+    {
+     "name": "Sebetti/Siebengottheit/götter/Sibitti",
+     "src": "TUAT II/1, S. 49, Register"
+    },
+    {
+     "name": "Zababa",
+     "src": "TUAT II/1, S. 53, Register"
     }
    ]
   },
@@ -30020,6 +30969,11 @@
      "name": "Sinqischa-amur",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 57, Register"
+    },
+    {
+     "name": "Mullissu-kabtat",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 62, Register"
     }
    ],
    "deities": [
@@ -30034,6 +30988,10 @@
     {
      "name": "Enlil",
      "src": "TUAT II/1, S. 55, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/1, S. 57, Register"
     }
    ]
   },
@@ -30078,9 +31036,14 @@
      "src": "TUAT II/1, S. 65, Register"
     },
     {
-     "name": "Tukulti-Ninurta",
+     "name": "Tukulti-Ninurta I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 66, Register"
+    },
+    {
+     "name": "Nebukadnezar I.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 65, Register"
     }
    ],
    "deities": [
@@ -30161,6 +31124,12 @@
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 71, Register"
     }
+   ],
+   "deities": [
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/1, S. 70, Register"
+    }
    ]
   },
   "TUAT II/1 73": {
@@ -30194,6 +31163,11 @@
      "name": "Schamasch-schum-ukin",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 73, Register"
+    },
+    {
+     "name": "Apisal",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 75, Register"
     }
    ]
   },
@@ -30249,7 +31223,7 @@
      "src": "TUAT II/1, S. 81, Register"
     },
     {
-     "name": "Schamschi-Addu/Adad",
+     "name": "Schamschi-Addu/Adad I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 83, Register"
     },
@@ -30279,6 +31253,10 @@
     },
     {
      "name": "Nabu",
+     "src": "TUAT II/1, S. 79, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT II/1, S. 79, Register"
     }
    ]
@@ -30432,7 +31410,7 @@
      "src": "TUAT II/1, S. 89, Register"
     },
     {
-     "name": "Samsi-Addu",
+     "name": "Samsi-Addu I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 89, Register"
     },
@@ -30470,7 +31448,7 @@
      "src": "TUAT II/1, S. 90, Register"
     },
     {
-     "name": "Eligah",
+     "name": "Eliqah",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 90, Register"
     },
@@ -30503,6 +31481,11 @@
     },
     {
      "name": "Zimri-Lim",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 91, Register"
+    },
+    {
+     "name": "Malik-Dagan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 91, Register"
     }
@@ -30548,6 +31531,11 @@
      "name": "Zimri-Lim",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/1, S. 92, Register"
+    },
+    {
+     "name": "Ahatum",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/1, S. 93, Register"
     }
    ],
    "deities": [
@@ -30774,7 +31762,7 @@
      "src": "TUAT II/2, S. 214, Register"
     },
     {
-     "name": "Bogenstern",
+     "name": "Bogenstem",
      "src": "TUAT II/2, S. 219, Register"
     },
     {
@@ -30786,7 +31774,7 @@
      "src": "TUAT II/2, S. 218, Register"
     },
     {
-     "name": "Eridu-Stern",
+     "name": "Eridu-Stem",
      "src": "TUAT II/2, S. 218, Register"
     },
     {
@@ -30822,7 +31810,7 @@
      "src": "TUAT II/2, S. 216, Register"
     },
     {
-     "name": "Saturn",
+     "name": "Satum",
      "src": "TUAT II/2, S. 218, Register"
     },
     {
@@ -30848,6 +31836,10 @@
     {
      "name": "Musirkeschda",
      "src": "TUAT II/2, S. 218, Register"
+    },
+    {
+     "name": "Ziegenstern",
+     "src": "TUAT II/2, S. 219, Register"
     }
    ]
   },
@@ -30880,6 +31872,16 @@
     },
     {
      "name": "Seleukos I. Nikator",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/2, S. 232, Register"
+    },
+    {
+     "name": "Ashella",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/2, S. 286, Register"
+    },
+    {
+     "name": "Ekur-zakir",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/2, S. 232, Register"
     }
@@ -31222,7 +32224,7 @@
      "src": "TUAT II/2, S. 304, Register"
     },
     {
-     "name": "Uschcharla/aray",
+     "name": "Uschchar/a/aray",
      "src": "TUAT II/2, S. 303, Register"
     },
     {
@@ -31252,6 +32254,18 @@
     {
      "name": "Enlil",
      "src": "TUAT II/2, S. 224, Register"
+    },
+    {
+     "name": "Pisangunuqqu",
+     "src": "TUAT II/2, S. 225, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/2, S. 224, Register"
+    },
+    {
+     "name": "Zai",
+     "src": "TUAT II/2, S. 291, Register"
     }
    ]
   },
@@ -31346,7 +32360,7 @@
      "src": "TUAT II/3, S. 308, Register"
     },
     {
-     "name": "SNM",
+     "name": "ŠNM",
      "src": "TUAT II/3, S. 312, Register"
     },
     {
@@ -31354,11 +32368,11 @@
      "src": "TUAT II/3, S. 308, Register"
     },
     {
-     "name": "TKMN",
+     "name": "ṬKMN",
      "src": "TUAT II/3, S. 312, Register"
     },
     {
-     "name": "TKMN w SNM",
+     "name": "ṬKMN w ŠNM",
      "src": "TUAT II/3, S. 309, Register"
     },
     {
@@ -31375,6 +32389,10 @@
     },
     {
      "name": "Göttin der Gefangenen",
+     "src": "TUAT II/3, S. 310, Register"
+    },
+    {
+     "name": "TRMN",
      "src": "TUAT II/3, S. 310, Register"
     }
    ]
@@ -31410,15 +32428,15 @@
      "src": "TUAT II/3, S. 317, Register"
     },
     {
-     "name": "SLMIL »Wohlergehen Els«",
+     "name": "ŠLMIL »Wohlergehen Els«",
      "src": "TUAT II/3, S. 319, Register"
     },
     {
-     "name": "TKMN w SNM",
+     "name": "ṬKMN w ŠNM",
      "src": "TUAT II/3, S. 319, Register"
     },
     {
-     "name": "Uschcharla/aray",
+     "name": "Uschchar/a/aray",
      "src": "TUAT II/3, S. 319, Register"
     },
     {
@@ -31427,6 +32445,14 @@
     },
     {
      "name": "Yarich",
+     "src": "TUAT II/3, S. 317, Register"
+    },
+    {
+     "name": "QLH",
+     "src": "TUAT II/3, S. 319, Register"
+    },
+    {
+     "name": "RMŠ",
      "src": "TUAT II/3, S. 317, Register"
     }
    ]
@@ -31438,7 +32464,7 @@
      "src": "TUAT II/3, S. 320, Register"
     },
     {
-     "name": "Uschcharla/aray",
+     "name": "Uschchar/a/aray",
      "src": "TUAT II/3, S. 320, Register"
     }
    ]
@@ -31568,13 +32594,17 @@
     {
      "name": "MHBN",
      "src": "TUAT II/3, S. 324, Register"
+    },
+    {
+     "name": "ŠBDR",
+     "src": "TUAT II/3, S. 323, Register"
     }
    ]
   },
   "TUAT II/3 325": {
    "persons": [
     {
-     "name": "Schamschi-Addu/Adad",
+     "name": "Schamschi-Addu/Adad I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 325, Register"
     }
@@ -31625,7 +32655,7 @@
   "TUAT II/3 331": {
    "persons": [
     {
-     "name": "Niqmaddu",
+     "name": "Niqmaddu III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 331, Register"
     }
@@ -31648,7 +32678,7 @@
      "src": "TUAT II/3, S. 331, Register"
     },
     {
-     "name": "Tunnann/u",
+     "name": "Tunnan/u",
      "src": "TUAT II/3, S. 337, Register"
     }
    ]
@@ -31688,7 +32718,7 @@
      "src": "TUAT II/3, S. 346, Register"
     },
     {
-     "name": "Z'0 und KMT",
+     "name": "ẒẒ und KMṬ",
      "src": "TUAT II/3, S. 348, Register"
     }
    ]
@@ -31696,9 +32726,14 @@
   "TUAT II/3 350": {
    "persons": [
     {
-     "name": "Nektanebos !I.",
+     "name": "Nektanebos II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 358, Register"
+    },
+    {
+     "name": "Neunbogen-Völker",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/3, S. 375, Register"
     }
    ],
    "deities": [
@@ -31809,6 +32844,10 @@
     {
      "name": "Thot/Thoth",
      "src": "TUAT II/3, S. 363, Register"
+    },
+    {
+     "name": "Udjat-Auge/n",
+     "src": "TUAT II/3, S. 369, Register"
     }
    ]
   },
@@ -31846,6 +32885,11 @@
     },
     {
      "name": "Tanethatnub",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/3, S. 380, Register"
+    },
+    {
+     "name": "Nesuatum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 380, Register"
     }
@@ -31886,6 +32930,10 @@
     {
      "name": "Sachmet",
      "src": "TUAT II/3, S. 380, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/3, S. 381, Register"
     }
    ]
   },
@@ -31956,7 +33004,7 @@
   "TUAT II/3 404": {
    "persons": [
     {
-     "name": "Arnenhotep",
+     "name": "Amenhotep",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 414, Register"
     }
@@ -32037,6 +33085,14 @@
     {
      "name": "Amun von Luxor",
      "src": "TUAT II/3, S. 413, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/3, S. 424, Register"
+    },
+    {
+     "name": "Udjat-Auge/n",
+     "src": "TUAT II/3, S. 415, Register"
     }
    ]
   },
@@ -32091,7 +33147,7 @@
   "TUAT II/3 438": {
    "persons": [
     {
-     "name": "Harndan",
+     "name": "Hamdan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 441, Register"
     },
@@ -32128,7 +33184,7 @@
   "TUAT II/3 444": {
    "persons": [
     {
-     "name": "Min:ier",
+     "name": "Minäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 445, Register"
     }
@@ -32148,7 +33204,7 @@
      "src": "TUAT II/3, S. 446, Register"
     },
     {
-     "name": "Min:ier",
+     "name": "Minäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/3, S. 446, Register"
     },
@@ -32214,6 +33270,13 @@
    ]
   },
   "TUAT II/4 461": {
+   "persons": [
+    {
+     "name": "Lugalkiginnedudu von Unug",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 461, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Dumuzi",
@@ -32228,7 +33291,7 @@
   "TUAT II/4 463": {
    "persons": [
     {
-     "name": "Vrnammu",
+     "name": "Urnammu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 463, Register"
     }
@@ -32301,6 +33364,10 @@
     {
      "name": "Dumuzi",
      "src": "TUAT II/4, S. 465, Register"
+    },
+    {
+     "name": "Nungal",
+     "src": "TUAT II/4, S. 465, Register"
     }
    ]
   },
@@ -32358,7 +33425,7 @@
      "src": "TUAT II/4, S. 475, Register"
     },
     {
-     "name": "Nina;w",
+     "name": "Ninazu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 473, Register"
     },
@@ -32366,6 +33433,11 @@
      "name": "Urbaba",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 469, Register"
+    },
+    {
+     "name": "Waradsîn",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 474, Register"
     }
    ],
    "deities": [
@@ -32499,6 +33571,10 @@
     {
      "name": "Enlil",
      "src": "TUAT II/4, S. 486, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/4, S. 481, Register"
     }
    ]
   },
@@ -32508,12 +33584,12 @@
    "date_src": "TUAT II/4, S. 489, Einleitung",
    "persons": [
     {
-     "name": "Adad-nirari",
+     "name": "Adad-nirari I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 489, Register"
     },
     {
-     "name": "Salmanassar",
+     "name": "Salmanassar I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 489, Register"
     },
@@ -32580,6 +33656,10 @@
     {
      "name": "Enlil",
      "src": "TUAT II/4, S. 491, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/4, S. 492, Register"
     }
    ]
   },
@@ -32591,7 +33671,7 @@
      "src": "TUAT II/4, S. 495, Register"
     },
     {
-     "name": "Assurnasirpal",
+     "name": "Assurnasirpal II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 495, Register"
     },
@@ -32609,6 +33689,11 @@
      "name": "Nau-schum-lischir",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 493, Register"
+    },
+    {
+     "name": "Kyros II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 495, Register"
     }
    ],
    "deities": [
@@ -32623,6 +33708,10 @@
     {
      "name": "Enlil",
      "src": "TUAT II/4, S. 494, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/4, S. 495, Register"
     }
    ]
   },
@@ -32632,12 +33721,17 @@
    "date_src": "TUAT II/4, S. 497, Einleitung",
    "persons": [
     {
-     "name": "Haditum, Frau des Bclumnada",
+     "name": "Haditum, Frau des Belumnada",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 497, Register"
     },
     {
      "name": "(Sargon I. von Assur)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 497, Register"
+    },
+    {
+     "name": "Nazimaruttasch, Sohn des Kurigalzu II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 497, Register"
     }
@@ -32655,7 +33749,7 @@
    "date_src": "TUAT II/4, S. 498, Einleitung",
    "persons": [
     {
-     "name": "Adad-nirari",
+     "name": "Adad-nirari I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 498, Register"
     },
@@ -32665,7 +33759,7 @@
      "src": "TUAT II/4, S. 498, Register"
     },
     {
-     "name": "Ekarra-igischa",
+     "name": "Ekarra-iqischa",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 499, Register"
     },
@@ -32680,9 +33774,19 @@
      "src": "TUAT II/4, S. 499, Register"
     },
     {
-     "name": "Salmanassar",
+     "name": "Salmanassar I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 498, Register"
+    },
+    {
+     "name": "Ea-idinna",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 499, Register"
+    },
+    {
+     "name": "Nebukadnezar I.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 499, Register"
     }
    ],
    "deities": [
@@ -32711,7 +33815,7 @@
      "src": "TUAT II/4, S. 503, Register"
     },
     {
-     "name": "Bachlukullirn",
+     "name": "Bachlukullim",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 503, Register"
     },
@@ -32729,6 +33833,11 @@
      "name": "La'um",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 503, Register"
+    },
+    {
+     "name": "Marmim",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 503, Register"
     }
    ],
    "deities": [
@@ -32739,6 +33848,10 @@
     {
      "name": "Bunene",
      "src": "TUAT II/4, S. 504, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/4, S. 502, Register"
     }
    ]
   },
@@ -32773,6 +33886,10 @@
     {
      "name": "Sachmet",
      "src": "TUAT II/4, S. 507, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/4, S. 509, Register"
     }
    ]
   },
@@ -32795,19 +33912,27 @@
      "src": "TUAT II/4, S. 510, Register"
     },
     {
-     "name": "Warnernti-Schlange",
+     "name": "Wamemti-Schlange",
      "src": "TUAT II/4, S. 513, Register"
     },
     {
      "name": "Djudjut-Schlange",
      "src": "TUAT II/4, S. 513, Register"
+    },
+    {
+     "name": "Neheb-Nefret",
+     "src": "TUAT II/4, S. 514, Register"
+    },
+    {
+     "name": "Udjat-Auge/n",
+     "src": "TUAT II/4, S. 512, Register"
     }
    ]
   },
   "TUAT II/4 518": {
    "persons": [
     {
-     "name": "Amenophis",
+     "name": "Amenophis I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 523, Register"
     },
@@ -32822,9 +33947,19 @@
      "src": "TUAT II/4, S. 525, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 523, Register"
+    },
+    {
+     "name": "Ahmose, Sohn des Abana",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 522, Register"
+    },
+    {
+     "name": "Trogodyten",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 526, Register"
     }
    ],
    "deities": [
@@ -32930,7 +34065,7 @@
      "src": "TUAT II/4, S. 540, Register"
     },
     {
-     "name": "Kleopatra VU.",
+     "name": "Kleopatra VII.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 543, Register"
     },
@@ -32940,7 +34075,7 @@
      "src": "TUAT II/4, S. 542, Register"
     },
     {
-     "name": "Ptolemaios",
+     "name": "Ptolemaios XII.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 541, Register"
     },
@@ -32997,7 +34132,7 @@
      "src": "TUAT II/4, S. 549, Register"
     },
     {
-     "name": "Sethos",
+     "name": "Sethos I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 548, Register"
     }
@@ -33006,7 +34141,7 @@
   "TUAT II/4 550": {
    "persons": [
     {
-     "name": "Ramses",
+     "name": "Ramses III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 550, Register"
     }
@@ -33224,7 +34359,7 @@
      "src": "TUAT II/4, S. 571, Register"
     },
     {
-     "name": "Etbaal!Itobaal",
+     "name": "Etbaal/Itobaal",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 571, Register"
     },
@@ -33248,7 +34383,7 @@
      "src": "TUAT II/4, S. 572, Register"
     },
     {
-     "name": "S!n-zer-ibni",
+     "name": "Sîn-zer-ibni",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 573, Register"
     }
@@ -33260,6 +34395,10 @@
     },
     {
      "name": "Sahar",
+     "src": "TUAT II/4, S. 573, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT II/4, S. 573, Register"
     }
    ]
@@ -33348,7 +34487,7 @@
      "src": "TUAT II/4, S. 578, Register"
     },
     {
-     "name": "Nauaseht",
+     "name": "Nanascht",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 578, Register"
     }
@@ -33372,12 +34511,12 @@
      "src": "TUAT II/4, S. 579, Register"
     },
     {
-     "name": "Qaynü, Sohn des Gaschmu",
+     "name": "Qaynû, Sohn des Gaschmu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 579, Register"
     },
     {
-     "name": "Seha, Sohn des 'Abd-'Amrfi",
+     "name": "Seha, Sohn des ʿAbd-ʿAmrû",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 579, Register"
     }
@@ -33397,7 +34536,7 @@
      "src": "TUAT II/4, S. 580, Register"
     },
     {
-     "name": "SLMSZB, Sohn des Petosiris",
+     "name": "ṢLMŠZB, Sohn des Petosiris",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 580, Register"
     }
@@ -33408,11 +34547,15 @@
      "src": "TUAT II/4, S. 580, Register"
     },
     {
-     "name": "~LM von HGM",
+     "name": "ŠLM von HGM",
      "src": "TUAT II/4, S. 580, Register"
     },
     {
-     "name": "~LM VOll M}:iRM",
+     "name": "ŠLM von MḪRM",
+     "src": "TUAT II/4, S. 580, Register"
+    },
+    {
+     "name": "ŠNGL",
      "src": "TUAT II/4, S. 580, Register"
     }
    ]
@@ -33425,12 +34568,17 @@
      "src": "TUAT II/4, S. 582, Register"
     },
     {
-     "name": "Hilali 279",
+     "name": "Hilal",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 581, Register"
     },
     {
      "name": "Sarra",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 581, Register"
+    },
+    {
+     "name": "Yaqim, Sohn des Hamelat",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 581, Register"
     }
@@ -33468,6 +34616,11 @@
      "name": "Jehimilk",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 585, Register"
+    },
+    {
+     "name": "Elibaal von Byblos",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 585, Register"
     }
    ]
   },
@@ -33484,7 +34637,7 @@
      "src": "TUAT II/4, S. 587, Register"
     },
     {
-     "name": "Vrimilk",
+     "name": "Urimilk",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 587, Register"
     }
@@ -33501,7 +34654,7 @@
      "src": "TUAT II/4, S. 588, Register"
     },
     {
-     "name": "Batnoarn",
+     "name": "Batnoam",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 588, Register"
     }
@@ -33580,7 +34733,7 @@
      "src": "TUAT II/4, S. 595, Register"
     },
     {
-     "name": "Baalschillern von Sidon",
+     "name": "Baalschillem von Sidon",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 594, Register"
     },
@@ -33675,6 +34828,11 @@
      "name": "Thefariei Velianas",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 604, Register"
+    },
+    {
+     "name": "Dionysios I. von Syrakus",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 603, Register"
     }
    ],
    "deities": [
@@ -33697,12 +34855,12 @@
      "src": "TUAT II/4, S. 612, Register"
     },
     {
-     "name": "Bod'aschtart, Sohn des Bodrnilqart",
+     "name": "Bodʿaschtart, Sohn des Bodmilqart",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 612, Register"
     },
     {
-     "name": "Hanno h-gg', Sohn des Baalschiliek",
+     "name": "Hanno h-ggʾ, Sohn des Baalschillek",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 610, Register"
     },
@@ -33715,6 +34873,16 @@
      "name": "KNMY, Diener des Eschmun'amas",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 612, Register"
+    },
+    {
+     "name": "Arisch, Sohn des Himilkat",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 611, Register"
+    },
+    {
+     "name": "Massinissa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 606, Register"
     }
    ],
    "deities": [
@@ -33731,7 +34899,7 @@
      "src": "TUAT II/4, S. 611, Register"
     },
     {
-     "name": "Sumugan/Sumukan/Sumuqan I }I",
+     "name": "Sumugan/Sumukan/Sumuqan",
      "src": "TUAT II/4, S. 610, Register"
     },
     {
@@ -33768,6 +34936,11 @@
     },
     {
      "name": "Schapat, Sohn des Apollonios",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 614, Register"
+    },
+    {
+     "name": "Massinissa",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 614, Register"
     }
@@ -33819,12 +34992,17 @@
      "src": "TUAT II/4, S. 616, Register"
     },
     {
-     "name": "Bod'aschtart, Sohn des 'Abdrnilqart",
+     "name": "Bodʿaschtart, Sohn des ʿAbdmilqart",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 616, Register"
     },
     {
-     "name": "Bod'aschtart, Sohn des Bodrnilqart",
+     "name": "Bodʿaschtart, Sohn des Bodmilqart",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 616, Register"
+    },
+    {
+     "name": "Magon",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 616, Register"
     }
@@ -33849,7 +35027,7 @@
      "src": "TUAT II/4, S. 617, Register"
     },
     {
-     "name": "Bodrniqart, Sohn des Arischti",
+     "name": "Bodmiqart, Sohn des Arischti",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 617, Register"
     },
@@ -33864,7 +35042,7 @@
      "src": "TUAT II/4, S. 618, Register"
     },
     {
-     "name": "SDBR",
+     "name": "ŠDBR",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 618, Register"
     },
@@ -33904,7 +35082,7 @@
      "src": "TUAT II/4, S. 619, Register"
     },
     {
-     "name": "Banno, Sohn des Magonern",
+     "name": "Banno, Sohn des Magonem",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 619, Register"
     },
@@ -33914,7 +35092,17 @@
      "src": "TUAT II/4, S. 619, Register"
     },
     {
-     "name": "S'DBR'T, Sohn des Yahannsid",
+     "name": "ŠʾDBRʾT, Sohn des Yahannsid",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 619, Register"
+    },
+    {
+     "name": "Guddbaal, Sohn des Hannibaal",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 620, Register"
+    },
+    {
+     "name": "Magon, Sohn des Baalschadde",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 619, Register"
     }
@@ -33937,7 +35125,7 @@
   "TUAT II/4 621": {
    "persons": [
     {
-     "name": "Bakrurn",
+     "name": "Bakrum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 621, Register"
     }
@@ -33953,7 +35141,7 @@
    ],
    "deities": [
     {
-     "name": "Ta'lab",
+     "name": "Taʾlab",
      "src": "TUAT II/4, S. 622, Register"
     }
    ]
@@ -33996,6 +35184,11 @@
     },
     {
      "name": "Kabur'il",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 625, Register"
+    },
+    {
+     "name": "Wahabʾil",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 625, Register"
     }
@@ -34056,12 +35249,12 @@
      "src": "TUAT II/4, S. 636, Register"
     },
     {
-     "name": "Bararurn",
+     "name": "Bararum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 629, Register"
     },
     {
-     "name": "Daelkarib",
+     "name": "Dadkarib",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 640, Register"
     },
@@ -34076,7 +35269,7 @@
      "src": "TUAT II/4, S. 632, Register"
     },
     {
-     "name": "Hall~alan",
+     "name": "Halhalan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 640, Register"
     },
@@ -34166,7 +35359,7 @@
      "src": "TUAT II/4, S. 637, Register"
     },
     {
-     "name": "Yasig'il",
+     "name": "Yasiqʾil",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 629, Register"
     },
@@ -34194,6 +35387,11 @@
      "name": "Zairan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/4, S. 627, Register"
+    },
+    {
+     "name": "Yadaʾʾil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/4, S. 631, Register"
     }
    ],
    "deities": [
@@ -34291,7 +35489,7 @@
    "date_src": "TUAT II/5, S. 659, Einleitung",
    "persons": [
     {
-     "name": "Arna'uschumg,1lanna",
+     "name": "Amaʾuschumgalanna",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/5, S. 672, Register"
     },
@@ -34311,7 +35509,7 @@
      "src": "TUAT II/5, S. 660, Register"
     },
     {
-     "name": "Vcnusstern",
+     "name": "Vcnusstem",
      "src": "TUAT II/5, S. 665, Register"
     },
     {
@@ -34501,6 +35699,18 @@
     {
      "name": "Wisent",
      "src": "TUAT II/5, S. 719, Register"
+    },
+    {
+     "name": "Orion",
+     "src": "TUAT II/5, S. 719, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/5, S. 719, Register"
+    },
+    {
+     "name": "Ziege",
+     "src": "TUAT II/5, S. 719, Register"
     }
    ]
   },
@@ -34524,6 +35734,10 @@
    "deities": [
     {
      "name": "Enlil",
+     "src": "TUAT II/5, S. 727, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT II/5, S. 727, Register"
     }
    ]
@@ -34602,12 +35816,21 @@
      "name": "Rimsin von Larsa",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/5, S. 747, Register"
+    },
+    {
+     "name": "Ninschubur",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/5, S. 751, Register"
     }
    ],
    "deities": [
     {
      "name": "Girra/u",
      "src": "TUAT II/5, S. 750, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/5, S. 751, Register"
     }
    ]
   },
@@ -34620,11 +35843,20 @@
      "name": "Zimri-Lim",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/5, S. 752, Register"
+    },
+    {
+     "name": "Apil-Adad",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/5, S. 752, Register"
     }
    ],
    "deities": [
     {
      "name": "Fluß(gott)",
+     "src": "TUAT II/5, S. 752, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT II/5, S. 752, Register"
     }
    ]
@@ -34781,6 +36013,10 @@
     {
      "name": "Urunzu",
      "src": "TUAT II/5, S. 771, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/5, S. 772, Register"
     }
    ]
   },
@@ -34788,6 +36024,11 @@
    "persons": [
     {
      "name": "Nabopolassar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/5, S. 781, Register"
+    },
+    {
+     "name": "Nebukadnezar I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/5, S. 781, Register"
     }
@@ -34806,6 +36047,22 @@
     {
      "name": "Hilassi",
      "src": "TUAT II/5, S. 795, Register"
+    },
+    {
+     "name": "Paraya",
+     "src": "TUAT II/5, S. 795, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/5, S. 782, Register"
+    },
+    {
+     "name": "Sonnengöttin der Erde",
+     "src": "TUAT II/5, S. 793, Register"
+    },
+    {
+     "name": "Taru",
+     "src": "TUAT II/5, S. 795, Register"
     }
    ]
   },
@@ -34815,12 +36072,17 @@
    "date_src": "TUAT II/6, S. 799, Einleitung",
    "persons": [
     {
-     "name": "Arnuwanda",
+     "name": "Arnuwanda I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 799, Register"
     },
     {
      "name": "Kaskäer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/6, S. 799, Register"
+    },
+    {
+     "name": "Asmunikal",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 799, Register"
     }
@@ -34829,7 +36091,7 @@
   "TUAT II/6 808": {
    "persons": [
     {
-     "name": "Tuthalija!Tuthaliya",
+     "name": "Tuthalija/Tuthaliya III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 809, Register"
     }
@@ -34852,6 +36114,10 @@
     {
      "name": "Wettergott von Zippalanda",
      "src": "TUAT II/6, S. 817, Register"
+    },
+    {
+     "name": "Zintuhi",
+     "src": "TUAT II/6, S. 816, Register"
     }
    ]
   },
@@ -34872,13 +36138,22 @@
     {
      "name": "Uz'rt",
      "src": "TUAT II/6, S. 821, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/6, S. 820, Register"
     }
    ]
   },
   "TUAT II/6 823": {
    "persons": [
     {
-     "name": "Ramses",
+     "name": "Ramses III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/6, S. 833, Register"
+    },
+    {
+     "name": "Ramses II.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 833, Register"
     }
@@ -34905,7 +36180,7 @@
      "src": "TUAT II/6, S. 827, Register"
     },
     {
-     "name": "Sobck",
+     "name": "Sobek",
      "src": "TUAT II/6, S. 828, Register"
     }
    ]
@@ -34963,7 +36238,7 @@
    "date_src": "TUAT II/6, S. 844, Einleitung",
    "persons": [
     {
-     "name": "Amenophislll.",
+     "name": "Amenophis III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 844, Register"
     },
@@ -35020,6 +36295,11 @@
      "name": "Nebwenenef",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 855, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/6, S. 855, Register"
     }
    ]
   },
@@ -35046,6 +36326,10 @@
     {
      "name": "Tatenen",
      "src": "TUAT II/6, S. 866, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/6, S. 869, Register"
     }
    ]
   },
@@ -35060,7 +36344,7 @@
      "src": "TUAT II/6, S. 871, Register"
     },
     {
-     "name": "Semeuchkare",
+     "name": "Semenchkare",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 871, Register"
     }
@@ -35148,7 +36432,7 @@
      "src": "TUAT II/6, S. 879, Register"
     },
     {
-     "name": "Sirnut",
+     "name": "Simut",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 879, Register"
     }
@@ -35188,10 +36472,21 @@
    "date": "3. Jh. v.",
    "date_orig": "3. Jh. v. Chr.",
    "date_src": "TUAT II/6, S. 886, Einleitung",
+   "persons": [
+    {
+     "name": "Mai-Sachme",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/6, S. 886, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Harachte",
      "src": "TUAT II/6, S. 888, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/6, S. 886, Register"
     }
    ]
   },
@@ -35204,13 +36499,17 @@
     {
      "name": "Wannafre",
      "src": "TUAT II/6, S. 896, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/6, S. 892, Register"
     }
    ]
   },
   "TUAT II/6 898": {
    "persons": [
     {
-     "name": "Amenemhet",
+     "name": "Amenemhet III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 898, Register"
     }
@@ -35315,12 +36614,16 @@
      "src": "TUAT II/6, S. 917, Register"
     },
     {
-     "name": "Sobck",
+     "name": "Sobek",
      "src": "TUAT II/6, S. 920, Register"
     },
     {
-     "name": "Sobck-Re",
+     "name": "Sobek-Re",
      "src": "TUAT II/6, S. 912, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT II/6, S. 915, Register"
     }
    ]
   },
@@ -35342,6 +36645,11 @@
      "name": "Yuhashim",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT II/6, S. 4392, Register"
+    },
+    {
+     "name": "Cheti",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/6, S. 923, Register"
     }
    ],
    "deities": [
@@ -35374,7 +36682,7 @@
      "src": "TUAT II/6, S. 932, Register"
     },
     {
-     "name": "Sobck",
+     "name": "Sobek",
      "src": "TUAT II/6, S. 925, Register"
     },
     {
@@ -35391,7 +36699,7 @@
      "src": "TUAT III/1, S. 111, Register"
     },
     {
-     "name": "Babyionier",
+     "name": "Babylonier",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 134, Register"
     },
@@ -35419,6 +36727,11 @@
      "name": "Ur-Nin-tin-ugga",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 128, Register"
+    },
+    {
+     "name": "Nazimaruttasch, Sohn des Kurigalzu II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/1, S. 111, Register"
     }
    ],
    "deities": [
@@ -35461,6 +36774,10 @@
     {
      "name": "Enlil",
      "src": "TUAT III/1, S. 123, Register"
+    },
+    {
+     "name": "Zarpanitu/Zerbanitu",
+     "src": "TUAT III/1, S. 133, Register"
     }
    ]
   },
@@ -35544,6 +36861,10 @@
     {
      "name": "Latarak",
      "src": "TUAT III/1, S. 162, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/1, S. 160, Register"
     }
    ]
   },
@@ -35553,6 +36874,11 @@
      "name": "Ut(a)na(p)ischtim/Ut-napuschti",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 163, Register"
+    },
+    {
+     "name": "Ahiqar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/1, S. 164, Register"
     }
    ],
    "deities": [
@@ -35567,6 +36893,10 @@
     {
      "name": "Schutzgott/göttin",
      "src": "TUAT III/1, S. 163, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/1, S. 166, Register"
     }
    ]
   },
@@ -35591,6 +36921,10 @@
     {
      "name": "Enlil",
      "src": "TUAT III/1, S. 171, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/1, S. 171, Register"
     }
    ]
   },
@@ -35600,6 +36934,11 @@
      "name": "Tukulti-Enlil",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 175, Register"
+    },
+    {
+     "name": "Gimil-Ninurta",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/1, S. 174, Register"
     }
    ],
    "deities": [
@@ -35620,12 +36959,12 @@
   "TUAT III/1 187": {
    "persons": [
     {
-     "name": "Amenemhet",
+     "name": "Amenemhet I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 192, Register"
     },
     {
-     "name": "Anebscheschonqi",
+     "name": "Anchscheschonqi",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 193, Register"
     },
@@ -35638,6 +36977,10 @@
    "deities": [
     {
      "name": "Ajja",
+     "src": "TUAT III/1, S. 188, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT III/1, S. 188, Register"
     }
    ]
@@ -35668,6 +37011,11 @@
      "name": "Schuruppag",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 48, Register"
+    },
+    {
+     "name": "Ziusudra",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/1, S. 50, Register"
     }
    ],
    "deities": [
@@ -35715,6 +37063,11 @@
      "name": "Enkimansum",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/1, S. 91, Register"
+    },
+    {
+     "name": "Girineʾisa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/1, S. 91, Register"
     }
    ],
    "deities": [
@@ -35733,6 +37086,13 @@
    ]
   },
   "TUAT III/2 195": {
+   "persons": [
+    {
+     "name": "Asosi",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 196, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Ba",
@@ -35872,6 +37232,36 @@
      "name": "Tobit",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/2, S. 320, Register"
+    },
+    {
+     "name": "Achiqar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 320, Register"
+    },
+    {
+     "name": "Ahiqar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 320, Register"
+    },
+    {
+     "name": "Demokrit",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 320, Register"
+    },
+    {
+     "name": "Enme(r)kar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 351, Register"
+    },
+    {
+     "name": "Nabusumiskun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 321, Register"
+    },
+    {
+     "name": "Nadin/Nadan",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/2, S. 322, Register"
     }
    ],
    "deities": [
@@ -35886,6 +37276,10 @@
     {
      "name": "Götter",
      "src": "TUAT III/2, S. 328, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/2, S. 332, Register"
     }
    ]
   },
@@ -35990,6 +37384,10 @@
     {
      "name": "Nansche/Nanse",
      "src": "TUAT III/3, S. 384, Register"
+    },
+    {
+     "name": "Uttu",
+     "src": "TUAT III/3, S. 363, Register"
     }
    ]
   },
@@ -35999,6 +37397,11 @@
      "name": "Subaräer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/3, S. 394, Register"
+    },
+    {
+     "name": "Umuʾul",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/3, S. 387, Register"
     }
    ],
    "deities": [
@@ -36110,6 +37513,10 @@
     {
      "name": "Nansche/Nanse",
      "src": "TUAT III/3, S. 416, Register"
+    },
+    {
+     "name": "Uttu",
+     "src": "TUAT III/3, S. 413, Register"
     }
    ]
   },
@@ -36162,6 +37569,13 @@
    ]
   },
   "TUAT III/3 435": {
+   "persons": [
+    {
+     "name": "Lugalgischimmar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/3, S. 439, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Anzu/Anzu-Vogel",
@@ -36190,6 +37604,13 @@
    ]
   },
   "TUAT III/3 448": {
+   "persons": [
+    {
+     "name": "Ziusudra",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/3, S. 448, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Badtibira",
@@ -36303,6 +37724,11 @@
      "name": "Mardubeduinen",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/3, S. 531, Register"
+    },
+    {
+     "name": "Enme(r)kar",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/3, S. 507, Register"
     }
    ],
    "deities": [
@@ -36392,13 +37818,17 @@
     {
      "name": "Nisaba",
      "src": "TUAT III/3, S. 549, Register"
+    },
+    {
+     "name": "Nungal",
+     "src": "TUAT III/3, S. 549, Register"
     }
    ]
   },
   "TUAT III/4 565": {
    "persons": [
     {
-     "name": "Babyion",
+     "name": "Babylon",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 565, Register"
     },
@@ -36416,6 +37846,11 @@
      "name": "Lullu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 592, Register"
+    },
+    {
+     "name": "Nebukadnezar I.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 565, Register"
     }
    ],
    "deities": [
@@ -36626,6 +38061,14 @@
     {
      "name": "Mummu",
      "src": "TUAT III/4, S. 570, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 588, Register"
+    },
+    {
+     "name": "Wilder Hund",
+     "src": "TUAT III/4, S. 574, Register"
     }
    ]
   },
@@ -36684,7 +38127,7 @@
      "src": "TUAT III/4, S. 605, Register"
     },
     {
-     "name": "Umunrnutamku",
+     "name": "Umunmutamku",
      "src": "TUAT III/4, S. 605, Register"
     },
     {
@@ -36701,6 +38144,11 @@
    "persons": [
     {
      "name": "Annegarra",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 607, Register"
+    },
+    {
+     "name": "Ullegarra",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 607, Register"
     }
@@ -36720,6 +38168,10 @@
     },
     {
      "name": "Enlil",
+     "src": "TUAT III/4, S. 606, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
      "src": "TUAT III/4, S. 606, Register"
     }
    ]
@@ -36763,7 +38215,7 @@
      "src": "TUAT III/4, S. 611, Register"
     },
     {
-     "name": "Ua-ilde1g",
+     "name": "Ua-ildag",
      "src": "TUAT III/4, S. 611, Register"
     },
     {
@@ -36775,7 +38227,7 @@
   "TUAT III/4 612": {
    "persons": [
     {
-     "name": "Ammis,\\duqa",
+     "name": "Ammisaduqa",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 613, Register"
     },
@@ -36783,6 +38235,21 @@
      "name": "Atramchasis",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 612, Register"
+    },
+    {
+     "name": "Edimmu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 614, Register"
+    },
+    {
+     "name": "Nur-Ajja",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 617, Register"
+    },
+    {
+     "name": "Widimmu",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 614, Register"
     }
    ],
    "deities": [
@@ -36837,13 +38304,21 @@
     {
      "name": "Enlil",
      "src": "TUAT III/4, S. 615, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 612, Register"
+    },
+    {
+     "name": "Tiruru",
+     "src": "TUAT III/4, S. 640, Register"
     }
    ]
   },
   "TUAT III/4 646": {
    "persons": [
     {
-     "name": "C:humbaba",
+     "name": "Chumbaba",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 694, Register"
     },
@@ -36901,6 +38376,21 @@
      "name": "Urschanabi",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 737, Register"
+    },
+    {
+     "name": "Lullubäer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 699, Register"
+    },
+    {
+     "name": "Ninsun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 646, Register"
+    },
+    {
+     "name": "Siduri",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 719, Register"
     }
    ],
    "deities": [
@@ -36987,6 +38477,10 @@
     {
      "name": "Enlil",
      "src": "TUAT III/4, S. 664, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 655, Register"
     }
    ]
   },
@@ -37019,6 +38513,10 @@
     {
      "name": "Enlil",
      "src": "TUAT III/4, S. 746, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 754, Register"
     }
    ]
   },
@@ -37056,7 +38554,7 @@
   "TUAT III/4 766": {
    "persons": [
     {
-     "name": "Amenophislll.",
+     "name": "Amenophis III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 766, Register"
     }
@@ -37218,6 +38716,11 @@
      "name": "Sutäer",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 795, Register"
+    },
+    {
+     "name": "Lullubäer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 798, Register"
     }
    ],
    "deities": [
@@ -37292,6 +38795,22 @@
     {
      "name": "Enlil",
      "src": "TUAT III/4, S. 782, Register"
+    },
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 787, Register"
+    },
+    {
+     "name": "Sebetti/Siebengottheit/götter/Sibitti",
+     "src": "TUAT III/4, S. 782, Register"
+    },
+    {
+     "name": "Ullikummi",
+     "src": "TUAT III/4, S. 804, Register"
+    },
+    {
+     "name": "Zeus",
+     "src": "TUAT III/4, S. 803, Register"
     }
    ]
   },
@@ -37306,6 +38825,21 @@
      "name": "Hethiter",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 805, Register"
+    },
+    {
+     "name": "Griechen",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 806, Register"
+    },
+    {
+     "name": "Königin von Kanesch/Nescha",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 805, Register"
+    },
+    {
+     "name": "Minoer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 806, Register"
     }
    ]
   },
@@ -37315,13 +38849,18 @@
      "name": "Hupaschiya",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 809, Register"
+    },
+    {
+     "name": "Killa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 808, Register"
     }
    ]
   },
   "TUAT III/4 811": {
    "deities": [
     {
-     "name": "Sonnengottdes Himmels",
+     "name": "Sonnengott des Himmels",
      "src": "TUAT III/4, S. 811, Register"
     },
     {
@@ -37346,6 +38885,10 @@
     },
     {
      "name": "Tclipinu",
+     "src": "TUAT III/4, S. 814, Register"
+    },
+    {
+     "name": "Zababa",
      "src": "TUAT III/4, S. 814, Register"
     }
    ]
@@ -37488,7 +39031,7 @@
      "src": "TUAT III/4, S. 840, Register"
     },
     {
-     "name": "Sonnengottdes Himmels",
+     "name": "Sonnengott des Himmels",
      "src": "TUAT III/4, S. 833, Register"
     },
     {
@@ -37510,6 +39053,14 @@
     {
      "name": "Mukischanu",
      "src": "TUAT III/4, S. 833, Register"
+    },
+    {
+     "name": "Takiti",
+     "src": "TUAT III/4, S. 840, Register"
+    },
+    {
+     "name": "Ullikummi",
+     "src": "TUAT III/4, S. 830, Register"
     }
    ]
   },
@@ -37550,6 +39101,10 @@
     {
      "name": "Mukischanu",
      "src": "TUAT III/4, S. 845, Register"
+    },
+    {
+     "name": "Ullikummi",
+     "src": "TUAT III/4, S. 844, Register"
     }
    ]
   },
@@ -37571,6 +39126,11 @@
     },
     {
      "name": "Schintalimeni",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 851, Register"
+    },
+    {
+     "name": "Udubscharri",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/4, S. 851, Register"
     }
@@ -37623,6 +39183,28 @@
    ]
   },
   "TUAT III/4 861": {
+   "persons": [
+    {
+     "name": "Miʾjareʾ",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 876, Register"
+    },
+    {
+     "name": "Mykerinos",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 877, Register"
+    },
+    {
+     "name": "Neferkare-Pepi II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 876, Register"
+    },
+    {
+     "name": "Wenamun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/4, S. 876, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Amun/Amaunet",
@@ -37659,15 +39241,24 @@
     {
      "name": "Amun-des-Weges",
      "src": "TUAT III/4, S. 876, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT III/4, S. 881, Register"
     }
    ]
   },
   "TUAT III/5 1006": {
    "persons": [
     {
-     "name": "Amenemhet",
+     "name": "Amenemhet I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 1016, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 1007, Register"
     }
    ],
    "deities": [
@@ -37704,12 +39295,12 @@
   "TUAT III/5 1018": {
    "persons": [
     {
-     "name": "Ramses",
+     "name": "Ramses III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 1021, Register"
     },
     {
-     "name": "Sethos",
+     "name": "Sethos I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 1019, Register"
     },
@@ -37717,6 +39308,11 @@
      "name": "Tutanchamun",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 1018, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 1019, Register"
     }
    ],
    "deities": [
@@ -37765,11 +39361,15 @@
      "src": "TUAT III/5, S. 1018, Register"
     },
     {
-     "name": "Sobck",
+     "name": "Sobek",
      "src": "TUAT III/5, S. 1035, Register"
     },
     {
      "name": "Tefnut",
+     "src": "TUAT III/5, S. 1022, Register"
+    },
+    {
+     "name": "Nun",
      "src": "TUAT III/5, S. 1022, Register"
     }
    ]
@@ -37785,6 +39385,11 @@
      "name": "Setne Chaemwase",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 1043, Register"
+    },
+    {
+     "name": "Äsop",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 1044, Register"
     }
    ],
    "deities": [
@@ -37855,6 +39460,18 @@
     {
      "name": "Uräus/schlange",
      "src": "TUAT III/5, S. 1054, Register"
+    },
+    {
+     "name": "Onuris",
+     "src": "TUAT III/5, S. 1039, Register"
+    },
+    {
+     "name": "Thot Trismegistos",
+     "src": "TUAT III/5, S. 1041, Register"
+    },
+    {
+     "name": "Urgöttin",
+     "src": "TUAT III/5, S. 1057, Register"
     }
    ]
   },
@@ -37886,13 +39503,21 @@
     {
      "name": "Uräus/schlange",
      "src": "TUAT III/5, S. 1086, Register"
+    },
+    {
+     "name": "Nun",
+     "src": "TUAT III/5, S. 1079, Register"
+    },
+    {
+     "name": "Urgöttin",
+     "src": "TUAT III/5, S. 1078, Register"
     }
    ]
   },
   "TUAT III/5 884": {
    "persons": [
     {
-     "name": "Amenemhet",
+     "name": "Amenemhet I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 886, Register"
     },
@@ -37902,7 +39527,7 @@
      "src": "TUAT III/5, S. 891, Register"
     },
     {
-     "name": "Asiat/Asiaten I p8n.; II w6",
+     "name": "Asiat/Asiaten",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 898, Register"
     },
@@ -37912,7 +39537,7 @@
      "src": "TUAT III/5, S. 904, Register"
     },
     {
-     "name": "C:heper-Ka-Re (~Sesostris",
+     "name": "Cheper-Ka-Re (=Sesostris I)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 900, Register"
     },
@@ -37937,12 +39562,12 @@
      "src": "TUAT III/5, S. 891, Register"
     },
     {
-     "name": "Sehetep-ib-Re (=Amenemhet",
+     "name": "Sehetep-ib-Re (=Amenemhet I.)",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 888, Register"
     },
     {
-     "name": "Sesostris",
+     "name": "Sesostris I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 884, Register"
     },
@@ -37950,6 +39575,11 @@
      "name": "Sinuhe",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 884, Register"
+    },
+    {
+     "name": "Meki",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 904, Register"
     }
    ],
    "deities": [
@@ -37995,7 +39625,7 @@
      "src": "TUAT III/5, S. 914, Register"
     },
     {
-     "name": "Chaernwese",
+     "name": "Chaemwese",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 919, Register"
     },
@@ -38010,7 +39640,7 @@
      "src": "TUAT III/5, S. 914, Register"
     },
     {
-     "name": "Tauetnut",
+     "name": "Tanetnut",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 920, Register"
     },
@@ -38028,6 +39658,26 @@
      "name": "Tjekerba'al",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 915, Register"
+    },
+    {
+     "name": "Herihor",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 915, Register"
+    },
+    {
+     "name": "Mekmer",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 915, Register"
+    },
+    {
+     "name": "Penamun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 919, Register"
+    },
+    {
+     "name": "Wenamun",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 912, Register"
     }
    ],
    "deities": [
@@ -38048,9 +39698,14 @@
   "TUAT III/5 922": {
    "persons": [
     {
-     "name": "\\Vermai, Sohn des Huy",
+     "name": "Wermai, Sohn des Huy",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 922, Register"
+    },
+    {
+     "name": "Usimaʾraʾnacht-Sohn-des-Raʾmose",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 923, Register"
     }
    ]
   },
@@ -38060,7 +39715,7 @@
    "date_src": "TUAT III/5, S. 930, Einleitung",
    "persons": [
     {
-     "name": "Ramses",
+     "name": "Ramses V.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 930, Register"
     }
@@ -38123,17 +39778,32 @@
      "src": "TUAT III/5, S. 957, Register"
     },
     {
-     "name": "Ramses",
+     "name": "Ramses XII.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 956, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis IV.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 955, Register"
     },
     {
      "name": "Wasmu'ri'a Satipnari'a",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 960, Register"
+    },
+    {
+     "name": "Chansa-huʾnatiʾnib",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 960, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 955, Register"
+    },
+    {
+     "name": "Re Riʾmasesa Maʾjamana",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 960, Register"
     }
@@ -38168,10 +39838,22 @@
      "name": "Tjetij Sihent",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 965, Register"
+    },
+    {
+     "name": "Nafirkuʾriʾa Pijapij",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 965, Register"
     }
    ]
   },
   "TUAT III/5 970": {
+   "persons": [
+    {
+     "name": "Miʾjariʾa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 970, Register"
+    }
+   ],
    "deities": [
     {
      "name": "Falkendämon",
@@ -38189,6 +39871,16 @@
      "name": "Sisobek",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 974, Register"
+    },
+    {
+     "name": "Miʾjariʾa",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 973, Register"
+    },
+    {
+     "name": "Mykerinos",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 977, Register"
     }
    ],
    "deities": [
@@ -38214,7 +39906,7 @@
      "src": "TUAT III/5, S. 995, Register"
     },
     {
-     "name": "Amenophislll.",
+     "name": "Amenophis III.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 992, Register"
     },
@@ -38244,9 +39936,34 @@
      "src": "TUAT III/5, S. 1004, Register"
     },
     {
-     "name": "Thutmosis",
+     "name": "Thutmosis I.",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/5, S. 991, Register"
+    },
+    {
+     "name": "Thutmosis II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 991, Register"
+    },
+    {
+     "name": "Thutmosis III.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 991, Register"
+    },
+    {
+     "name": "Ahmes-Nefertari (Mutter Amenophis' I.)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 997, Register"
+    },
+    {
+     "name": "Maat-Ka-Re (=Hatschepsut)",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 997, Register"
+    },
+    {
+     "name": "Ramses II.",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/5, S. 995, Register"
     }
    ],
    "deities": [
@@ -38393,8 +40110,20 @@
      "src": "TUAT III/6, S. 1098, Register"
     },
     {
-     "name": "Tunnann/u",
+     "name": "Tunnan/u",
      "src": "TUAT III/6, S. 1142, Register"
+    },
+    {
+     "name": "Qidš",
+     "src": "TUAT III/6, S. 1154, Register"
+    },
+    {
+     "name": "Yaw(w)",
+     "src": "TUAT III/6, S. 1113, Register"
+    },
+    {
+     "name": "Yw",
+     "src": "TUAT III/6, S. 1113, Register"
     }
    ]
   },
@@ -38421,15 +40150,19 @@
      "src": "TUAT III/6, S. 1200, Register"
     },
     {
-     "name": "Zen·eiller",
+     "name": "Zerreißer",
      "src": "TUAT III/6, S. 1205, Register"
+    },
+    {
+     "name": "Qadmu",
+     "src": "TUAT III/6, S. 1203, Register"
     }
    ]
   },
   "TUAT III/6 1213": {
    "persons": [
     {
-     "name": "Dit<ll1U TI 3}O",
+     "name": "Ditanu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/6, S. 1235, Register"
     },
@@ -38452,6 +40185,11 @@
      "name": "Yassub",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/6, S. 1235, Register"
+    },
+    {
+     "name": "Churija, Frau",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/6, S. 1214, Register"
     }
    ],
    "deities": [
@@ -38499,7 +40237,7 @@
      "src": "TUAT III/6, S. 1286, Register"
     },
     {
-     "name": "Rapi 'u",
+     "name": "Rapiʾu",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/6, S. 1258, Register"
     },
@@ -38507,6 +40245,21 @@
      "name": "Yattupan",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/6, S. 1304, Register"
+    },
+    {
+     "name": "Danatiya",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/6, S. 1267, Register"
+    },
+    {
+     "name": "Danil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/6, S. 1254, Register"
+    },
+    {
+     "name": "Harnamit",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/6, S. 1261, Register"
     }
    ],
    "deities": [
@@ -38549,6 +40302,10 @@
     {
      "name": "Hilalu/Hll",
      "src": "TUAT III/6, S. 1266, Register"
+    },
+    {
+     "name": "Rephaim",
+     "src": "TUAT III/6, S. 1256, Register"
     }
    ]
   },
@@ -38565,9 +40322,14 @@
      "src": "TUAT III/6, S. 1306, Register"
     },
     {
-     "name": "TMQI 2I7",
+     "name": "ṬMQ",
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT III/6, S. 1312, Register"
+    },
+    {
+     "name": "Danil",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT III/6, S. 1306, Register"
     }
    ],
    "deities": [
@@ -38582,6 +40344,10 @@
     {
      "name": "Ahnengeister",
      "src": "TUAT III/6, S. 1308, Register"
+    },
+    {
+     "name": "Rephaim",
+     "src": "TUAT III/6, S. 1306, Register"
     }
    ]
   },
@@ -43755,6 +45521,47 @@
     {
      "name": "Mullil",
      "src": "TUAT II/5, S. 709, Register"
+    }
+   ]
+  },
+  "TUAT II/6 911": {
+   "deities": [
+    {
+     "name": "Nun",
+     "src": "TUAT II/6, S. 911, Register"
+    }
+   ]
+  },
+  "TUAT II/5 776": {
+   "deities": [
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT II/5, S. 776, Register"
+    }
+   ]
+  },
+  "TUAT III/4 603": {
+   "deities": [
+    {
+     "name": "Schamasch/Schamsch",
+     "src": "TUAT III/4, S. 603, Register"
+    }
+   ]
+  },
+  "TUAT III/4 860": {
+   "deities": [
+    {
+     "name": "Sonnengöttin der Erde",
+     "src": "TUAT III/4, S. 860, Register"
+    }
+   ]
+  },
+  "TUAT II/5 686": {
+   "persons": [
+    {
+     "name": "Enheduanna",
+     "kind": "Person/Volk (Register trennt nicht)",
+     "src": "TUAT II/5, S. 686, Register"
     }
    ]
   }
