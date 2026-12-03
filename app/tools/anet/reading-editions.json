@@ -1,5 +1,5 @@
 {
- "_note": "Frei lesbare Ausgaben je COS-Nummer (Übersetzung bzw. Umschrift). Aus der Liste des Nutzers 2026-12-03; nicht übernommen: Links auf eine unerlaubte PDF-Kopie von ANET (1969) und AOT²-Links (stehen schon als 📖 AOT² in den eigenen Daten).",
+ "_note": "Frei lesbare Ausgaben je COS-Nummer (Übersetzung bzw. Umschrift). Aus den Listen des Nutzers 2026-12-03 (Leseausgaben und Erweiterung); nicht übernommen: Links auf eine unerlaubte PDF-Kopie von ANET (1969) und AOT²-Links (stehen schon als 📖 AOT² in den eigenen Daten). TUAT-Abschnitt (Schlüssel = Safran-TUAT-ID): Ergänzungen aus der TUAT-Liste des Nutzers 2026-12-03, ohne Links, die schon über COS, TUAT-Editionen oder AOT² vorhanden sind; „TUAT“ = von den Autoren selbst frei gestellte TUAT-Beiträge.",
  "cos": {
   "1.24": [
    {
@@ -699,6 +699,1664 @@
     "where": "EA 333, S. 947",
     "lang": "Deutsch",
     "url": "https://archive.org/details/dieelamarnatafel01knud/page/n959/mode/2up"
+   }
+  ],
+  "1.44": [
+   {
+    "short": "Lichtheim",
+    "edition": "M. Lichtheim, Übersetzung in The Lamentations of Khakheperraseneb",
+    "where": "Anhang 4, Schreibtafel British Museum EA5645",
+    "lang": "Englisch",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A1327350/FULLTEXT01.pdf#page=43"
+   }
+  ],
+  "1.58": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 360.1, erste Tafel",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr200.htm"
+   }
+  ],
+  "1.87": [
+   {
+    "short": "Smith",
+    "edition": "M. S. Smith, The Rituals and Myths of the Feast of the Goodly Gods of KTU/CAT 1.23",
+    "where": "S. 19 ff., KTU 1.23",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Smith_Ritual.pdf#page=37"
+   }
+  ],
+  "1.88": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 149 · Nr. 46, RS 24.266, Z. 26′–36′",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=163"
+   }
+  ],
+  "1.90": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 135 · Nr. 42–43, RS 24.247+ und RS 24.302 (S. 141)",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=149"
+   }
+  ],
+  "1.91": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 142 · Nr. 44, RIH 78/14",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=156"
+   }
+  ],
+  "1.92": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 128 · Nr. 35–39, beschriftete Lebermodelle",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=142"
+   }
+  ],
+  "1.93": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 144 · Nr. 45, RS 18.041",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=158"
+   }
+  ],
+  "1.95": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 56 · Nr. 15, RS 1.003 und RS 18.056",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=70"
+   }
+  ],
+  "1.97": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 167 · Nr. 51, RS 24.258",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=181"
+   }
+  ],
+  "1.100": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 158 · Nr. 48, RS 92.2014",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=172"
+   }
+  ],
+  "1.105": [
+   {
+    "short": "Pardee",
+    "edition": "D. Pardee, Ritual and Cult at Ugarit",
+    "where": "S. 85 · Nr. 24, RS 34.126",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Pardee.pdf#page=99"
+   }
+  ],
+  "2.24": [
+   {
+    "short": "Hanson",
+    "edition": "K. C. Hanson, The Amman Citadel Inscription",
+    "where": "Zitadelle von Amman",
+    "lang": "Englisch",
+    "url": "https://www.kchanson.com/ANCDOCS/westsem/citadel.html"
+   }
+  ],
+  "2.36": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 61, ab S. 159",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/159/mode/1up"
+   }
+  ],
+  "2.37": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 62, ab S. 172",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/172/mode/1up"
+   }
+  ],
+  "2.47B": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 66 · Pithos B",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=72"
+   }
+  ],
+  "2.50": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 111 · Nr. 50b, Moussaïeff-Ostrakon 1, ohne gesicherten Fundkontext",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=131"
+   }
+  ],
+  "2.52": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 66 · Grabinschrift des Uriyahu",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=72"
+   }
+  ],
+  "2.53": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 65 · Höhleninschriften aus Khirbet Beit Lei",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=71"
+   }
+  ],
+  "2.64": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 75, ab S. 205",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/205/mode/1up"
+   }
+  ],
+  "2.68": [
+   {
+    "short": "Cooke",
+    "edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions",
+    "where": "Nr. 89, ab S. 233",
+    "lang": "Englisch",
+    "url": "https://archive.org/details/textbookofnorths00cook/page/233/mode/1up"
+   }
+  ],
+  "2.83": [
+   {
+    "short": "Richelle",
+    "edition": "M. Richelle, Ancient Hebrew Inscriptions",
+    "where": "S. 65 · Silberamulette I und II",
+    "lang": "Englisch",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/26E0DECA312B046780697E72296BF572/9781009560221AR.pdf/ancient-hebrew-inscriptions.pdf#page=71"
+   }
+  ],
+  "2.117B": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 35, Iran-Stele",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=114"
+   }
+  ],
+  "2.117C": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 42, Summary Inscription 4",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=138"
+   }
+  ],
+  "2.117D": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 47, Summary Inscription 7",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=149"
+   }
+  ],
+  "2.117E": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 48, Summary Inscription 8",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=159"
+   }
+  ],
+  "2.117F": [
+   {
+    "short": "RINAP 1",
+    "edition": "H. Tadmor und S. Yamada, The Royal Inscriptions of Tiglath-pileser III and Shalmaneser V, RINAP 1",
+    "where": "Nr. 49 und 50, Summary Inscriptions 9 und 10 (PDF-S. 162 und 167)",
+    "lang": "Englisch",
+    "url": "https://epub.ub.uni-muenchen.de/119667/1/Tadmor_Yamada_RINAP_1.pdf#page=162"
+   }
+  ],
+  "3.31": [
+   {
+    "short": "Hoffner",
+    "edition": "H. A. Hoffner, Letters from the Hittite Kingdom",
+    "where": "S. 17, Brief an Kadašman-Enlil II, § 6",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Hoffner_printerfile_SBL.pdf#page=35"
+   }
+  ],
+  "3.43B": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 122 · Nr. 57, Arad 2",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=142"
+   }
+  ],
+  "3.43C": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 122 · Nr. 58, Arad 3",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=142"
+   }
+  ],
+  "3.43J": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 120 · Nr. 54, Arad 21",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=140"
+   }
+  ],
+  "3.43K": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 119 · Nr. 53, Arad 24",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=139"
+   }
+  ],
+  "3.43L": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 118 · Nr. 51, Arad 40",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=138"
+   }
+  ],
+  "3.43M": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 119 · Nr. 52, Arad 88",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=139"
+   }
+  ],
+  "3.44": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 110 · Nr. 50a, Moussaïeff-Ostrakon 2, ohne gesicherten Fundkontext",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=130"
+   }
+  ],
+  "3.45A": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "RS 15.008 (KTU 2.16)",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi#260"
+   }
+  ],
+  "3.45H": [
+   {
+    "short": "Mnamon",
+    "edition": "Scuola Normale Superiore, Mnamon",
+    "where": "RS 18.031 (KTU 2.38)",
+    "lang": "Englisch",
+    "url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi#273"
+   }
+  ],
+  "3.47": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 127 · TAD A4.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=151"
+   }
+  ],
+  "3.48": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 130 · TAD A4.3",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=154"
+   }
+  ],
+  "3.50": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 135 · TAD A4.5",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=159"
+   }
+  ],
+  "3.51": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 139 · TAD A4.7, erster Entwurf",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=163"
+   }
+  ],
+  "3.54": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 23 · Nr. 2, Papyrus des Adon",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=43"
+   }
+  ],
+  "3.59": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 152 · TAD B2.1",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=176"
+   }
+  ],
+  "3.60": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 158 · TAD B2.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=182"
+   }
+  ],
+  "3.61": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 163 · TAD B2.3",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=187"
+   }
+  ],
+  "3.62": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 172 · TAD B2.4",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=196"
+   }
+  ],
+  "3.63": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 177 · TAD B2.6",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=201"
+   }
+  ],
+  "3.66": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 191 · TAD B2.9",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=215"
+   }
+  ],
+  "3.70": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 205 · TAD B3.2",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=229"
+   }
+  ],
+  "3.74": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 220 · TAD B3.6",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=244"
+   }
+  ],
+  "3.76": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 226 · TAD B3.8",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=250"
+   }
+  ],
+  "3.77": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 234 · TAD B3.9",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=258"
+   }
+  ],
+  "3.80": [
+   {
+    "short": "Porten",
+    "edition": "B. Porten u. a., The Elephantine Papyri in English",
+    "where": "S. 246 · TAD B3.12",
+    "lang": "Englisch",
+    "url": "https://mc.dlib.nyu.edu/files/books/brill_awdl000081/brill_awdl000081_lo.pdf#page=270"
+   }
+  ],
+  "3.87A": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 48 · Nr. 19, Bodleian Aram. Inscr. 7",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=68"
+   }
+  ],
+  "3.87B": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 45 · Nr. 15, Berlin 11383",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=65"
+   }
+  ],
+  "3.87D": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 43 · Nr. 13, Kairo 35468a",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=63"
+   }
+  ],
+  "3.87F": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 46 · Nr. 17, Cambridge 131–133",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=66"
+   }
+  ],
+  "3.87G": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 50 · Nr. 22, Clermont-Ganneau 152",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=70"
+   }
+  ],
+  "3.87I": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 47 · Nr. 18, Bodleian 1",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=67"
+   }
+  ],
+  "3.87J": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 49 · Nr. 21, Kairo 49624",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=69"
+   }
+  ],
+  "3.88": [
+   {
+    "short": "Lindenberger",
+    "edition": "J. M. Lindenberger, Ancient Aramaic and Hebrew Letters, 2. Auflage",
+    "where": "S. 42 · Nr. 12, Berlin 1137",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/Lindenberger.pdf#page=62"
+   }
+  ],
+  "4.6B": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 343.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr115.htm"
+   }
+  ],
+  "4.6D": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS, Corpus of Hittite Mythological Texts",
+    "where": "CTH 348.I.6, erste Tafel nach Kolophon",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr162.htm"
+   }
+  ]
+ },
+ "tuat": {
+  "T0189": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 286, ab S. 858",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/858/mode/2up"
+   }
+  ],
+  "T0190": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 289, ab S. 872",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/872/mode/2up"
+   }
+  ],
+  "T0192": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 17, ab S. 130",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/130/mode/2up"
+   }
+  ],
+  "T0193": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 30, ab S. 268",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/268/mode/2up"
+   }
+  ],
+  "T0553": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 5798",
+    "lang": "Englisch",
+    "url": "https://cdli.earth/artifacts/343020"
+   }
+  ],
+  "T0629": [
+   {
+    "short": "AOT²",
+    "edition": "H. Gressmann (Hg.), Altorientalische Texte zum Alten Testament (1926)",
+    "where": "S. 9 · Vom Glück der Verstorbenen, Grab des Neferhotep",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/gtu_32400005669209_1/page/n23/mode/1up"
+   }
+  ],
+  "T0726": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 321",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr001.htm"
+   }
+  ],
+  "T0727": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 322.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr002.htm"
+   }
+  ],
+  "T0728": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 323.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr006.htm"
+   }
+  ],
+  "T0729": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 324.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr008.htm"
+   }
+  ],
+  "T0731": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 334.1.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr034.htm"
+   }
+  ],
+  "T0732": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 336.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr078.htm"
+   }
+  ],
+  "T0735": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 344",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr122.htm"
+   }
+  ],
+  "T0736": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 345.I.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr123.htm"
+   }
+  ],
+  "T0737": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 348.I.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr157.htm"
+   }
+  ],
+  "T0739": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 361.I.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr204.htm"
+   }
+  ],
+  "T0740": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 362.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr208.htm"
+   }
+  ],
+  "T0741": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 363.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr215.htm"
+   }
+  ],
+  "T0742": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 364.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr217.htm"
+   }
+  ],
+  "T1044": [
+   {
+    "short": "TUAT",
+    "edition": "C. Peust – Hungersnotstele",
+    "where": "S. 208 ff.",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2303/1/Peust_Hungersnotstele_2004.pdf"
+   }
+  ],
+  "T1329": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "ARM 10, 012",
+    "lang": "Englisch",
+    "url": "https://cdli.earth/artifacts/349976"
+   }
+  ],
+  "T1527": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 8, ab S. 84",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/84/mode/2up"
+   }
+  ],
+  "T1528": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 9, ab S. 88",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/88/mode/2up"
+   }
+  ],
+  "T1529": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 15, ab S. 124",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/124/mode/2up"
+   }
+  ],
+  "T1530": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 16, ab S. 126",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/126/mode/2up"
+   }
+  ],
+  "T1532": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 41, ab S. 298",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/298/mode/2up"
+   }
+  ],
+  "T1537": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 254, ab S. 810",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/810/mode/2up"
+   }
+  ],
+  "T1538": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 250, ab S. 800",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/800/mode/2up"
+   }
+  ],
+  "T1539": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 244, ab S. 790",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/790/mode/2up"
+   }
+  ],
+  "T1540": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 245, ab S. 792",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/792/mode/2up"
+   }
+  ],
+  "T1541": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 280, ab S. 846",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/846/mode/2up"
+   }
+  ],
+  "T1542": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 287, ab S. 862",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/862/mode/2up"
+   }
+  ],
+  "T1543": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 288, ab S. 868",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/868/mode/2up"
+   }
+  ],
+  "T1545": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 60, ab S. 346",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/346/mode/2up"
+   }
+  ],
+  "T1546": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 62, ab S. 348",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/348/mode/2up"
+   }
+  ],
+  "T1547": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 73, ab S. 370",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/370/mode/2up"
+   }
+  ],
+  "T1548": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 74, ab S. 372",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/372/mode/2up"
+   }
+  ],
+  "T1549": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 76, ab S. 380",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/380/mode/2up"
+   }
+  ],
+  "T1551": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 83, ab S. 400",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/400/mode/2up"
+   }
+  ],
+  "T1552": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 84, ab S. 402",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/402/mode/2up"
+   }
+  ],
+  "T1553": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 85, ab S. 406",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/406/mode/2up"
+   }
+  ],
+  "T1554": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 88, ab S. 418",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/418/mode/2up"
+   }
+  ],
+  "T1555": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 89, ab S. 420",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/420/mode/2up"
+   }
+  ],
+  "T1556": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 98, ab S. 446",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/446/mode/2up"
+   }
+  ],
+  "T1557": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 101, ab S. 452",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/452/mode/2up"
+   }
+  ],
+  "T1558": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 105, ab S. 464",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/464/mode/2up"
+   }
+  ],
+  "T1559": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 104, ab S. 460",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/460/mode/2up"
+   }
+  ],
+  "T1560": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 156, ab S. 638",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/638/mode/2up"
+   }
+  ],
+  "T1561": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 161, ab S. 650",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/650/mode/2up"
+   }
+  ],
+  "T1562": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 170, ab S. 676",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/676/mode/2up"
+   }
+  ],
+  "T1563": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 162, ab S. 654",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/654/mode/2up"
+   }
+  ],
+  "T1564": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 137, ab S. 572",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/572/mode/2up"
+   }
+  ],
+  "T1565": [
+   {
+    "short": "Knudtzon",
+    "edition": "J. A. Knudtzon – Die El-Amarna-Tafeln I",
+    "where": "EA 166, ab S. 666",
+    "lang": "Deutsch",
+    "url": "https://archive.org/details/dieelamarnatafel01knud/page/666/mode/2up"
+   }
+  ],
+  "T1616": [
+   {
+    "short": "TUAT",
+    "edition": "L. Gestermann – Briefe in das Jenseits",
+    "where": "S. 295",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2935/1/Gestermann_Briefe_in_das_Jenseits_2006.pdf#page=7"
+   }
+  ],
+  "T1617": [
+   {
+    "short": "TUAT",
+    "edition": "L. Gestermann – Briefe in das Jenseits",
+    "where": "S. 298",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2935/1/Gestermann_Briefe_in_das_Jenseits_2006.pdf#page=10"
+   }
+  ],
+  "T1618": [
+   {
+    "short": "TUAT",
+    "edition": "L. Gestermann – Briefe in das Jenseits",
+    "where": "S. 301",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2935/1/Gestermann_Briefe_in_das_Jenseits_2006.pdf#page=13"
+   }
+  ],
+  "T1619": [
+   {
+    "short": "TUAT",
+    "edition": "L. Gestermann – Briefe in das Jenseits",
+    "where": "S. 302",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2935/1/Gestermann_Briefe_in_das_Jenseits_2006.pdf#page=14"
+   }
+  ],
+  "T1620": [
+   {
+    "short": "TUAT",
+    "edition": "L. Gestermann – Briefe in das Jenseits",
+    "where": "S. 303",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2935/1/Gestermann_Briefe_in_das_Jenseits_2006.pdf#page=15"
+   }
+  ],
+  "T1781": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 17305",
+    "lang": "Englisch",
+    "url": "https://cdli.earth/artifacts/283754"
+   }
+  ],
+  "T1804": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 1, PDF-S. 59",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=59"
+   }
+  ],
+  "T1805": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 2, PDF-S. 69",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=69"
+   }
+  ],
+  "T1806": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 3, PDF-S. 85",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=85"
+   }
+  ],
+  "T1807": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 4, PDF-S. 99",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=99"
+   }
+  ],
+  "T1808": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 5, PDF-S. 115",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=115"
+   }
+  ],
+  "T1809": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 6, PDF-S. 129",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=129"
+   }
+  ],
+  "T1810": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 7, PDF-S. 141",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=141"
+   }
+  ],
+  "T1811": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 8, PDF-S. 155",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=155"
+   }
+  ],
+  "T1812": [
+   {
+    "short": "Abusch",
+    "edition": "T. Abusch – The Witchcraft Series Maqlû",
+    "where": "Tafel 9, PDF-S. 165",
+    "lang": "Englisch",
+    "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Witchcraft_Series_Abusch_SBL.pdf#page=165"
+   }
+  ],
+  "T2166": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 299",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=2"
+   }
+  ],
+  "T2167": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 300",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=3"
+   }
+  ],
+  "T2168": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 305",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=8"
+   }
+  ],
+  "T2169": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 309",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=12"
+   }
+  ],
+  "T2170": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 309",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=12"
+   }
+  ],
+  "T2171": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 310",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=13"
+   }
+  ],
+  "T2172": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 311",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=14"
+   }
+  ],
+  "T2173": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 312",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=15"
+   }
+  ],
+  "T2174": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 312",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=15"
+   }
+  ],
+  "T2176": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 313",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=16"
+   }
+  ],
+  "T2177": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 313",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=16"
+   }
+  ],
+  "T2178": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 314",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=17"
+   }
+  ],
+  "T2179": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 315",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=18"
+   }
+  ],
+  "T2180": [
+   {
+    "short": "TUAT",
+    "edition": "F. Hoffmann und J. F. Quack – Demotische Texte zur Heilkunde",
+    "where": "S. 315",
+    "lang": "Deutsch",
+    "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2023/1/Hoffmann_Quack_Demotische_Texte_zur_Heilkunde_2010.pdf#page=18"
+   }
+  ],
+  "T2779": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 321",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr001.htm"
+   }
+  ],
+  "T2780": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 322.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr002.htm"
+   }
+  ],
+  "T2781": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 323.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr006.htm"
+   }
+  ],
+  "T2782": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 324.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr008.htm"
+   }
+  ],
+  "T2784": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 344",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr122.htm"
+   }
+  ],
+  "T2787": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 342.1.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr107.htm"
+   }
+  ],
+  "T2789": [
+   {
+    "short": "TITUS",
+    "edition": "TITUS – Corpus of Hittite Mythological Texts",
+    "where": "CTH 363.1",
+    "lang": "Deutsch",
+    "url": "https://titus.uni-frankfurt.de/texte/etcs/anatol/hittite/cthtr/cthtr215.htm"
+   }
+  ],
+  "T2948": [
+   {
+    "short": "TUAT",
+    "edition": "W. Sallaberger – Die Hymne auf die Biergöttin Ninkasi",
+    "where": "S. 163–167",
+    "lang": "Deutsch",
+    "url": "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_2020_tuat_ninkasi.pdf#page=16"
+   }
+  ],
+  "T0700": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "YBC 9867",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/357319"
+   }
+  ],
+  "T0857": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "AO 11412",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/215329"
+   }
+  ],
+  "T0886": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 6682",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/373092"
+   }
+  ],
+  "T0904": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "NBC 1749",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/292127"
+   }
+  ],
+  "T1146": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 104744",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/226723"
+   }
+  ],
+  "T1272": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "NBC 5823",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/221556"
+   }
+  ],
+  "T1274": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 121205",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/213212"
+   }
+  ],
+  "T1278": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "NBC 6869",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/212703"
+   }
+  ],
+  "T1279": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 122181",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/212976"
+   }
+  ],
+  "T1292": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "NBC 5378",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/145791"
+   }
+  ],
+  "T1295": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 13294",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/200375"
+   }
+  ],
+  "T1299": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 92652",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/275121"
+   }
+  ],
+  "T1302": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 23120",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/275103"
+   }
+  ],
+  "T1303": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 12829",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/275086"
+   }
+  ],
+  "T1306": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 23131",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/275109"
+   }
+  ],
+  "T1309": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 16887",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/313341"
+   }
+  ],
+  "T1311": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 17026",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/313344"
+   }
+  ],
+  "T1315": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 40037",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/365956"
+   }
+  ],
+  "T1320": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "BM 29402",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/510700"
+   }
+  ],
+  "T1335": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "ARM 14, 046",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/351386"
+   }
+  ],
+  "T1336": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "ARM 14, 081",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/351421"
+   }
+  ],
+  "T1358": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "ARM 14, 011",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/351351"
+   }
+  ],
+  "T1382": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "NBC 6615",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/286279"
+   }
+  ],
+  "T2008": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 13934",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285271"
+   }
+  ],
+  "T2025": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 13899",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285276"
+   }
+  ],
+  "T2038": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 9546",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285218"
+   }
+  ],
+  "T2043": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 14527",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285476"
+   }
+  ],
+  "T2055": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 10575",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285327"
+   }
+  ],
+  "T2062": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "VAT 13776",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/285282"
+   }
+  ],
+  "T2080": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "IM 132670",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/404959"
+   }
+  ],
+  "T2925": [
+   {
+    "short": "CDLI",
+    "edition": "Cuneiform Digital Library Initiative",
+    "where": "CBS 1862",
+    "lang": "Umschrift",
+    "url": "https://cdli.earth/artifacts/230219"
    }
   ]
  }

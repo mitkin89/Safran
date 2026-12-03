@@ -58,17 +58,20 @@ function create(host) {
   function readLinks(cosIds=[],tuIds=[]){
     const data=window.ANET_SITE_SOURCES||{cos:{},tuat:{}};
     const entries=[...cosIds].map(id=>data.cos[id]).filter(Boolean);for(const id of tuIds)if(data.tuat[id])entries.push(data.tuat[id]);
-    const cand=[];for(const id of cosIds)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
+    // TUAT-Einträge zeigen auch die Lesetexte ihres COS-Gegenstücks und ihre eigenen freien Editionen (CDLI, ETCSL, Oracc …)
+    const allCos=[...new Set([...cosIds,...tuIds.flatMap(id=>tuText(id)?.[7]||[])])];
+    const cand=[];for(const id of tuIds)for(const [l,u] of (tuText(id)?.[8]||[]))cand.push({url:u,label:l});
+    for(const id of allCos)for(const [t] of tuRefs(id))for(const [l,u] of (t[8]||[]))cand.push({url:u,label:l}); // freie Editionen aus TUAT zuerst: ihre Beschriftung nennt die Textnummer (z. B. CDLI · EA 74)
     for(const entry of entries)for(const link of entry.links)cand.push(link);
     // Frei lesbare Ausgaben aus anet-reads.js: ETCSL/Oracc laufen durch die gemeinsame Erkennung, alle anderen bekommen ihren Kurznamen
-    const extra=[];for(const id of cosIds)for(const [short,ed,where,lang,url] of (window.ANET_READS||{})[id]||[]){const label=[ed,where].filter(Boolean).join(' · ');if(READ.some(([re])=>re.test(window.AnetExternal.current(url))))cand.push({url,label});else extra.push([short,label,lang,url]);}
+    const extra=[];for(const id of [...allCos,...tuIds])for(const [short,ed,where,lang,url] of (window.ANET_READS||{})[id]||[]){const label=[ed,where].filter(Boolean).join(' · ');if(READ.some(([re])=>re.test(window.AnetExternal.current(url))))cand.push({url,label});else extra.push([short,label,lang,url]);}
     const seen=new Set(),hits=[],out=[];
     for(const link of cand){const url=window.AnetExternal.current(link.url),r=READ.find(([re])=>re.test(url));if(!r)continue;if(seen.has(url))continue;seen.add(url);hits.push([r,url,link.label]);}
     for(const [r,url,label] of hits){const same=hits.filter(h=>h[0]===r).length>1,sub=same?String(label).split(' · ').filter(x=>x&&!/^CDLI|^Oracc|^ETCSL|^P\d{6}$|—/.test(x))[0]||'':'';
       out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(r[2])+' · '+label)+'">📖 '+esc(r[1])+(sub?' '+esc(sub):'')+'</a>');}
     const xseen=new Set();for(const [short,label,lang,url] of extra){if(xseen.has(url)||!window.AnetExternal.allowed(url))continue;xseen.add(url);
-      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(lang==='Deutsch'?'Deutsche Übersetzung':lang==='Englisch'?'Englische Übersetzung':'Übersetzung')+' · '+label)+'">📖 '+esc(short)+'</a>');}
-    for(const id of cosIds)out.push(...ownReads(id));
+      out.push('<a class="anExt anRead" data-url="'+esc(url)+'" title="'+esc(I18N.t(lang==='Deutsch'?'Deutsche Übersetzung':lang==='Englisch'?'Englische Übersetzung':lang==='Umschrift'?'Umschrift':'Übersetzung')+' · '+label)+'">📖 '+esc(short)+'</a>');}
+    for(const id of allCos)out.push(...ownReads(id));
     return out.length?' '+out.join(' '):'';
   }
   function siteSources(cosIds=[],tuIds=[]){
@@ -146,7 +149,7 @@ function create(host) {
   const tuWhere = t => `${t[0]}, ${I18N.t('S. {}', t[1])}`;
   // Links zu freien Editionen (hethiter.net, ETCSL, ORACC, CDLI): [[Beschriftung, URL], …]
   const EXT = { test: url => window.AnetExternal.allowed(url) };
-  const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u)).map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
+  const extLinks = t => (t[8] || []).filter(([, u]) => EXT.test(u) && !READ.some(([re]) => re.test(window.AnetExternal.current(u)))) // was als 📖 erscheint, steht nicht noch einmal als ↗.map(([l, u]) => `<a class="anExt" data-url="${esc(u)}" title="${esc(u)}">${esc(l)} ↗</a>`).join(' · ');
   const tuSeries = b => /^TUAT\.NF/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Neue Folge') : /^TUAT EL/.test(b) ? I18N.t('Texte aus der Umwelt des Alten Testaments, Ergänzungslieferung') : I18N.t('Texte aus der Umwelt des Alten Testaments');
     const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
   function tuLine(cos, inline = false) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog; darunter getrennt die freien Editionen
