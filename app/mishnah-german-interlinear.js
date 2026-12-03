@@ -14,6 +14,7 @@ function displayPlan(unit){
   if(!displayHe.length){
    placement=g.candidateHe?.length?'candidate':g.status==='reviewed'?'addition':'unresolved';
    displayHe=[...(g.candidateHe||[])];
+   if(placement==='addition'&&Number.isInteger(g.displayAt)&&g.displayAt>=0&&g.displayAt<unit.he?.length)displayHe=[g.displayAt];
    if(!displayHe.length){
     const before=unit.groups.slice(0,index).reverse().find(x=>x.he.length),after=unit.groups.slice(index+1).find(x=>x.he.length);
     displayHe=before?[Math.max(...before.he)]:after?[Math.min(...after.he)]:unit.he?.length?[0]:[];

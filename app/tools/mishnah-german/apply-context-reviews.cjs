@@ -37,6 +37,8 @@ for(const file of files)for(const review of JSON.parse(fs.readFileSync(path.join
  for(const g of [...groups,...alignment.unrenderedHebrew||[]]){
   const he=g.heRef&&g.heRef!==review.ref?review.crossUnitSources?.[g.heRef]?.he:unit.he;
   if(!he)throw Error('Unbound cross-unit anchor');
+  if(g.displayAt!==undefined&&(!Number.isInteger(g.displayAt)||g.displayAt<0||g.displayAt>=he.length||g.he.length||g.candidateHe?.length||g.status!=='reviewed'||!g.de))
+   throw Error('Invalid display position for German addition: '+review.title+' '+review.ref);
   for(const i of [...g.he,...g.candidateHe||[]])if(!Number.isInteger(i)||i<0||i>=he.length)throw Error('Invalid review word index: '+review.title+' '+review.ref);
  }
  unit.groups=groups;

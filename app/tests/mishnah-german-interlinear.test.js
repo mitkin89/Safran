@@ -11,6 +11,20 @@ test('Shared German phrases have one leading cell and continuation cells',()=>{
  assert.equal(M.plan(u,[0]).lead.length,1);assert.equal(M.plan(u,[1]).lead.length,0);assert.equal(M.plan(u,[1]).continuation.length,1);assert.equal(M.plan(u,[2]).lead.length,0);
 });
 
+test('Bava Kamma 1:1 keeps the Mischnajot additions with their comparison clauses',()=>{
+ const title='Mishnah Bava Kamma',ctx={window:{}};
+ vm.runInNewContext(fs.readFileSync(path.join(ROOT,catalog[title].file),'utf8'),ctx);
+ const version=ctx.window.MISHNAH_GERMAN_BOOKS[title].versions.hoffmann;
+ const unit=M.project(version,'1:1'),groups=M.displayPlan(unit);
+ const subjects=groups.filter(g=>g.de.toLowerCase()==='die eigentümlichkeit');
+ assert.deepEqual(Array.from(subjects,g=>g.displayHe[0]),[7,11,15,28]);
+ assert(subjects.every(g=>g.he.length===0&&g.placement==='addition'));
+ const first=subjects[0],negation=groups.find(g=>g.de==='nicht');
+ assert.equal(unit.he[first.displayHe[0]],'לא');
+ assert.equal(negation.he[0],first.displayHe[0]);
+ assert.deepEqual(Array.from(groups.filter(g=>g.displayHe.includes(6)),g=>g.de),['und durch den Brand.']);
+});
+
 test('Inline placement preserves all German words without turning additions or candidates into confirmed links',()=>{
  const u={he:['א','ב','ג'],groups:[
   {de:'Voranstellung',he:[],status:'reviewed'},

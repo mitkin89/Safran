@@ -75,7 +75,8 @@
         {
           "de": "Die Eigentümlichkeit",
           "he": [],
-          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied."
+          "note": "Mit לא השור beginnt der Vergleich über den Ochsen. „Die Eigentümlichkeit“ ergänzt im Deutschen das erste Vergleichsglied. לא entspricht „nicht“. Mit כהרי folgt das zweite Vergleichsglied.",
+          "displayAt": 7
         },
         {
           "de": "des",
@@ -127,7 +128,8 @@
         {
           "de": "die Eigentümlichkeit",
           "he": [],
-          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied."
+          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied.",
+          "displayAt": 11
         },
         {
           "de": "des Abweiders",
@@ -173,12 +175,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her."
+          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her.",
+          "displayAt": 15
         },
         {
           "de": "die Eigentümlichkeit",
           "he": [],
-          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied."
+          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied.",
+          "displayAt": 15
         },
         {
           "de": "dieser",
@@ -281,12 +285,14 @@
         {
           "de": "und",
           "he": [],
-          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her."
+          "note": "Die deutsche Fassung stellt die Verbindung der Teilsätze durch eine eigene Partikel her.",
+          "displayAt": 28
         },
         {
           "de": "die Eigentümlichkeit",
           "he": [],
-          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied."
+          "note": "Die Ausgabe setzt vor das erste Vergleichsglied ausdrücklich dessen „Eigentümlichkeit“. Das hebräische Vergleichswort כהרי steht erst beim zweiten Glied.",
+          "displayAt": 28
         },
         {
           "de": "dieser",

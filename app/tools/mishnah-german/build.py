@@ -152,6 +152,8 @@ for r in records:
    assert actual==source['he'] and hashlib.sha256(json.dumps(actual,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()==source['heWordsSha256'],'Cross-unit source changed'
   for g in alignment['groups']+alignment.get('unrenderedHebrew',[]):
    target=review['crossUnitSources'][g['heRef']]['he'] if g.get('heRef',r['ref'])!=r['ref'] else hs
+   if 'displayAt' in g:
+    assert type(g['displayAt']) is int and 0<=g['displayAt']<len(target) and g.get('de') and not g['he'] and not g.get('candidateHe') and g.get('status','reviewed')=='reviewed','Invalid display position for German addition'
    assert all(type(i) is int and 0<=i<len(target) for i in g['he']+g.get('candidateHe',[])),'Invalid review word index'
   for g in alignment['groups']:
    assert not review.get('fullUnit') or g.get('status','reviewed') in ['reviewed','uncertain'],'Unchecked group in complete review'
