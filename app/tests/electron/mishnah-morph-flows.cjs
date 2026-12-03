@@ -24,7 +24,7 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  assert.equal(total,D.coverage.words);
  const known={ch:1,m:1,i:1};
  // A tempting biblical gloss in a globally loaded lexicon must remain unavailable here.
- await js("{const id=window.MISHNAH_MORPH_DATA.sources['Mishnah Berakhot'].chapters[0][0][1];window.mhmMeaningFixture={id,form:window.MISHNAH_MORPH_DATA.forms[id],lexicon:window.OSHB_LEMMAS};window.OSHB_LEMMAS={tempting:['עַיִן','BIBLICAL ONLY GLOSS','NUR BIBLISCHER GLOSS']};window.MISHNAH_MORPH_DATA.forms[id]={...window.mhmMeaningFixture.form,analyses:[{lemma:'עין',morph:'HNcbsa',rules:[]}]};}");
+ await js("{const id=window.MISHNAH_MORPH_DATA.sources['Mishnah Berakhot'].chapters[0][0][1];window.mhmMeaningFixture={id,form:window.MISHNAH_MORPH_DATA.forms[id],lexicon:window.OSHB_LEMMAS};window.OSHB_LEMMAS={tempting:['אֲחַשְׁדַּרְפָּן','BIBLICAL ONLY GLOSS','NUR BIBLISCHER GLOSS']};window.MISHNAH_MORPH_DATA.forms[id]={...window.mhmMeaningFixture.form,analyses:[{lemma:'אחשדרפן',morph:'HNcbsa',rules:[]}]};}");
  await word(known);
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-meaning')?.textContent.includes('Noch keine Kurzbedeutung')&&!document.querySelector('#mishnahMorphPopup').textContent.includes('BIBLISCH')"),'no biblical fallback even when that lexicon is globally loaded');
  await js("window.MISHNAH_MORPH_DATA.forms[window.mhmMeaningFixture.id]=window.mhmMeaningFixture.form;window.OSHB_LEMMAS=window.mhmMeaningFixture.lexicon");
@@ -43,6 +43,13 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  assert(await js("document.querySelector('#mishnahMorphForms').textContent.includes('Vorkommen')&&document.querySelector('#mishnahMorphForms tbody tr')"));
  await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}))");
  assert(await js("!document.querySelector('#mishnahMorphForms')"),'Escape closes only morphology dialog');
+ await word(known);
+ await js("document.querySelector('#mishnahMorphPopup [data-mhm-forms]').click()");
+ const target="document.querySelector('#mishnahMorphForms [data-mhm-chapter=\"2\"][data-mhm-unit=\"4\"]')";
+ await js(target+".closest('details').querySelector('summary').click()");
+ assert(await js(target+".getClientRects().length>0"),'reference is visible in the expanded form row');
+ await js(target+".click()");
+ await waitFor(`document.querySelector('#rSection').value==='1'&&[...document.querySelectorAll('#rOut .row.hit[data-l="4"] .cell')].some(c=>c.dataset.rel===${JSON.stringify(source.entry.rel)}&&c.querySelector('.mhw'))`,'form reference opens Berakhot 2:4 in the same edition');
  const ambiguous=find('ambiguous');assert(ambiguous);await word(ambiguous);
  assert.equal(await js("document.querySelectorAll('#mishnahMorphPopup .mhm-analysis').length"),ambiguous.analyses.length,'all alternative analyses remain visible');
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-badge').textContent.includes('Maschinell')"),'ambiguous result also visibly machine-generated');

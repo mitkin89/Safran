@@ -11,6 +11,15 @@ test('pilot binds all 57 Berakhot units to the exact pointed source without chan
  assert.equal(units,57);assert.equal(words,2159);assert.equal(words,D.coverage.words);assert.deepEqual(counts,D.forms.map(f=>f.count));
  assert.equal(M.match(D,'Mishnah Peah',1,1,[]),null);
 });
+test('Berakhot form references distinguish forms and count repeated tokens within a unit',()=>{
+ const hits=M.formPassages(D,D.title,'קרא');
+ assert.deepEqual(hits.get(M.normalize('קוֹרִין')),[
+  {chapter:1,mishnah:1,count:1},{chapter:1,mishnah:2,count:1},
+  {chapter:1,mishnah:3,count:1},{chapter:2,mishnah:4,count:1},
+ ]);
+ assert(hits.get(M.normalize('הַקּוֹרֵא')).some(hit=>hit.chapter===2&&hit.mishnah===3&&hit.count===2));
+ assert.equal(M.formPassages(D,'Mishnah Peah','קרא').size,0);
+});
 test('source matching rejects changed spelling, vocalization, token order, insertions and omissions',()=>{
  const words=M.tokens(plain(doc.text[0][0])).map(t=>t.word);
  assert(M.match(D,D.title,1,1,words));

@@ -1192,6 +1192,9 @@
   // end-reader-module:word-cards
 
   const mishnahMorphUI=window.LibraryMishnahMorph.create({
+    openPassage(rel,chapter,mishnah){
+      if(view?.selected.has(rel))return loadView({sectionPath:[chapter-1],rowLabel:String(mishnah)});
+    },
     $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
     openDict:(...args)=>openDict(...args),closeOther:()=>wordPopupUI.close(),
     openExternal:url=>window.api.openExternal(url),
