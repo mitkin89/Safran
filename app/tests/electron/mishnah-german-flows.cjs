@@ -39,18 +39,50 @@ module.exports=async({js,waitFor,book,win})=>{
   for(let c=0;c<count;c++){
    await js(`{const s=document.querySelector('#rSection');s.value='${c}';s.dispatchEvent(new Event('change',{bubbles:true}));}`);
    await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
-   const pendingGold=scope.pendingVersions?.goldschmidt?.includes(title);
-   assert(await js(pendingGold?"!document.querySelector('#rOut .mgi-piece.mgi-hoffmann.mgi-machine')":"!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
-   if(pendingGold)assert(await js("[...document.querySelectorAll('#rOut .mgi-piece[data-mgi-version=goldschmidt]')].every(p=>!p.classList.contains('mgi-reviewed'))"),'new Goldschmidt candidates are not labeled as reviewed');
+   assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
-   assert(await js(`(()=>{for(const grid of document.querySelectorAll('#rOut .mgi-grid')){const b=window.MISHNAH_GERMAN_BOOKS[grid.dataset.mgiTitle];for(const [version,v]of Object.entries(b.versions)){if(!grid.querySelector('.mgi-cell.mgi-'+version))continue;const expected=window.MishnahGermanInterlinear.project(v,grid.dataset.mgiRef,b.crossUnitSources).groups,actual=[...grid.querySelectorAll('.mgi-piece[data-mgi-version="'+version+'"]')].sort((a,b)=>+a.dataset.mgiGroup-+b.dataset.mgiGroup);if(actual.length!==expected.length||actual.some((p,i)=>p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))return false;}}return true;})()`),title+' keeps every German group inline exactly once with its original source identity');
-   if(title==='Mishnah Berakhot'){
-    const refs=await js("[...document.querySelectorAll('#rOut .mgi-grid')].map(g=>g.dataset.mgiRef)");
-    const expected=await js(`Object.keys(window.MISHNAH_GERMAN_BOOKS['Mishnah Berakhot'].versions.hoffmann.units).filter(ref=>ref.startsWith('${c+1}:'))`);
-    assert.deepEqual(refs,expected,'all Kaufmann sections appear in chapter '+(c+1));
-    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.querySelector('.mgi-piece[data-mgi-version=hoffmann]')&&g.querySelector('.mgi-piece[data-mgi-version=goldschmidt]'))"),'both German sources displayed in each Kaufmann section');
-    assert(await js("[...document.querySelectorAll('#rOut .mgi-context-review summary')].every(s=>s.textContent.includes('Wortweise geprüft'))"),'checked source sections show the word review status');
-    assert(await js("[...document.querySelectorAll('#rOut .mgi-piece:not(.mgi-punctuation)')].every(b=>b.title.includes('Wortweise geprüft'))"),'word status follows each displayed source group');
+   const failures=await js(`(()=>{
+    const failures=[],title=${JSON.stringify(title)},book=window.MISHNAH_GERMAN_BOOKS[title];
+    const grids=[...document.querySelectorAll('#rOut .mgi-grid')],chapter='${c+1}:';
+    const wordReviewed=${Boolean(scope.wordReviewed)};
+    if(wordReviewed){
+     const critical=title==='Mishnah Berakhot'?window.MISHNAH_TEXTCRIT:window.MISHNAH_TEXTCRIT_BOOKS[title];
+     const refs=Object.keys(critical.witnesses.K.units).filter(ref=>ref.startsWith(chapter)).sort((a,b)=>Number(a.split(':')[1])-Number(b.split(':')[1]));
+     if(JSON.stringify(grids.map(g=>g.dataset.mgiRef))!==JSON.stringify(refs))failures.push('expected Kaufmann sections '+refs.join(',')+', rendered '+grids.map(g=>g.dataset.mgiRef).join(','));
+    }
+    for(const grid of grids){
+     const ref=grid.dataset.mgiRef;
+     if(grid.dataset.mgiTitle!==title||!ref.startsWith(chapter)){failures.push('wrong chapter '+ref);continue;}
+     for(const [version,v]of Object.entries(book.versions)){
+      const projection=window.MishnahGermanInterlinear.project(v,ref,book.crossUnitSources);
+      const pieces=[...grid.querySelectorAll('.mgi-piece[data-mgi-version="'+version+'"]')].sort((a,b)=>+a.dataset.mgiGroup-+b.dataset.mgiGroup);
+      const label=grid.querySelector('.mgi-label.mgi-'+version);
+      if(!projection){
+       if(pieces.length||label||wordReviewed)failures.push(ref+' '+version+' missing or unbound projection');
+       continue;
+      }
+      if(!label||label.textContent!==v.label){failures.push(ref+' '+version+' missing source label');continue;}
+      const expected=projection.groups;
+      if(pieces.length!==expected.length||pieces.some((p,i)=>+p.dataset.mgiGroup!==i||p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))failures.push(ref+' '+version+' group text or source identity');
+      if(wordReviewed){
+       const summaries=[...grid.parentElement.querySelectorAll('.mgi-context-review summary')];
+       if(!summaries.some(s=>s.textContent===v.label+' · Wortweise geprüft'))failures.push(ref+' '+version+' review status');
+       if(!projection.wordReviewed||pieces.some(p=>!p.classList.contains('mgi-punctuation')&&!p.title.includes('Wortweise geprüft')))failures.push(ref+' '+version+' word review missing');
+       if(title==='Mishnah Berakhot'&&!pieces.length)failures.push(ref+' '+version+' missing Berakhot translation');
+      }
+     }
+    }
+    return failures;
+   })()`);
+   assert.deepEqual(failures,[],title+' chapter '+(c+1)+' displays the reviewed projections exactly once');
+   if(title==='Mishnah Challah'&&c===3){
+    const word='.mgi-grid[data-mgi-ref="4:6"] [data-vocalized-word="4:6|22"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Challa 4:6 word card');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear')",'Challa 4:6 translation finding');
+    const finding=await js("document.querySelector('#mishnahMorphPopup .mhm-interlinear').textContent");
+    assert(finding.includes('Goldschmidt')&&finding.includes('UNREINEM')&&finding.includes('das Reine'),'Goldschmidt changes the direction of the purity rule');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
    if(title==='Mishnah Yevamot'&&c===0){
     for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');

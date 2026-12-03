@@ -7,13 +7,11 @@ Two translation lines under the unchanged Digital Mishnah Kaufmann word indices:
 
 ## Editorial state
 
-**Berakhot, chapters 1–9.** Both editions now have a separate source-bound word review. All 57 Mischnajot and 56 Goldschmidt source sections were checked word by word. The 49 open groups have explanations at their Kaufmann indices. The earlier context records remain alongside each word review. See the [chapter counts and register of open readings](word-review-berakhot.md).
+**Zeraim, all 75 chapters.** Both editions have source-bound word reviews throughout the seder. There are 655 Mischnajot and 654 Goldschmidt source sections, with 84,643 German main-text tokens in total. The [tractate counts and register of open readings](word-review-zeraim.md) identify the sections with unresolved word correspondences.
 
 This is a **provisional automatic word-alignment dataset**, not a completed philological word-for-word edition. A sparse lexical model is trained on the available parallel units with a positional prior during training and decoding. Its starting candidates come from Safran’s existing Mishnah-specific word meanings and our own German lexical correspondences; candidate glosses are not treated as independently reviewed token translations. It does not consult biblical dictionaries. Unknown translations and missing Kaufmann units are retained as open, not declared omissions. Identical section numbers provide candidate parallel units; this release has not independently established every translation/manuscript numbering correspondence. Substantial differences and low lexical evidence require context review.
 
-`reviewed-prefixes.json` records the initial bounded pilots. Source-bound `context-review-*.json` records now cover all existing German source units in **Zeraim (711 units, 47,387 words)**, **Moed (1,267 units, 90,013 words)** and **Nashim (1,110 units, 105,566 words)**: 30 tractates, 3,088 source units and 242,966 words altogether. Avot 1:1 and 1:11 are separate bounded reviews. Every German group in the completed scope is either context-reviewed or explicitly uncertain; other sedarim retain automatic candidates. Formal reconstruction and anchor tests do not establish semantic correctness. See `context-review-zeraim.md`, `context-review-moed.md` and `context-review-nashim.md` for precise scope and findings.
-
-**New Zeraim scope:** the 598 additional Sefaria Goldschmidt units are automatic proposals, not context-reviewed. The preceding 711-unit Zeraim review total describes the previously available editions (Mischnajot and Goldschmidt Berakhot), not these new units. `zeraim-context-audit.json` remains the historical completed review snapshot. A fresh audit reports the additional units as missing reviews; `--require-complete` correctly fails until those reviews are done. The reader retains every German main-text group, with unresolved links explicitly marked. Matching section numbers are provisional, especially where editions divide the text differently.
+`reviewed-prefixes.json` records the initial bounded pilots. The earlier Zeraim context review covered the 711 German source sections then available. The ten additional Goldschmidt imports (598 source sections) subsequently received their own word reviews. Existing context reviews and the historical `zeraim-context-audit.json` snapshot are preserved. Moed (1,267 sections, 90,013 words) and Nashim (1,110 sections, 105,566 words) retain their context reviews. Avot 1:1 and 1:11 are separate bounded reviews. See `context-review-zeraim.md`, `context-review-moed.md` and `context-review-nashim.md` for the earlier findings.
 
 An explicit `heRef` handles established differences in section numbering. Groups stay in their original German source unit and reconstruct that source verbatim, but are displayed only at their intended Kaufmann reference. Every foreign target requires `crossUnitSources`, exact target word arrays and a SHA-256 binding checked against the authoritative Kaufmann witness. For example, Goldschmidt's final ship/raft passage in 4:5 is displayed at Kaufmann Berakhot 4:6; it is not falsely reported missing and is not copied into a new German source unit. UI highlighting uses the target unit's own word indices.
 
@@ -35,7 +33,7 @@ node app/tools/mishnah-german/extract.cjs
 node app/tools/mishnah-german/lexical-starts.cjs
 python3 app/tools/mishnah-german/build.py
 node app/tools/mishnah-german/apply-context-reviews.cjs
-node app/tools/mishnah-german/audit-zeraim-context.cjs --require-applied # new Goldschmidt reviews are pending
+node app/tools/mishnah-german/audit-zeraim-context.cjs --require-word-reviewed --require-applied
 node app/tools/mishnah-german/audit-moed-context.cjs --require-complete --require-applied
 node app/tools/mishnah-german/audit-nashim-context.cjs --require-complete --require-applied
 node --test app/tests/mishnah-german-interlinear.test.js
@@ -68,9 +66,9 @@ Targeted independent semantic audits for Nashim and a manifest of the final revi
 
 ## Current coverage
 
-- hoffmann: 231,495/362,528 German tokens linked; 1,916 whole units context-reviewed, including 57 word-reviewed; 149,321 tokens in reviewed groups.
-- goldschmidt: 138,611/223,482 German tokens linked; 1,174 whole units context-reviewed, including 56 word-reviewed; 89,828 tokens in reviewed groups.
-- Zeraim, Moed and Nashim: all 3,088 existing source units examined. Explicit uncertainties and missing counterparts remain documented. Other sedarim retain automatic candidates except the bounded Avot 1:1 and 1:11 reviews.
+- hoffmann has 228,575/362,528 German tokens linked and 1,916 whole units context-reviewed, including 655 with a separate word review. 149,457 tokens are in reviewed groups.
+- goldschmidt has 156,224/223,482 German tokens linked and 1,772 whole units context-reviewed, including 654 with a separate word review. 126,798 tokens are in reviewed groups.
+- Zeraim, Moed and Nashim contain 3,686 reviewed source sections. Open readings and missing equivalents have source-specific findings.
 
 ## Word placement and word-card findings
 

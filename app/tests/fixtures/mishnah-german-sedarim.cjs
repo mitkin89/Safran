@@ -16,11 +16,9 @@ module.exports={
       "Mishnah Orlah",
       "Mishnah Bikkurim"
     ],
-    "pendingVersions": {
-      "goldschmidt": ["Mishnah Peah", "Mishnah Demai", "Mishnah Kilayim", "Mishnah Sheviit", "Mishnah Terumot", "Mishnah Maasrot", "Mishnah Maaser Sheni", "Mishnah Challah", "Mishnah Orlah", "Mishnah Bikkurim"]
-    },
-    "units": 711,
-    "words": 47387,
+    "wordReviewed": true,
+    "units": 1309,
+    "words": 84643,
     "chapters": 75
   },
   "2": {
