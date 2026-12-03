@@ -3589,3 +3589,11 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .inSources > summary, .inSources .inExt { cursor:pointer; color:var(--accent); }
 .inSources ul { margin:5px 0; padding-inline-start:22px; }
 .inSources li { margin:4px 0; overflow-wrap:anywhere; }
+
+/* Mischna interlinear wie der Tanach: Werke als Chips oben, in den Zeilen nur noch Siglen der Handschriften */
+#rOut.mci-legend-on .mishnah-reader-text .mci-labels{flex:0 0 2.2em}
+#rOut.mci-legend-on .mishnah-reader-text .mci-labels span.tc-witness-label,#rOut.mci-legend-on .mgi-grid .mgi-label{visibility:hidden;white-space:nowrap!important;overflow:hidden}
+#rOut.mci-legend-on .mishnah-reader-text .mci-labels button.tc-witness-label{font:600 .5em/1.5 var(--ui-font,system-ui,sans-serif);padding:.05em .4em;border-radius:999px;max-width:none}
+.mci-leg .mci-leg-sig{font:600 .8em/1 var(--ui-font,system-ui,sans-serif);padding:.15em .35em;border-radius:999px;border:1px solid var(--line,#8886)}
+#rOut .mgi-cell.mgi-dim{opacity:.28}
+#rOut.mci-legend-on .mishnah-reader-text .mci-labels:not(:has(button)){flex-basis:0}

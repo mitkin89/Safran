@@ -108,8 +108,30 @@ function create(host){
    if(sig==='K')german?.decorate(txt,view.group.title,ref,u,germanData,data.witnesses.K.sha256);
   }
   for(const word of $('#rOut').querySelectorAll('[data-tc-mishnah]')){word.removeAttribute('title');word.setAttribute('aria-label',tr('Wortdetails und Quelle anzeigen'));}
+  legend(view,germanData);
   await host.refreshMorph?.();if(token!==generation)return;
   labelLines();for(const grid of $('#rOut').querySelectorAll('.mci-grid'))observer?.observe(grid);
+ }
+ // Tanach-style legend: one chip per shown translation/witness instead of a long label on every line.
+ const SIGLUM={D:'DM',P:'P',C:'C'},PIC={hoffmann:'Hoffmann',goldschmidt:'Goldschmidt'};
+ function legend(view,germanData){
+  const root=$('#rOut');root.querySelectorAll('.mci-leg').forEach(x=>x.remove());
+  const chips=[];
+  for(const [k,v]of Object.entries(germanData?.versions||{}))chips.push({value:'de:'+k,label:v.label,i:k==='hoffmann'?1:2,pic:host.portraitOf?.(PIC[k]||''),row:'mgi-'+k});
+  const shown=new Set([...root.querySelectorAll('.mci-labels [data-tc-mishnah]')].map(b=>b.dataset.tcMishnah.split('|')[0]));
+  for(const s of ['D','P','C'])if(shown.has(s))chips.push({value:s,label:name(s),sig:s});
+  root.classList.toggle('mci-legend-on',chips.length>0);if(!chips.length)return;
+  for(const b of root.querySelectorAll('.mci-labels button.tc-witness-label[data-tc-mishnah]')){const s=b.dataset.tcMishnah.split('|')[0];b.textContent=SIGLUM[s]||s;b.title=name(s);}
+  const leg=document.createElement('div');leg.className='illeg mci-leg';
+  for(const c of chips){
+   const b=document.createElement('button');b.type='button';b.className='illc';if(c.i)b.dataset.i=String(c.i);
+   b.title=(c.pic?.name?c.pic.name+' – ':'')+tr('Klick: dieses Werk ausblenden');
+   b.innerHTML=(c.pic?'<img class="vpic" src="portraits/'+encodeURIComponent(c.pic.img)+'" alt="">':c.sig?'<b class="mci-leg-sig">'+esc(SIGLUM[c.sig])+'</b>':'<i></i>')+esc(tr(c.label));
+   b.onclick=()=>choose(c.value,false);
+   if(c.row){b.onmouseenter=()=>root.querySelectorAll('.mgi-cell').forEach(x=>x.classList.toggle('mgi-dim',!x.classList.contains(c.row)));b.onmouseleave=()=>root.querySelectorAll('.mgi-dim').forEach(x=>x.classList.remove('mgi-dim'));}
+   leg.append(b);
+  }
+  const head=root.querySelector('.row.head');if(head){head.after(leg);leg.style.setProperty('--headh',head.offsetHeight+'px');}else root.prepend(leg);
  }
  function menu(){
   return (german?.menu(getView()?.group?.title)||'')+'<div class="ilpH">'+esc(tr('Handschriften'))+'</div><label class="ilpR"><input type="checkbox" value="K" '+((hasReading()||hasK())?'checked':'')+'> '+esc(readingLabel(reading()?.versionTitle))+'</label>'+comparisonAvailable(getView()?.group?.title).map(s=>'<label class="ilpR"><input type="checkbox" value="'+s+'" '+(picks.includes(s)?'checked':'')+'> '+name(s)+'</label>').join('')+'<div class="ilpB"><button type="button" data-a="all">'+esc(tr('Alle'))+'</button> <button type="button" data-a="none">'+esc(tr('Keine'))+'</button></div><p class="muted">'+esc(tr(derivedVersion(reading()?.versionTitle)?readingLabel(reading()?.versionTitle)+' · Die Handschriften stehen wortweise darunter. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.':'Die verfügbaren Handschriften stehen wortweise unter der vokalisierten Kaufmann-Lesefassung. Abweichungen sind rot; offene Zuordnungen bleiben getrennt.'))+'</p>';

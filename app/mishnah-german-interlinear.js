@@ -44,6 +44,25 @@ function project(version,ref,crossSources={}){
   reviewNote:parts.map(p=>(p.originRef!==ref?'Quellabschnitt '+p.originRef+' → Kaufmann '+ref+'. ':'')+(p.u.reviewNote||'')).filter(Boolean).join(' '),
   contextReview:reviewed?{unrenderedHebrew:parts.flatMap(p=>omissions(p.u).filter(x=>(x.heRef||p.originRef)===ref).map(x=>({...x,originRef:p.originRef})))}:null};
 }
+// Goldschmidt prints the Mishnah in capitals; the interlinear line shows normal German case (display only).
+// Capitalised: sentence starts, words listed by tools/mishnah-german/build-goldschmidt-case.cjs, and names in Goldschmidt's transliteration (MEÍR, JIŠMA͑ÉL).
+const ABBR=/(?:^|[\s(])(?:R|Rabbi|d|h|z|B|vgl|ca|u|s|St|Dr|Kap|Abs)\.$/i;
+function recaseGroups(groups){
+ const words=groups.map(g=>String(g.de||'')).join(' '),letters=words.match(/\p{L}/gu)||[];
+ if(!letters.length||letters.filter(c=>c===c.toUpperCase()).length<letters.length*.8)return groups;
+ const nouns=new Set(global.MISHNAH_GERMAN_CAPITALISED||[]);let prev='';
+ return groups.map((g,gi)=>{
+  if(typeof g.de!=='string')return g;
+  const de=g.de.replace(/[\p{L}\p{M}]+/gu,(w,at,all)=>{
+   if(w!==w.toUpperCase()||w.length<2)return w;
+   const before=(prev+' '+all.slice(0,at)).trimEnd(),l=w.toLowerCase();
+   const start=(gi===0&&!all.slice(0,at).trim())||(/[.!?:]["“”»]?$/.test(before)&&!ABBR.test(before));
+   const bare=l.normalize('NFC').replace(/\p{M}/gu,''),up=start||nouns.has(bare)||/[^a-zäöüß]/.test(bare);
+   return up?l[0].toUpperCase()+l.slice(1):l;
+  });
+  prev+=' '+g.de;return {...g,de};
+ });
+}
 function create(host){
  const {$,esc,getView}=host,pending=new Map();let enabled=['hoffmann','goldschmidt'];
  try{const p=JSON.parse(localStorage.getItem('mishnahGermanInterlinear')||'null');if(Array.isArray(p))enabled=p.filter(k=>['hoffmann','goldschmidt'].includes(k));}catch{}
@@ -79,6 +98,7 @@ function create(host){
    const v=data.versions[k],u=project(v,ref,data.crossUnitSources);
    if(!v){notice((catalog(title).versions[k]?.label||k)+': Übersetzung fehlt oder wurde geändert; Wortzuordnung wird nicht übernommen.');continue;}
    if(!u)continue;
+   if(k==='goldschmidt')u.groups=recaseGroups(u.groups);
    if(!compatible(u.he,unit.words)){notice(v.label+': anderer hebräischer Wortstand; keine Wortzuordnung übernommen.');continue;}
    versions.push([k,v,u]);
   }
@@ -205,5 +225,5 @@ function create(host){
  });
  return {load,menu,choose,decorate,syncRows,enabled:title=>selected(title).length>0};
 }
-const api={compatible,plan,displayPlan,project,create};if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.MishnahGermanInterlinear=api;
+const api={compatible,plan,displayPlan,project,recaseGroups,create};if(typeof module!=='undefined'&&module.exports)module.exports=api;else global.MishnahGermanInterlinear=api;
 })(typeof window!=='undefined'?window:globalThis);

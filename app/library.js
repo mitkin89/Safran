@@ -1049,7 +1049,7 @@
   const mishnahReaderUI=window.LibraryMishnahReader.create({
     readTranslation:async rel=>cache.get(rel)||await O.read(rel),
     readText:async(title,prefer)=>{const es=entries.filter(e=>e.title===title&&e.language!=='English');const entry=prefer?es.find(e=>prefer(e.versionTitle)):es[0];if(!entry)return null;const d=cache.get(entry.rel)||await O.read(entry.rel);return d?{...d,versionTitle:d.versionTitle||entry.versionTitle}:null;},
-    $,esc,getView:()=>view,load:(...args)=>wordCardsUI.lazyScript(...args),
+    $,esc,getView:()=>view,portraitOf,load:(...args)=>wordCardsUI.lazyScript(...args),
     refreshMorph:()=>mishnahMorphUI.refresh().finally(()=>mishnahNotesUI.refresh()),
     remember:()=>rememberKinds(),reload:async expected=>{if(view===expected)await loadView();},
   });

@@ -62,7 +62,7 @@ module.exports=async({js,waitFor,book,win})=>{
        continue;
       }
       if(!label||label.textContent!==v.label){failures.push(ref+' '+version+' missing source label');continue;}
-      const expected=projection.groups;
+      const expected=version==='goldschmidt'?window.MishnahGermanInterlinear.recaseGroups(projection.groups):projection.groups; // Goldschmidt's capitals are shown in normal case
       if(pieces.length!==expected.length||pieces.some((p,i)=>+p.dataset.mgiGroup!==i||p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))failures.push(ref+' '+version+' group text or source identity');
       if(wordReviewed){
        const summaries=[...grid.parentElement.querySelectorAll('.mgi-context-review summary')];
@@ -81,11 +81,11 @@ module.exports=async({js,waitFor,book,win})=>{
     await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
     await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear')",'Challa 4:6 translation finding');
     const finding=await js("document.querySelector('#mishnahMorphPopup .mhm-interlinear').textContent");
-    assert(finding.includes('Goldschmidt')&&finding.includes('UNREINEM')&&finding.includes('das Reine'),'Goldschmidt changes the direction of the purity rule');
+    assert(finding.includes('Goldschmidt')&&finding.toUpperCase().includes('UNREINEM')&&finding.includes('das Reine'),'Goldschmidt changes the direction of the purity rule');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
    if(title==='Mishnah Yevamot'&&c===0){
-    for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
+    for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent.toUpperCase()===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
     await waitFor("document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"] .mhw,.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"].mhw')",'Hebrew cards remain available beside German text and quoted context notes');
     await js("{const w=document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"]');window.getSelection().removeAllRanges();(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}");
     await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear')",'Interlinear issue in existing word card');
