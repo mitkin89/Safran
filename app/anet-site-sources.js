@@ -17337,6 +17337,4860 @@ window.ANET_SITE_SOURCES = {
         }
       ],
       "missing": []
+    },
+    "T0009": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 265",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=265",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T0011": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T0012": {
+      "links": [
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T0013": {
+      "links": [
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T0015": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T0016": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T0017": {
+      "links": [
+        {
+          "label": "ORACC · SAA 2 2",
+          "url": "https://oracc.museum.upenn.edu/saao/saa02/P336039",
+          "kind": "edition"
+        },
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0018": {
+      "links": [
+        {
+          "label": "ORACC · SAA 2 5",
+          "url": "https://oracc.museum.upenn.edu/saao/saa02/P336126",
+          "kind": "edition"
+        },
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0020": {
+      "links": [
+        {
+          "label": "ORACC · SAA 2 10",
+          "url": "https://oracc.museum.upenn.edu/saao/saa02/P336217",
+          "kind": "edition"
+        },
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0022": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0023": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0025": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0026": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0027": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0028": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0029": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0030": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0032": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0035": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0036": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0037": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0038": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0039": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0040": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0041": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0043": {
+      "links": [
+        {
+          "label": "Alalach / Tell Atchana / Alalakh / Tell Atchana",
+          "url": "https://www.wikidata.org/wiki/Q575249",
+          "kind": "coordinates",
+          "sites": [
+            [
+              36.384722222222,
+              36.237777777778
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          36.384722222222,
+          36.237777777778
+        ]
+      ]
+    },
+    "T0049": {
+      "links": [
+        {
+          "label": "Alalach / Tell Atchana / Alalakh / Tell Atchana",
+          "url": "https://www.wikidata.org/wiki/Q575249",
+          "kind": "coordinates",
+          "sites": [
+            [
+              36.384722222222,
+              36.237777777778
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          36.384722222222,
+          36.237777777778
+        ]
+      ]
+    },
+    "T0052": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T0106": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0118": {
+      "links": [
+        {
+          "label": "ETCSL 3.1.19",
+          "url": "https://etcsl.orinst.ox.ac.uk/section3/tr3119.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T0120": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0122": {
+      "links": [
+        {
+          "label": "Mari / Tell Hariri / Mari / Tell Hariri",
+          "url": "https://www.wikidata.org/wiki/Q244762",
+          "kind": "coordinates",
+          "sites": [
+            [
+              40.89,
+              34.549444444444
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          40.89,
+          34.549444444444
+        ]
+      ]
+    },
+    "T0123": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T0124": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T0133": {
+      "links": [
+        {
+          "label": "ORACC · Shalmaneser III 92",
+          "url": "https://oracc.museum.upenn.edu/riao/Q004697/",
+          "kind": "edition"
+        },
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T0154": {
+      "links": [
+        {
+          "label": "ORACC · Sargon II 89",
+          "url": "https://oracc.museum.upenn.edu/rinap/Q006570/",
+          "kind": "edition"
+        },
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0157": {
+      "links": [
+        {
+          "label": "ORACC · Esarhaddon 1",
+          "url": "https://oracc.museum.upenn.edu/rinap/Q003230/",
+          "kind": "edition"
+        },
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0158": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T0159": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0160": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0161": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0196": {
+      "links": [
+        {
+          "label": "Memphis / Memphis",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              31.253,
+              29.849
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          31.253,
+          29.849
+        ]
+      ]
+    },
+    "T0207": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T0219": {
+      "links": [
+        {
+          "label": "Samʾal / Zincirli / Samal / Zincirli",
+          "url": "https://www.wikidata.org/wiki/Q1039186",
+          "kind": "coordinates",
+          "sites": [
+            [
+              36.678611111111,
+              37.103611111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          36.678611111111,
+          37.103611111111
+        ]
+      ]
+    },
+    "T0237": {
+      "links": [
+        {
+          "label": "ETCSL 2.1.7",
+          "url": "https://etcsl.orinst.ox.ac.uk/section2/tr217.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0239": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0243": {
+      "links": [
+        {
+          "label": "ETCSL 1.4.3",
+          "url": "https://etcsl.orinst.ox.ac.uk/section1/tr143.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0244": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0245": {
+      "links": [
+        {
+          "label": "ETCSL 1.8.2.1",
+          "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1821.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0246": {
+      "links": [
+        {
+          "label": "ETCSL 1.8.1.3",
+          "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1813.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0281": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T0303": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0311": {
+      "links": [
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T0390": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T0402": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0405": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T0449": {
+      "links": [
+        {
+          "label": "Karnak / Karnak",
+          "url": "https://www.wikidata.org/wiki/Q522862",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.65833333333333,
+              25.718333333333334
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.65833333333333,
+          25.718333333333334
+        ]
+      ]
+    },
+    "T0534": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0544": {
+      "links": [
+        {
+          "label": "ETCSL 2.2.3",
+          "url": "https://etcsl.orinst.ox.ac.uk/section2/tr223.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0548": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0645": {
+      "links": [
+        {
+          "label": "ETCSL 6.1.05",
+          "url": "https://etcsl.orinst.ox.ac.uk/proverbs/t.6.1.05.html",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0650": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0661": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0664": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0690": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0696": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0700": {
+      "links": [
+        {
+          "label": "CDLI · YBC 9867",
+          "url": "https://cdli.earth/artifacts/357319",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0708": {
+      "links": [
+        {
+          "label": "ETCSL 1.8.1.5",
+          "url": "https://etcsl.orinst.ox.ac.uk/section1/tr1815.htm",
+          "kind": "edition"
+        },
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0775": {
+      "links": [
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T0782": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T0846": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0847": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0849": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0851": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0854": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0855": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0858": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0859": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0861": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0862": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T0863": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T0864": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0873": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0875": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T0936": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T0939": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T0942": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T0943": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T0953": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T0972": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T0973": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T0975": {
+      "links": [
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T0976": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T0979": {
+      "links": [
+        {
+          "label": "CDLI · BM 103451",
+          "url": "https://cdli.earth/artifacts/413301",
+          "kind": "edition"
+        },
+        {
+          "label": "Larsa / Larsa",
+          "url": "https://www.wikidata.org/wiki/Q244746",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.853611111111,
+              31.285833333333
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.853611111111,
+          31.285833333333
+        ]
+      ]
+    },
+    "T0982": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T0983": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T0997": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T1047": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T1139": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1152": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T1157": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T1199": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T1202": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T1221": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T1222": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T1275": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T1276": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T1277": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T1281": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T1287": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T1288": {
+      "links": [
+        {
+          "label": "Girsu / Tello / Girsu / Tello",
+          "url": "https://www.wikidata.org/wiki/Q853946",
+          "kind": "coordinates",
+          "sites": [
+            [
+              46.18964,
+              31.56526
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          46.18964,
+          31.56526
+        ]
+      ]
+    },
+    "T1289": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1293": {
+      "links": [
+        {
+          "label": "Umma / Tell Jokha / Umma",
+          "url": "https://www.wikidata.org/wiki/Q740952",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.8877,
+              31.6674
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.8877,
+          31.6674
+        ]
+      ]
+    },
+    "T1295": {
+      "links": [
+        {
+          "label": "CDLI · VAT 13294",
+          "url": "https://cdli.earth/artifacts/200375",
+          "kind": "edition"
+        },
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T1414": {
+      "links": [
+        {
+          "label": "Nuzi / Yorghan Tepe / Nuzi / Yorghan Tepe",
+          "url": "https://www.wikidata.org/wiki/Q584605",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.247622222222,
+              35.302494444444
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.247622222222,
+          35.302494444444
+        ]
+      ]
+    },
+    "T1446": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T1465": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T1469": {
+      "links": [
+        {
+          "label": "Kalḫu / Nimrud / Kalhu / Nimrud",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.329,
+              36.098
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.329,
+          36.098
+        ]
+      ]
+    },
+    "T1474": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T1504": {
+      "links": [
+        {
+          "label": "CDLI · BM 64781",
+          "url": "https://cdli.earth/artifacts/365517",
+          "kind": "edition"
+        },
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T1505": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T1510": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1511": {
+      "links": [
+        {
+          "label": "Larsa / Larsa",
+          "url": "https://www.wikidata.org/wiki/Q244746",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.853611111111,
+              31.285833333333
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.853611111111,
+          31.285833333333
+        ]
+      ]
+    },
+    "T1523": {
+      "links": [
+        {
+          "label": "CDLI · BM 34555",
+          "url": "https://cdli.earth/artifacts/285934",
+          "kind": "edition"
+        },
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T1608": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T1639": {
+      "links": [
+        {
+          "label": "Amarna / Amarna",
+          "url": "https://www.wikidata.org/wiki/Q5736",
+          "kind": "coordinates",
+          "sites": [
+            [
+              30.905555555556,
+              27.661666666667
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          30.905555555556,
+          27.661666666667
+        ]
+      ]
+    },
+    "T1659": {
+      "links": [
+        {
+          "label": "Elephantine / Elephantine",
+          "url": "https://www.wikidata.org/wiki/Q284009",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.89,
+              24.09
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.89,
+          24.09
+        ]
+      ]
+    },
+    "T1728": {
+      "links": [
+        {
+          "label": "Šuruppak / Fara / Shuruppak",
+          "url": "https://www.wikidata.org/wiki/Q392725",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.509761111111,
+              31.777363888889
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.509761111111,
+          31.777363888889
+        ]
+      ]
+    },
+    "T1734": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T1735": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1739": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1741": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1742": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1793": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T1799": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1801": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1802": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1826": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T1827": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T1954": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1955": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T1968": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T1973": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1987": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T1991": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T1994": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T1996": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T2001": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2066": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2080": {
+      "links": [
+        {
+          "label": "CDLI · IM 132670",
+          "url": "https://cdli.earth/artifacts/404959",
+          "kind": "edition"
+        },
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T2082": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2098": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T2099": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2151": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2178": {
+      "links": [
+        {
+          "label": "Saqqara / Saqqara",
+          "url": "https://www.wikidata.org/wiki/Q192134",
+          "kind": "coordinates",
+          "sites": [
+            [
+              31.233333333333,
+              29.85
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          31.233333333333,
+          29.85
+        ]
+      ]
+    },
+    "T2246": {
+      "links": [
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T2271": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2305": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2306": {
+      "links": [
+        {
+          "label": "Assur / Assur",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.263,
+              35.457
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.263,
+          35.457
+        ]
+      ]
+    },
+    "T2321": {
+      "links": [
+        {
+          "label": "Emar / Meskene / Emar / Meskene",
+          "url": "https://www.wikidata.org/wiki/Q1196243",
+          "kind": "coordinates",
+          "sites": [
+            [
+              38.11024189,
+              35.98724353
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          38.11024189,
+          35.98724353
+        ]
+      ]
+    },
+    "T2322": {
+      "links": [
+        {
+          "label": "Emar / Meskene / Emar / Meskene",
+          "url": "https://www.wikidata.org/wiki/Q1196243",
+          "kind": "coordinates",
+          "sites": [
+            [
+              38.11024189,
+              35.98724353
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          38.11024189,
+          35.98724353
+        ]
+      ]
+    },
+    "T2323": {
+      "links": [
+        {
+          "label": "Emar / Meskene / Emar / Meskene",
+          "url": "https://www.wikidata.org/wiki/Q1196243",
+          "kind": "coordinates",
+          "sites": [
+            [
+              38.11024189,
+              35.98724353
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          38.11024189,
+          35.98724353
+        ]
+      ]
+    },
+    "T2457": {
+      "links": [
+        {
+          "label": "Livius · DSf",
+          "url": "https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dsf/",
+          "kind": "edition"
+        },
+        {
+          "label": "Susa / Susa",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              48.258,
+              32.189
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          48.258,
+          32.189
+        ]
+      ]
+    },
+    "T2481": {
+      "links": [
+        {
+          "label": "Samʾal / Zincirli / Samal / Zincirli",
+          "url": "https://www.wikidata.org/wiki/Q1039186",
+          "kind": "coordinates",
+          "sites": [
+            [
+              36.678611111111,
+              37.103611111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          36.678611111111,
+          37.103611111111
+        ]
+      ]
+    },
+    "T2600": {
+      "links": [
+        {
+          "label": "CDLI · BM 13963",
+          "url": "https://cdli.earth/artifacts/345447",
+          "kind": "edition"
+        },
+        {
+          "label": "Larsa / Larsa",
+          "url": "https://www.wikidata.org/wiki/Q244746",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.853611111111,
+              31.285833333333
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.853611111111,
+          31.285833333333
+        ]
+      ]
+    },
+    "T2624": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2629": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 373",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=373",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2630": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 374",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=374",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2631": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 372",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=372",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2633": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 378",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=378",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2634": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 378",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=378",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2636": {
+      "links": [
+        {
+          "label": "hethiter.net · CTH 381",
+          "url": "https://hethport.net/hetkonk/hetkonk_abfrage.php?c=381",
+          "kind": "edition"
+        },
+        {
+          "label": "Ḫattuša / Boğazköy / Hattusa / Bogazkoy",
+          "url": "https://www.wikidata.org/wiki/Q181007",
+          "kind": "coordinates",
+          "sites": [
+            [
+              34.615277777778,
+              40.019722222222
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          34.615277777778,
+          40.019722222222
+        ]
+      ]
+    },
+    "T2648": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2665": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2666": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2668": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2672": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2681": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2710": {
+      "links": [
+        {
+          "label": "Saqqara / Saqqara",
+          "url": "https://www.wikidata.org/wiki/Q192134",
+          "kind": "coordinates",
+          "sites": [
+            [
+              31.233333333333,
+              29.85
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          31.233333333333,
+          29.85
+        ]
+      ]
+    },
+    "T2722": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2736": {
+      "links": [
+        {
+          "label": "Saqqara / Saqqara",
+          "url": "https://www.wikidata.org/wiki/Q192134",
+          "kind": "coordinates",
+          "sites": [
+            [
+              31.233333333333,
+              29.85
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          31.233333333333,
+          29.85
+        ]
+      ]
+    },
+    "T2739": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2740": {
+      "links": [
+        {
+          "label": "Saqqara / Saqqara",
+          "url": "https://www.wikidata.org/wiki/Q192134",
+          "kind": "coordinates",
+          "sites": [
+            [
+              31.233333333333,
+              29.85
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          31.233333333333,
+          29.85
+        ]
+      ]
+    },
+    "T2741": {
+      "links": [
+        {
+          "label": "Armant / Hermonthis / Armant",
+          "url": "https://www.wikidata.org/wiki/Q679056",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.5333,
+              25.6167
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.5333,
+          25.6167
+        ]
+      ]
+    },
+    "T2769": {
+      "links": [
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T2773": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T2822": {
+      "links": [
+        {
+          "label": "Theben / Thebes",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.61,
+              25.721
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.61,
+          25.721
+        ]
+      ]
+    },
+    "T2877": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2886": {
+      "links": [
+        {
+          "label": "Šuruppak / Fara / Shuruppak",
+          "url": "https://www.wikidata.org/wiki/Q392725",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.509761111111,
+              31.777363888889
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.509761111111,
+          31.777363888889
+        ]
+      ]
+    },
+    "T2890": {
+      "links": [
+        {
+          "label": "Uruk / Uruk",
+          "url": "https://www.wikidata.org/wiki/Q168518",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.6374,
+              31.3259
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.6374,
+          31.3259
+        ]
+      ]
+    },
+    "T2902": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T2919": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2920": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2921": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2924": {
+      "links": [
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T2925": {
+      "links": [
+        {
+          "label": "CDLI · CBS 1862",
+          "url": "https://cdli.earth/artifacts/230219",
+          "kind": "edition"
+        },
+        {
+          "label": "Sippar / Sippar",
+          "url": "https://www.wikidata.org/wiki/Q619707",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.252153,
+              33.058829
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.252153,
+          33.058829
+        ]
+      ]
+    },
+    "T2926": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2933": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2934": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2936": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T2937": {
+      "links": [
+        {
+          "label": "Babylon / Babylon",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              44.422,
+              32.543
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          44.422,
+          32.543
+        ]
+      ]
+    },
+    "T2945": {
+      "links": [
+        {
+          "label": "Ninive / Nineveh",
+          "url": "https://www.openbible.info/geo/",
+          "kind": "coordinates",
+          "sites": [
+            [
+              43.153,
+              36.359
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          43.153,
+          36.359
+        ]
+      ]
+    },
+    "T2948": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2967": {
+      "links": [
+        {
+          "label": "Nippur / Nippur",
+          "url": "https://www.wikidata.org/wiki/Q188395",
+          "kind": "coordinates",
+          "sites": [
+            [
+              45.230833333333,
+              32.126111111111
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          45.230833333333,
+          32.126111111111
+        ]
+      ]
+    },
+    "T2990": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2992": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2993": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2995": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2996": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2998": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T2999": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3005": {
+      "links": [
+        {
+          "label": "Ras Ibn Hani / Ras Ibn Hani",
+          "url": "https://www.wikidata.org/wiki/Q1438447",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.746,
+              35.585
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.746,
+          35.585
+        ]
+      ]
+    },
+    "T3006": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3008": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3011": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3012": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3013": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3015": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3016": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3017": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3019": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3020": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3021": {
+      "links": [
+        {
+          "label": "Ugarit / Ras Schamra / Ugarit / Ras Shamra",
+          "url": "https://www.wikidata.org/wiki/Q191369",
+          "kind": "coordinates",
+          "sites": [
+            [
+              35.785556,
+              35.601944
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          35.785556,
+          35.601944
+        ]
+      ]
+    },
+    "T3040": {
+      "links": [
+        {
+          "label": "Karnak / Karnak",
+          "url": "https://www.wikidata.org/wiki/Q522862",
+          "kind": "coordinates",
+          "sites": [
+            [
+              32.65833333333333,
+              25.718333333333334
+            ]
+          ]
+        }
+      ],
+      "missing": [
+        [
+          32.65833333333333,
+          25.718333333333334
+        ]
+      ]
     }
   }
 };
