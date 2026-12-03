@@ -89,7 +89,7 @@ function create(host) {
     const x = insOf(id);
     if (x.c === 'HLE') return { b: x.au, d: '„' + x.t + '“', w: BOOK + ', ' + t('S. {}', x.p), ic: '📚' };
     if (x.intro) return { b: x.c + ' ' + x.vol, d: x.t ? tr(x, 'site') + ': ' + tr(x, 't') : t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: '📖' };
-    const id2 = x.c === 'JIWE' || x.c === 'IJO' ? x.c + ' ' + x.vol + ' ' + x.n : x.c + ' ' + x.n;  // CPJ: fortlaufende Nummern über alle Bände
+    const id2 = x.c === 'JIWE' || x.c === 'IJO' ? x.c + ' ' + x.vol + ' ' + (x.sig || x.n) : x.c + ' ' + x.n; // IJO III: „Syr72“, „Cyp8“, „App23“  // CPJ: fortlaufende Nummern über alle Bände
     if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
     return { b: id2, d: tr(x, 't'), w: [tr(x, 'site'), tr(x, 'date'), x.c === 'CPJ' ? t('Bd. {}', x.vol) : '', x.p ? t('S. {}', x.p) : ''].filter(Boolean).join(' · '), ic: x.c === 'CPJ' ? '📜' : '🪨' };
   }
@@ -167,7 +167,7 @@ function create(host) {
   const artBtn = x => x.a ? ` <button type="button" class="anA inArt${art === x.a ? ' on' : ''}" data-art="${esc(x.a)}" title="${esc(t('Nur Einträge dieser Art zeigen'))}">${esc(t(ART[x.a] || x.a))}</button>` : '';
   // Siglen der Corpora: Erklärung beim Darüberfahren
   const CORP = { CIIP: 'Corpus Inscriptionum Iudaeae/Palaestinae (Cotton u. a., 2010–2023)', CPJ: 'Corpus Papyrorum Judaicarum (Tcherikover, Fuks, Stern 1957–1964; Bd. IV 2016)',
-    IJO: 'Inscriptiones Judaicae Orientis (Bd. II: Kleinasien, Ameling 2004)', JIGRE: 'Jewish Inscriptions of Graeco-Roman Egypt (Horbury, Noy 1992)',
+    IJO: 'Inscriptiones Judaicae Orientis (Bd. II: Kleinasien, Ameling 2004; Bd. III: Syrien und Zypern, Noy und Bloedhorn 2004)', JIGRE: 'Jewish Inscriptions of Graeco-Roman Egypt (Horbury, Noy 1992)',
     JIWE: 'Jewish Inscriptions of Western Europe (Noy 1993–1995)', CIJ: 'Corpus Inscriptionum Judaicarum (Frey 1936–1952)', HLE: 'Halakhah in Light of Epigraphy (Baumgarten u. a., 2011)' };
   const abbr = txt => esc(txt).replace(/\b(CIIP|CPJ|IJO|JIGRE|JIWE|CIJ|HLE)\b/g, k => `<abbr title="${esc(t(CORP[k]))}">${k}</abbr>`);
   // Kopf: Sigle fett, Titel kursiv, Datierung, Fundort als Knopf zur Karte – wie die COS-Zeile bei ANET
@@ -237,7 +237,7 @@ function create(host) {
     const all = Object.keys(d.ins).filter(id => match(id, q));
     const card = id => { const x = insOf(id), pg = [...new Set(d.refs.filter(r => r[1] === id).map(r => r[3]).filter(Boolean))];
       return `<div class="anE inE nv" data-id="${esc(id)}"${x.find ? ` title="${esc(t('Fundort: {}', x.find))}"` : ''}><div class="anH nov"><span><span class="anS2">${esc(kw(x))}</span>${artBtn(x)}</span></div><div class="anT">${docLine(id)}${onlineHtml(id)}</div><div class="anW muted">${[whereLine(id, null, pg), xInline(id)].filter(Boolean).join(' · ')}</div>${moreHtml(id, null).replace('<details class="inMore">', `<details class="inMore"${q ? ' open' : ''}>`)}</div>`; };
-    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], ['📚 ' + t('Literatur') + ': ' + BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
+    const groups = [...VOLS.map(([v, reg]) => [`CIIP ${v}${reg ? ' · ' + reg : ''}`, all.filter(id => insOf(id).c === 'CIIP' && insOf(id).vol === v)]), ['JIGRE · ' + t('Ägypten'), all.filter(id => insOf(id).c === 'JIGRE')], ['CPJ I–IV · ' + t('Papyri aus Ägypten'), all.filter(id => insOf(id).c === 'CPJ')], ['IJO II · ' + t('Kleinasien'), all.filter(id => insOf(id).c === 'IJO' && insOf(id).vol === 'II')], ['IJO III · ' + t('Syrien und Zypern'), all.filter(id => insOf(id).c === 'IJO' && insOf(id).vol === 'III')], ['JIWE · ' + t('Westeuropa'), all.filter(id => insOf(id).c === 'JIWE')], ['📚 ' + t('Literatur') + ': ' + BOOK + ' (2011)', all.filter(id => insOf(id).c === 'HLE')]].filter(g => g[1].length);
     const order = id => (insOf(id).intro ? 1e6 : 0) + (insOf(id).n || 0) + (insOf(id).vol === 'II' && insOf(id).c === 'JIWE' ? 1e4 : 0);
     body.innerHTML = backHtml() + `<p class="muted anSum">${esc(t('{} Einträge · {} Verweise', all.length, d.refs.filter(r => all.includes(r[1])).length))}</p>`
       + (groups.length ? groups.map(([h, ids]) => `<details class="tuBand"${q || groups.length === 1 ? ' open' : ''}><summary>${abbr(h)} <small class="muted">${ids.length}</small></summary>${ids.sort((a, z) => order(a) - order(z)).map(card).join('')}</details>`).join('') : `<p class="muted">${esc(t('Nichts gefunden.'))}</p>`);
