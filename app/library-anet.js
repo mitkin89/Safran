@@ -401,16 +401,11 @@ function create(host) {
     if(window.ANET_SITES&&window.TUAT_SITES)return set();
     Promise.all([window.ANET_SITES||(sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(e=>{sitesLoading=null;throw e;})),window.TUAT_SITES||script('tuat-sites.js',()=>window.TUAT_SITES)]).then(set).catch(()=>{});
   }
-  $('#anMap').onclick=async()=>{
-    const button=$('#anMap');if(!data()||!window.__mapOpenSites)return;
+  // Fundorte von COS-/TUAT-Texten auf der Karte; all = alle Texte (Knopf 🏛 in der Karte)
+  async function mapTexts(ids,tuIds,label,all=false){
+    const button=$('#anMap');
     try{
       if(!window.ANET_SITES)await (sitesLoading ||= script('anet-sites.js',()=>window.ANET_SITES).catch(error=>{sitesLoading=null;throw error;}));
-      const ids=new Set(),tuIds=new Set();
-      for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
-        if(!row.getClientRects().length)continue;
-        if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
-        for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
-      }
       if(!window.TUAT_SITES)await script('tuat-sites.js',()=>window.TUAT_SITES);
       const by=textSites(ids,tuIds);
       if(!by.length){button.title=I18N.t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.');return;}
@@ -418,9 +413,20 @@ function create(host) {
       // je Fundort die Texte (COS-Sigle und Titel bzw. TUAT-Fundstelle) für die Ortsinfo der Karte
       const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?t[2]:''};};
       const sites=by.map(p=>({n:p.name+' · '+(p.ids.size===1?I18N.t('1 Text'):I18N.t('{} Texte',p.ids.size))+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
-      window.__mapOpenSites($('#anTitle').textContent,sites,k=>{const x=textOf(k),f=$('#anFilter');f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
+      window.__mapOpenSites(label,sites,k=>{const x=textOf(k),f=$('#anFilter');if(all&&!catalog){catalog=true;cosView='';render();}f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
     }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}
+  }
+  $('#anMap').onclick=()=>{
+    if(!data()||!window.__mapOpenSites)return;
+    const ids=new Set(),tuIds=new Set();
+    for(const row of $$('#anBody [data-cos-id],#anBody [data-cos-ids],#anBody [data-tuat-id]')){
+      if(!row.getClientRects().length)continue;
+      if(row.dataset.tuatId){tuIds.add(row.dataset.tuatId);continue;}
+      for(const id of (row.dataset.cosId||row.dataset.cosIds||'').split(' ').filter(Boolean))ids.add(id);
+    }
+    return mapTexts(ids,tuIds,$('#anTitle').textContent);
   };
+  window.__anetMapAll=async()=>{await load();return mapTexts(Object.keys(data().docs),Object.keys(tuat().t).filter(id=>!tuat().t[id][5]),I18N.t('ANET · alle Fundorte (COS, TUAT)'),true);};
   $('#anAll').onclick = () => { catalog = !catalog; cosView = ''; nav.length = 0; render(); };
   $('#anHelp').onclick = () => { legend = !legend; $('#anHelp').classList.toggle('on', legend); if (catalog) { catalog = false; cosView = ''; } render(); };
   $('#anFilter').addEventListener('input', () => { const v = $('#anFilter').value.trim(); if (catalog) { qCat = v; cosView = ''; } else qChap = v; render(); });

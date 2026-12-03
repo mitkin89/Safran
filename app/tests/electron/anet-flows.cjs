@@ -120,4 +120,9 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("!document.querySelector('#mapPanel').hidden&&Object.values(window.__MP.over?.siteNames||{}).some(n=>/Nineveh|Ninive/.test(n))",'II Kings 18 findspots include Nineveh');
  console.log('ANET findspots: chapter, catalogue, missing sites and Nineveh map passed.');
 
+ // Karte: alle Fundorte der ANET-Texte bzw. der Inschriften
+ await js("window.__anetMapAll()");await waitFor("window.__MP.over&&window.__MP.over.list.length>40",'Karte: alle ANET-Fundorte');
+ await js("window.__inscrMapAll()");await waitFor("window.__MP.over&&/Inschriften|Inscriptions/.test(window.__MP.over.label)&&window.__MP.over.list.length>20",'Karte: alle Fundorte der Inschriften');
+ console.log('Karte:',await js("window.__MP.over.list.length"));
+ await js("document.querySelector('#mapClose')?.click()");
 };

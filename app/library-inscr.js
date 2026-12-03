@@ -294,14 +294,16 @@ function create(host) {
     $('#inClose').onclick = () => { $('#inscrPanel').hidden = true; };
     $('#inAll').onclick = () => { pushNav(); catalog = !catalog; $('#inFilter').value = catalog ? qCat : qSec; render(); $('#inscrPanel').scrollTop = 0; };
     // Fundorte der gerade angezeigten Einträge auf der Karte
-    $('#inMap').onclick = () => {
-      const d = data(); if (!d || !window.__mapOpenSites) return;
-      const ids = [...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], by = new Map();
+    // Fundorte von Einträgen auf der Karte; all = alle Inschriften (Knopf 🪨 in der Karte)
+    const mapIds = (ids, label, all = false) => {
+      const by = new Map();
       for (const id of ids) { const x = insOf(id); if (!x.g) continue; const k = x.g.join(','); if (!by.has(k)) by.set(k, { n: tr(x, 'site') || desc(id).b, lon: x.g[0], lat: x.g[1], texts: [] }); const o = desc(id); by.get(k).texts.push({ id, sig: o.b, title: x.intro ? o.d : o.d, note: kw(x) }); }
       if (!by.size) { $('#inMap').title = t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.'); return; }
       for (const v of by.values()) v.n += ' · ' + (v.texts.length === 1 ? t('1 Eintrag') : t('{} Einträge', v.texts.length));
-      window.__mapOpenSites($('#inTitle').textContent, [...by.values()], id => { pushNav(); qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
+      window.__mapOpenSites(label, [...by.values()], id => { pushNav(); if (all) catalog = true; qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
     };
+    $('#inMap').onclick = () => { if (!data() || !window.__mapOpenSites) return; mapIds([...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], $('#inTitle').textContent); };
+    window.__inscrMapAll = async () => { await load(); return mapIds(Object.keys(data().ins), t('Inschriften · alle Fundorte'), true); };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
     const setFs = v => { fs = Math.min(1.8, Math.max(0.7, Math.round(v * 10) / 10)); try { localStorage.setItem('inFontSize', String(fs)); } catch { /* ohne Speicher */ } $('#inBody').style.fontSize = fs === 1 ? '' : fs + 'em'; };
