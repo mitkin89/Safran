@@ -92,6 +92,8 @@ function create(host) {
   const covers = (e, v) => v == null || e[0] === 0 || (e[0] <= v && v <= e[1]);
   // Einträge eines Kapitels (optional nur die, die einen Vers berühren); null = Daten noch nicht geladen
   function entries(key, v) { const d = data(); if (!d) return null; return (d.refs[key] || []).filter(e => covers(e, v)); }
+  // Suchvergleich: ohne Diakritika, sch/sh/š → s, ß → ss, ä/ae usw. gleich
+  const fold = x => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/ae/g, 'a').replace(/oe/g, 'o').replace(/ue/g, 'u').replace(/sch|sh/g, 's').replace(/[ʾʿ'’`]/g, '').replace(/ḫ|kh/g, 'h');
   const docOf = id => (data()?.docs[id]) || ['', '', '', '', '', 0];
   const verseLabel = e => e[0] === 0 ? I18N.t('ganzes Kapitel') : e[1] === 999 ? I18N.t('ab V. {}', e[0]) : e[1] > e[0] ? `${e[0]}–${e[1]}` : String(e[0]);
   // Sprachen und Bände verständlich machen
@@ -196,13 +198,19 @@ function create(host) {
   // „Alle Texte“: Katalog von TUAT und TUAT.NF, nach Band gruppiert; mit Filter als Trefferliste
   function renderCatalog() {
     if (cosView) return renderCosRefs(cosView);
-    const body = $('#anBody'), q = qCat.toLowerCase();
+    const body = $('#anBody'), q = qCat.toLowerCase(), qf = fold(qCat);
     $('#anTitle').textContent = I18N.t('TUAT · Alle Texte'); $('#anWhole').hidden = true;
     const ids = Object.keys(tuat().t);
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return [t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), tuWhere(t)].join(' ').toLowerCase().includes(q); });
-      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', hit.length))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (hit.length ? hit.slice(0, 400).map(catItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
+      // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
+      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4]].join(' '); };
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t)].join(' ')).includes(qf); });
+      // COS-Texte ohne TUAT-Gegenstück, die passen
+      const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
+      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
+      const n = hit.length + cosHit.length;
+      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(c => `<div class="anE"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(docOf(c)[0])}</span></div></div>`).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
     const bands = []; for (const id of ids) { const b = tuText(id)[0]; if (!bands.length || bands[bands.length - 1][0] !== b) bands.push([b, []]); bands[bands.length - 1][1].push(id); }
