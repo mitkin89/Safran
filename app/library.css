@@ -3488,6 +3488,7 @@ a.lkFlash{outline:2px solid var(--accent,#e8b400);border-radius:3px;background:c
 .tuHead { margin: 12px 0 4px; font-size: .95em; }
 .tuHead small { font-weight: normal; }
 details.tuBand { margin: 0 0 4px; }
+.anCatH { margin: 14px 0 6px; font-size: .95em; }
 details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #anAll.on { background: color-mix(in srgb, var(--accent, #6aa0ff) 18%, transparent); }
 #anetPanel .lhead .anFs { padding: 2px 7px; margin-inline-start: 4px; font-size: .85em; }

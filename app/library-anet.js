@@ -177,6 +177,13 @@ function create(host) {
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
+  // COS-Text als Katalogeintrag: Nummer, Titel, Sprache, Zahl der Bibelstellen, deutsche Fassung in TUAT
+  function cosItem(c) {
+    const d = docOf(c), n = (revIndex().get(c) || []).length;
+    const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
+    return `<div class="anE cosE" data-cos-ids="${esc(c)}"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(d[0])}</span> ${siteButtons([c])}</div>`
+      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div></div>`;
+  }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
   let rev = null;
   const revIndex = () => { if (rev) return rev; rev = new Map(); for (const [key, arr] of Object.entries(data().refs)) for (const e of arr) (rev.get(e[2]) || rev.set(e[2], []).get(e[2])).push([key, e]); return rev; };
@@ -199,7 +206,7 @@ function create(host) {
   function renderCatalog() {
     if (cosView) return renderCosRefs(cosView);
     const body = $('#anBody'), q = qCat.toLowerCase(), qf = fold(qCat);
-    $('#anTitle').textContent = I18N.t('TUAT · Alle Texte'); $('#anWhole').hidden = true;
+    $('#anTitle').textContent = I18N.t('TUAT und COS · Alle Texte'); $('#anWhole').hidden = true;
     const ids = Object.keys(tuat().t);
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
@@ -210,13 +217,20 @@ function create(host) {
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
       const n = hit.length + cosHit.length;
-      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(c => `<div class="anE"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(docOf(c)[0])}</span></div></div>`).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
+      body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(cosItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
     const bands = []; for (const id of ids) { const b = tuText(id)[0]; if (!bands.length || bands[bands.length - 1][0] !== b) bands.push([b, []]); bands[bands.length - 1][1].push(id); }
-    body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length))}</p>`
-      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
-    body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', bands[+d.dataset.i][1].map(catItem).join('')); } }));
+    // COS I–IV (nach Band: 1 = kanonische, 2 = monumentale, 3 = Archivtexte, 4 = Nachträge)
+    const COSV = [['1', 'I', 'Canonical Compositions'], ['2', 'II', 'Monumental Inscriptions'], ['3', 'III', 'Archival Documents'], ['4', 'IV', 'Supplements']];
+    const cnum = c => c.split('.').map(Number), csort = (a, b) => { const x = cnum(a), y = cnum(b); for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) - (y[i] || 0); return 0; };
+    const cosBands = COSV.map(([k, r, name]) => [k, r, name, Object.keys(data().docs).filter(c => c.split('.')[0] === k).sort(csort)]).filter(b => b[3].length);
+    body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte in TUAT und TUAT.NF, {} in COS · Band, Seite, Übersetzer und Editionsnummern; „COS …“ = derselbe Text in The Context of Scripture', ids.length, Object.keys(data().docs).length))}</p>`
+      + `<h4 class="anCatH">TUAT · TUAT.NF</h4>`
+      + bands.map(([b, xs], i) => `<details class="tuBand" data-i="${i}"><summary><b title="${esc(tuSeries(b))}">${esc(b)}</b> <span class="muted">${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('')
+      + `<h4 class="anCatH" title="${esc(I18N.t('The Context of Scripture, hg. von W. W. Hallo und K. L. Younger'))}">COS · The Context of Scripture</h4>`
+      + cosBands.map(([k, r, name, xs], i) => `<details class="tuBand cosBand" data-c="${i}"><summary><b>COS ${esc(r)}</b> <span class="muted">${esc(name)} · ${esc(I18N.t('{} Einträge', xs.length))}</span></summary></details>`).join('');
+    body.querySelectorAll('details.tuBand').forEach(d => d.addEventListener('toggle', () => { if (d.open && !d.dataset.done) { d.dataset.done = '1'; d.insertAdjacentHTML('beforeend', d.dataset.c != null ? cosBands[+d.dataset.c][3].map(cosItem).join('') : bands[+d.dataset.i][1].map(catItem).join('')); } }));
   }
   // Gleiche Einträge mit verschiedenen Versen zusammenfassen: { e, vs: [[v1, v2], …] }
   function merge(list) { const m = new Map(); for (const e of list) { const k = e.slice(2).join('|'); const g = m.get(k); if (g) g.vs.push([e[0], e[1]]); else m.set(k, { e, vs: [[e[0], e[1]]] }); } return [...m.values()]; }
