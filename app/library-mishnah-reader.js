@@ -116,17 +116,18 @@ function create(host){
  const SIGLUM={D:'DM',P:'P',C:'C'},PIC={hoffmann:'Hoffmann',goldschmidt:'Goldschmidt'};
  function legend(view,germanData){
   const root=$('#rOut');root.querySelectorAll('.mci-leg').forEach(x=>x.remove());
-  const chips=[];
+  const chips=[];const kauf=host.portraitOf?.('Kaufmann A50');
+  if(hasReading()||hasK())chips.push({value:'K',label:'Kaufmann',pic:kauf});
   for(const [k,v]of Object.entries(germanData?.versions||{}))chips.push({value:'de:'+k,label:v.label,i:k==='hoffmann'?1:2,pic:host.portraitOf?.(PIC[k]||''),row:'mgi-'+k});
   const shown=new Set([...root.querySelectorAll('.mci-labels [data-tc-mishnah]')].map(b=>b.dataset.tcMishnah.split('|')[0]));
-  for(const s of ['D','P','C'])if(shown.has(s))chips.push({value:s,label:name(s),sig:s});
-  root.classList.toggle('mci-legend-on',chips.length>0);if(!chips.length)return;
+  for(const s of ['D','P','C'])if(shown.has(s))chips.push({value:s,label:name(s),sig:s,pic:s==='C'?host.portraitOf?.('Cambridge Add. 470.1'):s==='P'?host.portraitOf?.('Parma, de Rossi 138'):null});
+  root.classList.toggle('mci-legend-on',chips.length>1);if(chips.length<2)return;
   for(const b of root.querySelectorAll('.mci-labels button.tc-witness-label[data-tc-mishnah]')){const s=b.dataset.tcMishnah.split('|')[0];b.textContent=SIGLUM[s]||s;b.title=name(s);}
   const leg=document.createElement('div');leg.className='illeg mci-leg';
   for(const c of chips){
    const b=document.createElement('button');b.type='button';b.className='illc';if(c.i)b.dataset.i=String(c.i);
    b.title=(c.pic?.name?c.pic.name+' – ':'')+tr('Klick: dieses Werk ausblenden');
-   b.innerHTML=(c.pic?'<img class="vpic" src="portraits/'+encodeURIComponent(c.pic.img)+'" alt="">':c.sig?'<b class="mci-leg-sig">'+esc(SIGLUM[c.sig])+'</b>':'<i></i>')+esc(tr(c.label));
+   b.innerHTML=(c.pic?'<img class="vpic" src="portraits/'+encodeURIComponent(c.pic.img)+'" alt="">':c.sig?'':'<i></i>')+(c.sig?'<b class="mci-leg-sig">'+esc(SIGLUM[c.sig])+'</b>':'')+esc(tr(c.label));
    b.onclick=()=>choose(c.value,false);
    if(c.row){b.onmouseenter=()=>root.querySelectorAll('.mgi-cell').forEach(x=>x.classList.toggle('mgi-dim',!x.classList.contains(c.row)));b.onmouseleave=()=>root.querySelectorAll('.mgi-dim').forEach(x=>x.classList.remove('mgi-dim'));}
    leg.append(b);
