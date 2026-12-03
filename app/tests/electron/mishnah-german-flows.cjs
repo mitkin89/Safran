@@ -108,6 +108,17 @@ module.exports=async({js,waitFor,book,win})=>{
     return failures;
    })()`);
    assert.deepEqual(failures,[],title+' chapter '+(c+1)+' displays the reviewed projections exactly once');
+   if(title==='Mishnah Berakhot'&&c===3){
+    const four='.mgi-grid[data-mgi-ref="4:1"] [data-vocalized-word="4:1|8"]';
+    await js(`{const w=document.querySelector('${four}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click()}`);
+    await waitFor("document.querySelector('#mishnahMorphPopup [data-mhm-card]')",'Wortkarte button for אַרְבַּע');
+    await js("document.querySelector('#mishnahMorphPopup [data-mhm-card]').click()");
+    const corpus="#fmCorpusControls [data-corpus=Mishnah][aria-pressed=true]";
+    await waitFor(`document.querySelector('${corpus}')&&!document.querySelector('#formsPanel').hidden`,'Mishnah selected in the shared word card');
+    assert(await js("document.querySelector('#fmHead').textContent.includes('ארבע')&&document.querySelector('#fmHead .fmGloss').textContent==='vier'"));
+    for(const corpus of ['Mishnah','Tanach'])assert(await js(`+document.querySelector('#fmCorpusControls [data-corpus=${corpus}] small').textContent.replace(/[^0-9]/g,'')>0`),corpus+' has references for four');
+    await js("document.querySelector('#fmClose').click()");
+   }
    if(title==='Mishnah Challah'&&c===3){
     const word='.mgi-grid[data-mgi-ref="4:6"] [data-vocalized-word="4:6|22"]';
     await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Challa 4:6 word card');

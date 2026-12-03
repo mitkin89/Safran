@@ -15,13 +15,29 @@ window.LibraryWordCards = (() => {
   });
   const corpora=window.LibraryWordCardCorpora.create({$:host.$,esc:host.esc,load:lazyScript,gm:()=>window.GMorph,forms:()=>window.Forms,morph:()=>window.Morph,
     jump:(hit,e)=>host.openCorpusRef(hit,host.BG(e)),changed:()=>{try{const sc=corpora.snapshot()?.scope;if(fmCur?.greek&&hebState&&sc&&sc in hebState.groups&&hebState.source!==sc){hebState.source=sc;renderHebrew();}}catch{/* Hebräische Vorlage zieht die Quelle des Diagramms mit */}fmShowTab();fmHistSave();}});
-  async function openCorpusForms(head,greek,tab='card',rest){
+  async function openCorpusForms(head,greek,tab='card',rest,mishnah=rest?.info?.mishnah){
     if(greek){const D=await host.loadGM(),id=window.GMorph.findLemma(D,head);if(id&&window.GMorph.model(D,id)?.total)return openGForms(id,null,tab,rest);}
-    const lemma='corpus:'+head,info={corpus:true,head,greek};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
-    const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true};host.$('#formsPanel').hidden=false;
-    host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span><button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
+    const lemma=(mishnah?'mishnah:':'corpus:')+head,info={corpus:true,head,greek,mishnah};fmHistOpen(greek,lemma,info,tab,rest);corpora.reset();
+    const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
+    host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
-    await corpora.attach({head,greek,only:true,restore:rest?.corpus},()=>token===wcToken);fmShowTab(tab);
+    const loadRows=mishnah?api=>mishnahComparisonRows(api,head):null;
+    await corpora.attach({head,greek,loadRows,only:true,restore:rest?.corpus||(mishnah?{scope:'Mishnah'}:null)},()=>token===wcToken);
+    if(token===wcToken)fmShowTab(tab);
+  }
+  async function mishnahComparisonRows(api,head){
+    // Compare spellings across corpora. Each token keeps its own edition and word index.
+    const rows=api.extra(head,false),[D,lemmas]=await Promise.all([loadForms(),lazyScript('oshb-lemmas.js',()=>window.OSHB_LEMMAS)]);
+    for(const id of host.lemIdsFor(head)||[]){
+      if(window.WordCardCorpora.fold(lemmas[id][0])!==window.WordCardCorpora.fold(head))continue;
+      const mdl=window.Forms.model(D,id);
+      if(!mdl)continue;
+      for(const row of api.base({D,mdl,F:window.Forms,greek:false})){
+        for(const hit of row.hits)hit.id=id+':'+hit.id;
+        rows.push(row);
+      }
+    }
+    return rows;
   }
   async function openAramaicRoot(item,tab='card',rest){
     const lemma='arc:'+item.spelling;fmHistOpen(false,lemma,{aramaicRoot:item},tab,rest);corpora.reset();
@@ -550,7 +566,7 @@ window.LibraryWordCards = (() => {
     if (!lem) return done(`<p class="muted">${host.esc(I18N.t('Kein Eintrag in den Wörterbüchern.'))}</p>`);
     let r = null;
     try {
-      const answers=await Promise.all(queries.map(q=>host.O.dictLookup(q,host.dictSel?.length?host.dictSel:null,false).catch(()=>null)));
+      const answers=await Promise.all(queries.map(q=>host.O.dictLookup(q,card.dictionaryScope?.id||(host.dictSel?.length?host.dictSel:null),false).catch(()=>null)));
       const seen=new Set();r={results:answers.flatMap((a,i)=>(a?.results||[]).map(x=>({...x,query:queries[i]}))).filter(x=>{const key=x.dictId+':'+x.k;if(seen.has(key))return false;seen.add(key);return true;})};
     } catch { r = null; }
     if (token !== wcToken) return;
@@ -1654,7 +1670,7 @@ window.LibraryWordCards = (() => {
     const syGo=e.target.closest('.wcSyDictGo');if(syGo){const q=syGo.dataset.q,only={id:syGo.dataset.id,name:syGo.dataset.name};closeForms();host.showTab('dict');host.dictLookup(q,only);return;}
     const src = e.target.closest('.dbody .dsrc[data-sref]'); // Stellenangabe im aufgeklappten Wörterbuchartikel
     if (src) { e.preventDefault(); host.hovApi && host.hovApi.hide(); host.jumpTo(src.dataset.sref, host.BG(e)); return; }
-    const dr = e.target.closest('.dbody .dref[data-q]'); if (dr) { closeForms(); host.openDict(dr.dataset.q); return; }
+    const dr = e.target.closest('.dbody .dref[data-q]'); if (dr) { const only=fmCur?.dictionaryScope;closeForms();host.openDict(dr.dataset.q,only);return; }
     const a = e.target.closest('.fmRL a[data-ref]');
     if (a) { e.preventDefault();host.hovApi && host.hovApi.hide(); host.jumpTo(a.dataset.ref, host.BG(e)); return; }
     const rx = e.target.closest('.fmRX'); if (rx) { if (rx.closest('#wcBookRefs')) wcBookRefs(null); else wcFormRefs(null); return; }
@@ -1781,7 +1797,7 @@ window.LibraryWordCards = (() => {
     box.addEventListener('mouseover',start);box.addEventListener('focusin',start);
     box.addEventListener('mouseout',stop);box.addEventListener('focusout',stop);
   }
-  host.$('#fmHead').addEventListener('click', e => { const scope=e.target.closest('[data-wc-scope]');if(scope){wcScope(scope.dataset.wcScope==='family');return;}const hom=e.target.closest('.wcTrHm[data-lem]');if(hom){wcTrLemma(hom.dataset.lem);return;}const b = e.target.closest('.wdict'); if (b) host.openDict(b.dataset.q,null,b.dataset.sedraId); });
+  host.$('#fmHead').addEventListener('click', e => { const scope=e.target.closest('[data-wc-scope]');if(scope){wcScope(scope.dataset.wcScope==='family');return;}const hom=e.target.closest('.wcTrHm[data-lem]');if(hom){wcTrLemma(hom.dataset.lem);return;}const b = e.target.closest('.wdict'); if (b) host.openDict(b.dataset.q,fmCur?.dictionaryScope||null,b.dataset.sedraId); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !host.$('#formsPanel').dataset.embedded && !host.$('#formsPanel').hidden && !host.$('#formsPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) closeForms(); });
   // Belegstellen einer Form: nach Büchern geordnet, als Zeile unter der Tabellenzeile
   function fmBook(b) { // griechische Bücher in zwei Fassungen tragen ein Kennzeichen: „Judges (B)“, „Daniel (Theodotion)“
