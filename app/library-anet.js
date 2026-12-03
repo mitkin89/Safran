@@ -277,7 +277,7 @@ function create(host) {
     if (first != null) {
       const id = m.e[2];
       return `<div class="anE" data-cos-id="${esc(id)}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, key ? cite(key, m) : '')}</span></div>`
-        + `<div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${first ? ctxHtml('c', id) + tuLine(id) : ''}<div class="anW muted">${whereHtml(m.e)}</div></div>`;
+        + `<div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${first ? ctxHtml('c', id) + tuLine(id) : ''}<div class="anW muted">${whereShort(m.e)}</div></div>`;
     }
     return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
       + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, ctxDate('c', m.e[2]), tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
@@ -287,7 +287,7 @@ function create(host) {
   function groupHtml(ms, key) {
     const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
     return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${ctxHtml('c', id)}${tuLine(id)}`
-      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
+      + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereShort(m.e)}</div></div>`).join('') + '</div>'; }).join('');
   }
   const LEGEND = () => `<div class="anLeg muted">${[
     ['COS I–IV', I18N.t('The Context of Scripture (Hallo/Younger), Bd. I Canonical Compositions, II Monumental Inscriptions, III Archival Documents, IV Supplements')],
