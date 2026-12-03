@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-03",
- "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge; beginnt auf einer Seite ein neuer Beitrag, entscheidet die Stellung des Namens auf der Seite; Verweise auf Anmerkungen („n.“) sind nicht übernommen. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Gesamtregister TUAT III/6 (S. 1321–1353) und Register der Ergänzungslieferung (S. 215–218) Seite für Seite am Seitenbild nachgelesen: Namen korrigiert, fehlende Einträge nachgetragen. TUAT.NF hat kein Namensregister: Personen und Gottheiten dort automatisch aus Titel und Einleitung des Beitrags gesucht (Abgleich mit den Namen aus den Registern von COS und TUAT I–III, ohne Ortsnamen und Autorennamen), Beleg „Einleitung“. COS-Registerverweise auf Seiten, auf denen zwei Beiträge zusammentreffen, wurden am Seitenbild geklärt; Datierungen in COS IV am Seitenbild aus den Einleitungen gelesen.",
+ "note": "COS I–III: Personen/Götter aus dem General Index (COS III, S. 359–403; Kennzeichnung RN/PN/DN), der Indexseite dem Text zugeordnet über die Anfangsseiten der Beiträge; beginnt auf einer Seite ein neuer Beitrag, entscheidet die Stellung des Namens auf der Seite; Verweise auf Anmerkungen („n.“) sind nicht übernommen. Datierung: erste Datumsangabe in einem datierenden Satz der Einleitung (maschinell gefunden, bitte prüfen). name_de nur bei eindeutigen deutschen Namensformen. TUAT (alte Reihe I–III): Personen/Götter aus dem Gesamtregister in TUAT III/6 (»Namen von Göttern, Geistern und Dämonen«, »Namen von Personen, Völkern und Stämmen« – das Register trennt Personen nicht von Völkern) und dem Register der Ergänzungslieferung; Indexseite dem Beitrag über die Anfangsseiten zugeordnet. TUAT.NF 1–9 haben nur ein Bibelstellenregister und Herrscherlisten, daher dort keine Personen. TUAT-Datierungen: erste Datumsangabe im Textkopf (maschinell, bitte prüfen). COS IV: Personen und Götter aus dem General Index (COS IV, S. 361–391), am Seitenbild neu gelesen; aufgenommen nur Einträge mit Zusatz (deity/goddess; king/queen/ruler; scribe, governor, mayor, „X of Y“, Briefschreiber/-empfänger, Eponym). Die Indexseiten 366–367 (Einträge zwischen etwa „Ca…“ und „Dag…“) fehlen im Scan. Gesamtregister TUAT III/6 (S. 1321–1353) und Register der Ergänzungslieferung (S. 215–218) Seite für Seite am Seitenbild nachgelesen: Namen korrigiert, fehlende Einträge nachgetragen. TUAT.NF hat kein Namensregister: Personen und Gottheiten dort automatisch aus Titel und Einleitung des Beitrags gesucht (Abgleich mit den Namen aus den Registern von COS und TUAT I–III, ohne Ortsnamen und Autorennamen), Beleg „Einleitung“. COS-Registerverweise auf Seiten, auf denen zwei Beiträge zusammentreffen, wurden am Seitenbild geklärt; Datierungen in COS IV am Seitenbild aus den Einleitungen gelesen. Biblische Namen, die das Register nur wegen eines Vergleichs in der Einleitung oder einer Anmerkung des Herausgebers nennt (z. B. „Saul und David“ bei COS 1.75), sind nicht übernommen.",
  "texts": {
   "1.1": {
    "date": "um 1291–1279 v.",
@@ -2116,11 +2116,6 @@
      "src": "COS I, S. 89, Register"
     },
     {
-     "name": "Joseph",
-     "kind": "Person",
-     "src": "COS I, S. 85, Register"
-    },
-    {
      "name": "Kagab",
      "kind": "Person",
      "src": "COS I, S. 89, Register"
@@ -3374,24 +3369,8 @@
   "1.75": {
    "persons": [
     {
-     "name": "Aaron",
-     "kind": "Person",
-     "src": "COS I, S. 193, Register"
-    },
-    {
-     "name": "David",
-     "kind": "Herrscher",
-     "name_de": "David",
-     "src": "COS I, S. 192, Register"
-    },
-    {
      "name": "Kurunta",
      "kind": "Person",
-     "src": "COS I, S. 192, Register"
-    },
-    {
-     "name": "Saul",
-     "kind": "Herrscher",
      "src": "COS I, S. 192, Register"
     },
     {
@@ -3431,11 +3410,6 @@
     {
      "name": "Sun Goddess of Arinna",
      "src": "COS I, S. 193, Register"
-    },
-    {
-     "name": "Yahweh",
-     "name_de": "JHWH",
-     "src": "COS I, S. 192, Register"
     }
    ]
   },
@@ -3960,11 +3934,6 @@
     {
      "name": "Belshazzar",
      "kind": "Herrscher",
-     "src": "COS I, S. 285, Register"
-    },
-    {
-     "name": "Daniel",
-     "kind": "Person",
      "src": "COS I, S. 285, Register"
     },
     {
@@ -4754,14 +4723,6 @@
    ]
   },
   "1.111": {
-   "persons": [
-    {
-     "name": "Moses",
-     "kind": "Person",
-     "name_de": "Mose",
-     "src": "COS I, S. 391, Register"
-    }
-   ],
    "deities": [
     {
      "name": "Anshar",
@@ -4842,11 +4803,6 @@
     {
      "name": "Usmu",
      "src": "COS I, S. 399, Register"
-    },
-    {
-     "name": "Yahweh",
-     "name_de": "JHWH",
-     "src": "COS I, S. 391, Register"
     }
    ]
   },
@@ -5483,11 +5439,6 @@
    "date_orig": "14th century BCE",
    "date_src": "COS I, S. 449, Einleitung",
    "persons": [
-    {
-     "name": "Adam",
-     "kind": "Person",
-     "src": "COS I, S. 449, Register"
-    },
     {
      "name": "Adapa",
      "kind": "Person",
@@ -7922,11 +7873,6 @@
    "date_orig": "around 1900-1800 BCE",
    "date_src": "COS I, S. 569, Einleitung",
    "persons": [
-    {
-     "name": "Noah",
-     "kind": "Person",
-     "src": "COS I, S. 569, Register"
-    },
     {
      "name": "Ziusudra",
      "kind": "Herrscher",
@@ -14866,11 +14812,6 @@
      "src": "COS III, S. 116, Register"
     },
     {
-     "name": "Esther",
-     "kind": "Person (weibl.)",
-     "src": "COS III, S. 117, Register"
-    },
-    {
      "name": "Hananiah",
      "kind": "Person",
      "src": "COS III, S. 116, Register"
@@ -14885,11 +14826,6 @@
      "name": "Mauziah",
      "kind": "Person",
      "src": "COS III, S. 116, Register"
-    },
-    {
-     "name": "Mordecai",
-     "kind": "Person",
-     "src": "COS III, S. 117, Register"
     },
     {
      "name": "Nathan",
@@ -17040,11 +16976,6 @@
   "3.123": {
    "persons": [
     {
-     "name": "Abraham, Abram",
-     "kind": "Person",
-     "src": "COS III, S. 271, Register"
-    },
-    {
      "name": "Akkaiti",
      "kind": "Person (weibl.)",
      "src": "COS III, S. 272, Register"
@@ -17078,11 +17009,6 @@
      "name": "Samas-usur",
      "kind": "Person",
      "src": "COS III, S. 272, Register"
-    },
-    {
-     "name": "Sarah",
-     "kind": "Person (weibl.)",
-     "src": "COS III, S. 271, Register"
     },
     {
      "name": "Silla",
@@ -62279,12 +62205,6 @@
      "name": "Hiram",
      "kind": "Herrscher",
      "name_de": "Hiram",
-     "src": "COS III, S. 249, Register"
-    },
-    {
-     "name": "Solomon",
-     "kind": "Herrscher",
-     "name_de": "Salomo",
      "src": "COS III, S. 249, Register"
     },
     {
