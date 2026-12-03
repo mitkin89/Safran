@@ -256,7 +256,7 @@ function create(host) {
     return `${bib} – COS ${m.e[2]} (${d[0]}), ${where(m.e).replace(/ · /g, ', ')}${d[3] ? '; ANET ' + d[3] : ''}${tuRefs(m.e[2]).map(([t]) => '; ' + tuWhere(t)).join('')}`;
   }
   const head = (m, cp) => `<span class="anS2">${esc(kwT(m.e[7]))}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(m.e[8]))}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
-  const docLine = (id) => { const d = docOf(id); return `<b>COS ${esc(id)}</b> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
+  const docLine = (id) => { const d = docOf(id); return `<a class="anCos" data-cos="${esc(id)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(id)}</b></a> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
   // Datierung, Personen, Gottheiten aus Einleitung/Register der Bände (anet-context.js); full = alle Namen, sonst gekürzt
   const ctxOf = (kind, id) => window.ANET_CTX?.[kind]?.[id] || null;
   const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
