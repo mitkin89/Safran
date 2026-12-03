@@ -14400,6 +14400,20 @@
    ],
    "bytes": 80159,
    "hash": "ad2ee6e0ca1d0f30a312bfe3a910dabe5a4c5204"
+  },
+  {
+   "rel": "own/Mishnah Shekalim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Shekalim",
+   "heTitle": "משנה שקלים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Moed"
+   ],
+   "bytes": 55555,
+   "hash": "fd213cbf28a413cfc7baf43f45e8c9d8f64ecb75"
   }
  ]
 }

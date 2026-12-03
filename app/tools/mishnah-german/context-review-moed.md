@@ -1,5 +1,7 @@
 # Kontextprüfung Seder Moed
 
+Dieser Bericht dokumentiert die Kontextprüfung vom 2. Dezember. Die anschließende [Wortprüfung für beide deutschen Ausgaben](word-review-moed.md) führt auch die später hinzugekommenen 52 Goldschmidt-Abschnitte in Schekalim auf.
+
 Abgeschlossen am 2. Dezember 2026 durch Codex. **Alle zwölf Traktate: 1.267/1.267 vorhandene deutsche Quellabschnitte, 90.013 deutsche Wörter, 35.414 Wort-/Idiomgruppen**. Davon 681 Quellabschnitte aus *Mischnajot mit deutscher Übersetzung und Erklärung* und 586 aus den vorhandenen Goldschmidt-Mischna-Auszügen. Die interne Kennung `hoffmann` bezeichnet die ganze Mischnajot-Ausgabe, keine alleinige Autorschaft.
 
 | Traktat | Deutsche Quellabschnitte | Deutsche Wörter | Wörter in unsicheren Gruppen |

@@ -44,7 +44,7 @@ test('All 63 tractates retain German wording, source hashes and valid Kaufmann a
    }
   }
  }
- assert.equal(gold,47);assert.equal(units,6999);assert(reviewed>10);
+ assert.equal(gold,48);assert.equal(units,7051);assert(reviewed>10);
 });
 test('Changed or unavailable local German text never inherits the saved word links',async()=>{
  const title='Mishnah Berakhot',version={rel:'own/test.json',versionTitle:'German source',textHash:'expected',units:{}};
@@ -180,9 +180,12 @@ test('standalone German punctuation stays inline without an addition or uncertai
  assert.deepEqual(groups.map(g=>g.de),unit.groups.map(g=>g.de));assert.deepEqual(groups[1].he,[]);assert.deepEqual(groups[1].displayHe,[0]);assert.equal(JSON.stringify(unit),saved);
 });
 
-test('The 598 Sefaria Goldschmidt imports retain their exact editions, source texts and projected groups',()=>{
- const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-zeraim-import.json'),'utf8'));
- const titles=require('./fixtures/mishnah-german-sedarim.cjs')[1].titles.filter(title=>title!=='Mishnah Berakhot');
+const importScopes=[
+ {seder:'zeraim',titles:require('./fixtures/mishnah-german-sedarim.cjs')[1].titles.filter(title=>title!=='Mishnah Berakhot'),sections:598},
+ {seder:'moed',titles:['Mishnah Shekalim'],sections:52}
+];
+for(const {seder,titles,sections}of importScopes)test('The '+sections+' '+seder+' Sefaria Goldschmidt imports retain their exact editions, source texts and projected groups',()=>{
+ const records=JSON.parse(fs.readFileSync(path.join(ROOT,'tools/mishnah-german/goldschmidt-'+seder+'-import.json'),'utf8'));
  assert.deepEqual(records.map(x=>x.title),titles);
  let units=0;
  for(const source of records){
@@ -195,6 +198,15 @@ test('The 598 Sefaria Goldschmidt imports retain their exact editions, source te
   assert.equal(doc.sourceApi,source.sourceApi);assert.equal(doc.retrieved,source.retrieved);
   assert.equal(crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex'),source.textSha256);
   assert.equal(version.textHash,source.textSha256);assert.equal(Object.keys(version.units).length,source.units);
+  if(seder==='moed'){
+   assert.equal(source.textSha256,'db773f4cbcb2b6c1c031a17d5d50c000ce0f30cc85022aa7600562026b6a7765');
+   const original=doc.text.flat();
+   assert.equal(original.length,52);
+   assert.equal(original.join('').match(/class="footnote"/g).length,67);
+   assert.match(original[0],/<sup class="footnote-marker">1<\/sup><i class="footnote">Wörtl\. Šeqalim,/);
+   assert(!version.units['1:1'].text.includes('Wörtl. Šeqalim'),'footnotes stay in their German source HTML');
+   assert.equal(Object.values(version.units).reduce((n,u)=>n+u.text.split(/\s+/).length,0),3945);
+  }
   const parts=new Map(),targets=new Set([...Object.keys(version.units),...Object.keys(book.crossUnitSources||{})]);
   for(const ref of targets){
    const projected=M.project(version,ref,book.crossUnitSources);
@@ -214,7 +226,7 @@ test('The 598 Sefaria Goldschmidt imports retain their exact editions, source te
    units++;
   }
  }
- assert.equal(units,598);
+ assert.equal(units,sections);
 });
 
 test('Berakhot word reviews bind both editions and every projected finding to their sources',()=>{
@@ -240,7 +252,7 @@ test('Berakhot word reviews bind both editions and every projected finding to th
   }
   for(const ref of new Set([r.ref,...Object.keys(r.crossUnitSources||{})]))assert(M.project(v,ref,book.crossUnitSources).wordReviewed);
  }
- const contextOnly=loadBook('Mishnah Shabbat').versions.hoffmann;
+ const contextOnly=loadBook('Mishnah Ketubot').versions.hoffmann;
  assert(contextOnly.units['1:1'].contextReview);assert(!contextOnly.units['1:1'].wordReview);
  assert.equal(M.project(contextOnly,'1:1').wordReviewed,false);
 });

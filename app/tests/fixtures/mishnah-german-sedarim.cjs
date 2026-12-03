@@ -37,8 +37,9 @@ module.exports={
       "Mishnah Moed Katan",
       "Mishnah Chagigah"
     ],
-    "units": 1267,
-    "words": 90013,
+    "wordReviewed": true,
+    "units": 1319,
+    "words": 93958,
     "chapters": 88
   },
   "3": {

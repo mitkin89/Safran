@@ -84,6 +84,17 @@ module.exports=async({js,waitFor,book,win})=>{
     assert(finding.includes('Goldschmidt')&&finding.toUpperCase().includes('UNREINEM')&&finding.includes('das Reine'),'Goldschmidt changes the direction of the purity rule');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
+   if(title==='Mishnah Moed Katan'&&c===2){
+    const row='.mgi-grid[data-mgi-ref="3:9"]';
+    const hanukkah=row+' .mgi-piece[data-mgi-version="goldschmidt"][data-mgi-he="2"][data-mgi-origin-ref="3:8"]';
+    assert(await js(`{const p=document.querySelector('${hanukkah}');p?.textContent.toUpperCase().includes('ḤANUKAFESTE')&&p.title.includes('Quellabschnitt 3:8 → Kaufmann 3:9')}`),'Moed Katan 3:8 projects the Hanukkah reference onto Kaufmann 3:9 word 2');
+    const word=row+' [data-vocalized-word="3:9|5"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Moed Katan 3:9 word card');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    await waitFor("document.querySelector('#mishnahMorphPopup .mhm-interlinear [data-mgi-kind=uncertain]')",'foreign-source negative reading in Moed Katan 3:9');
+    assert(await js("[...document.querySelectorAll('#mishnahMorphPopup .mhm-interlinear [data-mgi-kind=uncertain]')].some(i=>i.textContent.includes('Goldschmidt')&&i.textContent.includes('3:8')&&i.textContent.includes('ולא')&&i.querySelector('[lang=de]')?.textContent.toUpperCase().includes('UND'))"),'word card explains Goldschmidt’s divergent conjunction under its own source number');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
    if(title==='Mishnah Yevamot'&&c===0){
     for(const [text,anchor]of [['BIS','11'],['ANS ENDE','12'],['DER WELT,','14'],['SEINES SOHNES,','19']])assert(await js(`{const g=document.querySelector('.mgi-grid[data-mgi-ref="1:1"]');[...g.querySelectorAll('.mgi-piece[data-mgi-version=goldschmidt]')].some(p=>p.textContent.toUpperCase()===${JSON.stringify(text)}&&p.dataset.mgiHe===${JSON.stringify(anchor)})}`),text+' has its own source word');
     await waitFor("document.querySelector('.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"] .mhw,.mgi-grid[data-mgi-ref=\"1:1\"] [data-vocalized-word=\"1:1|13\"].mhw')",'Hebrew cards remain available beside German text and quoted context notes');
