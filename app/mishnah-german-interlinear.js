@@ -80,7 +80,9 @@ function create(host){
   }
   return {...data,versions};
  }
- function menu(title){return !catalog(title)?'':'<div class="ilpH">'+esc('Deutsche Übersetzungen')+'</div>'+Object.entries(catalog(title).versions).map(([k,v],i)=>'<label class="ilpR" data-i="'+(i+1)+'"><input type="checkbox" value="de:'+k+'" '+(enabled.includes(k)?'checked':'')+'><span class="ilpPh" lang="de">Aa</span><span class="ilpT"><b>'+esc(v.label)+'</b><small>'+esc(v.versionTitle)+'</small></span><i class="ilpDot"></i></label>').join('')+'<p class="muted">'+esc('Prüfstatus und Kontextbefunde stehen beim jeweiligen Abschnitt. Alle deutschen Wörter stehen inline; + kennzeichnet Zusätze, ? offene Wortbezüge.')+'</p>';}
+ // Porträt des Übersetzers (Mischnajot: David Hoffmann als Herausgeber); ohne Bild bleibt das „Aa“
+ const PIC={hoffmann:'Hoffmann',goldschmidt:'Goldschmidt'},pic=k=>{const p=PIC[k]&&host.portraitOf?.(PIC[k]);return p?'<img class="vpic" src="portraits/'+encodeURIComponent(p.img)+'" alt="" title="'+esc(p.name||'')+'">':'<span class="ilpPh" lang="de">Aa</span>';};
+ function menu(title){return !catalog(title)?'':'<div class="ilpH">'+esc('Deutsche Übersetzungen')+'</div>'+Object.entries(catalog(title).versions).map(([k,v],i)=>'<label class="ilpR" data-i="'+(i+1)+'"><input type="checkbox" value="de:'+k+'" '+(enabled.includes(k)?'checked':'')+'>'+pic(k)+'<span class="ilpT"><b>'+esc(v.label)+'</b><small>'+esc(v.versionTitle)+'</small></span><i class="ilpDot"></i></label>').join('')+'<p class="muted">'+esc('Prüfstatus und Kontextbefunde stehen beim jeweiligen Abschnitt. Alle deutschen Wörter stehen inline; + kennzeichnet Zusätze, ? offene Wortbezüge.')+'</p>';}
  function choose(value,on,title){
   if(value==='all')enabled=Object.keys(catalog(title)?.versions||{});
   else if(value==='none')enabled=[];
