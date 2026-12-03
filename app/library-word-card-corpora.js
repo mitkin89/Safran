@@ -9,9 +9,9 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
  function model(){return pending||(pending=Promise.all([load('word-card-corpora.js',()=>window.WordCardCorpora),load('word-card-corpora-data.js',()=>window.WORD_CARD_CORPORA)]).then(([api,D])=>api.create(D,{GM:gm(),Forms:forms(),Morph:morph()})).catch(e=>{pending=null;throw e;}));}
  function reset(){state=null;panel.hidden=true;body.hidden=true;$('#formsPanel').classList.remove('corpus-filtered');}
  async function attach(ctx,current){reset();const marker=state={ctx,loading:true};try{const api=await model();if(state!==marker||!current())return;
-  const supplied=ctx.loadRows?await ctx.loadRows(api):ctx.rows;
+  const tanach=ctx.loadTanach?await ctx.loadTanach():null;
   if(state!==marker||!current())return;
-  const base=supplied||api.base(ctx),extra=supplied?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,rows:[...base,...extra],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
+  const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,openTanach:tanach?.open,rows:[...base,...extra],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
  }catch{if(state===marker){panel.hidden=false;panel.textContent=t('Korpusdaten konnten nicht geladen werden.');}}}
  const enabled=()=>state&&!state.loading&&(state.ctx.only||state.scope!==(state.ctx.greek?'LXX':'Tanach')||Object.keys(state.filters).length);
 
@@ -63,7 +63,18 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
   if(greekTable&&S.formIndices)body.querySelector('[data-form-refs]').innerHTML=refs(api.unique(S.formIndices.map(i=>S.table.forms[i]).filter(Boolean)));
   S.hits=hits;S.refs=refs;S.selected=selected;
  }
- panel.onclick=e=>{const s=e.target.closest('[data-corpus]'),f=e.target.closest('[data-dim]');if(!state||state.loading)return;if(e.target.closest('[data-grammar]')){state.grammar=!(state.grammar||Object.keys(state.filters).length>0);if(!state.grammar)state.filters={};render();changed();return;}if(e.target.closest('[data-features]')){state.more=!state.more;render();return;}if(s){state.scope=s.dataset.corpus;state.filters={};state.book=null;}else if(f){const k=f.dataset.dim,v=f.dataset.val;if(state.filters[k]===v)delete state.filters[k];else state.filters[k]=v;}else if(e.target.closest('[data-reset]'))state.filters={};else return;state.limit=100;state.formIndices=null;render();changed();};
+ panel.onclick=e=>{
+  if(!state||state.loading)return;
+  const scope=e.target.closest('[data-corpus]')?.dataset.corpus,facet=e.target.closest('[data-dim]');
+  if(scope==='Tanach'&&state.openTanach){state.openTanach();return;}
+  if(e.target.closest('[data-grammar]')){state.grammar=!(state.grammar||Object.keys(state.filters).length>0);if(!state.grammar)state.filters={};render();changed();return;}
+  if(e.target.closest('[data-features]')){state.more=!state.more;render();return;}
+  if(scope){state.scope=scope;state.filters={};state.book=null;}
+  else if(facet){const {dim,val}=facet.dataset;if(state.filters[dim]===val)delete state.filters[dim];else state.filters[dim]=val;}
+  else if(e.target.closest('[data-reset]'))state.filters={};
+  else return;
+  state.limit=100;state.formIndices=null;render();changed();
+ };
  body.onclick=e=>{
  const fc=e.target.closest('.wcFiltForms .fmF[data-f]');if(fc&&state?.selected){const box=body.querySelector('[data-filt-refs]'),was=fc.classList.contains('sel');body.querySelectorAll('.wcFiltForms .fmF.sel').forEach(b=>b.classList.remove('sel'));if(was){box.innerHTML='';return;}fc.classList.add('sel');box.innerHTML=state.refs(state.api.unique(state.selected.filter(r=>r.form===fc.dataset.f)));return;}
  if(e.target.closest('[data-clear]')&&state){state.filters={};state.scope=state.ctx.only||state.ctx.greek?'all':'Tanach';state.book=null;state.limit=100;state.formIndices=null;render();changed();return;}

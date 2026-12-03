@@ -116,7 +116,15 @@ module.exports=async({js,waitFor,book,win})=>{
     const corpus="#fmCorpusControls [data-corpus=Mishnah][aria-pressed=true]";
     await waitFor(`document.querySelector('${corpus}')&&!document.querySelector('#formsPanel').hidden`,'Mishnah selected in the shared word card');
     assert(await js("document.querySelector('#fmHead').textContent.includes('ארבע')&&document.querySelector('#fmHead .fmGloss').textContent==='vier'"));
-    for(const corpus of ['Mishnah','Tanach'])assert(await js(`+document.querySelector('#fmCorpusControls [data-corpus=${corpus}] small').textContent.replace(/[^0-9]/g,'')>0`),corpus+' has references for four');
+    assert.equal(await js("document.querySelector('#fmCorpusControls [data-corpus=Mishnah] small').textContent"),'368');
+    assert.equal(await js("document.querySelector('#fmCorpusControls [data-corpus=Tanach] small').textContent"),'318');
+    await js("document.querySelector('#fmCorpusControls [data-corpus=Tanach]').click()");
+    await waitFor("document.querySelector('#wcBody .wcAll small')?.textContent==='318'&&document.querySelector('#fmHead [data-wc-scope=family]')",'native Tanakh overview and root');
+    assert(await js("document.querySelector('#fmCorpusBody').hidden&&document.querySelector('#fmHead [data-lem=\"702\"]').getAttribute('aria-pressed')==='true'"));
+    assert(await js("document.querySelector('#fmHead [data-lem=\"703\"]').textContent.includes('8')"));
+    await waitFor("document.querySelector('#wcTr h4')?.textContent.includes('Wie wird das Wort übersetzt?')",'native translation statistics');
+    await js("document.querySelector('#fmBack').click()");
+    await waitFor(`document.querySelector('${corpus}')&&!document.querySelector('#fmCorpusBody').hidden`,'history returns to the Mishnah register');
     await js("document.querySelector('#fmClose').click()");
    }
    if(title==='Mishnah Challah'&&c===3){

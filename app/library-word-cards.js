@@ -21,23 +21,17 @@ window.LibraryWordCards = (() => {
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
-    const loadRows=mishnah?api=>mishnahComparisonRows(api,head):null;
-    await corpora.attach({head,greek,loadRows,only:true,restore:rest?.corpus||(mishnah?{scope:'Mishnah'}:null)},()=>token===wcToken);
+    await corpora.attach({head,greek,only:true,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah'}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
-  async function mishnahComparisonRows(api,head){
-    // Compare spellings across corpora. Each token keeps its own edition and word index.
-    const rows=api.extra(head,false),[D,lemmas]=await Promise.all([loadForms(),lazyScript('oshb-lemmas.js',()=>window.OSHB_LEMMAS)]);
-    for(const id of host.lemIdsFor(head)||[]){
-      if(window.WordCardCorpora.fold(lemmas[id][0])!==window.WordCardCorpora.fold(head))continue;
-      const mdl=window.Forms.model(D,id);
-      if(!mdl)continue;
-      for(const row of api.base({D,mdl,F:window.Forms,greek:false})){
-        for(const hit of row.hits)hit.id=id+':'+hit.id;
-        rows.push(row);
-      }
-    }
-    return rows;
+  async function tanachComparison(head){
+    const [D,lemmas]=await Promise.all([loadForms(),lazyScript('oshb-lemmas.js',()=>window.OSHB_LEMMAS)]);
+    const spelling=window.WordCardCorpora.fold(head);
+    const ids=(host.lemIdsFor(head)||[]).filter(id=>window.WordCardCorpora.fold(lemmas[id][0])===spelling);
+    // Start with the first entry in the native card's homonym list. Keep the others selectable there.
+    const [entry]=homonymEntries(D,ids);
+    if(!entry)return null;
+    return {D,mdl:entry.model,F:window.Forms,open:()=>openForms(entry.id,null,fmTab)};
   }
   async function openAramaicRoot(item,tab='card',rest){
     const lemma='arc:'+item.spelling;fmHistOpen(false,lemma,{aramaicRoot:item},tab,rest);corpora.reset();
@@ -219,9 +213,16 @@ window.LibraryWordCards = (() => {
       if(rest)fmRestBase(rest);else p.scrollTop=0;
     }catch{if(token===wcToken)host.$('#wcBody').innerHTML=host.$('#fmBody').innerHTML=`<p class="muted">${host.esc(I18N.t('SEDRA konnte nicht geladen werden.'))}</p>`;}
   }
+  function homonymEntries(D,ids){
+    const lemmas=window.OSHB_LEMMAS||{};
+    return (ids||[]).map(id=>{
+      const model=window.Forms.model(D,id);
+      return {id,lem:lemmas[id],model,total:model?.total||0};
+    }).filter(e=>e.lem&&e.total).sort((a,b)=>b.total-a.total||a.id.localeCompare(b.id));
+  }
   function fmHomonyms(D,lemma,members){
-    const LEM=window.OSHB_LEMMAS||{},ids=members?.map(member=>member.lemma)||host.lemIdsFor(LEM[lemma]?.[0]||'');
-    const entries=ids.map(id=>({id,lem:LEM[id],total:window.Forms.model(D,id)?.total||0})).filter(e=>e.lem&&e.total).sort((a,b)=>b.total-a.total||a.id.localeCompare(b.id));
+    const ids=members?.map(member=>member.lemma)||host.lemIdsFor(window.OSHB_LEMMAS?.[lemma]?.[0]||'');
+    const entries=homonymEntries(D,ids);
     if(entries.length<2)return '';
     const gl=e=>I18N.lang==='de'&&e.lem[2]?e.lem[2]:e.lem[1],dup=new Set(entries.map(gl).filter((g,i,a)=>a.indexOf(g)!==i));
     return `<span class="fmHomonyms" role="group" aria-label="${host.esc(I18N.t(members ? 'Wurzel' : 'Einträge mit denselben Konsonanten:'))}">${members?'':`<span class="fmHmLbl">${host.esc(I18N.t('Gleich geschrieben:'))}</span>`}${entries.map(e=>`<button type="button" class="wcTrHm${e.id===lemma&&!members?' on':''}" data-lem="${host.esc(e.id)}" aria-pressed="${e.id===lemma&&!members}" title="${host.esc(I18N.t('Lexikoneintrag wechseln: {} Belege im Tanach, Strong {}.',e.total,e.id))}"><bdi class="fmLemma" lang="he" dir="rtl">${host.esc(e.lem[0])}</bdi> ${host.esc(gl(e))}${dup.has(gl(e))?` <small class="fmHmId">${host.esc(e.id)}</small>`:''} <small>${e.total}</small></button>`).join('')}</span>`;
