@@ -19267,7 +19267,10 @@
      "name": "Re",
      "src": "TUAT EL, S. 140, Register"
     }
-   ]
+   ],
+   "date": "ausgehendes Neues Reich",
+   "date_orig": "aus dem ausgehenden Neuen Reich",
+   "date_src": "TUAT EL, S. 110, Einleitung"
   },
   "TUAT EL 11": {
    "date": "626–605 v.",
@@ -19887,7 +19890,10 @@
      "name": "Leto",
      "src": "TUAT EL, S. 194, Register"
     }
-   ]
+   ],
+   "date": "337 v.",
+   "date_orig": "1. Regierungsjahr des Arses, 337 v.Chr.",
+   "date_src": "TUAT EL, S. 194, Einleitung"
   },
   "TUAT EL 200": {
    "deities": [
@@ -20043,7 +20049,10 @@
      "name": "Schamasch",
      "src": "TUAT EL, S. 22, Register"
     }
-   ]
+   ],
+   "date": "Regierungszeit des Assurbanipal",
+   "date_orig": "in die Regierungszeit des Assurbanipal einzuordnen",
+   "date_src": "TUAT EL, S. 23, Einleitung"
   },
   "TUAT EL 24": {
    "persons": [
@@ -20682,7 +20691,10 @@
      "name": "Isis",
      "src": "TUAT EL, S. 94, Register"
     }
-   ]
+   ],
+   "date": "um 335–315 v.",
+   "date_orig": "um 335-315 v.Chr. (Regierungszeit des Nastasen)",
+   "date_src": "TUAT EL, S. 92, Einleitung"
   },
   "TUAT I/1 124": {
    "persons": [
@@ -20971,8 +20983,8 @@
    ]
   },
   "TUAT I/1 80": {
-   "date": "076 v.",
-   "date_orig": "076 v. Chr.",
+   "date": "1115–1076 v.",
+   "date_orig": "Regierungszeit Tiglatpilesers I. (1115-1076 v. Chr.)",
    "date_src": "TUAT I/1, S. 80, Einleitung",
    "deities": [
     {
@@ -21014,7 +21026,10 @@
      "kind": "Person/Volk (Register trennt nicht)",
      "src": "TUAT I/1, S. 111, Register"
     }
-   ]
+   ],
+   "date": "um 1600 v.",
+   "date_orig": "in den Anfängen des Alten Reichs (um 1600 v. Chr.)",
+   "date_src": "TUAT I/1, S. 96, Einleitung"
   },
   "TUAT I/2 131": {
    "persons": [
@@ -30485,7 +30500,10 @@
      "name": "Osiris",
      "src": "TUAT II/1, S. 133, Register"
     }
-   ]
+   ],
+   "date": "1281 v.",
+   "date_orig": "9. Jahr Ramses' II. (1281 v.Chr.)",
+   "date_src": "TUAT II/1, S. 132, Einleitung"
   },
   "TUAT II/1 135": {
    "deities": [
@@ -31563,7 +31581,10 @@
      "name": "Ninkununna",
      "src": "TUAT II/2, S. 164, Register"
     }
-   ]
+   ],
+   "date": "spätbabylonische Zeit",
+   "date_orig": "gehört in die spätbabylonische Zeit",
+   "date_src": "TUAT II/2, S. 165, Einleitung"
   },
   "TUAT II/2 169": {
    "deities": [
@@ -33171,7 +33192,10 @@
      "name": "Yurchim",
      "src": "TUAT II/3, S. 439, Register"
     }
-   ]
+   ],
+   "date": "um 295 v.",
+   "date_orig": "etwa um 295 v.Chr.",
+   "date_src": "TUAT II/3, S. 439, Einleitung"
   },
   "TUAT II/3 442": {
    "deities": [
@@ -34052,7 +34076,10 @@
      "name": "Sokar-Osiris",
      "src": "TUAT II/4, S. 538, Register"
     }
-   ]
+   ],
+   "date": "um 200–150 v.",
+   "date_orig": "ca. 200-150 v.Chr.",
+   "date_src": "TUAT II/4, S. 538, Einleitung"
   },
   "TUAT II/4 540": {
    "date": "71 v.",
@@ -34910,7 +34937,10 @@
      "name": "Tinnit, Angesicht Baals",
      "src": "TUAT II/4, S. 612, Register"
     }
-   ]
+   ],
+   "date": "Regierungszeit des Massinissa (um 240–148 v.)",
+   "date_orig": "aus der Regierungszeit des Königs Massinissa (ca. 240-148 v. Chr.)",
+   "date_src": "TUAT II/4, S. 606, Einleitung"
   },
   "TUAT II/4 613": {
    "persons": [
@@ -34954,7 +34984,10 @@
      "name": "Tinnit, Angesicht Baals",
      "src": "TUAT II/4, S. 614, Register"
     }
-   ]
+   ],
+   "date": "Regierungszeit des Masinissa",
+   "date_orig": "in die Regierungszeit des Masinissa",
+   "date_src": "TUAT II/4, S. 614, Einleitung"
   },
   "TUAT II/4 615": {
    "persons": [
@@ -36625,7 +36658,10 @@
      "name": "Nun",
      "src": "TUAT II/6, S. 915, Register"
     }
-   ]
+   ],
+   "date": "persisch-ptolemäische Zeit",
+   "date_orig": "persisch-ptolemäische Zeit",
+   "date_src": "TUAT II/6, S. 912, Einleitung"
   },
   "TUAT II/6 921": {
    "deities": [
@@ -45564,6 +45600,246 @@
      "src": "TUAT II/5, S. 686, Register"
     }
    ]
+  },
+  "TUAT II/2 168": {
+   "date": "altbabylonische Zeit",
+   "date_orig": "gehört vermutlich der altbabylonischen Zeit an",
+   "date_src": "TUAT II/2, S. 168, Einleitung"
+  },
+  "TUAT II/6 858": {
+   "date": "Ende des Neuen Reiches, um 1100 v.",
+   "date_orig": "aus dem Ende des Neuen Reiches, vermutlich um 1100 v. Chr.",
+   "date_src": "TUAT II/6, S. 859, Einleitung"
+  },
+  "TUAT.NF 1 44": {
+   "date": "um 1844 v.",
+   "date_orig": "etwa 1844 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 44, Einleitung"
+  },
+  "TUAT.NF 1 48": {
+   "date": "um 1802 v.",
+   "date_orig": "ca. 1802 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 48, Einleitung"
+  },
+  "TUAT.NF 1 57": {
+   "date": "um 1450–1350 v.",
+   "date_orig": "ca. 1450-1350 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 58, Einleitung"
+  },
+  "TUAT.NF 1 66": {
+   "date": "1233–1197 v.",
+   "date_orig": "Regierungszeit Tukultī-Ninurtas I. (1233-1197 v.Chr.)",
+   "date_src": "TUAT.NF 1, S. 66, Einleitung"
+  },
+  "TUAT.NF 1 69": {
+   "date": "um 1190 v.",
+   "date_orig": "etwa 1190 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 69, Einleitung"
+  },
+  "TUAT.NF 1 97": {
+   "date": "543 v.",
+   "date_orig": "aus dem Jahr 543 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 98, Einleitung"
+  },
+  "TUAT.NF 1 104": {
+   "date": "um 275 v.",
+   "date_orig": "in die Jahre um 275 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 104, Einleitung"
+  },
+  "TUAT.NF 1 106": {
+   "date": "611 v.",
+   "date_orig": "aus dem Jahr 611 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 106, Einleitung"
+  },
+  "TUAT.NF 1 163": {
+   "date": "spätes Neues Reich",
+   "date_orig": "Periode des späten Neuen Reiches",
+   "date_src": "TUAT.NF 1, S. 163, Einleitung"
+  },
+  "TUAT.NF 1 223": {
+   "date": "um 685 v.",
+   "date_orig": "vielleicht in die Zeit um 685 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 223, Einleitung"
+  },
+  "TUAT.NF 1 319": {
+   "date": "um 135 v.",
+   "date_orig": "um 135 v.Chr.",
+   "date_src": "TUAT.NF 1, S. 320, Einleitung"
+  },
+  "TUAT.NF 1 336": {
+   "date": "Regierungszeit des Ptolemaios VI.",
+   "date_orig": "aus der Regierungszeit des Ptolemaios VI.",
+   "date_src": "TUAT.NF 1, S. 336, Einleitung"
+  },
+  "TUAT.NF 2 97": {
+   "date": "mittelhethitische Zeit",
+   "date_orig": "in der Kanzleischrift der mittelhethitischen Zeit niedergeschrieben",
+   "date_src": "TUAT.NF 2, S. 98, Einleitung"
+  },
+  "TUAT.NF 2 221": {
+   "date": "1290–1279/78 v.",
+   "date_orig": "Datierung unter Sethos I. (Regierungszeit 1290-1279/78 v.Chr.)",
+   "date_src": "TUAT.NF 2, S. 221, Einleitung"
+  },
+  "TUAT.NF 2 308": {
+   "date": "um 750 v.",
+   "date_orig": "um 750 v.Chr.",
+   "date_src": "TUAT.NF 2, S. 309, Einleitung"
+  },
+  "TUAT.NF 2 312": {
+   "date": "um 700 v.",
+   "date_orig": "paläographisch um 700 v.Chr.",
+   "date_src": "TUAT.NF 2, S. 312, Einleitung"
+  },
+  "TUAT.NF 2 314": {
+   "date": "um 600 v.",
+   "date_orig": "paläographisch um 600 v.Chr.",
+   "date_src": "TUAT.NF 2, S. 314, Einleitung"
+  },
+  "TUAT.NF 3 107": {
+   "date": "1233 v.",
+   "date_orig": "Jahr 1 von Tukultī-Ninurta I. (1233 v.Chr.)",
+   "date_src": "TUAT.NF 3, S. 107, Einleitung"
+  },
+  "TUAT.NF 3 167": {
+   "date": "um 535/534 v.",
+   "date_orig": "um 535/534 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 168, Einleitung"
+  },
+  "TUAT.NF 3 169": {
+   "date": "498 v.",
+   "date_orig": "498 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 169, Einleitung"
+  },
+  "TUAT.NF 3 170": {
+   "date": "368 v.",
+   "date_orig": "368 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 170, Einleitung"
+  },
+  "TUAT.NF 3 307": {
+   "date": "Ramessidenzeit (um 1292–1070 v.)",
+   "date_orig": "Ramessidenzeit (ca. 1292-1070 v.Chr.)",
+   "date_src": "TUAT.NF 3, S. 307, Einleitung"
+  },
+  "TUAT.NF 3 344": {
+   "date": "ptolemäische Zeit",
+   "date_orig": "aus ptolemäischer Zeit",
+   "date_src": "TUAT.NF 3, S. 344, Einleitung"
+  },
+  "TUAT.NF 3 346": {
+   "date": "502 v.",
+   "date_orig": "25.6.-24.7.502 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 347, Einleitung"
+  },
+  "TUAT.NF 3 360": {
+   "date": "vor 410 v.",
+   "date_orig": "aus der Zeit vor 410 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 361, Einleitung"
+  },
+  "TUAT.NF 3 408": {
+   "date": "240 v.",
+   "date_orig": "Frühjahr 240 v.Chr.",
+   "date_src": "TUAT.NF 3, S. 408, Einleitung"
+  },
+  "TUAT.NF 4 29": {
+   "date": "Regierungszeit des Samsuiluna",
+   "date_orig": "wahrscheinlich in die Regierungszeit des Königs Samsuiluna",
+   "date_src": "TUAT.NF 4, S. 30, Einleitung"
+  },
+  "TUAT.NF 4 96": {
+   "date": "mittelassyrische Zeit",
+   "date_orig": "aus mittelassyrischer Zeit",
+   "date_src": "TUAT.NF 4, S. 96, Einleitung"
+  },
+  "TUAT.NF 5 46": {
+   "date": "um 1300 v.",
+   "date_orig": "um das Jahr 1300 v.Chr.",
+   "date_src": "TUAT.NF 5, S. 46, Einleitung"
+  },
+  "TUAT.NF 5 128": {
+   "date": "neuassyrische Zeit",
+   "date_orig": "aus neuassyrischer Zeit",
+   "date_src": "TUAT.NF 5, S. 128, Einleitung"
+  },
+  "TUAT.NF 5 184": {
+   "date": "mittelhethitische Zeit",
+   "date_orig": "mittelhethitische Zeit",
+   "date_src": "TUAT.NF 5, S. 184, Einleitung"
+  },
+  "TUAT.NF 5 315": {
+   "date": "265 v.",
+   "date_orig": "22. Juli 265 v.Chr.",
+   "date_src": "TUAT.NF 5, S. 315, Einleitung"
+  },
+  "TUAT.NF 5 322": {
+   "date": "261/260 v.",
+   "date_orig": "Winter 261/60 v.Chr.",
+   "date_src": "TUAT.NF 5, S. 322, Einleitung"
+  },
+  "TUAT.NF 6 130": {
+   "date": "vorptolemäische Zeit",
+   "date_orig": "vorptolemäische Zeit (erste Perserherrschaft?)",
+   "date_src": "TUAT.NF 6, S. 130, Einleitung"
+  },
+  "TUAT.NF 7 47": {
+   "date": "altbabylonische Zeit",
+   "date_orig": "vielleicht schon in altbabylonischer Zeit entstanden",
+   "date_src": "TUAT.NF 7, S. 47, Einleitung"
+  },
+  "TUAT.NF 7 63": {
+   "date": "mittelbabylonische Zeit",
+   "date_orig": "in die mittelbabylonische Zeit zu datieren",
+   "date_src": "TUAT.NF 7, S. 63, Einleitung"
+  },
+  "TUAT.NF 7 94": {
+   "date": "281–261 v.",
+   "date_orig": "Antiochos I. Soter (281-261 v.Chr.)",
+   "date_src": "TUAT.NF 7, S. 95, Einleitung"
+  },
+  "TUAT.NF 8 3": {
+   "date": "Ur III-Zeit (2111–2003 v.)",
+   "date_orig": "der Ur III-Zeit (2111-2003 v.Chr.) zugeschrieben",
+   "date_src": "TUAT.NF 8, S. 3, Einleitung"
+  },
+  "TUAT.NF 8 328": {
+   "date": "Ende des Neuen Reiches oder Anfang der Spätzeit",
+   "date_orig": "Anfang der Spätzeit (21.-22. Dynastie) oder ganz am Ende des Neuen Reiches",
+   "date_src": "TUAT.NF 8, S. 328, Einleitung"
+  },
+  "TUAT.NF 8 475": {
+   "date": "hellenistische Zeit",
+   "date_orig": "in die hellenistische Zeit",
+   "date_src": "TUAT.NF 8, S. 475, Einleitung"
+  },
+  "TUAT.NF 9 8": {
+   "date": "altbabylonische Zeit",
+   "date_orig": "entstand zuerst ... in altbabylonischer Zeit",
+   "date_src": "TUAT.NF 9, S. 8, Einleitung"
+  },
+  "TUAT.NF 9 84": {
+   "date": "um 1500 v.",
+   "date_orig": "auf etwa 1500 v.Chr. datiert",
+   "date_src": "TUAT.NF 9, S. 84, Einleitung"
+  },
+  "TUAT.NF 9 107": {
+   "date": "673 oder 672 v.",
+   "date_orig": "19.12.673 oder 19.2.672 v.Chr.",
+   "date_src": "TUAT.NF 9, S. 108, Einleitung"
+  },
+  "TUAT.NF 9 109": {
+   "date": "669 v.",
+   "date_orig": "9.2.669 v.Chr.",
+   "date_src": "TUAT.NF 9, S. 110, Einleitung"
+  },
+  "TUAT.NF 9 151": {
+   "date": "691 v.",
+   "date_orig": "das Jahr 691 v.Chr.",
+   "date_src": "TUAT.NF 9, S. 152, Einleitung"
+  },
+  "TUAT.NF 9 216": {
+   "date": "Ende der althethitischen Zeit",
+   "date_orig": "am Ende der althethitischen Zeit entstanden",
+   "date_src": "TUAT.NF 9, S. 216, Einleitung"
   }
  }
 }

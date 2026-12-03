@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null), script('anet-context.js', () => window.ANET_CTX).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -187,14 +187,14 @@ function create(host) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
     return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
-      + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
+      + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ctxHtml('t', id)}${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // COS-Text als Katalogeintrag: Nummer, Titel, Sprache, Zahl der Bibelstellen, deutsche Fassung in TUAT
   function cosItem(c) {
     const d = docOf(c), n = (revIndex().get(c) || []).length;
     const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
     return `<div class="anE cosE" data-cos-ids="${esc(c)}"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(d[0])}</span> ${siteButtons([c])}</div>`
-      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div></div>`;
+      + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div>${ctxHtml('c', c)}</div>`;
   }
   // Rückindex COS-Nummer → Bibelstellen (für „Alle Bibelstellen zu COS …“)
   let rev = null;
@@ -204,7 +204,7 @@ function create(host) {
   function renderCosRefs(cos) {
     const d = docOf(cos), xs = revIndex().get(cos) || [];
     $('#anTitle').textContent = `COS ${cos}`; $('#anWhole').hidden = true;
-    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${siteButtons([cos])}${tuLine(cos)}`
+    $('#anBody').innerHTML = backHtml() + `<div class="anT"><b>COS ${esc(cos)}</b> <span class="anDoc">${esc(d[0])}</span> <small class="muted">${esc(langName(d[1]))}</small></div>${siteButtons([cos])}${ctxHtml('c', cos, true)}${tuLine(cos)}`
       + `<p class="muted anSum">${esc(I18N.t('{} Bibelstellen', xs.length))}</p>`
       + xs.map(([key, e]) => `<div class="anE" data-cos-id="${esc(cos)}"><div class="anH nov"><span><a class="anBib" data-key="${esc(key)}" data-v="${e[0]}" title="${esc(I18N.t('Stelle öffnen'))}">${esc(refLabel(key, e))}</a> <span class="anS2">${esc(kwT(e[7]))}</span>${e[8] ? ` <span class="anA">${esc(kindT(e[8]))}</span>` : ''}</span></div><div class="anW muted">${whereHtml(e)}</div></div>`).join('');
   }
@@ -257,18 +257,27 @@ function create(host) {
   }
   const head = (m, cp) => `<span class="anS2">${esc(kwT(m.e[7]))}</span>${m.e[8] ? ` <button type="button" class="anA${art === m.e[8] ? ' on' : ''}" data-art="${esc(m.e[8])}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(m.e[8]))}</button>` : ''}${cp ? ` <button type="button" class="anCp" data-cp="${esc(cp)}" title="${esc(I18N.t('Fundstelle als Zitat kopieren'))}">⧉</button>` : ''}`;
   const docLine = (id) => { const d = docOf(id); return `<b>COS ${esc(id)}</b> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
+  // Datierung, Personen, Gottheiten aus Einleitung/Register der Bände (anet-context.js); full = alle Namen, sonst gekürzt
+  const ctxOf = (kind, id) => window.ANET_CTX?.[kind]?.[id] || null;
+  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
+  function ctxHtml(kind, id, full = false) {
+    const r = ctxOf(kind, id); if (!r) return '';
+    const list = (xs, label) => { if (!xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', r[4] + ', ' + I18N.t('Register')))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
+    const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}')].filter(Boolean);
+    return parts.length ? `<div class="anW muted anCtx">${parts.join(' · ')}</div>` : '';
+  }
   const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
   // Ein Eintrag (nach Vers): Vers | Stichwort, Art, Kopieren · COS-Text · Fundstelle · deutsch
   function itemM(m, { verse = true, key = '' } = {}) {
     const an = anetHtml(m.e[2]);
     return `<div class="anE${verse ? '' : ' nv'}" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs">${vsHtml(m.vs)}</span>` : ''}<span>${head(m, key ? cite(key, m) : '')}</span></div>`
-      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
+      + `<div class="anT">${docLine(m.e[2])} ${siteButtons([m.e[2]])}</div><div class="anW muted">${[whereShort(m.e), an, ctxDate('c', m.e[2]), tuLine(m.e[2], true)].filter(Boolean).join(' · ')}</div></div>`;
   }
   const item = (e, o = {}) => itemM({ e, vs: [[e[0], e[1]]] }, o); // für den Überblick
   // Nach Text: Kopf je COS-Text, darunter seine Verse
   function groupHtml(ms, key) {
     const by = new Map(); for (const m of ms) (by.get(m.e[2]) || by.set(m.e[2], []).get(m.e[2])).push(m);
-    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${tuLine(id)}`
+    return [...by].map(([id, xs]) => { const an = anetHtml(id); return `<div class="anG" data-cos-id="${esc(id)}"><div class="anT anGH">${docLine(id)} ${siteButtons([id])}${an ? ` <span class="muted">· ${an}</span>` : ''}</div>${ctxHtml('c', id)}${tuLine(id)}`
       + xs.map(m => `<div class="anE anSub" data-cos-id="${esc(m.e[2])}" data-vs="${vsAttr(m.vs)}"><div class="anH"><span class="anVs">${vsHtml(m.vs)}</span><span>${head(m, cite(key, m))}</span></div><div class="anW muted">${whereHtml(m.e)}</div></div>`).join('') + '</div>'; }).join('');
   }
   const LEGEND = () => `<div class="anLeg muted">${[
