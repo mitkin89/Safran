@@ -1141,6 +1141,7 @@
   // reader-module:word-cards
   const wordCardsUI = window.LibraryWordCards.create({
     concordanceCoverageHtml,
+    syntaxSection: context => wordPopupUI.syntaxSection(context),
     openCorpusRef(hit,mode){
       const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version));
       if(!entry)return;

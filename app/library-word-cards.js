@@ -247,6 +247,10 @@ window.LibraryWordCards = (() => {
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
+    // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
+    info?.syntax?.then(context => {
+      if (!family && context && token === wcToken) card.prepend(host.syntaxSection(context));
+    });
     fmTrInit(token);
     p.scrollTop = 0;
     if (rest) fmRestBase(rest);
