@@ -76,3 +76,5 @@ SAFRAN_SMOKE_INSCRIPTIONS=1 ../node_modules/.bin/electron --no-sandbox --ozone-p
 
 
 CIIP VI (2026): Teil 1–2 (Negev) als `negev1.txt`, Teil 3 (neue Nummern 9109–9992 zu allen Regionen) als `negev2main.txt`; Teil 4 (Addenda zu CIIP I–V) nennt keine Stellen und wird nicht eingelesen. Die Ortseinleitungen beginnen dort mitten auf der Seite mit „XIII. Birsama (…)“ und werden daran erkannt. Rabbinische Stellen gibt es im Negev kaum; die Mischna-Stellen in römischer Zählung bei CIIP 9155 und 9221 sind von Hand ergänzt.
+
+IJO III (Noy/Bloedhorn 2004) als `ijo3.txt`: Einträge „Syr72.“, „Cyp8.“, „App23.“ (Sigle in `sig`), Orte aus den Zeilen mit „TAVO-Karte“; Bibelstellen mit Punkt („Dt 33.26“) werden für AutoRef umgesetzt. Die wenigen rabbinischen Stellen stehen in Anmerkungen am Seitenende; zwei davon gehören zu einem anderen Eintrag als dem, unter dem sie auf der Seite stehen, und sind von Hand umgehängt.

@@ -7827,6 +7827,605 @@
    "k_en": "What was eaten at Masada – plants as food and as fodder according to the Mishnah",
    "a": "rabbinic"
   },
+  "IJO III Syr1": {
+   "c": "IJO",
+   "n": 1,
+   "vol": "III",
+   "site": "Tyre (Tyros, Sur)",
+   "site_en": "Tyre (Tyros, Sur)",
+   "t": "Epitaph of Theodorus",
+   "t_en": "Epitaph of Theodorus",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr1",
+   "k": "Tyros bei Josephus (Contra Apionem)",
+   "k_en": "Tyre in Josephus (Against Apion)",
+   "a": "history",
+   "g": [
+    35.196,
+    33.271
+   ]
+  },
+  "IJO III Syr4": {
+   "c": "IJO",
+   "n": 4,
+   "vol": "III",
+   "site": "Tyre (Tyros, Sur)",
+   "site_en": "Tyre (Tyros, Sur)",
+   "t": "Samaritan amulet with biblical texts",
+   "t_en": "Samaritan amulet with biblical texts",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr4",
+   "k": "Samaritanisches Amulett: „Steh auf, Herr“ und Gott Jeschuruns",
+   "k_en": "Samaritan amulet: “Rise up, O Lord” and the God of Jeshurun",
+   "a": "magic",
+   "g": [
+    35.196,
+    33.271
+   ]
+  },
+  "IJO III Einl. Sidon (Saida)": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "III",
+   "site": "Sidon (Saida)",
+   "t": "Introduction",
+   "t_en": "Introduction",
+   "site_en": "Sidon (Saida)",
+   "k": "Juden in Sidon: Josephus, Neues Testament, Schimʿon bar Jochai lebte dort (bNid 52b)",
+   "k_en": "Jews in Sidon: Josephus, New Testament, Simeon bar Yohai lived there (bNid 52b)",
+   "a": "rabbinic",
+   "g": [
+    35.372,
+    33.561
+   ],
+   "x": [
+    "CIJ 715",
+    "CIJ 877",
+    "CIJ 1430",
+    "JIGRE 7"
+   ]
+  },
+  "IJO III Syr13": {
+   "c": "IJO",
+   "n": 13,
+   "vol": "III",
+   "site": "Sidon (Saida)",
+   "site_en": "Sidon (Saida)",
+   "t": "Inscription on column base",
+   "t_en": "Inscription on column base",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr13",
+   "k": "Bibelvers auf einer Säulenbasis",
+   "k_en": "Biblical verse on a column base",
+   "a": "quote",
+   "g": [
+    35.372,
+    33.561
+   ]
+  },
+  "IJO III Syr14": {
+   "c": "IJO",
+   "n": 14,
+   "vol": "III",
+   "site": "Sidon (Saida)",
+   "site_en": "Sidon (Saida)",
+   "t": "Stamp of Joseph",
+   "t_en": "Stamp of Joseph",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr14",
+   "k": "Stempel des Josef – Erkennungszeichen auf Kleidern nach der Mischna (mBM 2,5)",
+   "k_en": "Stamp of Joseph – identification marks on garments according to the Mishnah (mBM 2:5)",
+   "a": "rabbinic",
+   "g": [
+    35.372,
+    33.561
+   ]
+  },
+  "IJO III Einl. Philippopolis (Sahba)": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "III",
+   "site": "Philippopolis (Sahba)",
+   "t": "Introduction",
+   "t_en": "Introduction",
+   "site_en": "Philippopolis (Sahba)",
+   "k": "Trachonitis und Batanäa unter Herodes (Josephus)",
+   "k_en": "Trachonitis and Batanaea under Herod (Josephus)",
+   "a": "place",
+   "g": [
+    36.63,
+    32.85
+   ]
+  },
+  "IJO III Syr41": {
+   "c": "IJO",
+   "n": 41,
+   "vol": "III",
+   "site": "Admedera (ad-Dumair)",
+   "site_en": "Admedera (ad-Dumair)",
+   "t": "Inscription of Tanbum and Samuel",
+   "t_en": "Inscription of Tanbum and Samuel",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr41",
+   "k": "Schma in der Inschrift von Tanḥum und Samuel",
+   "k_en": "Shema in the inscription of Tanhum and Samuel",
+   "a": "motif",
+   "g": [
+    36.69,
+    33.64
+   ]
+  },
+  "IJO III Syr42": {
+   "c": "IJO",
+   "n": 42,
+   "vol": "III",
+   "site": "Damascus",
+   "site_en": "Damascus",
+   "t": "Samaritan amulet with biblical texts",
+   "t_en": "Samaritan amulet with biblical texts",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr42",
+   "k": "Samaritanisches Amulett mit Bibelversen (Schma, Kriegsheld, Gott Jeschuruns)",
+   "k_en": "Samaritan amulet with biblical verses (Shema, man of war, God of Jeshurun)",
+   "a": "magic",
+   "g": [
+    36.306,
+    33.511
+   ]
+  },
+  "IJO III Syr43": {
+   "c": "IJO",
+   "n": 43,
+   "vol": "III",
+   "site": "Concordia, Italy",
+   "site_en": "Concordia, Italy",
+   "t": "Sarcophagus of Flavia Optata (Concordia, Italy)",
+   "t_en": "Sarcophagus of Flavia Optata (Concordia, Italy)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr43",
+   "k": "Emesener Königshaus und Herodianer (Josephus)",
+   "k_en": "Emesene royal house and the Herodians (Josephus)",
+   "a": "history",
+   "g": [
+    12.84,
+    45.75
+   ]
+  },
+  "IJO III Einl. Palmyra (Tadmor)": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "t": "Introduction",
+   "t_en": "Introduction",
+   "site_en": "Palmyra (Tadmor)",
+   "k": "„Mirjam aus Tarmod“ – Juden in Palmyra nach der Mischna (mNaz 6,11)",
+   "k_en": "“Miriam of Tarmod” – Jews at Palmyra according to the Mishnah (mNaz 6:11)",
+   "a": "quote",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr44": {
+   "c": "IJO",
+   "n": 44,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Biblical text from ? doorway (Dt 6.4-9)",
+   "t_en": "Biblical text from ? doorway (Dt 6.4-9)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr44",
+   "k": "Schma und Segensverse am Türrahmen (Mesusa-Texte)",
+   "k_en": "Shema and blessing verses on a doorway (mezuzah texts)",
+   "a": "motif",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr45": {
+   "c": "IJO",
+   "n": 45,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Biblical text from a doorway (Dt 7.14)",
+   "t_en": "Biblical text from a doorway (Dt 7.14)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr45",
+   "k": "Segensvers aus Deuteronomium am Türrahmen",
+   "k_en": "Blessing verse from Deuteronomy on a doorway",
+   "a": "motif",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr46": {
+   "c": "IJO",
+   "n": 46,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Biblical text from a doorway (Dt 7.15)",
+   "t_en": "Biblical text from a doorway (Dt 7.15)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr46",
+   "k": "„Der Herr wird jede Krankheit von dir nehmen“ am Türrahmen",
+   "k_en": "“The Lord will take away all sickness from you” on a doorway",
+   "a": "quote",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr47": {
+   "c": "IJO",
+   "n": 47,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Biblical text from a doorway (Dt 28.5)",
+   "t_en": "Biblical text from a doorway (Dt 28.5)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr47",
+   "k": "„Gesegnet dein Korb“ (Dtn 28,5) am Türrahmen",
+   "k_en": "“Blessed be your basket” (Deut 28:5) on a doorway",
+   "a": "quote",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr48": {
+   "c": "IJO",
+   "n": 48,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Graffito from Temple of Bel",
+   "t_en": "Graffito from Temple of Bel",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr48",
+   "k": "Tadmor in der Bibel – Salomo baute Tadmor (2 Chr 8,4)",
+   "k_en": "Tadmor in the Bible – Solomon built Tadmor (2 Chr 8:4)",
+   "a": "place",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr53": {
+   "c": "IJO",
+   "n": 53,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Donation of Ilasius",
+   "t_en": "Donation of Ilasius",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr53",
+   "k": "„Der Herr behüte deinen Ausgang und Eingang“ (Ps 121)",
+   "k_en": "“The Lord shall preserve your going out and coming in” (Ps 121)",
+   "a": "quote",
+   "g": [
+    38.274,
+    34.547
+   ],
+   "x": [
+    "CIJ 722",
+    "CIJ 798",
+    "CIJ 907"
+   ]
+  },
+  "IJO III Syr54": {
+   "c": "IJO",
+   "n": 54,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Donation of Ilasius (continued)",
+   "t_en": "Donation of Ilasius (continued)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr54",
+   "k": "Stiftung mit Bibelversen (Psalmen, Jesaja)",
+   "k_en": "Donation with biblical verses (Psalms, Isaiah)",
+   "a": "quote",
+   "g": [
+    38.274,
+    34.547
+   ],
+   "x": [
+    "CIJ 754",
+    "CIJ 852",
+    "JIGRE 15"
+   ]
+  },
+  "IJO III Syr62": {
+   "c": "IJO",
+   "n": 62,
+   "vol": "III",
+   "site": "Palmyra (Tadmor)",
+   "site_en": "Palmyra (Tadmor)",
+   "t": "Donation of Ambrosia",
+   "t_en": "Donation of Ambrosia",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr62",
+   "k": "Bibelanklang in einer Stiftung",
+   "k_en": "Biblical echo in a donation",
+   "a": "motif",
+   "g": [
+    38.274,
+    34.547
+   ]
+  },
+  "IJO III Syr72": {
+   "c": "IJO",
+   "n": 72,
+   "vol": "III",
+   "site": "Jerusalem",
+   "site_en": "Jerusalem",
+   "t": "Ossuary of Ariston (Jerusalem)",
+   "t_en": "Ossuary of Ariston (Jerusalem)",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr72",
+   "k": "Ariston aus Apamea – derselbe, dessen Erstlinge die Mischna erwähnt (mḤalla 4,11)?",
+   "k_en": "Ariston of Apamea – the same whose first-fruits the Mishnah mentions (mHallah 4:11)?",
+   "a": "rabbinic",
+   "g": [
+    35.234,
+    31.777
+   ],
+   "x": [
+    "JIGRE 52"
+   ]
+  },
+  "IJO III Syr76": {
+   "c": "IJO",
+   "n": 76,
+   "vol": "III",
+   "site": "Aleppo (Beroia, Alep)",
+   "site_en": "Aleppo (Beroia, Alep)",
+   "t": "Amulet with mainly Hebrew/Aramaic text",
+   "t_en": "Amulet with mainly Hebrew/Aramaic text",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr76",
+   "k": "Amulett: Dämonin Ugrit aus dem Talmud (bPes 111a), Bibelverse",
+   "k_en": "Amulet: the demon Ugrit from the Talmud (bPes 111a), biblical verses",
+   "a": "magic",
+   "g": [
+    37.163,
+    36.199
+   ]
+  },
+  "IJO III Syr93": {
+   "c": "IJO",
+   "n": 93,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Fragment of a door jamb",
+   "t_en": "Fragment of a door jamb",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr93",
+   "k": "Türpfosten der Synagoge von Dura mit Bibelanklängen",
+   "k_en": "Doorjamb of the Dura synagogue with biblical echoes",
+   "a": "motif",
+   "g": [
+    40.73,
+    34.75
+   ]
+  },
+  "IJO III Syr96": {
+   "c": "IJO",
+   "n": 96,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Caption to painting",
+   "t_en": "Caption to painting",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr96",
+   "k": "Beischrift: Durchzug durchs Meer (Ex 14)",
+   "k_en": "Caption: crossing of the sea (Exod 14)",
+   "a": "motif",
+   "g": [
+    40.73,
+    34.75
+   ]
+  },
+  "IJO III Syr105": {
+   "c": "IJO",
+   "n": 105,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Caption to painting",
+   "t_en": "Caption to painting",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr105",
+   "k": "Beischrift: Elischa und der Sohn der Schunemiterin (2 Kön 4)",
+   "k_en": "Caption: Elisha and the Shunammite’s son (2 Kgs 4)",
+   "a": "motif",
+   "g": [
+    40.73,
+    34.75
+   ]
+  },
+  "IJO III Syr110": {
+   "c": "IJO",
+   "n": 110,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Graffito on painting",
+   "t_en": "Graffito on painting",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr110",
+   "k": "Persische Besucher in Dura – Schapur im Talmud wohlwollend dargestellt (bBM 70b)",
+   "k_en": "Persian visitors at Dura – Shapur portrayed sympathetically in the Talmud (bBM 70b)",
+   "a": "rabbinic",
+   "g": [
+    40.73,
+    34.75
+   ]
+  },
+  "IJO III Syr113": {
+   "c": "IJO",
+   "n": 113,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Dipinto on painting",
+   "t_en": "Dipinto on painting",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr113",
+   "k": "Psalmvers in einem Wandbild",
+   "k_en": "Psalm verse in a wall painting",
+   "a": "quote",
+   "g": [
+    40.73,
+    34.75
+   ],
+   "x": [
+    "CPJ 129"
+   ]
+  },
+  "IJO III Syr124": {
+   "c": "IJO",
+   "n": 124,
+   "vol": "III",
+   "site": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "site_en": "Dura-Europos (aṣ-Ṣāliḥīya)",
+   "t": "Dipinto on painting",
+   "t_en": "Dipinto on painting",
+   "date": "",
+   "date_en": "",
+   "sig": "Syr124",
+   "k": "Beischrift: Ezechiels Vision der Totengebeine (Ez 37)",
+   "k_en": "Caption: Ezekiel’s vision of the dry bones (Ezek 37)",
+   "a": "motif",
+   "g": [
+    40.73,
+    34.75
+   ]
+  },
+  "IJO III Einl. Cyprus": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "III",
+   "site": "Cyprus",
+   "t": "Introduction",
+   "t_en": "Introduction",
+   "site_en": "Cyprus",
+   "k": "Juden auf Zypern bei Josephus",
+   "k_en": "Jews in Cyprus in Josephus",
+   "a": "place",
+   "g": [
+    33,
+    35
+   ]
+  },
+  "IJO III App11": {
+   "c": "IJO",
+   "n": 2011,
+   "vol": "III",
+   "site": "Kition (Cyprus)",
+   "site_en": "Kition (Cyprus)",
+   "t": "Ossuary",
+   "t_en": "Ossuary",
+   "date": "",
+   "date_en": "",
+   "sig": "App11",
+   "k": "Biblische Namen aus Nehemia",
+   "k_en": "Biblical names from Nehemiah",
+   "a": "name",
+   "g": [
+    33,
+    35
+   ],
+   "x": [
+    "CIJ 862"
+   ]
+  },
+  "IJO III App22": {
+   "c": "IJO",
+   "n": 2022,
+   "vol": "III",
+   "site": "Kition (Cyprus)",
+   "site_en": "Kition (Cyprus)",
+   "t": "List of painters with dedication to Palmyrene gods",
+   "t_en": "List of painters with dedication to Palmyrene gods",
+   "date": "",
+   "date_en": "",
+   "sig": "App22",
+   "k": "Name Benaja",
+   "k_en": "Name Benaiah",
+   "a": "name",
+   "g": [
+    33,
+    35
+   ]
+  },
+  "IJO III App25": {
+   "c": "IJO",
+   "n": 2025,
+   "vol": "III",
+   "site": "Kition (Cyprus)",
+   "site_en": "Kition (Cyprus)",
+   "t": "Inscription with biblical text",
+   "t_en": "Inscription with biblical text",
+   "date": "",
+   "date_en": "",
+   "sig": "App25",
+   "k": "Bibeltext auf Zypern (Elischa macht das Wasser gesund, Ps 29)",
+   "k_en": "Biblical text in Cyprus (Elisha heals the water, Ps 29)",
+   "a": "motif",
+   "g": [
+    33,
+    35
+   ]
+  },
+  "IJO III Einl. Arca Libanou": {
+   "c": "IJO",
+   "intro": 1,
+   "vol": "III",
+   "site": "Arca Libanou (Arqa)",
+   "t": "Introduction",
+   "t_en": "Introduction",
+   "site_en": "Arca Libanou (Arqa)",
+   "k": "Arca, Heimat des R. Jischmael b. Satriel (bBekh 57b)",
+   "k_en": "Arca, home of R. Ishmael b. Sathriel (bBekh 57b)",
+   "a": "rabbinic",
+   "g": [
+    36.04,
+    34.53
+   ]
+  },
   "IJO II Einl. Band": {
    "c": "IJO",
    "intro": 1,
@@ -12888,6 +13487,48 @@
    299
   ],
   [
+   "Niddah 52b",
+   "IJO III Einl. Sidon (Saida)",
+   "b. Nid. 52b",
+   null
+  ],
+  [
+   "Mishnah Bava Metzia 2:5",
+   "IJO III Syr14",
+   "m. Baba Metzia 2:5",
+   null
+  ],
+  [
+   "Bekhorot 57b",
+   "IJO III Einl. Arca Libanou",
+   "b. Bek. 57b",
+   null
+  ],
+  [
+   "Mishnah Nazir 6:11",
+   "IJO III Einl. Palmyra (Tadmor)",
+   "m. Naz. 6:11",
+   null
+  ],
+  [
+   "Mishnah Challah 4:11",
+   "IJO III Syr72",
+   "m. Hallah 4:11",
+   null
+  ],
+  [
+   "Pesachim 111a",
+   "IJO III Syr76",
+   "b. Pes. 111a",
+   null
+  ],
+  [
+   "Bava Metzia 70b",
+   "IJO III Syr110",
+   "b Baba Metzia 70b",
+   null
+  ],
+  [
    "The Antiquities of the Jews 12:3:3",
    "CIIP I/1 Einl. Jerusalem",
    "Ant. 12,136",
@@ -16441,6 +17082,62 @@
    "HLE Stiebel",
    "Ant. 20.181",
    299,
+   1
+  ],
+  [
+   "Against Apion 1:13:1",
+   "IJO III Syr1",
+   "C.Ap. 1.70",
+   null,
+   1
+  ],
+  [
+   "The War of the Jews 2:18:5",
+   "IJO III Einl. Sidon (Saida)",
+   "BJ 2.479",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:9:2",
+   "IJO III Einl. Philippopolis (Sahba)",
+   "Ant. 16.285",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 17:2:1",
+   "IJO III Einl. Philippopolis (Sahba)",
+   "Ant. 17.23",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 20:7:1",
+   "IJO III Syr43",
+   "Ant.20.139",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 3:7:2",
+   "IJO III Syr48",
+   "Ant. 3.153",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 13:10:4",
+   "IJO III Einl. Cyprus",
+   "Ant. 13.284",
+   null,
+   1
+  ],
+  [
+   "The Antiquities of the Jews 16:4:5",
+   "IJO III Einl. Cyprus",
+   "Ant. 16.128",
+   null,
    1
   ],
   [
@@ -23378,6 +24075,279 @@
    "HLE Stiebel",
    "Josh 9:5",
    303,
+   1
+  ],
+  [
+   "Deuteronomy 33:26",
+   "IJO III Syr4",
+   "Dt 33:26",
+   null,
+   1
+  ],
+  [
+   "Numbers 10:35",
+   "IJO III Syr4",
+   "Num 10:35",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 2:7",
+   "IJO III Syr13",
+   "Dt 2:7",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 6:4",
+   "IJO III Syr41",
+   "Dt 6:4",
+   null,
+   1
+  ],
+  [
+   "Exodus 15:3",
+   "IJO III Syr42",
+   "Ex 15:3",
+   null,
+   1
+  ],
+  [
+   "Numbers 10:35",
+   "IJO III Syr42",
+   "Num 10:35",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 33:26",
+   "IJO III Syr42",
+   "Dt 33:26",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 6:4",
+   "IJO III Syr42",
+   "Dt 6:4",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 33:27",
+   "IJO III Syr42",
+   "Dt 33:27",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 6:4-9",
+   "IJO III Syr44",
+   "Dt 6:4-9",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 28:6",
+   "IJO III Syr44",
+   "Dt 28:6",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 11:13-21",
+   "IJO III Syr44",
+   "Dt 11:13- 21",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 7:14",
+   "IJO III Syr45",
+   "Dt 7:14",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 7:15",
+   "IJO III Syr46",
+   "Dt 7:15",
+   null,
+   1
+  ],
+  [
+   "Exodus 15:26",
+   "IJO III Syr46",
+   "Ex 15:26",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 28:5",
+   "IJO III Syr47",
+   "Dt 28:5",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 8:4",
+   "IJO III Syr48",
+   "2Chr 8:4",
+   null,
+   1
+  ],
+  [
+   "Psalms 121:8",
+   "IJO III Syr53",
+   "Ps 120:8",
+   null,
+   1
+  ],
+  [
+   "Psalms 85:9",
+   "IJO III Syr54",
+   "Ps 84:9",
+   null,
+   1
+  ],
+  [
+   "Isaiah 54:10",
+   "IJO III Syr54",
+   "Is 54:10",
+   null,
+   1
+  ],
+  [
+   "Book of Jubilees 22:9",
+   "IJO III Syr54",
+   "Jubilees 22:9",
+   null,
+   1
+  ],
+  [
+   "Judges 2:3",
+   "IJO III Syr62",
+   "Jud. 2:3",
+   null,
+   1
+  ],
+  [
+   "Jeremiah 10:10",
+   "IJO III Syr76",
+   "Jerem 10:10",
+   null,
+   1
+  ],
+  [
+   "Job 38:13",
+   "IJO III Syr76",
+   "Job 38:13",
+   null,
+   1
+  ],
+  [
+   "Aramaic Targum to Song of Songs 4:6",
+   "IJO III Syr76",
+   "Targum Cant. 4:6",
+   null,
+   1
+  ],
+  [
+   "Deuteronomy 32:24",
+   "IJO III Syr76",
+   "Dt 32:24",
+   null,
+   1
+  ],
+  [
+   "Genesis 40:8",
+   "IJO III Syr93",
+   "Gen 40:8",
+   null,
+   1
+  ],
+  [
+   "II Chronicles 2:13",
+   "IJO III Syr93",
+   "2Chr 2:13",
+   null,
+   1
+  ],
+  [
+   "Exodus 14:16",
+   "IJO III Syr96",
+   "Exod. 14:16",
+   null,
+   1
+  ],
+  [
+   "II Kings 4:8-37",
+   "IJO III Syr105",
+   "2 Kgs 4:8-37",
+   null,
+   1
+  ],
+  [
+   "Psalms 136:2",
+   "IJO III Syr113",
+   "Ps 136:2",
+   null,
+   1
+  ],
+  [
+   "Ezekiel 37:4",
+   "IJO III Syr124",
+   "Ezek 37:4",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 3:16",
+   "IJO III App11",
+   "Neh 3:16",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 11:1",
+   "IJO III App11",
+   "Neh 11:1",
+   null,
+   1
+  ],
+  [
+   "Nehemiah 10:10",
+   "IJO III App11",
+   "Neh 10:10",
+   null,
+   1
+  ],
+  [
+   "II Samuel 20:23",
+   "IJO III App22",
+   "2Sam 20:23",
+   null,
+   1
+  ],
+  [
+   "I Chronicles 11:22",
+   "IJO III App22",
+   "1Chr 11:22",
+   null,
+   1
+  ],
+  [
+   "II Kings 2:21",
+   "IJO III App25",
+   "2Kgs 2:21",
+   null,
+   1
+  ],
+  [
+   "Psalms 29:3",
+   "IJO III App25",
+   "Ps 29:3",
+   null,
    1
   ],
   [

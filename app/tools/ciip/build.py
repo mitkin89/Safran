@@ -486,7 +486,45 @@ def _cpj_lines(v,fn):
     if not cur: INS.setdefault(iid,dict(c='CPJ',intro=True,vol=v,site='Prolegomena' if 'Prolegomena' in iid else ('Abschnitt '+iid.split()[-1] if 'Abschnitt' in iid else 'Einleitung'),site_en='Prolegomena' if 'Prolegomena' in iid else ('Section '+iid.split()[-1] if 'Abschnitt' in iid else 'Introduction'),title='Einleitung',title_en='Introduction'))
     out.append((iid,None,l))
   return out
-EXTRA_LINES=_ijo2_lines()+_cpj_lines('I','cpj1.txt')+_cpj_lines('II','cpj2.txt')+_cpj_lines('III','cpj3.txt')
+def _ijo3_lines():
+  """IJO III (Noy/Bloedhorn 2004, Syrien und Zypern): Einträge „Syr80. Epitaph …“, „Cyp8.“, „App23.“; Orte aus den Zeilen mit „TAVO-Karte“ bzw. „Cyprus: Kition“."""
+  fn=os.path.join(SRC,'ijo3.txt')
+  if not os.path.exists(fn): return []
+  L=open(fn,encoding='utf8',errors='replace').read().split('\n')
+  H=re.compile(r'^\s{0,12}(Syr|Cyp|App)(\d{1,3})\.\s+(\S.{2,90})$'); OFF={'Syr':0,'Cyp':1000,'App':2000}
+  start=next(i for i,l in enumerate(L) if H.match(l) and 'Epitaph' in l); end=next(i for i,l in enumerate(L) if i>start and l.strip()=='Bibliography')
+  region='';cur=None;out=[]
+  for i in range(start-40,end):
+    l=L[i]; st=l.strip()
+    if 'TAVO-Karte' in l:
+      region=re.sub(r'as-Slihiva','aṣ-Ṣāliḥīya',re.sub(r'\?','',re.sub(r'\s*\(\?\)\s*$','',re.split(r'\s*(?:=|\s-\s|TAVO)',re.sub(r'^T\s+','',st))[0].strip()))); cur=None
+    elif st=='Cyprus': region='Cyprus'; cur=None
+    m=H.match(l)
+    if m and not re.search(r'by permission|fig\.|pl\.',l):
+      sig=m.group(1)+m.group(2); cur=f'IJO III {sig}'; _away=re.search(r'\(([A-Z][^()\d]{2,40})\)\s*$',m.group(3)); _away=None if _away and re.match(r'continued|\?',_away.group(1)) else _away  # gefunden außerhalb Syriens: „(Jerusalem)“, „(Rome)“
+      INS.setdefault(cur,dict(c='IJO',vol='III',n=OFF[m.group(1)]+int(m.group(2)),sig=sig,site=_away.group(1) if _away else region,site_en=_away.group(1) if _away else region,title=re.sub(r'\s+',' ',m.group(3)).strip(),title_en=re.sub(r'\s+',' ',m.group(3)).strip(),date='',date_en=''))
+    mc=re.match(r'^\d*\s*Cyprus: (\w[\w ]+?)\s{2,}',st+'  ')
+    if mc and not cur: region=mc.group(1)+' (Cyprus)'
+    iid=cur or f'IJO III Einl. {region or "Band"}'
+    if not cur: INS.setdefault(iid,dict(c='IJO',intro=True,vol='III',site=region or 'Introduction',site_en=region or 'Introduction',title='Introduction',title_en='Introduction'))
+    if not re.search(r'\b(?:Ant|BJ|Vita|Ap|Ap\.)\.? ?\d',l): l=re.sub(r'(\b(?:[1-4] ?)?[A-Z][a-z]{1,10}\.? \d{1,3})\.(\d{1,3})\b',r'\1:\2',l)  # Bibel „Dt 33.26“ -> „Dt 33:26“ für AutoRef
+    out.append((iid,None,l))
+  return out
+IJO3_LINES=_ijo3_lines()
+# IJO III nennt rabbinische Stellen nur in wenigen Anmerkungen („m. Hallah 4.11“, „b. Pes. 111a“): von Hand in Sefaria-Stellen
+_IJO3_TR={'Nid':'Niddah','Baba Metzia':'Bava Metzia','Bek':'Bekhorot','Naz':'Nazir','Hallah':'Challah','Pes':'Pesachim'}
+for _iid,_p,_l in IJO3_LINES:
+  for _m in re.finditer(r'(?<![A-Za-z])([mb])\. ?(Baba Metzia|Nid|Bek|Naz|Hallah|Pes)\.? ?(\d+)(?:[.:](\d+)|([ab]))',_l):
+    _t=_IJO3_TR[_m.group(2)]
+    _ref=f'Mishnah {_t} {_m.group(3)}:{_m.group(4)}' if _m.group(1)=='m' else f'{_t} {_m.group(3)}{_m.group(5)}'
+    addref(_iid,_m.group(0),_ref,True)
+  if 'b Baba Metzia 70b' in _l: addref(_iid,'b Baba Metzia 70b','Bava Metzia 70b',True)
+# Anmerkungen stehen am Seitenende und fallen dort manchmal unter den nächsten Eintrag: richtig zuordnen
+INS.setdefault('IJO III Einl. Arca Libanou',dict(c='IJO',intro=True,vol='III',site='Arca Libanou (Arqa)',site_en='Arca Libanou (Arqa)',title='Introduction',title_en='Introduction'))
+for r in REFS:
+  if r['ins']=='IJO III Syr33' and r['raw']=='b. Bek. 57b': r['ins']='IJO III Einl. Arca Libanou'   # R. Jischmael b. Satriel aus Arca
+  if r['ins']=='IJO III Syr77' and r['raw']=='b. Pes. 111a': r['ins']='IJO III Syr76'              # Dämonin Ugrit im Amulett Syr76
+EXTRA_LINES=IJO3_LINES+_ijo2_lines()+_cpj_lines('I','cpj1.txt')+_cpj_lines('II','cpj2.txt')+_cpj_lines('III','cpj3.txt')
 print('IJO II/CPJ I–III Zeilen:',len(EXTRA_LINES))
 # ---- Weitere Stellen: Bibel/Apokryphen (AutoRef), Josephus (Niese -> Whiston), Qumran (Kolumne -> Abschnitt) ----
 import subprocess,tempfile,gzip as _gz,bisect as _bis
@@ -792,6 +830,8 @@ GMAN={'caesarea':(34.89,32.50),'sepphoris':(35.28,32.75),'tiberias':(35.54,32.79
  'nahalnevallat':(34.95,31.95),'khelaujaelfauqa':(35.45,31.95),'elaleiliyat':(35.46,31.85),'pimasoba':(35.17,33.06),'khkarkara':(35.15,33.04),
  'shavzion':(35.09,32.98),'hammatha':(35.67,32.68),'demerdashnearheliopolis':(31.31,30.08),'tiberiaspalestine':(35.54,32.79),
  'gabbaryalexandria':(29.88,31.19),'hadraalexandrianecropolis':(29.93,31.21),'einfatir':(35.09,31.62),'damon':(35.19,32.87),'hadraalexandria':(29.93,31.21),'aquileia':(13.37,45.77),'taranto':(17.24,40.47),'romecatacombofsspietromarcellino':(12.55,41.88),
+ # IJO III
+ 'duraeuropos':(40.73,34.75),'philippopolis':(36.63,32.85),'admedera':(36.69,33.64),'concordiaitaly':(12.84,45.75),'arcalibanou':(36.04,34.53),
  # CIIP VI (Negev)
  'mampsis':(35.07,31.02),'elusa':(34.65,31.10),'eboda':(34.77,30.79),'sobata':(34.63,30.88),'nessana':(34.43,30.88),'rehovotinthenegev':(34.60,31.03),'birsama':(34.78,31.31),'telira':(35.01,31.18),'magen':(34.43,31.30),'khhura':(34.93,31.30),'mizpeshivta':(34.66,30.91),'bahan':(34.98,32.33),'pardesiya':(34.91,32.30)}
 # IJO II: die Edition ordnet nach Landschaften; Fundort aus der FO-Zeile bzw. der Edition (nur eindeutige)
@@ -870,7 +910,7 @@ for k,v in INS.items():
     ins[k]=dict(c='JIGRE',n=v['n'],site=v['site'],t=v['title'],date=v['date'])
   elif v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
-  elif v['c'] in ('JIWE','CPJ','IJO') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}))
+  elif v['c'] in ('JIWE','CPJ','IJO') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}),**({'sig':v['sig']} if v.get('sig') else {}))
   elif v['c']=='HLE': ins[k]=dict(c='HLE',au=v['author'],t=v['title'],p=v['page'])
   elif v.get('intro'): ins[k]=dict(c=v['c'],intro=1,vol=v['vol'],site=v['site'] or '',**({'t':v['title']} if v['c']!='CIIP' else {}),**({'t_en':v['title_en'],'site_en':v['site_en']} if v.get('title_en') else {}))
   else: ins[k]=dict(c='CIIP',n=v['n'],vol=v['vol'],site=v['site'],t=v['title'],find=v.get('find',''),p=v.get('page'))
