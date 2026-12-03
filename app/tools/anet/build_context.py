@@ -11,7 +11,7 @@ ad=(root/'app/anet-data.js').read_text()
 DOCS=json.loads(ad[ad.index('{'):ad.rindex('}')+1])['docs']  # nur COS-Texte, die Safran zeigt
 def rec(e):
     names=lambda xs:[x.get('name_de') or x['name'] for x in xs]
-    bands=lambda xs:sorted({x['src'].split(', S.')[0] for x in xs})
+    bands=lambda xs:sorted({x['src'].split(', S.')[0]+', '+x['src'].rsplit(', ',1)[1] for x in xs})  # z. B. „COS II, Register“, „TUAT.NF 3, Einleitung“
     ps,ds=e.get('persons',[]),e.get('deities',[])
     r=[e.get('date',''),e.get('date_src',''),names(ps),names(ds),', '.join(bands(ps+ds))]
     return r if r[0] or r[2] or r[3] else None

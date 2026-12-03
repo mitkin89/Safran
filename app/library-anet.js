@@ -223,8 +223,9 @@ function create(host) {
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
       // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
-      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4]].join(' '); };
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t)].join(' ')).includes(qf); });
+      const ctxHay = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3]].join(' ') : ''; }; // Datierung und Namen
+      const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4], ctxHay('c', c)].join(' '); };
+      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[3], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
@@ -262,7 +263,7 @@ function create(host) {
   const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
   function ctxHtml(kind, id, full = false) {
     const r = ctxOf(kind, id); if (!r) return '';
-    const list = (xs, label) => { if (!xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', r[4] + ', ' + I18N.t('Register')))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
+    const list = (xs, label) => { if (!xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', r[4]))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
     const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}')].filter(Boolean);
     return parts.length ? `<div class="anW muted anCtx">${parts.join(' · ')}</div>` : '';
   }

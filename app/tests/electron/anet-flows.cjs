@@ -18,6 +18,9 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("!!window.ANET_CTX&&window.ANET_CTX.c['1.111'][3].length>0"),'Kontextdaten (Gottheiten zu Enuma Elisch) geladen');
  assert(await js("[...document.querySelectorAll('#anBody .anCtxD')].every(e=>!/Chr/.test(e.textContent))"),'Datierung ohne „Chr.“');
  assert(await js("!!document.querySelector('#anBody .anE a.anCos[data-cos=\"1.111\"]')"),'COS-Nummer im Kapitel ist ein Link');
+ await js("document.querySelector('#anAll').click()");await js("{const f=document.querySelector('#anFilter');f.value='Tiamat';f.dispatchEvent(new Event('input'))}");
+ await waitFor("[...document.querySelectorAll('#anBody .anE')].some(e=>e.textContent.includes('COS 1.111'))",'Katalogsuche findet Texte über Namen (Tiamat → COS 1.111)');
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");await js("document.querySelector('#anAll').click()");
  // The UI separates provenance evidence from coordinate references and discloses gaps.
  await waitFor("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources')",'Geographic source details');
  await js("document.querySelector('#anBody [data-cos-id=\"1.111\"] .anSources').open=true");
