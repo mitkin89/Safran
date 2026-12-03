@@ -184,9 +184,15 @@ function create(host) {
   }
   function onlineHtml(id) {
     const labels = { volume:'Editionsband / Vorschau (Zugang ggf. erforderlich)', digital:'Digitale Edition / Datensatz', museum:'Museum / digitalisierte Sammlung', preview:'Verlagsleseprobe (Auszug)' };
-    const links = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
-    if (!links.length) return '';
-    return ` <details class="inSources anInfo"><summary title="${esc(t('Online-Quellen und Editionen'))}" aria-label="${esc(t('Online-Quellen und Editionen'))}">ⓘ</summary><ul>${links.map(x => `<li><a class="inExt" href="${esc(x.url)}" data-in-url="${esc(x.url)}">${esc(x.label)} ↗</a> <small class="muted">· ${esc(t(labels[x.kind]))}</small></li>`).join('')}</ul></details>`;
+    const all = onlineSources(id).filter(x => window.AnetExternal.allowed(x.url));
+    // Lesetexte (digitale Editionen, Leseproben) als eigener 📖-Knopf wie bei ANET; ⓘ behält Band und Museum
+    const read = all.filter(x => x.kind === 'digital' || x.kind === 'preview'), links = all.filter(x => !read.includes(x));
+    const head = x => x.kind === 'preview' ? t('Leseprobe') : x.label.split(' · ')[0];
+    const dup = h => read.filter(x => head(x) === h).length > 1;
+    const reads = read.map(x => { const h = head(x), n = dup(h) && x.kind !== 'preview' ? ' ' + (x.label.split(' · ')[1] || '') : '';
+      return ` <a class="inExt anRead" href="${esc(x.url)}" data-in-url="${esc(x.url)}" title="${esc(x.label + ' · ' + t(labels[x.kind]))}">📖 ${esc(h + n)}</a>`; }).join('');
+    if (!links.length) return reads;
+    return reads + ` <details class="inSources anInfo"><summary title="${esc(t('Online-Quellen und Editionen'))}" aria-label="${esc(t('Online-Quellen und Editionen'))}">ⓘ</summary><ul>${links.map(x => `<li><a class="inExt" href="${esc(x.url)}" data-in-url="${esc(x.url)}">${esc(x.label)} ↗</a> <small class="muted">· ${esc(t(labels[x.kind]))}</small></li>`).join('')}</ul></details>`;
   }
   // weitere Stellen derselben Inschrift: zugeklappt, rabbinische zuerst
   function moreHtml(id, here) {
