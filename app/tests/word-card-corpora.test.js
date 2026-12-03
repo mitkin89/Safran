@@ -81,8 +81,9 @@ test('Kaufmann word card counts each German edition at the same manuscript word'
  const four=hits.find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===3&&h.label==='1'&&h.token===8);
  assert.equal(hits.length,368);
  assert.equal(model.mishnahRenderings([four],0)[0][0],'vier');
- assert.equal(model.mishnahRenderings([four],1)[0][0],'VIER');
- assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ VIER');
+ assert.equal(model.mishnahRenderings([four],1)[0][0],'vier'); // Goldschmidt's capitals in normal case
+ assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ vier');
+ const labels=model.mishnahRenderings(hits,0).map(([text])=>text.toLowerCase());assert.equal(new Set(labels).size,labels.length,'no groups differing only in case or edge punctuation');
  for(const edition of [0,1,'pair']){
   const linked=model.mishnahRenderings(hits,edition).flatMap(([,group])=>group);
   assert(linked.length>0&&linked.length<hits.length);

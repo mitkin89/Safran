@@ -41,16 +41,26 @@ function create(D,{GM,Forms,Morph}){
   const heads=new Set((D.mishnah?.roots[root]||[]).map(fold));
   return [...heads].flatMap(head=>extra(head,false).filter(r=>r.corpus==='Mishnah'&&r.root===root));
  }
+ // Renderings are grouped regardless of case and of punctuation at the edges ("die Chaliza", "Die Chaliza", "der Chaliza." → two groups, not four);
+ // Goldschmidt's capitals are shown in normal case as in the interlinear line (nouns and transliterated names capitalised).
+ const EDGE=/^[\s.,;:!?·"“”„‚‘’«»()\[\]]+|[\s.,;:!?·"“”„‚‘’«»()\[\]]+$/g;
+ function recase(text){
+  const letters=text.match(/\p{L}/gu)||[];
+  if(!letters.length||letters.filter(c=>c===c.toUpperCase()).length<letters.length*.8)return text;
+  const nouns=new Set(global.MISHNAH_GERMAN_CAPITALISED||[]);
+  return text.replace(/[\p{L}\p{M}]+/gu,w=>{if(w!==w.toUpperCase()||w.length<2)return w;const l=w.toLowerCase(),bare=l.normalize('NFC').replace(/\p{M}/gu,'');return nouns.has(bare)||/[^a-zäöüß]/.test(bare)?l[0].toUpperCase()+l.slice(1):l;});
+ }
+ const renderingLabel=(text,edition)=>{const t=String(text).replace(EDGE,'').replace(/\s+/g,' ');return edition===1?recase(t):t;};
  function mishnahRenderings(hits,edition){
   const groups=new Map();
   for(const hit of hits){
-   const parts=(edition==='pair'?[0,1]:[edition]).map(i=>D.mishnah.text[hit.renderings?.[i]]);
+   const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
    if(parts.some(part=>!part))continue;
-   const text=parts.join(' ⇄ ');
-   if(!groups.has(text))groups.set(text,[]);
-   groups.get(text).push(hit);
+   const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),text=labels.join(' ⇄ '),key=text.toLowerCase();
+   if(!groups.has(key))groups.set(key,{hits:[],labels:new Map()});
+   const g=groups.get(key);g.hits.push(hit);g.labels.set(text,(g.labels.get(text)||0)+1);
   }
-  return [...groups].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
+  return [...groups.values()].map(g=>[[...g.labels].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?1:-1))[0][0],g.hits]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  function base(ctx){
   if(!ctx.mdl)return [];
