@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
-module.exports=async({win,js,waitFor})=>{
+module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('[data-tab=dict]').click();document.querySelector('#dictViewCard').click();document.querySelector('#dictQ').value='λαλέω';document.querySelector('#dictCardSearch').click()");
  await waitFor("document.querySelector('#fmCorpusControls [data-corpus=Josephus]')",'Greek corpora');
  assert(await js("document.querySelector('#fmCorpusControls [data-corpus=all]').getAttribute('aria-pressed')==='true'"),'All Greek corpora selected by default');
@@ -25,7 +25,7 @@ module.exports=async({win,js,waitFor})=>{
  await js("document.querySelector('#fmCorpusControls [data-features]').click()");
  assert(await js("document.querySelector('#fmCorpusControls [data-corpus=Tanach]')&&document.querySelector('#fmCorpusControls [data-corpus=Mishnah]')"),'Corpus choices remain available');
  await js("document.querySelector('#fmCorpusControls [data-corpus=Mishnah]').click()");
- await waitFor("document.querySelector('#fmCorpusBody').textContent.includes('Seraim')",'Mishnah coverage');
+ await waitFor("document.querySelector('#fmCorpusControls').textContent.includes('63 Traktate')",'Mishnah coverage');
  await js("document.querySelector('#fmTabs [data-t=concordance]').click()");
  await waitFor("document.querySelector('#fmCorpusBody [data-hit]')",'Mishnah concordance');
  await js("document.querySelector('#fmTabs [data-t=card]').click()");
@@ -201,5 +201,21 @@ module.exports=async({win,js,waitFor})=>{
  await js("document.querySelector('.wcard[data-gr-lemma]').click()");
  await waitFor("!document.querySelector('#formsPanel').hidden",'Greek word card opens from interlinear');
  assert(await js(`document.querySelector('#fmHead').textContent.includes(${JSON.stringify(selectedLemma)})`),'Interlinear opens the selected Greek lemma');
+ // The existing Tanakh card opens the full Mishnah register from Genesis 31:1.
+ await book('Genesis');
+ await waitFor("document.querySelector('#rSection option[value=\"30\"]')",'Genesis chapter selector');
+ await js("document.querySelector('#rSection').value='30';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
+ const took='#rOut .row[data-l="1"] .w[data-l="3947"]';
+ await waitFor(`document.querySelector('${took}')`,'לקח in Genesis 31:1');
+ await js(`document.querySelector('${took}').click()`);
+ await waitFor("document.querySelector('#wpop .wcard')",'Tanakh word card action');
+ await js("document.querySelector('#wpop .wcard').click()");
+ await waitFor("document.querySelector('#fmHead').textContent.normalize('NFD').replace(/\\p{M}/gu,'').includes('לקח')",'לקח card');
+ await waitFor("document.querySelector('#fmCorpusControls [data-corpus=Mishnah]')",'Mishnah corpus available');
+ await js("document.querySelector('#fmCorpusControls [data-corpus=Mishnah]').click();document.querySelector('#fmTabs [data-t=card]').click()");
+ const kelim='#fmCorpusBody [data-dist="Mishnah|Mishnah Kelim"]';
+ await waitFor(`document.querySelector('${kelim}')`,'Kelim in the Mishnah distribution');
+ await js(`document.querySelector('${kelim}').click();document.querySelector('#fmCorpusBody .wcRefBox a[data-hit]').click()`);
+ await waitFor("document.querySelector('#rTitle').textContent.includes('Kelim')&&document.querySelector('#rOut .row.hit .cell[data-rel*=\"pointing read from the manuscript images\"] .mhw')",'Tanakh register opens the Kaufmann Kelim occurrence');
  console.log('Electron: Greek/Hebrew corpus selection, combined grammar filters, forms, concordance and header recovery passed.');
 };

@@ -8,14 +8,28 @@ test('Josephus and Philo share a lemma view with independently counted corpora',
  assert(model.suggest('λαλ',true,true).some(x=>x.label==='λαλέω'));
 });
 test('Mishnah candidates keep ambiguity without double counting tokens',()=>{
- const rows=model.extra('אמר',false);assert(rows.length>0);assert(model.coverage.mishnah.length===11);
+ const rows=model.extra('אמר',false);assert(rows.length>0);assert(model.coverage.mishnah.length===63);
  assert(model.count(rows)<rows.flatMap(r=>r.hits).reduce((n,h)=>n+h.n,0)||rows.every(r=>r.status==='candidate'));
  const shipped=require('../bundled/manifest.json').items;
  const works=c.window.WORD_CARD_CORPORA.works.filter(w=>w[3]==='Mishnah');
- assert.equal(works.length,11);
+ assert.equal(works.length,63);
  assert(works.every(([title,version,rel])=>version==='Kaufmann A50 (Digital Mishnah), pointing read from the manuscript images'&&shipped.some(e=>!e.hidden&&e.title===title&&e.rel===rel)));
  const repeated=[{corpus:'Mishnah',features:{tense:['a']},hits:[{id:'a',n:1}]},{corpus:'Mishnah',features:{tense:['b']},hits:[{id:'a',n:1}]}];assert.equal(model.count(repeated),1);
  const f=model.facets(rows,'Mishnah',{});assert(f.pos?.length);assert(f.stem?.length);
+});
+test('the Tanakh lemma לקח includes the Kaufmann occurrences in Kelim at their own positions',()=>{
+ const title='Mishnah Kelim',data=require('../mishnah-kaufmann-image/kelim');
+ const M=require('../mishnah-morph'),source=data.sources[title],expected=[];
+ source.chapters.forEach((chapter,c)=>chapter.forEach((ids,v)=>{
+  (ids||[]).forEach(id=>{
+   const form=data.forms[id];
+   if(form.analyses.some(a=>API.fold(M.headLemma(a))==='לקח'))expected.push([c,String(v+1),form.word]);
+  });
+ }));
+ assert(expected.length>0);
+ const hits=model.unique(model.extra('לָקַח',false)).filter(h=>h.title===title);
+ assert(hits.every(h=>h.corpus==='Mishnah'&&h.rel===source.rel));
+ assert.deepEqual(hits.map(h=>[h.path[0],h.label,h.targetForms[0]]).sort(),expected.sort());
 });
 test('Hebrew and Greek grammars retain their respective dimensions',()=>{
  const h=model.features('HVpv2ms',false);assert.equal(h.stem[0],'Pi‘el');assert.equal(h.tense[0],'Imperativ');

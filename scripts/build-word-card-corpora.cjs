@@ -27,20 +27,35 @@ for(const source of sources){
  }
 }
 const catalog=load('mishnah-kaufmann-image-catalog.js');
-for(const title of MM.titles){
-  const item=catalog[title],D=load(item.file),source=D.sources[title];
+for(const [title,item] of Object.entries(catalog)){
+  const D=load(item.file),source=D.sources[title];
   const entry=manifest.find(e=>e.rel===item.rel&&!e.hidden);
   const doc=JSON.parse(fs.readFileSync(path.join(root,'bundled',item.rel)));
   const hash=crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex');
   if(!entry||source.rel!==item.rel||source.textHash!==hash||item.textHash!==hash||doc.versionTitle!==item.versionTitle)throw Error('Kaufmann source mismatch '+title);
   const wi=out.works.push([title,doc.versionTitle,item.rel,'Mishnah'])-1;
-  source.chapters.forEach((chapter,c)=>chapter.forEach((ids,v)=>{
-   const loc=out.places.push([wi,[c],String(v+1)])-1;
-   ids.forEach((id,token)=>{const f=D.forms[id];const seen=new Set();for(const a of f.analyses){const lemma=MM.headLemma(a),parts=a.morph.slice(1).split('/'),head=parts.find(p=>/^[NVA]/.test(p))||parts.find(p=>/^[PD]/.test(p))||parts[0],morph=a.morph[0]+head;if(!lemma||!head)continue;const key=lemma+'|'+morph;if(seen.has(key))continue;seen.add(key);add('hebrew',lemma,f.word,morph,loc,token,f.status==='reviewed'?'reviewed':'candidate');}});
+  source.chapters.forEach((chapter,c)=>(chapter||[]).forEach((ids,v)=>{
+    const ref=(c+1)+':'+(v+1),unit=D.units[ref];
+    if(ids==null&&!unit)return;
+    const tokens=MM.tokens(unit.offsetText);
+    if(!MM.match(D,title,c+1,v+1,tokens))throw Error('Kaufmann word mismatch '+title+' '+ref);
+    const loc=out.places.push([wi,[c],String(v+1)])-1;
+    ids.forEach((id,token)=>{
+      const form=D.forms[id],seen=new Set();
+      for(const analysis of form.analyses){
+        const lemma=MM.headLemma(analysis),parts=analysis.morph.slice(1).split('/');
+        const head=parts.find(p=>/^[NVA]/.test(p))||parts.find(p=>/^[PD]/.test(p))||parts[0];
+        if(!lemma||!head)continue;
+        const morph=analysis.morph[0]+head,key=lemma+'|'+morph;
+        if(seen.has(key))continue;
+        seen.add(key);
+        add('hebrew',lemma,form.word,morph,loc,token,form.status==='reviewed'?'reviewed':'candidate');
+      }
+    });
   }));
 }
 require('./build-ancient-card-corpora.cjs')({out,add,load,manifest,root});
 for(const lang of ['greek','hebrew'])for(const key of Object.keys(out[lang]))out[lang][key]=[...out[lang][key].values()];
-out.coverage.mishnah=MM.titles;
+out.coverage.mishnah=Object.keys(catalog);
 fs.writeFileSync(path.join(root,'word-card-corpora-data.js'),'window.WORD_CARD_CORPORA='+JSON.stringify(out)+';\n');
 console.log(out.works.length+' works; '+Object.keys(out.greek).length+' Greek, '+Object.keys(out.hebrew).length+' Mishnaic lemmas');
