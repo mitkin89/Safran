@@ -31,12 +31,14 @@ function create(D,{GM,Forms,Morph}){
     }
     for(const [corpus,hits] of byCorpus){
      const grammar=features(morph,greek);
-     out.push({form,root,features:corpus==='Mishnah'?{...grammar,lemma:[head]}:grammar,hits,status,corpus});
+     out.push({form,root,features:corpus==='Mishnah'?{...grammar,lemma:[fold(head)+'|'+wordClass(morph)]}:grammar,hits,status,corpus,head,morph:typeof morph==='string'?morph:''});
     }
    }
   }
   return out;
  }
+ // Word class of the head word in a Mishnah analysis (HC/Vqp3ms → V): homographs such as שמע "Shema" (N) and שמע "hear" (V) stay apart.
+ function wordClass(morph){if(typeof morph!=='string')return '';const segs=morph.replace(/^H/,'').split('/');const seg=segs.find(p=>/^[NVA]/.test(p))||segs.find(p=>!/^[RCTDS]/.test(p))||segs[0]||'';return seg[0]||'';}
  function mishnahRootRows(root){
   const heads=new Set((D.mishnah?.roots[root]||[]).map(fold));
   return [...heads].flatMap(head=>extra(head,false).filter(r=>r.corpus==='Mishnah'&&r.root===root));
@@ -84,7 +86,7 @@ function create(D,{GM,Forms,Morph}){
   return GM.modelFromForms(head,forms,t,items=>count(items));
  }
  function suggest(q,greek,live){const key=fold(q);if(!key)return [];const heads=Object.keys(greek?D.greek:D.hebrew).filter(s=>live?fold(s).startsWith(key):fold(s)===key);const seen=new Set();return heads.filter(s=>{const k=greek?s:fold(s);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(label=>({key:'corpus:'+label,id:label,label,kind:'corpus',greek,count:count(extra(label,greek)),language:greek?'Griechisch':'Hebräisch',source:[...new Set(extra(label,greek).map(r=>r.corpus==='Samaritan'?'Samaritanus':r.corpus==='Mishnah'?'Mischna':r.corpus))].join(' / ')}));}
- return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings};
+ return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,wordClass};
 }
 const api={create,fold};if(typeof module==='object'&&module.exports)module.exports=api;else global.WordCardCorpora=api;
 })(typeof window==='object'?window:globalThis);

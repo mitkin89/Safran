@@ -21,7 +21,7 @@ window.LibraryWordCards = (() => {
     const token=++wcToken;fmTrData=null;fmCur={lemma,greek,lem:[head],corpusOnly:true,dictionaryScope:mishnah?.dictionaries};host.$('#formsPanel').hidden=false;
     host.$('#fmHead').innerHTML='<span class="fmLem" dir="auto">'+host.esc(head)+'</span>'+(mishnah?.gloss?'<span class="fmGloss">'+host.esc(mishnah.gloss)+'</span>':'')+'<button type="button" class="wdict" data-q="'+host.esc(head)+'">'+host.esc(I18N.t('Im Wörterbuch nachschlagen'))+'</button>';
     host.$('#wcBody').replaceChildren();host.$('#fmBody').replaceChildren();host.$('#fmConcordanceBody').replaceChildren();fmShowTab(tab);
-    await corpora.attach({head,greek,only:true,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah'}:null)},()=>token===wcToken);
+    await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah'}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
   async function tanachComparison(head){

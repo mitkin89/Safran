@@ -8,6 +8,8 @@ window.I18N_HE = {
     "Absolute Häufigkeit": "שכיחות מוחלטת",
     "Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.": "צורות מתועדות בכתב יד קאופמן לפי הניתוח הדקדוקי. צורות שלהן כמה ניתוחים עשויות להופיע בכמה קבוצות.",
     "Wurzel": "שורש",
+    "Grundform": "ערך מילוני",
+    "Alle Grundformen": "כל הערכים",
     "Wurzelsuche nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon (Westminster).": "חיפוש שורש לפי הפניות מפורשות לשורשים במילון Open Scriptures (Westminster).",
     "Wortzuordnung nicht angewendet: {}": "שיוך המילים לא הוחל: {}",
     "Quellstand der Wortzuordnung fehlt": "חסרה חתימת המקור של שיוך המילים",

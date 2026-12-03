@@ -124,10 +124,10 @@ module.exports=async({js,waitFor,book,win})=>{
     assert.equal(await js(`document.querySelectorAll('${card} [data-dist]').length`),63);
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'245');
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'217');
-    await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="VIER"]').click()`);
+    await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="vier"]').click()`);
     assert(await js(`!!document.querySelector('${card} .mhCardTranslations a[data-preview-source]')`));
     await js(`document.querySelector('${card} [data-m-edition="2"]').click()`);
-    assert(await js(`!!document.querySelector('${card} [data-m-rendering="vier ⇄ VIER"]')`));
+    assert(await js(`!!document.querySelector('${card} [data-m-rendering="vier ⇄ vier"]')`));
     await js(`document.querySelector('${card} [data-m-density]').click()`);
     assert(await js(`document.querySelector('${card} [data-dist]').dataset.chartLabel.includes('1000')`));
     await js(`document.querySelector('${card} [data-m-tab="forms"]').click();document.querySelector('${card} .fmF[data-i]').click()`);
