@@ -90,7 +90,7 @@ function create(host) {
     if (x.c === 'HLE') return { b: x.au, d: '„' + x.t + '“', w: BOOK + ', ' + t('S. {}', x.p), ic: '📚' };
     if (x.intro) return { b: x.c + ' ' + x.vol, d: x.t ? tr(x, 'site') + ': ' + tr(x, 't') : t('Einleitung zu {}', x.site || t('diesem Band')), w: '', ic: '📖' };
     const id2 = x.c === 'JIWE' || x.c === 'IJO' ? x.c + ' ' + x.vol + ' ' + (x.sig || x.n) : x.c + ' ' + x.n; // IJO III: „Syr72“, „Cyp8“, „App23“  // CPJ: fortlaufende Nummern über alle Bände
-    if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
+    if (x.c === 'CIIP') return { b: id2, d: x.t, w: [x.site, tr(x, 'date'), x.p ? t('Bd. {}, S. {}', x.vol, x.p) : t('Bd. {}', x.vol)].filter(Boolean).join(' · '), ic: '🪨' };
     return { b: id2, d: tr(x, 't'), w: [tr(x, 'site'), tr(x, 'date'), x.c === 'CPJ' ? t('Bd. {}', x.vol) : '', x.p ? t('S. {}', x.p) : ''].filter(Boolean).join(' · '), ic: x.c === 'CPJ' ? '📜' : '🪨' };
   }
   function head(id) {
