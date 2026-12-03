@@ -75,3 +75,22 @@ test('Alternative analyses do not inflate paradigm totals or same-form cells',()
  const table=model.greekModel([row('act'),row('mid')],'x');assert.equal(table.total,1);assert.equal(table.sections[0].n,1);
  assert.equal(table.sections[0].blocks[0].tables[0].rows[0].cells[0][0].n,1);
 });
+
+test('Kaufmann word card counts each German edition at the same manuscript word',()=>{
+ const rows=model.filter(model.extra('ארבע',false),'Mishnah',{}),hits=model.unique(rows);
+ const four=hits.find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===3&&h.label==='1'&&h.token===8);
+ assert.equal(hits.length,368);
+ assert.equal(model.mishnahRenderings([four],0)[0][0],'vier');
+ assert.equal(model.mishnahRenderings([four],1)[0][0],'VIER');
+ assert.equal(model.mishnahRenderings([four],'pair')[0][0],'vier ⇄ VIER');
+ for(const edition of [0,1,'pair']){
+  const linked=model.mishnahRenderings(hits,edition).flatMap(([,group])=>group);
+  assert(linked.length>0&&linked.length<hits.length);
+  assert.equal(new Set(linked.map(h=>h.id)).size,linked.length);
+ }
+ assert.equal(Object.keys(model.mishnahBooks).length,63);
+ assert.equal(new Set(Object.values(model.mishnahBooks).map(b=>b.order[0])).size,6);
+ assert(rows.every(r=>!r.root));
+ const family=model.mishnahRootRows('לקח');
+ assert(family.length>0&&family.every(r=>r.root==='לקח'&&r.corpus==='Mishnah'));
+});

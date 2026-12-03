@@ -3,9 +3,9 @@ const root=path.resolve(__dirname,'../app'),GC=require('../app/greek-corpus'),MM
 const load=file=>{const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),c);return Object.values(c.window)[0];};
 const manual=load('greek-corpus-manual.js'),manifest=require('../app/bundled/manifest.json').items;
 const out={works:[],places:[],greek:{},hebrew:{},coverage:{}};
-function add(lang,lemma,form,morph,loc,token,status){
- const lex=out[lang][lemma]||(out[lang][lemma]=new Map()),key=JSON.stringify([form,morph,status]);
- if(!lex.has(key))lex.set(key,[form,morph,[],status]);lex.get(key)[2].push(loc,token);
+function add(lang,lemma,form,morph,loc,token,status,root){
+ const lex=out[lang][lemma]||(out[lang][lemma]=new Map()),key=JSON.stringify([form,morph,status,root]);
+ if(!lex.has(key))lex.set(key,root?[form,morph,[],status,root]:[form,morph,[],status]);lex.get(key)[2].push(loc,token);
 }
 const sources=require('../app/bundled/greek-corpus-sources.json').works;
 for(const source of sources){
@@ -27,6 +27,10 @@ for(const source of sources){
  }
 }
 const catalog=load('mishnah-kaufmann-image-catalog.js');
+const german=load('mishnah-german-catalog.js'),{renderings}=require('./mishnah-card-renderings.cjs');
+const details=out.mishnah={books:{},roots:{},translations:{},text:['']};
+const textIds=new Map([['',0]]);
+function textId(s){if(!s)return 0;if(!textIds.has(s)){textIds.set(s,details.text.length);details.text.push(s);}return textIds.get(s);}
 for(const [title,item] of Object.entries(catalog)){
   const D=load(item.file),source=D.sources[title];
   const entry=manifest.find(e=>e.rel===item.rel&&!e.hidden);
@@ -34,26 +38,38 @@ for(const [title,item] of Object.entries(catalog)){
   const hash=crypto.createHash('sha256').update(JSON.stringify(doc.text)).digest('hex');
   if(!entry||source.rel!==item.rel||source.textHash!==hash||item.textHash!==hash||doc.versionTitle!==item.versionTitle)throw Error('Kaufmann source mismatch '+title);
   const wi=out.works.push([title,doc.versionTitle,item.rel,'Mishnah'])-1;
+  const book=load(german[title].file)[title];
+  const translations=renderings(book,D,rel=>JSON.parse(fs.readFileSync(path.join(root,'bundled',rel))));
+  const info=details.books[title]={order:D.coordinate,words:0};
   source.chapters.forEach((chapter,c)=>(chapter||[]).forEach((ids,v)=>{
     const ref=(c+1)+':'+(v+1),unit=D.units[ref];
     if(ids==null&&!unit)return;
     const tokens=MM.tokens(unit.offsetText);
     if(!MM.match(D,title,c+1,v+1,tokens))throw Error('Kaufmann word mismatch '+title+' '+ref);
     const loc=out.places.push([wi,[c],String(v+1)])-1;
+    info.words+=unit.words.length;
+    const offsets=new Map(unit.words.map((word,i)=>[word.start+'|'+word.end,i]));
+    const translated=[];
     ids.forEach((id,token)=>{
+      const w=tokens[token],index=offsets.get(w.start+'|'+w.end);
+      const de=translations.get(ref+'|'+index);
+      translated.push(textId(de?.hoffmann),textId(de?.goldschmidt));
       const form=D.forms[id],seen=new Set();
       for(const analysis of form.analyses){
         const lemma=MM.headLemma(analysis),parts=analysis.morph.slice(1).split('/');
         const head=parts.find(p=>/^[NVA]/.test(p))||parts.find(p=>/^[PD]/.test(p))||parts[0];
         if(!lemma||!head)continue;
-        const morph=analysis.morph[0]+head,key=lemma+'|'+morph;
+        const root=analysis.root||'',morph=analysis.morph[0]+head,key=lemma+'|'+morph+'|'+root;
         if(seen.has(key))continue;
         seen.add(key);
-        add('hebrew',lemma,form.word,morph,loc,token,form.status==='reviewed'?'reviewed':'candidate');
+        if(root){const heads=details.roots[root]||=new Set();heads.add(lemma);}
+        add('hebrew',lemma,form.word,morph,loc,token,form.status==='reviewed'?'reviewed':'candidate',root);
       }
     });
+    if(translated.some(Boolean))details.translations[loc]=translated;
   }));
 }
+for(const [root,heads] of Object.entries(details.roots))details.roots[root]=[...heads];
 require('./build-ancient-card-corpora.cjs')({out,add,load,manifest,root});
 for(const lang of ['greek','hebrew'])for(const key of Object.keys(out[lang]))out[lang][key]=[...out[lang][key].values()];
 out.coverage.mishnah=Object.keys(catalog);

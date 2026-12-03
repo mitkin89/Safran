@@ -215,6 +215,9 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#fmCorpusControls [data-corpus=Mishnah]').click();document.querySelector('#fmTabs [data-t=card]').click()");
  const kelim='#fmCorpusBody [data-dist="Mishnah|Mishnah Kelim"]';
  await waitFor(`document.querySelector('${kelim}')`,'Kelim in the Mishnah distribution');
+ await js("document.querySelector('#fmCorpusControls [data-m-root=לקח]').click()");
+ assert(await js("document.querySelector('#fmCorpusBody [data-m-tab=concordance]').textContent.includes('Wurzel')"));
+ await js(`document.querySelector('#fmCorpusControls [data-m-root=""]').click()`);
  await js(`document.querySelector('${kelim}').click();document.querySelector('#fmCorpusBody .wcRefBox a[data-hit]').click()`);
  await waitFor("document.querySelector('#rTitle').textContent.includes('Kelim')&&document.querySelector('#rOut .row.hit .cell[data-rel*=\"pointing read from the manuscript images\"] .mhw')",'Tanakh register opens the Kaufmann Kelim occurrence');
  console.log('Electron: Greek/Hebrew corpus selection, combined grammar filters, forms, concordance and header recovery passed.');

@@ -1,6 +1,12 @@
 // Hebräische Oberfläche: ergänzt die englische Tabelle (i18n.js); was hier fehlt, bleibt englisch.
 window.I18N_HE = {
 "exact": {
+    "Verteilung in der Mischna": "התפלגות במשנה",
+    "{} Belege in {} von {} Traktaten": "{} מופעים ב־{} מתוך {} מסכתות",
+    "{} von {} Belegen mit wortweise geprüfter Einzelzuordnung": "ל־{} מתוך {} מופעים יש תרגום שנבדק ברמת המילה",
+    "Ausgaben vergleichen": "השוואת מהדורות",
+    "Absolute Häufigkeit": "שכיחות מוחלטת",
+    "Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.": "צורות מתועדות בכתב יד קאופמן לפי הניתוח הדקדוקי. צורות שלהן כמה ניתוחים עשויות להופיע בכמה קבוצות.",
     "Wurzel": "שורש",
     "Wurzelsuche nach ausdrücklichen Wurzelverweisen im Open-Scriptures-Lexikon (Westminster).": "חיפוש שורש לפי הפניות מפורשות לשורשים במילון Open Scriptures (Westminster).",
     "Wortzuordnung nicht angewendet: {}": "שיוך המילים לא הוחל: {}",

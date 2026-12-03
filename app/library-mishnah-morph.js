@@ -15,6 +15,7 @@ window.LibraryMishnahMorph=(()=>{
  const accordanceItem=(title,version)=>{const all=[window.MISHNAH_ACCORDANCE_CATALOG?.[title],window.MISHNAH_KAUFMANN_KODASHIM_CATALOG?.[title],window.MISHNAH_KAUFMANN_IMAGE_CATALOG?.[title],title==='Mishnah Berakhot'?{file:'mishnah-kaufmann-accordance-data.js',global:'MISHNAH_KAUFMANN_ACCORDANCE_DATA'}:null].filter(Boolean);return version?all.find(i=>(i.versionTitle||ACCORDANCE_VERSION)===version)||null:all[0]||null;};
  const supportedDerived=(title,version)=>workingVersion(version)&&!!accordanceItem(title,version)||title==='Mishnah Berakhot'&&version===DERIVED_VERSION;
  const editionLabel=v=>v===IMAGE_VERSION?'Digital Mishnah · Punktierung nach den Handschriftenbildern':v===SCAFFOLD_VERSION?'Digital Mishnah · Kaufmann · ohne ergänzte Punktierung':v===ACCORDANCE_VERSION?'Digital Mishnah · vorläufige Punktierung · nicht am Manuskript geprüft':'Digital Mishnah · Punktierung nach Be’eri · teilweise/offen';
+ const rabbinicScope=()=>({id:[...RABBINIC_DICTIONARIES],name:'Jastrow · Levy · Krauss'});
  const RABBINIC_DICTIONARIES=['d895bc1c727b','e8d290b744f6','d701423861c6']; // Jastrow, Levy, Krauss
  const IGNORE='small,sup,.note,.footnote,a.aref,.aref,.mci-labels,.mci-witness,.mci-open,.mci-insertion,.mci-note,.mci-coverage-notice,.mci-unbased-notice,.mgi-cell,.mgi-label,.mgi-notice,.mgi-open';
  function imageURL(url){
@@ -163,7 +164,7 @@ window.LibraryMishnahMorph=(()=>{
   }
   function openRabbinicDictionary(query,only){
    if(only&&!RABBINIC_DICTIONARIES.includes(only.id))return;
-   openDict(query,only||{id:[...RABBINIC_DICTIONARIES],name:'Jastrow · Levy · Krauss'});
+   openDict(query,only||rabbinicScope());
   }
   function dictionaryHits(record){
    const hits=[...(dictionaryData?.forms?.[record.key]||[]),...(record.data.forms[record.id]?.dictionaryEvidence||[])];
@@ -225,7 +226,7 @@ window.LibraryMishnahMorph=(()=>{
    popup.onclick=e=>{if(e.target.closest('.mhm-close')){closePopup();return;}const mg=e.target.closest('a.mhm-maagarim-link');if(mg){e.preventDefault();if(/^https:\/\/maagarim\.hebrew-academy\.org\.il\//.test(mg.href))openExternal?.(mg.href);return;}const image=e.target.closest('[data-mhm-image]');if(image){const link=imageLinks(record)[Number(image.dataset.mhmImage)];if(link&&imageURL(link.url))openExternal?.(link.url);return;}const evidence=e.target.closest('[data-mhm-evidence]');if(evidence){const h=dictionaryHits(record)[Number(evidence.dataset.mhmEvidence)];if(h){close();openRabbinicDictionary(h.head.normalize('NFD').replace(/[^א-ת]/g,''),{id:h.dictId,name:h.dict});}return;}const card=e.target.closest('[data-mhm-card]');if(card){
     const head=unique[Number(card.dataset.mhmCard)];
     const meanings=analyses.filter(a=>headLemma(a)===head).map(a=>window.MishnahMeanings?.lookup(a,window.I18N?.lang||'de')?.text).filter(Boolean);
-    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),dictionaries:{id:[...RABBINIC_DICTIONARIES],name:'Jastrow · Levy · Krauss'}});return;
+    close();openWordCard(head,{gloss:[...new Set(meanings)].join(' / '),dictionaries:rabbinicScope()});return;
    }const dict=e.target.closest('[data-mhm-dict]'),forms=e.target.closest('[data-mhm-forms]');if(dict){const q=unique[Number(dict.dataset.mhmDict)];close();openRabbinicDictionary(q);return;}if(forms){showForms(unique[Number(forms.dataset.mhmForms)],record);return;}if(e.target.closest('[data-mhm-word]')){close();openRabbinicDictionary(record.word);}};
    const interlinear=germanInterlinearSection(word,esc,t);if(interlinear)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',interlinear);
    const notes=window.LibraryMishnahAnnotations?.section(word,esc);if(notes)(popup.querySelector('.mhm-badge')||popup.querySelector('.mhm-top'))?.insertAdjacentHTML('afterend',notes);
@@ -240,5 +241,5 @@ window.LibraryMishnahMorph=(()=>{
   new MutationObserver(()=>{if(document.documentElement.dataset.tab!=='read')close();}).observe(document.documentElement,{attributes:true,attributeFilter:['data-tab']});
   return {refresh,close};
  }
- return {create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,germanInterlinearSection,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
+ return {dictionaries:rabbinicScope,create,imageURL,sourceWord,boundImageEvidence,observedFeatures,accordanceTagDescription,accordanceCard,germanInterlinearSection,supports:(title,version)=>beeriTitle(title)&&version===VERSION||supportedDerived(title,version)||imageEdition(title,version)};
 })();

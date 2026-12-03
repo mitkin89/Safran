@@ -14,6 +14,12 @@
   if (lang === 'de') return;
 
   const EN = {
+    "Verteilung in der Mischna": "Distribution in the Mishnah",
+    "{} Belege in {} von {} Traktaten": "{} occurrences in {} of {} tractates",
+    "{} von {} Belegen mit wortweise geprüfter Einzelzuordnung": "{} of {} occurrences have a reviewed word-level rendering",
+    "Ausgaben vergleichen": "Compare editions",
+    "Absolute Häufigkeit": "Absolute frequency",
+    "Belegte Kaufmann-Formen nach grammatischer Analyse. Mehrdeutige Formen können in mehreren Gruppen vorkommen.": "Attested Kaufmann forms by grammatical analysis. Ambiguous forms can appear in more than one group.",
     "Quellen & Hinweise": "Sources & notes",
     "Online-Quellen und Editionen": "Online sources and editions",
     "Editionsband / Vorschau (Zugang ggf. erforderlich)": "Edition volume / preview (access may be required)",
