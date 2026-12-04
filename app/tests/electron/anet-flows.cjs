@@ -157,6 +157,9 @@ module.exports=async({win,js,waitFor,book})=>{
  // Katalog: Richelle-Einträge suchbar
  await js("document.querySelector('#anAll').click()");await js("{const f=document.querySelector('#anFilter');f.value='Lachisch';f.dispatchEvent(new Event('input'))}");
  await waitFor("document.querySelectorAll('#anBody .anRichCat .richE').length>=3",'Katalog: Richelle Lachisch',20000);
+ // Stichwörter aus dem COS-Register: deutsche Suche „Passa“ findet den Passa-Brief aus Elephantine (COS 3.46)
+ await js("{const f=document.querySelector('#anFilter');f.value='Passa';f.dispatchEvent(new Event('input'))}");
+ await waitFor("/3\\.46/.test(document.querySelector('#anBody').textContent)&&/Passover/.test(document.querySelector('#anBody').textContent)",'Katalog: Passa → COS 3.46 mit Stichwort',20000);
  await js("{const f=document.querySelector('#anFilter');f.value='ahab';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .anOnomaCat .onomaList li')].some(li=>/Siegel|Seal/.test(li.textContent)&&li.textContent.replace(/[\\u0591-\\u05C7]/g,'').includes('אחאב'))",'Katalog: Siegel mit dem Namen Ahab',20000);
  await js("document.querySelector('#anBody .anOnomaCat .onomaMap[data-k=\"-1\"]').click()");

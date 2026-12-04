@@ -223,7 +223,7 @@ function create(host) {
     if (q) {
       const exact = ids.filter(id => tuWhere(tuText(id)).toLowerCase() === q); // Klick auf „deutsch: …“: genau diese Fundstelle
       // Suche auch in den englischen COS-Titeln und schreibweisen-tolerant (Mesha = Mesa = Meša = Mescha)
-      const ctxHay = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3]].join(' ') : ''; }; // Datierung und Namen
+      const ctxHay = ctxHayAll; // Datierung, Namen, Stichwörter
       const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4], ctxHay('c', c)].join(' '); };
       // Übersetzer (t[3]) werden nicht durchsucht: Namen meinen Personen im Text
       // Zeitraum statt Text („9. Jh. v.“, „1200–1000 v.“): Texte, deren belegte Datierung sich damit überschneidet
@@ -275,11 +275,25 @@ function create(host) {
   const docLine = (id) => { const d = docOf(id); return `<a class="anCos" data-cos="${esc(id)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(id)}</b></a> <span class="anDoc" dir="auto" title="${esc(d[2])}">${esc(d[0])}</span>${d[1] ? ` <small class="muted">${esc(langName(d[1]))}</small>` : ''}`; };
   // Datierung, Personen, Gottheiten aus Einleitung/Register der Bände (anet-context.js); full = alle Namen, sonst gekürzt
   const ctxOf = (kind, id) => window.ANET_CTX?.[kind]?.[id] || null;
+  // Deutsche Suchwörter zu den (englischen) Stichwörtern des COS-Registers – nur für die Suche, angezeigt wird der Registerbegriff
+  const SUBJ_DE = [[/passover/i, 'Passa Pessach Pascha'], [/unleavened/i, 'Mazzot Mazzen ungesäuert'], [/booths|tabernacles/i, 'Laubhütten Sukkot'], [/sabbath/i, 'Sabbat Schabbat'], [/new moon/i, 'Neumond'],
+    [/new year/i, 'Neujahr'], [/akītu|zukru|marzeah|festival|feast/i, 'Fest Feste'], [/jubilee/i, 'Jubeljahr Halljahr'], [/divorce/i, 'Scheidung'], [/adultery/i, 'Ehebruch'], [/marriage/i, 'Ehe Heirat Hochzeit'],
+    [/tithe/i, 'Zehnt'], [/offering|sacrific/i, 'Opfer'], [/priest/i, 'Priester Priesterin'], [/temple/i, 'Tempel'], [/circumcis/i, 'Beschneidung'], [/covenant|treaty/i, 'Bund Vertrag'], [/curse/i, 'Fluch'],
+    [/blessing/i, 'Segen'], [/prophet/i, 'Prophet'], [/slave/i, 'Sklave Sklavin'], [/widow/i, 'Witwe'], [/orphan/i, 'Waise'], [/inherit/i, 'Erbe Erbschaft'], [/loan|debt/i, 'Darlehen Schuld'], [/interest/i, 'Zins'],
+    [/oath/i, 'Eid Schwur'], [/vow/i, 'Gelübde'], [/burial|tomb|grave/i, 'Begräbnis Grab'], [/ancestor|mortuary/i, 'Ahnen Totenkult'], [/divin|omen/i, 'Wahrsagung Omen'], [/dream/i, 'Traum'], [/scribe/i, 'Schreiber'],
+    [/queen-mother/i, 'Königinmutter'], [/purity|impur/i, 'Reinheit Unreinheit'], [/leaven/i, 'Sauerteig'], [/torah/i, 'Tora Weisung'], [/month|nisan|tishri|adar/i, 'Monat'], [/wine/i, 'Wein'], [/beer/i, 'Bier'],
+    [/barley/i, 'Gerste'], [/wheat/i, 'Weizen'], [/oil/i, 'Öl'], [/sale|purchase/i, 'Kauf Verkauf'], [/lease|rent|hire/i, 'Pacht Miete'], [/witness/i, 'Zeuge'], [/judge|court/i, 'Richter Gericht'], [/king(ship)?\b/i, 'König Königtum'],
+    [/lament/i, 'Klage'], [/hymn|prayer/i, 'Hymnus Gebet'], [/incantation|magic/i, 'Beschwörung Magie'], [/flood/i, 'Flut Sintflut'], [/creation/i, 'Schöpfung'], [/sheep|shepherd/i, 'Schaf Hirte']];
+  const subjDe = xs => { const out = new Set(); for (const x of xs) for (const [re, de] of SUBJ_DE) if (re.test(x)) out.add(de); return [...out].join(' '); };
+  // Suchtext eines Textes aus Datierung, Namen und Stichwörtern (mit deutschen Suchwörtern)
+  const ctxHayAll = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3], ...(r[5] || []), subjDe(r[5] || [])].join(' ') : ''; };
   const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
   function ctxHtml(kind, id, full = false) {
-    const r = ctxOf(kind, id); if (!r) return '';
-    const list = (xs, label) => { if (!xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', r[4]))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
-    const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}')].filter(Boolean);
+    // TUAT-Text: Stichwörter der zugehörigen COS-Texte (das COS-Register gilt für denselben Text)
+    const subj = kind === 'c' ? (ctxOf('c', id)?.[5] || []) : [...new Set((tuText(id)?.[7] || []).flatMap(c => ctxOf('c', c)?.[5] || []))];
+    const r = ctxOf(kind, id) || (subj.length ? ['', '', [], [], ''] : null); if (!r) return '';
+    const list = (xs, label, src = r[4]) => { if (!xs || !xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', src))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
+    const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}'), list(subj, 'Stichwörter: {}', I18N.t('COS III, General Index (S. 359–406)'))].filter(Boolean);
     return parts.length ? `<div class="anW muted anCtx">${parts.join(' · ')}</div>` : '';
   }
   const anetHtml = id => { const d = docOf(id); return d[3] ? `<span title="${esc(I18N.t('Ancient Near Eastern Texts (Pritchard), Seiten nach der Konkordanz') + (d[4] ? ': ' + d[4] : ''))}">ANET ${esc(d[3])}</span>` : ''; };
@@ -331,8 +345,8 @@ function create(host) {
     const v = host.verseOf(host.cmtRow), only = !whole && v != null;
     const q = qChap.toLowerCase();
     let list = entries(key, only ? v : null), tlist = tuEntries(key, only ? v : null);
-    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
-    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], t[3], t[4], 'tuat'].join(' ').toLowerCase().includes(q); });
+    if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ctxHayAll('c', e[2]), ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
+    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], t[3], t[4], 'tuat', ctxHayAll('t', e[2]), ...(t[7] || []).map(c => ctxHayAll('c', c))].join(' ').toLowerCase().includes(q); });
     const arts = new Map(); for (const e of list) if (e[8]) arts.set(e[8], (arts.get(e[8]) || 0) + 1);
     if (art && !arts.has(art)) art = '';
     if (art) list = list.filter(e => e[8] === art);
