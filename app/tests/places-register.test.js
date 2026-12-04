@@ -1,0 +1,15 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.join(__dirname,'..');
+test('place register: every findspot belongs to exactly one place; biblical places only by equal name',()=>{
+ const P=JSON.parse(fs.readFileSync(path.join(root,'tools/entities/places.json'),'utf8')).places;
+ const c={window:{}};vm.createContext(c);for(const f of ['anet-sites.js','tuat-sites.js','inscr-data.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+ const seen=new Map();for(const [id,p] of Object.entries(P)){assert.match(id,/^[a-z0-9-]+$/);assert.ok(p.name&&Number.isFinite(p.lon)&&Number.isFinite(p.lat));
+  for(const f of ['cos','tuat','inscr'])for(const k of p[f]||[]){const key=f+':'+k;const s=seen.get(key)||new Set();s.add(id);seen.set(key,s);}
+  assert.ok((p.bible||[]).length<=1,id+': biblische Orte werden nicht zusammengelegt');}
+ for(const k of Object.keys(c.window.ANET_SITES))if(c.window.ANET_SITES[k].length)assert.ok(seen.has('cos:'+k),'COS '+k);
+ for(const k of Object.keys(c.window.TUAT_SITES))if(c.window.TUAT_SITES[k].length)assert.ok(seen.has('tuat:'+k),'TUAT '+k);
+ for(const [k,x] of Object.entries(c.window.INSCR_DATA.ins))if(x.g)assert.equal(seen.get('inscr:'+k)?.size,1,k);
+ assert.ok(P.jerusalem.bible.includes('Jerusalem')&&P.jerusalem.inscr.includes('CIIP 1'));
+ assert.ok(P.dibon.cos.includes('2.23'));
+});
