@@ -15,7 +15,7 @@ function create(host) {
   const script = (src, ready) => window.loadScript(src, ready); // gemeinsamer Nachlader (load-script.js)
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
-    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null), script('anet-context.js', () => window.ANET_CTX).catch(() => null)]).then(data);
+    if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null), I18N.lang !== 'de' ? script('tuat-en.js', () => window.TUAT_EN).catch(() => null) : null, script('anet-context.js', () => window.ANET_CTX).catch(() => null)]).then(data);
     return loading;
   }
   function textSites(cosIds=[],tuIds=[]){
@@ -134,6 +134,11 @@ function create(host) {
   const kwT = w => (w && EN()?.kw[w]) || w || '';
   const kindT = w => (w && EN()?.kind[w]) || w || '';
   const sigT = k => EN()?.sig[k] || SIGLA[k];
+  // TUAT-Titel: in der englischen Oberfläche eigene Übertragung aus tuat-en.js, sonst der deutsche Titel
+  // „Anm. 3“ (TUAT-Fußnote) und Belegangaben „…, S. 5, Einleitung“ / „…, Register“ für die englische Oberfläche
+  const noteT = n => !n || I18N.lang === 'de' ? n || '' : n.replace(/^Anm\./, 'n.');
+  const proofT = p => !p || I18N.lang === 'de' ? p || '' : p.replace(/, S\. (\d)/g, ', p. $1').replace(/, Einleitung$/, ', introduction').replace(/, Register$/, ', index');
+  const tuTitle = t => (t && I18N.lang !== 'de' && window.TUAT_EN?.[t[2]]) || (t && t[2]) || '';
   const marke = m => !m || m === 'keine' ? '' : m; // „keine“ = der Randverweis nennt keine Stelle im Text
   const markeText = m => { m = marke(m); const n = /^\((\d+)\)$/.exec(m); return n ? I18N.t('Stelle {}', n[1]) : m; };
   // Fundstelle als Teile mit Erklärung beim Darüberfahren; where() liefert dieselbe Angabe als Text (zum Kopieren)
@@ -159,7 +164,7 @@ function create(host) {
     const tuRefs = cos => (tuat().c[cos] || []).map(([id, part]) => [tuText(id), part, id]).filter(x => x[0]);
   function tuLine(cos, inline = false) { // „deutsch: TUAT III/4, S. 646 (Auszug)“ – Klick zeigt den Text im Katalog; darunter getrennt die freien Editionen
     const refs = tuRefs(cos);
-    const xs = refs.map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2], t[3]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</a>`);
+    const xs = refs.map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), tuTitle(t), t[3]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}</a>`);
     // AOT² (Greßmann 1926, gemeinfrei): Link auf die Seite im Digitalisat bei archive.org
     for (const [von, bis, titel, part] of (tuat().a || {})[cos] || []) {
       const u = `https://archive.org/details/gtu_32400005669209_1/page/${von === 1 ? 'n14' : von}/mode/1up`;
@@ -180,19 +185,19 @@ function create(host) {
   function tuEntries(key, v) { return (tuat().r[key] || []).filter(e => covers(e, v)); }
   function tuItem(e, { verse = true } = {}) {
     const t = tuText(e[2]) || ['', '', '', '', '', 0, '', []];
-    return `<div class="anE tuE${verse ? '' : ' nv'}" data-tuat-id="${esc(e[2])}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[e[2]])}</span></div>`
-      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + e[4] : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
+    return `<div class="anE tuE${verse ? '' : ' nv'}" data-tuat-id="${esc(e[2])}" data-cos-ids="${esc(t[7].join(' '))}" data-vs="${e[0]}-${e[1]}"><div class="anH${verse ? '' : ' nov'}">${verse ? `<span class="anVs"><a class="anV" data-v="${e[0]}" title="${esc(I18N.t('Zum Vers springen'))}">${esc(verseLabel(e))}</a></span>` : ''}<span><b title="${esc(tuSeries(t[0]))}">${esc(t[0])}</b> <span class="anDoc">${esc(tuTitle(t))}</span> ${siteButtons([],[e[2]])}</span></div>`
+      + `<div class="anW muted">${esc([I18N.t('S. {}', e[3]) + (e[4] ? ' ' + noteT(e[4]) : ''), t[3]].filter(Boolean).join(' · '))}${t[7].length ? ' · ' + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div></div>`;
   }
   function catItem(id) {
     const t = tuText(id); if (!t) return '';
     const ext = extLinks(t);
-    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(t[2])}</span> ${siteButtons([],[id])}</div>`
+    return `<div class="anE tuE${t[5] ? ' tuSec' : ''}" data-tuat-id="${esc(id)}" data-cos-ids="${esc(t[7].join(' '))}"><div class="anT"><b title="${esc(tuSeries(t[0]))}">${esc(tuWhere(t))}</b> <span class="anDoc">${esc(tuTitle(t))}</span> ${siteButtons([],[id])}</div>`
       + `<div class="anW muted">${[esc(t[3]), esc(t[4]), abbrHtml(t[6])].filter(Boolean).join(' · ')}${t[7].length ? (t[3] || t[4] || t[6] ? ' · ' : '') + t[7].map(c => `<a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}">COS ${esc(c)}</a>`).join(', ') : ''}</div>${ctxHtml('t', id)}${ext ? `<div class="anW tuExt">${ext}</div>` : ''}</div>`;
   }
   // COS-Text als Katalogeintrag: Nummer, Titel, Sprache, Zahl der Bibelstellen, deutsche Fassung in TUAT
   function cosItem(c) {
     const d = docOf(c), n = (revIndex().get(c) || []).length;
-    const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), t[2]].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
+    const tu = tuRefs(c).map(([t, part, id]) => `<a class="anTuRef" data-tu="${esc(id)}" title="${esc([tuSeries(t[0]), tuTitle(t)].filter(Boolean).join(' · ') + ' – ' + I18N.t('im Katalog zeigen'))}">${esc(tuWhere(t))}</a>${part ? ` <small>(${esc(I18N.t('Auszug'))})</small>` : ''}`);
     return `<div class="anE cosE" data-cos-ids="${esc(c)}"><div class="anT"><a class="anCos" data-cos="${esc(c)}" title="${esc(I18N.t('Alle Bibelstellen zu diesem COS-Text'))}"><b>COS ${esc(c)}</b></a> <span class="anDoc">${esc(d[0])}</span> ${siteButtons([c])}</div>`
       + `<div class="anW muted">${[esc(langName(d[1])), esc(I18N.t('{} Bibelstellen', n)), tu.length ? esc(I18N.t('deutsch:')) + ' ' + tu.join(', ') : ''].filter(Boolean).join(' · ')}</div>${ctxHtml('c', c)}</div>`;
   }
@@ -229,7 +234,7 @@ function create(host) {
       // Zeitraum statt Text („9. Jh. v.“, „1200–1000 v.“): Texte, deren belegte Datierung sich damit überschneidet
       const span = /\d/.test(qCat) && /J[ht]\.|\bv\.|^\s*\d{3,4}\s*(?:[–-]\s*\d{1,4})?\s*$/.test(qCat) && window.Dating ? window.Dating.parse(qCat) : null;
       const inSpan = d => { const r = d && window.Dating.parse(d); return !!r && r[0] <= span[1] && r[1] >= span[0]; };
-      const hit = span ? ids.filter(id => inSpan(ctxOf('t', id)?.[0]) || tuText(id)[7].some(c => inSpan(ctxOf('c', c)?.[0]))) : exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
+      const hit = span ? ids.filter(id => inSpan(ctxOf('t', id)?.[0]) || tuText(id)[7].some(c => inSpan(ctxOf('c', c)?.[0]))) : exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], tuTitle(t), t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && (span ? inSpan(ctxOf('c', c)?.[0]) : fold(cosHay(c)).includes(qf)));
@@ -287,12 +292,12 @@ function create(host) {
   const subjDe = xs => { const out = new Set(); for (const x of xs) for (const [re, de] of SUBJ_DE) if (re.test(x)) out.add(de); return [...out].join(' '); };
   // Suchtext eines Textes aus Datierung, Namen und Stichwörtern (mit deutschen Suchwörtern)
   const ctxHayAll = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3], ...(r[5] || []), subjDe(r[5] || [])].join(' ') : ''; };
-  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', I18N.lang === 'de' || !window.Dating ? r[0] : window.Dating.toEnglish(r[0])))}</span>` : ''; };
+  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', proofT(r[1])))}">${esc(I18N.t('Datierung: {}', I18N.lang === 'de' || !window.Dating ? r[0] : window.Dating.toEnglish(r[0])))}</span>` : ''; };
   function ctxHtml(kind, id, full = false) {
     // TUAT-Text: Stichwörter der zugehörigen COS-Texte (das COS-Register gilt für denselben Text)
     const subj = kind === 'c' ? (ctxOf('c', id)?.[5] || []) : [...new Set((tuText(id)?.[7] || []).flatMap(c => ctxOf('c', c)?.[5] || []))];
     const r = ctxOf(kind, id) || (subj.length ? ['', '', [], [], ''] : null); if (!r) return '';
-    const list = (xs, label, src = r[4]) => { if (!xs || !xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', src))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
+    const list = (xs, label, src = proofT(r[4])) => { if (!xs || !xs.length) return ''; const shown = full ? xs : xs.slice(0, 6), more = xs.length - shown.length; return `<span title="${esc(I18N.t('Beleg: {}', src))}">${esc(I18N.t(label, shown.join(', ') + (more > 0 ? ' ' + I18N.t('und {} weitere', more) : '')))}</span>`; };
     const parts = [ctxDate(kind, id), list(r[2], 'Personen: {}'), list(r[3], 'Gottheiten: {}'), list(subj, 'Stichwörter: {}', I18N.t('COS III, General Index (S. 359–406)'))].filter(Boolean);
     return parts.length ? `<div class="anW muted anCtx">${parts.join(' · ')}</div>` : '';
   }
@@ -346,7 +351,7 @@ function create(host) {
     const q = qChap.toLowerCase();
     let list = entries(key, only ? v : null), tlist = tuEntries(key, only ? v : null);
     if (q) list = list.filter(e => { const d = docOf(e[2]); return [e[2], e[7], e[8], kwT(e[7]), kindT(e[8]), marke(e[6]), d[0], d[1], langName(d[1]), d[2], d[3], d[4], ctxHayAll('c', e[2]), ...tuRefs(e[2]).map(([t]) => t.slice(0, 4).join(' ') + ' ' + tuWhere(t))].join(' ').toLowerCase().includes(q); });
-    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], t[3], t[4], 'tuat', ctxHayAll('t', e[2]), ...(t[7] || []).map(c => ctxHayAll('c', c))].join(' ').toLowerCase().includes(q); });
+    if (q) tlist = tlist.filter(e => { const t = tuText(e[2]) || []; return [t[0], t[2], tuTitle(t), t[3], t[4], 'tuat', ctxHayAll('t', e[2]), ...(t[7] || []).map(c => ctxHayAll('c', c))].join(' ').toLowerCase().includes(q); });
     const arts = new Map(); for (const e of list) if (e[8]) arts.set(e[8], (arts.get(e[8]) || 0) + 1);
     if (art && !arts.has(art)) art = '';
     if (art) list = list.filter(e => e[8] === art);
@@ -413,7 +418,7 @@ function create(host) {
       ...entries(key, v).map(e => ({ from: from(e), target: 'cos:' + e[2], kind: e[8] || 'umwelttext', source: 'COS', checked: true,
         proof: `COS ${cosVol(e[2])}, ${I18N.t('S. {}', e[3])}${e[4] ? ' ' + e[4] : ''}${e[6] ? ' · ' + e[6] : ''}`, data: { keyword: e[7] || '' } })),
       ...tuEntries(key, v).map(e => { const t = tuat().t[e[2]] || []; return { from: from(e), target: 'tuat:' + e[2], kind: 'umwelttext', source: 'TUAT', checked: true,
-        proof: `${t[0] || 'TUAT'}, ${I18N.t('S. {}', e[3])}${e[4] ? ' · ' + e[4] : ''}`, data: { title: t[2] || '' } }; }),
+        proof: `${t[0] || 'TUAT'}, ${I18N.t('S. {}', e[3])}${e[4] ? ' · ' + noteT(e[4]) : ''}`, data: { title: tuTitle(t) } }; }),
     ];
   }
   function xrefsBack(scheme, key) {
@@ -428,7 +433,7 @@ function create(host) {
     pushNav(); catalog = true; cosView = ''; render();
     const f = $('#anFilter'); f.value = scheme === 'cos' ? key : (tuText(key)?.[2] || key); f.dispatchEvent(new Event('input')); $('#anetPanel').hidden = false;
   }
-  const xrefLabel = (scheme, key) => !data() ? '' : scheme === 'cos' ? `COS ${key} · ${docOf(key)[0] || ''}` : (t => t ? `${t[0]}, S. ${t[1]} · ${t[2]}` : '')(tuText(key));
+  const xrefLabel = (scheme, key) => !data() ? '' : scheme === 'cos' ? `COS ${key} · ${docOf(key)[0] || ''}` : (t => t ? `${t[0]}, ${I18N.t('S. {}', t[1])} · ${tuTitle(t)}` : '')(tuText(key));
   if (window.Xref) window.Xref.register('anet', { schemes: ['cos', 'tuat'], has: title => TANAKH.has(title), query: xrefs, reverse: xrefsBack, show: (s, k) => { xrefShow(s, k).catch(() => {}); }, label: xrefLabel });
   // 🏛 am Versrand: Verse, zu denen COS oder TUAT einen altorientalischen Text nennen (über das gemeinsame Verweismodell)
   function markRows() {
@@ -498,7 +503,7 @@ function create(host) {
       if(!by.length){button.title=I18N.t('Für die angezeigten Einträge ist kein Fundort auf der Karte verzeichnet.');return;}
       button.title=I18N.t('Fundorte der angezeigten Texte auf der Karte zeigen');
       // je Fundort die Texte (COS-Sigle und Titel bzw. TUAT-Fundstelle) für die Ortsinfo der Karte
-      const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?t[2]:''};};
+      const textOf=k=>{const [kind,id]=k.split(' ');if(kind==='COS'){const d=docOf(id);return {id:k,sig:k,title:d[0],note:d[1]?langName(d[1]):''};}const t=tuText(id);return {id:k,sig:t?t[0]+', '+I18N.t('S. {}',t[1]):k,title:t?tuTitle(t):''};};
       const sites=by.map(p=>({n:p.name+' · '+(p.ids.size===1?I18N.t('1 Text'):I18N.t('{} Texte',p.ids.size))+(p.uncertain?' · '+I18N.t('Hauptfundort / unsichere Zuordnung'):''),lon:p.lon,lat:p.lat,texts:[...p.ids].map(textOf)}));
       window.__mapOpenSites(label,sites,k=>{const x=textOf(k),f=$('#anFilter');if(all&&!catalog){catalog=true;cosView='';render();}f.value=catalog||!k.startsWith('COS ')?x.title:k.slice(4);f.dispatchEvent(new Event('input'));$('#anetPanel').hidden=false;});
     }catch{button.title=I18N.t('Die Daten konnten nicht geladen werden.');}

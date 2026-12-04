@@ -344,7 +344,10 @@ for n,(v,de,en) in OLD.items(): INS[f'CPJ {n}']=dict(c='CPJ',vol=v,n=n,site='',s
 PROL={'A':'Gerichtsbarkeit der Juden in Alexandria','B':'Gerusia mit 71 Mitgliedern','C':'Große Synagoge Alexandrias und Krieg des Quietus','D':'Aramäische Ketubbot der Alexandriner (Hillel)',
  'E':'„Das Gesetz des Staates ist Gesetz“ (Mar Samuel)','F':'Alexandrinische Handwerker im Tempel','G':'„Heilige Gemeinde Jerusalems“','H':'Hebräischer Papyrus zum Jom-Kippur-Ritual',
  'I':'Alexandriner und palästinische Rabbinen','J':'Dekalog im Tempel (Papyrus Nash)'}
-for k,tp in PROL.items(): INS[f'CPJ I Prol. {k}']=dict(c='CPJ',intro=True,vol='I',site='Prolegomena',title=tp)
+PROL_EN={'A':'Jewish jurisdiction in Alexandria','B':'Gerousia of 71 members','C':'Great synagogue of Alexandria and the war of Quietus','D':'Aramaic ketubbot of the Alexandrians (Hillel)',
+ 'E':'“The law of the state is law” (Mar Samuel)','F':'Alexandrian craftsmen in the Temple','G':'“Holy congregation of Jerusalem”','H':'Hebrew papyrus on the Yom Kippur ritual',
+ 'I':'Alexandrians and Palestinian rabbis','J':'Decalogue in the Temple (Nash Papyrus)'}
+for k,tp in PROL.items(): INS[f'CPJ I Prol. {k}']=dict(c='CPJ',intro=True,vol='I',site='Prolegomena',site_en='Prolegomena',title=tp,title_en=PROL_EN[k])
 for raw,ref,iid,pg in [
   ('Thoseftha Kethuboth 3. 1','Tosefta Ketubot 3:1','A',10),('Thoseftha Peah 4. 6','Tosefta Peah 4:6','A',10),('b. Kethuboth 25a','Ketubot 25a','A',32),('j. Kethuboth 2.26d','Jerusalem Talmud Ketubot 2','A',32),
   ('Thos. Sukkah 4.6','Tosefta Sukkah 4:6','B',10),('b. Sukkah 51b','Sukkah 51b','B',10),
@@ -886,6 +889,18 @@ def _art(k,v):
 # Titel, die beim Einlesen aus dem Literaturverweis statt der Überschrift kamen (CPJ II, Inhaltsverzeichnis)
 for _k,_t in {'CPJ 156':'Isidoros and Lampon before Claudius (Acta Isidori)'}.items():
   if _k in INS: INS[_k]['title']=INS[_k]['title_en']=_t
+# IJO II ist deutsch: englische Wiedergabe der Überschriften für die englische Oberfläche (eigene Übertragung)
+IJO2_EN={1:'A pendant of unknown provenance',2:'A pendant of unknown provenance',3:'The tomb of Iulia from Asia in Jerusalem',4:'Gravestone of Symmachos',5:'A decree of the community',
+ 8:'The tomb of Aurelius Gaius',10:'A donation for the Jerusalem Temple from Rhodes (?)',13:'The tomb of Eugenis',15:'A seat in the odeion',19:'A Jewish (?) dedication to God',20:'The synagogue',
+ 22:'A list of names',24:'Shechemites',26:'A donation for the community',29:'A bridge?',47:'The “younger Jews”',48:'The tomb of Straton in Magnesia on the Sipylos',52:'An inscription',
+ 53:'The fountain of a synagogue',63:'Vow of the priest Samoes',64:'Vow of the comes Paulus',68:'Donation of Aur. Eulogios',71:'Donation',92:'The donation of Aur. Euphrosynos for his son',
+ 113:'A donation',131:'A liturgical inscription',146:'The tomb of Fabius Zosimos',148:'An archisynagogos from Kyzikos (?) in Tarraco',151:'The tomb of Sanbatis',152:'The tomb of Alexandros',
+ 153:'A psalm quotation',166:'The tomb of Sara',169:'A dedication',170:'Fragment of a prayer',173:'The tomb of Makaria and Alexandria',174:'The curses of Deuteronomy',176:'A tomb curse',
+ 178:'The tomb of P. Catilius Hermas from Akmoneia in Rome',185:'The tomb of Ignatios and Dada',186:'A family tomb',191:'The tomb of Nikotimos',205:'The tomb of Aurelia Augusta',
+ 211:'The tomb of Menis',215:'The Most High God and the holy refuge'}
+for _n,_t in IJO2_EN.items():
+  _v=INS.get(f'IJO II {_n}')
+  if _v and not _v.get('title_en'): _v['title_en']=_t
 ins={}
 _rab={r['ins'] for r in REFS if not r.get('o')}
 miss=[k for k in INS if k not in KW and k in _rab]
@@ -907,7 +922,7 @@ if os.environ.get('KWCTX'):  # Arbeitshilfe: Zusammenhang der Stellen bei Eintr�
 print('Einträge nur mit Bibel/Josephus/Qumran:',sum(1 for k in INS if k not in _rab))
 for k,v in INS.items():
   if v['c']=='JIGRE' and v.get('new'):
-    ins[k]=dict(c='JIGRE',n=v['n'],site=v['site'],t=v['title'],date=v['date'])
+    ins[k]=dict(c='JIGRE',n=v['n'],site=v['site'],t=v['title'],date=v['date'],**({'t_en':'Inscription'} if v['title']=='Inschrift' else {}))
   elif v['c']=='JIGRE':
     n=v['n']; ins[k]=dict(c='JIGRE',n=n,site=v['site'],site_en=PEN[n],t=v['title'],t_en=EN[n],date=v['date'],date_en=DEN[n])
   elif v['c'] in ('JIWE','CPJ','IJO') and not v.get('intro'): ins[k]=dict(c=v['c'],n=v['n'],vol=v['vol'],site=v['site'],site_en=v.get('site_en',v['site']),t=v['title'],t_en=v['title_en'],date=v['date'],date_en=v['date_en'],**({'p':v['page']} if v.get('page') else {}),**({'sig':v['sig']} if v.get('sig') else {}))
