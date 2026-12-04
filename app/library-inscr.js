@@ -75,6 +75,17 @@ function hits(title, chap, v) {
     return verse == null || p.b == null || (verse >= p.b && verse <= p.b2);
   });
 }
+// Anbieter im gemeinsamen Verweismodell (xref-registry.js): Stelle -> Inschriften, mit Beleg (Seite und Stelle, wie die Edition sie druckt)
+const kindOf = x => x.intro ? 'einleitung' : x.c === 'HLE' ? 'aufsatz' : 'inschrift';
+function xrefs(title, chap, v) {
+  const d = data(); if (!d) return [];
+  return hits(title, chap, v).map(h => {
+    const r = d.refs[h.i], x = d.ins[r[1]] || {};
+    return { from: { title, chap: String(chap), v1: h.p.b ?? null, v2: h.p.b2 ?? h.p.b ?? null }, target: 'inscr:' + r[1], kind: kindOf(x), source: x.c,
+      proof: [(x.c || '') + (x.vol ? ' ' + x.vol : '') + (r[3] ? ', S. ' + r[3] : ''), r[2]].filter(Boolean).join(' · '), checked: true, data: { i: h.i, id: r[1] } };
+  });
+}
+if (window.Xref) window.Xref.register('inscr', { has: title => !!data() && index().has(normBook(title)), query: xrefs });
 function create(host) {
   const esc = s => host.esc(s), t = (s, ...a) => host.t(s, ...a), en = () => host.lang() !== 'de';
   const insOf = id => (data()?.ins[id]) || {};
@@ -123,8 +134,8 @@ function create(host) {
     if (!index().has(normBook(v.group.title))) return;
     for (const r of rows) {
       const n = rowVerse(r.dataset.l); if(n==null)continue;
-      const hs = hits(v.group.title, chap, n).filter(h => isObj(data().refs[h.i][1])); if (!hs.length) continue; // nur Inschriften und Papyri
-      const ids = [...new Set(hs.map(h => data().refs[h.i][1]))];
+      const hs = xrefs(v.group.title, chap, n).filter(r => r.kind === 'inschrift'); if (!hs.length) continue; // nur Inschriften und Papyri (gemeinsames Verweismodell)
+      const ids = [...new Set(hs.map(r => r.data.id))];
       const names = ids.map(id => { const x = insOf(id), o = desc(id), k = tr(x, 'k'); return o.b + ': ' + (x.c === 'HLE' ? BOOK : o.d) + (k ? ' – ' + k : ''); });
       const lab = r.querySelector('.lab'); if (!lab) continue;
       lab.insertAdjacentHTML('beforeend', `<button type="button" class="inMk" title="${esc(t('Inschriften zu dieser Stelle') + ':\n' + names.join('\n'))}" aria-label="${esc(t('Inschriften zu dieser Stelle') + ': ' + ids.length)}">🪨</button>`);
@@ -328,5 +339,5 @@ function create(host) {
   }
   return { overview, load, markRows, open, refresh, select, render, available };
 }
-return { create, parse, parseNode, nodeKey, hits, load, normBook, onlineSources };
+return { create, parse, parseNode, nodeKey, hits, xrefs, load, normBook, onlineSources };
 })();
