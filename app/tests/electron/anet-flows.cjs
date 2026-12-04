@@ -134,4 +134,8 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("/Bulle|Bulla/.test(document.querySelector('#wcBody .onomaSec')?.textContent||'')",'Wortkarte: Hiskija auf Fundstücken',20000);
  assert(await js("/\\d+ (Belege|attestations)/.test(document.querySelector('#wcBody .onomaSec h4').textContent)"),'Zahl der Belege');
  await js("document.querySelector('#formsPanel').hidden=true");
+ // ANET-Leiste: Namen des Kapitels auf Fundstücken (2 Kön 18: Hiskija u. a.)
+ await js("document.querySelector('#anBtn').click()");
+ await waitFor("document.querySelector('#anBody .anOnoma')",'ANET-Leiste: Namen auf Fundstücken',20000);
+ assert(await js("[...document.querySelectorAll('#anBody .anOnoma .onomaName summary')].some(s=>s.textContent.replace(/[\\u0591-\\u05C7]/g,'').includes('חזקיהו'))"),'Hiskija in der ANET-Leiste');
 };

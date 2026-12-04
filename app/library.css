@@ -3618,3 +3618,6 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .onomaSec .onomaSrc { cursor: pointer; color: var(--accent); }
 .onomaSec .onomaMap { font-size: 12px; padding: 0 6px; }
 .onomaSec .onomaNote { font-size: .85em; margin: 2px 0 0; }
+.anOnoma { margin-top: 10px; }
+.anOnoma .onomaName > summary { cursor: pointer; padding: 2px 0; }
+.anOnoma .onomaName > .onomaList { margin-top: 2px; }
