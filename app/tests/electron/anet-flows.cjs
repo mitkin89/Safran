@@ -133,6 +133,9 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#wpop .wcard').click()");
  await waitFor("/Bulle|Bulla/.test(document.querySelector('#wcBody .onomaSec')?.textContent||'')",'Wortkarte: Hiskija auf Fundstücken',20000);
  assert(await js("/\\d+ (Belege|attestations)/.test(document.querySelector('#wcBody .onomaSec h4').textContent)"),'Zahl der Belege');
+ await waitFor("/Stark ist Yah/.test(document.querySelector('#wcBody .dahpnSec')?.textContent||'')",'Wortkarte: Namensdeutung nach DAHPN',20000);
+ assert(await js("(()=>{const d=document.querySelector('#wcBody .dahpnSec'),o=document.querySelector('#wcBody .onomaSec');return !!(d&&o&&d.compareDocumentPosition(o)&Node.DOCUMENT_POSITION_FOLLOWING)})()"),'Namensdeutung vor den Fundstücken');
+ assert(await js("/„/.test(document.querySelector('#wcBody .onomaSec .dahpnGl')?.textContent||'')"),'Deutung beim Fundstück');
  await js("document.querySelector('#formsPanel').hidden=true");
  // ANET-Leiste: Namen des Kapitels auf Fundstücken (2 Kön 18: Hiskija u. a.)
  await js("document.querySelector('#anBtn').click()");

@@ -3625,3 +3625,8 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .onomaRich abbr, .anRich abbr { text-decoration: none; border-bottom: 1px dotted currentColor; }
 .onomaSec a.onomaRef { cursor: pointer; color: var(--accent); }
 .anRich { margin-top: 10px; }
+.dahpnSec .dahpnE { margin: 4px 0 6px; }
+.dahpnSec .dahpnRow { font-size: .9em; margin-top: 1px; }
+.dahpnSec .dahpnSrc { cursor: pointer; color: var(--accent); }
+.dahpnSec .dahpnDist { font-size: .88em; margin-top: 2px; }
+.dahpnSec .dahpnDist > summary { cursor: pointer; color: var(--muted, #888); }

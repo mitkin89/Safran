@@ -14,6 +14,16 @@ function loadR() {
   if (rdata()) return Promise.resolve(rdata());
   return rLoading ||= new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'richelle-data.js'; s.onload = () => ok(rdata()); s.onerror = e => { rLoading = null; fail(e); }; document.head.appendChild(s); });
 }
+let dLoading = null;
+const ddata = () => window.DAHPN || null;
+function loadD() {
+  if (ddata()) return Promise.resolve(ddata());
+  return dLoading ||= new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'dahpn-data.js'; s.onload = () => ok(ddata()); s.onerror = e => { dLoading = null; fail(e); }; document.head.appendChild(s); });
+}
+const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
+const dkey = c => c.replace(/[ךםןףץ]/g, x => FIN[x]);
+// Übersetzung des Namens nach DAHPN: zuerst die inschriftliche, sonst die biblische Analyse
+const dahpnGloss = c => { const D = ddata(); if (!D) return ''; const k = dkey(c), e = (D.e[k] || D.b[k] || [])[0]; return e ? e[2] : ''; };
 const cons = s => String(s || '').replace(/[֑-ׇ]/g, '');
 const TYPE = { ostracon: 'Ostrakon', 'stamped jar': 'Krugstempel', bulla: 'Bulle', seal: 'Siegel', 'inscribed jar': 'Beschrifteter Krug', inscription: 'Inschrift', papyrus: 'Papyrus' };
 const UNIT = { Judah: 'Juda', Israel: 'Israel', Ammon: 'Ammon', Philistia: 'Philistäa', Edom: 'Edom', Moab: 'Moab', Phoenicia: 'Phönizien', Aram: 'Aram' };
@@ -39,7 +49,7 @@ function items(head, gloss) {
 function create(host) {
   const t = (s, ...a) => (window.I18N ? I18N.t(s, ...a) : s), esc = host.esc, nB = n => t(n === 1 ? '{} Beleg' : '{} Belege', n);
   const srcLink = () => `<a class="onomaSrc" data-url="https://www.onomasticon.net/" title="${esc(t('Personennamen der Eisenzeit II auf beschrifteten Fundstücken (Mitka R. Golub, Hebrew University)'))}">onomasticon.net</a>`;
-  const listHtml = its => '<ul class="onomaList">' + its.map(x => `<li><span dir="rtl" lang="he">${esc(x.name)}</span>${x.variant ? ` <small class="muted">(${esc(t('Schreibvariante'))})</small>` : ''} · ${esc(t(TYPE[x.type] || x.type))} · ${esc(x.site)}${x.unit ? ` <small class="muted">(${esc(t(UNIT[x.unit] || x.unit))})</small>` : ''} <small class="muted">· ${esc(x.bib)}</small>${(x.rich || []).map(richLine).join('')}</li>`).join('') + '</ul>';
+  const listHtml = its => '<ul class="onomaList">' + its.map(x => `<li><span dir="rtl" lang="he">${esc(x.name)}</span>${x.variant ? ` <small class="muted">(${esc(t('Schreibvariante'))})</small>` : ''}${dahpnGloss(x.name) ? ` <small class="muted dahpnGl" title="${esc(t('Deutung nach DAHPN'))}">„${esc(dahpnGloss(x.name))}“</small>` : ''} · ${esc(t(TYPE[x.type] || x.type))} · ${esc(x.site)}${x.unit ? ` <small class="muted">(${esc(t(UNIT[x.unit] || x.unit))})</small>` : ''} <small class="muted">· ${esc(x.bib)}</small>${(x.rich || []).map(richLine).join('')}</li>`).join('') + '</ul>';
   // Bibelstelle als Link: „Jer 36,10“ (de) bzw. „Jeremiah 36:10“
   const bookName = b => (I18N.lang === 'de' && window.Refs?.deNames ? (window.Refs.deNames(b).split(' / ')[0] || b) : b);
   const vs = (v1, v2) => !v1 ? '' : v2 > v1 ? v1 + '–' + v2 : String(v1);
@@ -61,7 +71,7 @@ function create(host) {
   // Abschnitt für die Wortkarte; null, wenn kein Personenname oder kein Beleg
   async function section(lemmaHead, gloss) {
     if (!lemmaHead || !isPerson(gloss)) return null;
-    try { await load(); await loadR().catch(() => null); } catch { return null; }
+    try { await load(); await Promise.all([loadR().catch(() => null), loadD().catch(() => null)]); } catch { return null; }
     const its = items(lemmaHead, gloss); if (!its) return null;
     const sec = document.createElement('section'); sec.className = 'wcSec onomaSec';
     sec.innerHTML = `<h4>${esc(t('Auf Fundstücken'))} <small>${srcLink()} · ${esc(nB(its.length))}</small>`
@@ -74,14 +84,14 @@ function create(host) {
   // Block für die ANET-Leiste: alle Personennamen eines Kapitels bzw. Verses (lemmas: [[head, gloss, Anzeige], …]) mit Belegen
   async function block(lemmas) {
     if (!lemmas.some(l => isPerson(l[1]))) return null;
-    try { await load(); await loadR().catch(() => null); } catch { return null; }
+    try { await load(); await Promise.all([loadR().catch(() => null), loadD().catch(() => null)]); } catch { return null; }
     const names = []; const seen = new Set();
     for (const [head, gloss, shown] of lemmas) { const c = cons(head); if (seen.has(c)) continue; seen.add(c); const its = items(head, gloss); if (its) names.push({ head, shown, its }); }
     if (!names.length) return null;
     const all = names.flatMap(x => x.its), el = document.createElement('div'); el.className = 'onomaSec anOnoma';
     el.innerHTML = `<h4 class="tuHead">${esc(t('Namen auf Fundstücken'))} <small class="muted">${srcLink()} · ${esc(t('{} Namen · {} Belege', names.length, all.length))}</small>`
       + (hasSites(all) ? ` <button type="button" class="onomaMap" data-k="-1" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : '') + '</h4>'
-      + names.map((x, k) => `<details class="onomaName"><summary><span dir="rtl" lang="he">${esc(x.head)}</span> ${esc(x.shown)} <small class="muted">· ${esc(nB(x.its.length))}</small>${hasSites(x.its) ? ` <button type="button" class="onomaMap" data-k="${k}" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : ''}</summary>${listHtml(x.its)}</details>`).join('')
+      + names.map((x, k) => `<details class="onomaName"><summary><span dir="rtl" lang="he">${esc(x.head)}</span> ${esc(x.shown)}${dahpnGloss(cons(x.head)) ? ` <small class="muted dahpnGl" title="${esc(t('Deutung nach DAHPN'))}">„${esc(dahpnGloss(cons(x.head)))}“</small>` : ''} <small class="muted">· ${esc(nB(x.its.length))}</small>${hasSites(x.its) ? ` <button type="button" class="onomaMap" data-k="${k}" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : ''}</summary>${listHtml(x.its)}</details>`).join('')
       + note();
     wireSrc(el); wireRefs(el);
     el.querySelectorAll('.onomaMap').forEach(b => b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const k = +b.dataset.k; k < 0 ? showMap(t('Namen auf Fundstücken'), all) : showMap(cons(names[k].head), names[k].its); }));
@@ -102,7 +112,26 @@ function create(host) {
     wireRefs(el);
     return el;
   }
-  return { section, block, richelle, lookup, load };
+  // Wortkarte: Namensdeutung nach DAHPN (biblische Analyse; gleiche Konsonanten, Schlussformen gleich)
+  const DURL = id => `https://www.dahpn.gwi.uni-muenchen.de/name/?id=${id}&type=bib&db=261`;
+  async function dahpn(lemmaHead, gloss) {
+    if (!lemmaHead || !isPerson(gloss)) return null;
+    let D; try { D = await loadD(); } catch { return null; }
+    const es = D?.b[dkey(cons(lemmaHead))]; if (!es || !es.length) return null;
+    const sec = document.createElement('section'); sec.className = 'wcSec dahpnSec';
+    const row = (lab, v) => v ? `<span><small class="muted">${esc(t(lab))}</small> ${v}</span>` : '';
+    sec.innerHTML = `<h4>${esc(t('Namensdeutung'))} <small><a class="dahpnSrc" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>`
+      + es.map(([form, tr, ue, sem, str, bas, wur, wkl, lxx, vg, dist, sex, id]) => `<div class="dahpnE">`
+        + `<div><span dir="rtl" lang="he">${esc(form)}</span>${tr ? ` <i>${esc(tr)}</i>` : ''}${ue ? ` · <b>„${esc(ue)}“</b>` : ''}${id ? ` <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}</div>`
+        + `<div class="dahpnRow">${[row('Bedeutungsfeld', esc(sem)), row('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), row('Basis', esc(bas)), row('Wurzel', esc([wur, wkl].filter(Boolean).join(', ')))].filter(Boolean).join(' · ')}</div>`
+        + ((lxx || vg) ? `<div class="dahpnRow">${[row('LXX', esc(lxx)), row('Vulgata', esc(vg))].filter(Boolean).join(' · ')}</div>` : '')
+        + (dist ? `<details class="dahpnDist"><summary>${esc(dist.split(':')[0])}</summary>${esc(dist.slice(dist.indexOf(':') + 1).trim())}</details>` : '')
+        + `</div>`).join('')
+      + `<p class="muted onomaNote">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</p>`;
+    sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));
+    return sec;
+  }
+  return { section, block, richelle, dahpn, lookup, load };
 }
 return { create, lookup, load, isPerson };
 })();
