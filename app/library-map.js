@@ -393,7 +393,10 @@ window.LibraryMap = (() => {
     return h;
   }
   const mapRefLinkTxt = ref => `<a data-ref="${host.esc(ref)}">${host.esc(ref)}</a>`;
-  function mapInfo() { MP.rhov = null; mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); }
+  // Knöpfe 🏛 / 🪨 / Jerusalem zeigen, ob ihre Auswahl gerade auf der Karte liegt
+  function mapSelBtns() { const L = MP.over?.label || '', on = (id, lab) => { const b = host.$(id); if (b) { const x = L === I18N.t(lab); b.classList.toggle('on', x); b.setAttribute('aria-pressed', x ? 'true' : 'false'); } };
+    on('#mapAnetAll', 'ANET · alle Fundorte (COS, TUAT)'); on('#mapInscrAll', 'Inschriften · alle Fundorte'); const j = host.$('#mapJerB'); if (j) { j.classList.toggle('on', !!MP.jer); j.setAttribute('aria-pressed', MP.jer ? 'true' : 'false'); } }
+  function mapInfo() { mapSelBtns(); MP.rhov = null; mapInfo0(); if (MP.sel < 0) host.$('#mapInfo').insertAdjacentHTML('afterbegin', mapRouteBox()); }
   // Zahl der Orte je Epoche in der aktuellen Ansicht auf den Epochen-Knöpfen (die Knöpfe sind zugleich die Farblegende)
   function mapPerCounts() {
     const n = [0, 0, 0, 0], add = i => { const m = mapPm(i); for (let k = 0; k < 4; k++) if (m >> k & 1) n[k]++; };

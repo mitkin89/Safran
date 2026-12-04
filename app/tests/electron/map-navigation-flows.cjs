@@ -22,6 +22,7 @@ module.exports=async({win,js,waitFor})=>{
   assert(!(await js("window.__MP.jer")) && await js("document.querySelector('#mapJer').hidden"),'Zoom allein öffnet die Jerusalem-Karte nicht');
   await js("document.querySelector('#mapJerB').click()");
   assert(await js("window.__MP.jer===true && !document.querySelector('#mapBack').disabled"),'Jerusalem-Knopf öffnet die Detailkarte, Zurück ist möglich');
+  await waitFor("document.querySelector('#mapJerB').classList.contains('on')",'Jerusalem-Knopf hervorgehoben');
   await waitFor("window.__mapPerf.pathDraws>0",'Jerusalem mit geladenen Vektorebenen');
   await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
   // Turn the historical overlay off as well: buildings and small streets must use the cached paths.
@@ -54,6 +55,7 @@ module.exports=async({win,js,waitFor})=>{
   // Zurück: aus Jerusalem zur vorigen Ansicht (Nehemia 3)
   await js("document.querySelector('#mapBack').click()");
   assert(await js("window.__MP.jer===false && window.__MP.over?.label==='Nehemiah 3' && document.querySelector('#mapJer').hidden"),'Zurück verlässt Jerusalem');
+  assert(!(await js("document.querySelector('#mapJerB').classList.contains('on')")),'Jerusalem-Knopf nicht mehr hervorgehoben');
   console.log('Electron: Kartenzoom und Verschieben bündeln alle Eingaben pro Frame; Jerusalem-Geometrie wird wiederverwendet.',await js('JSON.stringify(window.__mapPerf)'));
  }finally{
   await js("window.__mapPerfRestore?.();document.querySelector('#mapClose').click()");

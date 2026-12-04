@@ -3630,3 +3630,5 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .dahpnSec .dahpnSrc { cursor: pointer; color: var(--accent); }
 .dahpnSec .dahpnDist { font-size: .88em; margin-top: 2px; }
 .dahpnSec .dahpnDist > summary { cursor: pointer; color: var(--muted, #888); }
+/* Kartenkopf: gewählte Auswahl (alle ANET- bzw. Inschriften-Fundorte, Jerusalem) hervorheben */
+#mapAnetAll.on, #mapInscrAll.on, #mapJerB.on { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
