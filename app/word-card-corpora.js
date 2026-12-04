@@ -48,10 +48,11 @@ function create(D,{GM,Forms,Morph}){
  // stay with the group as variants. Goldschmidt's capitals are shown in normal case as in the interlinear line.
  const EDGE=/^[\s.,;:!?·"“”„‚‘’«»()\[\]]+|[\s.,;:!?·"“”„‚‘’«»()\[\]]+$/g;
  const FUNCTION_WORDS=new Set('der die das den dem des dieser diese dieses diesem diesen ein eine einen einem einer eines und oder durch mit zu zum zur im in ins am an auf von vom bei beim für aus nach über unter vor als wie so auch'.split(' '));
+ let nounSource,nouns=new Set();
  function recase(text){
   const letters=text.match(/\p{L}/gu)||[];
   if(!letters.length||letters.filter(c=>c===c.toUpperCase()).length<letters.length*.8)return text;
-  const nouns=new Set(global.MISHNAH_GERMAN_CAPITALISED||[]);
+  if(nounSource!==global.MISHNAH_GERMAN_CAPITALISED){nounSource=global.MISHNAH_GERMAN_CAPITALISED;nouns=new Set(nounSource);}
   return text.replace(/[\p{L}\p{M}]+/gu,w=>{if(w!==w.toUpperCase()||w.length<2)return w;const l=w.toLowerCase(),bare=l.normalize('NFC').replace(/\p{M}/gu,'');return nouns.has(bare)||/[^a-zäöüß]/.test(bare)?l[0].toUpperCase()+l.slice(1):l;});
  }
  const renderingLabel=(text,edition)=>{const t=String(text).replace(EDGE,'').replace(/\s+/g,' ');return edition===1?recase(t):t;};
@@ -75,6 +76,36 @@ function create(D,{GM,Forms,Morph}){
   const top=m=>[...m].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?1:-1));
   return [...groups.values()].map(g=>[top(g.labels)[0][0],g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
+ const mishnahWording=(hit,edition)=>D.mishnah.text[hit.renderings?.[edition]]||'';
+ // Resolve the clicked German rendering across the selected edition. Only the reviewed
+ // single-token projection is indexed. Alternative analyses can share a manuscript token.
+ const reverseKeys=[[],[]];
+ let lastReverse;
+ function mishnahReverse(edition,label){
+  const key=label.toLowerCase();
+  if(lastReverse?.edition===edition&&lastReverse.key===key)return lastReverse;
+  const keys=reverseKeys[edition],groups=new Map(),positions=new Set();
+  for(const [head,rows] of Object.entries(D.hebrew)){
+   for(const [,morph,packed] of rows){
+    let group;
+    for(let i=0;i<packed.length;i+=2){
+     const loc=packed[i],token=packed[i+1],id=D.mishnah.translations[loc]?.[token*2+edition];
+     if(!id)continue;
+     const rendering=keys[id]??(keys[id]=core(renderingLabel(D.mishnah.text[id],edition)).toLowerCase());
+     if(rendering!==key)continue;
+     if(!group){
+      const lemma=fold(head)+'|'+wordClass(morph);
+      group=groups.get(lemma);
+      if(!group){group={lemma,head,morph,positions:new Set()};groups.set(lemma,group);}
+     }
+     const position='x'+loc+':'+token;
+     group.positions.add(position);positions.add(position);
+    }
+   }
+  }
+  lastReverse={edition,key,total:positions.size,groups:[...groups.values()].sort((a,b)=>b.positions.size-a.positions.size||a.lemma.localeCompare(b.lemma,'he'))};
+  return lastReverse;
+ }
  function base(ctx){
   if(!ctx.mdl)return [];
   return ctx.mdl.forms.map((f,i)=>({form:f.f,features:features(f.key,ctx.greek),corpus:ctx.greek?'LXX':'Tanach',status:'indexed',hits:ctx.F.refs(ctx.D,ctx.mdl,String(i)).map((r,j)=>({id:'b'+i+':'+j,title:r.title||r.book,version:r.vt||'Westminster',path:[r.ch-1],label:String(r.v),n:r.n,targetForms:[f.f],corpus:ctx.greek?'LXX':'Tanach'}))}));
@@ -97,7 +128,7 @@ function create(D,{GM,Forms,Morph}){
   return GM.modelFromForms(head,forms,t,items=>count(items));
  }
  function suggest(q,greek,live){const key=fold(q);if(!key)return [];const heads=Object.keys(greek?D.greek:D.hebrew).filter(s=>live?fold(s).startsWith(key):fold(s)===key);const seen=new Set();return heads.filter(s=>{const k=greek?s:fold(s);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(label=>({key:'corpus:'+label,id:label,label,kind:'corpus',greek,count:count(extra(label,greek)),language:greek?'Griechisch':'Hebräisch',source:[...new Set(extra(label,greek).map(r=>r.corpus==='Samaritan'?'Samaritanus':r.corpus==='Mishnah'?'Mischna':r.corpus))].join(' / ')}));}
- return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,wordClass};
+ return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,mishnahWording,mishnahReverse,wordClass};
 }
 const api={create,fold};if(typeof module==='object'&&module.exports)module.exports=api;else global.WordCardCorpora=api;
 })(typeof window==='object'?window:globalThis);

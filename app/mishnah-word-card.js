@@ -4,28 +4,79 @@ window.MishnahWordCard = (() => {
  const orders=['Seraim','Moed','Naschim','Nesikin','Kodaschim','Toharot'];
  const editions=['Mischnajot','Goldschmidt'];
  const num=n=>n.toLocaleString(I18N.loc,{maximumFractionDigits:2});
+ function occurrences(state,hits,sources,esc,t){
+  let tractate='',html='';
+  for(const [index,hit] of hits.slice(0,state.limit).entries()){
+   if(hit.title!==tractate){
+    tractate=hit.title;
+    html+=`<div class="bk">${esc(tractate.replace(/^Mishnah /,''))}</div>`;
+    if(sources.length===2)html+=`<div class="ln mhPair muted"><span></span><span></span><span>Mischnajot</span><span>Goldschmidt</span></div>`;
+   }
+   const ref=state.hitLink(hit,[hit.path[0]+1,hit.label].join(','));
+   const sameSection=other=>other?.title===hit.title&&other.path[0]===hit.path[0]&&other.label===hit.label;
+   const position=sameSection(hits[index-1])||sameSection(hits[index+1])?` <small class="muted">${esc(I18N.t('Wort {}',num(hit.token+1)))}</small>`:'';
+   const de=sources.map(i=>`<bdi class="de" lang="de">${esc(state.api.mishnahWording(hit,i))}</bdi>`).join('');
+   html+=`<div class="ln${sources.length===2?' mhPair':''}" data-token="${hit.token}">${ref}<span><bdi class="he" lang="he">${esc(hit.targetForms[0])}</bdi>${position}</span>${de}</div>`;
+  }
+  return `<div class="wcTrCx">${html}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`;
+ }
+ function reversePanel(state,esc,t){
+  if(!state.reverse)return '';
+  const {edition,label}=state.reverse,result=state.api.mishnahReverse(edition,label);
+  const items=result.groups.slice(0,state.reverseLimit).map(({lemma,head,morph,positions})=>{
+   const gloss=window.MishnahMeanings?.lookup({lemma:head,morph},I18N.lang)?.text||'';
+   const open=state.reverseLemma===lemma;
+   let detail='';
+   if(open){
+    const rows=state.api.filter(state.api.extra(head,false),'Mishnah',{lemma});
+    const hits=state.api.unique(rows).filter(h=>positions.has(h.id)).sort(state.orderHits);
+    detail=occurrences(state,hits,[edition],esc,t);
+   }
+   return `<div><button type="button" data-m-reverse-refs="${esc(lemma)}" aria-expanded="${open}">${open?'▾':'›'} <bdi lang="he">${esc(head)}</bdi> ${esc(gloss)} <small>${num(positions.size)}</small></button>
+    <button class="wcLink" type="button" data-m-open-lemma="${esc(head)}" data-m-morph="${esc(morph)}" data-gloss="${esc(gloss)}">${esc(t('Wortkarte'))} →</button>${detail}</div>`;
+  }).join('');
+  return `<section class="mhReverse"><h4>${esc(t('Rückübersetzung'))} · ${esc(editions[edition])} · <bdi lang="de">${esc(label)}</bdi><button type="button" class="wcLink" data-m-reverse-close aria-label="${esc(t('Schließen'))}">×</button></h4>
+   <p class="muted">${esc(I18N.t('{} Belege in der Mischna · {} mögliche Grundformen',num(result.total),num(result.groups.length)))}</p>${items}
+   ${result.groups.length>state.reverseLimit?`<button type="button" data-m-reverse-more>${esc(t('Weitere Grundformen'))}</button>`:''}</section>`;
+ }
+ function translationGrammar(state,rows,esc,t){
+  const filters=state.translationFilters||{},facets=state.api.facets(rows,'Mishnah',filters);
+  const primary=facets.stem||facets.tense?['stem','tense']:['pos','number'];
+  const keys=Object.keys(facets).filter(k=>k!=='lemma');
+  const more=keys.some(k=>!primary.includes(k));
+  return `<div class="wcTrF">${more?`<button type="button" class="wcTrMoreB" data-m-more-features aria-expanded="${!!state.moreTranslationFeatures}">${esc(t('Weitere Merkmale'))} ${state.moreTranslationFeatures?'▴':'▾'}</button>`:''}${keys.filter(k=>primary.includes(k)||state.moreTranslationFeatures||filters[k]).map(k=>
+   `<div class="wcTrFR"><span class="muted">${esc(t(state.dimensions[k]))}</span>${facets[k].map(([v,n])=>
+    `<button type="button" class="wcTrFV${filters[k]===v?' on':''}" data-m-feature="${k}" data-val="${esc(v)}" aria-pressed="${filters[k]===v}">${esc(state.featureLabel(k,v))} <small>${num(n)}</small></button>`).join('')}</div>`).join('')}</div>`;
+ }
  function translations(state,esc,t){
-  const edition=state.edition||0;
-  const versions=editions.map((name,i)=>{
-   const groups=state.api.mishnahRenderings(state.hits,i);
-   return {name,groups,total:groups.reduce((sum,[,hits])=>sum+hits.length,0)};
-  });
-  const pairs=state.api.mishnahRenderings(state.hits,'pair');
-  versions.push({name:t('Ausgaben vergleichen'),groups:pairs,total:pairs.reduce((sum,[,hits])=>sum+hits.length,0)});
-  const tabs=versions.map(({name,total},i)=>`<button type="button" class="wcTrSrc${i===edition?' on':''}" data-m-edition="${i}" aria-pressed="${i===edition}">${esc(name)} <small>${num(total)}</small></button>`).join('');
-  const {groups,total}=versions[edition];
-  const title=t('Wie wird das Wort übersetzt?');
+  const edition=state.edition||0,sources=edition===2?[0,1]:[edition];
+  const has=(h,i)=>!!h.renderings?.[i];
+  const reviewed=state.selected.map(row=>({...row,hits:row.hits.filter(h=>sources.every(i=>has(h,i)))})).filter(row=>row.hits.length);
+  const selected=new Set(state.api.unique(state.api.filter(reviewed,'Mishnah',state.translationFilters||{})).map(h=>h.id));
+  const groups=state.api.mishnahRenderings(state.hits.filter(h=>selected.has(h.id)),edition===2?'pair':edition);
+  const counts=[0,1,2].map(i=>state.hits.filter(h=>i===2?has(h,0)&&has(h,1):has(h,i)).length);
+  const tabs=[...editions,t('Ausgaben vergleichen')].map((name,i)=>{
+   const portrait=i<2&&state.portraitOf?.(['Hoffmann','Goldschmidt'][i]);
+   const pic=portrait?`<img class="wcTrPic" src="portraits/${encodeURIComponent(portrait.img)}" alt="">`:'';
+   return `<button type="button" class="wcTrSrc${i===edition?' on':''}" data-m-edition="${i}" aria-pressed="${i===edition}">${pic}${esc(name)} <small>${num(counts[i])}</small></button>`;
+  }).join('');
+  const total=selected.size,title=t('Wie wird das Wort übersetzt?');
   const percent=n=>num(100*n/total)+' %';
   const slices=groups.slice(0,7).map(([text,hits],i)=>({k:String(i),t:text,n:hits.length,c:i+1}));
   const rest=total-slices.reduce((sum,g)=>sum+g.n,0);
   if(rest)slices.push({k:'rest',t:t('Andere'),n:rest,c:0});
   const ring=window.WordCardChart.ring(slices,total,state.root||state.ctx.head,title,esc,num,percent);
-  const rows=(state.allRenderings?groups:groups.slice(0,10)).map(([text,hits,variants=[]],i)=>{
+  const rows=(state.allRenderings?groups:groups.slice(0,10)).map(([text,hits,variants],i)=>{
    const open=state.rendering===text,n=hits.length;
-   return `<button type="button" class="wcTrR can c${i<7?i+1:0}" data-m-rendering="${esc(text)}" aria-expanded="${open}"><span>${open?'▾':'›'}</span><i class="sw"></i><bdi class="f">${esc(text)}</bdi><span class="b"><i style="width:${100*n/groups[0][1].length}%"></i></span><small class="n">${num(n)}</small><small class="p">${percent(n)}</small></button>${open?(variants.length>1||variants[0]?.[0]!==text?`<p class="muted mhVariants">${esc(t('Genauer Wortlaut'))}: ${variants.map(([v,c])=>`<bdi>${esc(v)}</bdi> ${num(c)}`).join(' · ')}</p>`:'')+state.refs(hits):''}`;
+   const labels=edition===2?text.split(' ⇄ '):[text];
+   const reverse=labels.map((v,j)=>`<button type="button" class="wcSamePick" data-m-reverse="${esc(v)}" data-source="${sources[j]}" aria-pressed="${state.reverse?.label===v&&state.reverse?.edition===sources[j]}" title="${esc(t('Rückübersetzung')+' · '+editions[sources[j]])}">${esc(v)}</button>`).join(' ⇄ ');
+   const variantsLine=open&&(variants.length>1||variants[0]?.[0]!==text)?`<p class="muted mhVariants">${esc(t('Genauer Wortlaut'))}: ${variants.map(([v,c])=>`<bdi>${esc(v)}</bdi> ${num(c)}`).join(' · ')}</p>`:'';
+   return `<div class="wcTrR can c${i<7?i+1:0}${open?' open':''}"><button type="button" class="mhChevron" data-m-rendering="${esc(text)}" aria-label="${esc(t('Belege')+' · '+text)}" aria-expanded="${open}">${open?'▾':'›'}</button><i class="sw"></i><span class="f">${reverse}</span><span class="b"><i style="width:${100*n/groups[0][1].length}%"></i></span><small class="n">${num(n)}</small><small class="p">${percent(n)}</small></div>${open?`<div class="wcTrX">${variantsLine}${occurrences(state,hits,sources,esc,t)}</div>`:''}`;
   }).join('');
   const more=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
-  return `<section class="wcSec mhCardTranslations"><h4>${esc(title)}</h4><div class="wcTrTabs">${tabs}</div><p class="muted">${esc(I18N.t('{} von {} Belegen mit wortweise geprüfter Einzelzuordnung',num(total),num(state.hits.length)))}</p>${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}</section>`;
+  return `<section class="wcSec mhCardTranslations"><h4>${esc(title)}</h4><div class="wcTrTabs">${tabs}</div><p class="muted">${esc(I18N.t('{} von {} Belegen mit wortweise geprüfter Einzelzuordnung',num(counts[edition]),num(state.hits.length)))}</p>
+   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong>${translationGrammar(state,reviewed,esc,t)}
+   ${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}${reversePanel(state,esc,t)}</section>`;
  }
  function overview(state,formsList,esc,t){
   const {api,hits,refs}=state,counts=new Map();

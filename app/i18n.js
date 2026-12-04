@@ -16,6 +16,10 @@
   const EN = {
     "Verteilung in der Mischna": "Distribution in the Mishnah",
     "{} Belege in {} von {} Traktaten": "{} occurrences in {} of {} tractates",
+    "Wort {}": "Word {}",
+    "Rückübersetzung": "Reverse lookup",
+    "{} Belege in der Mischna · {} mögliche Grundformen": "{} occurrences in the Mishnah · {} possible lemmas",
+    "Weitere Grundformen": "More lemmas",
     "{} von {} Belegen mit wortweise geprüfter Einzelzuordnung": "{} of {} occurrences have a reviewed word-level rendering",
     "Ausgaben vergleichen": "Compare editions",
     "Absolute Häufigkeit": "Absolute frequency",

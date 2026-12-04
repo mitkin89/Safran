@@ -126,6 +126,18 @@ module.exports=async({js,waitFor,book,win})=>{
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'217');
     await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="vier"]').click()`);
     assert(await js(`!!document.querySelector('${card} .mhCardTranslations a[data-preview-source]')`));
+    assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln')].every(row=>row.querySelector('a[data-hit]')&&row.querySelector('[lang=he]')&&row.querySelector('[lang=de]').textContent)`));
+    await js(`document.querySelector('${card} [data-m-reverse="vier"][data-source="1"]').click()`);
+    const reverse='.mhReverse',other=reverse+' [data-m-reverse-refs="ארבעה|N"]';
+    await waitFor(`document.querySelector('${other}')`,'other Mishnah lemma for the Goldschmidt rendering');
+    await js(`document.querySelector('${other}').click()`);
+    assert(await js(`document.querySelector('${reverse} .ln .de').textContent.toLowerCase().includes('vier')`));
+    await js(`document.querySelector('${reverse} [data-m-open-lemma="ארבעה"]').click()`);
+    await waitFor(`document.querySelector('#fmHead .fmLem')?.textContent==='ארבעה'&&document.querySelector('${card} [data-m-edition="1"][aria-pressed=true]')`,'reverse lookup opens the other Mishnah card in Goldschmidt');
+    await js("document.querySelector('#fmBack').click()");
+    await waitFor(`document.querySelector('#fmHead .fmLem')?.textContent==='ארבע'&&document.querySelector('${other}[aria-expanded=true]')`,'history restores the reverse lookup');
+    await js(`document.querySelector('${card} [data-m-feature]').click()`);
+    assert(await js(`!!document.querySelector('${card} [data-m-feature][aria-pressed=true]')&&!document.querySelector('${reverse}')`));
     await js(`document.querySelector('${card} [data-m-edition="2"]').click()`);
     assert(await js(`!!document.querySelector('${card} [data-m-rendering="vier ⇄ vier"]')`));
     await js(`document.querySelector('${card} [data-m-density]').click()`);

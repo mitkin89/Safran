@@ -1,4 +1,4 @@
-window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
+window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf,openMishnah,changed}){
  let pending,state=null;
  const panel=document.createElement('div');panel.id='fmCorpusControls';panel.hidden=true;$('#fmTabs').before(panel);
  const body=document.createElement('div');body.id='fmCorpusBody';body.hidden=true;$('#fmTabs').after(body);
@@ -11,7 +11,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
  async function attach(ctx,current){reset();const marker=state={ctx,loading:true};try{const api=await model();if(state!==marker||!current())return;
   const tanach=ctx.loadTanach?await ctx.loadTanach():null;
   if(state!==marker||!current())return;
-  const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,lemmaPreset:ctx.restore?.filters?.lemma?undefined:{head:ctx.head,cls:api.wordClass?.(ctx.mishnahMorph)||''},openTanach:tanach?.open,rows:[...base,...extra],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false,root:ctx.restore?.root,edition:ctx.restore?.edition,density:ctx.restore?.density,rootCache:new Map()});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
+  const base=ctx.rows||api.base(tanach||ctx),extra=ctx.rows?[]:[...new Set((ctx.heads||[ctx.head]).map(h=>ctx.greek?h:window.WordCardCorpora.fold(h)))].flatMap(h=>api.extra(h,ctx.greek));Object.assign(marker,{api,lemmaPreset:ctx.restore?.filters?.lemma?undefined:{head:ctx.head,cls:api.wordClass?.(ctx.mishnahMorph)||''},openTanach:tanach?.open,rows:[...base,...extra],scope:ctx.only||ctx.greek?'all':'Tanach',filters:{...(ctx.restore?.filters||{})},limit:100,more:false,loading:false,root:ctx.restore?.root,edition:ctx.restore?.edition,reverse:ctx.restore?.reverse,translationFilters:{...ctx.restore?.translationFilters},reverseLemma:ctx.restore?.reverseLemma,reverseLimit:ctx.restore?.reverseLimit||30,density:ctx.restore?.density,rootCache:new Map()});if(ctx.restore?.scope)marker.scope=ctx.restore.scope;panel.hidden=false;render();
  }catch{if(state===marker){panel.hidden=false;panel.textContent=t('Korpusdaten konnten nicht geladen werden.');}}}
  const enabled=()=>state&&!state.loading&&(state.ctx.only||state.scope!==(state.ctx.greek?'LXX':'Tanach')||Object.keys(state.filters).length);
 
@@ -74,12 +74,17 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
   const banner=active.length?`<p class="wcFiltBanner">${esc(t('Gefilterte Ansicht:'))} <b>${active.map(esc).join(' · ')}</b> <button type="button" data-clear>${esc(t(S.ctx.only?'Filter aufheben':'Zurück zur Wortkarte'))}</button></p>`:'';
   const summary=banner+`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b> · ${fm.size.toLocaleString(I18N.loc)} ${esc(t('Wortformen'))}</p>`;
   const note=S.ctx.greek&&selected.some(r=>['Josephus','Philo'].includes(r.corpus))?`<p class="muted">${esc(t('Josephus/Philo: automatische Analysen mit vorhandenen manuellen Korrekturen.'))}</p>`:'';
-  if(mishnah)hits.sort((a,b)=>{const u=api.mishnahBooks[a.title].order,v=api.mishnahBooks[b.title].order;return u[0]-v[0]||u[1]-v[1]||a.path[0]-b.path[0]||Number(a.label)-Number(b.label)||a.token-b.token;});
+  S.orderHits=(a,b)=>{const u=api.mishnahBooks[a.title].order,v=api.mishnahBooks[b.title].order;return u[0]-v[0]||u[1]-v[1]||a.path[0]-b.path[0]||Number(a.label)-Number(b.label)||a.token-b.token;};
+  if(mishnah)hits.sort(S.orderHits);
   const positions=new Map(hits.map((h,i)=>[h.id,i]));
-  const hitIx=h=>{const i=positions.get(h.id);return i>=0?i:hits.findIndex(x=>x.title===h.title&&x.rel===h.rel&&x.label===h.label&&x.field===h.field&&String(x.path)===String(h.path));};
-
-  const refs=(list=hits)=>`<div class="fmRL">${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef"><a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(h.title)} ${esc([...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))}</a> · ${mishnah?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`:esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
-  S.hits=hits;S.refs=refs;S.selected=selected;
+  S.linkedHits=hits.slice();
+  function hitIx(h){
+   if(!positions.has(h.id)){positions.set(h.id,S.linkedHits.length);S.linkedHits.push(h);}
+   return positions.get(h.id);
+  }
+  S.hitLink=(h,caption)=>`<a href="#" data-hit="${hitIx(h)}" data-hover-ref="${esc(h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))}" data-preview-source="${esc(JSON.stringify({title:h.title,rel:h.rel,path:h.path,label:h.label,field:h.field,version:h.version,corpus:h.corpus}))}" data-target-forms="${esc(JSON.stringify(h.targetForms||[]))}" data-hover-version="${esc(h.version)}">${esc(caption)}</a>`;
+  const refs=(list=hits)=>`<div class="fmRL">${list.slice(0,S.limit).map(h=>`<div class="wcCorpusRef">${S.hitLink(h,h.title+' '+[...h.path.filter(n=>n!=='').map(n=>typeof n==='number'?n+1:n),h.label].join(':'))} · ${mishnah?`<bdi lang="he">${esc(h.targetForms[0])}</bdi>`:esc(t(names[h.corpus]||h.corpus))}${h.n>1?' ×'+h.n:''}${h.field?`<br><bdi lang="grc">${esc(h.field.reading)}</bdi><br><small>Field ${h.field.volume===2?'II':'I'}, ${esc(String(h.field.page))} · ${esc(h.field.head)}</small><details data-hx-source="${h.field.index}"><summary>Field · Original</summary><div class="wcHexOriginal"></div></details>`:''}</div>`).join('')}</div>${list.length>S.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}`;
+  S.hits=hits;S.refs=refs;S.selected=selected;S.portraitOf=portraitOf;S.featureLabel=label;S.dimensions=dimensions;
   if(mishnah){
    if(tab==='concordance')body.innerHTML=`<p><b>${n.toLocaleString(I18N.loc)} ${esc(t('Belege'))}</b></p>`+refs();
    else if(tab==='forms'){
@@ -104,7 +109,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
   if(!state||state.loading)return;
   const scope=e.target.closest('[data-corpus]')?.dataset.corpus,facet=e.target.closest('[data-dim]');
   const rootButton=e.target.closest('[data-m-root]');
-  if(rootButton){state.root=rootButton.dataset.mRoot;state.filters={};state.book=null;state.rendering=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
+  if(rootButton){state.translationFilters={};state.reverse=null;state.root=rootButton.dataset.mRoot;state.filters={};state.book=null;state.rendering=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
   if(scope==='Tanach'&&state.openTanach){state.openTanach();return;}
   if(e.target.closest('[data-grammar]')){state.grammar=!(state.grammar||Object.keys(state.filters).length>0);if(!state.grammar)state.filters={};render();changed();return;}
   if(e.target.closest('[data-features]')){state.more=!state.more;render();return;}
@@ -112,7 +117,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
   else if(facet){const {dim,val}=facet.dataset;if(state.filters[dim]===val)delete state.filters[dim];else state.filters[dim]=val;}
   else if(e.target.closest('[data-reset]'))state.filters={};
   else return;
-  state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();
+  state.translationFilters={};state.reverse=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();
  };
  body.onclick=async e=>{
  const action=e.target.closest('button');
@@ -125,11 +130,29 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
    return;
   }
   if('mDensity' in d){state.density=!state.density;render();return;}
-  if('mEdition' in d){state.edition=Number(d.mEdition);state.rendering=null;state.allRenderings=false;render();return;}
+  if('mEdition' in d){state.translationFilters={};state.reverse=null;state.edition=Number(d.mEdition);state.rendering=null;state.allRenderings=false;render();return;}
+  if('mFeature' in d){
+   const filters=state.translationFilters||(state.translationFilters={});
+   if(filters[d.mFeature]===d.val)delete filters[d.mFeature];else filters[d.mFeature]=d.val;
+   state.rendering=null;state.reverse=null;render();return;
+  }
+  if('mMoreFeatures' in d){state.moreTranslationFeatures=!state.moreTranslationFeatures;render();return;}
+  if('mReverseClose' in d){state.reverse=null;render();return;}
+  if('mReverse' in d){
+   const edition=Number(d.source);
+   state.reverse=state.reverse?.label===d.mReverse&&state.reverse.edition===edition?null:{edition,label:d.mReverse};
+   state.reverseLemma=null;state.reverseLimit=30;render();
+   body.querySelector('.mhReverse')?.scrollIntoView({block:'nearest'});return;
+  }
+  if('mReverseRefs' in d){state.reverseLemma=state.reverseLemma===d.mReverseRefs?null:d.mReverseRefs;state.limit=100;render();return;}
+  if('mReverseMore' in d){state.reverseLimit+=30;render();return;}
+  if('mOpenLemma' in d){openMishnah(d.mOpenLemma,d.mMorph,d.gloss,state.reverse.edition);return;}
   if('mExpand' in d){state.allRenderings=!state.allRenderings;render();return;}
   if('mRendering' in d){state.rendering=state.rendering===d.mRendering?null:d.mRendering;state.limit=100;render();return;}
  }
 
+ const renderingRow=e.target.closest('.mhCardTranslations .wcTrR');
+ if(renderingRow){renderingRow.querySelector('[data-m-rendering]').click();return;}
  const fc=e.target.closest('.wcFiltForms .fmF[data-f]');if(fc&&state?.selected){state.selectedForm=state.selectedForm===fc.dataset.f?null:fc.dataset.f;render();return;}
  if(e.target.closest('[data-clear]')&&state){state.filters={};state.scope=state.ctx.only||state.ctx.greek?'all':'Tanach';state.book=null;state.limit=100;state.selectedForm=null;state.formIndices=null;render();changed();return;}
  const chip=e.target.closest('.fmF[data-i]');if(chip&&state?.table){
@@ -139,6 +162,6 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,changed}){
  }
  const nav=e.target.closest('.fmNav [data-sec]');if(nav){const section=body.querySelector('.fmSec[data-sec="'+nav.dataset.sec+'"]');section.open=true;section.scrollIntoView({block:'start'});return;}
  const more=e.target.closest('.fmMoreB');if(more){more.previousElementSibling.hidden=false;more.hidden=true;return;}
- const bar=e.target.closest('[data-dist]');if(bar){state.book=state.book===bar.dataset.dist?null:bar.dataset.dist;render();return;}const a=e.target.closest('[data-hit]');if(a){e.preventDefault();jump(state.hits[+a.dataset.hit],e);}if(e.target.closest('[data-more]')){state.limit+=100;render();}};
- return {model,attach,reset,render,enabled,snapshot:()=>state&&!state.loading?{scope:state.scope,filters:{...state.filters},root:state.root,edition:state.edition,density:state.density}:null,restore:s=>{if(state&&!state.loading&&s){state.scope=s.scope;state.root=s.root;state.edition=s.edition;state.density=s.density;state.filters={...s.filters};render();}}};
+ const bar=e.target.closest('[data-dist]');if(bar){state.book=state.book===bar.dataset.dist?null:bar.dataset.dist;render();return;}const a=e.target.closest('[data-hit]');if(a){e.preventDefault();jump(state.linkedHits[+a.dataset.hit],e);}if(e.target.closest('[data-more]')){state.limit+=100;render();}};
+ return {model,attach,reset,render,enabled,snapshot:()=>state&&!state.loading?{scope:state.scope,filters:{...state.filters},root:state.root,edition:state.edition,reverse:state.reverse,reverseLemma:state.reverseLemma,reverseLimit:state.reverseLimit,translationFilters:{...state.translationFilters},density:state.density}:null,restore:s=>{if(state&&!state.loading&&s){state.scope=s.scope;state.root=s.root;state.edition=s.edition;state.reverse=s.reverse;state.reverseLemma=s.reverseLemma;state.reverseLimit=s.reverseLimit||30;state.translationFilters={...s.translationFilters};state.density=s.density;state.filters={...s.filters};render();}}};
 }};

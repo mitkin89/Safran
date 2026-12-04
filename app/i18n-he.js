@@ -3,6 +3,10 @@ window.I18N_HE = {
 "exact": {
     "Verteilung in der Mischna": "התפלגות במשנה",
     "{} Belege in {} von {} Traktaten": "{} מופעים ב־{} מתוך {} מסכתות",
+    "Wort {}": "מילה {}",
+    "Rückübersetzung": "תרגום הפוך",
+    "{} Belege in der Mischna · {} mögliche Grundformen": "{} מופעים במשנה · {} ערכים אפשריים",
+    "Weitere Grundformen": "ערכים נוספים",
     "{} von {} Belegen mit wortweise geprüfter Einzelzuordnung": "ל־{} מתוך {} מופעים יש תרגום שנבדק ברמת המילה",
     "Ausgaben vergleichen": "השוואת מהדורות",
     "Absolute Häufigkeit": "שכיחות מוחלטת",

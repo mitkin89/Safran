@@ -95,3 +95,25 @@ test('Kaufmann word card counts each German edition at the same manuscript word'
  const family=model.mishnahRootRows('לקח');
  assert(family.length>0&&family.every(r=>r.root==='לקח'&&r.corpus==='Mishnah'));
 });
+
+test('reverse lookup follows the reviewed edition through to the individual Kaufmann word',()=>{
+ const hits=model.unique(model.filter(model.extra('זיד',false),'Mishnah',{}));
+ for(const edition of [0,1]){
+  const group=model.mishnahRenderings(hits,edition).find(([s])=>s==='vorsätzlich');
+  const reverse=model.mishnahReverse(edition,group[0]);
+  const same=reverse.groups.find(g=>g.lemma==='זיד|V');
+  assert.deepEqual(same.positions,new Set(group[1].map(h=>h.id)));
+  assert.equal(reverse.total,edition===1?29:11);
+  assert(reverse.groups.some(g=>g.head==='זוד'));
+ }
+ const section=hits.filter(h=>h.title==='Mishnah Terumot'&&h.path[0]===1&&h.label==='3').sort((a,b)=>a.token-b.token);
+ assert.deepEqual(section.map(h=>model.mishnahWording(h,1)),['VORSÄTZLICH,','VORSÄTZLICH,','VORSÄTZLICH,','VORSÄTZLICH.']);
+});
+
+test('reverse lookup separates homographs and counts an ambiguous token once in the total',()=>{
+ const api=API.create({hebrew:{'שמע':[['a','HNcmsa',[0,0]],['a','HVqp3ms',[0,0,0,0]],['b','HVqp3ms',[0,1]]]},mishnah:{text:['','die Stimme','Stimme','hörte'],translations:[[1,3,2,0]]}},{GM,Forms,Morph});
+ const reverse=api.mishnahReverse(0,'Stimme');
+ assert.equal(reverse.total,2);
+ assert.deepEqual(reverse.groups.map(g=>[g.lemma,g.positions.size]),[['שמע|V',2],['שמע|N',1]]);
+ assert.equal(api.mishnahReverse(1,'Stimme').total,0);
+});
