@@ -348,5 +348,149 @@
   "lat": 32.504,
   "sc": 918,
   "src": "openbible:Beth-shan"
+ },
+ "Acco": {
+  "n": "Akko",
+  "lon": 35.088,
+  "lat": 32.921,
+  "sc": 2000,
+  "src": "openbible",
+  "ref": "Acco"
+ },
+ "Beth-Shemesh": {
+  "n": "Bet-Schemesch",
+  "lon": 34.975,
+  "lat": 31.751,
+  "sc": 2000,
+  "src": "openbible",
+  "ref": "Beth-shemesh"
+ },
+ "Tel Beersheba": {
+  "n": "Beerscheba",
+  "lon": 34.841,
+  "lat": 31.245,
+  "sc": 2000,
+  "src": "openbible",
+  "ref": "Beersheba"
+ },
+ "Bethsaida": {
+  "n": "Betsaida",
+  "lon": 35.62,
+  "lat": 32.893,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "678065"
+ },
+ "Tell Abu al-Kharaz": {
+  "n": "Tell Abu al-Kharaz",
+  "lon": 35.594,
+  "lat": 32.399,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "948243451"
+ },
+ "Tell Mazar": {
+  "n": "Tell el-Mazar",
+  "lon": 35.606,
+  "lat": 32.222,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "195475336"
+ },
+ "Tell el-Far‘ah (South)": {
+  "n": "Tell el-Farʿa (Süd)",
+  "lon": 34.483,
+  "lat": 31.282,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "774119658"
+ },
+ "Wadi Murabba‘at": {
+  "n": "Wadi Murabbaʿat",
+  "lon": 35.374,
+  "lat": 31.586,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "852629977"
+ },
+ "Yavneh": {
+  "n": "Jabne",
+  "lon": 34.738,
+  "lat": 31.876,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "687925"
+ },
+ "Yavneh-Yam": {
+  "n": "Jabne-Jam",
+  "lon": 34.697,
+  "lat": 31.93,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "687926"
+ },
+ "Ḥorvat Radum": {
+  "n": "Ḥorvat Radum",
+  "lon": 35.167,
+  "lat": 31.19,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "767930412"
+ },
+ "Rabbath-Ammon": {
+  "n": "Rabbat-Ammon",
+  "lon": 35.935,
+  "lat": 31.955,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "697728"
+ },
+ "Ḥorvat Teman": {
+  "n": "Kuntillet ʿAjrud",
+  "lon": 34.421,
+  "lat": 30.193,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "686550284"
+ },
+ "Tell el-‘Umeiri": {
+  "n": "Tell el-ʿUmeiri",
+  "lon": 35.888,
+  "lat": 31.869,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "4629903"
+ },
+ "Khirbet el-Mudeiyine": {
+  "n": "Chirbet el-Mudeiyine",
+  "lon": 35.908,
+  "lat": 31.589,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "751681994"
+ },
+ "Moza": {
+  "n": "Moza",
+  "lon": 35.168,
+  "lat": 31.792,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "687979"
+ },
+ "Aroer": {
+  "n": "Aroer",
+  "lon": 34.971,
+  "lat": 31.162,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "687834"
+ },
+ "Azor": {
+  "n": "Azor",
+  "lon": 34.806,
+  "lat": 32.024,
+  "sc": 2000,
+  "src": "pleiades",
+  "ref": "977603752"
  }
 }

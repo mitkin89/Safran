@@ -98,6 +98,7 @@ window.LibraryMap = (() => {
   document.fonts?.addEventListener('loadingdone', () => textWidths.clear());
   const mapPx = p => [(p[2] - BM.W0) * BM.ppd * BM.k, (BM.N0 - p[3]) * BM.ppd];
   const mapHe = p => p[5] || '';
+  const mapLabel = i => MP.over?.siteNames?.[i] || BM.places[i][0]; // Fundorte von außen: deren Name statt des OpenBible-Namens in der Nähe
   const mapXY = (lon, lat) => [(lon - BM.W0) * BM.ppd * BM.k, (BM.N0 - lat) * BM.ppd];
   const mapConf = p => p[8] ? 400 : (p[6] && p[6][0] ? p[6][0][3] : 1000);   // Sicherheit der wahrscheinlichsten Zuordnung (Promille, neuestes Jahrzehnt)
   // Orte, deren Verse in einem Gliederungs-ref liegen („1:27-2:5“, „15:32-37, 16:14-19“)
@@ -214,10 +215,10 @@ window.LibraryMap = (() => {
     let so = null;
     if (MP.sel >= 0) { so = MP.lay.find(o => o.i === MP.sel && !o.bub); if (!so) { const [x, y] = mapPx(BM.places[MP.sel]); so = { i: MP.sel, x: x * MP.s + MP.tx, y: y * MP.s + MP.ty, chap: false }; }
       if (so.x < -20 || so.y < -20 || so.x > w + 20 || so.y > h + 20) so = null;
-      else { if (!so.chap) boxes.push({ x: so.x - 9 * r, y: so.y - 9 * r, w: 18 * r, h: 18 * r }); g.font = `700 ${13 * r}px ${FONT}`; so.name = BM.places[so.i][0]; so.tw = mapTextWidth(g, so.name); so.lb = spot(so, so.tw, 16 * r, 12 * r, true); boxes.push(so.lb); } }
+      else { if (!so.chap) boxes.push({ x: so.x - 9 * r, y: so.y - 9 * r, w: 18 * r, h: 18 * r }); g.font = `700 ${13 * r}px ${FONT}`; so.name = mapLabel(so.i); so.tw = mapTextWidth(g, so.name); so.lb = spot(so, so.tw, 16 * r, 12 * r, true); boxes.push(so.lb); } }
     // Flächen (Gebiete, Gewässer, Völker): kursiver Name auf der Lage statt eines Punktes; wo dafür kein Platz ist, bleibt es beim Marker
     const areaFont = `italic 600 ${12.5 * r}px ${FONT}`; g.font = areaFont;
-    chap.filter(isArea).sort((a, b) => b.n - a.n).forEach(o => { const name = BM.places[o.i][0], tw = mapTextWidth(g, name), bb = { x: o.x - tw / 2 - 3 * r, y: o.y - 8 * r, w: tw + 6 * r, h: 16 * r };
+    chap.filter(isArea).sort((a, b) => b.n - a.n).forEach(o => { const name = mapLabel(o.i), tw = mapTextWidth(g, name), bb = { x: o.x - tw / 2 - 3 * r, y: o.y - 8 * r, w: tw + 6 * r, h: 16 * r };
       if (inside(bb) && !hit(bb)) { o.area = true; o.lb = bb; o.name = name; boxes.push(bb); } else boxes.push({ x: o.x - R0 - 2 * r, y: o.y - R0 - 2 * r, w: 2 * R0 + 4 * r, h: 2 * R0 + 4 * r }); });
     // Grundbeschriftung (Gewässer, Landschaften), dezent und nur wo nichts anderes liegt
     g.font = `italic ${12 * r}px ${FONT}`;
@@ -257,7 +258,7 @@ window.LibraryMap = (() => {
     // Namen der Kapitelorte, die wichtigsten (meiste Stellen) zuerst; was nirgends Platz findet, bleibt ohne Namen (Hover/Klick zeigt ihn)
     g.font = `${12 * r}px ${FONT}`;
     chap.filter(o => !o.bub && !o.area && o.i !== MP.sel).sort((a, b) => fade(a) - fade(b) || b.n - a.n).forEach(o => {
-      const name = BM.places[o.i][0], bb = spot(o, mapTextWidth(g, name), 14 * r, R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 7 * r, '#222'); g.globalAlpha = 1; });
+      const name = mapLabel(o.i), bb = spot(o, mapTextWidth(g, name), 14 * r, R0 + 4 * r); if (!bb) return; boxes.push(bb); g.globalAlpha = fade(o) ? 0.45 : 1; txt(name, bb.x + 2 * r, bb.y + 7 * r, '#222'); g.globalAlpha = 1; });
     g.font = areaFont; chap.forEach(o => { if (!o.area) return; g.globalAlpha = fade(o) ? 0.35 : mapConf(BM.places[o.i]) < 500 ? 0.7 : 1; txt(o.name, o.lb.x + 3 * r, o.y, col1(o.i), 3.5); g.globalAlpha = 1; });
     // übrige Orte: die meistgenannten beschriften, soweit Platz ist
     if (host.$('#mapAll').checked) { let left = chap.length ? 24 : 45, tries = 0; const rest = MP.lay.filter(o => !o.chap && o.i !== MP.sel && o.x > 0 && o.y > 0 && o.x < w && o.y < h).sort((a, b) => b.n - a.n);
@@ -353,7 +354,7 @@ window.LibraryMap = (() => {
     mapDraw(); mapInfo();
   }
   const mapRefLink = (bi, c, v, ref) => { const t = BM.books[bi]; if (ref) return `<a data-ref="${host.esc(ref)}">${host.esc(ref.slice(t.length).replace(/^[ ,]+/, '') || ref)}</a>`; if (BM.j3 && BM.j3.has(bi)) return c ? `<a data-ref="${host.esc(t + ' ' + Math.floor(c / 1000) + ':' + (c % 1000))}">${Math.floor(c / 1000)}.${c % 1000}</a>` : `<a data-ref="${host.esc(t + ', Preface')}">${host.esc(I18N.t('Vorwort'))}</a>`; return `<a data-ref="${host.esc(t + ' ' + c + (v ? ':' + v : ''))}">${host.esc(c + (v ? ':' + v : ''))}</a>`; };
-  const mapName = (i, no) => { const p = BM.places[i], he = mapHe(p); return host.esc(MP.over?.siteNames?.[i] || p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
+  const mapName = (i, no) => { const p = BM.places[i], sn = MP.over?.siteNames?.[i], he = sn && !String(sn).toLowerCase().includes(String(p[0]).split(/[ (]/)[0].toLowerCase()) ? '' : mapHe(p); /* fremder Fundortname: nicht den hebräischen Namen des Nachbarorts zeigen */ return host.esc(MP.over?.siteNames?.[i] || p[0]) + (no ? `<sup>${no}</sup>` : '') + (he ? ` <span class="he" dir="rtl">${host.esc(he)}</span>` : (p[7] && p[7].g ? ` <span class="he" lang="grc">${host.esc(p[7].g)}</span>` : '')); };
   // Routen (UBS MARBLE, CC BY-SA 4.0): ausgewählte Route wird als Linie gezeichnet
   const BR = window.BROUTES || [];
   const TANAKH_ORD = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'Isaiah', 'Jeremiah', 'Ezekiel', 'Hosea', 'Joel', 'Amos', 'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi', 'Psalms', 'Proverbs', 'Job', 'Song of Songs', 'Ruth', 'Lamentations', 'Ecclesiastes', 'Esther', 'Daniel', 'Ezra', 'Nehemiah', 'I Chronicles', 'II Chronicles']; // Rückfallebene, falls ein Buch nicht in der Bibliothek ist
@@ -678,7 +679,9 @@ window.LibraryMap = (() => {
   window.__mapOpenSites = (label, sites, onText) => {
     if (!BM || !sites || !sites.length) return 0; mapPush(); const siteNames={}, siteTexts={}; const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), m = new Map();
     for (const s of sites) {
-      let i = BM.places.findIndex(p => km([p[2], p[3]], [s.lon, s.lat]) < 1.5);
+      const sn = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\b(tel|tell)\b|[^a-z]/g, ''), near = []; BM.places.forEach((p, k) => { const d = km([p[2], p[3]], [s.lon, s.lat]); if (d < 1.5) near.push([d, k]); });
+      near.sort((a, b) => a[0] - b[0]); const same = near.find(([, k]) => sn(BM.places[k][0]) === sn(s.n) || String(BM.places[k][9] || '').split(', ').some(x => sn(x) === sn(s.n)));
+      let i = same ? same[1] : near.length ? near[0][1] : -1;
       if (i < 0) { i = BM.places.push([s.n, 'Fundort', s.lon, s.lat, [], '', []]) - 1; MP.byBook = null; MP.byChap = null; }
       if (!m.has(i)) m.set(i, []);siteNames[i]=s.n; if (s.texts && s.texts.length) siteTexts[i]=(siteTexts[i]||[]).concat(s.texts);
     }

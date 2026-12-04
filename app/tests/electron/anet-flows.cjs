@@ -159,5 +159,9 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("document.querySelectorAll('#anBody .anRichCat .richE').length>=3",'Katalog: Richelle Lachisch',20000);
  await js("{const f=document.querySelector('#anFilter');f.value='ahab';f.dispatchEvent(new Event('input'))}");
  await waitFor("[...document.querySelectorAll('#anBody .anOnomaCat .onomaList li')].some(li=>/Siegel|Seal/.test(li.textContent)&&li.textContent.replace(/[\\u0591-\\u05C7]/g,'').includes('אחאב'))",'Katalog: Siegel mit dem Namen Ahab',20000);
+ await js("document.querySelector('#anBody .anOnomaCat .onomaMap[data-k=\"-1\"]').click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.over?.list?.length>=2",'Karte: Fundorte der Ahab-Siegel');
+ assert(await js("Object.values(window.__MP.over.siteNames).some(n=>/Lachish/.test(n))&&Object.values(window.__MP.over.siteNames).some(n=>/Beth-Shemesh/.test(n))"),'Lachisch und Bet-Schemesch auf der Karte');
+ await js("document.querySelector('#mapClose').click()");
  await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");await js("document.querySelector('#anAll').click()");
 };
