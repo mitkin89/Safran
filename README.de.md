@@ -54,7 +54,7 @@ Lade die Datei für dein System aus der [neuesten Version](https://github.com/mi
 | --- | --- | --- |
 | macOS (Apple Silicon: M1 oder neuer) | `.dmg` | Öffnen und Safran in den Ordner Programme ziehen. |
 | Windows | Setup-`.exe` oder portable `.exe` | Installationsprogramm ausführen oder die portable App direkt starten. |
-| Linux | `.deb` für Intel/AMD (`amd64`) oder ARM (`arm64`), oder `.AppImage` für Intel/AMD | Debian-Paket installieren oder das AppImage ausführbar machen und öffnen. |
+| Linux | `.deb` für Intel/AMD (`amd64`) oder ARM (`arm64`), `.rpm` für Fedora/openSUSE (Intel/AMD) oder `.AppImage` für Intel/AMD | Debian-Paket (`sudo apt install ./safran_*.deb`) oder RPM (`sudo dnf install ./safran-*.rpm`) installieren oder das AppImage ausführbar machen und öffnen. |
 
 <details>
 <summary><b>macOS meldet, Safran „kann nicht geöffnet werden“?</b></summary>

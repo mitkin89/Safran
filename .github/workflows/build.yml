@@ -37,6 +37,10 @@ jobs:
           node -e "const fs = require('node:fs'); const file = 'app/package.json'; const p = JSON.parse(fs.readFileSync(file, 'utf8')); p.homepage = 'https://github.com/mitkin89/Safran'; fs.writeFileSync(file, JSON.stringify(p, null, 2) + '\n');"
       - run: npm ci
       - run: npm test
+      # RPM für Fedora/openSUSE: electron-builder braucht dafür rpmbuild auf dem Ubuntu-Runner
+      - name: Install rpmbuild
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y rpm
       - run: npm run ${{ matrix.os == 'macos-latest' && 'dist' || matrix.os == 'windows-latest' && 'dist:win' || 'dist:linux' }} -- --publish never
       - name: Build and verify Linux ARM64 Debian package
         if: runner.os == 'Linux'
@@ -46,6 +50,14 @@ jobs:
           test "$(dpkg-deb -f "$package" Architecture)" = arm64
           test "$(dpkg-deb -f "$package" Version)" = "$(node -p "require('./app/package.json').version")"
           readelf -h dist/linux-arm64-unpacked/safran | grep -E 'Machine:.*AArch64'
+      - name: Verify Linux x86_64 RPM package
+        if: runner.os == 'Linux'
+        run: |
+          package=$(find dist -maxdepth 1 -name '*.x86_64.rpm' -print)
+          test -n "$package"
+          test "$(rpm -qp --qf '%{ARCH}' "$package")" = x86_64
+          test "$(rpm -qp --qf '%{VERSION}' "$package")" = "$(node -p "require('./app/package.json').version")"
+          rpm -qp --requires "$package"
       - uses: actions/upload-artifact@v4
         with:
           name: sefaria-${{ matrix.os }}
@@ -54,6 +66,7 @@ jobs:
             dist/*.exe
             dist/*.AppImage
             dist/*.deb
+            dist/*.rpm
           if-no-files-found: warn
       # Release-Notes aus docs/releases/<Tag>.md, falls vorhanden (sonst nur die von GitHub erzeugte Liste)
       - name: Release-Notes suchen
@@ -77,4 +90,5 @@ jobs:
             dist/*.exe
             dist/*.AppImage
             dist/*.deb
+            dist/*.rpm
           generate_release_notes: ${{ steps.notes.outputs.path == '' }}

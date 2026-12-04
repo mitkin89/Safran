@@ -2,6 +2,7 @@
   "name": "safran",
   "version": "2.9.0",
   "description": "Safran – Sefaria-Texte offline lesen, durchsuchen, herunterladen und eigene Texte für den Upload prüfen",
+  "license": "MIT",
   "main": "main.js",
   "desktopName": "safran.desktop",
   "scripts": {
@@ -39,7 +40,8 @@
     "linux": {
       "target": [
         "AppImage",
-        "deb"
+        "deb",
+        "rpm"
       ],
       "category": "Education",
       "icon": "build/icons",
