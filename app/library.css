@@ -2133,12 +2133,13 @@ body.il .cell[data-k="he"] .ilt.il-smr { direction: rtl; font-family: var(--he-f
 #cmtHead .lhead { gap: 5px; margin-bottom: 5px; }
 #cmtTitle { min-width: 0; flex: 1; font-size: 13px; }
 #cmtHead .lhead > button { padding: 3px 6px; }
-#cmtHead .bar { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 0; }
+/* One row: the commentator summary shrinks (ellipsis) before anything wraps. */
+#cmtHead .bar { display: flex; align-items: center; flex-wrap: nowrap; gap: 4px; margin: 0; }
 #cmtHead .bar button, #cmtHead .bar select { font-size: 12px; padding: 3px 6px; min-height: 28px; white-space: nowrap; }
 #cmtHead .bar button.cfs { padding: 3px 6px; }
 #cmtHead .bar label { display: flex; margin: 0; }
 #cmtLang { width: auto; max-width: 125px; }
-#cmtHead #cmtSum { padding: 3px 4px; border: 0; background: none; font-size: 12px; }
+#cmtHead #cmtSum { padding: 3px 4px; border: 0; background: none; font-size: 12px; flex: 0 1 auto; min-width: 3.5em; overflow: hidden; text-overflow: ellipsis; }
 #cmtSum:empty { display: none; }
 #cmtChips:not([hidden]):not(:empty) { margin-top: 5px; }
 

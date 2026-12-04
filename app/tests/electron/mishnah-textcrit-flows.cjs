@@ -23,7 +23,7 @@ module.exports=async({docs,win,js,waitFor,book})=>{
  assert(await js("document.querySelector('#tcBibleWitnesses').hidden&&!document.querySelector('#tcMishnahWitnesses').hidden&&document.querySelector('#tcSettings').hidden"),'Keine biblischen Zeugen oder MT-Zählung');
  assert(await js("document.querySelector('#tcPlace').textContent.includes('Digital Mishnah numbering')"));
  await js("document.querySelector('#tcBody [data-tc-mishnah=\"K|1:1\"]').click()");await waitFor("document.querySelector('#tcHover')?.textContent.includes('S07326.1.1.1.1')",'Kaufmann-Quelle');
- assert(await js("document.querySelector('#tcHover').textContent.includes('strikeThrough')&&document.querySelector('#tcHover').textContent.includes('Editorial supplement')"),'Streichung und editorische Ergänzung getrennt');
+ assert(await js("document.querySelector('#tcHover').textContent.includes('struck through')&&document.querySelector('#tcHover').textContent.includes('Letter implied by the pointer')"),'Streichung und vom Punktator vorausgesetzter Buchstabe getrennt');
  await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.querySelector('#tcMishnahCambridge').checked=false;document.querySelector('#tcMishnahCambridge').dispatchEvent(new Event('change',{bubbles:true}))");
  await waitFor("!document.querySelector('#tcBody .tc-mishnah-entry [data-tc-mishnah^=\"C|\"]')",'Cambridge-Filter');
  await js("document.querySelector('#tcNext').click()");await waitFor("document.querySelector('#tcBody .tc-verse-summary')?.textContent.includes('1:2')",'Mischna-Navigation');
