@@ -13,3 +13,9 @@ test('place register: every findspot belongs to exactly one place; biblical plac
  assert.ok(P.jerusalem.bible.includes('Jerusalem')&&P.jerusalem.inscr.includes('CIIP 1'));
  assert.ok(P.dibon.cos.includes('2.23'));
 });
+test('place-texts.js for the map: biblical place index -> finds, e.g. Lachish letters',()=>{
+ const c={window:{}};vm.createContext(c);for(const f of ['map/places.js','place-texts.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+ const B=c.window.BMAP.places,P=c.window.PLACE_TEXTS;
+ for(const i of Object.keys(P))assert.ok(B[+i],i);
+ const li=B.findIndex(p=>p[0]==='Lachish');assert.ok(P[li]&&P[li][0].includes('3.42A'),'Lachish');
+});

@@ -52,8 +52,8 @@ def build():
     def put(pid, field, val):
         lst = places[pid].setdefault(field, [])
         if val not in lst: lst.append(val)
-    for p in bm:   # jeder biblische Ort für sich
-        pid = new(p[0], p[2], p[3], seed=False); put(pid, 'bible', p[0])
+    for bi, p in enumerate(bm):   # jeder biblische Ort für sich
+        pid = new(p[0], p[2], p[3], seed=False); put(pid, 'bible', p[0]); places[pid]['bmap'] = bi
         bible.setdefault(norm(p[0]), []).append((p[2], p[3], pid))
     for field, src in (('cos', anet), ('tuat', tuat)):
         for key, sites in src.items():
@@ -71,5 +71,8 @@ def build():
 if __name__ == '__main__':
     P = build()
     (HERE / 'places.json').write_text(json.dumps({'note': 'Erzeugt von tools/entities/build_places.py; biblische Orte nur bei gleichem Namen und passender Lage, Fundorte untereinander unter 1,5 km.', 'places': P}, ensure_ascii=False, separators=(',', ':')) + '\n')
+    # Für die Karte: biblischer Ort (Index in map/places.js) -> hier gefundene Texte (COS, TUAT, Inschriften)
+    pt = {str(v['bmap']): [v.get('cos', []), v.get('tuat', []), v.get('inscr', [])] for v in P.values() if 'bmap' in v and (v.get('cos') or v.get('tuat') or v.get('inscr'))}
+    (ROOT / 'place-texts.js').write_text('// Erzeugt von tools/entities/build_places.py: biblischer Ort (Index in map/places.js) -> [COS, TUAT, Inschriften], die dort gefunden wurden.\n// Zuordnung nur bei gleichem Ortsnamen und passender Lage.\nwindow.PLACE_TEXTS=' + json.dumps(pt, ensure_ascii=False, separators=(',', ':')) + ';\n')
     shared = [k for k, v in P.items() if sum(1 for f in ('bible', 'cos', 'tuat', 'inscr') if v.get(f)) >= 2]
     print(len(P), 'Orte;', len(shared), 'mit Belegen aus mehreren Sammlungen; z. B.', ', '.join(sorted(shared)[:12]))

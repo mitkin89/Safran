@@ -42,10 +42,22 @@ function reverse(target) {
   }
   return out;
 }
+// Ziel im zuständigen Reiter zeigen („cos:2.23“ -> ANET-Katalog, „inscr:CIIP 2“ -> Inschriften); false, wenn kein Anbieter es kann
+function show(target) {
+  const { scheme, key } = splitTarget(target);
+  for (const p of providers.values()) if (typeof p.show === 'function' && p.schemes && p.schemes.includes(scheme)) { p.show(scheme, key); return true; }
+  return false;
+}
+// kurze Beschriftung eines Ziels („COS 2.23 · The Inscription of King Mesha“), soweit der Anbieter sie kennt
+function label(target) {
+  const { scheme, key } = splitTarget(target);
+  for (const p of providers.values()) if (typeof p.label === 'function' && p.schemes && p.schemes.includes(scheme)) { const l = p.label(scheme, key); if (l) return l; }
+  return key;
+}
 const has = (name, title) => { const p = providers.get(name); return !!p && (!p.has || p.has(title)); };
 // „inscr:CIIP 2“ -> { scheme: 'inscr', key: 'CIIP 2' }; ohne Schema: Sefaria-Ref
 const splitTarget = t => { const m = String(t).match(/^([a-z]+):(.+)$/); return m ? { scheme: m[1], key: m[2] } : { scheme: '', key: String(t) }; };
 
-const api = { register, unregister, names, query, reverse, has, splitTarget };
+const api = { register, unregister, names, query, reverse, show, label, has, splitTarget };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Xref = api;
 })();

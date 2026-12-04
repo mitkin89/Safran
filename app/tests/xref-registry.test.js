@@ -34,6 +34,7 @@ test('ANET provider: Bible verse -> COS/TUAT with volume, page and margin letter
  const k2=X.query('anet','II Kings','3',4);assert.ok(k2.some(r=>r.target==='cos:2.23'&&/^COS II, S\. \d+/.test(r.proof)),JSON.stringify(k2.slice(0,2)));
  assert.ok(X.query('anet','Genesis','6',2).every(r=>/^(cos|tuat):/.test(r.target)));
  assert.equal(X.query('anet','Mishnah Berakhot','1',1).length,0);
+ assert.match(X.label('cos:2.23'),/^COS 2\.23 · .+/);assert.equal(X.label('cos:9.99'),'COS 9.99 · ');
  const back=X.reverse('cos:2.23');assert.ok(back.length>=10);assert.ok(back.some(b=>b.title==='II Kings'&&b.chap==='3'));
  const tb=X.reverse('tuat:T0223');assert.ok(Array.isArray(tb));
  const ib=X.reverse('inscr:CIIP 2');assert.equal(ib.length,0); // Inschriften-Anbieter ist in diesem Kontext nicht geladen

@@ -226,10 +226,13 @@ function create(host) {
       const ctxHay = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3]].join(' ') : ''; }; // Datierung und Namen
       const cosHay = c => { const d = docOf(c); return ['COS ' + c, d[0], d[4], ctxHay('c', c)].join(' '); };
       // Übersetzer (t[3]) werden nicht durchsucht: Namen meinen Personen im Text
-      const hit = exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
+      // Zeitraum statt Text („9. Jh. v.“, „1200–1000 v.“): Texte, deren belegte Datierung sich damit überschneidet
+      const span = /\d/.test(qCat) && /J[ht]\.|\bv\.|^\s*\d{3,4}\s*(?:[–-]\s*\d{1,4})?\s*$/.test(qCat) && window.Dating ? window.Dating.parse(qCat) : null;
+      const inSpan = d => { const r = d && window.Dating.parse(d); return !!r && r[0] <= span[1] && r[1] >= span[0]; };
+      const hit = span ? ids.filter(id => inSpan(ctxOf('t', id)?.[0]) || tuText(id)[7].some(c => inSpan(ctxOf('c', c)?.[0]))) : exact.length ? exact : ids.filter(id => { const t = tuText(id); return fold([t[0], t[1], t[2], t[4], t[6], t[7].join(' '), ...t[7].map(cosHay), tuWhere(t), ctxHay('t', id)].join(' ')).includes(qf); });
       // COS-Texte ohne TUAT-Gegenstück, die passen
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
-      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
+      const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && (span ? inSpan(ctxOf('c', c)?.[0]) : fold(cosHay(c)).includes(qf)));
       const n = hit.length + cosHit.length;
       const sig = ++onomaSig, m = matcher(qCat);
       if (window.LibraryOnomasticon && m) {
@@ -406,7 +409,13 @@ function create(host) {
     if (scheme === 'tuat') for (const [k, arr] of Object.entries(tuat().r)) for (const e of arr) { if (e[2] === key) put(k, e, `${(tuat().t[key] || [])[0] || 'TUAT'}, S. ${e[3]}`); }
     return out;
   }
-  if (window.Xref) window.Xref.register('anet', { schemes: ['cos', 'tuat'], has: title => TANAKH.has(title), query: xrefs, reverse: xrefsBack });
+  async function xrefShow(scheme, key) { // Eintrag im Katalog zeigen (wie aus der Karte)
+    await load(); if ($('#anetPanel').hidden) open();
+    pushNav(); catalog = true; cosView = ''; render();
+    const f = $('#anFilter'); f.value = scheme === 'cos' ? key : (tuText(key)?.[2] || key); f.dispatchEvent(new Event('input')); $('#anetPanel').hidden = false;
+  }
+  const xrefLabel = (scheme, key) => !data() ? '' : scheme === 'cos' ? `COS ${key} · ${docOf(key)[0] || ''}` : (t => t ? `${t[0]}, S. ${t[1]} · ${t[2]}` : '')(tuText(key));
+  if (window.Xref) window.Xref.register('anet', { schemes: ['cos', 'tuat'], has: title => TANAKH.has(title), query: xrefs, reverse: xrefsBack, show: (s, k) => { xrefShow(s, k).catch(() => {}); }, label: xrefLabel });
   // 🏛 am Versrand: Verse, zu denen COS oder TUAT einen altorientalischen Text nennen (über das gemeinsame Verweismodell)
   function markRows() {
     const rows = host.$$('#rOut .row[data-l]'); window.RowBadge?.clear(rows, 'anMk');

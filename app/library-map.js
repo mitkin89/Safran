@@ -423,7 +423,7 @@ window.LibraryMap = (() => {
         (MP.vsel ? ` · <span class="chip on" data-i="-4" title="${host.esc(t('Hervorhebung aufheben'))}">${host.esc(t('Vers'))} ${MP.vnum}: ${MP.vsel.size} ✕</span>` : '') +
         (list.length > 2 && list.some(c => mapVn(c)) ? ` <span class="msort"><span class="chip${occ ? '' : ' on'}" data-sort="az">A–Z</span><span class="chip${occ ? ' on' : ''}" data-sort="occ" title="${host.esc(t('In der Reihenfolge des Textes; die kleine Zahl ist der Vers bzw. Abschnitt der ersten Nennung'))}">${host.esc(t('nach Vorkommen'))}</span></span>` : '') + '</div>' +
         (list.length > 40 ? `<input id="mapFlt" type="search" placeholder="Orte filtern …" autocomplete="off">` : '') +
-        `<div class="chips">${list.map(chip).join('')}</div>`;
+        `<div class="chips">${list.map(chip).join('')}</div>` + mapListFinds(list);
       return;
     }
     const p = BM.places[MP.sel], n = MPER.size === 4 ? p[4].length : p[4].filter(mapPerOk).length;
@@ -462,8 +462,28 @@ window.LibraryMap = (() => {
     return rows.length ? `<div class="sub">${host.esc(I18N.t('In der Gliederung'))}</div><div class="olrs">${rows.slice(0, 12).join('')}</div>` : '';
   }
   // Texte bzw. Inschriften, die an diesem Fundort gefunden wurden (aus dem ANET- oder Inschriften-Reiter)
+  // Ohne Aufruf aus einem Reiter: was laut Ortsregister (place-texts.js, tools/entities) an diesem biblischen Ort gefunden wurde
+  let placeTextsLoading = null;
+  function mapPlaceTexts(i) {
+    const P = window.PLACE_TEXTS;
+    if (!P) { placeTextsLoading ||= window.loadScript?.('place-texts.js', () => window.PLACE_TEXTS).then(() => { if (MP.sel === i || MP.sel < 0) mapInfo0(); }).catch(() => {}); return ''; }
+    const e = P[i]; if (!e) return '';
+    const items = [...e[0].map(k => 'cos:' + k), ...e[1].map(k => 'tuat:' + k), ...e[2].filter(k => !/ Einl\./.test(k)).map(k => 'inscr:' + k)]; if (!items.length) return '';
+    const X = window.Xref, pre = { cos: 'COS ', tuat: '', inscr: '' };
+    const row = tg => { const [sch, key] = [tg.slice(0, tg.indexOf(':')), tg.slice(tg.indexOf(':') + 1)], l = X ? X.label(tg) : key, [sig, title] = l === key ? [pre[sch] + key, ''] : [l.split(' · ')[0], l.split(' · ').slice(1).join(' · ')];
+      return `<div class="mapText" data-xref="${host.esc(tg)}" title="${host.esc(I18N.t('Im Reiter zeigen'))}"><b>${host.esc(sig)}</b> <i>${host.esc(title)}</i></div>`; };
+    return `<div class="sub"><b>${host.esc(I18N.t('Hier gefunden'))}</b> <span class="n">${items.length}</span></div><div class="mapTexts">${items.slice(0, 15).map(row).join('')}${items.length > 15 ? `<div class="muted">… ${items.length - 15}</div>` : ''}</div>`;
+  }
+  // In der Ortsliste: Funde an den gezeigten Orten – bei einem einzigen Ort gleich die ganze Liste, sonst je Ort die Zahl
+  function mapListFinds(list) {
+    if (list.length === 1) return mapPlaceTexts(list[0].i);
+    const P = window.PLACE_TEXTS; if (!P) { mapPlaceTexts(-1); return ''; }
+    const n = i => { const e = P[i]; return e ? e[0].length + e[1].length + e[2].filter(k => !/ Einl\./.test(k)).length : 0; };
+    const xs = list.filter(c => n(c.i)); if (!xs.length) return '';
+    return `<div class="sub"><b>${host.esc(I18N.t('Funde an diesen Orten'))}</b></div><div class="chips">${xs.map(c => `<span class="chip" data-i="${c.i}" title="${host.esc(I18N.t('Ort wählen, um die Funde zu sehen'))}">${mapName(c.i)} <span class="n">${n(c.i)}</span></span>`).join('')}</div>`;
+  }
   function mapOverTexts(i) {
-    const xs = MP.over && MP.over.siteTexts && MP.over.siteTexts[i]; if (!xs || !xs.length) return '';
+    const xs = MP.over && MP.over.siteTexts && MP.over.siteTexts[i]; if (!xs || !xs.length) return mapPlaceTexts(i);
     const seen = new Set(), rows = xs.filter(x => !seen.has(x.id) && seen.add(x.id));
     return `<div class="sub"><b>${host.esc(I18N.t('Hier gefunden'))}</b> <span class="n">${rows.length}</span></div><div class="mapTexts">${rows.map(x => `<div class="mapText"${MP.over.onText ? ` data-text="${host.esc(x.id)}" title="${host.esc(I18N.t('Im Reiter zeigen'))}"` : ''}><b>${host.esc(x.sig)}</b> <i>${host.esc(x.title || '')}</i>${x.note ? ` <small class="muted">${host.esc(x.note)}</small>` : ''}</div>`).join('')}</div>`;
   }
@@ -818,6 +838,7 @@ window.LibraryMap = (() => {
     host.$('#mapInfo').addEventListener('click', e => {
       const rt = e.target.closest('[data-rt]'); if (rt) { mapRouteSet(rt.dataset.rt); return; }
       const rl = e.target.closest('[data-rl]'); if (rl && MP.route) { const ln = MP.route.lines[+rl.dataset.rl]; mapElevLoad(); MP.rul = { on: true, pts: ln.map(c => [c[0], c[1], null]), cur: null, fromRoute: true }; host.$('#mapRulB').classList.add('on'); host.$('#mapCv').style.cursor = 'crosshair'; mapRulInfo(); mapDraw(); return; }
+      const xr = e.target.closest('.mapText[data-xref]'); if (xr) { window.Xref?.show(xr.dataset.xref); return; }
       const tx = e.target.closest('.mapText[data-text]'); if (tx && MP.over && MP.over.onText) { MP.over.onText(tx.dataset.text); return; }
       if (e.target.closest('.pnadd') && MP.sel >= 0) { const p = BM.places[MP.sel]; host.openNoteDlg({ id: host.newId('free'), kind: 'free', title: p[0], place: p[0], note: '', order: host.topOrder() }, {}); return; }
       const pn = e.target.closest('.pnote'); if (pn) { const n = host.notesAll.find(x => x.id === pn.dataset.id); if (n) host.openNoteDlg(n, { canDelete: true }); return; }

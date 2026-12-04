@@ -232,7 +232,9 @@ function create(host) {
   const xInline = id => { const x = insOf(id); if (!x.x || !x.x.length) return '';
     return `${esc(t('auch:'))} ${x.x.map(k => data().ins[k] ? `<a class="inGo" data-ins="${esc(k)}" title="${esc(t(CORP[k.split(' ')[0]] || '') + ' – ' + t('Eintrag im Katalog zeigen'))}">${esc(k)}</a>` : abbr(k)).join(', ')}`; };
   const hay = id => { const x = insOf(id); return [id, ...(x.x || []), x.t, x.t_en, x.site, x.site_en, x.find, x.k, x.k_en, x.au, x.c === 'HLE' && BOOK, x.a && t(ART[x.a] || ''), x.date, x.date_en, ...(x.pn || []), ...(x.pn_en || []), x.vol && x.c + ' ' + x.vol, ...data().refs.filter(r => r[1] === id).flatMap(r => [r[0], r[2]])].filter(Boolean).join(' ').toLowerCase(); };
-  const match = (id, q) => !q || q.split(/\s+/).every(w => hay(id).includes(w));
+  // Zeitraum („1. Jh. v.“, „70–135“): Einträge, deren Datierung sich damit überschneidet; sonst Wortsuche
+  const spanOf = q => /\d/.test(q) && /j[ht]\.|\bv\.|^\s*\d{2,4}\s*[–-]\s*\d{1,4}\s*$/i.test(q) && window.Dating ? window.Dating.parse(q.replace(/\bjh\./i, 'Jh.').replace(/\bjt\./i, 'Jt.')) : null;
+  const match = (id, q) => { if (!q) return true; const s = spanOf(q); if (s) { const r = window.Dating.parse(insOf(id).date); return !!r && r[0] <= s[1] && r[1] >= s[0]; } return q.split(/\s+/).every(w => hay(id).includes(w)); };
   function renderSection() {
     const body = $('#inBody'), title = $('#inTitle'), b = book(), c = secChap();
     const name = b ? (en() ? b : (host.deNames(b).split(' / ')[0] || b)) : '';
@@ -317,6 +319,9 @@ function create(host) {
       window.__mapOpenSites(label, [...by.values()], id => { pushNav(); if (all) catalog = true; qSec = id; if (catalog) qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); });
     };
     $('#inMap').onclick = () => { if (!data() || !window.__mapOpenSites) return; mapIds([...new Set(host.$$('#inBody .inE[data-id]').map(e => e.dataset.id))], $('#inTitle').textContent); };
+    if (window.Xref) window.Xref.register('inscr', { schemes: ['inscr'], has: title => !!data() && index().has(normBook(title)), query: xrefs, reverse: xrefsBack,
+      show: (_, id) => load().then(() => { pushNav(); catalog = true; qSec = id; qCat = id; $('#inFilter').value = id; $('#inscrPanel').hidden = false; render(); }).catch(() => {}),
+      label: (_, id) => { if (!data() || !data().ins[id]) return ''; const o = desc(id); return o.b + ' · ' + o.d; } });
     window.__inscrMapAll = async () => { await load(); return mapIds(Object.keys(data().ins), t('Inschriften · alle Fundorte'), true); };
     $('#inFilter').addEventListener('input', () => { const v = $('#inFilter').value; if (catalog) qCat = v; else qSec = v; render(); });
     let fs = 1; try { fs = +localStorage.getItem('inFontSize') || 1; } catch { /* ohne Speicher */ }
