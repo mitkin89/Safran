@@ -337,17 +337,19 @@ function create(host) {
   let onoma = null, onomaSig = 0;
   const lemmasLoaded = () => window.OSHB_LEMMAS ? Promise.resolve(window.OSHB_LEMMAS) : new Promise((ok, fail) => { const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => ok(window.OSHB_LEMMAS); sc.onerror = fail; document.head.appendChild(sc); });
   async function onomaFill(v, filtered) {
-    const sig = ++onomaSig, body = $('#anBody');
-    if (filtered || !window.LibraryOnomasticon || !window.Morph) return;
+    const sig = ++onomaSig, body = $('#anBody'), key = chapterKey();
+    if (filtered || !window.LibraryOnomasticon || !key) return;
+    onoma ||= window.LibraryOnomasticon.create(host);
+    const put = (el, cls, before) => { if (!el || sig !== onomaSig || !body.isConnected || $('#anetPanel').hidden) return; body.querySelector('.' + cls)?.remove(); const b = before && body.querySelector(before); b ? b.before(el) : body.append(el); };
+    onoma.richelle(key, v).then(el => put(el, 'anRich', '.anOnoma'));
+    if (!window.Morph) return;
     const rows = host.$$('#rOut .row[data-l]').filter(r => v == null || host.verseOf(r.dataset.l) === v);
     const ids = new Set();
     for (const r of rows) for (const w of r.querySelectorAll('.w[data-m]')) { const d = window.Morph.decode(w.dataset.m, w.dataset.l); for (const sg of d?.segs || []) if (sg.lemma) ids.add(sg.lemma); }
     if (!ids.size) return;
     let LEM; try { LEM = await lemmasLoaded(); } catch { return; }
     const lemmas = [...ids].map(id => LEM?.[id]).filter(Boolean).map(l => [l[0], l[1], I18N.lang === 'de' && l[2] ? l[2] : l[1]]);
-    onoma ||= window.LibraryOnomasticon.create(host);
-    const el = await onoma.block(lemmas);
-    if (el && sig === onomaSig && body.isConnected && !$('#anetPanel').hidden) { body.querySelector('.anOnoma')?.remove(); body.append(el); }
+    put(await onoma.block(lemmas), 'anOnoma');
   }
   // Einträge des gewählten Verses hervorheben (weite Bereiche schwächer) und (einmal pro Vers) in den Blick holen
   const ranges = el => (el.dataset.vs || '').split(',').filter(Boolean).map(x => x.split('-').map(Number));

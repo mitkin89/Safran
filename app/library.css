@@ -3621,3 +3621,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .anOnoma { margin-top: 10px; }
 .anOnoma .onomaName > summary { cursor: pointer; padding: 2px 0; }
 .anOnoma .onomaName > .onomaList { margin-top: 2px; }
+.onomaRich { font-size: .88em; margin: 1px 0 3px; color: var(--accent); }
+.onomaRich abbr, .anRich abbr { text-decoration: none; border-bottom: 1px dotted currentColor; }
+.onomaSec a.onomaRef { cursor: pointer; color: var(--accent); }
+.anRich { margin-top: 10px; }

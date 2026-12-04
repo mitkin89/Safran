@@ -138,4 +138,9 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#anBtn').click()");
  await waitFor("document.querySelector('#anBody .anOnoma')",'ANET-Leiste: Namen auf Fundstücken',20000);
  assert(await js("[...document.querySelectorAll('#anBody .anOnoma .onomaName summary')].some(s=>s.textContent.replace(/[\\u0591-\\u05C7]/g,'').includes('חזקיהו'))"),'Hiskija in der ANET-Leiste');
+ // Richelle: Hiskia-Bulle mit Hiskia gleichgesetzt; Kapitelblock „Althebräische Inschriften“
+ await waitFor("document.querySelector('#anBody .anRich')",'ANET-Leiste: Richelle-Block',20000);
+ assert(await js("/Hiskia/.test(document.querySelector('#anBody .anRich').textContent)"),'Richelle: Hiskia in 2 Kön 18');
+ assert(await js("[...document.querySelectorAll('#anBody .anOnoma .onomaRich')].some(x=>/Richelle/.test(x.textContent)&&/18/.test(x.textContent))"),'Gleichsetzung beim Fundstück');
+ console.log('RICH', await js("document.querySelector('#anBody .anRich').innerText.slice(0,300)"), '|', await js("[...document.querySelectorAll('#anBody .onomaRich')].map(x=>x.innerText).join(' / ')"));
 };

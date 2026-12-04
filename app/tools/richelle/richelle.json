@@ -1,0 +1,875 @@
+{
+ "src": {
+  "au": "Matthieu Richelle",
+  "t": "Ancient Hebrew Inscriptions",
+  "s": "Elements in the Ancient Near Eastern World and the Bible",
+  "y": 2025,
+  "doi": "10.1017/9781009560245"
+ },
+ "_note": "Nur Fakten aus dem Buch: Seite, Bibelstelle (wie bei Richelle angegeben), Inschrift, Sigle, Fundort. st: id = Richelle setzt den Namen mit der biblischen Person gleich; erw = Gleichsetzung erwogen, offen; par = biblische Parallele (Titel, Wendung, Ereignis). onoma = Fundstück-Nr. in onomasticon.net.",
+ "e": [
+  {
+   "id": "steward-title",
+   "p": "22",
+   "obj": "Grabinschrift des königlichen Hausverwalters (Silwan)",
+   "sig": "HI 507–510",
+   "site": "Jerusalem",
+   "st": "par",
+   "k": "Titel „der über dem Haus“ (ʾšr ʿl hbyt)",
+   "refs": [
+    [
+     "I Kings",
+     4,
+     6,
+     6
+    ],
+    [
+     "I Kings",
+     16,
+     9,
+     9
+    ]
+   ]
+  },
+  {
+   "id": "steward-shebna",
+   "p": "22–23",
+   "obj": "Grabinschrift des königlichen Hausverwalters (Silwan)",
+   "sig": "HI 507–510",
+   "site": "Jerusalem",
+   "st": "erw",
+   "who": "Schebna",
+   "refs": [
+    [
+     "Isaiah",
+     22,
+     15,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "siloam",
+   "p": "24",
+   "obj": "Schiloach-Tunnelinschrift",
+   "site": "Jerusalem",
+   "st": "par",
+   "k": "Bau des Tunnels",
+   "refs": [
+    [
+     "II Kings",
+     20,
+     20,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "mesha",
+   "p": "18",
+   "obj": "Mescha-Stele",
+   "st": "par",
+   "k": "Israel als Oberherr Moabs",
+   "refs": [
+    [
+     "II Kings",
+     3,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "uza19",
+   "p": "30",
+   "obj": "Ostrakon 19 aus Ḥorvat ʿUza",
+   "sig": "Beit-Arieh 2007: 152–156",
+   "site": "Ḥorvat ʿUza",
+   "st": "par",
+   "k": "„Gruppe von zehn“ (ʿšrt)",
+   "refs": [
+    [
+     "Judges",
+     6,
+     27,
+     27
+    ],
+    [
+     "II Samuel",
+     18,
+     15,
+     15
+    ],
+    [
+     "Jeremiah",
+     41,
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "lachish2",
+   "p": "32",
+   "obj": "Lachisch-Brief 2",
+   "site": "Lachisch",
+   "st": "par",
+   "k": "Selbsterniedrigung „ein Hund“",
+   "refs": [
+    [
+     "II Samuel",
+     9,
+     8,
+     8
+    ],
+    [
+     "II Kings",
+     8,
+     13,
+     13
+    ]
+   ]
+  },
+  {
+   "id": "azaryahu",
+   "p": "42, 46",
+   "obj": "Bulle des Asarja, Sohn Hilkijas",
+   "sig": "WSS 596",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Asarja, Sohn Hilkijas",
+   "onoma": [
+    "4037"
+   ],
+   "refs": [
+    [
+     "I Chronicles",
+     5,
+     39,
+     39
+    ]
+   ],
+   "nm": "עזריהו"
+  },
+  {
+   "id": "hilqiyahu",
+   "p": "42, 46",
+   "obj": "Bulle des Asarja, Sohn Hilkijas",
+   "sig": "WSS 596",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Hilkija (Vater)",
+   "onoma": [
+    "4037"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     22,
+     3,
+     8
+    ]
+   ],
+   "nm": "חלקיהו"
+  },
+  {
+   "id": "gemaryahu",
+   "p": "42",
+   "obj": "Bulle des Gemarja, Sohn Schafans",
+   "sig": "WSS 470",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Gemarja, Sohn Schafans",
+   "onoma": [
+    "4016"
+   ],
+   "refs": [
+    [
+     "Jeremiah",
+     36,
+     10,
+     10
+    ]
+   ],
+   "nm": "גמריהו"
+  },
+  {
+   "id": "shaphan",
+   "p": "42",
+   "obj": "Bulle des Gemarja, Sohn Schafans",
+   "sig": "WSS 470",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Schafan (Vater)",
+   "onoma": [
+    "4016"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     22,
+     3,
+     8
+    ]
+   ],
+   "nm": "שפן"
+  },
+  {
+   "id": "yehukal",
+   "p": "42",
+   "obj": "Bulle des Juchal, Sohn Schelemjas",
+   "sig": "CSSL Jerusalem 349",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Juchal, Sohn Schelemjas",
+   "onoma": [
+    "4051"
+   ],
+   "refs": [
+    [
+     "Jeremiah",
+     37,
+     2,
+     2
+    ],
+    [
+     "Jeremiah",
+     38,
+     1,
+     1
+    ]
+   ],
+   "nm": "יהוכל"
+  },
+  {
+   "id": "gedalyahu-pashhur",
+   "p": "42",
+   "obj": "Bulle des Gedalja, Sohn Paschhurs",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Gedalja, Sohn Paschhurs",
+   "onoma": [
+    "4057"
+   ],
+   "refs": [
+    [
+     "Jeremiah",
+     38,
+     1,
+     1
+    ]
+   ],
+   "nm": "גדליהו"
+  },
+  {
+   "id": "hezekiah",
+   "p": "43",
+   "obj": "Bulle Hiskias, Sohn des Ahas, Königs von Juda (Ophel)",
+   "sig": "CSSL Jerusalem 495a",
+   "site": "Jerusalem",
+   "st": "id",
+   "who": "Hiskia, König von Juda",
+   "onoma": [
+    "4078"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     18,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     19,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     20,
+     0,
+     0
+    ]
+   ],
+   "nm": "חזקיהו"
+  },
+  {
+   "id": "servant-title",
+   "p": "43",
+   "obj": "Siegel",
+   "st": "par",
+   "k": "Titel „Diener des Königs“ (ʿbd hmlk)",
+   "refs": [
+    [
+     "II Samuel",
+     18,
+     29,
+     29
+    ],
+    [
+     "II Kings",
+     22,
+     12,
+     12
+    ]
+   ]
+  },
+  {
+   "id": "yaazanyahu",
+   "p": "43",
+   "obj": "Siegel des Jaasanja, Diener des Königs",
+   "sig": "WSS 8",
+   "site": "Tell en-Naṣbeh",
+   "st": "erw",
+   "who": "Jaasanja",
+   "onoma": [
+    "3002"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     25,
+     23,
+     23
+    ]
+   ],
+   "nm": "יאזניהו"
+  },
+  {
+   "id": "natanmelek",
+   "p": "43",
+   "obj": "Bulle des Natanmelech, Diener des Königs (Givʿati-Parkplatz)",
+   "site": "Jerusalem",
+   "st": "erw",
+   "who": "Natan-Melech",
+   "onoma": [
+    "4101"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     23,
+     11,
+     11
+    ]
+   ],
+   "nm": "נתנמלך"
+  },
+  {
+   "id": "uzziyaw",
+   "p": "43",
+   "obj": "Siegel des Schebanjaw und des Abijaw, „Diener des ʿUzziyaw“ (ohne Fundort)",
+   "sig": "WSS 3, WSS 4",
+   "st": "id",
+   "who": "Usija/Asarja, König von Juda",
+   "refs": [
+    [
+     "II Chronicles",
+     26,
+     1,
+     1
+    ],
+    [
+     "II Kings",
+     15,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "gedalyahu-lachish",
+   "p": "43",
+   "obj": "Bulle des Gedalja, „der über dem Haus“",
+   "sig": "WSS 405",
+   "site": "Lachisch",
+   "st": "erw",
+   "who": "Gedalja",
+   "onoma": [
+    "4001"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     25,
+     22,
+     22
+    ]
+   ],
+   "nm": "גדליהו"
+  },
+  {
+   "id": "jeroboam",
+   "p": "44",
+   "obj": "Siegel „Schema, Diener Jerobeams“",
+   "sig": "WSS 2; CSSL Megiddo 45",
+   "site": "Megiddo",
+   "st": "id",
+   "who": "Jerobeam II.",
+   "onoma": [
+    "3001"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     14,
+     13,
+     29
+    ]
+   ],
+   "nm": "ירבעם"
+  },
+  {
+   "id": "cupbearer",
+   "p": "44",
+   "obj": "Inschrift aus Tel Reḥov (lšqynmš)",
+   "sig": "Aḥituv und Mazar 2020: 421–423",
+   "site": "Tel Reḥov",
+   "st": "par",
+   "k": "Titel „Mundschenk“",
+   "refs": [
+    [
+     "Genesis",
+     40,
+     0,
+     0
+    ],
+    [
+     "Nehemiah",
+     1,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "id": "nimshi",
+   "p": "44, 49",
+   "obj": "Inschriften aus Tel Reḥov",
+   "site": "Tel Reḥov",
+   "st": "erw",
+   "who": "Nimschi",
+   "onoma": [
+    "5259"
+   ],
+   "refs": [
+    [
+     "II Kings",
+     9,
+     2,
+     2
+    ],
+    [
+     "II Kings",
+     9,
+     20,
+     20
+    ]
+   ],
+   "nm": "נמש"
+  },
+  {
+   "id": "qsyn",
+   "p": "45–46",
+   "obj": "Ostraka aus Ḥorvat ʿUza",
+   "sig": "Beit-Arieh 2007: 160–168",
+   "site": "Ḥorvat ʿUza",
+   "st": "par",
+   "k": "Titel qṣyn",
+   "refs": [
+    [
+     "Isaiah",
+     3,
+     6,
+     6
+    ],
+    [
+     "Joshua",
+     10,
+     24,
+     24
+    ]
+   ]
+  },
+  {
+   "id": "elisha",
+   "p": "48–49",
+   "obj": "Ostrakon 9 aus Tel Reḥov (Stratum IV)",
+   "site": "Tel Reḥov",
+   "st": "erw",
+   "who": "Elischa",
+   "onoma": [
+    "2145"
+   ],
+   "refs": [
+    [
+     "I Kings",
+     19,
+     16,
+     16
+    ],
+    [
+     "II Kings",
+     2,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     3,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     4,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     5,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     6,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     7,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     8,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     9,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     10,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     11,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     12,
+     0,
+     0
+    ],
+    [
+     "II Kings",
+     13,
+     0,
+     0
+    ]
+   ],
+   "nm": "אלישע"
+  },
+  {
+   "id": "nqd",
+   "p": "49",
+   "obj": "Ostrakon vom Ophel",
+   "sig": "Faigenbaum-Golovin et al. 2015: 135",
+   "site": "Jerusalem",
+   "st": "par",
+   "k": "Berufsbezeichnung „Schafzüchter“ (nqdy)",
+   "refs": [
+    [
+     "Amos",
+     1,
+     1,
+     1
+    ],
+    [
+     "Amos",
+     7,
+     14,
+     14
+    ],
+    [
+     "II Kings",
+     3,
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "sanballat",
+   "p": "49",
+   "obj": "Bulle „[…]jahu, Sohn des [San]ballat, Statthalter von Samaria“",
+   "sig": "WSS 419",
+   "st": "erw",
+   "who": "Sanballat",
+   "refs": [
+    [
+     "Nehemiah",
+     2,
+     10,
+     10
+    ],
+    [
+     "Nehemiah",
+     2,
+     19,
+     19
+    ]
+   ]
+  },
+  {
+   "id": "lachish3-heart",
+   "p": "51",
+   "obj": "Lachisch-Brief 3",
+   "sig": "HI 308–314",
+   "site": "Lachisch",
+   "st": "par",
+   "k": "„das Herz ist krank“ (lb, dwh)",
+   "refs": [
+    [
+     "Jeremiah",
+     8,
+     18,
+     18
+    ]
+   ]
+  },
+  {
+   "id": "mesad",
+   "p": "51",
+   "obj": "Ostrakon von Meṣad Ḥashavyahu",
+   "sig": "HI 357–370",
+   "site": "Meṣad Ḥashavyahu",
+   "st": "par",
+   "k": "gepfändetes Gewand",
+   "refs": [
+    [
+     "Exodus",
+     22,
+     25,
+     26
+    ],
+    [
+     "Deuteronomy",
+     24,
+     12,
+     13
+    ],
+    [
+     "Amos",
+     2,
+     8,
+     8
+    ]
+   ]
+  },
+  {
+   "id": "arad88-king",
+   "p": "56",
+   "obj": "Arad-Ostrakon 88",
+   "sig": "HI 98–100",
+   "site": "Arad",
+   "st": "erw",
+   "who": "Joahas, Sohn Josias",
+   "refs": [
+    [
+     "II Kings",
+     23,
+     31,
+     31
+    ]
+   ]
+  },
+  {
+   "id": "arad88-egypt",
+   "p": "56",
+   "obj": "Arad-Ostrakon 88",
+   "sig": "HI 98–100",
+   "site": "Arad",
+   "st": "par",
+   "k": "Thronbesteigung; der König von Ägypten",
+   "refs": [
+    [
+     "II Kings",
+     23,
+     29,
+     29
+    ]
+   ]
+  },
+  {
+   "id": "arad24",
+   "p": "56–57",
+   "obj": "Arad-Ostrakon 24",
+   "sig": "HI 47–53",
+   "site": "Arad",
+   "st": "par",
+   "k": "Bedrohung durch Edom",
+   "refs": [
+    [
+     "II Kings",
+     24,
+     1,
+     2
+    ],
+    [
+     "Ezekiel",
+     25,
+     12,
+     14
+    ],
+    [
+     "Ezekiel",
+     35,
+     0,
+     0
+    ],
+    [
+     "Ezekiel",
+     36,
+     5,
+     5
+    ],
+    [
+     "Obadiah",
+     1,
+     10,
+     16
+    ],
+    [
+     "Joel",
+     4,
+     19,
+     19
+    ],
+    [
+     "Psalms",
+     137,
+     7,
+     7
+    ],
+    [
+     "Lamentations",
+     4,
+     21,
+     22
+    ],
+    [
+     "Jeremiah",
+     35,
+     11,
+     11
+    ]
+   ]
+  },
+  {
+   "id": "lachish3-egypt",
+   "p": "57",
+   "obj": "Lachisch-Brief 3",
+   "sig": "HI 308–314",
+   "site": "Lachisch",
+   "st": "par",
+   "k": "Heerführer Konja, Sohn Elnatans, zieht nach Ägypten",
+   "refs": [
+    [
+     "Ezekiel",
+     17,
+     15,
+     15
+    ],
+    [
+     "Jeremiah",
+     37,
+     5,
+     10
+    ]
+   ]
+  },
+  {
+   "id": "lachish4",
+   "p": "58–59",
+   "obj": "Lachisch-Brief 4",
+   "sig": "HI 314–319",
+   "site": "Lachisch",
+   "st": "par",
+   "k": "Feuersignal (mšʾt); Lachisch und Aseka",
+   "refs": [
+    [
+     "Jeremiah",
+     34,
+     6,
+     6
+    ],
+    [
+     "Jeremiah",
+     6,
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "qn-ars",
+   "p": "62",
+   "obj": "Ostrakon aus Jerusalem",
+   "sig": "HI 240–241",
+   "site": "Jerusalem",
+   "st": "par",
+   "k": "[ʾl] qn ʾrṣ bzw. [z]qn ʾrṣ",
+   "refs": [
+    [
+     "Genesis",
+     14,
+     19,
+     19
+    ],
+    [
+     "Jeremiah",
+     26,
+     17,
+     17
+    ],
+    [
+     "Proverbs",
+     31,
+     23,
+     23
+    ]
+   ]
+  },
+  {
+   "id": "ketef",
+   "p": "72",
+   "obj": "Amulette von Ketef Hinnom",
+   "site": "Jerusalem",
+   "st": "par",
+   "k": "Priestersegen",
+   "refs": [
+    [
+     "Numbers",
+     6,
+     24,
+     26
+    ]
+   ]
+  }
+ ]
+}
