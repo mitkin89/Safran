@@ -26,7 +26,7 @@ test('inscriptions provider gives the same hits as before, with proof',()=>{
 });
 
 test('ANET provider: Bible verse -> COS/TUAT with volume, page and margin letter; reverse lookups',()=>{
- const c={console,window:{},document:{addEventListener(){},createElement(){return {}},head:{appendChild(){}}},I18N:{lang:'de',t:s=>s}};c.window.window=c.window;c.window.I18N=c.I18N;c.window.document=c.document;vm.createContext(c);
+ const c={console,window:{},document:{addEventListener(){},createElement(){return {}},head:{appendChild(){}}},I18N:{lang:'de',t:(s,...a)=>String(s).replace(/\{\}/g,()=>a.shift())}};c.window.window=c.window;c.window.I18N=c.I18N;c.window.document=c.document;vm.createContext(c);
  for(const f of ['xref-registry.js','anet-data.js','tuat-data.js','library-anet.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
  const el=()=>({addEventListener(){},querySelector(){return null},querySelectorAll(){return []},classList:{add(){},remove(){},contains(){return false},toggle(){}},hidden:true,style:{},dataset:{}});
  c.window.LibraryAnet.create({esc:s=>String(s),$:el,$$:()=>[],t:s=>s,lang:()=>'de',view:null});

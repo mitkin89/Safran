@@ -76,18 +76,19 @@ function hits(title, chap, v) {
   });
 }
 // Anbieter im gemeinsamen Verweismodell (xref-registry.js): Stelle -> Inschriften, mit Beleg (Seite und Stelle, wie die Edition sie druckt)
+const pageT = n => (window.I18N ? window.I18N.t('S. {}', n) : 'S. ' + n); // Seitenangabe in der Oberflächensprache
 const kindOf = x => x.intro ? 'einleitung' : x.c === 'HLE' ? 'aufsatz' : 'inschrift';
 function xrefs(title, chap, v) {
   const d = data(); if (!d) return [];
   return hits(title, chap, v).map(h => {
     const r = d.refs[h.i], x = d.ins[r[1]] || {};
     return { from: { title, chap: String(chap), v1: h.p.b ?? null, v2: h.p.b2 ?? h.p.b ?? null }, target: 'inscr:' + r[1], kind: kindOf(x), source: x.c,
-      proof: [(x.c || '') + (x.vol ? ' ' + x.vol : '') + (r[3] ? ', S. ' + r[3] : ''), r[2]].filter(Boolean).join(' · '), checked: true, data: { i: h.i, id: r[1] } };
+      proof: [(x.c || '') + (x.vol ? ' ' + x.vol : '') + (r[3] ? ', ' + pageT(r[3]) : ''), r[2]].filter(Boolean).join(' · '), checked: true, data: { i: h.i, id: r[1] } };
   });
 }
 function xrefsBack(scheme, key) { // Rückverweise: Stellen, die die Edition zu dieser Nummer nennt
   const d = data(); if (!d || scheme !== 'inscr') return [];
-  return d.refs.filter(r => r[1] === key && r[0]).map(r => { const p = parse(r[0]); return p && { title: r[0].replace(/\s+\d[\dab:.\-–]*$/, ''), chap: p.a, v1: p.b ?? null, v2: p.b2 ?? p.b ?? null, ref: r[0], proof: [r[2], r[3] ? 'S. ' + r[3] : ''].filter(Boolean).join(' · ') }; }).filter(Boolean);
+  return d.refs.filter(r => r[1] === key && r[0]).map(r => { const p = parse(r[0]); return p && { title: r[0].replace(/\s+\d[\dab:.\-–]*$/, ''), chap: p.a, v1: p.b ?? null, v2: p.b2 ?? p.b ?? null, ref: r[0], proof: [r[2], r[3] ? pageT(r[3]) : ''].filter(Boolean).join(' · ') }; }).filter(Boolean);
 }
 if (window.Xref) window.Xref.register('inscr', { schemes: ['inscr'], has: title => !!data() && index().has(normBook(title)), query: xrefs, reverse: xrefsBack });
 function create(host) {

@@ -287,7 +287,7 @@ function create(host) {
   const subjDe = xs => { const out = new Set(); for (const x of xs) for (const [re, de] of SUBJ_DE) if (re.test(x)) out.add(de); return [...out].join(' '); };
   // Suchtext eines Textes aus Datierung, Namen und Stichwörtern (mit deutschen Suchwörtern)
   const ctxHayAll = (kind, id) => { const r = ctxOf(kind, id); return r ? [r[0], ...r[2], ...r[3], ...(r[5] || []), subjDe(r[5] || [])].join(' ') : ''; };
-  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', r[0]))}</span>` : ''; };
+  const ctxDate = (kind, id) => { const r = ctxOf(kind, id); return r && r[0] ? `<span class="anCtxD" title="${esc(I18N.t('Beleg: {}', r[1]))}">${esc(I18N.t('Datierung: {}', I18N.lang === 'de' || !window.Dating ? r[0] : window.Dating.toEnglish(r[0])))}</span>` : ''; };
   function ctxHtml(kind, id, full = false) {
     // TUAT-Text: Stichwörter der zugehörigen COS-Texte (das COS-Register gilt für denselben Text)
     const subj = kind === 'c' ? (ctxOf('c', id)?.[5] || []) : [...new Set((tuText(id)?.[7] || []).flatMap(c => ctxOf('c', c)?.[5] || []))];
@@ -411,16 +411,16 @@ function create(host) {
     const key = title + ' ' + chap, from = e => ({ title, chap: String(chap), v1: e[0] || null, v2: e[0] ? e[1] : null });
     return [
       ...entries(key, v).map(e => ({ from: from(e), target: 'cos:' + e[2], kind: e[8] || 'umwelttext', source: 'COS', checked: true,
-        proof: `COS ${cosVol(e[2])}, S. ${e[3]}${e[4] ? ' ' + e[4] : ''}${e[6] ? ' · ' + e[6] : ''}`, data: { keyword: e[7] || '' } })),
+        proof: `COS ${cosVol(e[2])}, ${I18N.t('S. {}', e[3])}${e[4] ? ' ' + e[4] : ''}${e[6] ? ' · ' + e[6] : ''}`, data: { keyword: e[7] || '' } })),
       ...tuEntries(key, v).map(e => { const t = tuat().t[e[2]] || []; return { from: from(e), target: 'tuat:' + e[2], kind: 'umwelttext', source: 'TUAT', checked: true,
-        proof: `${t[0] || 'TUAT'}, S. ${e[3]}${e[4] ? ' · ' + e[4] : ''}`, data: { title: t[2] || '' } }; }),
+        proof: `${t[0] || 'TUAT'}, ${I18N.t('S. {}', e[3])}${e[4] ? ' · ' + e[4] : ''}`, data: { title: t[2] || '' } }; }),
     ];
   }
   function xrefsBack(scheme, key) {
     if (!data()) return [];
     const out = [], put = (k, e, proof) => { const sp = k.lastIndexOf(' '); out.push({ title: k.slice(0, sp), chap: k.slice(sp + 1), v1: e[0] || null, v2: e[0] ? e[1] : null, ref: k + (e[0] ? ':' + e[0] + (e[1] !== e[0] ? '-' + e[1] : '') : ''), proof }); };
-    if (scheme === 'cos') for (const [k, arr] of Object.entries(data().refs)) for (const e of arr) { if (e[2] === key) put(k, e, `COS ${cosVol(key)}, S. ${e[3]}${e[4] ? ' ' + e[4] : ''}`); }
-    if (scheme === 'tuat') for (const [k, arr] of Object.entries(tuat().r)) for (const e of arr) { if (e[2] === key) put(k, e, `${(tuat().t[key] || [])[0] || 'TUAT'}, S. ${e[3]}`); }
+    if (scheme === 'cos') for (const [k, arr] of Object.entries(data().refs)) for (const e of arr) { if (e[2] === key) put(k, e, `COS ${cosVol(key)}, ${I18N.t('S. {}', e[3])}${e[4] ? ' ' + e[4] : ''}`); }
+    if (scheme === 'tuat') for (const [k, arr] of Object.entries(tuat().r)) for (const e of arr) { if (e[2] === key) put(k, e, `${(tuat().t[key] || [])[0] || 'TUAT'}, ${I18N.t('S. {}', e[3])}`); }
     return out;
   }
   async function xrefShow(scheme, key) { // Eintrag im Katalog zeigen (wie aus der Karte)

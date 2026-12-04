@@ -4,7 +4,7 @@ let JSDOM; try { ({ JSDOM } = require('jsdom')); } catch { JSDOM = null; }
 if (!JSDOM) { console.log('anet marks: jsdom fehlt, übersprungen'); process.exit(0); }
 const dom = new JSDOM('<div id="rOut">' + [1, 2, 3, 4, 5].map(n => `<div class="row" data-l="${n}"><div class="lab">${n}</div></div>`).join('') + '</div>', { runScripts: 'outside-only' });
 const w = dom.window;
-w.I18N = { lang: 'de', t: s => s };
+w.I18N = { lang: 'de', t: (s, ...a) => String(s).replace(/\{\}/g, () => a.shift()) };
 for (const f of ['xref-registry.js', 'row-badges.js', 'anet-data.js', 'tuat-data.js', 'library-anet.js']) w.eval(fs.readFileSync(path.join(__dirname, '../..', f), 'utf8'));
 const el = () => ({ addEventListener() {}, querySelector() { return null; }, querySelectorAll() { return []; }, classList: { add() {}, remove() {}, contains() { return false; }, toggle() {} }, hidden: true, style: {}, dataset: {} });
 const ui = w.LibraryAnet.create({ esc: s => String(s), $: el, $$: q => [...w.document.querySelectorAll(q)], t: s => s, lang: () => 'de',

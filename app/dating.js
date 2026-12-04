@@ -59,8 +59,31 @@ function parse(text) {
   const lo = Math.min(l[0], r[0]), hi = Math.max(l[1], r[1]);
   return hi - lo > 5000 ? null : [lo, hi];
 }
+// Deutsche Datierung ins Englische („um 1291–1279 v.“ -> „ca. 1291–1279 BCE“, „spätes 9. Jh. v.“ -> „late 9th c. BCE“)
+const ORD = n => n + (/1[123]$/.test(n) ? 'th' : { 1: 'st', 2: 'nd', 3: 'rd' }[n.slice(-1)] || 'th');
+const PHR = [
+  [/Regierungszeit (?:des |der )?/g, 'reign of '], [/Beginn (?:der|des) /g, 'beginning of the '], [/Ende des /g, 'end of the '], [/Ende der /g, 'end of the '],
+  [/Erste Zwischenzeit/g, 'First Intermediate Period'], [/(?:des )?Mittleren Reiches|Mittleres Reich/g, 'Middle Kingdom'], [/(?:des )?Neuen Reiches|Neues Reich/g, 'New Kingdom'],
+  [/Ramessidenzeit/g, 'Ramesside period'], [/Amarnazeit/g, 'Amarna period'], [/Spätzeit/g, 'Late Period'], [/Ptolemäerzeit/g, 'Ptolemaic period'], [/Ur III-Zeit/g, 'Ur III period'],
+  [/mittlere Bronzezeit/g, 'Middle Bronze Age'], [/persisch-ptolemäische Zeit/g, 'Persian–Ptolemaic period'], [/vorptolemäische Zeit/g, 'pre-Ptolemaic period'],
+  [/ptolemäische Zeit/g, 'Ptolemaic period'], [/hellenistische Zeit/g, 'Hellenistic period'], [/seleukidische Zeit/g, 'Seleucid period'],
+  [/althethitischen? Zeit/g, 'Old Hittite period'], [/mittelhethitische Zeit/g, 'Middle Hittite period'], [/althethitische?n?/g, 'Old Hittite'], [/mittelhethitische?n?/g, 'Middle Hittite'],
+  [/altbabylonische Zeit/g, 'Old Babylonian period'], [/altbabylonische/g, 'Old Babylonian'], [/mittelbabylonische Zeit/g, 'Middle Babylonian period'], [/mittelbabylonische/g, 'Middle Babylonian'], [/spätbabylonische Zeit/g, 'Late Babylonian period'], [/spätbabylonische/g, 'Late Babylonian'],
+  [/neusumerische Zeit/g, 'Neo-Sumerian period'], [/neusumerische/g, 'Neo-Sumerian'], [/mittelassyrische Zeit/g, 'Middle Assyrian period'], [/mittelassyrische/g, 'Middle Assyrian'], [/neuassyrische Zeit/g, 'Neo-Assyrian period'], [/neuassyrische/g, 'Neo-Assyrian'],
+  [/Ramses’ ([IVX]+)\./g, 'Ramesses $1'], [/Amenemhets III\./g, 'Amenemhat III'], [/Sebekhoteps/g, 'Sobekhotep'], [/Assurbanipals/g, 'Ashurbanipal'], [/Assurbanipal/g, 'Ashurbanipal'],
+  [/Suppiluliumas/g, 'Suppiluliuma'], [/Zimri-Lims/g, 'Zimri-Lim'], [/Amenhoteps/g, 'Amenhotep'], [/Ptolemaios VI\./g, 'Ptolemy VI'], [/Massinissa/g, 'Masinissa'],
+  [/(\d+)\. oder (\d+)\. Dynastie/g, (_, a, b) => ORD(a) + ' or ' + ORD(b) + ' Dynasty'], [/(\d+)\. Dynastie/g, (_, a) => ORD(a) + ' Dynasty'],
+  [/([12])\. Hälfte (?:des )?/g, (_, a) => (a === '1' ? 'first' : 'second') + ' half of the '],
+  [/(\d+)\.\s*[–-]\s*(\d+)\. Jh\./g, (_, a, b) => ORD(a) + '–' + ORD(b) + ' c.'], [/(\d+)\.\/(\d+)\. Jh\./g, (_, a, b) => ORD(a) + '/' + ORD(b) + ' c.'],
+  [/(\d+)\. Jh\./g, (_, a) => ORD(a) + ' c.'], [/(\d+)\. Jt\./g, (_, a) => ORD(a) + ' millennium'], [/(\d+)\.(?=\s*[–\/-])/g, (_, a) => ORD(a)],
+  [/\bv\.(?:\s*d\.\s*Z\.)?/g, 'BCE'], [/\bn\.(?:\s*d\.\s*Z\.)?/g, 'CE'],
+  [/\bum\b/g, 'ca.'], [/\b(?:spätes|späten|späte|ausgehendes)\b/g, 'late'], [/\b(?:frühes|frühen|frühe|Anfang)\b/g, 'early'], [/\bMitte\b/g, 'mid'],
+  [/\bEnde\b/g, 'end of'], [/\boder später\b/g, 'or later'], [/\boder\b/g, 'or'], [/\bbis\b/g, 'to'], [/\bvor\b/g, 'before'], [/\bnach\b/g, 'after'], [/\bab\b/g, 'from'],
+  [/\bJahr\b/g, 'year'], [/\bund\b/g, 'and'], [/\bZeit\b/g, 'period'], [/\bdes\b|\bder\b/g, ''],
+];
+function toEnglish(text) { let s = String(text || ''); for (const [re, to] of PHR) s = s.replace(re, to); return s.replace(/\s{2,}/g, ' ').trim(); }
 // [von, bis] lesbar („−900 bis −801“) – für Tests und Anzeigen
 const fmt = r => r ? r.map(y => (y < 0 ? '−' + -y : String(y))).join(' bis ') : '';
-const api = { parse, fmt };
+const api = { parse, fmt, toEnglish };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Dating = api;
 })();
