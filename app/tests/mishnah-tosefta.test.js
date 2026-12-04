@@ -56,3 +56,11 @@ test('codex Vienna stands as its own version beside Sefaria’s and the parallel
  const h=ui.render(5,['5:1'],['K'],'tosefta');
  assert.match(h,/Tosefta Shabbat \(Lieberman\) 4:4/);assert.match(h,/<mark class="tc-tosefta-hit">הסוס<\/mark>/);assert.match(h,/Hs\. Wien/);
 });
+
+test('Berakhot has margin jumps from the same Digital Mishnah alignment, its reviewed pilot stays separate',()=>{
+ const s={window:{}};for(const f of ['mishnah-tosefta-index.js','mishnah-textcrit-data.js'])vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),s);
+ const rows=s.window.MISHNAH_TOSEFTA_INDEX.links.filter(e=>e[0]==='Mishnah Berakhot'),pilot=s.window.MISHNAH_TEXTCRIT.tosefta.records;
+ assert.equal(rows.length,pilot.length);
+ for(const e of rows){assert.match(e[2],/^Tosefta .+ \(Lieberman\)$/);assert.ok(e[4]<=e[5]);assert.ok(e[7].length>0);}
+ assert.ok(rows.some(e=>e[1].includes('1:1')&&e[2]==='Tosefta Berakhot (Lieberman)'&&e[3].includes('1:1')));
+});
