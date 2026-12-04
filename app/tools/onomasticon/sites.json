@@ -1,0 +1,352 @@
+{
+ "Khirbet el-Qôm": {
+  "n": "Chirbet el-Qom",
+  "lon": 34.966564,
+  "lat": 31.534716,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Gezer": {
+  "n": "Gezer",
+  "lon": 34.919,
+  "lat": 31.859,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Ekron": {
+  "n": "Ekron",
+  "lon": 34.852,
+  "lat": 31.777,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Dibon": {
+  "n": "Dibon",
+  "lon": 35.777,
+  "lat": 31.502,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tell Deir ‘Alla": {
+  "n": "Deir ʿAlla",
+  "lon": 35.60305556,
+  "lat": 32.18888889,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Dan": {
+  "n": "Tell Dan",
+  "lon": 35.652,
+  "lat": 33.249,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Jerusalem": {
+  "n": "Jerusalem",
+  "lon": 35.234,
+  "lat": 31.777,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Lachish": {
+  "n": "Lachisch",
+  "lon": 34.849,
+  "lat": 31.565,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tel Malḥata": {
+  "n": "Tel Malhata",
+  "lon": 35.026,
+  "lat": 31.217,
+  "sc": 162,
+  "src": "openbible"
+ },
+ "Tel Ashkelon": {
+  "n": "Tel Ashkelon",
+  "lon": 34.546,
+  "lat": 31.664,
+  "sc": 1000,
+  "src": "openbible"
+ },
+ "Tel Zayit": {
+  "n": "Tel Zayit",
+  "lon": 34.83,
+  "lat": 31.629,
+  "sc": 80,
+  "src": "openbible"
+ },
+ "Arad": {
+  "n": "Arad",
+  "lon": 35.125,
+  "lat": 31.281,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tel Masos": {
+  "n": "Tel Masos",
+  "lon": 34.958,
+  "lat": 31.212,
+  "sc": 306,
+  "src": "openbible"
+ },
+ "Ḥorvat ‘Uza": {
+  "n": "Horbat Uza",
+  "lon": 35.166,
+  "lat": 31.209,
+  "sc": 244,
+  "src": "openbible"
+ },
+ "Tel ‘Ira": {
+  "n": "Tel Ira",
+  "lon": 34.987,
+  "lat": 31.233,
+  "sc": 556,
+  "src": "openbible"
+ },
+ "Samaria": {
+  "n": "Samaria",
+  "lon": 35.195,
+  "lat": 32.276,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tell Jemmeh": {
+  "n": "Tell Jemmeh",
+  "lon": 34.445,
+  "lat": 31.387,
+  "sc": 0,
+  "src": "openbible"
+ },
+ "Tell el-Kheleifeh": {
+  "n": "Tell el Kheleifeh",
+  "lon": 34.98,
+  "lat": 29.547,
+  "sc": 348,
+  "src": "openbible"
+ },
+ "Heshbon": {
+  "n": "Heschbon",
+  "lon": 35.809,
+  "lat": 31.801,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tell Beit Mirsim": {
+  "n": "Tell Beit Mirsim",
+  "lon": 34.91,
+  "lat": 31.456,
+  "sc": 433,
+  "src": "openbible"
+ },
+ "Tell el-Ḥesi": {
+  "n": "Tell el-Hesi",
+  "lon": 34.7302,
+  "lat": 31.5477,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tell en-Naṣbeh": {
+  "n": "Tell en Nasbeh",
+  "lon": 35.216,
+  "lat": 31.885,
+  "sc": 803,
+  "src": "openbible"
+ },
+ "Ramat Raḥel": {
+  "n": "Ramat Rahel",
+  "lon": 35.217,
+  "lat": 31.74,
+  "sc": 643,
+  "src": "openbible"
+ },
+ "Khirbet Qeiyafa": {
+  "n": "Khirbet Qeiyafa",
+  "lon": 34.958,
+  "lat": 31.696,
+  "sc": 97,
+  "src": "openbible"
+ },
+ "Megiddo": {
+  "n": "Tel Megiddo",
+  "lon": 35.184,
+  "lat": 32.585,
+  "sc": 1000,
+  "src": "openbible"
+ },
+ "En-Ḥaẓeva": {
+  "n": "En Hazeva",
+  "lon": 35.246,
+  "lat": 30.809,
+  "sc": 689,
+  "src": "openbible"
+ },
+ "Tel ‘Eton": {
+  "n": "Tell Eton",
+  "lon": 34.928,
+  "lat": 31.492,
+  "sc": 634,
+  "src": "openbible"
+ },
+ "Tell Judeideh": {
+  "n": "Khirbet el Judeideh",
+  "lon": 34.729,
+  "lat": 31.58,
+  "sc": 0,
+  "src": "openbible"
+ },
+ "Socho": {
+  "n": "Tel Socho",
+  "lon": 34.975,
+  "lat": 31.682,
+  "sc": 1000,
+  "src": "openbible"
+ },
+ "Tel Batash": {
+  "n": "Tel Batash",
+  "lon": 34.91,
+  "lat": 31.785,
+  "sc": 697,
+  "src": "openbible"
+ },
+ "Khirbet Rabud": {
+  "n": "Khirbet Rabud",
+  "lon": 35.015,
+  "lat": 31.432,
+  "sc": 627,
+  "src": "openbible"
+ },
+ "Tel ‘Erani": {
+  "n": "Tel Erani",
+  "lon": 34.786,
+  "lat": 31.612,
+  "sc": 74,
+  "src": "openbible"
+ },
+ "Hazor": {
+  "n": "Hazor",
+  "lon": 35.569,
+  "lat": 33.018,
+  "sc": 2000,
+  "src": "safran"
+ },
+ "Tel Abel Beth Maacah": {
+  "n": "Tel Abel Beth Maacah",
+  "lon": 35.581,
+  "lat": 33.258,
+  "sc": 824,
+  "src": "openbible"
+ },
+ "Karak": {
+  "n": "Kerak",
+  "lon": 35.701,
+  "lat": 31.181,
+  "sc": 837,
+  "src": "openbible:Kir-hareseth"
+ },
+ "Azeka": {
+  "n": "Tel Azekah",
+  "lon": 34.936,
+  "lat": 31.7,
+  "sc": 833,
+  "src": "openbible:Azekah"
+ },
+ "Keila": {
+  "n": "Khirbet Qila",
+  "lon": 35.004,
+  "lat": 31.614,
+  "sc": 822,
+  "src": "openbible:Keilah"
+ },
+ "En-Gedi": {
+  "n": "Ein Gedi",
+  "lon": 35.383,
+  "lat": 31.45,
+  "sc": 1000,
+  "src": "openbible:Engedi"
+ },
+ "Naḥal ‘Arugot En-Gedi": {
+  "n": "Ein Gedi",
+  "lon": 35.383,
+  "lat": 31.45,
+  "sc": 1000,
+  "src": "openbible:Engedi"
+ },
+ "Qiryat Ye‘arim": {
+  "n": "Deir el Azar",
+  "lon": 35.104,
+  "lat": 31.809,
+  "sc": 1000,
+  "src": "openbible:Kiriath-jearim"
+ },
+ "Tel Chinnereth": {
+  "n": "Tel Kinrot",
+  "lon": 35.538,
+  "lat": 32.869,
+  "sc": 781,
+  "src": "openbible:Chinnereth"
+ },
+ "‘Adullam": {
+  "n": "Khirbet esh Sheikh Madhkur",
+  "lon": 35.002,
+  "lat": 31.652,
+  "sc": 796,
+  "src": "openbible:Adullam"
+ },
+ "Hebron": {
+  "n": "Tel Rumeida",
+  "lon": 35.102,
+  "lat": 31.525,
+  "sc": 1000,
+  "src": "openbible:Hebron"
+ },
+ "Gibeon": {
+  "n": "El Jib",
+  "lon": 35.183,
+  "lat": 31.847,
+  "sc": 917,
+  "src": "openbible:Gibeon"
+ },
+ "Shechem": {
+  "n": "Tell Balatah",
+  "lon": 35.282,
+  "lat": 32.214,
+  "sc": 1000,
+  "src": "openbible:Shechem"
+ },
+ "Dothan": {
+  "n": "Tel Dotan",
+  "lon": 35.24,
+  "lat": 32.414,
+  "sc": 840,
+  "src": "openbible:Dothan"
+ },
+ "Mareshah": {
+  "n": "Tel Maresha",
+  "lon": 34.898,
+  "lat": 31.593,
+  "sc": 1000,
+  "src": "openbible:Mareshah"
+ },
+ "Tekoa": {
+  "n": "Khirbet Teku’a",
+  "lon": 35.21,
+  "lat": 31.632,
+  "sc": 1000,
+  "src": "openbible:Tekoa"
+ },
+ "Beth-Zur": {
+  "n": "Khirbet et Tubeiqa",
+  "lon": 35.094,
+  "lat": 31.589,
+  "sc": 863,
+  "src": "openbible:Beth-zur"
+ },
+ "Beth Shean": {
+  "n": "Tel Bet Shean",
+  "lon": 35.503,
+  "lat": 32.504,
+  "sc": 918,
+  "src": "openbible:Beth-shan"
+ }
+}

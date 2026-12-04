@@ -5,7 +5,7 @@ window.LibraryWordCards = (() => {
   // ---------- Wortkarte: Überblick zu einem Lemma (Wörterbücher, Verteilung, häufigste Formen, Septuaginta) + Formentabelle ----------
   // Ein Fenster mit zwei Reitern: „Überblick“ (die Wortkarte) und „Alle Formen (Tabelle)“. Grundlage sind der Formen-Index (oshb-forms.js),
   // die eingebundenen Wörterbücher (dict:lookup wie „Im Wörterbuch nachschlagen“) und für die Septuaginta der Index oshb-lxx.js.
-  let formsP = null, fmCur = null, fmTab = 'card', wcToken = 0; // fmCur: { D, mdl, lemma, lem } des gezeigten Wortes
+  let onoma = null, formsP = null, fmCur = null, fmTab = 'card', wcToken = 0; // fmCur: { D, mdl, lemma, lem } des gezeigten Wortes
   const lazyScript = (src, get) => new Promise((res, rej) => {
     if (get()) return res(get());
     const el = document.createElement('script'); el.src = src;
@@ -264,6 +264,8 @@ window.LibraryWordCards = (() => {
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
+    // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
+    if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { const after = card.querySelector('.wcSec'); after ? after.after(sec) : card.append(sec); } }); }
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {
       if (!family && context && token === wcToken) card.prepend(host.syntaxSection(context));

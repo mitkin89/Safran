@@ -3611,3 +3611,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #fmCorpusBody .wcTrR { color:inherit; border:0; background:transparent; font:inherit; text-align:start; }
 #fmCorpusBody .wcDistBar[style="--h:0"] i { height:0; }
 #fmCorpusBody .wcAx { overflow:hidden; text-overflow:ellipsis; }
+
+/* Wortkarte: Name auf Fundstücken (onomasticon.net) */
+.onomaSec .onomaList { margin: 4px 0; padding-inline-start: 18px; }
+.onomaSec .onomaList li { margin: 2px 0; }
+.onomaSec .onomaSrc { cursor: pointer; color: var(--accent); }
+.onomaSec .onomaMap { font-size: 12px; padding: 0 6px; }
+.onomaSec .onomaNote { font-size: .85em; margin: 2px 0 0; }

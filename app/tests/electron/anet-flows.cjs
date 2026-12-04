@@ -125,4 +125,13 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("window.__inscrMapAll()");await waitFor("window.__MP.over&&/Inschriften|Inscriptions/.test(window.__MP.over.label)&&window.__MP.over.list.length>20",'Karte: alle Fundorte der Inschriften');
  console.log('Karte:',await js("window.__MP.over.list.length"));
  await js("document.querySelector('#mapClose')?.click()");
+ // Wortkarte: biblischer Name auf Fundstücken (onomasticon.net) – Hiskija in 2 Kön 18,1
+ await js("document.querySelector('#rSection').value='17';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
+ await waitFor("document.querySelector('#rOut .row[data-l=\"1\"] .w')",'2 Kön 18');
+ await js("[...document.querySelectorAll('#rOut .row[data-l=\"1\"] .w[data-m]')].find(x=>x.textContent.replace(/[\\u0591-\\u05C7]/g,'').includes('חזקיה')).click()");
+ await waitFor("document.querySelector('#wpop .wcard')",'Wort-Popup Hiskija');
+ await js("document.querySelector('#wpop .wcard').click()");
+ await waitFor("/Bulle|Bulla/.test(document.querySelector('#wcBody .onomaSec')?.textContent||'')",'Wortkarte: Hiskija auf Fundstücken',20000);
+ assert(await js("/\\d+ (Belege|attestations)/.test(document.querySelector('#wcBody .onomaSec h4').textContent)"),'Zahl der Belege');
+ await js("document.querySelector('#formsPanel').hidden=true");
 };
