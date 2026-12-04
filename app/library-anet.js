@@ -12,7 +12,7 @@ function create(host) {
   const TANAKH = new Set('Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,I Samuel,II Samuel,I Kings,II Kings,Isaiah,Jeremiah,Ezekiel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Psalms,Proverbs,Job,Song of Songs,Ruth,Lamentations,Ecclesiastes,Esther,Daniel,Ezra,Nehemiah,I Chronicles,II Chronicles'.split(','));
   const data = () => (window.ANET_DATA && window.TUAT_DATA) ? window.ANET_DATA : null;
   const tuat = () => window.TUAT_DATA || { t: {}, c: {}, r: {} };
-  const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
+  const script = (src, ready) => window.loadScript(src, ready); // gemeinsamer Nachlader (load-script.js)
   function load() {
     if (data() && window.ANET_SITES && window.TUAT_SITES && window.ANET_SITE_SOURCES) return Promise.resolve(data());
     if (!loading) loading = Promise.all([script('anet-data.js', () => window.ANET_DATA), script('tuat-data.js', () => window.TUAT_DATA), script('anet-sites.js', () => window.ANET_SITES), script('tuat-sites.js', () => window.TUAT_SITES), script('anet-site-sources.js', () => window.ANET_SITE_SOURCES), script('anet-reads.js', () => window.ANET_READS).catch(() => null), script('anet-en.js', () => window.ANET_EN).catch(() => null), script('anet-context.js', () => window.ANET_CTX).catch(() => null)]).then(data);
@@ -346,7 +346,7 @@ function create(host) {
   }
   // Personennamen des Kapitels (bzw. Verses) im Lesetext, die auf Fundstücken der Eisenzeit II belegt sind (onomasticon.net)
   let onoma = null, onomaSig = 0;
-  const lemmasLoaded = () => window.OSHB_LEMMAS ? Promise.resolve(window.OSHB_LEMMAS) : new Promise((ok, fail) => { const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => ok(window.OSHB_LEMMAS); sc.onerror = fail; document.head.appendChild(sc); });
+  const lemmasLoaded = () => window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).then(() => window.OSHB_LEMMAS);
   // Suchtext gegen Feldtext: ohne Diakritika und ohne hebräische Punktierung, alle Wörter müssen vorkommen
   const matcher = q => { const ws = fold(String(q || '').replace(/[\u0591-\u05C7]/g, '')).split(/\s+/).filter(Boolean); return ws.length ? s => { const h = fold(String(s).replace(/[\u0591-\u05C7]/g, '')); return ws.every(w => h.includes(w)); } : null; };
   async function onomaFill(v, q, art) {

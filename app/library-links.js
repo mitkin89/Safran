@@ -71,11 +71,8 @@ window.LibraryLinks = (() => {
   // ---------- Mischna ↔ Tosefta: „→ Tosefta 4:4“ an jeder Mischna, „→ Mischna 5:1“ an jeder Halacha ----------
   // Quelle: Digital-Mishnah-Verknüpfungen (mishnah-tosefta-index.js, erst bei Bedarf geladen). Ziel ist Safrans eigene Fassung
   // der Wiener Handschrift; hervorgehoben werden die vom Projekt verknüpften Wörter (in anderen Fassungen per Wortabgleich).
-  let TF = null; const tfLoad = () => TF || (TF = new Promise(res => {
-    if (window.MISHNAH_TOSEFTA_INDEX) return res(window.MISHNAH_TOSEFTA_INDEX);
-    const sc = document.createElement('script'); sc.src = 'mishnah-tosefta-index.js';
-    sc.onload = () => res(window.MISHNAH_TOSEFTA_INDEX || { links: [] }); sc.onerror = () => res({ links: [] }); document.head.appendChild(sc);
-  }));
+  let TF = null; const tfLoad = () => TF || (TF = window.loadScript('mishnah-tosefta-index.js', () => window.MISHNAH_TOSEFTA_INDEX)
+    .then(() => window.MISHNAH_TOSEFTA_INDEX || { links: [] }, () => ({ links: [] })));
   const tfSkel = w => { const c = String(w).replace(/[^א-ת]/g, '').replace(/[ךםןףץ]/g, x => 'כמנפצ'['ךםןףץ'.indexOf(x)]); return c ? c[0] + c.slice(1).replace(/[וי]/g, '') : ''; };
   const tfViennaCache = new Map();
   async function tfVienna(title, refs) { // Wörter der Wiener Fassung für diese Halachot

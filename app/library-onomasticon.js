@@ -6,19 +6,19 @@ let loading = null;
 const data = () => window.ONOMASTICON || null;
 function load() {
   if (data()) return Promise.resolve(data());
-  return loading ||= new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'onomasticon-data.js'; s.onload = () => ok(data()); s.onerror = e => { loading = null; fail(e); }; document.head.appendChild(s); });
+  return loading ||= window.loadScript('onomasticon-data.js', data).then(data, e => { loading = null; throw e; });
 }
 let rLoading = null;
 const rdata = () => window.RICHELLE || null;
 function loadR() {
   if (rdata()) return Promise.resolve(rdata());
-  return rLoading ||= new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'richelle-data.js'; s.onload = () => ok(rdata()); s.onerror = e => { rLoading = null; fail(e); }; document.head.appendChild(s); });
+  return rLoading ||= window.loadScript('richelle-data.js', rdata).then(rdata, e => { rLoading = null; throw e; });
 }
 let dLoading = null;
 const ddata = () => window.DAHPN || null;
 function loadD() {
   if (ddata()) return Promise.resolve(ddata());
-  return dLoading ||= new Promise((ok, fail) => { const s = document.createElement('script'); s.src = 'dahpn-data.js'; s.onload = () => ok(ddata()); s.onerror = e => { dLoading = null; fail(e); }; document.head.appendChild(s); });
+  return dLoading ||= window.loadScript('dahpn-data.js', ddata).then(ddata, e => { dLoading = null; throw e; });
 }
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 const dkey = c => c.replace(/[ךםןףץ]/g, x => FIN[x]);

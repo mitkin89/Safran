@@ -10,7 +10,7 @@ let loading = null, idx = null;
 const data = () => window.INSCR_DATA || null;
 function load() {
   if (data() && window.INSCR_SOURCES) return Promise.resolve(data());
-  const script = (src, ready) => ready() ? Promise.resolve() : new Promise((ok, fail) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = fail; document.head.appendChild(s); });
+  const script = (src, ready) => window.loadScript(src, ready); // gemeinsamer Nachlader (load-script.js)
   if (!loading) loading = Promise.all([script(SRC, data), script('inscr-sources.js', () => window.INSCR_SOURCES)]).then(data);
   return loading;
 }
