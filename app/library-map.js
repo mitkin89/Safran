@@ -680,7 +680,7 @@ window.LibraryMap = (() => {
       if (!m.has(i)) m.set(i, []);siteNames[i]=s.n; if (s.texts && s.texts.length) siteTexts[i]=(siteTexts[i]||[]).concat(s.texts);
     }
     const list = [...m].map(([i, vs]) => ({ i, vs })); MP.over = { label, list, siteNames, siteTexts, onText }; mapOpen(); MP.over = { label, list, siteNames, siteTexts, onText }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null;
-    host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length;
+    host.$('#mapOl').hidden = true; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; // Fundorte von außen: „Gliederung“ führt nirgends hin
   };
   window.__mapOpenKey = (title, key, label) => { const bi = BM.books.indexOf(title), m = new Map(); BM.places.forEach((p, i) => p[4].forEach(e => { if (e[0] === bi && String(e[1]) === String(key)) { if (!m.has(i)) m.set(i, []); m.get(i).push(e[2]); } })); const list = [...m].map(([i, vs]) => ({ i, vs })); if (!list.length) return 0; MP.over = { label: label || title, list }; mapOpen(); MP.over = { label: label || title, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; };
   // Alle Fundorte der ANET-Texte bzw. der Inschriften (Knöpfe 🏛 / 🪨 im Kopf der Karte)
