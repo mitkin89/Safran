@@ -145,5 +145,16 @@ module.exports=async({win,js,waitFor,book})=>{
  await waitFor("document.querySelector('#anBody .anRich')",'ANET-Leiste: Richelle-Block',20000);
  assert(await js("/Hiskia/.test(document.querySelector('#anBody .anRich').textContent)"),'Richelle: Hiskia in 2 Kön 18');
  assert(await js("[...document.querySelectorAll('#anBody .anOnoma .onomaRich')].some(x=>/Richelle/.test(x.textContent)&&/18/.test(x.textContent))"),'Gleichsetzung beim Fundstück');
- console.log('RICH', await js("document.querySelector('#anBody .anRich').innerText.slice(0,300)"), '|', await js("[...document.querySelectorAll('#anBody .onomaRich')].map(x=>x.innerText).join(' / ')"));
+ // Filter der Leiste durchsucht auch die beiden Blöcke
+ await js("{const f=document.querySelector('#anFilter');f.value='Ostrakon';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody .anOnoma details[open]')",'Filter: Namen auf Fundstücken',20000);
+ assert(await js("[...document.querySelectorAll('#anBody .anOnoma .onomaList li')].every(li=>/Ostrakon|Ostracon/.test(li.textContent))"),'Filter: nur Ostraka');
+ assert(await js("!document.querySelector('#anBody .anRich')"),'Filter: Richelle-Eintrag zur Bulle ausgeblendet');
+ await js("{const f=document.querySelector('#anFilter');f.value='Bulle';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelector('#anBody .anRich') && /Hiskia/.test(document.querySelector('#anBody .anOnoma')?.textContent||'')",'Filter: Bulle Hiskias',20000);
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");
+ // Katalog: Richelle-Einträge suchbar
+ await js("document.querySelector('#anAll').click()");await js("{const f=document.querySelector('#anFilter');f.value='Lachisch';f.dispatchEvent(new Event('input'))}");
+ await waitFor("document.querySelectorAll('#anBody .anRichCat .richE').length>=3",'Katalog: Richelle Lachisch',20000);
+ await js("{const f=document.querySelector('#anFilter');f.value='';f.dispatchEvent(new Event('input'))}");await js("document.querySelector('#anAll').click()");
 };

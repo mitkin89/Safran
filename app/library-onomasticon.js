@@ -82,33 +82,49 @@ function create(host) {
     return sec;
   }
   // Block für die ANET-Leiste: alle Personennamen eines Kapitels bzw. Verses (lemmas: [[head, gloss, Anzeige], …]) mit Belegen
-  async function block(lemmas) {
+  // m: Suchfilter der Leiste (Text → bool) oder null
+  const itemHay = x => [x.name, x.type, t(TYPE[x.type] || x.type), x.site, x.unit, t(UNIT[x.unit] || x.unit), x.bib, dahpnGloss(x.name), ...(x.rich || []).flatMap(e => [e.who, 'Richelle'])].join(' ');
+  async function block(lemmas, m) {
     if (!lemmas.some(l => isPerson(l[1]))) return null;
     try { await load(); await Promise.all([loadR().catch(() => null), loadD().catch(() => null)]); } catch { return null; }
     const names = []; const seen = new Set();
-    for (const [head, gloss, shown] of lemmas) { const c = cons(head); if (seen.has(c)) continue; seen.add(c); const its = items(head, gloss); if (its) names.push({ head, shown, its }); }
+    for (const [head, gloss, shown] of lemmas) { const c = cons(head); if (seen.has(c)) continue; seen.add(c); let its = items(head, gloss); if (!its) continue;
+      if (m && !m([head, c, shown, dahpnGloss(c)].join(' '))) its = its.filter(x => m(itemHay(x)));
+      if (its.length) names.push({ head, shown, its, open: !!m }); }
     if (!names.length) return null;
     const all = names.flatMap(x => x.its), el = document.createElement('div'); el.className = 'onomaSec anOnoma';
     el.innerHTML = `<h4 class="tuHead">${esc(t('Namen auf Fundstücken'))} <small class="muted">${srcLink()} · ${esc(t('{} Namen · {} Belege', names.length, all.length))}</small>`
       + (hasSites(all) ? ` <button type="button" class="onomaMap" data-k="-1" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : '') + '</h4>'
-      + names.map((x, k) => `<details class="onomaName"><summary><span dir="rtl" lang="he">${esc(x.head)}</span> ${esc(x.shown)}${dahpnGloss(cons(x.head)) ? ` <small class="muted dahpnGl" title="${esc(t('Deutung nach DAHPN'))}">„${esc(dahpnGloss(cons(x.head)))}“</small>` : ''} <small class="muted">· ${esc(nB(x.its.length))}</small>${hasSites(x.its) ? ` <button type="button" class="onomaMap" data-k="${k}" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : ''}</summary>${listHtml(x.its)}</details>`).join('')
+      + names.map((x, k) => `<details class="onomaName"${x.open ? ' open' : ''}><summary><span dir="rtl" lang="he">${esc(x.head)}</span> ${esc(x.shown)}${dahpnGloss(cons(x.head)) ? ` <small class="muted dahpnGl" title="${esc(t('Deutung nach DAHPN'))}">„${esc(dahpnGloss(cons(x.head)))}“</small>` : ''} <small class="muted">· ${esc(nB(x.its.length))}</small>${hasSites(x.its) ? ` <button type="button" class="onomaMap" data-k="${k}" title="${esc(t('Fundorte auf der Karte zeigen'))}">🗺</button>` : ''}</summary>${listHtml(x.its)}</details>`).join('')
       + note();
     wireSrc(el); wireRefs(el);
     el.querySelectorAll('.onomaMap').forEach(b => b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); const k = +b.dataset.k; k < 0 ? showMap(t('Namen auf Fundstücken'), all) : showMap(cons(names[k].head), names[k].its); }));
     return el;
   }
-  // Block für die ANET-Leiste: Richelles Verweise zwischen Inschrift und Bibelstelle in diesem Kapitel (v: nur dieser Vers)
-  async function richelle(key, v) {
+  const richHay = e => [e.obj, e.sig, e.site, e.k, e.who, e.p, 'Richelle', ...e.refs.map(([b, c, v1, v2]) => b + ' ' + bookName(b) + ' ' + c + (v1 ? ':' + v1 + ' ' + c + ',' + v1 : ''))].join(' ');
+  const richRow = (e, head, also) => `<div class="anE richE"><div class="anH">${head}<span>${e.st === 'par' ? esc(e.k) : esc(t(ST[e.st])) + ' <b>' + esc(e.who) + '</b>'}</span></div>`
+    + `<div class="anT">${esc(e.obj)}${e.sig ? ` <small class="muted">${esc(e.sig)}</small>` : ''}${e.site ? ` <small class="muted">· ${esc(e.site)}</small>` : ''}</div>`
+    + `<div class="anW muted">${richCite(e)}${also.length ? ' · ' + (head ? esc(t('auch:')) + ' ' : '') + also.map(refLink).join('; ') : ''}</div></div>`;
+  const richHead = (n, label) => `<h4 class="tuHead">${esc(t('Althebräische Inschriften'))} <small class="muted"><abbr title="${esc(RICH())}">Richelle 2025</abbr> · ${esc(t(n === 1 ? '{} Eintrag' : '{} Einträge', n))}${label ? ' · ' + esc(label) : ''}</small></h4>`;
+  // Block für die ANET-Leiste: Richelles Verweise zwischen Inschrift und Bibelstelle in diesem Kapitel (v: nur dieser Vers; m: Suchfilter)
+  async function richelle(key, v, m) {
     let R; try { R = await loadR(); } catch { return null; }
     const hits = (R?.ch[key] || []).filter(([, a, b]) => v == null || a === 0 || (a <= v && v <= b));
-    if (!hits.length) return null;
-    const chap = key.split(' ').pop(), seen = new Set(), rows = [];
-    for (const [i, a, b] of hits.sort((x, y) => x[1] - y[1])) { if (seen.has(i)) continue; seen.add(i); rows.push([R.e[i], a, b]); }
+    const seen = new Set(), rows = [];
+    for (const [i, a, b] of hits.sort((x, y) => x[1] - y[1])) { if (seen.has(i)) continue; seen.add(i); if (!m || m(richHay(R.e[i]))) rows.push([R.e[i], a, b]); }
+    if (!rows.length) return null;
     const el = document.createElement('div'); el.className = 'onomaSec anRich';
-    el.innerHTML = `<h4 class="tuHead">${esc(t('Althebräische Inschriften'))} <small class="muted"><abbr title="${esc(RICH())}">Richelle 2025</abbr> · ${esc(t(rows.length === 1 ? '{} Eintrag' : '{} Einträge', rows.length))}</small></h4>`
-      + rows.map(([e, a, b]) => `<div class="anE richE"><div class="anH"><span class="anVs">${a ? `<a class="onomaRef" data-ref="${esc(key + ':' + a)}">${esc(vs(a, b))}</a>` : esc(t('ganzes Kapitel'))}</span><span>${e.st === 'par' ? esc(e.k) : esc(t(ST[e.st])) + ' <b>' + esc(e.who) + '</b>'}</span></div>`
-        + `<div class="anT">${esc(e.obj)}${e.sig ? ` <small class="muted">${esc(e.sig)}</small>` : ''}${e.site ? ` <small class="muted">· ${esc(e.site)}</small>` : ''}</div>`
-        + `<div class="anW muted">${richCite(e)}${e.refs.length > 1 ? ' · ' + esc(t('auch:')) + ' ' + e.refs.filter(r => !(r[0] + ' ' + r[1] === key && r[2] === a)).map(refLink).join('; ') : ''}</div></div>`).join('');
+    el.innerHTML = richHead(rows.length) + rows.map(([e, a, b]) => richRow(e, `<span class="anVs">${a ? `<a class="onomaRef" data-ref="${esc(key + ':' + a)}">${esc(vs(a, b))}</a>` : esc(t('ganzes Kapitel'))}</span>`, e.refs.length > 1 ? e.refs.filter(r => !(r[0] + ' ' + r[1] === key && r[2] === a)) : [])).join('');
+    wireRefs(el);
+    return el;
+  }
+  // Katalogsuche: alle Einträge Richelles, die zur Suche passen, mit ihren Bibelstellen
+  async function richelleSearch(m) {
+    let R; try { R = await loadR(); } catch { return null; }
+    const rows = (R?.e || []).filter(e => m(richHay(e)));
+    if (!rows.length) return null;
+    const el = document.createElement('div'); el.className = 'onomaSec anRich anRichCat';
+    el.innerHTML = richHead(rows.length) + rows.map(e => richRow(e, '', e.refs)).join('');
     wireRefs(el);
     return el;
   }
@@ -131,7 +147,7 @@ function create(host) {
     sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));
     return sec;
   }
-  return { section, block, richelle, dahpn, lookup, load };
+  return { section, block, richelle, richelleSearch, dahpn, lookup, load };
 }
 return { create, lookup, load, isPerson };
 })();

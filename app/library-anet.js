@@ -231,6 +231,8 @@ function create(host) {
       const inTuat = new Set(hit.flatMap(id => tuText(id)[7]));
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
       const n = hit.length + cosHit.length;
+      const sig = ++onomaSig, m = matcher(qCat);
+      if (window.LibraryOnomasticon && m) { onoma ||= window.LibraryOnomasticon.create(host); onoma.richelleSearch(m).then(el => { if (el && sig === onomaSig && catalog && body.isConnected) { body.querySelector('.anRichCat')?.remove(); const first = body.querySelector('.anSum'); first ? first.after(el) : body.prepend(el); } }); }
       body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(cosItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
@@ -329,19 +331,21 @@ function create(host) {
     const chips = arts.size > 1 ? `<div class="anChips">${[...arts].sort((a, b) => b[1] - a[1]).map(([k, c]) => `<button type="button" class="anA${art === k ? ' on' : ''}" data-art="${esc(k)}" title="${esc(I18N.t('Nur Einträge dieser Art zeigen'))}">${esc(kindT(k))} <small>${c}</small></button>`).join('')}${art ? `<button type="button" class="anA" data-art="" title="${esc(I18N.t('Filter aufheben'))}">✕</button>` : ''}</div>` : '';
     const sum = `<p class="muted anSum" title="${esc(I18N.t('Randverweise aus „The Context of Scripture“ I–IV, ANET-Seiten nach der Konkordanz, deutsche Fundstellen in TUAT/TUAT.NF'))}">${esc(I18N.t(docsN === 1 ? '{} Verweise · {} Text' : '{} Verweise · {} Texte', ms.length, docsN))}</p>`;
     const vline = `<p class="anVline muted" id="anVline"></p>`;
-    if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; onomaFill(only ? v : null, q || art); return; }
+    if (!list.length && !tlist.length) { body.innerHTML = (legend ? LEGEND() : '') + chips + `<p class="muted">${esc(I18N.t(q || art ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`; onomaFill(only ? v : null, qChap, art); return; }
     body.innerHTML = (legend ? LEGEND() : '') + (list.length ? sum + chips + vline + (grp === 'text' ? groupHtml(ms, key) : (seen => ms.map(m => itemM(m, { key, first: !seen.has(m.e[2]) && !!seen.add(m.e[2]) })).join(''))(new Set())) : chips + `<p class="muted">${esc(I18N.t(q ? 'Nichts gefunden.' : only ? 'Zu diesem Vers ist in COS keine Parallele am Rand verzeichnet.' : 'Zu diesem Kapitel ist in COS keine Parallele am Rand verzeichnet.'))}</p>`) + tuHtml;
-    mark(v); onomaFill(only ? v : null, q || art);
+    mark(v); onomaFill(only ? v : null, qChap, art);
   }
   // Personennamen des Kapitels (bzw. Verses) im Lesetext, die auf Fundstücken der Eisenzeit II belegt sind (onomasticon.net)
   let onoma = null, onomaSig = 0;
   const lemmasLoaded = () => window.OSHB_LEMMAS ? Promise.resolve(window.OSHB_LEMMAS) : new Promise((ok, fail) => { const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => ok(window.OSHB_LEMMAS); sc.onerror = fail; document.head.appendChild(sc); });
-  async function onomaFill(v, filtered) {
-    const sig = ++onomaSig, body = $('#anBody'), key = chapterKey();
-    if (filtered || !window.LibraryOnomasticon || !key) return;
+  // Suchtext gegen Feldtext: ohne Diakritika und ohne hebräische Punktierung, alle Wörter müssen vorkommen
+  const matcher = q => { const ws = fold(String(q || '').replace(/[\u0591-\u05C7]/g, '')).split(/\s+/).filter(Boolean); return ws.length ? s => { const h = fold(String(s).replace(/[\u0591-\u05C7]/g, '')); return ws.every(w => h.includes(w)); } : null; };
+  async function onomaFill(v, q, art) {
+    const sig = ++onomaSig, body = $('#anBody'), key = chapterKey(), m = matcher(q);
+    if (art || !window.LibraryOnomasticon || !key) return;
     onoma ||= window.LibraryOnomasticon.create(host);
     const put = (el, cls, before) => { if (!el || sig !== onomaSig || !body.isConnected || $('#anetPanel').hidden) return; body.querySelector('.' + cls)?.remove(); const b = before && body.querySelector(before); b ? b.before(el) : body.append(el); };
-    onoma.richelle(key, v).then(el => put(el, 'anRich', '.anOnoma'));
+    onoma.richelle(key, v, m).then(el => put(el, 'anRich', '.anOnoma'));
     if (!window.Morph) return;
     const rows = host.$$('#rOut .row[data-l]').filter(r => v == null || host.verseOf(r.dataset.l) === v);
     const ids = new Set();
@@ -349,7 +353,7 @@ function create(host) {
     if (!ids.size) return;
     let LEM; try { LEM = await lemmasLoaded(); } catch { return; }
     const lemmas = [...ids].map(id => LEM?.[id]).filter(Boolean).map(l => [l[0], l[1], I18N.lang === 'de' && l[2] ? l[2] : l[1]]);
-    put(await onoma.block(lemmas), 'anOnoma');
+    put(await onoma.block(lemmas, m), 'anOnoma');
   }
   // Einträge des gewählten Verses hervorheben (weite Bereiche schwächer) und (einmal pro Vers) in den Blick holen
   const ranges = el => (el.dataset.vs || '').split(',').filter(Boolean).map(x => x.split('-').map(Number));
