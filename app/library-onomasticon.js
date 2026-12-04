@@ -47,7 +47,7 @@ function create(host) {
   const RICH = () => { const r = rdata()?.src; return r ? `${r.au}, ${r.t} (${r.s}), ${r.y}` : ''; };
   const ST = { id: 'gleichgesetzt mit', erw: 'Gleichsetzung erwogen:' };
   const richCite = e => `<abbr title="${esc(RICH())}">Richelle</abbr> ${esc(t('S. {}', e.p))}`;
-  const richLine = e => `<div class="onomaRich">${richCite(e)}: ${esc(t(ST[e.st]))} ${esc(e.who)} (${e.refs.map(refLink).join('; ')})</div>`;
+  const richLine = e => `<div class="onomaRich">${richCite(e)}: ${esc(t(ST[e.st]))} ${esc(e.who)}${e.refs.length ? ` (${e.refs.map(refLink).join('; ')})` : ''}</div>`;
   const wireRefs = el => el.addEventListener('click', e => { const a = e.target.closest('a.onomaRef[data-ref]'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.jumpTo?.(a.dataset.ref, e.metaKey || e.ctrlKey); });
   const note = () => `<p class="muted onomaNote">${esc(t('Belegt ist der Name, nicht unbedingt dieselbe Person.'))}</p>`;
   const hasSites = its => its.some(x => data().sites[x.site]);

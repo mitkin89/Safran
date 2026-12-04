@@ -6,7 +6,7 @@
   "y": 2025,
   "doi": "10.1017/9781009560245"
  },
- "_note": "Nur Fakten aus dem Buch: Seite, Bibelstelle (wie bei Richelle angegeben), Inschrift, Sigle, Fundort. st: id = Richelle setzt den Namen mit der biblischen Person gleich; erw = Gleichsetzung erwogen, offen; par = biblische Parallele (Titel, Wendung, Ereignis). onoma = Fundstück-Nr. in onomasticon.net.",
+ "_note": "Nur Fakten aus dem Buch: Seite, Bibelstelle (wie bei Richelle angegeben), Inschrift, Sigle, Fundort. st: id = Richelle setzt den Namen mit der biblischen Person gleich; erw = Gleichsetzung erwogen, offen; par = biblische Parallele (Titel, Wendung, Ereignis). onoma = Fundstück-Nr. in onomasticon.net. Korrigiert gegenüber dem Buch: Jer 37,3 (Buch 37,2), Jer 34,7 (34,6), 2 Kön 14,23–29 (14,13–29). Jesaja-Bulle = onomasticon 4084 (B12, nur dieser Name); B9 (4081) trägt einen zweiten Namen (עדיהו).",
  "e": [
   {
    "id": "steward-title",
@@ -229,8 +229,8 @@
     [
      "Jeremiah",
      37,
-     2,
-     2
+     3,
+     3
     ],
     [
      "Jeremiah",
@@ -414,7 +414,7 @@
     [
      "II Kings",
      14,
-     13,
+     23,
      29
     ]
    ],
@@ -491,6 +491,20 @@
      24
     ]
    ]
+  },
+  {
+   "id": "isaiah",
+   "p": "47–48",
+   "obj": "Bulle „Jesaja“ (lyšʿyh[w], nby[ʾ]?) vom Ophel",
+   "sig": "HSS 2158",
+   "site": "Jerusalem",
+   "st": "erw",
+   "who": "Jesaja (Prophet)",
+   "onoma": [
+    "4084"
+   ],
+   "nm": "ישעיהו",
+   "refs": []
   },
   {
    "id": "elisha",
@@ -815,8 +829,8 @@
     [
      "Jeremiah",
      34,
-     6,
-     6
+     7,
+     7
     ],
     [
      "Jeremiah",
