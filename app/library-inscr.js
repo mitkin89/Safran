@@ -85,7 +85,11 @@ function xrefs(title, chap, v) {
       proof: [(x.c || '') + (x.vol ? ' ' + x.vol : '') + (r[3] ? ', S. ' + r[3] : ''), r[2]].filter(Boolean).join(' · '), checked: true, data: { i: h.i, id: r[1] } };
   });
 }
-if (window.Xref) window.Xref.register('inscr', { has: title => !!data() && index().has(normBook(title)), query: xrefs });
+function xrefsBack(scheme, key) { // Rückverweise: Stellen, die die Edition zu dieser Nummer nennt
+  const d = data(); if (!d || scheme !== 'inscr') return [];
+  return d.refs.filter(r => r[1] === key && r[0]).map(r => { const p = parse(r[0]); return p && { title: r[0].replace(/\s+\d[\dab:.\-–]*$/, ''), chap: p.a, v1: p.b ?? null, v2: p.b2 ?? p.b ?? null, ref: r[0], proof: [r[2], r[3] ? 'S. ' + r[3] : ''].filter(Boolean).join(' · ') }; }).filter(Boolean);
+}
+if (window.Xref) window.Xref.register('inscr', { schemes: ['inscr'], has: title => !!data() && index().has(normBook(title)), query: xrefs, reverse: xrefsBack });
 function create(host) {
   const esc = s => host.esc(s), t = (s, ...a) => host.t(s, ...a), en = () => host.lang() !== 'de';
   const insOf = id => (data()?.ins[id]) || {};

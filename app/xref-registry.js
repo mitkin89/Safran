@@ -32,10 +32,20 @@ function query(name, title, chap, verse) {
   }
   return out;
 }
+// Rückverweise: alle Stellen, die auf ein Ziel zeigen („inscr:CIIP 2“ -> [{ title, chap, v1, v2 }, …]).
+// Ein Anbieter mit reverse(scheme, key) beantwortet die Ziele seines Schemas.
+function reverse(target) {
+  const { scheme, key } = splitTarget(target), out = [];
+  for (const p of providers.values()) {
+    if (typeof p.reverse !== 'function' || (p.schemes && !p.schemes.includes(scheme))) continue;
+    try { for (const r of p.reverse(scheme, key) || []) out.push(r); } catch { /* Anbieter noch nicht bereit */ }
+  }
+  return out;
+}
 const has = (name, title) => { const p = providers.get(name); return !!p && (!p.has || p.has(title)); };
 // „inscr:CIIP 2“ -> { scheme: 'inscr', key: 'CIIP 2' }; ohne Schema: Sefaria-Ref
 const splitTarget = t => { const m = String(t).match(/^([a-z]+):(.+)$/); return m ? { scheme: m[1], key: m[2] } : { scheme: '', key: String(t) }; };
 
-const api = { register, unregister, names, query, has, splitTarget };
+const api = { register, unregister, names, query, reverse, has, splitTarget };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Xref = api;
 })();

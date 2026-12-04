@@ -21,5 +21,20 @@ test('inscriptions provider gives the same hits as before, with proof',()=>{
   for(const r of now){assert.match(r.target,/^inscr:/);assert.ok(r.proof.length>2);assert.ok(['inschrift','einleitung','aufsatz'].includes(r.kind));}
   n++;}
  assert.ok(n>100,String(n));
+ const back=X.reverse('inscr:CIIP 2');assert.ok(back.some(b=>b.title==='Mishnah Middot'&&b.chap==='2'&&b.v1===3&&/M\.Midd/.test(b.proof)),JSON.stringify(back));
  const mid=X.query('inscr','Mishnah Middot','2',3);assert.ok(mid.some(r=>r.target==='inscr:CIIP 2'&&/S\. 43/.test(r.proof)&&/M\.Midd\. 2,3/.test(r.proof)));
+});
+
+test('ANET provider: Bible verse -> COS/TUAT with volume, page and margin letter; reverse lookups',()=>{
+ const c={console,window:{},document:{addEventListener(){},createElement(){return {}},head:{appendChild(){}}},I18N:{lang:'de',t:s=>s}};c.window.window=c.window;c.window.I18N=c.I18N;c.window.document=c.document;vm.createContext(c);
+ for(const f of ['xref-registry.js','anet-data.js','tuat-data.js','library-anet.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+ const el=()=>({addEventListener(){},querySelector(){return null},querySelectorAll(){return []},classList:{add(){},remove(){},contains(){return false},toggle(){}},hidden:true,style:{},dataset:{}});
+ c.window.LibraryAnet.create({esc:s=>String(s),$:el,$$:()=>[],t:s=>s,lang:()=>'de',view:null});
+ const X=c.window.Xref;assert.ok(X.names().includes('anet'));
+ const k2=X.query('anet','II Kings','3',4);assert.ok(k2.some(r=>r.target==='cos:2.23'&&/^COS II, S\. \d+/.test(r.proof)),JSON.stringify(k2.slice(0,2)));
+ assert.ok(X.query('anet','Genesis','6',2).every(r=>/^(cos|tuat):/.test(r.target)));
+ assert.equal(X.query('anet','Mishnah Berakhot','1',1).length,0);
+ const back=X.reverse('cos:2.23');assert.ok(back.length>=10);assert.ok(back.some(b=>b.title==='II Kings'&&b.chap==='3'));
+ const tb=X.reverse('tuat:T0223');assert.ok(Array.isArray(tb));
+ const ib=X.reverse('inscr:CIIP 2');assert.equal(ib.length,0); // Inschriften-Anbieter ist in diesem Kontext nicht geladen
 });

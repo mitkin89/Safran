@@ -105,11 +105,40 @@ window.LibraryLinks = (() => {
     return sel.size;
   }
   const tfHtml = (words, sel) => words.map((w, i) => sel.has(i) ? `<span class="pvhl">${host.esc(w)}</span>` : host.esc(w)).join(' ');
+  // Anbieter im gemeinsamen Verweismodell (xref-registry.js): Mischna ↔ Talmud (mitgelieferte Tabelle) und Mischna ↔ Tosefta (Digital Mishnah)
+  let TFD = null; // erst gesetzt, wenn die Tosefta-Tabelle ohnehin geladen wird (markTosefta, Vorschau, Sprung)
+  if (window.Xref) {
+    window.Xref.register('mishtal', {
+      has: title => !!MT && MT.has(title),
+      query(title, chap, v) {
+        if (!MT) return [];
+        if (/^Mishnah /.test(title)) return v == null ? [] : MT.toTalmud(title, chap, v).map(ref => ({ from: { title, chap: String(chap), v1: +v, v2: +v }, target: ref, kind: 'mishnah in talmud', source: 'Mischna–Talmud-Tabelle', proof: 'bundled/mishnah_talmud.json', checked: true }));
+        const segs = v == null ? MT.startsOn(title, chap) : MT.toMishnah(title, chap, v).map(ref => [+v, ref]);
+        return segs.map(([seg, ref]) => ({ from: { title, chap: String(chap), v1: +seg, v2: +seg }, target: ref, kind: 'mishnah in talmud', source: 'Mischna–Talmud-Tabelle', proof: 'bundled/mishnah_talmud.json', checked: true }));
+      },
+    });
+    window.Xref.register('tosefta', {
+      has: title => /^Mishnah |^Tosefta /.test(title),
+      query(title, chap, v) {
+        if (!TFD) return [];
+        const ref = v == null ? null : chap + ':' + v, isM = /^Mishnah /.test(title), out = [];
+        TFD.links.forEach((e, k) => {
+          let refs, target;
+          if (isM) { if (e[0] !== title) return; refs = e[1]; target = e[2] + ' ' + e[3][0]; }
+          else { const own = e[2] === title ? e[3] : (e[6].find(([t]) => t === title) || [])[1]; if (!own) return; refs = own; target = e[0] + ' ' + e[1][0]; }
+          const hit = refs.filter(r => ref ? r === ref : r.split(':')[0] === String(chap)); if (!hit.length) return;
+          const n = hit.map(r => +r.split(':')[1]);
+          out.push({ from: { title, chap: String(chap), v1: Math.min(...n), v2: Math.max(...n) }, target, kind: 'tosefta', source: 'Digital Mishnah', proof: 'Digital Mishnah mtalignment · ' + (TFD.version || ''), checked: false, data: { index: k } });
+        });
+        return out;
+      },
+    });
+  }
   async function markTosefta(chap) {
     if (!host.view || !host.view.group || host.view.sres || !/^\d+$/.test(String(chap))) return;
     const title = host.view.group.title, isM = /^Mishnah |^Pirkei Avot$/.test(title), isT = /^Tosefta /.test(title);
     if (!isM && !isT) return;
-    const ix = await tfLoad(), token = host.view && host.view.idx + ':' + host.view.group.key; if (!ix.links.length) return;
+    const ix = TFD = await tfLoad(), token = host.view && host.view.idx + ':' + host.view.group.key; if (!ix.links.length) return;
     const have = localTitles();
     host.$$('#rOut .row[data-l]').forEach(r => {
       const lab = r.querySelector('.lab'); if (!lab) return;

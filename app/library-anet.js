@@ -387,6 +387,26 @@ function create(host) {
     $('#anetPanel').hidden = false; render(); return true;
   }
   // Überblick: Einträge zu Vers bzw. Kapitel als fertige Zeilen; null, solange die Daten laden (lädt nach und meldet sich über apSoon)
+  // Anbieter im gemeinsamen Verweismodell (xref-registry.js): Bibelvers -> COS- und TUAT-Texte, Beleg = Band, Seite, Randbuchstabe
+  const cosVol = c => ROMAN[+String(c).split('.')[0]] || '';
+  function xrefs(title, chap, v) {
+    if (!data() || !TANAKH.has(title) || !/^\d+$/.test(String(chap))) return [];
+    const key = title + ' ' + chap, from = e => ({ title, chap: String(chap), v1: e[0] || null, v2: e[0] ? e[1] : null });
+    return [
+      ...entries(key, v).map(e => ({ from: from(e), target: 'cos:' + e[2], kind: e[8] || 'umwelttext', source: 'COS', checked: true,
+        proof: `COS ${cosVol(e[2])}, S. ${e[3]}${e[4] ? ' ' + e[4] : ''}${e[6] ? ' · ' + e[6] : ''}`, data: { keyword: e[7] || '' } })),
+      ...tuEntries(key, v).map(e => { const t = tuat().t[e[2]] || []; return { from: from(e), target: 'tuat:' + e[2], kind: 'umwelttext', source: 'TUAT', checked: true,
+        proof: `${t[0] || 'TUAT'}, S. ${e[3]}${e[4] ? ' · ' + e[4] : ''}`, data: { title: t[2] || '' } }; }),
+    ];
+  }
+  function xrefsBack(scheme, key) {
+    if (!data()) return [];
+    const out = [], put = (k, e, proof) => { const sp = k.lastIndexOf(' '); out.push({ title: k.slice(0, sp), chap: k.slice(sp + 1), v1: e[0] || null, v2: e[0] ? e[1] : null, ref: k + (e[0] ? ':' + e[0] + (e[1] !== e[0] ? '-' + e[1] : '') : ''), proof }); };
+    if (scheme === 'cos') for (const [k, arr] of Object.entries(data().refs)) for (const e of arr) { if (e[2] === key) put(k, e, `COS ${cosVol(key)}, S. ${e[3]}${e[4] ? ' ' + e[4] : ''}`); }
+    if (scheme === 'tuat') for (const [k, arr] of Object.entries(tuat().r)) for (const e of arr) { if (e[2] === key) put(k, e, `${(tuat().t[key] || [])[0] || 'TUAT'}, S. ${e[3]}`); }
+    return out;
+  }
+  if (window.Xref) window.Xref.register('anet', { schemes: ['cos', 'tuat'], has: title => TANAKH.has(title), query: xrefs, reverse: xrefsBack });
   function overview(title, chap, v) {
     if (!TANAKH.has(title) || !/^\d+$/.test(chap || '')) return [];
     if (!data()) { load().then(() => host.apSoon()).catch(() => {}); return null; }
