@@ -16,3 +16,7 @@ test('dating: every date string in ANET context and inscriptions parses or is an
  assert.ok(ok/all.size>0.85,`${ok}/${all.size}`);
  assert.ok(bad.length<=3,bad.join(' | '));
 });
+test('dating: catalogue queries as ranges overlap',()=>{
+ const s=D.parse('9. Jh. v.'),m=D.parse('um 840 v.');assert.ok(m[0]<=s[1]&&m[1]>=s[0]);
+ const r=D.parse('70–135');assert.deepEqual(r,[70,135]);
+});
