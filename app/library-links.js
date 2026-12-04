@@ -57,7 +57,7 @@ window.LibraryLinks = (() => {
     const have = localTitles();
     host.$$('#rOut .row[data-l]').forEach(r => {
       const lab = r.querySelector('.lab'); if (!lab) return;
-      lab.querySelectorAll('.mtj').forEach(x => x.remove());
+      lab.querySelectorAll('.mtj:not(.mtt)').forEach(x => x.remove()); // nur die eigenen Talmud-Marken (Tosefta-Marken pflegt markTosefta)
       const v = verseOf(r.dataset.l), refs = v == null ? null : per.get(v);
       if (!refs) return;
       const ok = refs.filter(ref => have.has(splitOther(ref)));
@@ -65,7 +65,7 @@ window.LibraryLinks = (() => {
       const tail = ref => ref.slice(splitOther(ref).length).trim().replace(/-/g, '–');
       const text = isM ? I18N.t('→ Talmud') : I18N.t('→ Mischna {}', ok.map(tail).join(', '));
       const tip = (isM ? I18N.t('Diese Mischna im Talmud öffnen: {}', ok.join(' · ')) : I18N.t('Diese Mischna im Mischna-Traktat öffnen: {}', ok.join(' · ')));
-      lab.insertAdjacentHTML('beforeend', `<span class="mtj" dir="auto" data-ref="${host.esc(ok[0])}" title="${host.esc(tip)}">${host.esc(text)}</span>`);
+      window.RowBadge.add(r, { cls: 'mtj', dir: 'auto', text, tip, attrs: { 'data-ref': ok[0] } });
     });
   }
   // ---------- Mischna ↔ Tosefta: „→ Tosefta 4:4“ an jeder Mischna, „→ Mischna 5:1“ an jeder Halacha ----------
@@ -152,7 +152,7 @@ window.LibraryLinks = (() => {
         if (seen.has(target)) return; seen.add(target);
         const tail = target.replace(/^.* (\d+:\d+)$/, '$1');
         const text = isM ? I18N.t('→ Tosefta {}', tail) : I18N.t('→ Mischna {}', tail);
-        lab.insertAdjacentHTML('beforeend', `<span class="mtj mtt" dir="auto" data-ref="${host.esc(target)}" data-tf="${k}" data-tfdir="${isM ? 't' : 'm'}" title="${host.esc(I18N.t('Parallelstelle öffnen: {}', target))}">${host.esc(text)}</span>`);
+        window.RowBadge.add(r, { cls: 'mtj mtt', dir: 'auto', text, tip: I18N.t('Parallelstelle öffnen: {}', target), attrs: { 'data-ref': target, 'data-tf': k, 'data-tfdir': isM ? 't' : 'm' } });
       });
     });
     if (!host.view || token !== host.view.idx + ':' + host.view.group.key) return;

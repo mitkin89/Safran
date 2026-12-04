@@ -7,6 +7,7 @@ const ctx = { window: {}, console };
 vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'), ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../../josephus-niese.js'), 'utf8'), ctx);
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../../row-badges.js'), 'utf8'), ctx);
 vm.runInContext(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'), ctx);
 const D = ctx.window.INSCR_DATA, I = ctx.window.LibraryInscr;
 
@@ -129,6 +130,7 @@ if (JSDOM) {
   w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-data.js'), 'utf8'));
   w.eval(fs.readFileSync(path.join(__dirname, '../../inscr-sources.js'), 'utf8'));
   w.eval(fs.readFileSync(path.join(__dirname, '../../anet-external.js'), 'utf8'));
+  w.eval(fs.readFileSync(path.join(__dirname, '../../row-badges.js'), 'utf8'));
   w.eval(fs.readFileSync(path.join(__dirname, '../../library-inscr.js'), 'utf8'));
   let jumped = '', went = 0;
   const host = { esc: s => String(s).replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), t: (s, ...a) => a.reduce((x, y) => x.replace('{}', y), s), lang: () => 'de', apSoon() {},

@@ -407,6 +407,19 @@ function create(host) {
     return out;
   }
   if (window.Xref) window.Xref.register('anet', { schemes: ['cos', 'tuat'], has: title => TANAKH.has(title), query: xrefs, reverse: xrefsBack });
+  // 🏛 am Versrand: Verse, zu denen COS oder TUAT einen altorientalischen Text nennen (über das gemeinsame Verweismodell)
+  function markRows() {
+    const rows = host.$$('#rOut .row[data-l]'); window.RowBadge?.clear(rows, 'anMk');
+    const key = chapterKey(); if (!key || !window.RowBadge) return;
+    if (!data()) { load().then(() => { if (chapterKey() === key) markRows(); }).catch(() => {}); return; }
+    const sp = key.lastIndexOf(' '), title = key.slice(0, sp), chap = key.slice(sp + 1);
+    for (const r of rows) {
+      const n = host.verseOf(r.dataset.l); if (n == null) continue;
+      const xs = xrefs(title, chap, n).filter(x => x.from.v1 != null); if (!xs.length) continue; // nur versgenaue Verweise, nicht ganze Kapitel
+      const names = [...new Map(xs.map(x => { const [sch, id] = [x.target.slice(0, 4), x.target.split(':')[1]]; return [x.target, sch === 'cos:' ? `COS ${id}: ${docOf(id)[0]}` : `${x.proof.split(',')[0]}: ${x.data.title}`]; })).values()];
+      window.RowBadge.add(r, { cls: 'anMk', button: true, text: '🏛', tip: I18N.t('Altorientalische Texte zu dieser Stelle') + ':\n' + names.slice(0, 12).join('\n') + (names.length > 12 ? '\n…' : ''), aria: I18N.t('Altorientalische Texte zu dieser Stelle') + ': ' + names.length });
+    }
+  }
   function overview(title, chap, v) {
     if (!TANAKH.has(title) || !/^\d+$/.test(chap || '')) return [];
     if (!data()) { load().then(() => host.apSoon()).catch(() => {}); return null; }
@@ -508,7 +521,7 @@ function create(host) {
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#anetPanel').hidden && !$('#anetPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) { $('#anetPanel').hidden = true; e.stopPropagation(); } }, true);
   return {
-    open, render, available, overview, load, gotoVerse,
+    open, render, available, overview, load, gotoVerse, markRows,
     openExternal(url){if(EXT.test(url))window.api?.openExternal?.(window.AnetExternal.current(url));},
     refresh() { syncButton(); if (!$('#anetPanel').hidden) { if (!available()) $('#anetPanel').hidden = true; else render(); } },
     select() { if (!$('#anetPanel').hidden && !catalog) { if (!whole) render(); else mark(host.verseOf(host.cmtRow)); } },

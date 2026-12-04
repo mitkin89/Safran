@@ -132,7 +132,7 @@ function create(host) {
   function markRows() {
     const v = host.view; if (!v || !v.group || v.sres || !v.sections) return;
     const s = v.sections[v.idx], chap = s && (host.apChap(s) ?? nodeKey(s)), rows = host.$$('#rOut .row[data-l]');
-    rows.forEach(r => r.querySelectorAll('.inMk').forEach(x => x.remove()));
+    window.RowBadge.clear(rows, 'inMk');
     if (chap == null || !index().size && data()) return;
     if (!data()) { if (!loading) load().then(() => markRows()).catch(() => {}); else loading.then(() => markRows()).catch(() => {}); return; }
     if (!index().has(normBook(v.group.title))) return;
@@ -141,8 +141,7 @@ function create(host) {
       const hs = xrefs(v.group.title, chap, n).filter(r => r.kind === 'inschrift'); if (!hs.length) continue; // nur Inschriften und Papyri (gemeinsames Verweismodell)
       const ids = [...new Set(hs.map(r => r.data.id))];
       const names = ids.map(id => { const x = insOf(id), o = desc(id), k = tr(x, 'k'); return o.b + ': ' + (x.c === 'HLE' ? BOOK : o.d) + (k ? ' – ' + k : ''); });
-      const lab = r.querySelector('.lab'); if (!lab) continue;
-      lab.insertAdjacentHTML('beforeend', `<button type="button" class="inMk" title="${esc(t('Inschriften zu dieser Stelle') + ':\n' + names.join('\n'))}" aria-label="${esc(t('Inschriften zu dieser Stelle') + ': ' + ids.length)}">🪨</button>`);
+      window.RowBadge.add(r, { cls: 'inMk', button: true, text: '🪨', tip: t('Inschriften zu dieser Stelle') + ':\n' + names.join('\n'), aria: t('Inschriften zu dieser Stelle') + ': ' + ids.length });
     }
   }
   // ---------- Reiter „Inschriften“: Stellen des Abschnitts und Katalog aller Inschriften, beide durchsuchbar ----------
