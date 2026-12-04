@@ -382,8 +382,9 @@ class Library {
           let size = 0, have = false;
           try { const st = await fs.stat(dest); size = st.size; have = st.size > 0 && !!this.index.entries[rel] && !(force && force.has(rel)); } catch { /* noch nicht da */ }
           if (!have) {
-            const buf = await this.fetchWithRetry(e.json_url);
+            let buf = await this.fetchWithRetry(e.json_url);
             const doc = parseDownload(buf, e); // vor jedem Ersetzen prüfen, nicht erst beim Lesen
+            if (doc.repairedSegments) buf = Buffer.from(JSON.stringify(doc)); // Zahl 0 als leeres Segment gespeichert
             if (isCancelled()) return;
             await fs.mkdir(path.dirname(dest), { recursive: true });
             await fs.writeFile(dest + '.part', buf);

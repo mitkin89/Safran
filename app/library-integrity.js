@@ -19,6 +19,11 @@ const versionTitleAliases = [
   ["Ejchah Übers. u. Komm. Igor Itkin [de]", "Ejchah Übers. u. Komm.: Igor Itkin [de]", "Lamentations"],
   ["Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]", "Berlin: Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]", "What is the Talmud"],
 ];
+// The export catalogue lists version titles as file names: ':', quotes and
+// parentheses are dropped ("Tur Choshen Mishpat: Vilna, 1923" -> "Tur Choshen
+// Mishpat Vilna, 1923"). Compare without those characters; the book title and
+// language must still match exactly.
+const looseTitle = value => value.normalize('NFC').replace(/[:"“”()?*<>|/\\]/g, '').replace(/\s+/g, ' ').trim();
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 
 function parseLibraryIndex(raw) {
@@ -41,20 +46,26 @@ function parseDownload(buffer, expected) {
   const allowsFalseGap = expected.title === 'Midrash Aggadah' && expected.versionTitle === 'merged' &&
     languageId(String(expected.language)) === 'he' && doc.title === expected.title &&
     doc.versionTitle === expected.versionTitle && typeof doc.language === 'string' && languageId(doc.language) === 'he';
-  const queue = [doc.text];
+  // Some exports (e.g. Bereshit Rabbah, Wikisource) contain the number 0 for an
+  // empty segment. It is replaced by an empty string so positions are kept;
+  // the caller then writes the repaired JSON (doc.repairedSegments > 0).
+  const queue = [[doc, 'text']];
+  let repaired = 0;
   while (queue.length) {
-    const value = queue.pop();
+    const [parent, key] = queue.pop(), value = parent[key];
     if (value == null || typeof value === 'string' || (value === false && allowsFalseGap)) continue;
-    if (Array.isArray(value)) { for (const item of value) queue.push(item); }
-    else if (object(value)) { for (const item of Object.values(value)) queue.push(item); }
+    if (Array.isArray(value) || object(value)) { for (const k of Object.keys(value)) queue.push([value, k]); }
+    else if (value === 0 && parent !== doc) { parent[key] = ''; repaired++; }
     else throw new Error('Download enthält ungültige Textsegmente');
   }
+  if (repaired) Object.defineProperty(doc, 'repairedSegments', { value: repaired });
   for (const field of ['title', 'language', 'versionTitle']) {
     if (expected[field] == null) continue;
     const normalize = field === 'language' ? languageId : value => value.normalize('NFC');
     const actual = typeof doc[field] === 'string' ? normalize(doc[field]) : null;
     const wanted = normalize(String(expected[field]));
     if (actual === wanted) continue;
+    if (field === 'versionTitle' && actual != null && looseTitle(actual) === looseTitle(wanted)) continue;
     if (field === 'versionTitle' && versionTitleAliases.some(([listed, exported, book]) =>
       (!book || (typeof doc.title === 'string' && doc.title.normalize('NFC') === book)) &&
       (listed === wanted && exported === actual || exported === wanted && listed === actual))) continue;

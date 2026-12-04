@@ -54,7 +54,7 @@ test('a different or missing language still cannot replace a valid edition',asyn
  }
 });
 
-test('book-specific catalogue punctuation aliases do not apply to other works', () => {
+test('catalogue punctuation differences are accepted for any work, other wording is not', () => {
  const cases=[
   ['Lamentations','Ejchah Übers. u. Komm. Igor Itkin [de]','Ejchah Übers. u. Komm.: Igor Itkin [de]'],
   ['What is the Talmud','Berlin Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]','Berlin: Jüdischer Buch-Verlag Erwin Löwe, 1938 [de]'],
@@ -65,7 +65,8 @@ test('book-specific catalogue punctuation aliases do not apply to other works', 
   const raw=Buffer.from(JSON.stringify(source));
   assert.deepEqual(parseDownload(raw,expected),source);
   assert.throws(()=>parseDownload(raw,{...expected,versionTitle:listed+' revised'}),/versionTitle/);
-  assert.throws(()=>parseDownload(Buffer.from(JSON.stringify({...source,title:'Other'})),{...expected,title:'Other'}),/versionTitle/);
+  // Der Abgleich ohne Doppelpunkt, Klammern und Anführungszeichen gilt für alle Werke, weil der Katalog überall so kürzt.
+  assert.equal(parseDownload(Buffer.from(JSON.stringify({...source,title:'Other'})),{...expected,title:'Other'}).title,'Other');
  }
 });
 
@@ -95,4 +96,33 @@ test('empty false segments in the Hebrew Midrash Aggadah export preserve numberi
  assert.deepEqual(require('../reader').flattenNode(accepted.text.Numbers[0]).map(r=>r.label),['1','3']);
  assert.throws(()=>parseDownload(raw({...source,text:[true]}),expected),/ungültige Textsegmente/);
  assert.throws(()=>parseDownload(raw({...source,versionTitle:'Other'}),{...expected,versionTitle:'Other'}),/ungültige Textsegmente/);
+});
+
+test('catalogue version titles without colons, quotes and parentheses match the export', () => {
+ const raw=value=>Buffer.from(JSON.stringify(value));
+ // Pairs as listed in books.json and as stored in the downloaded JSON (Sefaria export, checked 2026-12-04)
+ const pairs=[
+  ['Beit Yosef','Tur Choshen Mishpat Vilna, 1923','Tur Choshen Mishpat: Vilna, 1923'],
+  ['Berakhot','Rabbi Dr. David Mevorach Seidenberg, from Kabbalah and Ecology','Rabbi Dr. David Mevorach Seidenberg, from "Kabbalah and Ecology"'],
+  ['Bartenura on Mishnah Ketubot','Bartenura on Mishnah, trans. by Rabbi Robert Alpert Conservative, 2020','Bartenura on Mishnah, trans. by Rabbi Robert Alpert (Conservative), 2020'],
+  ['Abarbanel on Torah','Abrabanel on 1522','Abrabanel on 15:22'],
+ ];
+ for (const [title,listed,exported] of pairs) {
+  const doc=parseDownload(raw({title,language:'en',versionTitle:exported,text:['a']}),{title,language:'English',versionTitle:listed});
+  assert.equal(doc.versionTitle,exported);
+ }
+ // A different edition is still rejected, as is a different book.
+ assert.throws(()=>parseDownload(raw({title:'Beit Yosef',language:'en',versionTitle:'Tur Choshen Mishpat: Warsaw, 1923',text:['a']}),{title:'Beit Yosef',language:'English',versionTitle:'Tur Choshen Mishpat Vilna, 1923'}),/versionTitle/);
+ assert.throws(()=>parseDownload(raw({title:'Tur',language:'en',versionTitle:'Tur Choshen Mishpat: Vilna, 1923',text:['a']}),{title:'Beit Yosef',language:'English',versionTitle:'Tur Choshen Mishpat Vilna, 1923'}),/title/);
+});
+
+test('number 0 as an empty segment is repaired, other non-text values are still rejected', () => {
+ const raw=value=>Buffer.from(JSON.stringify(value));
+ const expected={title:'Bereshit Rabbah',language:'English',versionTitle:'Wikisource'};
+ const doc=parseDownload(raw({...expected,language:'en',text:[['a',0,'c']]}),expected);
+ assert.deepEqual(doc.text,[['a','','c']]);
+ assert.equal(doc.repairedSegments,1);
+ assert.ok(!JSON.stringify(doc).includes('repairedSegments'));
+ assert.throws(()=>parseDownload(raw({...expected,language:'en',text:[['a',true]]}),expected),/ungültige Textsegmente/);
+ assert.throws(()=>parseDownload(raw({...expected,language:'en',text:5}),expected),/gültigen Textbestand/);
 });
