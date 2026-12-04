@@ -1,5 +1,17 @@
 # Changelog
 
+### New in 2.9.0
+
+- Add an ANET panel with Ancient Near Eastern parallels from The Context of Scripture I–IV and German locations in TUAT/TUAT.NF: searchable catalogue (names, periods, spelling variants), datings, persons, deities and subject keywords from the volumes’ introductions and indexes, findspots on the map and links to freely readable editions. Protected translations are not included.
+- Add an Inscriptions and papyri panel for passages cited by CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and Halakhah in Light of Epigraphy, with keywords, datings, persons, findspots and online editions; mark cited verses (🪨) and ANET parallels (🏛) in the margin through a shared cross-reference model.
+- Extend the map with all ANET and inscription findspots, “found here” for biblical places, place search, a back button, and Iron Age II personal names on inscribed objects (onomasticon.net, DAHPN meanings).
+- Include Löw, Die Flora der Juden I–IV with a plant-name dictionary and plant profiles, the Tosefta according to codex Vienna, and Mishnah ↔ Tosefta ↔ Talmud jumps in the reader.
+- Add link search (source → target with excerpts, filters and export), covering COS, TUAT and inscriptions as well.
+- Extend image-based Kaufmann pointing to all six orders as working editions; add manuscript evidence and short meanings to Mishnah word cards and review the German interlinear alignment word by word.
+- Link many further citation styles (Yerushalmi, Yalkut, Tosefta by Zuckermandel page, Targumim, Septuagint numbering, Josephus, Philo, Qumran).
+- Show how Zunz, Philippson and Breuer usually render a word next to the machine gloss in the word card.
+- Translate about 200 missing interface strings, ANET datings and all 3,052 TUAT titles for the English interface.
+
 ### New in 2.8.8
 
 - Expand shared Hebrew, Aramaic and Greek word cards with lemma/root suggestions, corpus and grammar filters, aligned witness previews, source selection and interactive distribution charts. Add Hebrew equivalents, translator comparisons, attested word combinations and text copying.
