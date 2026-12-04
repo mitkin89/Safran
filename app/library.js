@@ -902,6 +902,7 @@
     notesUI.markNotes();
     inscrUI.markRows();
     anetUI.markRows();
+    window.dispatchEvent(new CustomEvent('safran:rendered', { detail: { title: view && view.group && view.group.title } })); // Abschnitt steht (Sprünge warten darauf statt zu pollen)
     markAudio();
     if (!$('#outlinePanel').hidden) outlineUI.renderOutline();
     outlineUI.olInline();

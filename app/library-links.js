@@ -169,7 +169,8 @@ window.LibraryLinks = (() => {
     const toT = j.dataset.tfdir === 't', vw = await tfVienna(e[2], e[3]), span = vw.slice(e[4], e[5] + 1);
     await host.jumpTo(j.dataset.ref, bg); if (bg) return;
     const refs = toT ? e[3] : e[1].filter(r => r.split(':')[0] === e[1][0].split(':')[0]);
-    for (let tries = 0; tries < 20; tries++) { if (host.$$('#rOut .row[data-l]').length) break; await new Promise(r => setTimeout(r, 100)); }
+    // auf den fertig gezeichneten Abschnitt warten (Ereignis aus dem Leser), höchstens 2 s
+    if (!host.$$('#rOut .row[data-l]').length) await new Promise(r => { const done = () => { window.removeEventListener('safran:rendered', done); clearTimeout(to); r(); }, to = setTimeout(done, 2000); window.addEventListener('safran:rendered', done); });
     // Die Ansicht kann nach dem Sprung noch nachrendern (Handschriften-Ansicht, Wortkarten): Markierung so lange erneuern, bis sie steht.
     const counts = {}; for (const ref of refs) counts[ref] = toT ? (await tfVienna(e[2], [ref])).length : 0;
     const want = j.dataset.ref.split(' ').slice(0, -1).join(' ');
