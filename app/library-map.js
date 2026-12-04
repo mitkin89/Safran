@@ -347,9 +347,9 @@ window.LibraryMap = (() => {
   // Zählblase: auf ihre Orte hineinzoomen; liegen sie (fast) auf demselben Punkt, die Orte stattdessen in der Liste zeigen
   function mapBubble(o) {
     const pl = o.bub.map(i => BM.places[i]).filter(mapInMap), s0 = MP.s, tx = MP.tx, ty = MP.ty, ext = pl.length ? Math.max(Math.max(...pl.map(p => p[2])) - Math.min(...pl.map(p => p[2])), Math.max(...pl.map(p => p[3])) - Math.min(...pl.map(p => p[3]))) : 0;
-    MP.sel = -1; MP.grp = null;
-    if (ext > 0.0015) mapFitPts(pl.map(mapPx), Math.min(s0 * 5, pl.every(p => mapNearJer(p[2], p[3])) ? 3000 : MAPZ)); // schrittweise hinein, damit der Zusammenhang sichtbar bleibt
-    if (ext <= 0.0015 || MP.s < s0 * 1.15) { MP.s = s0; MP.tx = tx; MP.ty = ty; MP.grp = o.bub.slice(); }
+    mapPush(); MP.sel = -1; MP.grp = null;
+    if (ext > 0.0015) mapFitPts(pl.map(mapPx), Math.min(s0 * 5, MP.jer && pl.every(p => mapNearJer(p[2], p[3])) ? 3000 : MAPZ)); // schrittweise hinein, damit der Zusammenhang sichtbar bleibt
+    if (ext <= 0.0015 || MP.s < s0 * 1.15) { MP.s = s0; MP.tx = tx; MP.ty = ty; MP.grp = o.bub.slice(); MHIST.pop(); mapBackBtn(); }
     mapDraw(); mapInfo();
   }
   const mapRefLink = (bi, c, v, ref) => { const t = BM.books[bi]; if (ref) return `<a data-ref="${host.esc(ref)}">${host.esc(ref.slice(t.length).replace(/^[ ,]+/, '') || ref)}</a>`; if (BM.j3 && BM.j3.has(bi)) return c ? `<a data-ref="${host.esc(t + ' ' + Math.floor(c / 1000) + ':' + (c % 1000))}">${Math.floor(c / 1000)}.${c % 1000}</a>` : `<a data-ref="${host.esc(t + ', Preface')}">${host.esc(I18N.t('Vorwort'))}</a>`; return `<a data-ref="${host.esc(t + ' ' + c + (v ? ':' + v : ''))}">${host.esc(c + (v ? ':' + v : ''))}</a>`; };
@@ -475,7 +475,7 @@ window.LibraryMap = (() => {
       const pl = BM.places[i], { w, h } = mapSize(), pts = [mapPx(pl), ...(pl[6] || []).slice(1).map(a => mapXY(a[1], a[2]))];
       const x0 = Math.min(...pts.map(q => q[0])), x1 = Math.max(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), y1 = Math.max(...pts.map(q => q[1]));
       const pad = 110, sx = w / (x1 - x0 + 2 * pad / Math.max(MP.s, 0.5)), sy = h / (y1 - y0 + 2 * pad / Math.max(MP.s, 0.5));
-      MP.s = pts.length > 1 ? Math.min(mapNearJer(pl[2], pl[3]) ? 300 : MAPZ, Math.max(Math.min(sx, sy), 1.5)) : Math.max(MP.s, 1.5); if (Math.abs(pl[2] - 35.234) < 0.03 && Math.abs(pl[3] - 31.774) < 0.03 && MP.s < 60) MP.s = 60; /* Jerusalem: so weit hinein, dass Gelände und Wilson-Karte erscheinen */ MP.tx = w / 2 - (x0 + x1) / 2 * MP.s; MP.ty = h / 2 - (y0 + y1) / 2 * MP.s;
+      MP.s = pts.length > 1 ? Math.min(MP.jer && mapNearJer(pl[2], pl[3]) ? 300 : MAPZ, Math.max(Math.min(sx, sy), 1.5)) : Math.max(MP.s, 1.5); if (MP.jer && Math.abs(pl[2] - 35.234) < 0.03 && Math.abs(pl[3] - 31.774) < 0.03 && MP.s < 60) MP.s = 60; /* Jerusalem: so weit hinein, dass Gelände und Wilson-Karte erscheinen */ MP.tx = w / 2 - (x0 + x1) / 2 * MP.s; MP.ty = h / 2 - (y0 + y1) / 2 * MP.s;
     }
     mapDraw(); mapInfo();
   }
@@ -532,8 +532,8 @@ window.LibraryMap = (() => {
     out.o = O; ['bld', 'wall', 'water', 'cem', 'park'].forEach(k => { out[k] = j[k].map(a => dec(a, 0)); }); out.hw = j.hw.map(a => Object.assign(dec(a, 1), { c: a[0] }));
     return out;
   }
-  const jerOn = () => MP.s >= JER_T * 0.6 && JER.st !== 3;
-  function jerVisible() { const { w, h } = mapSize(), [x0, y0] = mapXY(JER_BOX[0], JER_BOX[3]), [x1, y1] = mapXY(JER_BOX[2], JER_BOX[1]); return MP.s >= JER_T * 0.6 && x1 * MP.s + MP.tx > 0 && x0 * MP.s + MP.tx < w && y1 * MP.s + MP.ty > 0 && y0 * MP.s + MP.ty < h; }
+  const jerOn = () => MP.jer && MP.s >= JER_T * 0.6 && JER.st !== 3; // Detailkarte nur nach Klick auf den Jerusalem-Knopf
+  function jerVisible() { const { w, h } = mapSize(), [x0, y0] = mapXY(JER_BOX[0], JER_BOX[3]), [x1, y1] = mapXY(JER_BOX[2], JER_BOX[1]); return MP.jer && MP.s >= JER_T * 0.6 && x1 * MP.s + MP.tx > 0 && x0 * MP.s + MP.tx < w && y1 * MP.s + MP.ty > 0 && y0 * MP.s + MP.ty < h; }
   function mapJerDraw(g, r, chap) {
     const box = host.$('#mapJer'); const vis = jerVisible(); if (box) box.hidden = !vis; if (!vis) return; if (!JER.st) jerLoad();
     const a = Math.min(1, Math.max(0, (MP.s - JER_T * 0.6) / (JER_T * 0.8))), kx = BM.ppd * BM.k * MP.s, ky = BM.ppd * MP.s, X = lon => (lon - BM.W0) * kx + MP.tx, Y = lat => (BM.N0 - lat) * ky + MP.ty, ppm = ky / 110574, { w, h } = mapSize(), o = JER.opt;
@@ -649,12 +649,19 @@ window.LibraryMap = (() => {
           g.globalAlpha = 0.9; g.beginPath(); g.rect(px - q + 0.5 * r, py - q + 0.5 * r, 2 * q - r, 2 * q - r); g.fillStyle = 'rgba(255,255,255,.55)'; g.fill(); g.lineWidth = 1.1 * r; g.strokeStyle = 'rgba(90,90,90,.8)'; g.stroke();
           g.lineWidth = 2.4 * r; g.strokeStyle = 'rgba(255,255,255,.5)'; g.strokeText(t, bb.x + 2 * r, bb.y + 7 * r); g.fillStyle = 'rgba(78,78,78,.92)'; g.fillText(t, bb.x + 2 * r, bb.y + 7 * r); g.globalAlpha = 1; } } }
   }
-  function mapJerGo() { const { w, h } = mapSize(), s = Math.min(w, h) / 2.44, [x, y] = mapXY(35.2345, 31.7770); MP.s = Math.min(6000, s); MP.tx = w / 2 - x * MP.s; MP.ty = h / 2 - y * MP.s; mapDraw(); }
-  function mapZoom(f, mx, my) { // nicht weiter hinaus, als die ganze Karte passt; hinein bis MAPZ, im Ausschnitt der feinen Kacheln bis MAPZH, nur in Jerusalem (Detailkarte) weiter
-    const { w, h } = mapSize(), lo = Math.min(w / BM.w, h / BM.h), [lon, lat] = mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), hi = mapNearJer(lon, lat) ? 6000 : mapInHi((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s) ? MAPZH : MAPZ; let ns = Math.max(lo, MP.s * f); if (ns > hi) ns = Math.max(hi, Math.min(MP.s, ns)); MP.tx = mx - (mx - MP.tx) * ns / MP.s; MP.ty = my - (my - MP.ty) * ns / MP.s; MP.s = ns; mapClamp(); mapDrawSoon(); }
+  function mapJerGo() { if (MP.jer) { mapBack(); return; } mapPush(); MP.jer = true; const { w, h } = mapSize(), s = Math.min(w, h) / 2.44, [x, y] = mapXY(35.2345, 31.7770); MP.s = Math.min(6000, s); MP.tx = w / 2 - x * MP.s; MP.ty = h / 2 - y * MP.s; mapJerBtn(); mapDraw(); }
+  // Verlauf der Karte für „Zurück“: Ansicht und gezeigte Orte vor Jerusalem, Zählblase, Fundorten von außen
+  var MHIST = []; // var: wird schon beim Einrichten der Knöpfe (weiter oben) gebraucht
+  function mapBackBtn() { const b = host.$('#mapBack'); if (b) b.disabled = !(MHIST && MHIST.length); }
+  function mapJerBtn() { host.$('#mapJerB')?.classList.toggle('on', !!MP.jer); }
+  function mapPush() { if (host.$('#mapPanel').hidden) return; MHIST.push({ s: MP.s, tx: MP.tx, ty: MP.ty, jer: !!MP.jer, over: MP.over, cur: MP.cur, sel: MP.sel, grp: MP.grp, vsel: MP.vsel, vnum: MP.vnum, ol: !host.$('#mapOl').hidden }); if (MHIST.length > 30) MHIST.shift(); mapBackBtn(); }
+  function mapBack() { const h = MHIST.pop(); mapBackBtn(); if (!h) return; Object.assign(MP, { s: h.s, tx: h.tx, ty: h.ty, jer: h.jer, over: h.over, cur: h.cur, sel: h.sel, grp: h.grp, vsel: h.vsel, vnum: h.vnum }); host.$('#mapOl').hidden = !h.ol; mapJerBtn(); mapDraw(); mapInfo(); }
+  function mapHistClear() { MHIST.length = 0; mapBackBtn(); }
+  function mapZoom(f, mx, my) { if (MP.jer && f < 1 && MP.s * f < JER_T * 0.6) { MP.jer = false; mapJerBtn(); } // nicht weiter hinaus, als die ganze Karte passt; hinein bis MAPZ, im Ausschnitt der feinen Kacheln bis MAPZH, nur in Jerusalem (Detailkarte) weiter
+    const { w, h } = mapSize(), lo = Math.min(w / BM.w, h / BM.h), [lon, lat] = mapLL((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s), hi = MP.jer && mapNearJer(lon, lat) ? 6000 : mapInHi((mx - MP.tx) / MP.s, (my - MP.ty) / MP.s) ? MAPZH : MAPZ; let ns = Math.max(lo, MP.s * f); if (ns > hi) ns = Math.max(hi, Math.min(MP.s, ns)); MP.tx = mx - (mx - MP.tx) * ns / MP.s; MP.ty = my - (my - MP.ty) * ns / MP.s; MP.s = ns; mapClamp(); mapDrawSoon(); }
   function mapOpenFor(title, ref, label) { // aus der Gliederung: nur die Orte dieses Punktes
     if (!BM) return; const list = mapForRef(title, ref); if (!list.length) return;
-    MP.over = { label, list }; mapOpen(); MP.over = { label, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false;
+    mapPush(); MP.over = { label, list }; mapOpen(); MP.over = { label, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false;
     requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); });
   }
   // Orte eines Verses hervorheben (die übrigen Orte des Kapitels werden blass); v = 0 hebt die Hervorhebung auf
@@ -666,7 +673,7 @@ window.LibraryMap = (() => {
   // Fundorte von außen (Reiter „Inschriften“): [{n, lon, lat}] – vorhandener Ort bei fast gleicher Lage, sonst neuer Punkt „Fundort“
   // sites: [{ n, lon, lat, texts?: [{ id, sig, title }] }]; onText(id): Klick auf einen Text in der Ortsinfo (zeigt ihn im aufrufenden Reiter)
   window.__mapOpenSites = (label, sites, onText) => {
-    if (!BM || !sites || !sites.length) return 0; const siteNames={}, siteTexts={}; const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), m = new Map();
+    if (!BM || !sites || !sites.length) return 0; mapPush(); const siteNames={}, siteTexts={}; const km = (a, b) => Math.hypot((a[0] - b[0]) * 95, (a[1] - b[1]) * 111), m = new Map();
     for (const s of sites) {
       let i = BM.places.findIndex(p => km([p[2], p[3]], [s.lon, s.lat]) < 1.5);
       if (i < 0) { i = BM.places.push([s.n, 'Fundort', s.lon, s.lat, [], '', []]) - 1; MP.byBook = null; MP.byChap = null; }
@@ -688,7 +695,8 @@ window.LibraryMap = (() => {
   if (BM) {
     if (!BB) host.$('#mapBordL').hidden = true;
     try { host.$('#mapBord').checked = localStorage.getItem('mapBord') === '1'; } catch { /* egal */ }
-    host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapOpen(); };
+    host.$('#mapBtn').onclick = () => { if (!host.$('#mapPanel').hidden) { host.$('#mapPanel').hidden = true; return; } mapHistClear(); MP.jer = false; mapJerBtn(); mapOpen(); };
+    host.$('#mapBack')?.addEventListener('click', mapBack); mapBackBtn();
     host.$('#mapClose').onclick = () => { host.$('#mapPanel').hidden = true; };
     host.$('#mapAll').onchange = () => { mapDraw(); mapInfo(); };
     const perPaint = () => host.$$('#mapPer button').forEach(b => { b.classList.toggle('on', MPER.has(b.dataset.p)); b.style.setProperty('--pc', MPCOL[b.dataset.p]); });

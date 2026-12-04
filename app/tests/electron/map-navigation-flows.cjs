@@ -16,7 +16,12 @@ module.exports=async({win,js,waitFor})=>{
   await waitFor("window.__MP?.ok",'Kartenrelief');
   await js("window.__mapOpenFor('Nehemiah','3','Nehemiah 3')");
   await waitFor("window.__MP.cur.length>5",'Jerusalem mit Ortsmarkern');
+  // Hineinzoomen öffnet Jerusalem nicht; nur der Knopf
+  await js(`(()=>{const cv=document.querySelector('#mapCv'),b=cv.getBoundingClientRect(),P=window.__MP;for(let i=0;i<400;i++)cv.dispatchEvent(new WheelEvent('wheel',{cancelable:true,deltaY:-2,ctrlKey:true,clientX:(b.left+b.right)/2,clientY:(b.top+b.bottom)/2}));})()`);
+  await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
+  assert(!(await js("window.__MP.jer")) && await js("document.querySelector('#mapJer').hidden"),'Zoom allein öffnet die Jerusalem-Karte nicht');
   await js("document.querySelector('#mapJerB').click()");
+  assert(await js("window.__MP.jer===true && !document.querySelector('#mapBack').disabled"),'Jerusalem-Knopf öffnet die Detailkarte, Zurück ist möglich');
   await waitFor("window.__mapPerf.pathDraws>0",'Jerusalem mit geladenen Vektorebenen');
   await js("new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))");
   // Turn the historical overlay off as well: buildings and small streets must use the cached paths.
@@ -46,6 +51,9 @@ module.exports=async({win,js,waitFor})=>{
   await js("new Promise(r=>requestAnimationFrame(r))");
   assert(warmed>=cached);assert.equal(await js('window.__mapPerf.vertices'),warmed,'Returning to a warm viewport reuses source geometry');
   await win.webContents.capturePage().then(i=>fs.writeFileSync('/tmp/safran-map-navigation.png',i.toPNG()));
+  // Zurück: aus Jerusalem zur vorigen Ansicht (Nehemia 3)
+  await js("document.querySelector('#mapBack').click()");
+  assert(await js("window.__MP.jer===false && window.__MP.over?.label==='Nehemiah 3' && document.querySelector('#mapJer').hidden"),'Zurück verlässt Jerusalem');
   console.log('Electron: Kartenzoom und Verschieben bündeln alle Eingaben pro Frame; Jerusalem-Geometrie wird wiederverwendet.',await js('JSON.stringify(window.__mapPerf)'));
  }finally{
   await js("window.__mapPerfRestore?.();document.querySelector('#mapClose').click()");
