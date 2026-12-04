@@ -1269,6 +1269,7 @@ html.split #formsPanel { right: var(--p2w); }
 #fmHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 10px; }
 #fmHead .fmLem { font-family: "HeDict", var(--he-font); font-size: 34px; line-height: 1.25; }
 #fmHead .fmGloss { font-size: 18px; font-weight: 600; }
+#fmHead .fmUsual { font-size: 15px; margin-left: .4em; cursor: help; }
 #fmHead .fmCnt { order: 2; color: var(--muted); flex: 1 1 auto; font-size: 13px; }
 #fmHead .fmHomonyms { flex-basis: 100%; margin-inline: 0; }
 #fmHead .wcScope { order: 4; }

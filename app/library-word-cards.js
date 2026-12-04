@@ -26,6 +26,8 @@ window.LibraryWordCards = (() => {
     await corpora.attach({head,greek,only:true,mishnahMorph:mishnah?.morph,loadTanach:mishnah?()=>tanachComparison(head):null,restore:rest?.corpus||(mishnah?{scope:'Mishnah',edition:mishnah.edition}:null)},()=>token===wcToken);
     if(token===wcToken)fmShowTab(tab);
   }
+  // Wie die deutschen Übersetzer das Wort meist wiedergeben (lemma-de.js, nur wo die maschinelle Kurzbedeutung dort kaum vorkommt)
+  const usualDe = lemma => { const x = I18N.lang === 'de' && window.LEMMA_DE && window.LEMMA_DE[lemma]; return x ? `<span class="fmUsual muted" title="${host.esc(`Häufigste Wiedergabe bei Zunz, Philippson und Breuer: ${x[1]} von ${x[2]} Belegen. Die Kurzbedeutung davor ist maschinell aus dem englischen Lexikon (BDB) übersetzt.`)}">· meist übersetzt: ${host.esc(x[0])}</span>` : ''; };
   async function tanachComparison(head){
     const [D,lemmas]=await Promise.all([loadForms(),lazyScript('oshb-lemmas.js',()=>window.OSHB_LEMMAS)]);
     const spelling=window.WordCardCorpora.fold(head);
@@ -237,7 +239,8 @@ window.LibraryWordCards = (() => {
     const token = ++wcToken;
     fmRest = rest ? { h: rest, token } : null;
     p.hidden = false; fmCur = null; fmTrData = null; fmShowTab(tab || 'card');
-    host.$('#fmHead').innerHTML = lem ? `<span class="fmLem" dir="rtl" lang="he">${host.esc(lem[0])}</span><span class="fmGloss">${host.esc(I18N.lang === 'de' && lem[2] ? lem[2] : lem[1])}</span>` : '';
+    host.$('#fmHead').innerHTML = lem ? `<span class="fmLem" dir="rtl" lang="he">${host.esc(lem[0])}</span><span class="fmGloss">${host.esc(I18N.lang === 'de' && lem[2] ? lem[2] : lem[1])}</span>${usualDe(lemma)}` : '';
+    if (!window.LEMMA_DE && I18N.lang === 'de') lazyScript('lemma-de.js', () => window.LEMMA_DE).then(() => { const g = host.$('#fmHead .fmGloss'); if (g && fmCur && fmCur.lemma === lemma && !host.$('#fmHead .fmUsual')) g.insertAdjacentHTML('afterend', usualDe(lemma)); }).catch(() => {});
     body.innerHTML = card.innerHTML = `<p class="muted">${host.esc(I18N.t('Lädt …'))}</p>`;
     let D = null;
     try { D = await loadForms(); } catch { /* unten gemeldet */ }
