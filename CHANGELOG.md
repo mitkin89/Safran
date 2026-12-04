@@ -1,5 +1,11 @@
 # Changelog
 
+### New in 2.9.1
+
+- Accept Sefaria downloads whose edition title differs from the catalogue only by colons, quotes or parentheses; book, language and wording are still checked.
+- Store the number 0 used for empty segments in some exports as empty text, keeping the numbering.
+- Add an x86_64 RPM package for Fedora and openSUSE to the release build.
+
 ### New in 2.9.0
 
 - Add an ANET panel with Ancient Near Eastern parallels from The Context of Scripture I–IV and German locations in TUAT/TUAT.NF: searchable catalogue (names, periods, spelling variants), datings, persons, deities and subject keywords from the volumes’ introductions and indexes, findspots on the map and links to freely readable editions. Protected translations are not included.

@@ -1,6 +1,6 @@
 {
   "name": "safran",
-  "version": "2.9.0",
+  "version": "2.9.1",
   "description": "Safran – Sefaria-Texte offline lesen, durchsuchen, herunterladen und eigene Texte für den Upload prüfen",
   "license": "MIT",
   "main": "main.js",
