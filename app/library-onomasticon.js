@@ -84,13 +84,13 @@ function create(host) {
   // Block für die ANET-Leiste: alle Personennamen eines Kapitels bzw. Verses (lemmas: [[head, gloss, Anzeige], …]) mit Belegen
   // m: Suchfilter der Leiste (Text → bool) oder null
   const itemHay = x => [x.name, x.type, t(TYPE[x.type] || x.type), x.site, x.unit, t(UNIT[x.unit] || x.unit), x.bib, dahpnGloss(x.name), ...(x.rich || []).flatMap(e => [e.who, 'Richelle'])].join(' ');
-  async function block(lemmas, m) {
+  async function block(lemmas, m, openAll) {
     if (!lemmas.some(l => isPerson(l[1]))) return null;
     try { await load(); await Promise.all([loadR().catch(() => null), loadD().catch(() => null)]); } catch { return null; }
     const names = []; const seen = new Set();
     for (const [head, gloss, shown] of lemmas) { const c = cons(head); if (seen.has(c)) continue; seen.add(c); let its = items(head, gloss); if (!its) continue;
       if (m && !m([head, c, shown, dahpnGloss(c)].join(' '))) its = its.filter(x => m(itemHay(x)));
-      if (its.length) names.push({ head, shown, its, open: !!m }); }
+      if (its.length) names.push({ head, shown, its, open: !!m || !!openAll }); }
     if (!names.length) return null;
     const all = names.flatMap(x => x.its), el = document.createElement('div'); el.className = 'onomaSec anOnoma';
     el.innerHTML = `<h4 class="tuHead">${esc(t('Namen auf Fundstücken'))} <small class="muted">${srcLink()} · ${esc(t('{} Namen · {} Belege', names.length, all.length))}</small>`

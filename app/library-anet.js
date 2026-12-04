@@ -232,7 +232,16 @@ function create(host) {
       const cosHit = exact.length ? [] : Object.keys(data().docs).filter(c => !inTuat.has(c) && revIndex().has(c) && fold(cosHay(c)).includes(qf));
       const n = hit.length + cosHit.length;
       const sig = ++onomaSig, m = matcher(qCat);
-      if (window.LibraryOnomasticon && m) { onoma ||= window.LibraryOnomasticon.create(host); onoma.richelleSearch(m).then(el => { if (el && sig === onomaSig && catalog && body.isConnected) { body.querySelector('.anRichCat')?.remove(); const first = body.querySelector('.anSum'); first ? first.after(el) : body.prepend(el); } }); }
+      if (window.LibraryOnomasticon && m) {
+        onoma ||= window.LibraryOnomasticon.create(host);
+        const ok = () => sig === onomaSig && catalog && body.isConnected, after = () => body.querySelector('.anRichCat') || body.querySelector('.anSum');
+        const put = (el, cls) => { body.querySelector('.' + cls)?.remove(); const a = after(); a ? a.after(el) : body.prepend(el); };
+        // Richelle, dann Personennamen auf Fundstücken (Suche nach Name, Bedeutung oder Konsonanten)
+        onoma.richelleSearch(m).then(el => { if (el && ok()) put(el, 'anRichCat'); }).then(() => lemmasLoaded()).then(LEM => {
+          if (!ok() || !LEM) return; const lemmas = Object.values(LEM).filter(l => m([l[0].replace(/[\u0591-\u05C7]/g, ''), l[1], l[2]].join(' '))).map(l => [l[0], l[1], I18N.lang === 'de' && l[2] ? l[2] : l[1]]);
+          return onoma.block(lemmas, null, true);
+        }).then(el => { if (el && ok()) { el.classList.add('anOnomaCat'); body.querySelector('.anOnomaCat')?.remove(); const a = body.querySelector('.anRichCat') || body.querySelector('.anSum'); a ? a.after(el) : body.prepend(el); } }).catch(() => {});
+      }
       body.innerHTML = (nav.length ? backHtml() : '') + `<p class="muted anSum">${esc(I18N.t('{} Texte gefunden', n))}${hit.length > 400 ? ' · ' + esc(I18N.t('die ersten 400')) : ''}</p>` + (n ? hit.slice(0, 400).map(catItem).join('') + cosHit.map(cosItem).join('') : `<p class="muted">${esc(I18N.t('Nichts gefunden.'))}</p>`);
       return;
     }
