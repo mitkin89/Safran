@@ -14,6 +14,15 @@ module.exports=async({win,js,waitFor})=>{
  try{
   await js("if(document.querySelector('#mapPanel').hidden)document.querySelector('#mapBtn').click()");
   await waitFor("window.__MP?.ok",'Kartenrelief');
+  // Ortssuche: „Lachish“ / hebräisch
+  await js("{const q=document.querySelector('#mapQ');q.focus();q.value='lachi';q.dispatchEvent(new Event('input'))}");
+  await waitFor("document.querySelector('#mapQList .mq[data-i]')",'Ortssuche: Treffer');
+  assert(/Lachish/.test(await js("document.querySelector('#mapQList .mq[data-i]').textContent")),'Ortssuche findet Lachisch');
+  await js("document.querySelector('#mapQ').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))");
+  await waitFor("window.__MP.sel>=0 && /Lachish/.test(document.querySelector('#mapInfo h4')?.textContent||'')",'Ortssuche zeigt den Ort');
+  assert(await js("window.__mapQFind('לכיש').length>0"),'Suche auf Hebräisch');
+  await waitFor("window.OSHB_LEMMAS",'Lemmata für deutsche Ortsnamen');
+  for (const q of ['Lachisch','Sichem','Beerscheba']) assert(await js(`window.__mapQFind(${JSON.stringify(q)}).length>0`),'deutscher Ortsname: '+q);
   await js("window.__mapOpenFor('Nehemiah','3','Nehemiah 3')");
   await waitFor("window.__MP.cur.length>5",'Jerusalem mit Ortsmarkern');
   // Hineinzoomen öffnet Jerusalem nicht; nur der Knopf

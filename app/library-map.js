@@ -687,6 +687,48 @@ window.LibraryMap = (() => {
   };
   window.__mapOpenKey = (title, key, label) => { const bi = BM.books.indexOf(title), m = new Map(); BM.places.forEach((p, i) => p[4].forEach(e => { if (e[0] === bi && String(e[1]) === String(key)) { if (!m.has(i)) m.set(i, []); m.get(i).push(e[2]); } })); const list = [...m].map(([i, vs]) => ({ i, vs })); if (!list.length) return 0; MP.over = { label: label || title, list }; mapOpen(); MP.over = { label: label || title, list }; MP.cur = list; MP.sel = -1; MP.grp = null; MP.vsel = null; host.$('#mapOl').hidden = false; requestAnimationFrame(() => { mapFit(); mapInfo(); mapDraw(); }); return list.length; };
   // Alle Fundorte der ANET-Texte bzw. der Inschriften (Knöpfe 🏛 / 🪨 im Kopf der Karte)
+  // ===== Ortssuche im Kartenkopf: Name, hebräisch (ohne Punktierung), weitere Namen =====
+  const mqFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').replace(/[ʾʿ'’`]/g, '').toLowerCase().replace(/sch/g, 'sh');
+  let mqKeys = null, mqHits = [], mqAct = 0;
+  function mapQFind(q) {
+    if (!BM) return []; const f = mqFold(q).trim(); if (!f) return [];
+    // deutsche Namen über das hebräische Lemma (OSHB: Konsonanten gleich, Eigenname), z. B. לכיש → Lachisch
+    const LEM = window.OSHB_LEMMAS; if (mqKeys && LEM && !mqKeys.de) mqKeys = null;
+    if (!mqKeys) {
+      const cons = x => String(x || '').replace(/[^\u05d0-\u05ea]/g, ''), de = new Map();
+      if (LEM) for (const l of Object.values(LEM)) if (l[2] && /^[A-ZÄÖÜ]/.test(l[1] || '')) { const c = cons(l[0]); if (c) de.set(c, (de.has(c) ? de.get(c) + ' ' : '') + l[2]); }
+      mqKeys = BM.places.map(p => [mqFold(p[0]), mqFold(mapHe(p)), mqFold(p[9]) + ' ' + mqFold(String(mapHe(p)).split(/[,;/ ]+/).map(h => de.get(cons(h)) || '').join(' '))]); mqKeys.de = !!LEM;
+    }
+    const out = [];
+    BM.places.forEach((p, i) => { const k = mqKeys[i]; if (!k) return; const r = k[0].startsWith(f) ? 0 : k[1].startsWith(f) ? 1 : k[0].includes(f) ? 2 : (k[2].includes(f) || k[1].includes(f)) ? 3 : -1; if (r >= 0) out.push([r, -(p[4] || []).length, i]); });
+    return out.sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 15).map(x => x[2]);
+  }
+  function mapQShow() {
+    if (!window.OSHB_LEMMAS && !mapQShow.ld) { mapQShow.ld = 1; const sc = document.createElement('script'); sc.src = 'oshb-lemmas.js'; sc.onload = () => { if (host.$('#mapQ').value.trim()) mapQShow(); }; document.head.appendChild(sc); }
+    const box = host.$('#mapQList'), q = host.$('#mapQ').value; mqHits = mapQFind(q); mqAct = 0;
+    if (!q.trim()) { box.hidden = true; return; }
+    box.innerHTML = mqHits.length ? mqHits.map((i, k) => { const p = BM.places[i], n = (p[4] || []).length; return `<div class="mq${k === mqAct ? ' act' : ''}" data-i="${i}">${host.esc(p[0])}${mapHe(p) ? ` <span class="he" dir="rtl">${host.esc(mapHe(p))}</span>` : ''} <small class="muted">${host.esc(mapTypeT(p[1]))}${n ? ' · ' + n + ' ' + host.esc(I18N.t(n === 1 ? 'Stelle' : 'Stellen')) : ''}${p[9] ? ' · ' + host.esc(String(p[9]).slice(0, 60)) : ''}</small></div>`; }).join('') : `<div class="mq muted">${host.esc(I18N.t('Kein Ort gefunden.'))}</div>`;
+    box.hidden = false;
+  }
+  // Ort zeigen: liegt er unter den gezeigten Orten, nur auswählen; sonst allein zeigen (← führt zurück)
+  function mapQGo(i) {
+    if (i == null || i < 0) return; host.$('#mapQList').hidden = true; host.$('#mapQ').blur();
+    if (host.$('#mapPanel').hidden) mapOpen();
+    mapPush();
+    if (!MP.cur.some(c => c.i === i)) { MP.over = { label: BM.places[i][0], list: [{ i, vs: [] }] }; MP.cur = MP.over.list; MP.vsel = null; MP.grp = null; }
+    mapSelect(i, true); mapDraw(); mapInfo();
+  }
+  host.$('#mapQ')?.addEventListener('input', mapQShow);
+  host.$('#mapQ')?.addEventListener('focus', () => { if (host.$('#mapQ').value.trim()) mapQShow(); });
+  host.$('#mapQ')?.addEventListener('keydown', e => {
+    const box = host.$('#mapQList'), rows = [...box.querySelectorAll('.mq[data-i]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!rows.length) return; e.preventDefault(); mqAct = (mqAct + (e.key === 'ArrowDown' ? 1 : rows.length - 1)) % rows.length; rows.forEach((r, k) => r.classList.toggle('act', k === mqAct)); rows[mqAct].scrollIntoView({ block: 'nearest' }); }
+    else if (e.key === 'Enter') { e.preventDefault(); mapQGo(mqHits[mqAct]); }
+    else if (e.key === 'Escape') { box.hidden = true; }
+  });
+  host.$('#mapQList')?.addEventListener('mousedown', e => { const r = e.target.closest('.mq[data-i]'); if (r) { e.preventDefault(); mapQGo(+r.dataset.i); } });
+  host.$('#mapQ')?.addEventListener('blur', () => setTimeout(() => { host.$('#mapQList').hidden = true; }, 150));
+  window.__mapQFind = mapQFind;
   host.$('#mapAnetAll')?.addEventListener('click', () => window.__anetMapAll?.());
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;

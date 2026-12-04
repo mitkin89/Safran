@@ -3638,3 +3638,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .dahpnSec .dahpnDist > summary { cursor: pointer; color: var(--muted, #888); }
 /* Kartenkopf: gewählte Auswahl (alle ANET- bzw. Inschriften-Fundorte, Jerusalem) hervorheben */
 #mapAnetAll.on, #mapInscrAll.on, #mapJerB.on { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 35%, transparent); }
+/* Ortssuche im Kartenkopf */
+#mapQBox { position: relative; margin-left: 10px; }
+#mapQ { width: 160px; font-size: 12px; }
+#mapQList { position: absolute; top: 100%; left: 0; z-index: 50; min-width: 300px; max-width: 460px; max-height: 340px; overflow: auto; margin-top: 4px; background: var(--panel, var(--bg)); border: 1px solid var(--line, #8884); border-radius: 8px; box-shadow: 0 6px 20px #0004; padding: 4px 0; }
+#mapQList .mq { padding: 5px 10px; cursor: pointer; font-size: 13px; line-height: 1.35; }
+#mapQList .mq.act, #mapQList .mq[data-i]:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
+#mapQList .mq .he { margin-left: 4px; }
