@@ -63,6 +63,9 @@ vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('  function dictCardButt
 
     // Der tatsächliche Wortkarten-Abschnitt lädt denselben Artikel zurück.
     ctx.fmCur = { lem: ['λόγος', 'word'], greek: true }; ctx.wcToken = 1; ctx.dictToken = -1; ctx.fmTab = 'card';
+    // wcDicts fragt den Wörterbuchumfang (Mischna-Korpus oder Karte) über dictionaryScope ab
+    if (!ctx.corpora) ctx.corpora = {}; if (!ctx.corpora.snapshot) ctx.corpora.snapshot = () => null;
+    vm.runInContext(part('  function dictionaryScope(){', '  let dictToken;'), ctx);
     vm.runInContext(part('  async function wcDicts(token)', '  // Septuaginta: häufigste griechische Lemmata'), ctx);
     await ctx.wcDicts(1);
     assert($('#wcDict').innerHTML.includes('Liddell&amp;Scott') && $('#wcDict').innerHTML.includes('reckoning'));

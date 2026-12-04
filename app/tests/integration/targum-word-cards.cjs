@@ -66,12 +66,15 @@ Object.assign(ctx, { $, $$: () => [], esc: s => String(s).replace(/&/g, '&amp;')
   fmBook: s => s, closeForms() {}, openForms() { throw new Error('Keine hebräische Karte für Levy-Targum!'); },
 });
 vm.runInContext(part('  let targumFormsP =', '  // Belegstellen als Zeilen'), ctx);
+// wcDicts fragt den Wörterbuchumfang (Mischna-Korpus oder Karte) über dictionaryScope ab
+if (!ctx.corpora) ctx.corpora = {}; if (!ctx.corpora.snapshot) ctx.corpora.snapshot = () => null;
+vm.runInContext(part('  function dictionaryScope(){', '  let dictToken;'), ctx);
 vm.runInContext(part('  async function wcDicts(token)', '  // Septuaginta: häufigste griechische Lemmata'), ctx);
 vm.runInContext(part('  let lemByCons = null;', '  // Eigene Wörterbuchinstanz'), ctx);
 const dictionaryUI = fs.readFileSync(path.join(repoRoot, 'library-dictionary.js'), 'utf8');
 // The real factory receives this optional host callback even when absent.
 ctx.beforeLookup = undefined; ctx.beforeCard = undefined;
-ctx.corpora = { reset() {}, restore() {} };
+ctx.corpora = { reset() {}, restore() {}, snapshot: () => null };
 ctx.getSelection = () => ctx.dictSel; ctx.getSource = () => ctx.dictSrc;
 ctx.lsGet = () => []; ctx.lsSet = () => {};
 vm.runInContext(dictionaryUI.slice(dictionaryUI.indexOf('    let dictSedraId='), dictionaryUI.indexOf('    let dictOnly =')), ctx);
