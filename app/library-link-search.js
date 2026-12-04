@@ -59,13 +59,38 @@ window.LibraryLinkSearch = (() => {
       const source = $('#lkSrc').value.trim(), target = $('#lkTgt').value.trim(), targets = selectedTitles ? selectedTitles() : [], id = ++busy;
       if (!source && !target && !targets.length) { $('#lkSInfo').textContent = t('Bitte eine Quelle oder ein Ziel angeben.'); return; }
       $('#lkSInfo').textContent = t('Suche …'); $('#sOut').replaceChildren();
-      const r = await LK.search({ source, target, targets });
+      xrefRows = await xrefSearch(source, target);
+      const r = await LK.search({ source, target, targets }).catch(e => ({ error: String(e) }));
       if (id !== busy) return;
+      if (xrefRows.length && (r.error || !(r.links.total + r.dict.total))) { $('#lkSInfo').textContent = `${xrefRows.length} ${t('Verweise auf Umwelttexte und Inschriften')}`; $('#sOut').innerHTML = xrefHtml(); return; }
       if (r.error) { $('#lkSInfo').textContent = r.error; return; }
       const n = r.links.total + r.dict.total;
       $('#lkSInfo').textContent = n ? (r.dict.total ? `${r.links.total} ${t('Verlinkungen in Büchern')} · ${r.dict.total} ${t('in Wörterbuchartikeln')}` : `${n} ${t('Verlinkungen')}`) + (r.links.total > r.links.rows.length || r.dict.total > r.dict.rows.length ? ' · ' + t('angezeigt') + ': ' + (r.links.rows.length + r.dict.rows.length) + ' ' + t('(je Quelle höchstens 500)') : '') : t('Keine Verlinkungen gefunden.');
       rawRows = r.links.rows; dictRows = r.dict.rows; fixedBook = target ? bookOf(target) : ''; order = order || 'src'; facet = ''; lastHead = '';
       build(id);
+    }
+    // Umwelttexte und Inschriften (gemeinsames Verweismodell, xref-registry.js):
+    // Ziel = Stelle („II Kings 3:4“) -> COS/TUAT/Inschriften dazu; Quelle = „COS 2.23“, „TUAT T0223“, „CIIP 2“ -> alle Stellen dazu
+    let xrefRows = [];
+    const XSRC = /^(?:(COS)\s*(\d+\.\d+[A-Z]?)|(TUAT)\s*(T\d{4})|((?:CIIP|IJO|JIGRE|CPJ|JIWE)\b.*))$/i;
+    async function xrefSearch(source, target) {
+      const X = window.Xref; if (!X || !window.loadScript) return [];
+      const need = async () => { await Promise.all([window.loadScript('anet-data.js', () => window.ANET_DATA), window.loadScript('tuat-data.js', () => window.TUAT_DATA), window.loadScript('inscr-data.js', () => window.INSCR_DATA), window.loadScript('inscr-sources.js', () => window.INSCR_SOURCES)]).catch(() => {}); };
+      const m = source.match(XSRC);
+      if (m && !target) { await need(); const tg = m[1] ? 'cos:' + m[2].toUpperCase().replace(/^(\d+\.\d+)([A-Z])?$/, (_, a, b) => a + (b || '')) : m[3] ? 'tuat:' + m[4].toUpperCase() : 'inscr:' + m[5].trim();
+        return X.reverse(tg).map(b => ({ back: true, target: tg, ref: b.ref || (b.title + ' ' + b.chap + (b.v1 ? ':' + b.v1 + (b.v2 && b.v2 !== b.v1 ? '-' + b.v2 : '') : '')), proof: b.proof || '' })); }
+      if (!target || source) return [];
+      const sp = window.Refs.splitRef(target), p = sp.tail ? window.Refs.parseTail(sp.tail) : null; if (!p) return [];
+      const book = (window.Refs.canonBook && window.Refs.canonBook(sp.book)) || sp.book;
+      await need();
+      return X.query(null, book, p.chap, p.v1 || null).filter(r => /^(cos|tuat|inscr):/.test(r.target)).map(r => ({ back: false, target: r.target, ref: book + ' ' + r.from.chap + (r.from.v1 ? ':' + r.from.v1 : ''), proof: r.proof }));
+    }
+    function xrefHtml() {
+      if (!xrefRows.length) return '';
+      const X = window.Xref, seen = new Set(), rows = xrefRows.filter(r => { const k = r.target + '|' + r.ref; return !seen.has(k) && seen.add(k); });
+      return `<h4 class="lkH">${esc(t('Umwelttexte und Inschriften'))} <small class="muted">(${rows.length})</small></h4>` + rows.map(r => `<div class="lkRow">` +
+        (r.back ? `<a class="lkRef" data-ref="${esc(r.ref)}">${esc(r.ref)}</a>` : `<a class="lkXref" data-xref="${esc(r.target)}" title="${esc(t('Im Reiter zeigen'))}">${esc(X.label(r.target))}</a> <span class="muted">${esc(r.ref)}</span>`) +
+        ` <small class="muted">${esc(r.proof)}</small></div>`).join('');
     }
     // Ansicht aus den Treffern bauen: Reihenfolge (nach Quelle / nach Ziel), Filter-Chips (Zielbuch bzw. Kapitel), Karten
     const bookOf = ref => { const m = String(ref).match(/^(.*?)\s+\d[\w:.-]*$/); return m ? m[1] : String(ref); };
@@ -90,7 +115,7 @@ window.LibraryLinkSearch = (() => {
       const short = c => fixedBook && c.startsWith(fixedBook + ' ') ? c.slice(fixedBook.length + 1) : c;
       const chips = fc.list.length > 1 ? `<div class="lkChips">${fc.list.map(([k, c]) => `<button type="button" class="lkChip${facet === k ? ' on' : ''}" data-facet="${esc(k)}" title="${esc(fc.kind === 'chap' ? t('Nur Verweise auf') + ' ' + k + ' (' + c + ')' : t('Nur Verweise auf') + ' ' + k + ' (' + c + ')')}">${esc(fc.kind === 'chap' ? short(k) : k)} <small>${c}</small></button>`).join('')}${facet ? `<button type="button" class="lkChip" data-facet="" title="${esc(t('Filter aufheben'))}">✕ ${esc(t('alle'))}</button>` : ''}</div>` : '';
       const tools = rawRows.length > 1 ? `<div class="lkTools"><span class="muted">${esc(t('Ordnen'))}:</span> <button type="button" class="lkOrd${order === 'src' ? ' on' : ''}" data-ord="src" title="${esc(t('Eine Karte je Stelle der Quelle, in der Reihenfolge der Quelle'))}">${esc(t('nach Quelle'))}</button><button type="button" class="lkOrd${order === 'tgt' ? ' on' : ''}" data-ord="tgt" title="${esc(t('Nach der Zielstelle ordnen, mit Kapitelüberschriften'))}">${esc(t('nach Ziel'))}</button>${order === 'src' && rowsAll.length < rows.length ? ` <span class="muted">· ${rowsAll.length} ${esc(t('Stellen'))}</span>` : ''}<span class="lkGap"></span><span class="muted">${esc(t('Zieltext'))}:</span> ${[['he', 'hebr.'], ['de', 'dt.'], ['off', 'aus']].map(([k, l]) => `<button type="button" class="lkOrd${tgtLang === k ? ' on' : ''}" data-lang="${k}" title="${esc(t({ he: 'Zieltext hebräisch zeigen', de: 'Zieltext deutsch zeigen (wenn vorhanden)', off: 'Zieltext ausblenden' }[k]))}">${esc(t(l))}</button>`).join('')} <button type="button" class="lkOrd" data-copy="1" title="${esc(t('Quelle, Ziel und Kategorie als Tabelle (TSV) in die Zwischenablage'))}">${esc(t('Liste kopieren'))}</button> <button type="button" class="lkOrd" data-fs="-1" title="${esc(t('Schrift kleiner'))}">A−</button><button type="button" class="lkOrd" data-fs="1" title="${esc(t('Schrift größer'))}">A+</button></div>` : '';
-      $('#sOut').innerHTML = chips + tools + '<div id="lkList"></div><div id="lkMore" class="muted" hidden></div>' + (dictRows.length && !facet ? `<h4 class="lkH">${esc(t('Wörterbuchartikel'))} <small class="muted">(${dictRows.length})</small></h4><div id="lkDList"></div><button type="button" id="lkDMore" hidden></button>` : '');
+      $('#sOut').innerHTML = (facet ? '' : xrefHtml()) + chips + tools + '<div id="lkList"></div><div id="lkMore" class="muted" hidden></div>' + (dictRows.length && !facet ? `<h4 class="lkH">${esc(t('Wörterbuchartikel'))} <small class="muted">(${dictRows.length})</small></h4><div id="lkDList"></div><button type="button" id="lkDMore" hidden></button>` : '');
       dGroups = []; { const at = new Map(); for (const d of dictRows) { const key = d.dictId + ':' + d.k; let g = at.get(key); if (!g) { g = { dictId: d.dictId, dict: d.dict, k: d.k, head: d.head, to: [] }; at.set(key, g); dGroups.push(g); } if (!g.to.includes(d.ref)) g.to.push(d.ref); } } dShown = 0;
       if (dGroups.length && !facet) moreDict(id);
       $('#sOut').dataset.lkShort = fixedBook;
@@ -167,6 +192,7 @@ window.LibraryLinkSearch = (() => {
       if (mt) { e.preventDefault(); const g = rowsAll[+mt.dataset.i]; if (!g) return; g.all = true; const h = mt.closest('.lkHead'); const extra = g.to.slice(CAP).map((x, k) => `<a class="lkRef" data-ref="${esc(x.other)}" title="${esc(t('Ziel öffnen') + ': ' + x.other)}">${esc(label(x, g, k + CAP))}</a>`).join(' · '); mt.insertAdjacentHTML('beforebegin', ' · ' + extra); mt.remove(); void h; return; }
       const ob = e.target.closest('.lkOpen');
       if (ob) { e.preventDefault(); const to = ob.dataset.to.split('|'); Promise.resolve(jumpTo(ob.dataset.ref.replace(/-.*$/, ''), true)).then(() => setTimeout(() => flash(ob.dataset.ref, to), 300)); return; }
+      const xa = e.target.closest('a.lkXref'); if (xa) { e.preventDefault(); window.Xref?.show(xa.dataset.xref); return; }
       const a = e.target.closest('a.lkRef, a.lkDict'); if (!a) return;
       e.preventDefault();
       if (a.classList.contains('lkDict')) { openDict(a.dataset.q, a.dataset.did ? { id: a.dataset.did, name: a.dataset.dn || a.title || '' } : null); return; }
