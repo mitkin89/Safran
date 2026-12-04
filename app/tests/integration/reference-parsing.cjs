@@ -77,3 +77,16 @@ console.log('refs ok');
   a(/<abbr class="gab" data-t="vergleiche">vgl\.<\/abbr>/.test(m)); a(/data-t="status constructus">cstr\./.test(m)); a(/data-t="folgende">f\./.test(m)); a(/data-t="Vers">V\./.test(m));
   a(/data-t="Psalmen">Ps<\/abbr> 37/.test(m)); a(!/>Ps<\/abbr><\/a>/.test(m)); a(!/>Am<\/abbr>/.test(m)); a(!/data-t="Elohist"/.test(m)); a(/>Ges\. §<\/abbr>/.test(m)); a(/>Meyer, EdJ<\/abbr>/.test(m));
   a(G.mark('<b>x</b>') === '<b>x</b>'); console.log('Gesenius-Abkürzungen ok'); }
+// Gemeinsamer Stellen-Zerleger: links.js (Main) und refs.js (Oberfläche) sind dieselben Funktionen
+{
+  const R = require('../../refs.js'), L = require('../../links.js'), a = require('assert');
+  a.strictEqual(L.parseTail, R.parseTail); a.strictEqual(L.splitRef, R.splitRef);
+  a.deepStrictEqual(R.parseTail('1:3-5'), { chap: '1', v1: 3, v2: 5 });
+  a.deepStrictEqual(R.parseTail('2a:3'), { chap: '2a', v1: 3, v2: 3 });
+  a.strictEqual(R.parseTail('1:1-6:1').v2, Infinity);
+  a.deepStrictEqual(R.splitRef('Mishnah Peah 6:6'), { book: 'Mishnah Peah', tail: '6:6' });
+  a.strictEqual(R.splitRef('Bereishit Rabbah 1:1').book, 'Bereshit Rabbah');
+  a.ok(R.overlapRange(R.parseTail('1:3-5'), R.parseTail('1:5'))); a.ok(!R.overlapRange(R.parseTail('1:3-5'), R.parseTail('1:6')));
+  a.strictEqual(R.bookOf('Shabbat 2a:1-3b'), 'Shabbat'); a.strictEqual(R.bookOf('Tosefta Berakhot (Lieberman) 1:1'), 'Tosefta Berakhot (Lieberman)');
+  console.log('Stellen-Zerleger gemeinsam: ok');
+}

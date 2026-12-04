@@ -216,7 +216,7 @@ window.LibraryLinks = (() => {
   }, true);
   host.$('#lkFilter').addEventListener('input', () => renderLinkPanel());
   const localTitles = () => new Set(host.groups.map(g => g.title));
-  const splitOther = ref => { const m = String(ref).match(/^(.*?)\s+\d+[ab]?(?::\d+)*(?:-.*)?$/i); return m ? m[1] : ref; };
+  const splitOther = ref => window.Refs.bookOf(ref); // gemeinsamer Stellen-Zerleger (refs.js)
   // Reihenfolge wie in der Bibliotheksliste links: Kategorien und Buchtitel in derselben Sortierung
   const catCmp = (x, y, parent) => x === y ? 0 : (SefOrder.sortCats([x, y], parent)[0] === x ? -1 : 1);
   const titleCmp = (x, y) => x === y ? 0 : (SefOrder.sortTitles([x, y], t => t)[0] === x ? -1 : 1);

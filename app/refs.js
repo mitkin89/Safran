@@ -105,6 +105,35 @@ function parseMulti(q, bestGroup, defaultBook) {
   }
   return multi ? { units, bad } : null;
 }
-const api = { normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
+// "Genesis 1:5-7" -> { chap: '1', v1: 5, v2: 7 } ; "Berakhot 2a:3" -> chap '2a'; Bereich über Kapitel -> v2 = Infinity
+function parseTail(tail) {
+  const m = String(tail).trim().match(/^(\d+[ab]?)(?::(\d+))?(?:(-)(\d+[ab]?)?(?::(\d+))?)?/i);
+  if (!m) return null;
+  const chap = m[1].toLowerCase();
+  if (m[2] == null) return { chap, v1: 0, v2: m[3] ? Infinity : 0 };
+  const v1 = +m[2];
+  let v2 = v1;
+  if (m[3]) {
+    if (m[5] != null) v2 = Infinity;                 // 1:1-6:1
+    else if (m[4] && /^\d+$/.test(m[4])) v2 = +m[4]; // 1:3-5
+  }
+  return { chap, v1, v2 };
+}
+
+// "Mishnah Peah 6:6" -> { book: 'Mishnah Peah', tail: '6:6' }
+// Ältere Sefaria-Schreibungen, die in Themen- und Linkdaten noch vorkommen („Bereishit Rabbah“ statt „Bereshit Rabbah“)
+const BOOK_FIX = { 'Bereishit Rabbah': 'Bereshit Rabbah' };
+function splitRef(ref) {
+  const m = String(ref).trim().match(/^(.*?)\s+(\d+[ab]?(?::\d+)*(?:-\d+[ab]?(?::\d+)*)?)$/i);
+  const r = m ? { book: m[1], tail: m[2] } : { book: String(ref).trim(), tail: '' };
+  if (BOOK_FIX[r.book]) r.book = BOOK_FIX[r.book];
+  return r;
+}
+
+// Überschneiden sich zwei Stellen (aus parseTail)? Fehlt eine Seite, gilt das ganze Kapitel bzw. Buch.
+const overlapRange = (p, q) => !q || !p || (p.chap === q.chap && (!q.v1 || !p.v1 || (p.v1 <= q.v2 && p.v2 >= q.v1)));
+// Nur der Buchtitel einer Stelle („Mishnah Peah 6:6“ -> „Mishnah Peah“); auch bei freieren Bereichen („Shabbat 2a:1-3b“)
+const bookOf = ref => { const r = splitRef(ref); if (r.tail) return r.book; const m = String(ref).match(/^(.*?)\s+\d+[ab]?(?::\d+)*(?:-.*)?$/i); return m ? m[1] : String(ref).trim(); };
+const api = { parseTail, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Refs = api;
 })();

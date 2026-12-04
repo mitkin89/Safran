@@ -9,30 +9,8 @@ const FILES = Array.from({ length: 17 }, (_, i) => `links${i}.csv`);
 const APPROX_MB = 680; // Download-Größe aller Dateien (nur Anzeige)
 const safe = s => String(s || '_').replace(/[\\:*?"<>|\u0000-\u001f\/]/g, '_').replace(/^\.+$/, '_').replace(/[. ]+$/, '').slice(0, 150) || '_';
 
-// "Genesis 1:5-7" -> { chap: '1', v1: 5, v2: 7 } ; "Berakhot 2a:3" -> chap '2a'; Bereich über Kapitel -> v2 = Infinity
-function parseTail(tail) {
-  const m = String(tail).trim().match(/^(\d+[ab]?)(?::(\d+))?(?:(-)(\d+[ab]?)?(?::(\d+))?)?/i);
-  if (!m) return null;
-  const chap = m[1].toLowerCase();
-  if (m[2] == null) return { chap, v1: 0, v2: m[3] ? Infinity : 0 };
-  const v1 = +m[2];
-  let v2 = v1;
-  if (m[3]) {
-    if (m[5] != null) v2 = Infinity;                 // 1:1-6:1
-    else if (m[4] && /^\d+$/.test(m[4])) v2 = +m[4]; // 1:3-5
-  }
-  return { chap, v1, v2 };
-}
-
-// "Mishnah Peah 6:6" -> { book: 'Mishnah Peah', tail: '6:6' }
-// Ältere Sefaria-Schreibungen, die in Themen- und Linkdaten noch vorkommen („Bereishit Rabbah“ statt „Bereshit Rabbah“)
-const BOOK_FIX = { 'Bereishit Rabbah': 'Bereshit Rabbah' };
-function splitRef(ref) {
-  const m = String(ref).trim().match(/^(.*?)\s+(\d+[ab]?(?::\d+)*(?:-\d+[ab]?(?::\d+)*)?)$/i);
-  const r = m ? { book: m[1], tail: m[2] } : { book: String(ref).trim(), tail: '' };
-  if (BOOK_FIX[r.book]) r.book = BOOK_FIX[r.book];
-  return r;
-}
+// Stellenangaben zerlegen: gemeinsam mit der Oberfläche in refs.js (parseTail, splitRef, overlapRange)
+const { parseTail, splitRef, overlapRange: overlap } = require('./refs');
 
 class LinkStore {
   constructor(baseDir, fetchBuffer, opts = {}) {
@@ -176,7 +154,6 @@ class LinkStore {
     const src = String(source || '').trim(), tgRaw = String(target || '').trim();
     if (!src && !tgRaw) return { rows: [], total: 0, byBook: [] };
     const tg = tgRaw ? splitRef(tgRaw) : null, tgBook = tg ? tg.book.toLowerCase() : '', tgP = tg && tg.tail ? parseTail(tg.tail) : null;
-    const overlap = (p, q) => !q || !p || (p.chap === q.chap && (!q.v1 || !p.v1 || (p.v1 <= q.v2 && p.v2 >= q.v1)));
     const hit = other => {
       if (!tg) return true;
       const o = splitRef(other); if (o.book.toLowerCase() !== tgBook) return false;
