@@ -53,7 +53,7 @@ window.MishnahWordCard = (() => {
   const has=(h,i)=>!!h.renderings?.[i];
   const reviewed=state.selected.map(row=>({...row,hits:row.hits.filter(h=>sources.every(i=>has(h,i)))})).filter(row=>row.hits.length);
   const selected=new Set(state.api.unique(state.api.filter(reviewed,'Mishnah',state.translationFilters||{})).map(h=>h.id));
-  const groups=state.api.mishnahRenderings(state.hits.filter(h=>selected.has(h.id)),edition===2?'pair':edition);
+  const bundle=state.bundleRenderings!==false,groups=state.api.mishnahRenderings(state.hits.filter(h=>selected.has(h.id)),edition===2?'pair':edition,bundle);
   const counts=[0,1,2].map(i=>state.hits.filter(h=>i===2?has(h,0)&&has(h,1):has(h,i)).length);
   const tabs=[...editions,t('Ausgaben vergleichen')].map((name,i)=>{
    const portrait=i<2&&state.portraitOf?.(['Hoffmann','Goldschmidt'][i]);
@@ -75,7 +75,7 @@ window.MishnahWordCard = (() => {
   }).join('');
   const more=groups.length>10?`<button type="button" data-m-expand>${esc(state.allRenderings?t('Weniger anzeigen'):I18N.t('alle {} Wiedergaben zeigen',num(groups.length)))}</button>`:'';
   return `<section class="wcSec mhCardTranslations"><h4>${esc(title)}</h4><div class="wcTrTabs">${tabs}</div><p class="muted">${esc(I18N.t('{} von {} Belegen mit wortweise geprüfter Einzelzuordnung',num(counts[edition]),num(state.hits.length)))}</p>
-   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong>${translationGrammar(state,reviewed,esc,t)}
+   <strong>${esc(I18N.t('{} Belege · {} Wiedergaben',num(total),num(groups.length)))}</strong> <button type="button" class="wcSamePick mhBundle" data-m-bundle aria-pressed="${bundle}" title="${esc(t('Formen eines deutschen Worts zusammenfassen (heiratet, geheiratet hat, darf … heiraten → heiraten); ausgeschaltet zählt jeder Wortlaut einzeln'))}">${esc(t(bundle?'nach Grundwort gebündelt':'jeder Wortlaut einzeln'))}</button>${translationGrammar(state,reviewed,esc,t)}
    ${total?`<div class="wcTrBody"><div class="wcTrRingW">${ring}</div><div class="wcTrL">${rows}${more}</div></div>`:''}${reversePanel(state,esc,t)}</section>`;
  }
  function overview(state,formsList,esc,t){

@@ -63,18 +63,42 @@ function create(D,{GM,Forms,Morph}){
   while(a<b&&fn(words[a]))a++;while(b>a&&fn(words[b-1]))b--;
   return a<b?words.slice(a,b).join(' '):words.join(' ');
  }
- function mishnahRenderings(hits,edition){
+ // Bündeln nach deutschem Grundwort: Hilfs- und Modalverben, Pronomen und Partikeln fallen weg, vom Rest zählt das
+ // letzte Inhaltswort; Verbformen werden auf einen Stamm gebracht (heiratet, geheiratet, heirate, heiraten → heirat-).
+ // Substantive (großgeschrieben) bleiben, wie sie sind. Angezeigt wird die häufigste belegte Form des Bündels,
+ // bevorzugt der Infinitiv, wenn er vorkommt; die einzelnen Wortlaute stehen unter „Genauer Wortlaut“.
+ const BUNDLE_SKIP=new Set(('ist sind war waren bin bist sei seien wäre wären werde werdest worden geworden gewesen ward hat habe haben hast hatte hatten hätte hätten habt wird werden wurde wurden würde würden wirst '+
+  'darf dürfen darfst durfte durften dürfe dürfte dürften muss müssen musst musste mussten müsse kann können kannst konnte konnten könne könnte soll sollen sollst sollte sollten will wollen willst wollte wollten mag mögen möchte '+
+  'er sie es ihn ihm ihr ihnen sich man jemand niemand ich du wir mich dich uns euch mir dir sein seine seinen seinem seiner ihre ihren ihrem ihrer '+
+  'nicht kein keine keinen keinem keiner nur noch schon wieder dann da auch so ja nein nun aber doch denn wenn ob dass daß als wie was wer wen wem welche welcher welches '+
+  'der die das den dem des ein eine einen einem einer eines und oder zu zum zur im in an auf von vom bei mit für aus nach über unter vor durch …').split(' '));
+ const verbStem=w=>{let x=w.toLowerCase().replace(/ß/g,'ss');if(x.length>5&&/^ge/.test(x)&&/(t|en)$/.test(x))x=x.slice(2);let y=x.replace(/(eten|etest|etet|ete|est|et|en|st|e|t)$/,'')||x;if(y.length>=4)y=y.replace(/t$/,'');return y.replace(/ss$/,'s');};  // heiratet, heirate, geheiratet, heiraten → heira; sagten, gesagt → sag
+ const bundleKey=core=>{const ws=core.replace(/[.,;:!?·"“”„‚‘’«»()\[\]]/g,' ').split(/\s+/).filter(Boolean),content=ws.filter(w=>!BUNDLE_SKIP.has(w.toLowerCase()));
+  if(!content.length)return core.toLowerCase();const last=content[content.length-1];
+  if(/^[A-ZÄÖÜ]/.test(last)&&content.length===1)return 'N:'+last+'\u0001V:'+verbStem(last);   // groß: Substantiv oder Satzanfang
+  return 'V:'+verbStem(last);};
+ const bundleLabel=(variants)=>{const words=new Map();for(const[v,c]of variants){const ws=v.split(/\s+/).filter(w=>w&&!BUNDLE_SKIP.has(w.toLowerCase())&&w!=='…');const w=ws[ws.length-1];if(w)words.set(w,(words.get(w)||0)+c);}
+  const all=[...words].sort((a,b)=>b[1]-a[1]);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
+  return (inf&&inf[1]*2>=all[0][1]?inf:all[0])[0];};  // Infinitiv, wenn er mindestens halb so oft vorkommt wie die häufigste Form
+ function mishnahRenderings(hits,edition,bundle=false){
   const groups=new Map();
+  // Großgeschriebenes Wort am Satzanfang („Sagt“) zum Verb stellen, wenn dieselbe Form klein als Verb vorkommt
+  const verbs=new Set();if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));if(k.startsWith('V:'))verbs.add(k);}}
+  const resolveKey=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;};
   for(const hit of hits){
    const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
    if(parts.some(part=>!part))continue;
    const labels=parts.map((part,j)=>renderingLabel(part,eds[j])),cores=labels.map(core);
-   const text=cores.join(' ⇄ '),key=text.toLowerCase(),exact=labels.join(' ⇄ ');
+   const text=cores.join(' ⇄ '),key=bundle?cores.map(c=>resolveKey(bundleKey(c))).join(' ⇄ '):text.toLowerCase(),exact=labels.join(' ⇄ ');
    if(!groups.has(key))groups.set(key,{hits:[],labels:new Map(),variants:new Map()});
    const g=groups.get(key);g.hits.push(hit);g.labels.set(text,(g.labels.get(text)||0)+1);g.variants.set(exact,(g.variants.get(exact)||0)+1);
   }
   const top=m=>[...m].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?1:-1));
-  return [...groups.values()].map(g=>[top(g.labels)[0][0],g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
+  const label=g=>{if(!bundle)return top(g.labels)[0][0];const sides=[...g.labels.keys()][0].split(' ⇄ ').length;
+   const raw=top(g.labels)[0][0].split(' ⇄ ');
+   const side=j=>{const m=new Map();for(const[k,c]of g.labels){const x=k.split(' ⇄ ')[j];m.set(x,(m.get(x)||0)+c);}return bundleLabel(top(m))||raw[j];};
+   return Array.from({length:sides},(_,j)=>side(j)).join(' ⇄ ');};
+  return [...groups.values()].map(g=>[label(g),g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  const mishnahWording=(hit,edition)=>D.mishnah.text[hit.renderings?.[edition]]||'';
  // Resolve the clicked German rendering across the selected edition. Only the reviewed

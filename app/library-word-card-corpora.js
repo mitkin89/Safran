@@ -148,6 +148,7 @@ window.LibraryWordCardCorpora={create({$,esc,load,gm,forms,morph,jump,portraitOf
   if('mReverseMore' in d){state.reverseLimit+=30;render();return;}
   if('mOpenLemma' in d){openMishnah(d.mOpenLemma,d.mMorph,d.gloss,state.reverse.edition);return;}
   if('mExpand' in d){state.allRenderings=!state.allRenderings;render();return;}
+  if('mBundle' in d){state.bundleRenderings=state.bundleRenderings===false;state.rendering=null;render();return;}
   if('mRendering' in d){state.rendering=state.rendering===d.mRendering?null:d.mRendering;state.limit=100;render();return;}
  }
 

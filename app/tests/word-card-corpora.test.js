@@ -117,3 +117,15 @@ test('reverse lookup separates homographs and counts an ambiguous token once in 
  assert.deepEqual(reverse.groups.map(g=>[g.lemma,g.positions.size]),[['שמע|V',2],['שמע|N',1]]);
  assert.equal(api.mishnahReverse(1,'Stimme').total,0);
 });
+
+test('Mischna-Wiedergaben lassen sich nach deutschem Grundwort bündeln',()=>{
+ const hits=model.unique(model.filter(model.extra('נשא',false),'Mishnah',{}));
+ const single=model.mishnahRenderings(hits,0),bundled=model.mishnahRenderings(hits,0,true);
+ assert(bundled.length<single.length/2,'deutlich weniger Gruppen');
+ assert.equal(bundled[0][0],'heiraten');assert(bundled[0][1].length>100);
+ assert(bundled[0][2].some(([v])=>v==='geheiratet hat')&&bundled[0][2].some(([v])=>/darf .*heiraten/.test(v)),'Wortlaute bleiben als Varianten');
+ assert(!bundled.some(([t])=>/Fürst/.test(t)),'הַנָּשִׂיא ist das Nomen נשיא');
+ const linked=bundled.flatMap(([,g])=>g);assert.equal(new Set(linked.map(h=>h.id)).size,linked.length,'jeder Beleg nur einmal');
+ assert.equal(linked.length,single.flatMap(([,g])=>g).length,'Bündeln verliert keine Belege');
+ assert(model.mishnahRenderings(hits,'pair',true).every(([t])=>t.split(' ⇄ ').every(Boolean)),'beide Seiten benannt');
+});

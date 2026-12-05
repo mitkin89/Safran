@@ -124,6 +124,14 @@ module.exports=async({js,waitFor,book,win})=>{
     assert.equal(await js(`document.querySelectorAll('${card} [data-dist]').length`),63);
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'245');
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'217');
+    // Wiedergaben nach Grundwort gebündelt (Standard); ausgeschaltet jeder Wortlaut einzeln
+    const groups=()=>js(`+document.querySelector('${card} .mhCardTranslations strong').textContent.match(/(\\d+) (Wiedergaben|renderings)/)[1]`);
+    assert.equal(await js(`document.querySelector('${card} [data-m-bundle]').getAttribute('aria-pressed')`),'true');
+    const bundled=await groups();await js(`document.querySelector('${card} [data-m-bundle]').click()`);
+    await waitFor(`document.querySelector('${card} [data-m-bundle]')?.getAttribute('aria-pressed')==='false'`,'Wortlaut einzeln');
+    assert((await groups())>bundled,'einzeln mehr Wiedergaben als gebündelt');
+    await js(`document.querySelector('${card} [data-m-bundle]').click()`);
+    await waitFor(`document.querySelector('${card} [data-m-bundle]')?.getAttribute('aria-pressed')==='true'`,'wieder gebündelt');
     await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="vier"]').click()`);
     assert(await js(`!!document.querySelector('${card} .mhCardTranslations a[data-preview-source]')`));
     assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln')].every(row=>row.querySelector('a[data-hit]')&&row.querySelector('[lang=he]')&&row.querySelector('[lang=de]').textContent)`));
