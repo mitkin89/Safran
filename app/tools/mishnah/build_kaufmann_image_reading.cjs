@@ -137,6 +137,7 @@ function buildOne(root,slug){
  const witnessSha256={D:K.sha256,P:book.witnesses.P?.sha256||null,C:book.witnesses.C?.sha256||null};
  const source={rel,versionTitle:VERSION,textHash,diplomaticSha256:K.sha256,witnessSha256,vocalized:true,transferred:false,provisional:true,pointingDonor:DONOR,referenceSha256:null,project:clone(book.source)};
  const rules=Object.fromEntries(Object.entries({...B.rules,'position-candidate':RULE,[MG.RULE]:MG.RULE_INFO,[KR.RULE]:KR.RULE_INFO,[LEMMA_RULE]:LEMMA_INFO,'context-construct':{label:'Status constructus aus dem Zusammenhang (folgendes Nomen)',refs:['Segal §§379–381','Pérez Fernández, Unit 11.2–5']}}).filter(([,r])=>!/Be.?eri/i.test(JSON.stringify(r))));
+ require('../mishnah-morph/lexical-fixes.cjs').apply(forms); // gezielte Berichtigungen (z. B. הַנָּשִׂיא als Nomen)
  const out={version:1,format:'kaufmann-image-reading-v1',title,edition:VERSION,coordinate:clone(book.coordinate||item.coordinate),source,sources:{[title]:{rel,textHash,chapters}},units,forms,rules,witnessSha256,coverage:stats,
   // The witness alignment is the Digital Mishnah one (mishnah-textcrit); the reader adds the identity row D.
   interlinearFrom:'mishnah-textcrit',
