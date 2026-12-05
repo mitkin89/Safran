@@ -1,0 +1,95 @@
+/* Safran – Vorstellungsseite. Schlicht, warm, ohne Fremdabhängigkeiten. */
+:root {
+  --bg: #fbf8f3; --panel: #ffffff; --ink: #2b2118; --muted: #6f6253; --line: #e6ddd0;
+  --accent: #7b4b1f; --accent-2: #b06a1e; --accent-soft: #f3e6d4;
+  --radius: 14px; --shadow: 0 10px 30px rgba(60, 35, 10, .10);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --hebrew: "SBL Hebrew", "Ezra SIL", "Taamey Frank CLM", "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1915; --panel: #25211c; --ink: #efe7dc; --muted: #b3a593; --line: #3a332b; --accent: #e0a35c; --accent-2: #f0b878; --accent-soft: #3a2d1f; --shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+img { max-width: 100%; height: auto; display: block; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.he { font-family: var(--hebrew); }
+
+/* Kopf */
+header.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; gap: 18px; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 19px; }
+.brand img { width: 30px; height: 30px; }
+.brand .he { font-weight: 400; color: var(--muted); font-size: 18px; }
+nav.main { margin-left: auto; display: flex; gap: 20px; font-size: 15px; }
+nav.main a { color: var(--muted); text-decoration: none; }
+nav.main a:hover { color: var(--ink); }
+.lang { font-size: 14px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; text-decoration: none; }
+@media (max-width: 760px) { nav.main { display: none; } .lang { margin-left: auto; } }
+
+/* Einstieg */
+.hero { padding: 72px 0 40px; text-align: center; }
+.hero img.logo { width: 84px; margin: 0 auto 14px; }
+.hero h1 { font: 700 clamp(38px, 6vw, 58px)/1.1 var(--serif); margin: 0; letter-spacing: -.01em; }
+.hero h1 .he { font-weight: 400; color: var(--accent); margin-left: .2em; }
+.hero p.lead { font-size: clamp(18px, 2.2vw, 22px); color: var(--muted); max-width: 760px; margin: 18px auto 0; }
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin: 18px 0 0; color: var(--muted); font-size: 14.5px; }
+.badges span::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+.cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 30px 0 8px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: transparent; }
+.btn.primary { background: var(--accent); color: #fff; }
+@media (prefers-color-scheme: dark) { .btn.primary { color: #1c1915; } }
+.btn:hover { filter: brightness(1.06); }
+.ver { color: var(--muted); font-size: 14px; }
+.shot { margin: 36px auto 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
+figcaption { color: var(--muted); font-size: 14.5px; text-align: center; margin-top: 10px; }
+
+/* Abschnitte */
+section { padding: 64px 0; }
+section.alt { background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+h2 { font: 700 clamp(28px, 3.6vw, 38px)/1.2 var(--serif); margin: 0 0 10px; }
+h2 + p.sub { color: var(--muted); margin: 0 0 32px; max-width: 760px; }
+h3 { font-size: 19px; margin: 0 0 6px; }
+.grid { display: grid; gap: 22px; }
+.g3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+section.alt .card { background: var(--bg); }
+.card .ico { font-size: 26px; line-height: 1; margin-bottom: 10px; }
+.card p { margin: 0; color: var(--muted); }
+.feature { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: center; margin: 0 0 64px; }
+.feature:last-child { margin-bottom: 0; }
+.feature.rev { grid-template-columns: 1.3fr 1fr; }
+.feature.rev .txt { order: 2; }
+.feature .img { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); }
+.feature ul { padding-left: 1.1em; margin: 12px 0 0; color: var(--muted); }
+.feature li { margin: 4px 0; }
+@media (max-width: 860px) { .feature, .feature.rev { grid-template-columns: 1fr; gap: 18px; } .feature.rev .txt { order: 0; } }
+.gallery figure { margin: 0; }
+.gallery .img { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.gallery figcaption { text-align: left; }
+
+/* Download */
+.dl { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.dl .card h3 { display: flex; align-items: center; gap: 8px; }
+.dl .card ul { list-style: none; padding: 0; margin: 10px 0 0; }
+.dl .card li { margin: 6px 0; }
+.dl .card li a { font-weight: 600; }
+.dl .card small { color: var(--muted); }
+details { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 10px 0; background: var(--panel); }
+details summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--muted); margin: 8px 0 2px; }
+
+/* Tabellen */
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.scroll { overflow-x: auto; }
+
+/* Fuß */
+footer { padding: 40px 0 56px; color: var(--muted); font-size: 14.5px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; justify-content: space-between; }
+footer p { margin: 4px 0; }
