@@ -15,10 +15,10 @@
 <p align="center">
   <a href="https://github.com/mitkin89/Safran/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/mitkin89/Safran?label=release&color=7b4b1f"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/code-MIT-blue"></a>
-  <a href="#open-datasets"><img alt="Open datasets on Zenodo" src="https://img.shields.io/badge/open%20datasets-7%20on%20Zenodo-1682D4"></a>
+  <a href="#open-datasets"><img alt="Open datasets on Zenodo" src="https://img.shields.io/badge/open%20datasets-8%20on%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="CHANGELOG.md">What’s new</a> · <a href="docs/FEATURES.md">All features</a></p>
+<p align="center"><b>English</b> · <a href="README.de.md">Deutsch</a> · <a href="#install">Install</a> · <a href="#new-in-29">New in 2.9</a> · <a href="docs/FEATURES.md">All features</a></p>
 
 ![Genesis 1 in Safran: Westminster Hebrew, S. R. Hirsch’s German translation and an interlinear line, with corresponding words highlighted.](screenshots/current/reading.png)
 
@@ -26,18 +26,20 @@
 
 ## What you can do
 
-- 📖 **Read Hebrew word by word.** Zunz and Philippson put German under every word of the whole Tanakh; Mendelssohn, Goldschmidt, Hirsch, Breuer and others cover single books.
-- 🔎 **Look up any word.** A double-click opens Jastrow, BDB, Gesenius, Levy and more; a click shows grammar, forms and how translators render it.
-- 📚 **Over 50 German works included** — Bible translations and commentaries, Talmud and Midrash translations, Josephus, Graetz, Ginzberg — plus all of Sefaria’s library to download.
-- 📜 **Compare the ancient versions.** Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Onkelos and the Aleppo Codex beside the Hebrew.
-- ✍️ **Prepare lessons.** Collect passages in notebooks and source sheets and export them as PDF or Word.
-- 🔒 **Everything stays on your computer.** No account needed; once installed, it works without internet.
+- 📖 **Read the Hebrew with help.** A German word stands under every Hebrew word of the whole Tanakh (Zunz, Philippson); further translators cover single books.
+- 🔎 **Look up any word.** Double-click it to open the dictionaries (Jastrow, BDB, Gesenius, Levy and more); a single click shows its grammar, its forms and how translators render it.
+- 📚 **A library that is already there.** Over 50 German works come with the app: Bible translations and commentaries, Talmud and Midrash translations, Josephus, Graetz, Ginzberg. Sefaria’s library can be downloaded on top.
+- 🗺️ **See the world around the text.** Maps with places, routes and the findspots of ancient texts and inscriptions; a plant-name dictionary and plant profiles from Löw’s *Flora der Juden*.
+- ✍️ **Prepare a lesson.** Collect passages in notebooks and source sheets and export them as PDF or Word.
+- 🔒 **Everything stays on your computer.** No account; once installed, Safran works without internet.
+
+**For research:** ancient versions word by word (Septuagint, Qumran scrolls, Samaritan Pentateuch, Peshitta, Onkelos, Aleppo Codex), a textual apparatus, Masorah notes, and references to ancient Near Eastern parallels and to inscriptions and papyri. [Jump to the research tools](#for-research)
 
 <table>
 <tr>
 <td width="33%" valign="top"><img src="screenshots/current/word-study.png" alt="Word card for אֶרֶץ: distribution in the Tanakh, frequent forms and German renderings"><br><sub><b>Word study</b> — forms, frequency and how translators render a word</sub></td>
 <td width="33%" valign="top"><img src="screenshots/current/ancient-versions.png" alt="Genesis 1 with interlinear lines of ancient versions and a Peshitta word analysis"><br><sub><b>Ancient versions</b> word by word under the Hebrew</sub></td>
-<td width="33%" valign="top"><img src="screenshots/maps.jpg" alt="Map of Joshua’s southern campaign with route, distances and elevation profile"><br><sub><b>Bible maps</b> — places, routes, distances and elevation</sub></td>
+<td width="33%" valign="top"><img src="screenshots/current/map-findspots.png" alt="Map of the Near East with the findspots of the ancient texts referenced in the ANET panel"><br><sub><b>Maps</b> — places, routes and findspots of ancient texts</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><img src="screenshots/current/source-sheet.png" alt="Source-sheet editor for Bava Metzia 20a with two German translations in the margins"><br><sub><b>Source sheets</b> — text and translations side by side, ready to print</sub></td>
@@ -45,6 +47,22 @@
 <td width="33%" valign="top"><img src="screenshots/current/apparatus.png" alt="Genesis 1:2 with Field’s Hexapla readings beside the Hebrew text"><br><sub><b>Textual apparatus</b> — Qumran, LXX, Hexapla, Peshitta</sub></td>
 </tr>
 </table>
+
+## New in 2.9
+
+- 🏛 **Ancient Near Eastern parallels for every Bible chapter.** The new ANET panel is a reference index to *The Context of Scripture* (COS I–IV), ANET pages and the German TUAT/TUAT.NF. Its catalogue can be searched by name and by period (such as “9th c. BCE”) and shows findspots on the map and links to freely readable editions. *References only: the protected translations themselves are not included.*
+- 🪨 **Inscriptions and papyri.** A second panel lists the biblical, rabbinic, Josephus and Qumran passages cited in CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and *Halakhah in Light of Epigraphy*, with datings, persons named and findspots. In the margin, 🏛 and 🪨 mark the verses concerned.
+- 🌿 **New texts and tools.** Löw’s *Die Flora der Juden* I–IV, the Tosefta according to codex Vienna, a link search (which source refers to which target), and Kaufmann pointing for all six orders of the Mishnah (working editions, not yet fully verified against the manuscript).
+- 🔧 **2.9.1** repairs Sefaria downloads that failed with “Download does not belong to the requested edition” and adds an RPM package for Fedora and openSUSE.
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/current/anet-panel.png" alt="2 Kings 3 in Hebrew and German with the ANET panel open at the Mesha inscription (COS 2.23): dating, persons, deities, keywords and the German location in TUAT"><br><sub><b>ANET panel</b> — 2 Kings 3 and the Mesha inscription: dating, persons, keywords, COS, ANET and TUAT locations</sub></td>
+<td width="50%" valign="top"><img src="screenshots/current/inscriptions-panel.png" alt="Deuteronomy 6 in Hebrew and German with the inscriptions panel listing the Nash Papyrus, mezuzah texts and Samaritan amulets that cite the Shema"><br><sub><b>Inscriptions and papyri</b> — Deuteronomy 6: the Shema on papyri, doorposts and amulets</sub></td>
+</tr>
+</table>
+
+All changes: [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md)
 
 ## Install
 
@@ -54,7 +72,9 @@ Download the file for your system from the [latest release](https://github.com/m
 | --- | --- | --- |
 | macOS (Apple Silicon: M1 or newer) | `.dmg` | Open it and drag Safran into Applications. |
 | Windows | Setup `.exe` or portable `.exe` | Run the installer, or start the portable app directly. |
-| Linux | `.deb` for Intel/AMD (`amd64`) or ARM (`arm64`), `.rpm` for Fedora/openSUSE (Intel/AMD), or `.AppImage` for Intel/AMD | Install the Debian package (`sudo apt install ./safran_*.deb`) or the RPM (`sudo dnf install ./safran-*.rpm`), or make the AppImage executable and open it. |
+| Linux: Debian, Ubuntu and relatives | `.deb` for Intel/AMD (`amd64`) or ARM (`arm64`) | `sudo apt install ./safran_*.deb` |
+| Linux: Fedora, openSUSE | `.rpm` for Intel/AMD (`x86_64`) | `sudo dnf install ./safran-*.rpm` |
+| Linux: any other distribution | `.AppImage` for Intel/AMD | Make the file executable (`chmod +x`, or in the file manager’s properties) and open it. |
 
 <details>
 <summary><b>macOS says Safran “can’t be opened”?</b></summary>
@@ -68,7 +88,8 @@ Safran has no paid Apple developer certificate. Open **System Settings → Priva
 Choose **More info → Run anyway**. The warning appears because the app is not signed with a paid certificate. Only do this for a download from this repository.
 </details>
 
-### First steps
+<details>
+<summary><b>First steps</b></summary>
 
 1. **Start reading.** The bundled texts and dictionaries are there on first launch. Pick a book and chapter; **Versions** chooses which editions appear side by side.
 2. **Add your library.** Under **⋯ → Download…**, load the Sefaria catalog and choose books and languages. Downloaded texts work offline.
@@ -76,6 +97,7 @@ Choose **More info → Run anyway**. The warning appears because the app is not 
 4. **Keep what you find.** Open **Notes** for a notebook, or use **＋ Source sheet** in the reader to collect a passage with its edition.
 
 Change the interface language under **⋯ → Language**.
+</details>
 
 ## Read and compare
 
@@ -122,7 +144,21 @@ A **source sheet** helps you prepare a lesson, a comparison or a study session:
 
 [Detailed workflow, formats and limits](docs/RESEARCH.md) (German)
 
-## For scholars: apparatus and Masorah
+## For research
+
+<details>
+<summary><b>Ancient Near East (COS, ANET, TUAT)</b> — parallels for every Bible chapter; references and links only, the protected translations are not included</summary>
+
+The **ANET** panel lists, for the chapter or verse you are reading, the texts of *The Context of Scripture* (COS I–IV) that the volumes connect with it: keyword, kind of text, COS location and ANET page, plus the German location in TUAT and TUAT.NF. Datings, persons, deities and subject keywords come from the volumes’ introductions and indexes; findspots appear on the map, and where a text can be read freely online (ETCSL, Oracc, CDLI, hethiter.net, papyri.info, CAL, AOT², Sachau and others) a 📖 link opens it. The catalogue of all texts can be searched by name, by period such as “9th c. BCE” and with spelling variants (Mesha/Mescha). Verses with parallels are marked 🏛 in the margin.
+</details>
+
+<details>
+<summary><b>Inscriptions and papyri</b> — which passages ancient inscriptions and papyri cite</summary>
+
+The **Inscriptions** panel shows which biblical, rabbinic, Josephus and Qumran passages are cited by CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV and *Halakhah in Light of Epigraphy*, with keywords, datings, persons named, findspots on the map and links to freely readable editions. Cited verses are marked 🪨 in the margin.
+</details>
+
+Also for research: image-based Kaufmann pointing for all six orders of the Mishnah (working editions, not yet fully verified against the manuscript) and a **link search** that shows which source — book or dictionary — refers to which target.
 
 <details>
 <summary><b>Textual apparatus</b> — compare the Hebrew text with manuscripts and ancient versions</summary>
@@ -154,7 +190,7 @@ Browse **26,969 transcribed notes** from **1,550 published pages of 18 manuscrip
 
 ## What is in the library?
 
-Safran bundles more than 50 German works: Bible translations and commentaries by Zunz, Philippson, Herxheimer, Mendelssohn, Hirsch, Hoffmann and Breuer; Rashi after Bamberger; Kautzsch’s Apocrypha; Talmud and Midrash translations; Josephus; Graetz; and Ginzberg’s *Legenden der Juden*. Also included are the Westminster text with morphology, the Aleppo Codex, the Qumran scrolls, the Septuagint, the Targumim and the Peshitta. Further books come from Sefaria, and you can import your own TXT, DOCX, CSV or JSON texts.
+Safran bundles more than 50 German works: Bible translations and commentaries by Zunz, Philippson, Herxheimer, Mendelssohn, Hirsch, Hoffmann and Breuer; Rashi after Bamberger; Kautzsch’s Apocrypha; Talmud and Midrash translations; Josephus; Graetz; Ginzberg’s *Legenden der Juden*; and Löw’s *Die Flora der Juden* with a plant-name dictionary. Also included are the Westminster text with morphology, the Aleppo Codex, the Qumran scrolls, the Septuagint, the Targumim, the Peshitta and the Tosefta according to codex Vienna. Further books come from Sefaria, and you can import your own TXT, DOCX, CSV or JSON texts.
 
 <details>
 <summary><b>The full list of bundled German texts</b></summary>
@@ -181,6 +217,7 @@ Safran bundles more than 50 German works: Bible translations and commentaries by
 | H. Graetz, *Geschichte der Juden* (11 volumes, from zeno.org) | chapters and notes with footnotes, page marks of the print edition, outline |
 | D. Hoffmann, *Das Buch Leviticus* and *Das Buch Deuteronomium* | translation and commentary |
 | Samuel (Wolf) · Job (Dawidowicz) · the *Arba Megillot* (Raphael Breuer) | translation and commentary |
+| I. Löw, *Die Flora der Juden* (vols. I–IV) | plant-name dictionary and plant profiles |
 | S. Krauss, *Talmudische Archäologie* (vols. I–III, 1910–1912) | full text with endnotes, figures and outline; the index is a dictionary of its own |
 
 </details>

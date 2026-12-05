@@ -2367,7 +2367,11 @@
   const SKIPCLS = /\b(cell|ct|dbody|snip|txt|nt|ex|dentry|sg|dtt|ut)\b/; // Buchtexte, Wörterbuchartikel, Notizen des Nutzers
   const fixAttrs = el => { for (const a of ATTRS) { const v = el.getAttribute && el.getAttribute(a); if (v) { const n = el.closest?.('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(v):tr(v); if (n !== v) el.setAttribute(a, n); } } };
   const uiText = node => node.parentElement?.closest('#textcritPanel,#tcHover,#kenWitness')?api.textCrit(node.nodeValue):tr(node.nodeValue);
+  const BOOKTEXT = '.cell,.ct,.dbody,.snip,.txt,.nt,.ex,.dentry,.sg,.dtt,.ut';
   function walk(root) {
+    // Nachträglich eingefügte Knoten innerhalb eines Buchtexts (z. B. Wort-Spans einer Zeile) nie übersetzen
+    const host = root.nodeType === 3 ? root.parentElement : root.nodeType === 1 ? root.parentElement : null;
+    if (host && host.closest && host.closest(BOOKTEXT)) return;
     if (root.nodeType === 3) { const n = uiText(root); if (n !== root.nodeValue) root.nodeValue = n; return; }
     if (root.nodeType !== 1) return;
     const go = el => {

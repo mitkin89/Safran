@@ -15,10 +15,10 @@
 <p align="center">
   <a href="https://github.com/mitkin89/Safran/releases/latest"><img alt="Neueste Version" src="https://img.shields.io/github/v/release/mitkin89/Safran?label=release&color=7b4b1f"></a>
   <a href="LICENSE"><img alt="MIT-Lizenz" src="https://img.shields.io/badge/code-MIT-blue"></a>
-  <a href="#offene-datensätze"><img alt="Offene Datensätze auf Zenodo" src="https://img.shields.io/badge/open%20datasets-7%20on%20Zenodo-1682D4"></a>
+  <a href="#offene-datensätze"><img alt="Offene Datensätze auf Zenodo" src="https://img.shields.io/badge/offene%20Datens%C3%A4tze-8%20auf%20Zenodo-1682D4"></a>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="CHANGELOG.md">Neuigkeiten</a> · <a href="docs/FEATURES.md">Alle Funktionen</a></p>
+<p align="center"><a href="README.md">English</a> · <b>Deutsch</b> · <a href="#installation">Installation</a> · <a href="#neu-in-29">Neu in 2.9</a> · <a href="docs/FEATURES.md">Alle Funktionen</a> (englisch)</p>
 
 ![Genesis 1 in Safran: Westminster auf Hebräisch, S. R. Hirsch auf Deutsch und eine Interlinearzeile mit markierten Wortentsprechungen.](screenshots/current/reading.png)
 
@@ -26,18 +26,20 @@
 
 ## Was kann Safran?
 
-- 📖 **Hebräisch Wort für Wort lesen.** Zunz und Philippson stellen das Deutsche unter jedes Wort des ganzen Tanach; Mendelssohn, Goldschmidt, Hirsch, Breuer und andere erschließen einzelne Bücher.
-- 🔎 **Jedes Wort nachschlagen.** Ein Doppelklick öffnet Jastrow, BDB, Gesenius, Levy und weitere Wörterbücher; ein Klick zeigt Grammatik, Formen und wie die Übersetzer es wiedergeben.
-- 📚 **Über 50 deutsche Werke inklusive** – Bibelübersetzungen und Kommentare, Talmud- und Midraschübersetzungen, Josephus, Graetz, Ginzberg –, dazu die ganze Bibliothek von Sefaria zum Herunterladen.
-- 📜 **Die alten Übersetzungen vergleichen.** Septuaginta, Qumranrollen, Samaritanischer Pentateuch, Peschitta, Onkelos und der Aleppo-Kodex neben dem Hebräischen.
+- 📖 **Hebräisch mit Hilfe lesen.** Unter jedem hebräischen Wort des ganzen Tanach steht das deutsche (Zunz, Philippson); weitere Übersetzer erschließen einzelne Bücher.
+- 🔎 **Jedes Wort nachschlagen.** Ein Doppelklick öffnet die Wörterbücher (Jastrow, BDB, Gesenius, Levy und weitere); ein einfacher Klick zeigt Grammatik, Formen und wie die Übersetzer das Wort wiedergeben.
+- 📚 **Eine Bibliothek, die schon da ist.** Über 50 deutsche Werke sind dabei: Bibelübersetzungen und Kommentare, Talmud- und Midraschübersetzungen, Josephus, Graetz, Ginzberg. Die Bibliothek von Sefaria lässt sich zusätzlich herunterladen.
+- 🗺️ **Die Welt um den Text sehen.** Karten mit Orten, Routen und den Fundorten antiker Texte und Inschriften; ein Pflanzennamen-Wörterbuch und Pflanzenprofile aus Löws *Flora der Juden*.
 - ✍️ **Unterricht vorbereiten.** Stellen in Notizbüchern und Quellenblättern sammeln und als PDF oder Word ausgeben.
-- 🔒 **Alles bleibt auf deinem Rechner.** Kein Konto nötig; einmal installiert, funktioniert Safran ohne Internet.
+- 🔒 **Alles bleibt auf deinem Rechner.** Kein Konto; einmal installiert, funktioniert Safran ohne Internet.
+
+**Für die Forschung:** alte Übersetzungen Wort für Wort (Septuaginta, Qumranrollen, Samaritanischer Pentateuch, Peschitta, Onkelos, Aleppo-Kodex), ein textkritischer Apparat, Masora-Notizen sowie Verweise auf altorientalische Parallelen und auf Inschriften und Papyri. [Zu den Forschungswerkzeugen](#für-die-forschung)
 
 <table>
 <tr>
 <td width="33%" valign="top"><img src="screenshots/current/word-study.png" alt="Wortkarte zu אֶרֶץ: Verteilung im Tanach, häufige Formen und deutsche Wiedergaben"><br><sub><b>Wortkarte</b> – Formen, Häufigkeit und wie die Übersetzer ein Wort wiedergeben</sub></td>
 <td width="33%" valign="top"><img src="screenshots/current/ancient-versions.png" alt="Genesis 1 mit Interlinearzeilen alter Übersetzungen und einer Wortanalyse zur Peschitta"><br><sub><b>Alte Übersetzungen</b> Wort für Wort unter dem Hebräischen</sub></td>
-<td width="33%" valign="top"><img src="screenshots/maps.jpg" alt="Karte zu Josuas Südfeldzug mit Route, Entfernungen und Höhenprofil"><br><sub><b>Bibelkarten</b> – Orte, Routen, Entfernungen und Höhenprofil</sub></td>
+<td width="33%" valign="top"><img src="screenshots/current/map-findspots.de.png" alt="Karte des Alten Orients mit den Fundorten der Texte aus der ANET-Leiste"><br><sub><b>Karten</b> – Orte, Routen und Fundorte antiker Texte</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><img src="screenshots/current/source-sheet.png" alt="Quellenblatt zu Bava Mezia 20a mit zwei deutschen Übersetzungen am Rand"><br><sub><b>Quellenblätter</b> – Text und Übersetzungen nebeneinander, druckfertig</sub></td>
@@ -45,6 +47,22 @@
 <td width="33%" valign="top"><img src="screenshots/current/apparatus.png" alt="Genesis 1,2 mit Lesarten aus Fields Hexapla neben dem hebräischen Text"><br><sub><b>Textkritischer Apparat</b> – Qumran, LXX, Hexapla, Peschitta</sub></td>
 </tr>
 </table>
+
+## Neu in 2.9
+
+- 🏛 **Altorientalische Parallelen zu jedem Bibelkapitel.** Die neue Leiste „ANET“ ist ein Verweisindex auf *The Context of Scripture* (COS I–IV), die ANET-Seiten und die deutschen Fundstellen in TUAT und TUAT.NF. Der Katalog lässt sich nach Namen und Datierung (etwa „9. Jh. v.“) durchsuchen und zeigt Fundorte auf der Karte sowie Links auf frei lesbare Editionen. *Nur Verweise: Die geschützten Übersetzungen selbst sind nicht enthalten.*
+- 🪨 **Inschriften und Papyri.** Eine zweite Leiste nennt die biblischen, rabbinischen, Josephus- und Qumran-Stellen, die CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV und *Halakhah in Light of Epigraphy* anführen, mit Datierungen, genannten Personen und Fundorten. Am Rand markieren 🏛 und 🪨 die betreffenden Verse.
+- 🌿 **Neue Texte und Werkzeuge.** Löws *Die Flora der Juden* I–IV, die Tosefta nach Codex Wien, die Suche „Verlinkungen“ (welche Quelle auf welches Ziel verweist) und die Kaufmann-Punktierung für alle sechs Sedarim der Mischna (Arbeitsausgaben, noch nicht vollständig am Manuskript verifiziert).
+- 🔧 **2.9.1** repariert Sefaria-Downloads, die mit „Download gehört nicht zur angeforderten Ausgabe“ scheiterten, und bringt ein RPM-Paket für Fedora und openSUSE.
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/current/anet-panel.de.png" alt="2 Könige 3 hebräisch und deutsch mit geöffneter ANET-Leiste bei der Mescha-Inschrift (COS 2.23): Datierung, Personen, Gottheiten, Stichwörter und die deutsche Fundstelle in TUAT"><br><sub><b>ANET-Leiste</b> – 2 Kön 3 und die Mescha-Inschrift: Datierung, Personen, Stichwörter, Fundstellen in COS, ANET und TUAT</sub></td>
+<td width="50%" valign="top"><img src="screenshots/current/inscriptions-panel.de.png" alt="Deuteronomium 6 hebräisch und deutsch mit der Leiste Inschriften und Papyri: Nash-Papyrus, Mesusa-Texte und samaritanische Amulette mit dem Schma"><br><sub><b>Inschriften und Papyri</b> – Dtn 6: das Schma auf Papyrus, an Türpfosten und auf Amuletten</sub></td>
+</tr>
+</table>
+
+Alle Änderungen: [2.9.0](docs/releases/2.9.0.md) · [2.9.1](docs/releases/2.9.1.md) · [Changelog](CHANGELOG.md) (englisch)
 
 ## Installation
 
@@ -54,7 +72,9 @@ Lade die Datei für dein System aus der [neuesten Version](https://github.com/mi
 | --- | --- | --- |
 | macOS (Apple Silicon: M1 oder neuer) | `.dmg` | Öffnen und Safran in den Ordner Programme ziehen. |
 | Windows | Setup-`.exe` oder portable `.exe` | Installationsprogramm ausführen oder die portable App direkt starten. |
-| Linux | `.deb` für Intel/AMD (`amd64`) oder ARM (`arm64`), `.rpm` für Fedora/openSUSE (Intel/AMD) oder `.AppImage` für Intel/AMD | Debian-Paket (`sudo apt install ./safran_*.deb`) oder RPM (`sudo dnf install ./safran-*.rpm`) installieren oder das AppImage ausführbar machen und öffnen. |
+| Linux: Debian, Ubuntu und Verwandte | `.deb` für Intel/AMD (`amd64`) oder ARM (`arm64`) | `sudo apt install ./safran_*.deb` |
+| Linux: Fedora, openSUSE | `.rpm` für Intel/AMD (`x86_64`) | `sudo dnf install ./safran-*.rpm` |
+| Linux: jede andere Distribution | `.AppImage` für Intel/AMD | Datei ausführbar machen (`chmod +x` oder in den Eigenschaften des Dateimanagers) und öffnen. |
 
 <details>
 <summary><b>macOS meldet, Safran „kann nicht geöffnet werden“?</b></summary>
@@ -68,7 +88,8 @@ Safran hat kein kostenpflichtiges Apple-Entwicklerzertifikat. Öffne **Systemein
 Wähle **Weitere Informationen → Trotzdem ausführen**. Die Warnung erscheint, weil die App nicht mit einem kostenpflichtigen Zertifikat signiert ist. Nur für einen Download aus diesem Repository verwenden.
 </details>
 
-### Erste Schritte
+<details>
+<summary><b>Erste Schritte</b></summary>
 
 1. **Lesen:** Die mitgelieferten Texte und Wörterbücher stehen beim ersten Start bereit. Buch und Kapitel wählen; unter **Versionen** die Ausgaben für die parallele Ansicht auswählen.
 2. **Bibliothek erweitern:** Unter **⋯ → Herunterladen…** den Sefaria-Katalog laden und Bücher sowie Sprachen auswählen. Heruntergeladene Texte funktionieren offline.
@@ -76,6 +97,7 @@ Wähle **Weitere Informationen → Trotzdem ausführen**. Die Warnung erscheint,
 4. **Festhalten:** Unter **Notizen** ein Notizbuch anlegen oder mit **＋ Quellenblatt** im Lesefenster eine Stelle samt Edition übernehmen.
 
 Die Sprache der Oberfläche stellst du unter **⋯ → Sprache** um.
+</details>
 
 ## Lesen und vergleichen
 
@@ -122,7 +144,21 @@ Ein **Quellenblatt** hilft beim Vorbereiten einer Unterrichtsstunde, eines Vergl
 
 [Ausführlicher Ablauf, Formate und Grenzen](docs/RESEARCH.md)
 
-## Für die Forschung: Apparat und Masora
+## Für die Forschung
+
+<details>
+<summary><b>Alter Orient (COS, ANET, TUAT)</b> – Parallelen zu jedem Bibelkapitel; nur Verweise und Links, die geschützten Übersetzungen sind nicht enthalten</summary>
+
+Die Leiste **ANET** nennt zum gelesenen Kapitel oder Vers die Texte aus *The Context of Scripture* (COS I–IV), die die Bände damit verbinden: Stichwort, Textart, COS-Fundstelle und ANET-Seite, dazu die deutsche Fundstelle in TUAT und TUAT.NF. Datierungen, Personen, Gottheiten und Stichwörter stammen aus den Einleitungen und Registern der Bände; die Fundorte stehen auf der Karte, und wo ein Text frei lesbar ist (ETCSL, Oracc, CDLI, hethiter.net, papyri.info, CAL, AOT², Sachau u. a.), öffnet ein 📖-Link ihn. Der Katalog aller Texte lässt sich nach Namen, nach Datierungen wie „9. Jh. v.“ und mit Schreibvarianten (Mesha/Mescha) durchsuchen. Verse mit Parallelen tragen am Rand 🏛.
+</details>
+
+<details>
+<summary><b>Inschriften und Papyri</b> – welche Stellen antike Inschriften und Papyri anführen</summary>
+
+Die Leiste **Inschriften** zeigt, welche biblischen, rabbinischen, Josephus- und Qumran-Stellen CIIP I–VI, JIGRE, JIWE I–II, IJO II–III, CPJ I–IV und *Halakhah in Light of Epigraphy* anführen – mit Stichwörtern, Datierungen, genannten Personen, Fundorten auf der Karte und Links auf frei lesbare Editionen. Zitierte Verse tragen am Rand 🪨.
+</details>
+
+Außerdem für die Forschung: die bildgestützte Kaufmann-Punktierung für alle sechs Sedarim der Mischna (Arbeitsausgaben, noch nicht vollständig am Manuskript verifiziert) und die Suche **Verlinkungen**, die zeigt, welche Quelle – Buch oder Wörterbuch – auf welches Ziel verweist.
 
 <details>
 <summary><b>Textkritischer Apparat</b> – den hebräischen Text mit Handschriften und alten Übersetzungen vergleichen</summary>
@@ -154,7 +190,7 @@ Lies **26.969 transkribierte Notizen** aus **1.550 veröffentlichten Seiten von 
 
 ## Was gehört zur Bibliothek?
 
-Safran bringt über 50 deutsche Werke mit: Bibelübersetzungen und Kommentare von Zunz, Philippson, Herxheimer, Mendelssohn, Hirsch, Hoffmann und Breuer; Raschi nach Bamberger; Kautzschs Apokryphen; Talmud- und Midraschübersetzungen; Josephus; Graetz und Ginzbergs *Legenden der Juden*. Ebenfalls enthalten sind der Westminster-Text mit Morphologie, der Aleppo-Kodex, die Qumranrollen, die Septuaginta, die Targumim und die Peschitta. Weitere Bücher kommen von Sefaria, und eigene Texte lassen sich als TXT, DOCX, CSV oder JSON importieren.
+Safran bringt über 50 deutsche Werke mit: Bibelübersetzungen und Kommentare von Zunz, Philippson, Herxheimer, Mendelssohn, Hirsch, Hoffmann und Breuer; Raschi nach Bamberger; Kautzschs Apokryphen; Talmud- und Midraschübersetzungen; Josephus; Graetz, Ginzbergs *Legenden der Juden* und Löws *Die Flora der Juden* mit einem Pflanzennamen-Wörterbuch. Ebenfalls enthalten sind der Westminster-Text mit Morphologie, der Aleppo-Kodex, die Qumranrollen, die Septuaginta, die Targumim, die Peschitta und die Tosefta nach Codex Wien. Weitere Bücher kommen von Sefaria, und eigene Texte lassen sich als TXT, DOCX, CSV oder JSON importieren.
 
 <details>
 <summary><b>Die vollständige Liste der mitgelieferten deutschen Texte</b></summary>
@@ -181,6 +217,7 @@ Safran bringt über 50 deutsche Werke mit: Bibelübersetzungen und Kommentare vo
 | H. Graetz, *Geschichte der Juden* (11 Bände, nach zeno.org) | Kapitel und Noten mit Fußnoten, Seitenmarken der Druckausgabe, Gliederung |
 | D. Hoffmann, *Das Buch Leviticus* und *Das Buch Deuteronomium* | Übersetzung und Kommentar |
 | Samuel (Wolf) · Ijob (Dawidowicz) · die *Arba Megillot* (Raphael Breuer) | Übersetzung und Kommentar |
+| I. Löw, *Die Flora der Juden* (Bd. I–IV) | Pflanzennamen-Wörterbuch und Pflanzenprofile |
 | S. Krauss, *Talmudische Archäologie* (Bd. I–III, 1910–1912) | ganzer Text mit Anmerkungen, Abbildungen und Gliederung; das Register ist ein eigenes Wörterbuch |
 
 </details>
