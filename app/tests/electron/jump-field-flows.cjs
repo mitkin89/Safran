@@ -30,5 +30,16 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor(`${rows}.some(t=>t.includes('📇'))`,'Wortkarte für לבן');
  await js(`{const i=${rows}.findIndex(t=>t.includes('📇'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
  await waitFor("!document.querySelector('#formsPanel').hidden&&document.querySelector('#fmHead .fmLem')",'Wortkarte geöffnet');
+ // Stellenformate: deutsche Kommaschreibung, Kürzel, Sefaria-Link
+ const enter=async v=>{await js("document.querySelector('#rTitle').click()");await type(v);await js("document.querySelector('#jump').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))");};
+ await enter('1 Mo 29,3');
+ await waitFor("/\\b29\\b/.test(document.querySelector('#rSection').selectedOptions[0]?.textContent||'')&&!document.querySelector('#rOut .sres')&&document.querySelector('#rOut .row[data-l=\"3\"]')",'Kommaschreibung öffnet Kapitel 29');
+ assert(!(await js("document.querySelector('#passDlg').open")),'kein Stellenfenster für 29,3');
+ await enter('https://www.sefaria.org/Genesis.30.2?lang=bi');
+ await waitFor("/\\b30\\b/.test(document.querySelector('#rSection').selectedOptions[0]?.textContent||'')&&document.querySelector('#rOut .row[data-l=\"2\"]')",'Sefaria-Link öffnet Genesis 30');
+ await enter('Gen 1,1-2,4');
+ await waitFor("document.querySelector('#passDlg').open&&document.querySelectorAll('#passOut .pgb').length===2",'Bereich über Kapitelgrenze');
+ assert(/2:?.*1–4|1–4/.test(await js("document.querySelectorAll('#passOut .pgh')[1].textContent")),'zweiter Block endet bei 2,4');
+ await js("document.querySelector('#passDlg').close()");
  console.log('Electron: Sprungfeld mit Verlauf, Wortkarte, Orten, ANET-Stichwörtern und weiteren Suchzielen bestanden.');
 };

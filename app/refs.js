@@ -134,6 +134,49 @@ function splitRef(ref) {
 const overlapRange = (p, q) => !q || !p || (p.chap === q.chap && (!q.v1 || !p.v1 || (p.v1 <= q.v2 && p.v2 >= q.v1)));
 // Nur der Buchtitel einer Stelle („Mishnah Peah 6:6“ -> „Mishnah Peah“); auch bei freieren Bereichen („Shabbat 2a:1-3b“)
 const bookOf = ref => { const r = splitRef(ref); if (r.tail) return r.book; const m = String(ref).match(/^(.*?)\s+\d+[ab]?(?::\d+)*(?:-.*)?$/i); return m ? m[1] : String(ref).trim(); };
-const api = { parseTail, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
+// Eingabe im Sprungfeld in die von jumpTo verstandene Form bringen (nur für getippte oder eingefügte Stellen, nicht für interne Verweise):
+//  - Sefaria-Link: „https://www.sefaria.org/Genesis.29.3-5?lang=bi“ -> „Genesis 29:3-5“, „…/Berakhot.2a.5“ -> „Berakhot 2a:5“
+//  - Vorsilbe b/m/t/y/j vor einem Traktatkürzel: „bBer 2a“ -> „Berakhot 2a“, „m. Ber 1,1“ -> „Mishnah Berakhot 1:1“, „y Ber“ -> „Jerusalem Talmud Berakhot“
+//  - Buchkürzel der deutschen Literatur („Thren“, „1 Reg“) über lookups.titleOf (AutoRef)
+//  - deutsche Kommaschreibung, wenn die Stelle keinen Doppelpunkt hat: „Jes 53,1-12“ -> „Jes 53:1-12“, „Gen 1,1-2,4“ -> „Gen 1:1-2:4“,
+//    „Ex 20,2.5“ -> „Ex 20:2,5“, „Gen 29,3f“ -> „Gen 29:3-4“, „3ff“ -> „3“; „Ps 23, 24“ (mit Leerzeichen) bleibt eine Liste zweier Kapitel
+function sefariaLinkRef(q) {
+  const m = String(q).trim().match(/^(?:https?:\/\/)?(?:www\.)?sefaria\.org(?:\.il)?\/([^?#\s]+)/i); if (!m) return null;
+  let path; try { path = decodeURIComponent(m[1]); } catch { path = m[1]; }
+  path = path.replace(/^texts\//, '').replace(/_/g, ' ').replace(/\/+$/, '');
+  const r = path.match(/^(.+?)\.(\d+[ab]?(?:\.\d+)*)(?:-(\d+[ab]?(?:\.\d+)*))?$/i);
+  if (!r) return path;
+  const a = r[2].split('.'), b = r[3] ? r[3].split('.') : null;
+  return r[1] + ' ' + a.join(':') + (b ? '-' + b.join(':') : '');
+}
+const TRACT_PRE = { b: '', m: 'Mishnah ', t: 'Tosefta ', y: 'Jerusalem Talmud ', j: 'Jerusalem Talmud ' };
+function normalizeInputRef(q, lookups = {}) {
+  let s = String(q || '').trim(); if (!s) return s;
+  const link = sefariaLinkRef(s); if (link != null) return link;
+  const tract = x => lookups.tractate ? (lookups.tractate(x) || lookups.tractate(x.replace(/sch/gi, 's'))) : null;
+  return s.split(';').map(chunk => {
+    let c = chunk.trim();
+    // Buchteil und Rest (ab der ersten Kapitelzahl)
+    const bm = c.match(/^((?:[1-5]|i{1,3})?\.?\s*\p{L}[\p{L}.' ]*?)\s*(?=\d)(.*)$/iu);
+    if (bm) {
+      let book = bm[1].trim(), rest = bm[2];
+      const pm = book.match(/^([bmtyj])\.?\s*(\p{Lu}[\p{L}. ]*)$/u), pt = pm && tract(pm[2].replace(/\.$/, '').trim());
+      if (pt) book = TRACT_PRE[pm[1].toLowerCase()] + pt.title;
+      else { const t = lookups.titleOf && lookups.titleOf(book); if (t) book = t; else if (/^\d+[ab]\b/.test(rest)) { const t2 = tract(book.replace(/\.$/, '')); if (t2 && t2.bavli) book = t2.title; } }
+      c = book + ' ' + rest;
+    }
+    if (!c.includes(':')) {
+      let done = false;
+      c = c.replace(/(\d+[ab]?),(?=\d)/, (all, n) => { done = true; return n + ':'; });
+      if (done) {
+        c = c.replace(/([-–]\s*\d+),(?=\d)/g, '$1:'); // „1,1-2,4“: Ende eines Bereichs über Kapitelgrenzen
+        const k = c.indexOf(':'); c = c.slice(0, k) + c.slice(k).replace(/(\d)\.(?=\d)/g, '$1,'); // „20,2.5“: Punkt trennt Verse
+      }
+    }
+    c = c.replace(/([:,]\s*)(\d+)(ff?)(?![\p{L}\d])/gu, (all, pre, n, f) => pre + n + (f === 'f' ? '-' + (+n + 1) : '')); // „3f“ = 3–4, „3ff“ = ab 3
+    return c;
+  }).join('; ');
+}
+const api = { parseTail, normalizeInputRef, sefariaLinkRef, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Refs = api;
 })();

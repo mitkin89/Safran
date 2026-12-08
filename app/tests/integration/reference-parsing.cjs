@@ -90,3 +90,19 @@ console.log('refs ok');
   a.strictEqual(R.bookOf('Shabbat 2a:1-3b'), 'Shabbat'); a.strictEqual(R.bookOf('Tosefta Berakhot (Lieberman) 1:1'), 'Tosefta Berakhot (Lieberman)');
   console.log('Stellen-Zerleger gemeinsam: ok');
 }
+
+// Eingaben im Sprungfeld: Sefaria-Links, Kürzel, deutsche Kommaschreibung
+{
+  const A = require('../../autoref.js'), L = { titleOf: A.titleOf, tractate: A.tractate }, n = q => R.normalizeInputRef(q, L);
+  const cases = {
+    'Genesis 29,3': 'Genesis 29:3', 'Jes 53,1-12': 'Isaiah 53:1-12', 'Gen 1,1-2,4': 'Genesis 1:1-2:4', 'Ex 20,2.5': 'Exodus 20:2,5',
+    'Gen 29,3f': 'Genesis 29:3-4', 'Gen 29,3ff': 'Genesis 29:3', '1 Mose 29,3': 'Genesis 29:3', 'Thren 3,22': 'Lamentations 3:22', '1 Reg 18,21': 'I Kings 18:21',
+    'Psalms 23, 24': 'Psalms 23, 24', 'Gen 1:1-5,9': 'Genesis 1:1-5,9',
+    'bBer 2a': 'Berakhot 2a', 'm. Ber 1,1': 'Mishnah Berakhot 1:1', 't. Ber 1,1': 'Tosefta Berakhot 1:1', 'y Ber 1,1': 'Jerusalem Talmud Berakhot 1:1', 'Schabb 31a': 'Shabbat 31a',
+    'https://www.sefaria.org/Genesis.29.3?lang=bi': 'Genesis 29:3', 'https://www.sefaria.org/Berakhot.2a.5': 'Berakhot 2a:5',
+    'www.sefaria.org/Genesis.29.3-30.2': 'Genesis 29:3-30:2', 'https://www.sefaria.org/Mishnah_Berakhot.1.1': 'Mishnah Berakhot 1:1',
+    'Midrash Tanchuma, Vaera 16': 'Midrash Tanchuma, Vaera 16', 'Noach': 'Noach',
+  };
+  for (const [q, want] of Object.entries(cases)) assert.strictEqual(n(q), want, q);
+  console.log('Sprungfeld-Eingaben: ok');
+}

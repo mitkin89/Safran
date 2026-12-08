@@ -297,7 +297,7 @@
     if (e.key !== 'Enter' || e.target.id !== 'ntIn') return;
     const q = e.target.value.trim();
     if (!q) return;
-    let ok = await jumpTo(q);
+    let ok = await jumpTo(inputRef(q));
     if (!ok) { const m = $('#ntMsg'); if (m) m.textContent = 'Nicht gefunden – nur Bücher aus deiner Bibliothek sind möglich.'; }
   });
 
@@ -1725,11 +1725,15 @@
     input.addEventListener('input', () => { suggEl._for = input; });
   }
   attachSuggest($('#jump'));
+  // getippte oder eingefügte Stelle: Sefaria-Link, Kürzel (bBer, m. Ber, Thren), deutsche Kommaschreibung (Jes 53,1-12) – siehe Refs.normalizeInputRef
+  const inputRef = q => window.Refs.normalizeInputRef(q, window.AutoRef ? { titleOf: window.AutoRef.titleOf, tractate: window.AutoRef.tractate } : {});
+  const looksLikeLink = q => /^\s*(?:https?:\/\/|www\.)/i.test(q);
   $('#jump').addEventListener('keydown', async e => {
     if (e.key !== 'Enter') return;
     if ((e.shiftKey || e.metaKey || e.ctrlKey) && jumpSearch($('#jump').value)) { $('#jump').classList.remove('bad'); return; } // Umschalt/Cmd+Enter: immer suchen
-    let ok = await jumpTo($('#jump').value);
-    if (!ok) ok = jumpSearch($('#jump').value); // kein Buch und keine Stelle: die Wörter im Tanach suchen
+    const raw = $('#jump').value;
+    let ok = await jumpTo(inputRef(raw));
+    if (!ok && !looksLikeLink(raw)) ok = jumpSearch(raw); // kein Buch und keine Stelle: die Wörter im Tanach suchen (ein Link wird nie gesucht)
     $('#jump').classList.toggle('bad', !ok);
   });
   $('#jump').addEventListener('input', () => $('#jump').classList.remove('bad'));
