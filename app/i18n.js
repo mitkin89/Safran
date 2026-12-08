@@ -1393,7 +1393,6 @@
     'Alle in der Septuaginta belegten Formen dieses Wortes als Tabelle': 'All forms of this word attested in the Septuagint, as a table',
     'Zuletzt geöffnet': 'Recently opened',
     'Suche nach „{}“ in {}': 'Search for “{}” in {}',
-    'Suche nach „{}“ in allen Werken (Konkordanz)': 'Search for “{}” in all works (concordance)',
     '„{}“ im Wörterbuch nachschlagen': 'Look up “{}” in the dictionary',
     '„{}“ in den ANET-Stichwörtern': '“{}” in the ANET keywords',
     'Startet die Suche nach diesem Wort in der Septuaginta (Treffer „Alle Formen“)': 'Starts the search for this word in the Septuagint (match “All forms”)',

@@ -1,5 +1,5 @@
 'use strict';
-// Sprungfeld oben: Verlauf beim Anklicken, Wortkarte für Namen und hebräische Wörter, Orte, ANET-Stichwörter, weitere Suchziele
+// Sprungfeld oben: Verlauf beim Anklicken, Wortkarte für Namen und hebräische Wörter, Orte, ANET-Stichwörter, Suche im Buch und Wörterbuch
 const assert=require('node:assert/strict');
 module.exports=async({js,waitFor,book})=>{
  await book('Genesis');await waitFor("document.querySelector('#rTitle').textContent.includes('Genesis')",'Genesis');
@@ -13,7 +13,7 @@ module.exports=async({js,waitFor,book})=>{
  // biblischer Name: Wortkarte, Ort auf der Karte
  await type('Laban');
  await waitFor(`${rows}.some(t=>t.includes('📇')&&t.includes('Laban'))`,'Wortkarte für Laban');
- assert(await js(`${rows}.some(t=>t.includes('in allen Werken')||t.includes('in all works'))`),'Konkordanz angeboten');
+ assert(!(await js(`${rows}.some(t=>t.includes('in allen Werken')||t.includes('in all works'))`)),'keine Konkordanzsuche');
  assert(await js(`${rows}.some(t=>t.includes('Wörterbuch')||t.includes('dictionary'))`),'Wörterbuch angeboten');
  assert(await js(`${rows}.some(t=>/in Genesis/.test(t))`),'Suche im offenen Buch angeboten');
  await type('Lachisch');

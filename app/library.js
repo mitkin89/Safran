@@ -1654,11 +1654,10 @@
     }
     return out;
   }
-  function jumpSearches(q) { // Suchen außer im Tanach: im offenen Buch, in allen Werken, im Wörterbuch
+  function jumpSearches(q) { // Suchen außer im Tanach: im offenen Buch, im Wörterbuch
     const out = [], g = view && view.group;
     if (g && !linksUI.TANAKH_BOOKS.has(g.title)) out.push({ act: 'book', html: '🔍 ' + jumpHtml('Suche nach „{}“ in {}', q, g.title), run: () => { if (dictOpen) toggleDict(false); if (cmtOpen) toggleCmt(false); showTab('search'); $('#sq').value = q; searchUI.selectBook(g); } });
     else if (g) out.push({ act: 'book', html: '🔍 ' + jumpHtml('Suche nach „{}“ in {}', q, g.title), run: () => jumpSearch(q, [g.title]) });
-    out.push({ act: 'conc', html: '🔍 ' + jumpHtml('Suche nach „{}“ in allen Werken (Konkordanz)', q), run: () => { showTab('search'); searchUI.concordance(q); } });
     out.push({ act: 'dict', html: '📖 ' + jumpHtml('„{}“ im Wörterbuch nachschlagen', q), run: () => openDict(q) });
     return out;
   }
