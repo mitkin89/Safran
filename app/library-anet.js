@@ -468,6 +468,17 @@ function create(host) {
     return ids.size;
   };
   window.__anetOpen = () => { if ($('#anetPanel').hidden) open(); };
+  // Für das Sprungfeld oben: Zahl der COS-/TUAT-Texte, deren Stichwörter (auch deutsche Suchwörter) mit einem Wort der Eingabe beginnen
+  // null, solange die Stichwörter nicht geladen sind (ctxReady lädt sie nach)
+  window.__anetSubjectCount = q => {
+    const f = fold(q).trim(); if (f.length < 3 || !window.ANET_CTX) return null;
+    let n = 0;
+    for (const kind of ['c', 't']) for (const r of Object.values(window.ANET_CTX[kind] || {})) { const s = r[5] || []; if (s.length && fold(s.join(' ') + ' ' + subjDe(s)).split(/[^a-z0-9]+/).some(w => w.startsWith(f))) n++; }
+    return n;
+  };
+  window.__anetCtxReady = () => window.ANET_CTX ? Promise.resolve(true) : script('anet-context.js', () => window.ANET_CTX).then(() => true, () => false);
+  // Katalog mit dieser Suche öffnen
+  window.__anetSearch = async q => { await load(); catalog = true; cosView = ''; qCat = q; $('#anFilter').value = q; syncButton(); $('#anetPanel').hidden = false; render(); return true; };
   // Verdrahtung
   document.addEventListener('click',e=>{
     const site=e.target.closest('[data-an-site]');if(!site)return;

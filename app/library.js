@@ -1531,12 +1531,12 @@
     return true;
   }
   // Springen-Feld als Suche: Wörter (hebräisch: mit allen Formen) im Tanach suchen; die Fundstellen stehen als Lesetext in einem eigenen Tab
-  function jumpSearch(q) {
+  function jumpSearch(q, titles = null) {
     q = String(q || '').trim();
     if (!q || !/\p{L}/u.test(q)) return false;
     const he = /[֐-׿]/.test(q);
     saveScroll();
-    const nv = { group: null, sres: { q, he, limit: 300, html: null, params: { query: q, extra: [], distance: -1, ordered: false, fuzzy: false, prefix: false, kinds: he ? ['he'] : ['de', 'en'], categories: [], titles: [...linksUI.TANAKH_BOOKS], wlc: true, lemma: he } } };
+    const nv = { group: null, sres: { q, he, limit: 300, html: null, params: { query: q, extra: [], distance: -1, ordered: false, fuzzy: false, prefix: false, kinds: he ? ['he'] : ['de', 'en'], categories: [], titles: titles || [...linksUI.TANAKH_BOOKS], wlc: true, lemma: he } } };
     if (view && !view.group && tabs[tabIdx] === view) tabs[tabIdx] = nv; // „Neuer Tab“ oder alte Suche wird ersetzt
     else addTab(nv);
     view = nv;
@@ -1616,6 +1616,52 @@
   const authorKeys = new WeakMap();
   const authorKey = g => { let k = authorKeys.get(g); if (k === undefined) { k = [...new Set(g.versions.map(v => String(v.versionTitle || '').split(/[,(–—:]/)[0].trim()).filter(a => a && a !== 'merged' && a.length <= 60))].map(a => [a, normT(a)]); authorKeys.set(g, k); } return k; };
   const authorHit = (g, q) => q.length >= 3 ? authorKey(g).find(([, n]) => n.split(' ').some(w => w.startsWith(q))) : null;
+  // Sprungfeld: weitere Ziele für ein eingetipptes Wort. Wortkarte (hebräisches Wort oder biblischer Name), Orte auf der Karte, ANET-Stichwörter.
+  // Fehlende Daten (OSHB-Lemmata, ANET-Stichwörter) werden einmal nachgeladen; danach baut again() die Vorschläge neu, wenn die Eingabe noch dieselbe ist.
+  const jumpFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').toLowerCase().replace(/ß/g, 'ss');
+  const jumpHtml = (key, q, ...rest) => esc(I18N.t(key, '\u0000', ...rest)).replace('\u0000', `<span dir="auto">${esc(q)}</span>`);
+  let jumpLemLoading = null, jumpCtxLoading = null;
+  function jumpLater(promise, again, input) { const v = input.value; promise.then(() => { if (document.activeElement === input && input.value === v) again(); }); }
+  async function openCardFor(ids) {
+    if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
+    wordCardsUI.openForms(ids[0], null, 'card');
+  }
+  function jumpTargets(q, again, input) {
+    const out = [], f = jumpFold(q).trim(), he = /[\u05D0-\u05EA]/.test(q);
+    if (!window.OSHB_LEMMAS) { if (!jumpLemLoading) jumpLemLoading = window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null); jumpLater(jumpLemLoading, again, input); }
+    const LEM = window.OSHB_LEMMAS, gl = l => I18N.lang === 'de' && l[2] ? l[2] : l[1];
+    if (LEM && he) { // hebräisches Wort: Wortkarte des Lexikoneintrags mit gleichen Konsonanten
+      const ids = lemIdsFor(q);
+      if (ids) { const l = LEM[ids[0]]; out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: <span lang="he" dir="rtl">${esc(l[0])}</span> ${esc(gl(l))}`, run: () => openCardFor(ids) }); }
+    } else if (LEM && f.length >= 3) { // biblischer Name (Person, Ort, Volk): Wortkarte mit Onomastikon
+      const hits = [];
+      for (const [id, l] of Object.entries(LEM)) {
+        if (!/^[A-ZÄÖÜ]/.test(l[1] || '')) continue;
+        const ws = jumpFold((l[2] || '') + ' ' + l[1]).split(/[^a-z0-9]+/);
+        if (ws.includes(f)) hits.push([0, id, l]); else if (ws.some(w => w.startsWith(f))) hits.push([1, id, l]);
+      }
+      hits.sort((a, b) => a[0] - b[0]);
+      for (const [, id, l] of hits.slice(0, 3)) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: ${esc(gl(l))} <span lang="he" dir="rtl">${esc(l[0])}</span>`, run: () => openCardFor([id]) });
+    }
+    if (window.__mapQFindStrict) for (const i of window.__mapQFindStrict(q).slice(0, 3)) { // Orte
+      const p = window.__mapPlace(i); if (!p) continue;
+      out.push({ act: 'map', html: `🗺 ${esc(p.name)}${p.he ? ` <span lang="he" dir="rtl">${esc(p.he)}</span>` : ''}`, sub: [p.type, p.n ? p.n + ' ' + I18N.t(p.n === 1 ? 'Stelle' : 'Stellen') : ''].filter(Boolean).join(' · '), run: () => window.__mapQGo(i) });
+    }
+    if (window.__anetSubjectCount && !he && f.length >= 3) { // ANET-Stichwörter (Feste, Rituale, Gattungen …)
+      const n = window.__anetSubjectCount(q);
+      if (n == null) { if (!jumpCtxLoading) jumpCtxLoading = window.__anetCtxReady(); jumpLater(jumpCtxLoading, again, input); }
+      else if (n) out.push({ act: 'anet', html: '🏛 ' + jumpHtml('„{}“ in den ANET-Stichwörtern', q), sub: I18N.t(n === 1 ? '1 Text' : '{} Texte', n), run: () => window.__anetSearch(q) });
+    }
+    return out;
+  }
+  function jumpSearches(q) { // Suchen außer im Tanach: im offenen Buch, in allen Werken, im Wörterbuch
+    const out = [], g = view && view.group;
+    if (g && !linksUI.TANAKH_BOOKS.has(g.title)) out.push({ act: 'book', html: '🔍 ' + jumpHtml('Suche nach „{}“ in {}', q, g.title), run: () => { if (dictOpen) toggleDict(false); if (cmtOpen) toggleCmt(false); showTab('search'); $('#sq').value = q; searchUI.selectBook(g); } });
+    else if (g) out.push({ act: 'book', html: '🔍 ' + jumpHtml('Suche nach „{}“ in {}', q, g.title), run: () => jumpSearch(q, [g.title]) });
+    out.push({ act: 'conc', html: '🔍 ' + jumpHtml('Suche nach „{}“ in allen Werken (Konkordanz)', q), run: () => { showTab('search'); searchUI.concordance(q); } });
+    out.push({ act: 'dict', html: '📖 ' + jumpHtml('„{}“ im Wörterbuch nachschlagen', q), run: () => openDict(q) });
+    return out;
+  }
   function attachSuggest(input, opts = {}) {
     if (!suggEl) { suggEl = document.createElement('div'); suggEl.id = 'suggest'; suggEl.hidden = true; document.body.appendChild(suggEl); document.addEventListener('mousedown', e => { if (!e.target.closest('#suggest')) suggEl.hidden = true; }); }
     let list = [], sel = -1;
@@ -1623,6 +1669,14 @@
     const split = v => { const ld = v.match(/^\s*([1-5]|i{1,3})\.?\s*(?=\p{L})/iu); if (ld) { const r = split0(v.slice(ld[0].length)); return { book: (ld[1] + ' ' + r.book).trim(), rest: r.rest }; } return split0(v); };
     const split0 = v => { const m = v.match(/^(.*?)(\s*(?:\b(?:daf|kapitel|chapter|kap)\s*)?\d.*)?$/i); return { book: (m[1] || '').trim(), rest: m[2] || '' }; };
     const show = () => {
+      if (input.id === 'jump' && input.dataset.start && input.value.trim() === input.dataset.start) { // nur angeklickt: zuletzt geöffnete Stellen
+        const hist = (navigationUI.history || []).filter(h => groupsByKey.has(h.key)).slice(0, 10);
+        list = hist.map(h => ({ hist: h }));
+        if (!list.length) { hide(); return; }
+        sel = -1;
+        suggEl.innerHTML = `<div class="sh">${esc(I18N.t('Zuletzt geöffnet'))}</div>` + list.map((g, i) => `<div class="si" data-i="${i}">↺ ${esc(g.hist.title)}${deNames(g.hist.title) ? ` <small>(${esc(deNames(g.hist.title))})</small>` : ''}<span class="muted">${esc(g.hist.label)}${g.hist.row ? ' · ' + esc(g.hist.row) : ''}</span></div>`).join('');
+        place(); return;
+      }
       const { book, rest } = split(input.value);
       const q = normT(book);
       if (!q || rest.trim()) { hide(); return; } // Vorschläge nur, solange noch kein Kapitel eingegeben ist
@@ -1633,25 +1687,32 @@
       hits.sort((a, b) => (normT(a.title).startsWith(q) ? 0 : 1) - (normT(b.title).startsWith(q) ? 0 : 1));
       const first = hits.filter(g => normT(g.title).startsWith(q)), other = hits.filter(g => !normT(g.title).startsWith(q));
       list = [...pars, ...SefOrder.sortTitles(first), ...SefOrder.sortTitles(other)].slice(0, 8 + pars.length).concat(extra, byAuthor);
-      if (input.id === 'jump' && /\p{L}/u.test(book)) list.push({ search: book }); // immer wählbar: das Wort im Tanach suchen
+      if (input.id === 'jump' && /\p{L}/u.test(book)) list.push(...jumpTargets(book, show, input), { search: book }); // Wortkarte, Orte, ANET; immer wählbar: das Wort im Tanach suchen
+      if (input.id === 'jump' && /\p{L}/u.test(book)) list.push(...jumpSearches(book));
       if (!list.length) { hide(); return; }
       sel = -1;
-      suggEl.innerHTML = list.map((g, i) => g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
+      suggEl.innerHTML = list.map((g, i) => g.act ? `<div class="si" data-i="${i}">${g.html}${g.sub ? `<span class="muted">${esc(g.sub)}</span>` : ''}</div>` : g.search ? `<div class="si" data-i="${i}">🔍 ${esc(I18N.t('Suche nach'))} „<span dir="auto">${esc(g.search)}</span>“ ${esc(I18N.t('im Tanach'))}</div>` : g.parasha ? `<div class="si" data-i="${i}">${esc(I18N.t('Parascha'))} ${esc(g.parasha.name)} <small dir="rtl">${esc(g.parasha.he)}</small><span class="muted">${esc(window.Parashot.label(g.parasha))}</span></div>` : g.x ? `<div class="si" data-i="${i}">${esc(g.x)}<span class="muted">${esc(g.sub || '')}</span></div>` : `<div class="si" data-i="${i}">${esc(g.title)}${g.by ? ` <small>(${esc(g.by)})</small>` : ''}${deNames(g.title) ? ` <small>(${esc(deNames(g.title))})</small>` : ''}${g.heTitle ? ` <small dir="rtl">${esc(g.heTitle)}</small>` : ''}<span class="muted">${esc(g.cats.slice(-1)[0] || '')}</span></div>`).join('');
+      place();
+    };
+    function place() {
       const r = input.getBoundingClientRect();
       suggEl.style.left = r.left + 'px'; suggEl.style.top = (r.bottom + 2) + 'px'; suggEl.style.minWidth = Math.max(240, r.width) + 'px';
-      suggEl.hidden = false;
-    };
+      suggEl.hidden = false; suggEl._for = input;
+    }
     const pick = i => {
       const g = list[i]; if (!g) return;
+      if (g.hist) { hide(); const grp = groupsByKey.get(g.hist.key); if (grp) openGroup(grp, { sectionPath: JSON.parse(g.hist.sk), rowLabel: g.hist.row || undefined }); input.blur(); return; }
+      if (g.act) { hide(); input.classList.remove('bad'); input.blur(); g.run(); return; }
       if (g.search) { hide(); const ok = jumpSearch(g.search); input.classList.toggle('bad', !ok); if (ok && input.id === 'jump') input.dispatchEvent(new Event('blur')); return; }
       if (g.parasha) { input.value = g.parasha.name; hide(); input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })); return; }
       input.value = (g.x || g.title) + ' '; hide(); input.focus();
       input.dispatchEvent(new Event('input', { bubbles: true }));
       hide();
     };
-    const mark = () => [...suggEl.children].forEach((c, i) => c.classList.toggle('on', i === sel));
+    const mark = () => { const rows = [...suggEl.querySelectorAll('.si')]; rows.forEach((c, i) => c.classList.toggle('on', i === sel)); rows[sel]?.scrollIntoView({ block: 'nearest' }); };
     input.addEventListener('input', show);
     input.addEventListener('focus', () => { if (input.value) show(); });
+    input.addEventListener('suggest', () => { suggEl._for = input; show(); }); // ausdrücklich zeigen (Sprungfeld geöffnet)
     input.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== input) hide(); }, 150));
     input.addEventListener('keydown', e => {
       if (suggEl.hidden || !list.length) return;
@@ -1678,10 +1739,10 @@
     const open = () => {
       if (!view || !view.group) return;
       startVal = $('#rTitle').textContent.replace(/\s+/g, ' ').trim();
-      $('#rTitle').hidden = true; $('#jump').hidden = false; $('#jump').value = startVal; $('#jump').classList.remove('bad');
-      $('#jump').focus(); $('#jump').select();
+      $('#rTitle').hidden = true; $('#jump').hidden = false; $('#jump').value = startVal; $('#jump').dataset.start = startVal; $('#jump').classList.remove('bad');
+      $('#jump').focus(); $('#jump').select(); $('#jump').dispatchEvent(new Event('suggest'));
     };
-    const close = () => { $('#jump').hidden = true; $('#rTitle').hidden = false; };
+    const close = () => { $('#jump').hidden = true; $('#rTitle').hidden = false; delete $('#jump').dataset.start; };
     $('#rTitle').addEventListener('click', open);
     $('#rTitle').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     $('#jump').addEventListener('keydown', async e => {

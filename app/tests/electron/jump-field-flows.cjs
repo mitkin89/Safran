@@ -1,0 +1,34 @@
+'use strict';
+// Sprungfeld oben: Verlauf beim Anklicken, Wortkarte für Namen und hebräische Wörter, Orte, ANET-Stichwörter, weitere Suchziele
+const assert=require('node:assert/strict');
+module.exports=async({js,waitFor,book})=>{
+ await book('Genesis');await waitFor("document.querySelector('#rTitle').textContent.includes('Genesis')",'Genesis');
+ const rows="[...document.querySelectorAll('#suggest:not([hidden]) .si')].map(x=>x.textContent)";
+ const type=async v=>{await js(`{const j=document.querySelector('#jump');j.value=${JSON.stringify(v)};j.dispatchEvent(new Event('input',{bubbles:true}))}`);};
+ // Anklicken ohne Tippen: zuletzt geöffnete Stellen statt „Suche nach Genesis …“
+ await js("document.querySelector('#rTitle').click()");
+ await waitFor("!document.querySelector('#suggest').hidden&&document.querySelector('#suggest .sh')",'Verlauf beim Anklicken');
+ assert(await js(`${rows}.some(t=>t.includes('Genesis'))`),'Verlauf nennt Genesis');
+ assert(!(await js(`${rows}.some(t=>/Suche nach|Search for/.test(t))`)),'keine Suche nach dem eigenen Titel');
+ // biblischer Name: Wortkarte, Ort auf der Karte
+ await type('Laban');
+ await waitFor(`${rows}.some(t=>t.includes('📇')&&t.includes('Laban'))`,'Wortkarte für Laban');
+ assert(await js(`${rows}.some(t=>t.includes('in allen Werken')||t.includes('in all works'))`),'Konkordanz angeboten');
+ assert(await js(`${rows}.some(t=>t.includes('Wörterbuch')||t.includes('dictionary'))`),'Wörterbuch angeboten');
+ assert(await js(`${rows}.some(t=>/in Genesis/.test(t))`),'Suche im offenen Buch angeboten');
+ await type('Lachisch');
+ await waitFor(`${rows}.some(t=>t.startsWith('🗺')&&/Lachish/.test(t))`,'Ort Lachisch');
+ await js(`{const i=${rows}.findIndex(t=>t.startsWith('🗺'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
+ await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.sel>=0&&/Lachish/.test(document.querySelector('#mapInfo h4')?.textContent||'')",'Karte zeigt Lachisch');
+ // ANET-Stichwort
+ await js("document.querySelector('#rTitle').click()");await type('Passa');
+ await waitFor(`${rows}.some(t=>t.startsWith('🏛'))`,'ANET-Stichwort Passa');
+ await js(`{const i=${rows}.findIndex(t=>t.startsWith('🏛'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
+ await waitFor("!document.querySelector('#anetPanel').hidden&&document.querySelector('#anFilter').value==='Passa'&&document.querySelector('#anBody [data-cos-id],#anBody [data-tuat-id]')",'ANET-Katalog mit Passa');
+ // hebräisches Wort: Wortkarte
+ await js("document.querySelector('#rTitle').click()");await type('לבן');
+ await waitFor(`${rows}.some(t=>t.includes('📇'))`,'Wortkarte für לבן');
+ await js(`{const i=${rows}.findIndex(t=>t.includes('📇'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
+ await waitFor("!document.querySelector('#formsPanel').hidden&&document.querySelector('#fmHead .fmLem')",'Wortkarte geöffnet');
+ console.log('Electron: Sprungfeld mit Verlauf, Wortkarte, Orten, ANET-Stichwörtern und weiteren Suchzielen bestanden.');
+};

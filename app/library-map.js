@@ -752,6 +752,10 @@ window.LibraryMap = (() => {
   host.$('#mapQList')?.addEventListener('mousedown', e => { const r = e.target.closest('.mq[data-i]'); if (r) { e.preventDefault(); mapQGo(+r.dataset.i); } });
   host.$('#mapQ')?.addEventListener('blur', () => setTimeout(() => { host.$('#mapQList').hidden = true; }, 150));
   window.__mapQFind = mapQFind;
+  // Für das Sprungfeld oben: nur Orte, deren Name (deutsch, englisch, hebräisch) mit der Eingabe beginnt; Ort auf der Karte zeigen
+  window.__mapQFindStrict = q => { const f = mqFold(q).trim(); if (f.length < 3) return []; return mapQFind(q).filter(i => { const k = mqKeys[i]; return k && (k[0].startsWith(f) || k[1].startsWith(f) || k[2].split(/\s+/).some(w => w.startsWith(f))); }); };
+  window.__mapPlace = i => { const p = BM && BM.places[i]; return p ? { name: p[0], he: mapHe(p), n: (p[4] || []).length, type: mapTypeT(p[1]) } : null; };
+  window.__mapQGo = mapQGo;
   host.$('#mapAnetAll')?.addEventListener('click', () => window.__anetMapAll?.());
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;
