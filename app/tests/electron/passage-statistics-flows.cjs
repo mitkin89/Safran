@@ -69,6 +69,11 @@ module.exports=async({win,js,waitFor,book})=>{
  if(process.env.SAFRAN_SIM_CAPTURE){await js("document.querySelector('#apBody [data-scope=c] .apSimilar').scrollIntoView({block:'start'})");win.showInactive();win.webContents.invalidate();await new Promise(r=>setTimeout(r,800));fs.writeFileSync(process.env.SAFRAN_SIM_CAPTURE,(await win.webContents.capturePage()).toPNG());}
  await js("document.querySelector('#apBody [data-scope=c] [data-sim-mode=p]').click()");
  await waitFor("document.querySelector('#apBody [data-scope=c] .apSimPhrase')",'gemeinsame Wendungen');
+ assert(await js("[...document.querySelectorAll('#apBody [data-scope=c] [data-sim]')].every(b=>!b.dataset.sim.startsWith('Genesis '))"),'Tanachliste zeigt nur andere Bücher');
+ assert(['Andere Bücher','Other books'].includes(await js("document.querySelector('#apBody [data-scope=c] button[data-compare=tanakh]').textContent")),'Knopf heißt bei ähnlichen Kapiteln „Andere Bücher“');
+ await js("document.querySelector('#apBody [data-scope=c] button[data-compare=book]').click()");
+ await waitFor("document.querySelector('#apBody [data-scope=c] .apSeg [data-seg=similar].on')&&document.querySelector('#apBody [data-scope=c] .apSimPhrase')",'Wendungen im eigenen Buch');
+ assert(await js("[...document.querySelectorAll('#apBody [data-scope=c] [data-sim]')].every(b=>b.dataset.sim.startsWith('Genesis '))"),'Buchliste zeigt nur Genesis');
  const simKey=await js("document.querySelector('#apBody [data-scope=c] [data-sim]').dataset.sim");
  await js("document.querySelector('#apBody [data-scope=c] [data-sim]').click()");
  await waitFor(`document.querySelector('#apBody [data-scope=c] [data-cc-chapter=b]')?.value==='${simKey.split(' ').at(-1)}'&&document.querySelector('#apBody [data-scope=c] .ccSummary')`,'Kapitelvergleich mit dem ähnlichen Kapitel');

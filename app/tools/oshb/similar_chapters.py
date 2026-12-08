@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Similar chapters in the Tanakh (Westminster Leningrad Codex, OSHB) -> similar-chapters.js
 
-Three measures, each for the whole Tanakh and within the same book:
+Three measures, each for the other books of the Tanakh and within the same book:
   w  vocabulary: cosine of TF-IDF vectors over the lemmas of nouns, verbs, adjectives and names
      (prepositions, conjunctions, particles, pronouns and the article are left out); the four lemmas that
      contribute most are listed with every hit.
@@ -11,7 +11,8 @@ Three measures, each for the whole Tanakh and within the same book:
      Tanakh (sequences in more than 40 chapters do not count); the rarest shared phrase are listed.
 Output per chapter (key "Book c"): {w:[[key,score,[lemma ids]],…], wb:[…],
   r:[[key,score,[family ids]],…], rb:[…], p:[[key,score,[phrase]],…], pb:[…]},
-six hits each, neighbouring chapters included (the app can hide them).
+six hits each. w, r, p list only chapters from other books (the same book has its own lists wb, rb, pb,
+which include neighbouring chapters; the app can hide them).
 Usage: python3 tools/oshb/similar_chapters.py"""
 import json,math,re,pathlib,collections
 ROOT=pathlib.Path(__file__).resolve().parents[2]
@@ -94,7 +95,7 @@ for k in chap:
   for g,x in pv[k].items():
     for o in pinv[g]:
       if o!=k:ps[o]+=x
-  def top(c,same,n=6):return [o for o,_ in c.most_common() if (book(o)==book(k))==same or not same][:n] if not same else [o for o,_ in c.most_common() if book(o)==book(k)][:n]
+  def top(c,same,n=6):return [o for o,_ in c.most_common() if (book(o)==book(k))==same][:n]
   def words(o):return [l for l,_ in sorted(((l,vec[k][l]*vec[o].get(l,0)) for l in vec[k]),key=lambda x:-x[1])[:4] if vec[o].get(l)]
   def phrases(o):
     shared=sorted((g for g in pv[k] if g in pv[o]),key=lambda g:-pidf[g])[:1]
@@ -102,9 +103,9 @@ for k in chap:
   pmax=max(ps.values()) if ps else 1
   rec={}
   for name,c,same in (('w',sc,False),('wb',sc,True)):
-    rec[name]=[[o,round(c[o],3),words(o)] for o in ([o for o,_ in c.most_common(6)] if not same else top(c,True))]
+    rec[name]=[[o,round(c[o],3),words(o)] for o in top(c,same)]
   for name,c,same in (('p',ps,False),('pb',ps,True)):
-    rec[name]=[[o,round(c[o],1),phrases(o)] for o in ([o for o,_ in c.most_common(6)] if not same else top(c,True)) if c[o]>0]
+    rec[name]=[[o,round(c[o],1),phrases(o)] for o in top(c,same) if c[o]>0]
   for name,same in (('r',False),('rb',True)):
     hits=top(rs,same)
     rec[name]=[[o,round(rs[o],3),sorted((r for r in rv[k] if r in rv[o]),key=lambda r:-rv[k][r]*rv[o][r])[:4]] for o in hits if round(rs[o],3)>0]
