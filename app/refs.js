@@ -177,6 +177,16 @@ function normalizeInputRef(q, lookups = {}) {
     return c;
   }).join('; ');
 }
-const api = { parseTail, normalizeInputRef, sefariaLinkRef, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
+// Tosefta nach Zuckermandel (z. B. ALMA) -> Halacha in Safrans/Sefarias Einteilung; Z = window.TOSEFTA_ZUCK
+// ({"Tosefta X": [Zieltitel, {"C:H": "C:H"}, Form]}). Fehlt die Halacha in der Wiener Handschrift, gilt die vorige des Kapitels (approx).
+function toseftaZuck(ref, Z) {
+  const m = /^(Tosefta .+?) (\d+):(\d+)$/.exec(ref || ''); if (!m || !Z) return null;
+  const T = Z[m[1]] || Z[m[1].replace(/['’]/g, '')]; if (!T) return null;
+  const [tt, mm, sh] = T, c = +m[2], h = +m[3], ok = k => c <= sh.length && k <= sh[c - 1];
+  let r = mm[c + ':' + h] || (ok(h) ? c + ':' + h : ''), approx = false;
+  for (let k = h - 1; !r && k > 0; k--) { r = mm[c + ':' + k] || (ok(k) ? c + ':' + k : ''); approx = !!r; }
+  return r ? { ref: tt + ' ' + r, approx } : null;
+}
+const api = { toseftaZuck, parseTail, normalizeInputRef, sefariaLinkRef, splitRef, overlapRange, bookOf, normT, rowVerse, noteId, parseVerseList, fmtVerses, relatedTitles, sefariaUrl, noteUrl, parseMulti, deHit, deNames, canonBook };
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Refs = api;
 })();

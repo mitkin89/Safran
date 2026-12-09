@@ -465,6 +465,38 @@ window.LibraryWordPopup = (() => {
     return section;
   }
 
+  // Bezüge (MACULA): worauf dieses Wort verweist bzw. was im Kapitel dasselbe meint; Klick markiert alle Stellen im Kapitel
+  let refMarks = null;
+  const refMarker = () => refMarks || (refMarks = window.LibraryReferents.create({
+    root: $('#rOut'),
+    context: () => { const v = reader.view, c = apChap(v?.sections?.[v.idx]); return v?.group && /^\d+$/.test(c || '') ? { book: v.group.title, chap: c } : null; },
+    westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(mtWords),
+  }));
+  async function referentSection(w) {
+    if (!window.LibraryReferents) return null;
+    const cell = w.closest('.cell[data-mt="1"]'), row = w.closest('.row[data-l]');
+    const view = reader.view, chap = apChap(view?.sections?.[view.idx]), verse = row && verseOf(row.dataset.l), book = view?.group?.title;
+    if (!cell || !book || !/^\d+$/.test(chap || '') || !verse) return null;
+    const index = mtWords(cell).indexOf(w); if (index < 0) return null;
+    const R = window.LibraryReferents, D = await R.load(book); if (!D) return null;
+    const list = R.at(D, chap, verse, index); if (!list.length) return null;
+    if (!window.OSHB_LEMMAS) await window.loadScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null);
+    const section = document.createElement('section'); section.className = 'wcSec refSec';
+    section.innerHTML = `<h4>${esc(I18N.t('Bezug'))} <small>MACULA Hebrew</small></h4>`;
+    const word = { p: 'verweist auf', s: 'Subjekt:', n: 'genannt:' };
+    for (const [g, kind] of list) {
+      const l = R.label(D, g), n = R.members(D, chap, g).length;
+      const line = document.createElement('div'); line.className = 'refLine';
+      line.innerHTML = `<span class="muted">${esc(I18N.t(word[kind]))}</span> <bdi lang="he" dir="rtl">${esc(l.he)}</bdi>${l.gloss ? ' ' + esc(l.gloss) : ''} `;
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'refMarkBtn'; b.dataset.refGroup = g;
+      b.textContent = I18N.t(n === 1 ? '1 Stelle im Kapitel markieren' : '{} Stellen im Kapitel markieren', n);
+      b.title = I18N.t('Alle Wörter dieses Kapitels markieren, die dasselbe meinen: Name, Pronomen, Suffixe und Verbformen');
+      b.onclick = () => { refMarker().mark(book, chap, g); closeWpop(); };
+      line.appendChild(b); section.appendChild(line);
+    }
+    return section;
+  }
+
   function addSyntaxLink(line, context, target, referent) {
     const button = document.createElement('button');
     button.type = 'button';
@@ -549,6 +581,10 @@ window.LibraryWordPopup = (() => {
       pop.querySelector('.wtop').after(syntaxSection(context));
       markSyntax(context, context.roles.flatMap(role => role.group.filter(item => item.ref === context.ref)));
       place();
+    });
+    referentSection(w).then(section => {
+      if (!section || wpop !== pop || !w.isConnected) return;
+      (pop.querySelector('.macula-roles') || pop.querySelector('.wtop')).after(section); place();
     });
     wpop.ondblclick = ev => { // Doppelklick auf ein Wort im Popup schlägt es im Wörterbuch nach (das Lemma als Ganzes mit seinen Zeichen)
       if (ev.target.closest('button')) return;

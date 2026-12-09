@@ -144,6 +144,12 @@ All 39 books are included as an additional Hebrew version “Westminster Leningr
 
 Source and license: Original work of the Open Scriptures Hebrew Bible, <https://github.com/openscriptures/morphhb> – text (WLC) public domain, lemma and morphology CC BY 4.0. Lemma table from <https://github.com/openscriptures/HebrewLexicon> (`oshb-lemmas.js`). Converter: `tools/oshb/`.
 
+### References: what a pronoun or verb refers to (MACULA Hebrew)
+
+`referents/<Book>.js`: for pronouns, suffixes, demonstratives and verb subjects, the word they refer to, grouped into “everything that means the same” (a name, “he”, “his”, “I” in his speech, the verb forms). Clicking such a word shows the reference in the word popup and can mark all places in the chapter, also in the interlinear line.
+
+Source and license: MACULA Hebrew Linguistic Datasets, Clear Bible, Inc. and the Groves Center, <https://github.com/Clear-Bible/macula-hebrew> (commit `47db250b`), CC BY 4.0 – attributes `participantref` and `subjref` in `WLC/lowfat`. Only verses whose words align exactly with the Westminster text above are used (same alignment as the syntax search); a reference to several referents (“we”) does not merge them; identical proper names are joined only within one chapter. Nothing is added beyond MACULA's links. Converter: `tools/macula-referents/build.py`.
+
 ## Aleppo Codex, Targumim and parallels (ETCBC / CACCHT)
 
 - **Aleppo Codex** – all 39 books as the Hebrew version “Aleppo Codex (מקרא על פי המסורה, ETCBC-CACCHT)”. Text: “מקרא על פי המסורה”, he.wikisource.org, dataset by Martijn Naaijer ([MartijnNaaijer/aleppo](https://github.com/MartijnNaaijer/aleppo)), license **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Changes: converted to chapters/verses; the reading text shows the Qere instead of the Ketiv. This text stays under CC BY-SA. Converter: `tools/aleppo/`.

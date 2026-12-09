@@ -14,6 +14,8 @@
   if (lang === 'de') return;
 
   const EN = {
+    'Zählung nach Zuckermandel (ALMA); im Text: {}': 'Zuckermandel numbering (ALMA); in the text: {}',
+    'ungefähr': 'approximately',
     // Nachgetragen 2026-12-04: Wortbestimmung, Masora, Leser, Notizbuch, Apparatus, Link-Suche
     "Aleppo (MAM)": "Aleppo (MAM)",
     "Am MT geprüfter Vergleichsbeleg": "Comparison example checked against the MT",
@@ -1392,6 +1394,15 @@
     'ohne Bestimmung': 'no parsing',
     'Alle in der Septuaginta belegten Formen dieses Wortes als Tabelle': 'All forms of this word attested in the Septuagint, as a table',
     'Zuletzt geöffnet': 'Recently opened',
+    'Bezug': 'Reference',
+    'verweist auf': 'refers to',
+    'Subjekt:': 'Subject:',
+    'genannt:': 'named:',
+    '1 Stelle im Kapitel markieren': 'Mark 1 place in the chapter',
+    '{} Stellen im Kapitel markieren': 'Mark {} places in the chapter',
+    'Alle Wörter dieses Kapitels markieren, die dasselbe meinen: Name, Pronomen, Suffixe und Verbformen': 'Mark every word in this chapter that refers to the same: name, pronouns, suffixes and verb forms',
+    '{} · {} Stellen im Kapitel, die dasselbe meinen': '{} · {} places in the chapter referring to the same',
+    'Bezüge nicht mehr markieren': 'Stop marking references',
     'Suche nach „{}“ in {}': 'Search for “{}” in {}',
     '„{}“ im Wörterbuch nachschlagen': 'Look up “{}” in the dictionary',
     '„{}“ in den ANET-Stichwörtern': '“{}” in the ANET keywords',

@@ -561,6 +561,15 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wpop { position: fixed; z-index: 60; width: 300px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow-y: auto; background: var(--card); color: var(--fg); border: 1px solid var(--accent); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.25); padding: 8px 10px; font-size: 13px; line-height: 1.45; }
 #rOut.syntax-jump { padding-bottom: 50vh; }
 #rOut .w.macula-mark { outline: 1px solid var(--accent); outline-offset: 1px; border-radius: 2px; }
+#rOut .w.ref-mark { background: color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 3px; }
+#rOut .w.ref-mark[data-ref-kind="p"], #rOut .w.ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
+#rOut .ilg:has(> .ilw .w.ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
+#rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+#refMarkStatus{position:fixed;bottom:12px;z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
+#refMarkStatus[hidden]{display:none}
+#refMarkStatus button{padding:1px 6px;font:inherit}
+#wpop .refSec .refLine { margin: 2px 0; }
+#wpop .refSec .refMarkBtn { margin-inline-start: 4px; font-size: 12px; }
 .macula-roles h4 { margin: 0 0 4px; }
 .macula-roles > div + div { margin-top: 3px; }
 .macula-roles small { color: var(--muted); font-weight: normal; }
@@ -874,14 +883,18 @@ html.split #mapPanel { right: var(--p2w); }
 #mapCv { width: 100%; height: 100%; display: block; cursor: grab; }
 #mapCv.drag { cursor: grabbing; }
 #mapHint { position: absolute; left: 8px; top: 8px; z-index: 4; max-width: 280px; white-space: pre-line; font-size: 11.5px; line-height: 1.35; background: rgba(0,0,0,.72); color: #fff; padding: 2px 7px; border-radius: 4px; pointer-events: none; display: none; } /* folgt dem Mauszeiger */
-#mapInfo { flex: 0 1 auto; max-height: 40%; overflow: auto; font-size: 13px; } /* die Karte nimmt den übrigen Platz, die Ortsliste nur so viel, wie sie braucht */
+/* Ortsliste und Quellenangaben scrollen zusammen: die Angaben stehen am Ende der Liste statt fest unten.
+   Hat die Karte eine gezogene Höhe, bekommt die Liste den ganzen Rest; sonst nimmt die Karte den übrigen Platz. */
+#mapScroll { flex: 0 1 auto; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 8px; }
+#mapPanel:not(:has(#mapWrap[style*="flex"])) #mapScroll { max-height: 40%; }
+#mapInfo { font-size: 13px; }
 #mapInfo .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 #mapInfo .chip { cursor: pointer; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 #mapInfo .chip:hover, #mapInfo .chip.on { background: var(--accent); color: var(--bg); }
 #mapInfo .vs a { cursor: pointer; color: var(--accent); margin-right: 8px; white-space: nowrap; }
 #mapInfo h4 { margin: 4px 0; }
 #mapInfo .sub { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
-#mapCredit { font-size: 10px; color: var(--muted); }
+#mapCredit { font-size: 10px; color: var(--muted); padding-top: 6px; border-top: 1px solid rgba(128,128,128,.2); }
 #mapInfo .vs { line-height: 1.7; }
 #mapZoomB { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 3px; }
 #mapZoomB button { width: 28px; height: 28px; padding: 0; font-size: 16px; line-height: 1; border-radius: 6px; background: rgba(255,255,255,.9); color: #222; border: 1px solid rgba(0,0,0,.25); cursor: pointer; }
