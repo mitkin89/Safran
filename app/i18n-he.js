@@ -1058,6 +1058,7 @@ window.I18N_HE = {
 "Ausgewählte Stellen": "מקורות נבחרים",
 "Im Leser öffnen": "פתח בקורא",
 "Ereignisse": "אירועים",
+"Stellen zum Ort in der Nähe": "מקורות למקום הסמוך",
 "Alle Stellen öffnen": "פתח את כל המקומות",
 "Erwähnt in weiteren Abschnitten": "נזכר בפרקים נוספים",
 "Mit Übersetzung": "עם תרגום",
