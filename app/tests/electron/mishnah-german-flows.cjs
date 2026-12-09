@@ -19,12 +19,6 @@ module.exports=async({js,waitFor,book,win})=>{
  const firstReadingWord='#rOut .row[data-l="1"] '+readingCell+' [data-vocalized-word="1:1|1"]';
  await waitFor(`document.querySelector('${firstReadingWord}')?.closest('.mhw')||document.querySelector('${firstReadingWord} .mhw')`,'image-based Kaufmann word');
  await js(`{const w=document.querySelector('${firstReadingWord}');(w.closest('.mhw')||w.querySelector('.mhw')).click();}`);
- await js("document.querySelector('#mishnahMorphPopup [data-mhm-forms]').click()");
- const target="document.querySelector('#mishnahMorphForms [data-mhm-chapter=\"2\"][data-mhm-unit=\"4\"]')";
- await js(target+".closest('details').querySelector('summary').click()");
- assert(await js(target+".getClientRects().length>0"));
- await js(target+".click()");
- await waitFor(`document.querySelector('#rSection').value==='1'&&document.querySelector('#rOut .row.hit[data-l="4"] ${readingCell} .mhw')`,'form reference opens 2:4 in the manuscript-image edition');
  await js("document.querySelector('#rSection').value='0';document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
  const disputedWord='.mgi-grid[data-mgi-ref="1:1"] [data-vocalized-word="1:1|46"]';
  await waitFor(`document.querySelector('${disputedWord}.mhw,${disputedWord} .mhw')`,'Kaufmann word card for מותרין');

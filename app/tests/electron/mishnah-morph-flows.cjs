@@ -38,11 +38,7 @@ module.exports=async({docs,win,js,waitFor,book,dictionaryRequests})=>{
  }
  await js("document.querySelector('#mishnahMorphPopup .mhm-grammar').open=true");
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-grammar li small')?.textContent.length>0"),'expandable grammar citations');
- await js("document.querySelector('#mishnahMorphPopup [data-mhm-forms]').click()");
- await waitFor("document.querySelector('#mishnahMorphForms')?.open",'attested forms dialog');
- assert(await js("document.querySelector('#mishnahMorphForms').textContent.includes('Vorkommen')&&document.querySelector('#mishnahMorphForms tbody tr')"));
- await js("document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}))");
- assert(await js("!document.querySelector('#mishnahMorphForms')"),'Escape closes only morphology dialog');
+ assert(!(await js("document.querySelector('#mishnahMorphPopup [data-mhm-forms]')")),'no separate attested-forms button (the word card has them)');
  const ambiguous=find('ambiguous');assert(ambiguous);await word(ambiguous);
  assert.equal(await js("document.querySelectorAll('#mishnahMorphPopup .mhm-analysis').length"),ambiguous.analyses.length,'all alternative analyses remain visible');
  assert(await js("document.querySelector('#mishnahMorphPopup .mhm-badge').textContent.includes('Maschinell')"),'ambiguous result also visibly machine-generated');
