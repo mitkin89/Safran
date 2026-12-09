@@ -603,9 +603,9 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psForms { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 4px; }
 #wcBody .psSec .psForm { font: inherit; font-size: 12px; padding: 1px 8px; border-radius: 999px; }
 #wcBody .psSec .psForm[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
-#wcBody .psSec .psBook > summary { cursor: pointer; }
-#wcBody .psSec .psChap { margin-inline-start: 14px; }
-#wcBody .psSec .psChap > .muted { display: inline-block; min-width: 2.2em; text-align: end; margin-inline-end: 4px; }
+#wcBody .psSec .psOut { margin: 4px 0 0; font-size: 13px; }
+#wcBody .psSec .psFilter[aria-pressed=true] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+#wcBody .wcPsF { margin-inline-start: 6px; padding: 1px 8px; font-size: 12px; border: 1px solid var(--accent); border-radius: 10px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: inherit; cursor: pointer; }
 #wcBody .psSec .psRefs a { margin-inline-end: 6px; }
 #wcBody .psSec .psRefs a.psDahpn { text-decoration-style: dashed; opacity: .8; }
 #wcBody .psSec .psRefs a.psDahpn::after { content: "ᴰ"; font-size: 9px; vertical-align: super; margin-inline-start: 1px; }

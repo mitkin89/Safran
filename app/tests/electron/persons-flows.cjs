@@ -16,9 +16,23 @@ module.exports=async({js,waitFor,book})=>{
  for(const x of ['Bethuel','Rebekah','Rachel','Leah'])assert(t.includes(x),'Verwandte '+x+': '+t.slice(0,300));
  assert(/an dieser Stelle|at this passage/.test(t),'Person der angeklickten Stelle markiert');
  assert(t.includes('Aramäer, Bruder der Rebekka'),'Kennzeichnung aus DAHPN: '+t.slice(0,200));
- const tree=await js("document.querySelector('#wcBody .psSec .psPerson[open] .psTree').textContent");
- assert(/Großeltern|Grandparents/.test(tree)&&/Nahor|Milcah/.test(tree)&&/Rachel/.test(tree),'Stammbaum Labans: '+tree.slice(0,200));
+ const tree=await js("document.querySelector('#wcBody .psSec .psPerson[open] .psFam').textContent");
+ assert(/Nahor|Milcah/.test(tree)&&/Rachel/.test(tree),'Stammbaum Labans: '+tree.slice(0,200));
  assert(/Laban/.test(await js("document.querySelector('#wcBody .psSec .psPerson[open] .psMe').textContent")),'Laban in der Mitte');
+ // Keine Bücherliste mehr; der Namens-Chip filtert die Verteilung auf diesen Laban, ein zweiter Klick hebt den Filter auf
+ assert(!(await js("!!document.querySelector('#wcBody .psSec details.psBook')")),'keine Bücherliste unter der Person');
+ const total=()=>js("+document.querySelector('#wcBody .wcAll small').textContent.replace(/\\D/g,'')"),all=await total();
+ await js("document.querySelector('#wcBody .psSec .psPerson[open] .psFilter').click()");
+ await waitFor("document.querySelector('#wcBody .wcPsF')",'Personenfilter aktiv');
+ const only=await total();assert(only>0&&only<=all,'gefilterte Belege '+only+' von '+all);
+ assert.equal(await js("document.querySelector('#wcBody .psSec .psPerson[open] .psFilter').getAttribute('aria-pressed')"),'true');
+ await js("document.querySelector('#wcBody .wcAll').click()");
+ await waitFor("document.querySelector('#wcBookRefs .wcRefBox')",'gefilterte Stellenliste');
+ assert(/Laban/.test(await js("document.querySelector('#wcBookRefs .fmRH').textContent")),'Liste mit Personenangabe');
+ await js("document.querySelector('#wcBody .wcPsF').click()");
+ await waitFor("!document.querySelector('#wcBody .wcPsF')",'Filter aufgehoben');
+ assert.equal(await total(),all);assert.equal(await js("document.querySelector('#wcBody .psSec .psFilter').getAttribute('aria-pressed')"),'false');
+ console.log('PSF',all,only);
  await js("[...document.querySelectorAll('#wcBody .psSec .psPerson[open] .psRel')].find(b=>/Rachel/.test(b.textContent)).click()");
  await waitFor("/רָחֵל|רחל/.test(document.querySelector('#fmHead .fmLem')?.textContent||'')&&document.querySelector('#wcBody .psSec .psPerson')",'Wortkarte Rahel mit Person');
  assert(/Jacob|Israel/.test(await js("document.querySelector('#wcBody .psSec').textContent")),'Rahel: Partner Jakob');

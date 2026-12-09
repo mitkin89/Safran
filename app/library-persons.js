@@ -51,7 +51,7 @@ window.LibraryPersons = (() => {
     const seen = new Set(); return (pick.length ? pick : all).filter(x => !seen.has(x[0]) && seen.add(x[0]));
   }
   const FLAG = { a: 'Vorfahr', d: 'Stammvater', f: 'Gründer', '?': 'unsicher' };
-  function section(lemma, place, { esc, jumpTo }) {
+  function section(lemma, place, { esc, jumpTo, books, filter }) {
     return load().then(T => {
       if (!T) return null;
       const list = personsFor(T, lemma, place); if (!list.length) return null;
@@ -73,20 +73,20 @@ window.LibraryPersons = (() => {
         for (const g of F) g.refs = [...new Set(g.refs)].sort(cmpRef);
         return F.filter(g => g.refs.length);
       };
-      const refList = g => {
-        const by = new Map(); for (const r of g.refs) { const m = /^(.*) (\d+):(\d+)$/.exec(r); if (!m) continue; if (!by.has(m[1])) by.set(m[1], new Map()); const c = by.get(m[1]); if (!c.has(m[2])) c.set(m[2], []); c.get(m[2]).push([r, m[3]]); }
-        const top = [...by].reduce((a, x) => { const n = [...x[1].values()].reduce((s, v) => s + v.length, 0); return n > a[1] ? [x[0], n] : a; }, ['', 0])[0];
-        return [...by].map(([b, chs]) => { const n = [...chs.values()].reduce((s, v) => s + v.length, 0);
-          return `<details class="psBook"${b === top || by.size === 1 ? ' open' : ''}><summary>${esc(bookName(b))} <small class="muted">${n}</small></summary>`
-            + [...chs].map(([c, vs]) => `<div class="psChap"><span class="muted">${esc(c)}</span> ${vs.map(([r, v]) => `<a href="#" data-ps-ref="${esc(r)}"${g.dahpn.has(r) ? ` class="psDahpn" title="${esc(t('nur bei DAHPN, nicht bei STEPBible'))}"` : ''}>${esc(v)}</a>`).join(' ')}</div>`).join('')
-            + '</details>'; }).join('');
-      };
+      // Namensformen als Chips: die des angeklickten Wortes filtert die Verteilung der Wortkarte auf die Stellen dieser Person,
+      // die anderen öffnen ihre eigene Wortkarte; Stellen außerhalb des Tanach (Ben Sira) stehen als Zeile darunter
       const refsHtml = (i, sel) => {
         const F = formsOf(i); if (!F.length) return '';
-        const k = Math.max(0, F.findIndex(g => g.f[2] === sel));
-        const chips = F.length > 1 ? `<div class="psForms">${F.map((g, j) => `<button type="button" class="psForm" data-form="${j}" aria-pressed="${j === k}"><bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> ${esc(g.f[1])} <small>${g.refs.length}</small></button>`).join('')}</div>` : '';
-        return `<div class="psRefs">${chips}${F.map((g, j) => `<div class="psFormRefs" data-form="${j}"${j === k ? '' : ' hidden'}>${refList(g)}</div>`).join('')}</div>`;
+        const k = Math.max(0, F.findIndex(g => g.f[2] === sel)), dl = labels(i)[0]?.[0], who = F[k].f[1] + (dl ? ' (' + dl + ')' : '');
+        const chip = (g, j) => { const n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> ${esc(g.f[1])} <small>${g.refs.length}</small>`;
+          if (j === k) return `<button type="button" class="psForm psFilter psOn" data-ps-i="${i}" data-ps-label="${esc(who)}" aria-pressed="false" title="${esc(t('Zeigt in der Verteilung nur die Stellen dieser Person'))}">${n}</button>`;
+          const key = lemmaKey(g.f[2], g.f[0], g.f[3]);
+          return key ? `<button type="button" class="psForm wcHL" data-hl="${esc(key)}" title="${esc(t('Wortkarte'))}">${n}</button>` : `<span class="psForm">${n}</span>`; };
+        const outside = (books ? F[k].refs.filter(r => !books.has(r.replace(/ \d+:\d+$/, ''))) : []);
+        const extra = outside.length ? `<div class="psOut muted">${esc(t('außerdem'))} ${outside.map(r => { const m = /^(.*) (\d+):(\d+)$/.exec(r); return m ? `<a href="#" data-ps-ref="${esc(r)}">${esc(bookName(m[1]) + ' ' + m[2] + (I18N.lang === 'de' ? ',' : ':') + m[3])}</a>` : ''; }).join(' · ')}</div>` : '';
+        return `<div class="psRefs"><div class="psForms">${F.map(chip).join('')}</div>${extra}</div>`;
       };
+      const filterRefs = i => { const F = formsOf(i); return new Set(F.flatMap(g => g.refs)); };
       // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
       // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
       const idx = x => Array.isArray(x) ? x[0] : x;
@@ -133,7 +133,9 @@ window.LibraryPersons = (() => {
       sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Personen dieses Namens'))}${list.length > 1 ? ` <small>(${list.length})</small>` : ''} <small>STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>` + list.slice(0, 40).map(person).join('');
       sec.addEventListener('click', e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
-        const fb = e.target.closest('.psForm'); if (fb) { const box = fb.closest('.psRefs'); box.querySelectorAll('.psForm').forEach(x => x.setAttribute('aria-pressed', String(x === fb))); box.querySelectorAll('.psFormRefs').forEach(x => { x.hidden = x.dataset.form !== fb.dataset.form; }); return; }
+        const fb = e.target.closest('.psFilter'); if (fb && filter) { const on = fb.getAttribute('aria-pressed') !== 'true';
+          sec.querySelectorAll('.psFilter').forEach(x => x.setAttribute('aria-pressed', String(on && x === fb)));
+          filter(on ? filterRefs(+fb.dataset.psI) : null, fb.dataset.psLabel); return; }
         const d = e.target.closest('.dahpnSrc'); if (d) { e.preventDefault(); e.stopPropagation(); window.api?.openExternal?.(d.dataset.url); }
       });
       return sec;
