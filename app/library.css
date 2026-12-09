@@ -571,14 +571,18 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psHere { font-size: 11px; color: var(--accent); margin-inline-start: 4px; }
 #wcBody .psSec .psRow { margin: 3px 0 3px 14px; line-height: 1.9; }
 #wcBody .psSec .psRel { font: inherit; font-size: 13px; padding: 0 6px; margin: 1px 2px; }
-#wcBody .psSec .psTree { margin: 6px 0 6px 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
-#wcBody .psSec .psLvl { display: flex; flex-direction: column; align-items: center; }
-#wcBody .psSec .psLbl { font-size: 11px; }
-#wcBody .psSec .psNodes { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; }
-#wcBody .psSec .psMid { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
-#wcBody .psSec .psSide { display: flex; flex-direction: column; align-items: center; opacity: .9; }
-#wcBody .psSec .psMe { border: 2px solid var(--accent); border-radius: 6px; padding: 2px 8px; font-weight: 600; }
-#wcBody .psSec .psLine { width: 2px; height: 10px; background: var(--line); }
+#wcBody .psSec .psFam { margin: 6px 0 8px 14px; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 10px; row-gap: 4px; align-items: start; }
+#wcBody .psSec .psFRow { display: contents; }
+#wcBody .psSec .psFKey { font-size: 11px; text-align: end; padding-top: 3px; white-space: nowrap; }
+#wcBody .psSec .psFVal { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+#wcBody .psSec .psFRow:not(.psFDown) > .psFVal { flex-direction: row; flex-wrap: wrap; gap: 2px 8px; }
+#wcBody .psSec .psFPair { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px; }
+#wcBody .psSec .psFDown .psFPair { padding-inline-start: 8px; border-inline-start: 2px solid var(--line); }
+#wcBody .psSec .psFCpl > .psRel:first-child { font-weight: 600; }
+#wcBody .psSec .psFUp, #wcBody .psSec .psFKids { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px; }
+#wcBody .psSec .psFUp .psRel { font-size: 12px; opacity: .85; }
+#wcBody .psSec .psFMe .psFVal { padding: 2px 0; }
+#wcBody .psSec .psMe { border: 2px solid var(--accent); border-radius: 6px; padding: 2px 8px; font-weight: 600; align-self: flex-start; }
 #wcBody .psSec .psRefs { margin: 4px 0 6px 14px; font-size: 12px; line-height: 1.7; }
 #wcBody .psSec .psRefs a { margin-inline-end: 6px; }
 #apBody .apThGrp { margin: 2px 0 6px; }

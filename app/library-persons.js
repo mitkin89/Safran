@@ -60,17 +60,37 @@ window.LibraryPersons = (() => {
         const by = new Map(); for (const r of refs.slice(0, 80)) { const m = /^(.*) (\d+):(\d+)$/.exec(r); if (!m) continue; if (!by.has(m[1])) by.set(m[1], []); by.get(m[1]).push([r, m[2] + ',' + m[3]]); }
         return [...by].map(([b, xs]) => `<div><span class="muted">${esc(bookName(b))}</span> ${xs.map(([r, l]) => `<a href="#" data-ps-ref="${esc(r)}">${esc(l)}</a>`).join(' ')}</div>`).join('') + (refs.length > 80 ? `<div class="muted">… +${refs.length - 80}</div>` : '');
       };
-      // Stammbaum: Großeltern, Eltern, Person mit Geschwistern und Partnern, Kinder; jeder Name öffnet seine Wortkarte
+      // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
+      // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
       const idx = x => Array.isArray(x) ? x[0] : x;
       const tree = i => {
-        const p = T.p[i], par = p[2], grand = [...new Set(par.flatMap(x => T.p[idx(x)][2].map(idx)))];
-        if (!par.length && !p[3].length && !p[4].length && !p[5].length) return '';
-        const lvl = (label, xs, cls = '') => xs.length ? `<div class="psLvl ${cls}"><span class="psLbl muted">${esc(t(label))}</span><div class="psNodes">${xs.map(rel).join('')}</div></div>` : '';
+        const p = T.p[i];
+        if (!p[2].length && !p[3].length && !p[4].length && !p[5].length) return '';
+        const row = (label, html, cls = '') => `<div class="psFRow${cls}"><span class="psFKey muted">${esc(t(label))}</span><div class="psFVal">${html}</div></div>`;
+        const nameOf = j => name(j).en;
+        // Eltern, darunter klein deren Eltern
+        const pars = p[2].map(x => { const gp = T.p[idx(x)][2];
+          return `<div class="psFPair">${rel(x)}${gp.length ? `<span class="psFUp" title="${esc(I18N.t('Eltern von {}', nameOf(idx(x))))}"><span class="muted">←</span> ${gp.map(rel).join('')}</span>` : ''}</div>`; }).join('');
         const f = p[0].find(x => x[2] === num(lemma)) || p[0][0]; // die Namensform des angeklickten Wortes (Jakob, nicht Israel)
         const me = `<span class="psMe"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small></span>`;
-        return `<div class="psTree">${lvl('Großeltern', grand)}${lvl('Eltern', par)}${par.length ? '<div class="psLine"></div>' : ''}`
-          + `<div class="psLvl psMid">${p[3].length ? `<div class="psSide"><span class="psLbl muted">${esc(t('Geschwister'))}</span><div class="psNodes">${p[3].map(rel).join('')}</div></div>` : ''}${me}${p[4].length ? `<div class="psSide"><span class="psLbl muted">${esc(t('Partner'))}</span><div class="psNodes">${p[4].map(rel).join('')}</div></div>` : ''}</div>`
-          + `${p[5].length ? '<div class="psLine"></div>' : ''}${lvl('Kinder', p[5])}</div>`;
+        // Kinder nach dem anderen Elternteil gruppieren; Reihenfolge der Gruppen nach dem ersten Kind
+        const groups = new Map(), partners = p[4].map(idx);
+        for (const c of p[5]) {
+          const other = T.p[idx(c)][2].map(idx).find(j => j !== i);
+          const k = other == null ? -1 : other; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c);
+        }
+        const kids = xs => xs.length ? `<span class="psFKids"><span class="muted">→</span> ${xs.map(rel).join('')}</span>` : '';
+        const order = [...groups.keys()].filter(k => k !== -1);
+        for (const j of partners) if (!groups.has(j)) order.push(j); // Partner ohne gemeinsame Kinder ans Ende
+        const couples = order.map(j => `<div class="psFPair psFCpl">${rel(p[4].find(x => idx(x) === j) ?? j)}${kids(groups.get(j) || [])}</div>`).join('');
+        const rest = groups.get(-1) || [];
+        return `<div class="psFam">`
+          + (p[2].length ? row('Eltern', pars, ' psFDown') : '')
+          + (p[3].length ? row('Geschwister', p[3].map(rel).join('')) : '')
+          + `<div class="psFRow psFMe"><span class="psFKey"></span><div class="psFVal">${me}</div></div>`
+          + (couples ? row(p[1] === 'F' ? 'Partner und Kinder' : 'Frauen und Kinder', couples, ' psFDown') : '')
+          + (rest.length ? row(couples ? 'weitere Kinder' : 'Kinder', `<div class="psFPair">${rest.map(rel).join('')}</div>`, ' psFDown') : '')
+          + '</div>';
       };
       const person = ({ i, here }, k) => {
         const p = T.p[i], refs = R.get(i) || [], sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
