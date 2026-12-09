@@ -883,14 +883,18 @@ html.split #mapPanel { right: var(--p2w); }
 #mapCv { width: 100%; height: 100%; display: block; cursor: grab; }
 #mapCv.drag { cursor: grabbing; }
 #mapHint { position: absolute; left: 8px; top: 8px; z-index: 4; max-width: 280px; white-space: pre-line; font-size: 11.5px; line-height: 1.35; background: rgba(0,0,0,.72); color: #fff; padding: 2px 7px; border-radius: 4px; pointer-events: none; display: none; } /* folgt dem Mauszeiger */
-#mapInfo { flex: 0 1 auto; max-height: 40%; overflow: auto; font-size: 13px; } /* die Karte nimmt den übrigen Platz, die Ortsliste nur so viel, wie sie braucht */
+/* Ortsliste und Quellenangaben scrollen zusammen: die Angaben stehen am Ende der Liste statt fest unten.
+   Hat die Karte eine gezogene Höhe, bekommt die Liste den ganzen Rest; sonst nimmt die Karte den übrigen Platz. */
+#mapScroll { flex: 0 1 auto; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 8px; }
+#mapPanel:not(:has(#mapWrap[style*="flex"])) #mapScroll { max-height: 40%; }
+#mapInfo { font-size: 13px; }
 #mapInfo .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 #mapInfo .chip { cursor: pointer; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 #mapInfo .chip:hover, #mapInfo .chip.on { background: var(--accent); color: var(--bg); }
 #mapInfo .vs a { cursor: pointer; color: var(--accent); margin-right: 8px; white-space: nowrap; }
 #mapInfo h4 { margin: 4px 0; }
 #mapInfo .sub { color: var(--muted); font-size: 12px; margin-bottom: 4px; }
-#mapCredit { font-size: 10px; color: var(--muted); }
+#mapCredit { font-size: 10px; color: var(--muted); padding-top: 6px; border-top: 1px solid rgba(128,128,128,.2); }
 #mapInfo .vs { line-height: 1.7; }
 #mapZoomB { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 3px; }
 #mapZoomB button { width: 28px; height: 28px; padding: 0; font-size: 16px; line-height: 1; border-radius: 6px; background: rgba(255,255,255,.9); color: #222; border: 1px solid rgba(0,0,0,.25); cursor: pointer; }
