@@ -2,6 +2,8 @@
 
 [English](README.md) · **Deutsch**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022112.svg)](https://doi.org/10.5281/zenodo.25022112)
+
 Die Masora-Noten (Masora parva, Masora magna, Masora finalis) von **1.550 veröffentlichten Handschriftenseiten aus 18 Bibelhandschriften**, wie sie das Projekt [Corpus Masoreticum](https://corpusmasoreticum.de/) (Hochschule für Jüdische Studien Heidelberg) transkribiert und in seiner Editionsplattform [BIMA](https://bima2.corpusmasoreticum.de/manuscripts) veröffentlicht hat – hier als Offline-Textdatensatz, mit
 
 - einer **deutschen Arbeitsübersetzung** jeder der 26.969 transkribierten Noten (92.315 Lesungen), jede Lesung als `draft` oder `partial` gekennzeichnet;
@@ -51,4 +53,6 @@ Bitte beide nennen: *Corpus Masoreticum, Hochschule für Jüdische Studien Heide
 
 ## Zitieren
 
-Siehe [CITATION.cff](CITATION.cff).
+Siehe [CITATION.cff](CITATION.cff). Version 1.0.0 ist auf [Zenodo](https://doi.org/10.5281/zenodo.25022112) archiviert.
+
+> Itkin, Igor Mendel (Hg.). *Masorah notes from Corpus Masoreticum (BIMA) with German working translations*. Version 1.0.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.25022112 – auf Grundlage der Transkriptionen von Corpus Masoreticum, Hochschule für Jüdische Studien Heidelberg (CC BY-SA 4.0).

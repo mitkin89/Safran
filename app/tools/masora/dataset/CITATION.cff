@@ -8,6 +8,11 @@ authors:
 version: "{{VERSION}}"
 date-released: "{{DATE}}"
 license: CC-BY-SA-4.0
+doi: "10.5281/zenodo.25022112"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25022112
+    description: "Zenodo archive of version 1.0.0"
 repository-code: "https://github.com/mitkin89/masora"
 keywords: [Masorah, Masora parva, Masora magna, Hebrew Bible, manuscripts, Corpus Masoreticum, BIMA, German translation]
 references:
