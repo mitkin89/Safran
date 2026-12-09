@@ -3657,3 +3657,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #passOut .pgact { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 6px; }
 #passOut .pgact button, #passOut .pgbar button { font-size: 12px; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: none; color: var(--fg, inherit); cursor: pointer; }
 #passOut .pgact button:hover, #passOut .pgbar button:hover { border-color: var(--accent); color: var(--accent); }
+#passOut .pgb { font-size: var(--pfs, 16px); }
+#passOut .pgb .pgh { font-size: max(15px, .94em); }
+#passOut .pgb .pgact, #passOut .pgb .row.head { font-size: 12px; }
+#passOut .pgfs { display: inline-flex; gap: 4px; margin-right: auto; }

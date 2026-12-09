@@ -1363,6 +1363,7 @@
     notesUI.openNoteDlg(old || { id, kind: 'block', key: b.key, title: b.title, sk: b.sk, secLabel: b.secLabel, row: String(b.set.length ? Math.min(...b.set) : ''), vs: b.vs, set: b.set, excerpt: '', note: '', order: notesUI.topOrder() }, { canDelete: !!old });
   }
   const flashBtn = b => { const t = b.textContent; b.textContent = '✓ ' + I18N.t('Kopiert'); setTimeout(() => { b.textContent = t; }, 1200); };
+  let passFs = (() => { try { return +localStorage.getItem('passFs') || 16; } catch { return 16; } })();
   let passTr = (() => { try { return localStorage.getItem('passTr') === '1'; } catch { return false; } })(), passLast = null;
   // Text eines Abschnitts (oder aller) als Klartext: Überschrift, dann je Vers „Vers  Text | Text“
   const passText = root => [...root.querySelectorAll('.pgb')].map(b => [b.querySelector('.pgh').textContent.replace(/^[☆★]\s*/, '').trim(), ...[...b.querySelectorAll('.row[data-l]')].map(r => r.dataset.l + '\t' + [...r.children].slice(1).map(c => c.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).join(' | '))].join('\n')).join('\n\n');
@@ -1413,9 +1414,10 @@
       }
     }
     if (!blocks.length) return false;
-    const bar = `<div class="pgbar"><label><input type="checkbox" id="passTr" ${passTr ? 'checked' : ''}> ${esc(I18N.t('Mit Übersetzung'))}</label><button type="button" data-pa="copyall">${esc(I18N.t('Alles kopieren'))}</button></div>`;
+    const bar = `<div class="pgbar"><span class="pgfs" role="group" aria-label="${esc(I18N.t('Schriftgröße'))}"><button type="button" data-pa="fs-" title="${esc(I18N.t('Schrift kleiner'))}">A−</button><button type="button" data-pa="fs+" title="${esc(I18N.t('Schrift größer'))}">A+</button></span><label><input type="checkbox" id="passTr" ${passTr ? 'checked' : ''}> ${esc(I18N.t('Mit Übersetzung'))}</label><button type="button" data-pa="copyall">${esc(I18N.t('Alles kopieren'))}</button></div>`;
     $('#passOut').innerHTML = bar + blocks.join('') + (missing.length ? `<p class="muted">${esc(I18N.t('Nicht gefunden: {}', missing.join(', ')))}</p>` : '');
     notesUI.markNotes();
+    $('#passOut').style.setProperty('--pfs', passFs + 'px');
     if (!$('#passDlg').open) $('#passDlg').showModal();
     $('#passOut').scrollTop = 0; $('#passOut').focus(); // Fokus nicht auf den ✕-Knopf, sonst schließt das Enter-Loslassen das Fenster sofort
     return true;
@@ -1429,6 +1431,7 @@
     const pa = e.target.closest('[data-pa]');
     if (pa) {
       const act = pa.dataset.pa, box = pa.closest('.pgact'), sec = pa.closest('.pgb');
+      if (act === 'fs-' || act === 'fs+') { passFs = Math.max(12, Math.min(34, passFs + (act === 'fs+' ? 2 : -2))); $('#passOut').style.setProperty('--pfs', passFs + 'px'); try { localStorage.setItem('passFs', String(passFs)); } catch { /* nur Komfort */ } return; }
       if (act === 'copyall') { navigator.clipboard.writeText(passText($('#passOut'))).catch(() => {}); flashBtn(pa); return; }
       if (act === 'copy') { const tmp = document.createElement('div'); tmp.append(sec.cloneNode(true)); navigator.clipboard.writeText(passText(tmp)).catch(() => {}); flashBtn(pa); return; }
       if (act === 'open') { sec.querySelector('.pgh').click(); return; }

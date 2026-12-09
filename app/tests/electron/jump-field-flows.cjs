@@ -47,6 +47,11 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor("document.querySelectorAll('#passOut .pgb').length===2&&document.querySelector('#passTr')",'Fenster nach Umschalten');
  await js("{const c=document.querySelector('#passTr');c.checked=!c.checked;c.dispatchEvent(new Event('change',{bubbles:true}))}");
  await waitFor("document.querySelectorAll('#passOut .pgb').length===2",'Fenster nach Zurückschalten');
+ // Schriftgröße: A+ vergrößert den Text des Fensters
+ const fs0=await js("parseFloat(getComputedStyle(document.querySelector('#passOut .pgb')).fontSize)");
+ await js("document.querySelector('#passOut [data-pa=\"fs+\"]').click()");
+ assert(await js("parseFloat(getComputedStyle(document.querySelector('#passOut .pgb')).fontSize)")>fs0,'A+ vergrößert die Schrift');
+ await js("document.querySelector('#passOut [data-pa=\"fs-\"]').click()");
  await js("document.querySelector('#passDlg').close()");
  console.log('Electron: Sprungfeld mit Verlauf, Wortkarte, Orten, ANET-Stichwörtern und weiteren Suchzielen bestanden.');
 };
