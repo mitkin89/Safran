@@ -18,15 +18,15 @@ for (const r of recs) {
   const key = (head[0] || '').split('=')[0].trim(); if (!key) continue;
   const named = [];
   for (const l of lines) {
-    if (!/^– (Named|Name combined|Spelled|Title)\b/.test(l)) continue; // keine Gruppen (das Volk Israel u. Ä.)
-    const f = l.split('\t'), m = /^(H\d+[A-Z]?)«H?(\d+)[A-Za-z]?=(.+)$/.exec((f[2] || '').trim());
+    if (!/^– (Named|Name combined|Spelled|Spelled combined|Aramaic|Aramaic combined|Mentioned)\b/.test(l)) continue; // keine Gruppen (das Volk Israel u. Ä.), kein Griechisch
+    const f = l.split('\t'), m = /^(H\d+[A-Za-z]?)«H?(\d+)[A-Za-z]?=(.+)$/.exec((f[2] || '').trim());
     if (!m) continue;
     const refs = [];
     for (const x of f.slice(4).join(';').split(/;\s*/)) {
       const q = /^(\w+)\.(\d+)\.(\d+)/.exec(x.trim()); if (!q || !BK[q[1]]) continue;
       for (const [c, v] of V.verse(BK[q[1]], +q[2], +q[3], 'eng', 'heb')) refs.push(BK[q[1]] + '|' + c + ':' + v);
     }
-    named.push({ letter: (/[A-Z]$/.exec(m[1]) || [''])[0].toLowerCase(), strong: m[2].replace(/^0+/, ''), he: m[3].trim().replace(/[\u0591-\u05AF]/g, ''), name: (f[3] || '').split(/\s*=|,/)[0].trim(), refs });
+    named.push({ letter: (/[A-Za-z]$/.exec(m[1]) || [''])[0].toLowerCase(), strong: m[2].replace(/^0+/, ''), he: m[3].trim().replace(/[\u0591-\u05AF]/g, ''), name: (f[3] || '').split(/\s*=|,/)[0].trim(), refs });
   }
   const allRefs = named.flatMap(n => n.refs); if (!allRefs.length) continue; // nur Personen mit Stellen im Tanach
   const rel = s => (s || '').replace(/\+/g, ',').split(',').map(x => x.trim()).filter(x => /@/.test(x) && !/^Unnamed/.test(x));

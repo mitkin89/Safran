@@ -15,6 +15,7 @@ module.exports=async({js,waitFor,book})=>{
  const t=await js("document.querySelector('#wcBody .psSec .psPerson[open]').textContent");
  for(const x of ['Bethuel','Rebekah','Rachel','Leah'])assert(t.includes(x),'Verwandte '+x+': '+t.slice(0,300));
  assert(/an dieser Stelle|at this passage/.test(t),'Person der angeklickten Stelle markiert');
+ assert(t.includes('Aramäer, Bruder der Rebekka'),'Kennzeichnung aus DAHPN: '+t.slice(0,200));
  await js("[...document.querySelectorAll('#wcBody .psSec .psPerson[open] .psRel')].find(b=>/Rachel/.test(b.textContent)).click()");
  await waitFor("/רָחֵל|רחל/.test(document.querySelector('#fmHead .fmLem')?.textContent||'')&&document.querySelector('#wcBody .psSec .psPerson')",'Wortkarte Rahel mit Person');
  assert(/Jacob|Israel/.test(await js("document.querySelector('#wcBody .psSec').textContent")),'Rahel: Partner Jakob');

@@ -4,7 +4,12 @@
 window.LibraryPersons = (() => {
   'use strict';
   let loading = null;
-  const load = () => window.TIPNR ? Promise.resolve(window.TIPNR) : (loading ||= window.loadScript('tipnr-data.js', () => window.TIPNR).then(() => window.TIPNR || null, () => null));
+  // TIPNR und dazu die deutschen Kennzeichnungen der Namensträger aus DAHPN (persons-dahpn.js, tools/tipnr/merge-dahpn.cjs)
+  const load = () => window.TIPNR && window.PERSONS_DAHPN ? Promise.resolve(window.TIPNR) : (loading ||= Promise.all([
+    window.TIPNR ? 1 : window.loadScript('tipnr-data.js', () => window.TIPNR),
+    window.PERSONS_DAHPN ? 1 : window.loadScript('persons-dahpn.js', () => window.PERSONS_DAHPN).catch(() => null),
+  ]).then(() => window.TIPNR || null, () => null));
+  const DURL = id => `https://www.dahpn.gwi.uni-muenchen.de/name/?id=${id}&type=bib&db=261`;
   const num = id => parseInt(String(id || ''), 10);
   const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'I Chronicles', 'II Chronicles',
     'Ezra', 'Nehemiah', 'Esther', 'Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Songs', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel', 'Hosea', 'Joel', 'Amos',
@@ -52,13 +57,18 @@ window.LibraryPersons = (() => {
         const p = T.p[i], refs = R.get(i) || [], sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         const forms = p[0].map(f => `<bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small>`).join(' · ');
         const open = here || (k === 0 && list.length === 1);
-        return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small></summary>`
+        const dahpn = (window.PERSONS_DAHPN || {})[i] || []; // [[Kennzeichnung, Artikel-ID, Nummer], …]
+        const who = dahpn.length ? `<div class="psWho">${dahpn.map(([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</div>` : '';
+        return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small>${who}</summary>`
           + row('Eltern', p[2]) + row('Geschwister', p[3]) + row('Partner', p[4]) + row('Kinder', p[5])
           + `<div class="psRefs">${refList(refs)}</div></details>`;
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
-      sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Personen dieses Namens'))}${list.length > 1 ? ` <small>(${list.length})</small>` : ''} <small>STEPBible TIPNR</small></h4>` + list.slice(0, 40).map(person).join('');
-      sec.addEventListener('click', e => { const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); } });
+      sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Personen dieses Namens'))}${list.length > 1 ? ` <small>(${list.length})</small>` : ''} <small>STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>` + list.slice(0, 40).map(person).join('');
+      sec.addEventListener('click', e => {
+        const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
+        const d = e.target.closest('.dahpnSrc'); if (d) { e.preventDefault(); e.stopPropagation(); window.api?.openExternal?.(d.dataset.url); }
+      });
       return sec;
     });
   }

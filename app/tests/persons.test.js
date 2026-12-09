@@ -5,6 +5,7 @@ global.window = global.window || {};
 window.I18N = { lang: 'de', t: s => s };
 require('../tipnr-data.js');
 require('../oshb-lemmas.js');
+require('../persons-dahpn.js');
 const P = require('../library-persons.js'), T = window.TIPNR;
 const names = xs => xs.map(x => T.p[Array.isArray(x) ? x[0] : x][0][0][1]);
 
@@ -32,4 +33,10 @@ test('nur Personen mit Stellen im Tanach; kein NT', () => {
   assert(!Object.keys(T.r).some(b => /Matthew|Mark|Luke|John|Acts|Romans/.test(b)));
   assert.equal(P.lemmaKey(3837, 'לָבָן', 'a'), '3837 a');
   assert.equal(P.lemmaKey(3837, 'לָבָן'), '3837 a'); // ohne Buchstaben: der erste
+});
+test('DAHPN-Kennzeichnung über gemeinsame Stellen: Prophet Secharja, Iddo, Laban', () => {
+  const at = (b, cv, n) => (T.r[b][cv] || []).filter(([s]) => s === n).map(([, i]) => (window.PERSONS_DAHPN[i] || []).map(x => x[0]));
+  assert.deepEqual(at('Zechariah', '1:1', 2148), [['Der Prophet Sacharja']]);
+  assert.deepEqual(at('Zechariah', '1:1', 5714), [['Großvater des Propheten Sacharja']]);
+  assert.deepEqual(at('Genesis', '31:47', 3837), [['Aramäer, Bruder der Rebekka, Vater der Lea und der Rahel']]);
 });

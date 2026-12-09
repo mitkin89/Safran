@@ -567,6 +567,7 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
 #wcBody .psSec .psPerson { margin: 4px 0; }
 #wcBody .psSec summary { cursor: pointer; }
+#wcBody .psSec .psWho { margin: 1px 0 0 14px; font-size: 13px; }
 #wcBody .psSec .psHere { font-size: 11px; color: var(--accent); margin-inline-start: 4px; }
 #wcBody .psSec .psRow { margin: 3px 0 3px 14px; line-height: 1.9; }
 #wcBody .psSec .psRel { font: inherit; font-size: 13px; padding: 0 6px; margin: 1px 2px; }
