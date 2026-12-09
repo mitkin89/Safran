@@ -3650,3 +3650,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #mapQList .mq { padding: 5px 10px; cursor: pointer; font-size: 13px; line-height: 1.35; }
 #mapQList .mq.act, #mapQList .mq[data-i]:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 #mapQList .mq .he { margin-left: 4px; }
+
+/* Fenster „Ausgewählte Stellen“: Leiste oben und Knöpfe je Abschnitt */
+#passOut .pgbar { position: sticky; top: 0; z-index: 2; display: flex; gap: 12px; align-items: center; justify-content: flex-end; padding: 8px 0; background: var(--card); border-bottom: 1px solid var(--line); font-size: 13px; }
+#passOut .pgbar label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+#passOut .pgact { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 6px; }
+#passOut .pgact button, #passOut .pgbar button { font-size: 12px; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--line); background: none; color: var(--fg, inherit); cursor: pointer; }
+#passOut .pgact button:hover, #passOut .pgbar button:hover { border-color: var(--accent); color: var(--accent); }

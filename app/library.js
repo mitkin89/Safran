@@ -1362,7 +1362,12 @@
     const old = notesUI.notesAll.find(n => n.id === id);
     notesUI.openNoteDlg(old || { id, kind: 'block', key: b.key, title: b.title, sk: b.sk, secLabel: b.secLabel, row: String(b.set.length ? Math.min(...b.set) : ''), vs: b.vs, set: b.set, excerpt: '', note: '', order: notesUI.topOrder() }, { canDelete: !!old });
   }
+  const flashBtn = b => { const t = b.textContent; b.textContent = '✓ ' + I18N.t('Kopiert'); setTimeout(() => { b.textContent = t; }, 1200); };
+  let passTr = (() => { try { return localStorage.getItem('passTr') === '1'; } catch { return false; } })(), passLast = null;
+  // Text eines Abschnitts (oder aller) als Klartext: Überschrift, dann je Vers „Vers  Text | Text“
+  const passText = root => [...root.querySelectorAll('.pgb')].map(b => [b.querySelector('.pgh').textContent.replace(/^[☆★]\s*/, '').trim(), ...[...b.querySelectorAll('.row[data-l]')].map(r => r.dataset.l + '\t' + [...r.children].slice(1).map(c => c.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).join(' | '))].join('\n')).join('\n\n');
   async function openPassages(pm) {
+    passLast = pm;
     const gcache = new Map(), blocks = [], missing = [...pm.bad];
     for (const u of pm.units) {
       const g = bestGroup(u.book);
@@ -1370,7 +1375,10 @@
       let G = gcache.get(g.key);
       if (!G) {
         const loaded = [];
-        for (const rel of pickVersions(g)) {
+        const rels = new Set(pickVersions(g));
+        // Fenster „Ausgewählte Stellen“: auf Wunsch eine Übersetzung dazu (Deutsch bzw. Englisch nach Oberflächensprache), auch wenn im Buch nur Hebräisch gewählt ist
+        if (passTr) { const want = I18N.lang === 'en' ? ['en', 'de'] : ['de', 'en']; if (![...rels].some(r => want.includes(g.versions.find(v => v.rel === r)?.kind))) for (const k of want) { const v = g.versions.find(x => x.kind === k && x.versionTitle !== 'merged') || g.versions.find(x => x.kind === k); if (v) { rels.add(v.rel); break; } } }
+        for (const rel of rels) {
           let d = cache.get(rel);
           if (!d) { try { d = await O.read(rel); const ver = g.versions.find(x => x.rel === rel); d.__b = (ver && ver.bytes) || 2e6; cache.set(rel, d); } catch { continue; } }
           loaded.push(d);
@@ -1401,17 +1409,32 @@
       const head = `<div class="row head" style="--n:${n}"><div class="lab"></div>${G.loaded.map(d => `<div>${esc(d.entry.language==='Syriac'?'Syr.':KIND_LABEL[d.entry.kind])} · ${esc(shortVer(d.versionTitle))}</div>`).join('')}</div>`;
       const body = rows.map(r => `<div class="row" data-l="${esc(r.label)}" style="--n:${n}"><div class="lab">${esc(r.label)}</div>${G.loaded.map((d, k) => cellHtml(r.cells[k], d)).join('')}</div>`).join('');
       const vset = u.pred ? rows.map(r => rowVerse(r.label)).filter(v => v != null) : [], vtxt = vset.length ? fmtVerses(vset) : '';
-      blocks.push(`<section class="pgb"><h3 class="pgh" data-key="${esc(g.key)}" data-sk="${esc(sec.k)}" data-row="${esc(rows[0].label)}" data-set="${esc(JSON.stringify(vset))}" data-vs="${esc(vtxt)}" data-title="${esc(g.title)}" data-sec="${esc(sec.label)}" title="Zum Lesen öffnen"><button class="pstar" type="button" title="Als Favorit speichern / entfernen" data-id="${esc(noteId(g, sec.k, 'blk:' + vtxt))}">☆</button> ${esc(g.title)} · ${esc(sec.label)}${vtxt ? ' · ' + esc(vtxt) : ''}</h3>${head}${body}</section>`);
+      blocks.push(`<section class="pgb"><h3 class="pgh" data-key="${esc(g.key)}" data-sk="${esc(sec.k)}" data-row="${esc(rows[0].label)}" data-set="${esc(JSON.stringify(vset))}" data-vs="${esc(vtxt)}" data-title="${esc(g.title)}" data-sec="${esc(sec.label)}" title="Zum Lesen öffnen"><button class="pstar" type="button" title="Als Favorit speichern / entfernen" data-id="${esc(noteId(g, sec.k, 'blk:' + vtxt))}">☆</button> ${esc(g.title)} · ${esc(sec.label)}${vtxt ? ' · ' + esc(vtxt) : ''}</h3><div class="pgact" data-ref="${esc(`${g.title} ${u.chap}${vtxt ? ':' + vtxt : ''}`)}"><button type="button" data-pa="open">${esc(I18N.t('Im Leser öffnen'))}</button><button type="button" data-pa="copy">${esc(I18N.t('Kopieren'))}</button>${researchUI ? `<button type="button" data-pa="sheet">${esc(I18N.t('Zum Quellenblatt hinzufügen …'))}</button>` : ''}</div>${head}${body}</section>`);
       }
     }
     if (!blocks.length) return false;
-    $('#passOut').innerHTML = blocks.join('') + (missing.length ? `<p class="muted">${esc(I18N.t('Nicht gefunden: {}', missing.join(', ')))}</p>` : '');
+    const bar = `<div class="pgbar"><label><input type="checkbox" id="passTr" ${passTr ? 'checked' : ''}> ${esc(I18N.t('Mit Übersetzung'))}</label><button type="button" data-pa="copyall">${esc(I18N.t('Alles kopieren'))}</button></div>`;
+    $('#passOut').innerHTML = bar + blocks.join('') + (missing.length ? `<p class="muted">${esc(I18N.t('Nicht gefunden: {}', missing.join(', ')))}</p>` : '');
     notesUI.markNotes();
     if (!$('#passDlg').open) $('#passDlg').showModal();
     $('#passOut').scrollTop = 0; $('#passOut').focus(); // Fokus nicht auf den ✕-Knopf, sonst schließt das Enter-Loslassen das Fenster sofort
     return true;
   }
+  $('#passOut').addEventListener('change', e => {
+    if (e.target.id !== 'passTr') return;
+    passTr = e.target.checked; try { localStorage.setItem('passTr', passTr ? '1' : '0'); } catch { /* nur Komfort */ }
+    if (passLast) { const top = $('#passOut').scrollTop; void openPassages(passLast).then(() => { $('#passOut').scrollTop = top; }); }
+  });
   $('#passOut').addEventListener('click', e => {
+    const pa = e.target.closest('[data-pa]');
+    if (pa) {
+      const act = pa.dataset.pa, box = pa.closest('.pgact'), sec = pa.closest('.pgb');
+      if (act === 'copyall') { navigator.clipboard.writeText(passText($('#passOut'))).catch(() => {}); flashBtn(pa); return; }
+      if (act === 'copy') { const tmp = document.createElement('div'); tmp.append(sec.cloneNode(true)); navigator.clipboard.writeText(passText(tmp)).catch(() => {}); flashBtn(pa); return; }
+      if (act === 'open') { sec.querySelector('.pgh').click(); return; }
+      if (act === 'sheet') { const ref = box.dataset.ref; $('#passDlg').close(); researchUI?.addReference?.(ref); return; }
+      return;
+    }
     const h = e.target.closest('.pgh'); if (!h) return;
     if (e.target.closest('.pstar')) { toggleBlock({ key: h.dataset.key, title: h.dataset.title, sk: h.dataset.sk, secLabel: h.dataset.sec, set: JSON.parse(h.dataset.set || '[]'), vs: h.dataset.vs }); return; }
     const g = groupsByKey.get(h.dataset.key); if (!g) return;

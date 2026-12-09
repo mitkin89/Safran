@@ -40,6 +40,13 @@ module.exports=async({js,waitFor,book})=>{
  await enter('Gen 1,1-2,4');
  await waitFor("document.querySelector('#passDlg').open&&document.querySelectorAll('#passOut .pgb').length===2",'Bereich über Kapitelgrenze');
  assert(/2:?.*1–4|1–4/.test(await js("document.querySelectorAll('#passOut .pgh')[1].textContent")),'zweiter Block endet bei 2,4');
+ // Stellenfenster: Knöpfe je Abschnitt, Übersetzung zuschaltbar
+ assert.equal(await js("document.querySelectorAll('#passOut .pgact').length"),2,'Knöpfe je Abschnitt');
+ // Übersetzung zuschalten: das Fenster baut sich neu auf und behält die Abschnitte (ist schon eine Übersetzung gewählt, kommt keine Spalte dazu)
+ await js("{const c=document.querySelector('#passTr');c.checked=!c.checked;c.dispatchEvent(new Event('change',{bubbles:true}))}");
+ await waitFor("document.querySelectorAll('#passOut .pgb').length===2&&document.querySelector('#passTr')",'Fenster nach Umschalten');
+ await js("{const c=document.querySelector('#passTr');c.checked=!c.checked;c.dispatchEvent(new Event('change',{bubbles:true}))}");
+ await waitFor("document.querySelectorAll('#passOut .pgb').length===2",'Fenster nach Zurückschalten');
  await js("document.querySelector('#passDlg').close()");
  console.log('Electron: Sprungfeld mit Verlauf, Wortkarte, Orten, ANET-Stichwörtern und weiteren Suchzielen bestanden.');
 };
