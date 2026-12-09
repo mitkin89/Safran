@@ -78,13 +78,16 @@ function create(D,{GM,Forms,Morph}){
   if(/^[A-ZÄÖÜ]/.test(last)&&content.length===1)return 'N:'+last+'\u0001V:'+verbStem(last);   // groß: Substantiv oder Satzanfang
   return 'V:'+verbStem(last);};
  const bundleLabel=(variants)=>{const words=new Map();for(const[v,c]of variants){const ws=v.split(/\s+/).filter(w=>w&&!BUNDLE_SKIP.has(w.toLowerCase())&&w!=='…');const w=ws[ws.length-1];if(w)words.set(w,(words.get(w)||0)+c);}
-  const all=[...words].sort((a,b)=>b[1]-a[1]);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
+  const all=[...words].sort((a,b)=>b[1]-a[1]||a[0].length-b[0].length);if(!all.length)return '';const inf=all.find(([w])=>/en$/.test(w)&&!/^ge/.test(w.toLowerCase())&&w===w.toLowerCase());
   return (inf&&inf[1]*2>=all[0][1]?inf:all[0])[0];};  // Infinitiv, wenn er mindestens halb so oft vorkommt wie die häufigste Form
  function mishnahRenderings(hits,edition,bundle=false){
   const groups=new Map();
   // Großgeschriebenes Wort am Satzanfang („Sagt“) zum Verb stellen, wenn dieselbe Form klein als Verb vorkommt
-  const verbs=new Set();if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));if(k.startsWith('V:'))verbs.add(k);}}
-  const resolveKey=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;};
+  // Genitiv eines Namens („Josephs“, „Josef’s“) zur Grundform stellen, wenn diese belegt ist
+  // (auch in Wortgruppen wie „Vater Abrahams“ und bei Goldschmidts Großschrift, die klein gezählt wird)
+  const verbs=new Set(),keys=[];if(bundle)for(const hit of hits)for(const i of edition==='pair'?[0,1]:[edition]){const part=D.mishnah.text[hit.renderings?.[i]];if(part){const k=bundleKey(core(renderingLabel(part,i)));keys.push(k);if(k.startsWith('V:'))verbs.add(k);}}
+  const plain=k=>{const[n,v]=k.split('\u0001');return v&&verbs.has(v)?v:n;},seen=new Map(keys.map(k=>[plain(k).slice(2).toLowerCase(),plain(k)]));
+  const resolveKey=k=>{const r=plain(k),m=/^[NV]:(.+?)(?:['’]s|s|['’])$/i.exec(r),base=m&&m[1].toLowerCase();return base&&base.length>2&&seen.has(base)?seen.get(base):r;};
   for(const hit of hits){
    const eds=edition==='pair'?[0,1]:[edition],parts=eds.map(i=>D.mishnah.text[hit.renderings?.[i]]);
    if(parts.some(part=>!part))continue;
