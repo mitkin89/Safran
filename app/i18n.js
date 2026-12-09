@@ -14,6 +14,8 @@
   if (lang === 'de') return;
 
   const EN = {
+    'Zählung nach Zuckermandel (ALMA); im Text: {}': 'Zuckermandel numbering (ALMA); in the text: {}',
+    'ungefähr': 'approximately',
     // Nachgetragen 2026-12-04: Wortbestimmung, Masora, Leser, Notizbuch, Apparatus, Link-Suche
     "Aleppo (MAM)": "Aleppo (MAM)",
     "Am MT geprüfter Vergleichsbeleg": "Comparison example checked against the MT",
