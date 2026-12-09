@@ -98,6 +98,7 @@
                 <button id="tpBtn" title="Themen (Sefaria Topics) zu diesem Abschnitt" hidden>🏷<span class="bl">Themen</span></button>
                 <button id="anBtn" title="Altorientalische Parallelen zum Kapitel (The Context of Scripture, ANET)" hidden>🏛<span class="bl">ANET</span></button>
                 <button id="inBtn" title="Inschriften und Papyri, deren Edition diesen Abschnitt nennt (CIIP, JIGRE, JIWE, CPJ), Beiträge aus „Halakhah in Light of Epigraphy“ und Katalog" hidden>🪨<span class="bl">Inschriften</span></button>
+                <button id="abBtn" title="Abarbanels Fragen zu diesem Abschnitt (deutsch, Kurz- und Vollfassung)" hidden>❔<span class="bl">Abarbanel</span></button>
                 <button id="mapBtn" title="Karte: Orte in diesem Kapitel" hidden>🗺<span class="bl">Karte</span></button>
                 <span class="spacer"></span>
                 <button id="splitBtn" title="Zweites Lesefenster rechts ein-/ausblenden – so bleibt das erste Buch offen">⧉<span class="bl">Zweites Fenster</span></button>
@@ -502,6 +503,12 @@
     <div id="inBody"></div>
   </aside>
 
+  <aside id="abarbPanel" hidden>
+    <div class="lhead"><b id="abTitle">Abarbanel</b><button id="abAll" class="wholeBtn" type="button" title="Zwischen diesem Kapitel und allen Fragen (Suche über Tora und Propheten) wechseln">Alle Fragen</button><button id="abOpenAll" class="anFs" type="button" title="Alle Vollfassungen auf- oder zuklappen">⇕</button><button id="abFsM" class="anFs" type="button" title="Schrift kleiner">A−</button><button id="abFsP" class="anFs" type="button" title="Schrift größer">A+</button><button id="abClose" title="Schließen">✕</button></div>
+    <input id="abFilter" type="search" placeholder="Filtern …">
+    <div id="abBody"></div>
+  </aside>
+
   <aside id="formsPanel" hidden>
     <div class="lhead"><b>Wortkarte</b><span class="fmTools"><button id="fmBack" type="button" title="Zurück" disabled>←</button><button id="fmFwd" type="button" title="Vor" disabled>→</button><button id="fmSm" type="button" title="Schrift kleiner">A−</button><button id="fmBg" type="button" title="Schrift größer">A+</button><button id="fmWide" type="button" title="Breiter / schmaler">⇔</button><button id="fmClose" type="button" title="Schließen (Esc)">✕</button></span><div id="fmFind" hidden><input id="fmFindIn" type="text" placeholder="In der Wortkarte suchen …" autocomplete="off" spellcheck="false"><span id="fmFindN" class="muted" aria-live="polite"></span><button id="fmFindPrev" type="button" title="Vorheriger Treffer">▲</button><button id="fmFindNext" type="button" title="Nächster Treffer">▼</button><button id="fmFindX" type="button" title="Suche schließen (Esc)">✕</button></div></div>
     <div id="fmHead"></div>
@@ -750,6 +757,7 @@
   <script src="anet-external.js"></script>
 <script src="library-anet.js"></script>
   <script src="library-inscr.js"></script>
+  <script src="library-abarbanel.js"></script>
   <script src="library-map.js"></script>
   <script src="notes-workspace-data.js"></script>
   <script src="notes-formatting.js"></script>
