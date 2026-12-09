@@ -2,7 +2,8 @@
 // Abarbanels Fragen (שאלות) zu Tora und Propheten aus Sefarias Export sammeln: je Frage Fundstelle, Nummer und
 // Länge. Der hebräische Text wird nicht gespeichert (er kommt beim Lesen aus Sefaria); die deutsche Übersetzung
 // steht in questions-de.json. In Deuteronomium und Teilen der Propheten heißen sie ספקות (Zweifel). Aufruf: node extract_questions.cjs DIR_MIT_SEFARIA_JSON > questions.json
-// DIR enthält torah.json (Abarbanel on Torah, Warsaw 1862, gemeinfrei) und Prophetenbücher als <Buch>.json (merged).
+// DIR enthält torah.json (Abarbanel on Torah, Warsaw 1862 – eine Tel-Aviver Ausgabe der Tora gibt es bei Sefaria nicht)
+// und die Propheten in der Ausgabe „Abarbanel, Tel Aviv 1960“ als <Buch>.json (Leerzeichen als _).
 const fs = require('fs'), path = require('path');
 const dir = process.argv[2];
 const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -21,7 +22,7 @@ const scan = (book, work, ch, vs, seg, text) => {
     const kind = m[1] === 'הספק' ? 'safek' : 'sheela';
     const end = i + 1 < ok.length ? ok[i + 1][0].index : s.length;
     const words = s.slice(m.index, end).split(' ').length;
-    out.push({ id: `${book}.${ch}.${vs}.${seg}.${n}`, book, work, ref: `${work} ${ch}:${vs}:${seg}`, chapter: ch, verse: vs, seg, n, kind, words });
+    out.push({ id: `${book}.${ch}.${vs}.${seg}.${n}`, book, work, edition: work.startsWith('Abarbanel on Torah') ? 'Warsaw 1862' : 'Tel Aviv 1960', ref: `${work} ${ch}:${vs}:${seg}`, chapter: ch, verse: vs, seg, n, kind, words });
   });
 };
 const walkBook = (book, work, arr) => (arr || []).forEach((c, ci) => (c || []).forEach((v, vi) => (Array.isArray(v) ? v : [v]).forEach((s, si) => scan(book, work, ci + 1, vi + 1, si + 1, s))));

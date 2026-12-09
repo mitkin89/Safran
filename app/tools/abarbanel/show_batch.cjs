@@ -1,6 +1,6 @@
 'use strict';
 // Hilfe beim Übersetzen: hebräischen Wortlaut der Fragen FROM..TO (Index in questions.json) aus Sefarias Export zeigen,
-// nur die noch nicht übersetzten. Aufruf: node show_batch.cjs DIR FROM TO
+// nur die noch nicht übersetzten. Aufruf: node show_batch.cjs DIR FROM TO [MAXZEICHEN] (DIR wie bei extract_questions.cjs)
 const fs = require('fs'), path = require('path');
 const [dir, from, to, max] = [process.argv[2], +process.argv[3], +process.argv[4], +(process.argv[5] || 3000)];
 const Q = require('./questions.json'); const DE = {}; const KZ = path.join(__dirname, 'questions-de-kurz.tsv'); if (fs.existsSync(KZ)) for (const l of fs.readFileSync(KZ, 'utf8').split('\n')) if (l) DE[l.split('\t')[0]] = 1;
