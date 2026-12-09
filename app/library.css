@@ -571,8 +571,23 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psHere { font-size: 11px; color: var(--accent); margin-inline-start: 4px; }
 #wcBody .psSec .psRow { margin: 3px 0 3px 14px; line-height: 1.9; }
 #wcBody .psSec .psRel { font: inherit; font-size: 13px; padding: 0 6px; margin: 1px 2px; }
+#wcBody .psSec .psTree { margin: 6px 0 6px 10px; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+#wcBody .psSec .psLvl { display: flex; flex-direction: column; align-items: center; }
+#wcBody .psSec .psLbl { font-size: 11px; }
+#wcBody .psSec .psNodes { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; }
+#wcBody .psSec .psMid { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+#wcBody .psSec .psSide { display: flex; flex-direction: column; align-items: center; opacity: .9; }
+#wcBody .psSec .psMe { border: 2px solid var(--accent); border-radius: 6px; padding: 2px 8px; font-weight: 600; }
+#wcBody .psSec .psLine { width: 2px; height: 10px; background: var(--line); }
 #wcBody .psSec .psRefs { margin: 4px 0 6px 14px; font-size: 12px; line-height: 1.7; }
 #wcBody .psSec .psRefs a { margin-inline-end: 6px; }
+#apBody .apThGrp { margin: 2px 0 6px; }
+#apBody .apThGrp h5 { display: flex; gap: 6px; align-items: baseline; }
+#apBody .apThSearch { font-size: 11px; padding: 0 6px; margin-inline-start: auto; }
+#apBody .apThPick { margin-top: 6px; }
+#apBody .apThSel { max-width: 100%; }
+#apBody .apThRes .apThBook { margin: 3px 0; line-height: 1.8; }
+#apBody .apThRes a { margin-inline-end: 5px; }
 #refMarkStatus{position:fixed;bottom:12px;z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
 #refMarkStatus[hidden]{display:none}
 #refMarkStatus button{padding:1px 6px;font:inherit}

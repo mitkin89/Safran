@@ -1646,7 +1646,7 @@
   // Fehlende Daten (OSHB-Lemmata, ANET-Stichwörter) werden einmal nachgeladen; danach baut again() die Vorschläge neu, wenn die Eingabe noch dieselbe ist.
   const jumpFold = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05C7]/g, '').toLowerCase().replace(/ß/g, 'ss');
   const jumpHtml = (key, q, ...rest) => esc(I18N.t(key, '\u0000', ...rest)).replace('\u0000', `<span dir="auto">${esc(q)}</span>`);
-  let jumpLemLoading = null, jumpCtxLoading = null;
+  let jumpLemLoading = null, jumpCtxLoading = null, jumpPsLoading = null;
   function jumpLater(promise, again, input) { const v = input.value; promise.then(() => { if (document.activeElement === input && input.value === v) again(); }); }
   async function openCardFor(ids) {
     if (ids.length > 1) { try { const D = await wordCardsUI.loadForms(); let best = -1, pick = ids[0]; for (const id of ids) { const m = window.Forms.model(D, id), n = m ? m.total : 0; if (n > best) { best = n; pick = id; } } ids = [pick]; } catch { ids = [ids[0]]; } }
@@ -1668,6 +1668,20 @@
       }
       hits.sort((a, b) => a[0] - b[0]);
       for (const [, id, l] of hits.slice(0, 3)) out.push({ act: 'card', html: `📇 ${esc(I18N.t('Wortkarte'))}: ${esc(gl(l))} <span lang="he" dir="rtl">${esc(l[0])}</span>`, run: () => openCardFor([id]) });
+      // Personen dieses Namens (TIPNR mit DAHPN-Kennzeichnung): bei mehreren Trägern sieht man gleich, welcher gemeint ist
+      const PS = window.LibraryPersons;
+      if (PS && hits.length) {
+        if (!window.TIPNR || !window.PERSONS_DAHPN) { if (!jumpPsLoading) jumpPsLoading = PS.load(); jumpLater(jumpPsLoading, again, input); }
+        else {
+          const seen = new Set(); let k = 0;
+          for (const [, id] of hits.slice(0, 2)) for (const { i } of PS.personsFor(window.TIPNR, id)) {
+            if (seen.has(i) || k >= 4) continue; seen.add(i); k++;
+            const p = window.TIPNR.p[i], f = p[0].find(x => x[2] === parseInt(id, 10)) || p[0][0], who = PS.labels(i, f[0]).map(x => x[0]).join(' · '), rs = PS.refs(i);
+            const m = /^(.*) (\d+):(\d+)$/.exec(rs[0] || ''), place = m ? { book: m[1], chap: m[2], verse: +m[3] } : null;
+            out.push({ act: 'person', html: `👤 <bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}${who ? ` <small class="muted">${esc(who)}</small>` : ''}`, sub: I18N.t(rs.length === 1 ? '1 Stelle' : '{} Stellen', rs.length), run: () => wordCardsUI.openForms(PS.lemmaKey(f[2], f[0], f[3]) || id, { lemma: id, place }, 'card') });
+          }
+        }
+      }
     }
     if (window.__mapQFindStrict) for (const i of window.__mapQFindStrict(q).slice(0, 3)) { // Orte
       const p = window.__mapPlace(i); if (!p) continue;
@@ -3661,7 +3675,7 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen'], things: ['📦', 'Dinge'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
@@ -3861,6 +3875,19 @@
   };
   // Fach mit Werkgruppen: je Gruppe eine Überschrift mit Zähler, die ersten zwei Einträge sichtbar, der Rest klappt mit „weitere“ auf
   const apGrouped = items => window.Passage.RGROUPS.map(g => { const xs = items.filter((_, i) => items.grp[i] === g); return xs.length ? `<h5 class="apGrp">${esc(I18N.t(g))} <small>${xs.length.toLocaleString(I18N.loc)}</small></h5>${apList(xs, 2)}` : ''; }).join('');
+  // ein Markierer für Bezüge, Personen und Dinge (library-referents.js)
+  const refShared = () => window.LibraryReferents.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]) });
+  // Suche nach Bedeutungskategorie im ganzen Tanach: Stellen je Buch; Klick springt hin und markiert die Wörter der Kategorie
+  async function apThingsSearch(box, code) {
+    const TH = window.LibraryThings, nm = TH.name(code);
+    box.innerHTML = `<p class="muted">${esc(I18N.t('Suche „{}“ im Tanach …', nm.de))}</p>`;
+    const hits = await TH.search(code, (k, n) => { const p = box.querySelector('p'); if (p) p.textContent = I18N.t('Suche „{}“ im Tanach …', nm.de) + ` ${k}/${n}`; });
+    if (!box.isConnected) return;
+    const by = new Map(); for (const h of hits) { if (!by.has(h.book)) by.set(h.book, new Map()); const m = by.get(h.book), k = h.chap + ':' + h.verse; m.set(k, (m.get(k) || 0) + 1); }
+    const bookName = b => I18N.lang === 'de' ? (deNames(b).split(' / ')[0] || b) : b;
+    box.innerHTML = `<div class="apThRes"><button type="button" class="apThBack">← ${esc(I18N.t('Zurück'))}</button> <b title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)}</b> <small class="muted">${esc(I18N.t('{} Wörter in {} Versen', hits.length.toLocaleString(I18N.loc), [...by.values()].reduce((s, m) => s + m.size, 0).toLocaleString(I18N.loc)))}</small>`
+      + [...by].map(([book, m]) => `<div class="apThBook"><span class="muted">${esc(bookName(book))}</span> ${[...m].map(([cv, k]) => `<a href="#" data-th-book="${esc(book)}" data-th-ref="${esc(cv)}" data-th-code="${esc(code)}">${esc(cv.replace(':', ','))}</a>${k > 1 ? `<small class="muted">×${k}</small>` : ''}`).join(' ')}</div>`).join('') + '</div>';
+  }
   function apRender() {
     if (!AP.open) return;
     apRemember();
@@ -3939,12 +3966,12 @@
     { const ns = whole ? (notesUI.notesAll || []).filter(n => n.key === g.key && n.sk === s.k) : P.notesAt(notesUI.notesAll, g.key, s.k, label, v);
       boxes.notes = ns.map(n => `<div class="apNote" data-id="${esc(n.id)}" title="${esc(I18N.t('Klicken: Notiz bearbeiten'))}"><span class="st">★</span> ${n.note ? esc(n.note) : `<span class="muted">${esc(I18N.t(notesUI.kindOf(n) === 'block' ? 'Favorit (Versauswahl)' : 'Lesezeichen'))}</span>`}${notesUI.noteTags(n).length ? ` <small class="muted">${notesUI.noteTags(n).map(t => '#' + esc(t)).join(' ')}</small>` : ''}</div>`); }
     // ----- Gerüst: alle Fächer in fester Reihenfolge; Wörter und Gliederung kommen nach -----
-    const wait = { persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
+    const wait = { things: !!window.LibraryThings && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
     nav.hidden = true; nav.replaceChildren();
     // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
     // Personen und Orte zuerst, dann die Statistik
-    const overviewSections = P.BOXES.filter(b => !['words', 'dicts', 'commentary', 'parallels', 'places', 'persons'].includes(b));
-    overviewSections.unshift('persons', 'places');
+    const overviewSections = P.BOXES.filter(b => !['words', 'dicts', 'commentary', 'parallels', 'places', 'persons', 'things'].includes(b));
+    overviewSections.unshift('persons', 'places', 'things');
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
@@ -3982,6 +4009,23 @@
         });
         apSet('persons', items.length, items.length ? apList(items) : ''); apRestore();
       }).catch(() => { if (token === AP.token) apSet('persons', 0, ''); });
+    }
+    // ----- Dinge (SDBH-Kategorien aus MACULA/MARBLE): je Kategorie die Wörter; Klick markiert sie im Kapitel, 🔍 sucht die Kategorie im ganzen Tanach -----
+    if (wait.things) {
+      const TH = window.LibraryThings;
+      Promise.all([TH.load(title), TH.loadLabels(), wordCardsUI.lazyScript('oshb-lemmas.js', () => window.OSHB_LEMMAS)]).then(([D]) => {
+        if (token !== AP.token) return;
+        const groups = D ? TH.inChapter(D, chap, whole ? null : v) : [], LEM = window.OSHB_LEMMAS || {};
+        let n = 0;
+        const html = groups.map(({ code, items }) => {
+          const nm = TH.name(code);
+          return `<div class="apThGrp"><h5 class="apGrp" title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)} <button type="button" class="apThSearch" data-th-code="${esc(code)}" title="${esc(I18N.t('Alle Stellen dieser Kategorie im Tanach'))}">🔍 ${esc(I18N.t('im Tanach'))}</button></h5>`
+            + items.map(it => { n++; const l = LEM[it.key] || [], gl = (I18N.lang === 'de' && l[2]) || l[1] || '';
+              return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-th-title="${esc((l[0] || '') + (gl ? ' ' + gl : ''))}" title="${esc(I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>';
+        }).join('');
+        const pick = `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Kategorie im ganzen Tanach suchen …'))}</option>${TH.codes().map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select></div>`;
+        apSet('things', n, n ? html + pick : ''); apRestore();
+      }).catch(() => { if (token === AP.token) apSet('things', 0, ''); });
     }
     // ----- In Wörterbüchern: Artikel, die diese Stelle zitieren (Rückwärtsindex der Wörterbuch-Zitate) -----
     if (wait.dicts) {
@@ -4055,6 +4099,7 @@
 
   $('#apWhole').onclick = () => { AP.whole = true; apRender(); };
   $('#apNav').addEventListener('click', e => { const b = e.target.closest('button[data-b]'); const box = b && $(`#apBody .apBox[data-b="${b.dataset.b}"]`); if (box && !box.hidden) box.scrollIntoView({ block: 'start', behavior: 'auto' }); });
+  $('#apBody').addEventListener('change', e => { const sel = e.target.closest('.apThSel'); if (sel && sel.value) apThingsSearch(sel.closest('.apC'), sel.value); });
   $('#apBody').addEventListener('click', async e => {
     const dl = e.target.closest('a.lkDict'); if (dl) { e.preventDefault(); linksUI.openDictIn(dl.dataset.q, { id: dl.dataset.did, name: dl.dataset.dn }); return; }
     const sf = e.target.closest('a.lkSef'); if (sf) { e.preventDefault(); window.api.openExternal(sf.dataset.url); return; }
@@ -4078,11 +4123,15 @@
     const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
     const av = e.target.closest('.anV'); if (av) { anetUI.gotoVerse(av.dataset.v, () => { AP.whole = false; }); return; } // ANET-Fach: Versnummer -> Vers wählen
     const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did ? { id: de.dataset.did, name: de.dataset.dn || '' } : null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
+    const thp = e.target.closest('[data-th-pos]'); if (thp) { refShared().markList(view.group.title, apChap(view.sections[view.idx]), thp.dataset.thTitle, JSON.parse(thp.dataset.thPos).map(([v, i]) => [v, i, 'n'])); return; }
+    const ths = e.target.closest('.apThSearch'); if (ths) { apThingsSearch(ths.closest('.apC'), ths.dataset.thCode); return; }
+    const thb = e.target.closest('.apThBack'); if (thb) { apRender(); return; }
+    const thr = e.target.closest('[data-th-ref]'); if (thr) { e.preventDefault(); const [book, cv] = [thr.dataset.thBook, thr.dataset.thRef]; const ok = await jumpTo(book + ' ' + cv); if (ok !== false) { const chap = cv.split(':')[0], list = await window.LibraryThings.positions(book, chap, thr.dataset.thCode); refShared().markList(book, chap, window.LibraryThings.name(thr.dataset.thCode).de, list); } return; }
     const psc = e.target.closest('[data-ps-key]'); if (psc) { apRemember(); const ch = apChap(view.sections[view.idx]), vv = AP.whole ? null : linksUI.verseOf(cmtRow); wordCardsUI.openForms(psc.dataset.psKey, { lemma: psc.dataset.psKey, place: vv != null ? { book: view.group.title, chap: ch, verse: vv } : null }, 'card'); return; }
     const psm = e.target.closest('[data-ps-strong]'); if (psm && window.LibraryReferents) { // Person: alle Erwähnungen im Kapitel markieren (Bezüge aus MACULA)
       const book = view.group.title, ch = apChap(view.sections[view.idx]), R = window.LibraryReferents, D = await R.load(book);
       const g = D && R.groupForStrong(D, ch, psm.dataset.psStrong);
-      if (g != null) R.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]) }).mark(book, ch, g);
+      if (g != null) refShared().mark(book, ch, g);
       return;
     }
     const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }

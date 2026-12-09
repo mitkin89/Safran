@@ -1,0 +1,28 @@
+'use strict';
+// Dinge (SDBH-Kategorien aus MACULA/MARBLE): Lev 11 Tiere, Kategoriesuche, deutsche Namen
+const test = require('node:test'), assert = require('node:assert/strict');
+global.window = global.window || {};
+window.I18N = { lang: 'de', t: s => s };
+require('../domains/labels.js'); require('../domains/Leviticus.js'); require('../oshb-lemmas.js');
+const TH = require('../library-things.js');
+window.loadScript = (src) => { require('../' + src); return Promise.resolve(); };
+
+test('Lev 11: Vögel, Gewimmel, Wild- und Haustiere; keine Menschen im Fach „Dinge“', () => {
+  const g = TH.inChapter(window.SDBH_DOM.Leviticus, 11, null), names = g.map(x => TH.name(x.code).de);
+  for (const n of ['Vögel', 'Gewimmel', 'Wildtiere', 'Haustiere']) assert(names.includes(n), n + ' fehlt: ' + names);
+  assert(!g.some(x => x.code.startsWith('001001002003') || x.code.startsWith('001001001')));
+  const birds = g.find(x => TH.name(x.code).de === 'Vögel');
+  assert(birds.items.length >= 15, 'Vögel in Lev 11: ' + birds.items.length);
+});
+test('Kategorie im Vers: Lev 11,2 enthält Tiere und Land, Kinship (בְּנֵי) gehört zu den Menschen', () => {
+  const g = TH.inChapter(window.SDBH_DOM.Leviticus, 11, 2), names = g.map(x => TH.name(x.code).de);
+  assert(names.includes('Tiere') && names.includes('Land'), names);
+});
+test('Suche nach Kategorie im ganzen Tanach: Musikinstrumente, u. a. Ps 150', async () => {
+  const hits = await TH.search('001004001013');
+  assert(hits.length > 50, String(hits.length));
+  assert(hits.some(h => h.book === 'Psalms' && h.chap === 150));
+});
+test('jede Kategorie im Zweig „Objects“ hat einen deutschen Namen', () => {
+  for (const c of Object.keys(window.SDBH_LABELS).filter(c => !c.startsWith('001001002003') || c === '001001002003')) assert(TH.DE[c], 'kein deutscher Name für ' + c + ' ' + window.SDBH_LABELS[c]);
+});

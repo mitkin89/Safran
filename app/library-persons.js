@@ -60,6 +60,18 @@ window.LibraryPersons = (() => {
         const by = new Map(); for (const r of refs.slice(0, 80)) { const m = /^(.*) (\d+):(\d+)$/.exec(r); if (!m) continue; if (!by.has(m[1])) by.set(m[1], []); by.get(m[1]).push([r, m[2] + ',' + m[3]]); }
         return [...by].map(([b, xs]) => `<div><span class="muted">${esc(bookName(b))}</span> ${xs.map(([r, l]) => `<a href="#" data-ps-ref="${esc(r)}">${esc(l)}</a>`).join(' ')}</div>`).join('') + (refs.length > 80 ? `<div class="muted">… +${refs.length - 80}</div>` : '');
       };
+      // Stammbaum: Großeltern, Eltern, Person mit Geschwistern und Partnern, Kinder; jeder Name öffnet seine Wortkarte
+      const idx = x => Array.isArray(x) ? x[0] : x;
+      const tree = i => {
+        const p = T.p[i], par = p[2], grand = [...new Set(par.flatMap(x => T.p[idx(x)][2].map(idx)))];
+        if (!par.length && !p[3].length && !p[4].length && !p[5].length) return '';
+        const lvl = (label, xs, cls = '') => xs.length ? `<div class="psLvl ${cls}"><span class="psLbl muted">${esc(t(label))}</span><div class="psNodes">${xs.map(rel).join('')}</div></div>` : '';
+        const f = p[0].find(x => x[2] === num(lemma)) || p[0][0]; // die Namensform des angeklickten Wortes (Jakob, nicht Israel)
+        const me = `<span class="psMe"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small></span>`;
+        return `<div class="psTree">${lvl('Großeltern', grand)}${lvl('Eltern', par)}${par.length ? '<div class="psLine"></div>' : ''}`
+          + `<div class="psLvl psMid">${p[3].length ? `<div class="psSide"><span class="psLbl muted">${esc(t('Geschwister'))}</span><div class="psNodes">${p[3].map(rel).join('')}</div></div>` : ''}${me}${p[4].length ? `<div class="psSide"><span class="psLbl muted">${esc(t('Partner'))}</span><div class="psNodes">${p[4].map(rel).join('')}</div></div>` : ''}</div>`
+          + `${p[5].length ? '<div class="psLine"></div>' : ''}${lvl('Kinder', p[5])}</div>`;
+      };
       const person = ({ i, here }, k) => {
         const p = T.p[i], refs = R.get(i) || [], sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         const forms = p[0].map(f => `<bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small>`).join(' · ');
@@ -67,7 +79,7 @@ window.LibraryPersons = (() => {
         const dahpn = labels(i); // [[Kennzeichnung, Artikel-ID, Nummer, Name], …]
         const who = dahpn.length ? `<div class="psWho">${dahpn.map(([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</div>` : '';
         return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small>${who}</summary>`
-          + row('Eltern', p[2]) + row('Geschwister', p[3]) + row('Partner', p[4]) + row('Kinder', p[5])
+          + tree(i)
           + `<div class="psRefs">${refList(refs)}</div></details>`;
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
@@ -79,6 +91,7 @@ window.LibraryPersons = (() => {
       return sec;
     });
   }
-  return { load, personsFor, lemmaKey, labels, section };
+  const refs = i => (window.TIPNR ? personRefs(window.TIPNR).get(i) : null) || [];
+  return { load, personsFor, lemmaKey, labels, refs, section };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;

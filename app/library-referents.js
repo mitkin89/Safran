@@ -49,7 +49,7 @@ window.LibraryReferents = (() => {
       bar.hidden = !state;
       if (state) {
         const title = document.createElement('bdi'); title.textContent = state.title; // hebräischer Name: eigene Schreibrichtung
-        text.replaceChildren(...I18N.t('{} · {} Stellen im Kapitel, die dasselbe meinen', '\u0000', n).split('\u0000').flatMap((x, k) => k ? [title, x] : [x])); bar.style.left = Math.max(8, root.getBoundingClientRect().left + 8) + 'px';
+        text.replaceChildren(...I18N.t(state.g == null ? '{} · {} Stellen im Kapitel' : '{} · {} Stellen im Kapitel, die dasselbe meinen', '\u0000', n).split('\u0000').flatMap((x, k) => k ? [title, x] : [x])); bar.style.left = Math.max(8, root.getBoundingClientRect().left + 8) + 'px';
         const other = document.getElementById('passageMarkStatus'); // Markierung der Statistik: darüber stehen statt darauf
         bar.style.bottom = other && !other.hidden && other.offsetHeight ? (other.getBoundingClientRect().height + 20) + 'px' : '';
       }
@@ -62,8 +62,10 @@ window.LibraryReferents = (() => {
       state = { book, chap: String(chap), g, members: members(D, chap, g), title: l.he + (l.gloss ? ' ' + l.gloss : '') };
       sync(); return state.members.length;
     }
+    // beliebige Wörter markieren (Dinge einer Kategorie, ein Lemma): members [[vers, index, art], …]
+    function markList(book, chap, title, list) { state = { book, chap: String(chap), g: null, members: list, title }; sync(); return list.length; }
     new MutationObserver(schedule).observe(root, { childList: true, subtree: true });
-    return { mark, clear, sync, active: () => state && { book: state.book, chap: state.chap, g: state.g } };
+    return { mark, markList, clear, sync, active: () => state && { book: state.book, chap: state.chap, g: state.g } };
   }
   // ein Markierer für die ganze App (Wort-Popup, Überblick „Alles zu dieser Stelle“)
   let sharedMarker = null;

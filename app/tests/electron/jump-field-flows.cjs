@@ -13,9 +13,16 @@ module.exports=async({js,waitFor,book})=>{
  // biblischer Name: Wortkarte, Ort auf der Karte
  await type('Laban');
  await waitFor(`${rows}.some(t=>t.includes('📇')&&t.includes('Laban'))`,'Wortkarte für Laban');
+ await waitFor(`${rows}.some(t=>t.startsWith('👤')&&t.includes('Aramäer'))`,'Person Laban mit DAHPN-Kennzeichnung');
  assert(!(await js(`${rows}.some(t=>t.includes('in allen Werken')||t.includes('in all works'))`)),'keine Konkordanzsuche');
  assert(await js(`${rows}.some(t=>t.includes('Wörterbuch')||t.includes('dictionary'))`),'Wörterbuch angeboten');
  assert(await js(`${rows}.some(t=>/in Genesis/.test(t))`),'Suche im offenen Buch angeboten');
+ await type('Henoch');
+ await waitFor(`${rows}.filter(t=>t.startsWith('👤')).length>=2`,'mehrere Personen Henoch');
+ await js(`{const i=${rows}.findIndex(t=>t.startsWith('👤')&&/7 Stellen|7 places/.test(t));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
+ await waitFor("document.querySelector('#wcBody .psSec .psPerson[open] .psHere')",'Wortkarte mit dieser Person');
+ assert(/Methuselah/.test(await js("document.querySelector('#wcBody .psSec .psPerson[open]').textContent")),'Henoch, Vater Metuschelachs');
+ await js("document.querySelector('#rTitle').click()");
  await type('Lachisch');
  await waitFor(`${rows}.some(t=>t.startsWith('🗺')&&/Lachish/.test(t))`,'Ort Lachisch');
  await js(`{const i=${rows}.findIndex(t=>t.startsWith('🗺'));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
