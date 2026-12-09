@@ -4,7 +4,8 @@
 Quelle der Codes ist sources/MARBLE/SDBH/macula-marble-domains.xml (LexDomain je MACULA-Wortsegment, z. B. 001001002001005 =
 Objects › Beings › Creatures › Animals › Birds). Nicht das Attribut @lexdomain der lowfat-Dateien: dort sind die Codes an diesem Stand
 teilweise verschoben (Lev 11,2 בְּנֵי als „Prostitutes“ statt „Kinship“), die MARBLE-Datei stimmt mit den Bedeutungen in sdbh-senses.xml überein.
-Übernommen werden nur Nomen und Eigennamen aus dem Zweig „Objects“ (Lebewesen, Pflanzen, Erzeugnisse, Landschaft, Stoffe),
+Übernommen werden Nomen aus dem Zweig „Objects“ (Lebewesen, Pflanzen, Erzeugnisse, Landschaft, Stoffe) und Eigennamen aus
+„Referents › Object Referents“ (Orte, Landformen, Gewässer, Wege, Bauten, Völker …; ohne Personen und Gottheiten),
 über die geprüfte OSHB-Ausrichtung der Syntaxsuche (tanakh-syntax/projection.py) auf Safrans Westminster-Wörter abgebildet.
 Die Bezeichnungen der Domänen stammen aus sources/MARBLE/SDBH/domain-label-mapping-1.json (englisch).
 
@@ -27,13 +28,17 @@ HEAD = '// SDBH-Domänen aus MACULA Hebrew (Semantic Dictionary of Biblical Hebr
 
 
 MARBLE = {}
+# Namen (Referents › Object Referents): Orte, Landformen, Gewässer, Wege, Bauten, Völker, Bäume, Zeiten, Sternbilder, Bücher, Dokumente, Sprachen.
+# Nicht: Namen von Personen, Gottheiten und übernatürlichen Wesen (Fach „Personen“), „Self“ und Titel.
+NAMES_SKIP = {'003001004', '003001007', '003001012', '003001016', '003001017'}
+keep = lambda x: x.startswith('001') or (x.startswith('003001') and len(x) >= 9 and x[:9] not in NAMES_SKIP)
 
 
 def load_marble(src):
     import xml.etree.ElementTree as ET2
     for _, el in ET2.iterparse(src / 'sources' / 'MARBLE' / 'SDBH' / 'macula-marble-domains.xml'):
         if el.tag == 'morph':
-            codes = [x for part in (el.get('LexDomain') or '').split() for x in part.split('>') if x.startswith('001')]
+            codes = [x for part in (el.get('LexDomain') or '').split() for x in part.split('>') if keep(x)]
             if codes: MARBLE[el.get('maculaId')] = codes
             el.clear()
 
@@ -78,7 +83,7 @@ def main():
     src = Path(sys.argv[1]); only = set(sys.argv[2:])
     load_marble(src)
     labels = json.loads((src / 'sources' / 'MARBLE' / 'SDBH' / 'domain-label-mapping-1.json').read_text(encoding='utf-8'))
-    (ROOT / 'domains' / 'labels.js').write_text(HEAD + 'window.SDBH_LABELS=' + json.dumps({k: v for k, v in labels.items() if k.startswith('001')}, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
+    (ROOT / 'domains' / 'labels.js').write_text(HEAD + 'window.SDBH_LABELS=' + json.dumps({k: v for k, v in labels.items() if k.startswith('001') or k in ('003', '003001') or keep(k)}, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
     for number, (book, code, chapters) in enumerate(BOOKS, start=1):
         if not only or book in only: build(book, code, chapters, number, src)
 

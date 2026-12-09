@@ -1,6 +1,6 @@
 // Dinge im Text: Bedeutungskategorien des Semantic Dictionary of Biblical Hebrew (SDBH) je Wort, aus MACULA Hebrew / MARBLE (CC BY-SA 4.0).
 // Daten: domains/<Buch>.js und domains/labels.js (tools/macula-domains/build.py). Personen und Gottheiten stehen im Fach „Personen“,
-// hier nur Tiere, Pflanzen, Erzeugnisse, Landschaft, Bauten und Stoffe. Die deutschen Namen der Kategorien sind Bedienbezeichnungen
+// hier Tiere, Pflanzen, Erzeugnisse, Landschaft, Bauten und Stoffe sowie Namen von Orten, Landformen, Gewässern, Völkern u. a. Die deutschen Namen der Kategorien sind Bedienbezeichnungen
 // für die englischen SDBH-Namen; der englische Name steht jeweils als Hinweis daneben.
 window.LibraryThings = (() => {
   'use strict';
@@ -19,6 +19,9 @@ window.LibraryThings = (() => {
     '001005004': 'Landschaften', '001005005': 'Wege', '001005006': 'Weltall', '001005007': 'Gewässer', '001006': 'Stoffe', '001006001': 'Luft', '001006002': 'Asphalt',
     '001006003': 'Gewebe', '001006004': 'Wolken', '001006005': 'Staub', '001006006': 'Feuer', '001006007': 'Flüssigkeiten', '001006008': 'Metalle', '001006009': 'Mineralien',
     '001006010': 'Farbe', '001006011': 'Regen', '001006012': 'Seife', '001006013': 'Gewürze', '001006014': 'Geist', '001006015': 'Stein', '001006016': 'Holz',
+    '003': 'Namen', '003001': 'Namen', '003001001': 'Namen von Büchern', '003001002': 'Sternbilder', '003001003': 'Namen von Bauten', '003001005': 'Namen von Schriften',
+    '003001006': 'Völker und Gruppen', '003001008': 'Berge und Landformen', '003001009': 'Sprachen', '003001010': 'Ortsnamen', '003001011': 'Namen von Wegen',
+    '003001013': 'Namen von Zeiten', '003001014': 'Namen von Bäumen', '003001015': 'Gewässernamen',
   };
   const PEOPLE = ['001001001', '001001002003']; // Gottheiten und Menschen: Fach „Personen“
   const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'I Chronicles', 'II Chronicles',
@@ -71,7 +74,7 @@ window.LibraryThings = (() => {
     const out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => D.codes[i].startsWith(code))) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
     return out;
   }
-  const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && c !== '001' && c !== '001001');
+  const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
   return { load, loadLabels, name, inChapter, search, positions, lemmaKey, codes, BOOKS, DE };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

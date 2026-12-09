@@ -1144,7 +1144,10 @@
   // reader-module:word-cards
   const wordCardsUI = window.LibraryWordCards.create({
     concordanceCoverageHtml,
-    searchTanakh: q => jumpSearch(q), // „Im Tanach suchen“: die Suche mit diesem Wort öffnen
+    searchTanakh: q => { // „In der Bibliothek suchen“: Reiter „Suche“ mit diesem Wort, ohne Einschränkung auf Bücher
+      if (dictOpen) toggleDict(false); if (cmtOpen) toggleCmt(false);
+      showTab('search'); searchUI.clearSelection(); searchUI.apply({ q: String(q || '').replace(/[\u0591-\u05C7]/g, ''), l: 'auto' }); searchUI.run();
+    },
     syntaxSection: context => wordPopupUI.syntaxSection(context),
     openCorpusRef(hit,mode){
       const entry=hit.rel?entries.find(e=>e.rel===hit.rel):entries.find(e=>e.title===hit.title&&(hit.version==='Westminster'?/^Westminster/.test(e.versionTitle):e.versionTitle===hit.version));

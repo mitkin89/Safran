@@ -27,7 +27,8 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.sel>=0",'Karte mit Nachbarort');
  // „Im Tanach suchen“ öffnet die Suche
  await js("document.querySelector('#fmHead .wsearch').click()");
- await waitFor("document.querySelector('#rOut .sresv .sresHead')",'Suche geöffnet',60000);
- assert(/יְרִיחוֹ|יריחו/.test(await js("document.querySelector('#rOut .sresHead').textContent")),'Suche nach Jericho');
+ await waitFor("document.querySelector('#sq').value==='יריחו'",'Suche geöffnet');
+ await waitFor("document.querySelector('#sGo').textContent==='Suchen'",'Suche abgeschlossen (im Testprofil ist nur Genesis installiert, dort kein Jericho)',90000);
+ assert.equal(await js("document.querySelectorAll('#sCatTree input:checked').length"),0,'keine Einschränkung auf Bücher');
  console.log('Electron: Wortkarte eines Ortes (Ereignisse, Nähe, Suche) bestanden.');
 };

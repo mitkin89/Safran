@@ -26,3 +26,10 @@ test('Suche nach Kategorie im ganzen Tanach: Musikinstrumente, u. a. Ps 150', as
 test('jede Kategorie im Zweig „Objects“ hat einen deutschen Namen', () => {
   for (const c of Object.keys(window.SDBH_LABELS).filter(c => !c.startsWith('001001002003') || c === '001001002003')) assert(TH.DE[c], 'kein deutscher Name für ' + c + ' ' + window.SDBH_LABELS[c]);
 });
+test('Namen: Jericho als Ortsname (Jos 6), Jordan als Gewässername (Jos 3)', () => {
+  require('../domains/Joshua.js');
+  const g = TH.inChapter(window.SDBH_DOM.Joshua, 6, null).map(x => TH.name(x.code).de);
+  assert(g.includes('Ortsnamen'), g);
+  const j3 = TH.inChapter(window.SDBH_DOM.Joshua, 3, null).map(x => TH.name(x.code).de);
+  assert(j3.includes('Gewässernamen'), j3);
+});
