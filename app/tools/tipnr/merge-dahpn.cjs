@@ -2,7 +2,7 @@
 // Verbindet die Namensträger der Datenbank „Althebräische Personennamen“ (DAHPN, LMU München, CC BY-SA 4.0) mit den Personen aus TIPNR.
 // DAHPN zählt je Name die Träger einzeln auf („1. Großvater des Propheten Sacharja Sach 1,1 — 2. Prophetischer Seher 2Chr 12,15 …“).
 // Ein Träger wird der TIPNR-Person gleichen Namens zugeordnet, mit der er die meisten Stellen teilt (mindestens eine).
-// Ausgabe: persons-dahpn.js mit window.PERSONS_DAHPN = {personIndex: [[Kennzeichnung, Artikel-ID, Nummer des Trägers, Konsonanten des Namens], …]} (CC BY-SA 4.0).
+// Ausgabe: persons-dahpn.js mit window.PERSONS_DAHPN = {personIndex: [[Kennzeichnung, Artikel-ID, Nummer des Trägers, Konsonanten des Namens, [Stellen nur bei DAHPN]], …]} (CC BY-SA 4.0).
 // Aufruf (nach build.cjs): node merge-dahpn.cjs
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -60,7 +60,11 @@ for (const [key, entries] of Object.entries(B)) for (const e of entries) {
     if (best == null) continue;
     matched++;
     const list = (out[best] ||= []);
-    if (!list.some(x => x[0] === label && x[3] === key)) list.push([label, e[12], +n, key]);
+    // Stellen, die DAHPN diesem Träger zuschreibt, TIPNR aber nicht (Safran zeigt sie in der Stellenliste als „nur DAHPN“)
+    const extra = [...rs].filter(r => !pRefs.get(best)?.has(r));
+    const old = list.find(x => x[0] === label && x[3] === key);
+    if (!old) list.push([label, e[12], +n, key, extra]);
+    else for (const r of extra) if (!old[4].includes(r)) old[4].push(r);
   }
 }
 const text = '// DAHPN (LMU München, https://www.dahpn.gwi.uni-muenchen.de/, CC BY-SA 4.0): Kennzeichnung der Namensträger, über gemeinsame Stellen den Personen aus TIPNR zugeordnet. Diese Datei steht unter CC BY-SA 4.0.\nwindow.PERSONS_DAHPN=' + JSON.stringify(out) + ';\n';

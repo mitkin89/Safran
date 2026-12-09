@@ -14,17 +14,22 @@ window.LibraryPersons = (() => {
   const BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', 'I Samuel', 'II Samuel', 'I Kings', 'II Kings', 'I Chronicles', 'II Chronicles',
     'Ezra', 'Nehemiah', 'Esther', 'Job', 'Psalms', 'Proverbs', 'Ecclesiastes', 'Song of Songs', 'Isaiah', 'Jeremiah', 'Lamentations', 'Ezekiel', 'Daniel', 'Hosea', 'Joel', 'Amos',
     'Obadiah', 'Jonah', 'Micah', 'Nahum', 'Habakkuk', 'Zephaniah', 'Haggai', 'Zechariah', 'Malachi'];
-  // alle Personen mit dieser Strong-Nummer (ohne Buchstaben); Stellen je Person einmal ausgezählt
-  let refsOf = null;
+  // Stellen je Person (einmal je Vers) und je Person und Strong-Nummer der Namensform
+  let refsOf = null, formRefsOf = null;
   function personRefs(T) {
     if (refsOf) return refsOf;
-    refsOf = new Map();
+    refsOf = new Map(); formRefsOf = new Map();
     for (const b of BOOKS) {
       const cvs = Object.keys(T.r[b] || {}).sort((x, y) => { const [a1, a2] = x.split(':').map(Number), [b1, b2] = y.split(':').map(Number); return a1 - b1 || a2 - b2; });
-      for (const cv of cvs) for (const [, i] of T.r[b][cv]) { if (!refsOf.has(i)) refsOf.set(i, []); const l = refsOf.get(i), r = b + ' ' + cv; if (l[l.length - 1] !== r) l.push(r); }
+      for (const cv of cvs) for (const [s, i] of T.r[b][cv]) {
+        const r = b + ' ' + cv, add = (m, k) => { if (!m.has(k)) m.set(k, []); const l = m.get(k); if (l[l.length - 1] !== r) l.push(r); };
+        add(refsOf, i); add(formRefsOf, i + '|' + s);
+      }
     }
     return refsOf;
   }
+  const bookIx = r => BOOKS.indexOf(r.slice(0, r.lastIndexOf(' ')));
+  const cmpRef = (x, y) => { const [b1, c1, v1] = [bookIx(x), ...x.slice(x.lastIndexOf(' ') + 1).split(':').map(Number)], [b2, c2, v2] = [bookIx(y), ...y.slice(y.lastIndexOf(' ') + 1).split(':').map(Number)]; return b1 - b2 || c1 - c2 || v1 - v2; };
   function personsFor(T, strong, place) {
     const n = num(strong), here = new Set();
     if (place) for (const [s, i] of (T.r[place.book] || {})[place.chap + ':' + place.verse] || []) if (s === n) here.add(i);
@@ -56,9 +61,31 @@ window.LibraryPersons = (() => {
         return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc(n.en)}"><bdi lang="he" dir="rtl">${esc(n.he)}</bdi> <small>${esc(n.en)}</small>${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
       const row = (label, xs) => xs.length ? `<div class="psRow"><span class="muted">${esc(t(label))}</span> ${xs.map(rel).join(' ')}</div>` : '';
       const bookName = b => I18N.lang === 'de' ? String(window.Refs?.deNames?.(b) || b).split(' / ')[0] : b;
-      const refList = refs => { // je Buch: „1 Mose 29,6 · 29,9 …“
-        const by = new Map(); for (const r of refs.slice(0, 80)) { const m = /^(.*) (\d+):(\d+)$/.exec(r); if (!m) continue; if (!by.has(m[1])) by.set(m[1], []); by.get(m[1]).push([r, m[2] + ',' + m[3]]); }
-        return [...by].map(([b, xs]) => `<div><span class="muted">${esc(bookName(b))}</span> ${xs.map(([r, l]) => `<a href="#" data-ps-ref="${esc(r)}">${esc(l)}</a>`).join(' ')}</div>`).join('') + (refs.length > 80 ? `<div class="muted">… +${refs.length - 80}</div>` : '');
+      // Stellen je Namensform (Jakob / Israel …), nach Buch und Kapitel; Verse, die nur DAHPN diesem Träger zuschreibt, markiert
+      const formsOf = i => {
+        const p = T.p[i], F = p[0].map(f => ({ f, refs: [...(formRefsOf.get(i + '|' + f[2]) || [])], dahpn: new Set() }));
+        // Strong-Nummern ohne eigene Namensform (z. B. Gentilizia) zur ersten Form
+        for (const k of formRefsOf.keys()) { const [pi, s] = k.split('|'); if (+pi === i && !p[0].some(f => f[2] === +s)) F[0].refs.push(...formRefsOf.get(k)); }
+        for (const [, , , key, extra] of (window.PERSONS_DAHPN || {})[i] || []) {
+          const g = F.find(x => cons(x.f[0]) === key) || F[0];
+          for (const r of extra || []) if (!g.refs.includes(r)) { g.refs.push(r); g.dahpn.add(r); }
+        }
+        for (const g of F) g.refs = [...new Set(g.refs)].sort(cmpRef);
+        return F.filter(g => g.refs.length);
+      };
+      const refList = g => {
+        const by = new Map(); for (const r of g.refs) { const m = /^(.*) (\d+):(\d+)$/.exec(r); if (!m) continue; if (!by.has(m[1])) by.set(m[1], new Map()); const c = by.get(m[1]); if (!c.has(m[2])) c.set(m[2], []); c.get(m[2]).push([r, m[3]]); }
+        const top = [...by].reduce((a, x) => { const n = [...x[1].values()].reduce((s, v) => s + v.length, 0); return n > a[1] ? [x[0], n] : a; }, ['', 0])[0];
+        return [...by].map(([b, chs]) => { const n = [...chs.values()].reduce((s, v) => s + v.length, 0);
+          return `<details class="psBook"${b === top || by.size === 1 ? ' open' : ''}><summary>${esc(bookName(b))} <small class="muted">${n}</small></summary>`
+            + [...chs].map(([c, vs]) => `<div class="psChap"><span class="muted">${esc(c)}</span> ${vs.map(([r, v]) => `<a href="#" data-ps-ref="${esc(r)}"${g.dahpn.has(r) ? ` class="psDahpn" title="${esc(t('nur bei DAHPN, nicht bei STEPBible'))}"` : ''}>${esc(v)}</a>`).join(' ')}</div>`).join('')
+            + '</details>'; }).join('');
+      };
+      const refsHtml = (i, sel) => {
+        const F = formsOf(i); if (!F.length) return '';
+        const k = Math.max(0, F.findIndex(g => g.f[2] === sel));
+        const chips = F.length > 1 ? `<div class="psForms">${F.map((g, j) => `<button type="button" class="psForm" data-form="${j}" aria-pressed="${j === k}"><bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> ${esc(g.f[1])} <small>${g.refs.length}</small></button>`).join('')}</div>` : '';
+        return `<div class="psRefs">${chips}${F.map((g, j) => `<div class="psFormRefs" data-form="${j}"${j === k ? '' : ' hidden'}>${refList(g)}</div>`).join('')}</div>`;
       };
       // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
       // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
@@ -100,12 +127,13 @@ window.LibraryPersons = (() => {
         const who = dahpn.length ? `<div class="psWho">${dahpn.map(([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</div>` : '';
         return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small>${who}</summary>`
           + tree(i)
-          + `<div class="psRefs">${refList(refs)}</div></details>`;
+          + refsHtml(i, num(lemma)) + '</details>';
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
       sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Personen dieses Namens'))}${list.length > 1 ? ` <small>(${list.length})</small>` : ''} <small>STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>` + list.slice(0, 40).map(person).join('');
       sec.addEventListener('click', e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
+        const fb = e.target.closest('.psForm'); if (fb) { const box = fb.closest('.psRefs'); box.querySelectorAll('.psForm').forEach(x => x.setAttribute('aria-pressed', String(x === fb))); box.querySelectorAll('.psFormRefs').forEach(x => { x.hidden = x.dataset.form !== fb.dataset.form; }); return; }
         const d = e.target.closest('.dahpnSrc'); if (d) { e.preventDefault(); e.stopPropagation(); window.api?.openExternal?.(d.dataset.url); }
       });
       return sec;

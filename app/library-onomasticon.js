@@ -141,7 +141,7 @@ function create(host) {
         + `<div><span dir="rtl" lang="he">${esc(form)}</span>${tr ? ` <i>${esc(tr)}</i>` : ''}${ue ? ` · <b>„${esc(ue)}“</b>` : ''}${id ? ` <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}</div>`
         + `<div class="dahpnRow">${[row('Bedeutungsfeld', esc(sem)), row('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), row('Basis', esc(bas)), row('Wurzel', esc([wur, wkl].filter(Boolean).join(', ')))].filter(Boolean).join(' · ')}</div>`
         + ((lxx || vg) ? `<div class="dahpnRow">${[row('LXX', esc(lxx)), row('Vulgata', esc(vg))].filter(Boolean).join(' · ')}</div>` : '')
-        + (dist ? `<details class="dahpnDist"><summary>${esc(dist.split(':')[0])}</summary>${esc(dist.slice(dist.indexOf(':') + 1).trim())}</details>` : '')
+        + (dist ? `<div class="dahpnRow muted">${esc(dist.split(':')[0])}</div>` : '') // die Belege selbst stehen bei der Person (Stellenliste)
         + `</div>`).join('')
       + `<p class="muted onomaNote">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</p>`;
     sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));

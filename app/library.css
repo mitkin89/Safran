@@ -584,7 +584,15 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psFMe .psFVal { padding: 2px 0; }
 #wcBody .psSec .psMe { border: 2px solid var(--accent); border-radius: 6px; padding: 2px 8px; font-weight: 600; align-self: flex-start; }
 #wcBody .psSec .psRefs { margin: 4px 0 6px 14px; font-size: 12px; line-height: 1.7; }
+#wcBody .psSec .psForms { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 4px; }
+#wcBody .psSec .psForm { font: inherit; font-size: 12px; padding: 1px 8px; border-radius: 999px; }
+#wcBody .psSec .psForm[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+#wcBody .psSec .psBook > summary { cursor: pointer; }
+#wcBody .psSec .psChap { margin-inline-start: 14px; }
+#wcBody .psSec .psChap > .muted { display: inline-block; min-width: 2.2em; text-align: end; margin-inline-end: 4px; }
 #wcBody .psSec .psRefs a { margin-inline-end: 6px; }
+#wcBody .psSec .psRefs a.psDahpn { text-decoration-style: dashed; opacity: .8; }
+#wcBody .psSec .psRefs a.psDahpn::after { content: "ᴰ"; font-size: 9px; vertical-align: super; margin-inline-start: 1px; }
 #apBody .apThGrp { margin: 2px 0 6px; }
 #apBody .apThGrp h5 { display: flex; gap: 6px; align-items: baseline; }
 #apBody .apThSearch { font-size: 11px; padding: 0 6px; margin-inline-start: auto; }
