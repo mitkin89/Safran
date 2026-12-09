@@ -915,6 +915,11 @@ html.split #mapPanel { right: var(--p2w); }
 #mapInfo .olr { padding: 1px 4px; border-radius: 4px; cursor: pointer; font-size: 12.5px; }
 #mapInfo .olr:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 #mapInfo .olr .rf { color: var(--muted); font-size: 11.5px; margin-inline-end: 4px; }
+#mapInfo .olr.ev { padding: 3px 4px; }
+#mapInfo .olr .evm { display: block; color: var(--muted); font-size: 11.5px; padding-inline-start: 1.2em; }
+#mapInfo .evall { font-size: 12px; margin-inline-start: 8px; cursor: pointer; color: var(--accent); }
+#mapInfo .evseen > summary { cursor: pointer; color: var(--muted); font-size: 12.5px; margin: 6px 0 2px; }
+#mapInfo .evseen .n { font-size: 11px; }
 
 #mapZoomB button.on { background: #1f4fd8; color: #fff; border-color: #1f4fd8; }
 #mapRuler { position: absolute; left: 8px; top: 8px; max-width: 260px; max-height: 70%; overflow: auto; background: rgba(255,255,255,.94); color: #222; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; padding: 7px 10px; font-size: 12px; line-height: 1.5; }

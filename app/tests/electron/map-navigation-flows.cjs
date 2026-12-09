@@ -21,6 +21,14 @@ module.exports=async({win,js,waitFor})=>{
   await js("document.querySelector('#mapQ').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))");
   await waitFor("window.__MP.sel>=0 && /Lachish/.test(document.querySelector('#mapInfo h4')?.textContent||'')",'Ortssuche zeigt den Ort');
   assert(await js("window.__mapQFind('לכיש').length>0"),'Suche auf Hebräisch');
+  // Ereignisse aus der Gliederung: Jericho hat „Eroberung Jerichos“ (Josua 6) unter den Ereignissen am Ort; „Alle Stellen öffnen“ zeigt sie im Stellenfenster
+  await js("{const q=document.querySelector('#mapQ');q.focus();q.value='Jericho';q.dispatchEvent(new Event('input'))}");
+  await waitFor("document.querySelector('#mapQList .mq[data-i]')",'Ortssuche: Jericho');
+  await js("document.querySelector('#mapQ').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))");
+  await waitFor("[...document.querySelectorAll('#mapInfo .olrs:not(details .olrs) .olr.ev')].some(r=>/Joshua 6|Josua 6/.test(r.dataset.ref+' '+r.textContent)&&!/^Joshua 6:/.test(r.dataset.ref))",'Ereignis Josua 6 in Jericho');
+  assert(await js("document.querySelector('#mapInfo .evseen .olr.ev')"),'weitere Erwähnungen eingeklappt');
+  // „Alle Stellen öffnen“ übergibt die Ereignisstellen als Stellenliste an das Sprungfeld (die Testbibliothek hat Josua nicht, daher nur die Liste prüfen)
+  assert(/Joshua 5:13-15; Joshua 6\b/.test(await js("document.querySelector('#mapInfo .sub .evall').dataset.refs")),'Stellenliste der Ereignisse');
   await waitFor("window.OSHB_LEMMAS",'Lemmata für deutsche Ortsnamen');
   for (const q of ['Lachisch','Sichem','Beerscheba']) assert(await js(`window.__mapQFind(${JSON.stringify(q)}).length>0`),'deutscher Ortsname: '+q);
   await js("window.__mapOpenFor('Nehemiah','3','Nehemiah 3')");

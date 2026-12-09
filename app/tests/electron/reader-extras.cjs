@@ -12,7 +12,7 @@ module.exports = function setup({profile, handlers}) {
   handlers['notes:save'] = (_event, item) => {const {expectedTs,...record}=item,old=list().find(n=>n.id===item.id);if(expectedTs!==undefined&&expectedTs!==(old?.ts||0))throw Error('Diese Notiz wurde inzwischen geändert.');return save([...list().filter(n=>n.id!==item.id),{...record,ts:Date.now()}]);};
   handlers['notes:delete'] = (_event, id) => save(list().filter(n => n.id !== id));
   const oldOutline = handlers['outline:get'], oldTopics = handlers['topics:status'], oldSection = handlers['links:section'];
-  handlers['outline:get'] = (_event, book) => active && book === 'Genesis' ? require('../../outlines/Genesis.json') : oldOutline();
+  handlers['outline:get'] = (_event, book) => active && book === 'Genesis' ? require('../../outlines/Genesis.json') : oldOutline(_event, book);
   handlers['topics:status'] = () => active ? {complete: true, count: 1, total: 1} : oldTopics();
   handlers['topics:section'] = () => active ? [{slug: 'creation', en: 'Creation', he: 'בריאה', verses: [1]}] : [];
   handlers['topics:list'] = () => [{s: 'creation', en: 'Creation', he: 'בריאה', n: 1}];

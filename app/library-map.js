@@ -434,7 +434,7 @@ window.LibraryMap = (() => {
     el.innerHTML = `<h4>${mapName(MP.sel)}</h4><div class="sub">${[host.esc(mapTypeT(p[1])), n + ' ' + host.esc(t(n === 1 ? 'Stelle' : 'Stellen')), ELV && mapInMap(p) ? host.esc(t('Höhe')) + ' ≈ ' + mapM(mapElev(...mapLL(...mapPx(p)))) : '', mapInMap(p) ? '' : host.esc(t('liegt außerhalb des Kartenausschnitts'))].filter(Boolean).join(' · ')} · <span class="chip" data-i="-1">← ${host.esc(t('Liste'))}</span></div>` +
       (p[9] ? `<div class="sub">${host.esc(t('Weitere Namen'))}: ${host.esc(p[9])}</div>` : '') +
       (nb.length ? `<div class="sub">${host.esc(t('Daneben'))}: ${nb.map(o => `<span class="chip" data-i="${o.i}">${mapName(o.i)}</span>`).join(' ')}</div>` : '') +
-      mapOverTexts(MP.sel) + mapAlts(p) + mapOutRows(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
+      mapOverTexts(MP.sel) + mapAlts(p) + mapEvents(MP.sel) + mapNoteRows(p) + mapRefs(p, here);
   }
   // Stellen eines Ortes: nach Epoche und Korpus gegliedert, einklappbar und mit Zählern; das gerade gelesene Werk steht vorn und ist offen
   const MCORP = [['Mischna', /^Mishnah |^Pirkei Avot$/], ['Tosefta', /^Tosefta /], ['Jerusalemer Talmud', /^Jerusalem Talmud /], ['Targumim', /Targum|^Onkelos /], ['Kleine Traktate', /^Tractate |^Avot DeRabbi Natan/], ['Apokryphen', /^Book of /], ['Midraschim', /Rabbah|Midrash|Mekhilta|Sifr|Pesikta|Tanchuma|Seder Olam|Pirkei DeRabbi/]];
@@ -457,13 +457,32 @@ window.LibraryMap = (() => {
   function mapNoteRows(p) {
     const ns = mapNotesOf(p); return `<div class="pn"><div class="sub"><b>${host.esc(I18N.t('Notizen'))}</b> <span class="chip pnadd">＋ ${host.esc(I18N.t('Notiz zu diesem Ort'))}</span></div>` + ns.map(n => `<div class="pnote" data-id="${host.esc(n.id)}">${n.title && n.title !== p[0] ? '<b>' + host.esc(n.title) + '</b> ' : ''}${host.esc((n.note || '').slice(0, 200))}</div>`).join('') + '</div>';
   }
-  function mapOutRows(i) { // Punkte der Gliederung dieses Buches, in denen der Ort vorkommt
-    const g = host.view && host.view.group; if (!g || !BM.books.includes(g.title) || typeof host.olOwnCache === 'undefined') return '';
-    const ol = host.olOwnCache.get(g.title); if (ol === undefined) { host.olOwn(g.title).then(() => { if (MP.sel === i) mapInfo(); }).catch(() => {}); return ''; } if (!ol) return '';
-    const L = I18N.lang, T = (o, k) => (L !== 'he' && (o[k + '_' + L] || o[k + '_en'])) || o[k], rows = [];
-    ol.sections.forEach(sec => sec.items.forEach(it => { if (mapForRef(g.title, it.ref).some(c => c.i === i)) rows.push(`<div class="olr" data-ref="${host.esc(g.title + ' ' + String(it.ref).split(/[-–,]/)[0])}"><span class="rf">${host.esc(String(it.ref).replace('-', '–'))}</span> ${host.esc(T(it, 'text') || '')}</div>`); }));
-    return rows.length ? `<div class="sub">${host.esc(I18N.t('In der Gliederung'))}</div><div class="olrs">${rows.slice(0, 12).join('')}</div>` : '';
+  // Ereignisse an diesem Ort aus der Gliederung: jeder Vers mit dem Ort wird dem Gliederungsabschnitt zugeordnet, der ihn enthält.
+  // „In …“: die Ortsangabe des Abschnitts nennt den Ort; „Erwähnt“: der Ort kommt nur im Text vor. Nur Tanach (dort gibt es Ort und Zeit).
+  const mapRange = r => { const m = String(r).trim().match(/^(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+)(?::(\d+))?)?$/); if (!m) return null; const c1 = +m[1], v1 = m[2] ? +m[2] : 1;
+    const [c2, v2] = m[3] && m[4] ? [+m[3], +m[4]] : m[3] && m[2] ? [c1, +m[3]] : m[3] ? [+m[3], 9999] : [c1, m[2] ? v1 : 9999]; return [c1 * 10000 + v1, c2 * 10000 + v2]; };
+  const mapPlain = s => String(s || '').normalize('NFD').replace(/[֑-ׇ]/g, '');
+  function mapEvents(i) {
+    const p = BM.places[i]; if (typeof host.olOwnCache === 'undefined') return '';
+    const byBook = new Map(); p[4].forEach(e => { if (!mapPerOk(e) || mapCorp(e[0]) !== 'Tanach') return; (byBook.get(e[0]) || byBook.set(e[0], []).get(e[0])).push(e[1] * 10000 + e[2]); });
+    if (!byBook.size) return '';
+    let waiting = false; const L = I18N.lang, T = (o, k) => (L !== 'he' && (o[k + '_' + L] || o[k + '_en'])) || o[k] || '';
+    const en = String(p[0]).split(/[ (]/)[0].toLowerCase(), he = mapPlain(p[5]).split(/[ ,(]/)[0];
+    const here = [], seen = [];
+    for (const [b, vs] of [...byBook].sort((a, c) => a[0] - c[0])) {
+      const book = BM.books[b], ol = host.olOwnCache.get(book);
+      if (ol === undefined) { waiting = true; host.olOwn(book).then(() => { if (MP.sel === i) mapInfo(); }).catch(() => {}); continue; } if (!ol) continue;
+      ol.sections.forEach(sec => (sec.items || []).forEach(it => { const r = mapRange(it.ref); if (!r || !vs.some(v => v >= r[0] && v <= r[1])) return;
+        const inPlace = String(it.place_en || '').toLowerCase().includes(en) || (he.length > 1 && mapPlain(it.place).includes(he));
+        (inPlace ? here : seen).push({ ref: book + ' ' + String(it.ref).replace('–', '-'), show: String(it.ref).replace('-', '–'), book, text: T(it, 'text'), time: T(it, 'time'), place: T(it, 'place') }); }));
+    }
+    if (!here.length && !seen.length) return '';
+    const t = I18N.t.bind(I18N), row = o => `<div class="olr ev" data-ref="${host.esc(o.ref)}"><span class="rf">${host.esc(t(o.book) + ' ' + o.show)}</span> ${host.esc(o.text)}${o.time || o.place ? `<span class="evm">${host.esc([o.time, o.place].filter(Boolean).join(' · '))}</span>` : ''}</div>`;
+    const all = l => `<a class="evall" data-refs="${host.esc(l.map(o => o.ref).join('; '))}">${host.esc(t('Alle Stellen öffnen'))}</a>`;
+    return `<div class="sub"><b>${host.esc(t('Ereignisse'))}</b>${here.length > 1 ? ' ' + all(here) : ''}</div>` + (here.length ? `<div class="olrs">${here.map(row).join('')}</div>` : '') +
+      (seen.length ? `<details class="evseen"${here.length ? '' : ' open'}><summary>${host.esc(t('Erwähnt in weiteren Abschnitten'))} <span class="n">${seen.length}</span></summary>${seen.length > 1 ? `<div class="sub">${all(seen)}</div>` : ''}<div class="olrs">${seen.map(row).join('')}</div></details>` : '');
   }
+
   // Texte bzw. Inschriften, die an diesem Fundort gefunden wurden (aus dem ANET- oder Inschriften-Reiter)
   // Ohne Aufruf aus einem Reiter: was laut Ortsregister (place-texts.js, tools/entities) an diesem biblischen Ort gefunden wurde
   let placeTextsLoading = null;
@@ -852,6 +871,7 @@ window.LibraryMap = (() => {
       const mo = e.target.closest('a.more'); if (mo) { const rw = mo.closest('.vs'), [q, b] = (rw.dataset.w || '').split('|'), P = MP.refs && MP.refs.get(q), C = P && P.get(mapCorp(+b)), l = C && C.get(+b); if (l) rw.querySelector('.ls').innerHTML = mapRowLinks(+b, l, 1e9); return; }
       const so = e.target.closest('[data-sort]'); if (so) { MP.sort = so.dataset.sort; try { localStorage.setItem('mapSort', MP.sort); } catch { /* egal */ } mapInfo(); return; }
       const c = e.target.closest('.chip'); if (c) { if (+c.dataset.i === -3) { MP.grp = null; mapInfo(); return; } if (+c.dataset.i === -4) { mapVerseSet(0); return; } if (+c.dataset.i === -2) { MP.over = null; MP.cur = mapChapPlaces(); MP.sel = -1; mapFit(); mapDraw(); mapInfo(); return; } mapSelect(+c.dataset.i, +c.dataset.i >= 0); return; }
+      const evall = e.target.closest('.evall'); if (evall) { host.jumpTo(evall.dataset.refs, host.BG(e)); return; }
       const orow = e.target.closest('.olr'); if (orow) { host.jumpTo(orow.dataset.ref, host.BG(e)); return; }
       const al = e.target.closest('.alt'); if (al && MP.sel >= 0) { const k = +al.dataset.a, a = (BM.places[MP.sel][6] || [])[k]; if (a) { MP.alt = k; const [x, y] = mapXY(a[1], a[2]), { w, h } = mapSize(); MP.tx = w / 2 - x * MP.s; MP.ty = h / 2 - y * MP.s; mapDraw(); mapInfo(); } return; }
       const a = e.target.closest('a[data-ref]'); if (a) host.jumpTo(a.dataset.ref, host.BG(e));

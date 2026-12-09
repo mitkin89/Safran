@@ -98,6 +98,7 @@ const handlers={
  'app:calendar':()=>({today:'2026-11-17',items:[]}), 'app:checkUpdate':()=>({current:'2.5.0'}),
  'app:setLang':()=>true,'app:setTheme':()=>true,'app:startupLog':()=>true,
 };
+if(process.env.SAFRAN_SMOKE_MAP==='1')handlers['outline:get']=(_e,book)=>require(path.join(root,'outline-store')).getOutline([path.join(root,'outlines')],book); // Ereignisse im Ortsfenster kommen aus der Gliederung
 if(process.env.SAFRAN_SMOKE_VERSE_TOOLS==='1'){handlers['links:status']=()=>({ready:true,complete:true,done:[],total:2});handlers['links:section']=()=>[{v1:1,v2:1,cat:'tanakh',type:'quotation',other:'Exodus 1:1'},{v1:2,v2:2,cat:'tanakh',type:'quotation',other:'Exodus 1:2'}];}
 if(process.env.SAFRAN_SMOKE_LINK_SEARCH==='1'){const {LinkStore}=require('../../links');const store=new LinkStore(path.join(profile,'lk'),null);handlers['links:texts']=(_e,refs)=>Object.fromEntries(refs.map(r=>[r,{items:['<b>Text</b> zu '+r]}]));handlers['links:search']=async(_e,o)=>({links:await store.search(o),dict:{rows:[],total:0}});}
 const readerExtras=require('./reader-extras.cjs')({profile,handlers});
