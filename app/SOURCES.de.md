@@ -162,6 +162,14 @@ Quelle und Lizenz: Original work of the Open Scriptures Hebrew Bible available a
 
 Quelle und Lizenz: MACULA Hebrew Linguistic Datasets, Clear Bible, Inc. und Groves Center, <https://github.com/Clear-Bible/macula-hebrew> (Commit `47db250b`), CC BY 4.0 – Attribute `participantref` und `subjref` in `WLC/lowfat`. Übernommen werden nur Verse, deren Wörter genau mit dem Westminster-Text oben übereinstimmen (dieselbe Ausrichtung wie bei der Syntaxsuche); ein Verweis auf mehrere („wir“) verschmilzt sie nicht; gleiche Eigennamen werden nur innerhalb eines Kapitels verbunden. Über MACULAs Verweise hinaus wird nichts ergänzt. Konverter: `tools/macula-referents/build.py`.
 
+### Personen in der Wortkarte (STEPBible TIPNR)
+
+`tipnr-data.js`: zu einem Eigennamen, welche Person an der angeklickten Stelle gemeint ist (tragen mehrere Personen den Namen, steht diese oben), mit Eltern, Geschwistern, Partnern, Kindern und allen Stellen im Tanach. Verwandte sind anklickbar und öffnen ihre eigene Wortkarte.
+
+Quelle und Lizenz: STEPBible TIPNR – Translators Individualised Proper Names with all References, <https://github.com/STEPBible/STEPBible-Data> (Ordner `Proper Nouns`), Daten von STEPBible.org auf Grundlage der Arbeit von Tyndale House Cambridge, CC BY 4.0. Übernommen werden nur Fakten: hebräische Namensformen mit dem Namen der ESV, Strong-Nummer, Geschlecht, die Verwandtschaft und die Stellen. Keine Beschreibungen oder Artikel. Nur Personen mit Stellen im Tanach; Stellen im Neuen Testament fallen weg; Gruppen-Einträge (etwa das Volk Israel) werden nicht mitgezählt. Die Stellen werden mit `versemap.js` (TVTMS) von englischer auf hebräische Zählung umgerechnet. Änderung gegenüber der Quelle: nur diese Auswahl und die Umrechnung. Konverter: `tools/tipnr/build.cjs`.
+
+`persons-dahpn.js`: die deutsche Kennzeichnung jedes Namensträgers aus der Datenbank „Althebräische Personennamen“ (DAHPN, LMU München, CC BY-SA 4.0; siehe unten), z. B. „Der Prophet Sacharja“, mit Link zum DAHPN-Artikel. DAHPN zählt die Träger eines Namens einzeln mit ihren Stellen auf; ein Träger wird der TIPNR-Person gleichen Namens zugeordnet, mit der er die meisten Stellen teilt (mindestens eine). 2059 von 2150 Trägern werden zugeordnet. Der Text ist DAHPNs eigener Wortlaut, unverändert; diese Datei steht unter CC BY-SA 4.0. Konverter: `tools/tipnr/merge-dahpn.cjs`.
+
 ## Aleppo-Kodex, Targumim und Parallelstellen (ETCBC / CACCHT)
 
 - **Aleppo-Kodex** – alle 39 Bücher als hebräische Version „Aleppo-Kodex (מקרא על פי המסורה, ETCBC-CACCHT)". Text: „מקרא על פי המסורה", he.wikisource.org, Datensatz von Martijn Naaijer ([MartijnNaaijer/aleppo](https://github.com/MartijnNaaijer/aleppo)), Lizenz **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Änderungen: Umwandlung in Kapitel/Verse, im Lesetext steht das Qere statt des Ketiv. Dieser Text bleibt unter CC BY-SA. Konverter: `tools/aleppo/`.

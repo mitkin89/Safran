@@ -150,6 +150,14 @@ Source and license: Original work of the Open Scriptures Hebrew Bible, <https://
 
 Source and license: MACULA Hebrew Linguistic Datasets, Clear Bible, Inc. and the Groves Center, <https://github.com/Clear-Bible/macula-hebrew> (commit `47db250b`), CC BY 4.0 – attributes `participantref` and `subjref` in `WLC/lowfat`. Only verses whose words align exactly with the Westminster text above are used (same alignment as the syntax search); a reference to several referents (“we”) does not merge them; identical proper names are joined only within one chapter. Nothing is added beyond MACULA's links. Converter: `tools/macula-referents/build.py`.
 
+### People in the word card (STEPBible TIPNR)
+
+`tipnr-data.js`: for a proper name, which person is meant at the clicked passage (if several people share the name, that one comes first), with parents, siblings, partners, children and all passages in the Tanakh. Relatives are clickable and open their own word card.
+
+Source and license: STEPBible TIPNR – Translators Individualised Proper Names with all References, <https://github.com/STEPBible/STEPBible-Data> (folder `Proper Nouns`), data created by STEPBible.org based on work at Tyndale House Cambridge, CC BY 4.0. Only facts are taken over: Hebrew name forms with the ESV name, Strong number, sex, the relations and the references. No descriptions or articles. Only people with passages in the Tanakh; references to the New Testament are dropped; group records (e.g. the people Israel) are not counted. Passages are converted from English to Hebrew numbering with `versemap.js` (TVTMS). Change from the source: only this selection and the renumbering. Converter: `tools/tipnr/build.cjs`.
+
+`persons-dahpn.js`: the German identification of each name bearer from the database “Althebräische Personennamen” (DAHPN, LMU Munich, CC BY-SA 4.0; see below), e.g. “Der Prophet Sacharja”, with a link to the DAHPN article. DAHPN lists the bearers of a name one by one with their passages; a bearer is assigned to the TIPNR person of the same name with whom it shares the most passages (at least one). 2059 of 2150 bearers are assigned. The text is DAHPN's own wording, unchanged; this file is under CC BY-SA 4.0. Converter: `tools/tipnr/merge-dahpn.cjs`.
+
 ## Aleppo Codex, Targumim and parallels (ETCBC / CACCHT)
 
 - **Aleppo Codex** – all 39 books as the Hebrew version “Aleppo Codex (מקרא על פי המסורה, ETCBC-CACCHT)”. Text: “מקרא על פי המסורה”, he.wikisource.org, dataset by Martijn Naaijer ([MartijnNaaijer/aleppo](https://github.com/MartijnNaaijer/aleppo)), license **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Changes: converted to chapters/verses; the reading text shows the Qere instead of the Ketiv. This text stays under CC BY-SA. Converter: `tools/aleppo/`.

@@ -271,6 +271,11 @@ window.LibraryWordCards = (() => {
     wcRender(token, cur);
     // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
     if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { const o = card.querySelector('.onomaSec'), after = card.querySelector('.wcSec'); o ? o.before(sec) : after ? after.after(sec) : card.append(sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { const after = card.querySelector('.dahpnSec') || card.querySelector('.wcSec'); after ? after.after(sec) : card.append(sec); } }); }
+    // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
+    if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false) }).then(sec => {
+      if (!sec || token !== wcToken) return;
+      const o = card.querySelector('.onomaSec,.dahpnSec'), after = card.querySelector('.wcSec'); o ? o.before(sec) : after ? after.after(sec) : card.append(sec);
+    });
     // Satzrolle (MACULA) und Redeebene (BHSA) des angeklickten Wortes oben in der Wortkarte
     info?.syntax?.then(context => {
       if (!family && context && token === wcToken) card.prepend(host.syntaxSection(context));
