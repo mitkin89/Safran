@@ -97,7 +97,7 @@ function create(host) {
   // echte Inschrift bzw. Papyrus (nicht Einleitung einer Edition, nicht Aufsatz aus HLE)
   const isObj = id => { const x = insOf(id); return x.c !== 'HLE' && !x.intro; };
   // kurze Form eines Verweises zum Anklicken (wie im Corpus zitiert)
-  const refLink = r => r[0] ? `<a data-ref="${esc(r[0])}" title="${esc(r[0])}">${esc(r[2])}</a>` : `<span class="muted" title="${esc(t('nicht aufgelöst'))}">${esc(r[2])}</span>`;
+  const refLink = r => r[0] ? `<a data-ref="${esc(r[0])}">${esc(r[2])}</a>` : `<span class="muted" title="${esc(t('nicht aufgelöst'))}">${esc(r[2])}</span>`;
   const tr = (x, k) => (en() && x[k + '_en'] ? x[k + '_en'] : x[k]) || '';
   const BOOK = 'Halakhah in Light of Epigraphy';
   // Kennung, Beschreibung und Fundstelle eines Eintrags (CIIP, JIGRE, JIWE, Beitrag in HLE)
