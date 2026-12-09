@@ -183,6 +183,10 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
   await require('./study-tools-flows.cjs')({win,js,waitFor});
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
  }
+ if(process.env.SAFRAN_SMOKE_PERSONS==='1'){
+  await require('./persons-flows.cjs')({win,js,waitFor,book});
+  assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
+ }
  if(process.env.SAFRAN_SMOKE_REFERENTS==='1'){
   await require('./referents-flows.cjs')({win,js,waitFor,book});
   assert.deepEqual(errors,[]);win.destroy();await fsp.rm(profile,{recursive:true,force:true});app.exit(0);return;
@@ -306,6 +310,7 @@ async function book(title,prefix='document'){await js(`{const d=${prefix};d.quer
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler nach Peschitta');
  await require('./jump-field-flows.cjs')({win,js,waitFor,book});
  await require('./referents-flows.cjs')({win,js,waitFor,book});
+ await require('./persons-flows.cjs')({win,js,waitFor,book});
  await require('./map-navigation-flows.cjs')({win,js,waitFor});
  assert.deepEqual(errors,[],'Keine unbehandelten Fehler nach Karten-Navigation');
  await require('./font-restart.cjs')();

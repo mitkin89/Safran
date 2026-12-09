@@ -1,0 +1,35 @@
+'use strict';
+// Personen aus STEPBible TIPNR (tipnr-data.js): Zuordnung zur Stelle, Verwandte, hebräische Zählung
+const test = require('node:test'), assert = require('node:assert/strict');
+global.window = global.window || {};
+window.I18N = { lang: 'de', t: s => s };
+require('../tipnr-data.js');
+require('../oshb-lemmas.js');
+const P = require('../library-persons.js'), T = window.TIPNR;
+const names = xs => xs.map(x => T.p[Array.isArray(x) ? x[0] : x][0][0][1]);
+
+test('Laban in Gen 31,47 steht oben, mit Eltern, Schwester und Töchtern', () => {
+  const [first] = P.personsFor(T, '3837 a', { book: 'Genesis', chap: '31', verse: 47 });
+  assert(first.here);
+  const p = T.p[first.i];
+  assert.equal(p[0][0][1], 'Laban');
+  assert.deepEqual(names(p[2]), ['Bethuel']);
+  assert.deepEqual(names(p[3]), ['Rebekah']);
+  assert.deepEqual(names(p[5]).sort(), ['Leah', 'Rachel']);
+});
+test('Namen mit vielen Trägern: an der Stelle gemeinte Person zuerst (Secharja 1,1: Berechja)', () => {
+  const list = P.personsFor(T, '1296', { book: 'Zechariah', chap: '1', verse: 1 });
+  assert(list[0].here);
+  assert.equal(T.p[list[0].i][0][0][1], 'Berechiah');
+  assert(P.personsFor(T, '2148').length > 20); // Secharja: viele Personen
+});
+test('Stellen in hebräischer Zählung: Jakob in Gen 32,2 und 32,25 (engl. 32,1 und 32,24)', () => {
+  const has = (b, cv, n) => (T.r[b][cv] || []).some(([s]) => s === n);
+  assert(has('Genesis', '32:2', 3290));
+  assert(has('Genesis', '32:25', 3290));
+});
+test('nur Personen mit Stellen im Tanach; kein NT', () => {
+  assert(!Object.keys(T.r).some(b => /Matthew|Mark|Luke|John|Acts|Romans/.test(b)));
+  assert.equal(P.lemmaKey(3837, 'לָבָן', 'a'), '3837 a');
+  assert.equal(P.lemmaKey(3837, 'לָבָן'), '3837 a'); // ohne Buchstaben: der erste
+});

@@ -565,6 +565,13 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #rOut .w.ref-mark[data-ref-kind="p"], #rOut .w.ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
 #rOut .ilg:has(> .ilw .w.ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
 #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+#wcBody .psSec .psPerson { margin: 4px 0; }
+#wcBody .psSec summary { cursor: pointer; }
+#wcBody .psSec .psHere { font-size: 11px; color: var(--accent); margin-inline-start: 4px; }
+#wcBody .psSec .psRow { margin: 3px 0 3px 14px; line-height: 1.9; }
+#wcBody .psSec .psRel { font: inherit; font-size: 13px; padding: 0 6px; margin: 1px 2px; }
+#wcBody .psSec .psRefs { margin: 4px 0 6px 14px; font-size: 12px; line-height: 1.7; }
+#wcBody .psSec .psRefs a { margin-inline-end: 6px; }
 #refMarkStatus{position:fixed;bottom:12px;z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
 #refMarkStatus[hidden]{display:none}
 #refMarkStatus button{padding:1px 6px;font:inherit}
