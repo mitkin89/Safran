@@ -1397,6 +1397,8 @@
     'Bezug': 'Reference',
     'Personen dieses Namens': 'People with this name',
     'Personen': 'People',
+    'Kontext ausblenden': 'Hide context',
+    'Kontext zeigen': 'Show context',
     'Auf der Karte zeigen': 'Show on the map',
     'In der Nähe': 'Nearby',
     'In der Bibliothek suchen': 'Search the library',

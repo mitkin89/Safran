@@ -4,6 +4,15 @@ window.MishnahWordCard = (() => {
  const orders=['Seraim','Moed','Naschim','Nesikin','Kodaschim','Toharot'];
  const editions=['Mischnajot','Goldschmidt'];
  const num=n=>n.toLocaleString(I18N.loc,{maximumFractionDigits:2});
+ // Kontextzeile unter einem Beleg: Nachbarwörter der Handschrift, darunter ihre Wiedergaben je Ausgabe; das Wort hervorgehoben
+ const ctxOn=()=>{try{return localStorage.getItem('wcTrCtx')!=='0';}catch{return true;}};
+ function context(state,hit,sources,esc){
+  const line=(xs,before,after)=>(before?'… ':'')+xs.map(x=>x.on?`<mark>${esc(x.t)}</mark>`:esc(x.t)).join(' ').replace(/\s+([,.;:!?])/g,'$1')+(after?' …':'');
+  const parts=sources.map(i=>state.api.mishnahContext?.(hit,i)).filter(Boolean);if(!parts.length)return '';
+  const he=parts[0].he.length?`<span class="wcCxHe" lang="he" dir="rtl">${line(parts[0].he,parts[0].before,parts[0].after)}</span>`:'';
+  const de=parts.map(c=>c.de.length?`<span class="wcCxDe" lang="de" dir="ltr">${line(c.de,c.before,c.after)}</span>`:'').join('');
+  return he||de?`<div class="wcCx">${he}${de}</div>`:'';
+ }
  function occurrences(state,hits,sources,esc,t){
   let tractate='',html='';
   for(const [index,hit] of hits.slice(0,state.limit).entries()){
@@ -16,9 +25,10 @@ window.MishnahWordCard = (() => {
    const sameSection=other=>other?.title===hit.title&&other.path[0]===hit.path[0]&&other.label===hit.label;
    const position=sameSection(hits[index-1])||sameSection(hits[index+1])?` <small class="muted">${esc(I18N.t('Wort {}',num(hit.token+1)))}</small>`:'';
    const de=sources.map(i=>`<bdi class="de" lang="de">${esc(state.api.mishnahWording(hit,i))}</bdi>`).join('');
-   html+=`<div class="ln${sources.length===2?' mhPair':''}" data-token="${hit.token}">${ref}<span><bdi class="he" lang="he">${esc(hit.targetForms[0])}</bdi>${position}</span>${de}</div>`;
+   html+=`<div class="ln${sources.length===2?' mhPair':''}" data-token="${hit.token}">${ref}<span><bdi class="he" lang="he">${esc(hit.targetForms[0])}</bdi>${position}</span>${de}${ctxOn()?context(state,hit,sources,esc):''}</div>`;
   }
-  return `<div class="wcTrCx">${html}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`;
+  const toggle=`<div class="cxT"><button type="button" class="wcTrCtxT" aria-pressed="${ctxOn()}">${esc(t(ctxOn()?'Kontext ausblenden':'Kontext zeigen'))}</button></div>`;
+  return `<div class="wcTrCx">${toggle}${html}${hits.length>state.limit?`<button type="button" data-more>${esc(t('Weitere Belege'))}</button>`:''}</div>`;
  }
  function reversePanel(state,esc,t){
   if(!state.reverse)return '';

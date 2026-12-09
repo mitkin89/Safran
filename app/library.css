@@ -565,6 +565,11 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #rOut .w.ref-mark[data-ref-kind="p"], #rOut .w.ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
 #rOut .ilg:has(> .ilw .w.ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
 #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCx { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 1px; margin: 0 0 6px 0; padding-inline-start: 8px; border-inline-start: 2px solid var(--line); font-size: 13px; color: var(--muted); }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCx mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: var(--fg, inherit); border-radius: 3px; padding: 0 2px; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .ln .wcCxHe { font-size: 15px; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .cxT { display: flex; justify-content: flex-end; margin: 2px 0 4px; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcTrCx .cxT button { font-size: 12px; padding: 1px 8px; }
 #wcBody .plSec h4 { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
 #wcBody .plSec .plMap { margin-inline-start: auto; font-size: 12px; }
 #wcBody .plSec .olr.ev { cursor: pointer; padding: 2px 0; }

@@ -129,6 +129,11 @@ module.exports=async({js,waitFor,book,win})=>{
     await js(`document.querySelector('${card} [data-m-edition="1"]').click();document.querySelector('${card} [data-m-rendering="vier"]').click()`);
     assert(await js(`!!document.querySelector('${card} .mhCardTranslations a[data-preview-source]')`));
     assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln')].every(row=>row.querySelector('a[data-hit]')&&row.querySelector('[lang=he]')&&row.querySelector('[lang=de]').textContent)`));
+    // Kontext: Nachbarwörter der Handschrift und ihre Wiedergaben, das Wort hervorgehoben; abschaltbar
+    assert(await js(`[...document.querySelectorAll('${card} .wcTrCx .ln:not(.muted)')].every(row=>row.querySelector('.wcCx .wcCxHe mark')&&row.querySelector('.wcCx .wcCxDe'))`),'Kontextzeilen');
+    console.log('MCX',await js(`document.querySelector('${card} .wcTrCx .ln .wcCx').textContent`));
+    await js(`document.querySelector('${card} .wcTrCtxT').click()`);await waitFor(`!document.querySelector('${card} .wcCx')`,'Kontext aus');
+    await js(`document.querySelector('${card} .wcTrCtxT').click()`);await waitFor(`document.querySelector('${card} .wcCx')`,'Kontext an');
     await js(`document.querySelector('${card} [data-m-reverse="vier"][data-source="1"]').click()`);
     const reverse='.mhReverse',other=reverse+' [data-m-reverse-refs="ארבעה|N"]';
     await waitFor(`document.querySelector('${other}')`,'other Mishnah lemma for the Goldschmidt rendering');

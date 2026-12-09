@@ -20,7 +20,7 @@ function create(D,{GM,Forms,Morph}){
     for(let i=0;i<packed.length;i+=2){
      const loc=packed[i],token=packed[i+1],[work,path,label]=D.places[loc];
      const [title,version,rel,corpus]=D.works[work];
-     const hit={id:'x'+loc+':'+token,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
+     const hit={id:'x'+loc+':'+token,loc,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
      if(corpus==='Mishnah'){
       const translations=D.mishnah?.translations[loc];
       hit.token=token;
@@ -101,6 +101,20 @@ function create(D,{GM,Forms,Morph}){
   return [...groups.values()].map(g=>[label(g),g.hits,top(g.variants)]).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'de'));
  }
  const mishnahWording=(hit,edition)=>D.mishnah.text[hit.renderings?.[edition]]||'';
+ // Kontext eines Mischna-Belegs: die Handschriftformen ±W Wörter um das Wort und die Wiedergaben dieser Wörter
+ // (in der Reihenfolge des hebräischen Satzes, gleiche Wiedergaben hintereinander nur einmal). Der Index Ort → Formen
+ // wird beim ersten Aufruf einmal aus dem Lemma-Verzeichnis aufgebaut.
+ let mishnahForms=null;
+ function mishnahContext(hit,edition,W=4){
+  if(hit?.loc==null||hit.token==null)return null;
+  if(!mishnahForms){mishnahForms=new Map();
+   for(const rows of Object.values(D.hebrew))for(const [form,,packed] of rows)for(let i=0;i<packed.length;i+=2){const loc=packed[i];if(D.works[D.places[loc][0]][3]!=='Mishnah')continue;
+    let a=mishnahForms.get(loc);if(!a)mishnahForms.set(loc,a=[]);a[packed[i+1]]=form;}}
+  const forms=mishnahForms.get(hit.loc)||[],tr=D.mishnah?.translations[hit.loc]||[],n=Math.max(forms.length,tr.length/2),a=Math.max(0,hit.token-W),b=Math.min(n,hit.token+W+1);
+  const he=[];for(let t=a;t<b;t++)if(forms[t])he.push({t:forms[t],on:t===hit.token});
+  const de=[];let last=-1;for(let t=a;t<b;t++){const k=tr[t*2+edition];if(!k||k===last)continue;const x=D.mishnah.text[k];last=k;if(x)de.push({t:x,on:t===hit.token});}
+  return {he,de,before:a>0,after:b<n};
+ }
  // Resolve the clicked German rendering across the selected edition. Only the reviewed
  // single-token projection is indexed. Alternative analyses can share a manuscript token.
  const reverseKeys=[[],[]];
@@ -152,7 +166,7 @@ function create(D,{GM,Forms,Morph}){
   return GM.modelFromForms(head,forms,t,items=>count(items));
  }
  function suggest(q,greek,live){const key=fold(q);if(!key)return [];const heads=Object.keys(greek?D.greek:D.hebrew).filter(s=>live?fold(s).startsWith(key):fold(s)===key);const seen=new Set();return heads.filter(s=>{const k=greek?s:fold(s);if(seen.has(k))return false;seen.add(k);return true;}).slice(0,60).map(label=>({key:'corpus:'+label,id:label,label,kind:'corpus',greek,count:count(extra(label,greek)),language:greek?'Griechisch':'Hebräisch',source:[...new Set(extra(label,greek).map(r=>r.corpus==='Samaritan'?'Samaritanus':r.corpus==='Mishnah'?'Mischna':r.corpus))].join(' / ')}));}
- return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,mishnahWording,mishnahReverse,wordClass};
+ return {features,extra,base,unique,count,filter,facets,greekModel,suggest,coverage:D.coverage,mishnahBooks:D.mishnah?.books,mishnahRootRows,mishnahRenderings,mishnahWording,mishnahContext,mishnahReverse,wordClass};
 }
 const api={create,fold};if(typeof module==='object'&&module.exports)module.exports=api;else global.WordCardCorpora=api;
 })(typeof window==='object'?window:globalThis);

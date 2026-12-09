@@ -961,6 +961,7 @@ window.LibraryWordCards = (() => {
   }
   // ----- Stellen mit Kontext: Westminster-Wörter des Verses (Lemma, Bestimmung, Form) + Segmente der Fassung aus interlin.js -----
   const wcVerseWords = new Map(); // „Genesis 18:27“ -> [{lem, code, he}] (leer, wenn der Vers nicht zu lesen war)
+  let wcTrCtx = (() => { try { return localStorage.getItem('wcTrCtx') !== '0'; } catch { return true; } })(); // Kontextzeilen in den Stellenlisten (gemerkt)
   const wcMcode = (l, m) => { // wie tools/interlinear/renderings.py: Bestimmung des Hauptworts, Suffix angehängt
     const ls = l.split('/'), ms = m.slice(1).split('/'); let i = ls.findIndex(x => /\d/.test(x)); if (i < 0) i = ls.length - 1;
     const suf = ms.slice(i + 1).filter(x => x[0] === 'S');
@@ -991,8 +992,21 @@ window.LibraryWordCards = (() => {
     const per = new Map();
     segs.forEach(([idx, t], k) => { const c = idx.filter(i => i >= 1 && i <= ws.length && ws[i - 1].lem && ws[i - 1].lem !== '853'); if (c.length === 1) (per.get(c[0]) || per.set(c[0], []).get(c[0])).push([k, t]); });
     const out = [];
-    per.forEach((xs, i) => { const w = ws[i - 1]; if (w.lem !== lemma) return; out.push({ i, he: w.he, code: w.code, de: xs.map(([k, t], j) => (j ? (k === xs[j - 1][0] + 1 ? ' ' : ' … ') : '') + t).join(''), cl: wcClean(xs.map(x => x[1]).join(' ')) }); });
+    per.forEach((xs, i) => { const w = ws[i - 1]; if (w.lem !== lemma) return; out.push({ i, he: w.he, code: w.code, de: xs.map(([k, t], j) => (j ? (k === xs[j - 1][0] + 1 ? ' ' : ' … ') : '') + t).join(''), cl: wcClean(xs.map(x => x[1]).join(' ')), ks: xs.map(x => x[0]), segs }); });
     return out.sort((a, b) => a.i - b.i);
+  }
+  // Kontext einer Stelle: hebräisch ±4 Wörter um das Wort, Übersetzung ±7 Segmente um die Wiedergabe (in ihrer eigenen Wortfolge); das Wort hervorgehoben
+  function wcTrContext(ref, o, lang) {
+    if (!o) return '';
+    const ws = wcVerseWords.get(ref) || [], i = o.i - 1, W = 4, S = 7;
+    const he = ws.length ? (i - W > 0 ? '… ' : '') + ws.slice(Math.max(0, i - W), i + W + 1).map((w, k) => { const j = Math.max(0, i - W) + k; return j === i ? `<mark>${host.esc(w.he)}</mark>` : host.esc(w.he); }).join(' ') + (i + W + 1 < ws.length ? ' …' : '') : '';
+    let de = '';
+    if (o.segs && o.ks && o.ks.length) {
+      const a = Math.max(0, Math.min(...o.ks) - S), b = Math.min(o.segs.length, Math.max(...o.ks) + S + 1), mark = new Set(o.ks);
+      de = (a > 0 ? '… ' : '') + o.segs.slice(a, b).map(([, t], k) => mark.has(a + k) ? `<mark>${host.esc(t)}</mark>` : host.esc(t)).join(' ').replace(/\s+([,.;:!?])/g, '$1') + (b < o.segs.length ? ' …' : '');
+    }
+    if (!he && !de) return '';
+    return `<div class="wcCx">${he ? `<span class="wcCxHe" lang="he" dir="rtl">${he}</span>` : ''}${de ? `<span class="wcCxDe" lang="${lang}" dir="auto">${de}</span>` : ''}</div>`;
   }
   function wcSameHtml(S,D){
     if(S.same==null)return '';
@@ -1067,11 +1081,12 @@ window.LibraryWordCards = (() => {
         if (o) u.add(o.i);
         if (bk !== lb) { html += `<div class="bk">${host.esc(fmBook(BOOKS[bk]))}</div>`; lb = bk; }
         const cv = (Math.floor(it.num / 1000) % 1000) + (I18N.lang === 'de' ? ',' : ':') + (it.num % 1000);
-        html += `<div class="ln"><a data-ref="${host.esc(r)}"${it.form ? ` data-target-form="${host.esc(it.form)}"` : ''}${it.position ? ` data-target-position="${it.position}"` : ''}${it.lemma ? ` data-same-lemma="${host.esc(it.lemma)}"` : ''}>${cv}</a><span class="he" lang="he" dir="rtl">${o ? host.esc(o.he) : ''}${wcTrLemmaCaption(it.lemma)}</span><span class="de" lang="${de ? 'de' : D.lang}" dir="${RTL(D.lang) ? 'rtl' : 'ltr'}">${o && o.de ? host.esc(o.de) : S.cur === 'Q' ? (D.labels[it.g].same ? '=' : host.esc(D.labels[it.g].forms[0])) : !de ? host.esc(it.form || D.labels[it.g].forms[0]) : withLabel ? `<span class="muted">${host.esc(D.labels[it.g].forms[0])}</span>` : ''}${hs && hs.get(it.g) ? ` <small class="hint">${host.esc(hs.get(it.g))}</small>` : ''}</span></div>`;
+        html += `<div class="ln"><a data-ref="${host.esc(r)}"${it.form ? ` data-target-form="${host.esc(it.form)}"` : ''}${it.position ? ` data-target-position="${it.position}"` : ''}${it.lemma ? ` data-same-lemma="${host.esc(it.lemma)}"` : ''}>${cv}</a><span class="he" lang="he" dir="rtl">${o ? host.esc(o.he) : ''}${wcTrLemmaCaption(it.lemma)}</span><span class="de" lang="${de ? 'de' : D.lang}" dir="${RTL(D.lang) ? 'rtl' : 'ltr'}">${o && o.de ? host.esc(o.de) : S.cur === 'Q' ? (D.labels[it.g].same ? '=' : host.esc(D.labels[it.g].forms[0])) : !de ? host.esc(it.form || D.labels[it.g].forms[0]) : withLabel ? `<span class="muted">${host.esc(D.labels[it.g].forms[0])}</span>` : ''}${hs && hs.get(it.g) ? ` <small class="hint">${host.esc(hs.get(it.g))}</small>` : ''}</span>${wcTrCtx ? wcTrContext(r, o, de ? 'de' : D.lang) : ''}</div>`;
       });
       const rest = items.length - lim, STEP = 300;
       const more = rest > 0 ? `<div class="mr"><button type="button" class="wcTrMoreRefs" dir="auto" data-to="${lim + Math.min(rest, STEP)}">${host.esc(rest <= STEP ? I18N.t('alle {} Stellen zeigen', wcNum(items.length)) : I18N.t('weitere {} Stellen zeigen', wcNum(STEP)))}</button></div>` : '';
-      return `<div class="fmRL wcTrCx">${html}${more}</div>`;
+      const tgl = `<div class="cxT"><button type="button" class="wcTrCtxT" aria-pressed="${wcTrCtx}">${host.esc(I18N.t(wcTrCtx ? 'Kontext ausblenden' : 'Kontext zeigen'))}</button></div>`;
+      return `<div class="fmRL wcTrCx${wcTrCtx ? ' withCx' : ''}">${tgl}${html}${more}</div>`;
     };
     const detail = g => {
       const fm = g.forms.slice(1), sum = fm.reduce((a, f) => a + f[1], 0), gAll = D.cells.reduce((a, c) => a + (c.g === g.g ? c.n : 0), 0), h = hint(g);
@@ -1734,6 +1749,7 @@ window.LibraryWordCards = (() => {
     const cp = e.target.closest('.wcCopy'); if (cp) { wcCopyText().then(ok => { const t0 = cp.textContent; cp.textContent = I18N.t(ok ? 'Kopiert ✓' : 'Kopieren nicht möglich'); setTimeout(() => { cp.textContent = t0; }, 1800); }); return; }
     if (e.target.closest('.wcTrAllRows')) { if (wcTrState) { wcTrState.allRows = true; wcTrRender(); } return; }
     const tm = e.target.closest('.wcTrMoreRefs[data-to]'); if (tm) { if (wcTrState) { wcTrState.refLim = +tm.dataset.to; wcTrRender(); } return; }
+    const tc = e.target.closest('.wcTrCtxT'); if (tc) { wcTrCtx = !wcTrCtx; try { localStorage.setItem('wcTrCtx', wcTrCtx ? '1' : '0'); } catch { /* egal */ } if (wcTrState) { wcTrState.ctx = wcTrCtx; wcTrRender(); } return; }
     const tr = e.target.closest('.wcTrR.can[data-g]'); if (tr && !e.target.closest('a')) { wcTrRefs(tr.dataset.g); return; }
     const hl = e.target.closest('.wcHL[data-hl]'); if (hl) { openForms(hl.dataset.hl, null, 'card'); return; }
     const go = e.target.closest('.wcLink[data-go]'); if (go) { fmStep(() => { fmShowTab(go.dataset.go); host.$('#formsPanel').scrollTop = 0; }); return; }
