@@ -19,5 +19,18 @@ module.exports=async({js,waitFor,book})=>{
  await js("[...document.querySelectorAll('#wcBody .psSec .psPerson[open] .psRel')].find(b=>/Rachel/.test(b.textContent)).click()");
  await waitFor("/רָחֵל|רחל/.test(document.querySelector('#fmHead .fmLem')?.textContent||'')&&document.querySelector('#wcBody .psSec .psPerson')",'Wortkarte Rahel mit Person');
  assert(/Jacob|Israel/.test(await js("document.querySelector('#wcBody .psSec').textContent")),'Rahel: Partner Jakob');
+ // Überblick „Alles zu dieser Stelle“, ganzes Kapitel 31: Fach „Personen“ oben, keine Kommentare/Parallelstellen; Klick markiert Jakob im Kapitel
+ await js("document.querySelector('#dockTabs [data-panel=all]')?document.querySelector('#dockTabs [data-panel=all]').click():document.querySelector('#apBtn').click()");
+ await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody .apBox')",'Überblick');
+ await js("document.querySelector('#apWhole')?.hidden||document.querySelector('#apWhole').click()");
+ await waitFor("document.querySelector('#apBody .apBox[data-b=persons]:not([hidden]) [data-ps-strong]')",'Fach Personen');
+ assert(!(await js("!!document.querySelector('#apBody .apBox[data-b=commentary],#apBody .apBox[data-b=parallels]')")),'keine Kommentare/Parallelstellen im Überblick');
+ const order=await js("[...document.querySelectorAll('#apBody .apBox')].map(b=>b.dataset.b).filter(b=>['stats','persons','places','anet'].includes(b))");
+ assert.deepEqual(order.slice(0,3),['persons','places','stats'],'Reihenfolge: '+order);
+ const ps=await js("document.querySelector('#apBody .apBox[data-b=persons]').textContent");
+ assert(/Laban/.test(ps)&&/Jacob|Israel/.test(ps)&&/Rachel/.test(ps),'Personen in Gen 31: '+ps.slice(0,200));
+ await js("[...document.querySelectorAll('#apBody .apBox[data-b=persons] [data-ps-strong]')].find(b=>b.dataset.psStrong==='3290').click()");
+ await waitFor("!document.querySelector('#refMarkStatus').hidden&&document.querySelectorAll('#rOut .w.ref-mark').length>30",'Jakob im Kapitel markiert');
+ await js("document.querySelector('#refMarkStatus button').click()");
  console.log('Electron: Personen (TIPNR) in der Wortkarte bestanden.');
 };

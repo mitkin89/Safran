@@ -3661,7 +3661,7 @@
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
@@ -3939,9 +3939,12 @@
     { const ns = whole ? (notesUI.notesAll || []).filter(n => n.key === g.key && n.sk === s.k) : P.notesAt(notesUI.notesAll, g.key, s.k, label, v);
       boxes.notes = ns.map(n => `<div class="apNote" data-id="${esc(n.id)}" title="${esc(I18N.t('Klicken: Notiz bearbeiten'))}"><span class="st">★</span> ${n.note ? esc(n.note) : `<span class="muted">${esc(I18N.t(notesUI.kindOf(n) === 'block' ? 'Favorit (Versauswahl)' : 'Lesezeichen'))}</span>`}${notesUI.noteTags(n).length ? ` <small class="muted">${notesUI.noteTags(n).map(t => '#' + esc(t)).join(' ')}</small>` : ''}</div>`); }
     // ----- Gerüst: alle Fächer in fester Reihenfolge; Wörter und Gliederung kommen nach -----
-    const wait = { stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
+    const wait = { persons: !!window.LibraryPersons && linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), stats: linksUI.TANAKH_BOOKS.has(title) && /^\d+$/.test(chap || '') && (v != null || whole), dicts: (v != null || whole) && !!chap, outline: v != null || /:/.test(label) || (whole && secVs.length > 0) };
     nav.hidden = true; nav.replaceChildren();
-    const overviewSections = P.BOXES.filter(b => b !== 'words' && b !== 'dicts');
+    // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
+    // Personen und Orte zuerst, dann die Statistik
+    const overviewSections = P.BOXES.filter(b => !['words', 'dicts', 'commentary', 'parallels', 'places', 'persons'].includes(b));
+    overviewSections.unshift('persons', 'places');
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];
@@ -3963,6 +3966,22 @@
         if(st&&!whole&&v!=null){const vr=rows.find(r=>r.label===label)||rows[v-1];if(vr)sv=apStats([vr],index,title,chap);}
         apSet('stats', st ? st.words : 0, st ? apStatsHtml(st, sv, v) : '');apRestore();apMarkRefresh();
       }).catch(() => { if (token === AP.token) apSet('stats', 0, ''); });
+    }
+    // ----- Personen (STEPBible TIPNR, Kennzeichnung aus DAHPN): im Vers bzw. im ganzen Kapitel; Klick markiert alle Erwähnungen im Kapitel -----
+    if (wait.persons) {
+      window.LibraryPersons.load().then(T => {
+        if (token !== AP.token) return;
+        const by = new Map(), add = (cv, list) => { for (const [strong, i] of list) { const e = by.get(i) || { i, strong, vs: new Set() }; e.vs.add(+cv.split(':')[1]); by.set(i, e); } };
+        const rs = (T && T.r[title]) || {};
+        if (whole) { for (const [cv, list] of Object.entries(rs)) if (cv.split(':')[0] === String(chap)) add(cv, list); }
+        else add(chap + ':' + v, rs[chap + ':' + v] || []);
+        const items = [...by.values()].sort((a, b) => b.vs.size - a.vs.size || Math.min(...a.vs) - Math.min(...b.vs)).map(e => {
+          const f = T.p[e.i][0].find(x => x[2] === e.strong) || T.p[e.i][0][0], who = window.LibraryPersons.labels(e.i, f[0]).map(x => x[0]).join(' · ');
+          const key = window.LibraryPersons.lemmaKey(f[2], f[0], f[3]);
+          return `<div class="ent apPerson"><button type="button" class="apChip" data-ps-strong="${e.strong}" title="${esc(I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen'))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}</button>${who ? ` <small class="muted">${esc(who)}</small>` : ''}${whole ? ` <small class="muted">${esc(I18N.t(e.vs.size === 1 ? '1 Vers' : '{} Verse', e.vs.size))}</small>` : ''}${key ? ` <button type="button" class="apPsCard" data-ps-key="${esc(key)}" title="${esc(I18N.t('Wortkarte mit Verwandten und Stellen öffnen'))}">📇</button>` : ''}</div>`;
+        });
+        apSet('persons', items.length, items.length ? apList(items) : ''); apRestore();
+      }).catch(() => { if (token === AP.token) apSet('persons', 0, ''); });
     }
     // ----- In Wörterbüchern: Artikel, die diese Stelle zitieren (Rückwärtsindex der Wörterbuch-Zitate) -----
     if (wait.dicts) {
@@ -4059,6 +4078,13 @@
     const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
     const av = e.target.closest('.anV'); if (av) { anetUI.gotoVerse(av.dataset.v, () => { AP.whole = false; }); return; } // ANET-Fach: Versnummer -> Vers wählen
     const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did ? { id: de.dataset.did, name: de.dataset.dn || '' } : null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
+    const psc = e.target.closest('[data-ps-key]'); if (psc) { apRemember(); const ch = apChap(view.sections[view.idx]), vv = AP.whole ? null : linksUI.verseOf(cmtRow); wordCardsUI.openForms(psc.dataset.psKey, { lemma: psc.dataset.psKey, place: vv != null ? { book: view.group.title, chap: ch, verse: vv } : null }, 'card'); return; }
+    const psm = e.target.closest('[data-ps-strong]'); if (psm && window.LibraryReferents) { // Person: alle Erwähnungen im Kapitel markieren (Bezüge aus MACULA)
+      const book = view.group.title, ch = apChap(view.sections[view.idx]), R = window.LibraryReferents, D = await R.load(book);
+      const g = D && R.groupForStrong(D, ch, psm.dataset.psStrong);
+      if (g != null) R.shared({ root: $('#rOut'), context: () => { const vw = view, c = apChap(vw?.sections?.[vw.idx]); return vw?.group && /^\d+$/.test(c || '') ? { book: vw.group.title, chap: c } : null; }, westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(c => [...c.querySelectorAll('.w[data-m]')]) }).mark(book, ch, g);
+      return;
+    }
     const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }
     const tp = e.target.closest('[data-slug]'); if (tp) { outlineUI.openTopic(tp.dataset.slug, false); return; }
     const nt = e.target.closest('.apNote'); if (nt) { const n = notesUI.notesAll.find(x => x.id === nt.dataset.id); if (n) notesUI.openNoteDlg(n, { canDelete: true }); return; }

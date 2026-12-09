@@ -467,7 +467,7 @@ window.LibraryWordPopup = (() => {
 
   // Bezüge (MACULA): worauf dieses Wort verweist bzw. was im Kapitel dasselbe meint; Klick markiert alle Stellen im Kapitel
   let refMarks = null;
-  const refMarker = () => refMarks || (refMarks = window.LibraryReferents.create({
+  const refMarker = () => refMarks || (refMarks = window.LibraryReferents.shared({
     root: $('#rOut'),
     context: () => { const v = reader.view, c = apChap(v?.sections?.[v.idx]); return v?.group && /^\d+$/.test(c || '') ? { book: v.group.title, chap: c } : null; },
     westminsterWords: row => [...row.querySelectorAll('.cell[data-mt="1"]')].map(mtWords),

@@ -47,7 +47,12 @@ window.LibraryReferents = (() => {
         }
       }
       bar.hidden = !state;
-      if (state) { text.textContent = I18N.t('{} · {} Stellen im Kapitel, die dasselbe meinen', state.title, n); bar.style.left = Math.max(8, root.getBoundingClientRect().left + 8) + 'px'; }
+      if (state) {
+        const title = document.createElement('bdi'); title.textContent = state.title; // hebräischer Name: eigene Schreibrichtung
+        text.replaceChildren(...I18N.t('{} · {} Stellen im Kapitel, die dasselbe meinen', '\u0000', n).split('\u0000').flatMap((x, k) => k ? [title, x] : [x])); bar.style.left = Math.max(8, root.getBoundingClientRect().left + 8) + 'px';
+        const other = document.getElementById('passageMarkStatus'); // Markierung der Statistik: darüber stehen statt darauf
+        bar.style.bottom = other && !other.hidden && other.offsetHeight ? (other.getBoundingClientRect().height + 20) + 'px' : '';
+      }
     }
     const schedule = () => { if (!frame) frame = requestAnimationFrame(sync); };
     function clear() { state = null; sync(); }
@@ -60,6 +65,16 @@ window.LibraryReferents = (() => {
     new MutationObserver(schedule).observe(root, { childList: true, subtree: true });
     return { mark, clear, sync, active: () => state && { book: state.book, chap: state.chap, g: state.g } };
   }
-  return { load, label, members, at, create, KIND };
+  // ein Markierer für die ganze App (Wort-Popup, Überblick „Alles zu dieser Stelle“)
+  let sharedMarker = null;
+  const shared = opts => sharedMarker || (sharedMarker = create(opts));
+  // Gruppe einer Person im Kapitel: die größte Gruppe, deren Bezeichnung diese Strong-Nummer trägt
+  function groupForStrong(D, chap, strong) {
+    const n = parseInt(strong, 10), count = new Map();
+    for (const list of Object.values(D.ch[String(chap)] || {})) for (const [g] of list) if (parseInt((D.labels[g] || [])[0], 10) === n) count.set(g, (count.get(g) || 0) + 1);
+    let best = null, bestN = 0; for (const [g, k] of count) if (k > bestN) { best = g; bestN = k; }
+    return best;
+  }
+  return { load, label, members, at, create, shared, groupForStrong, KIND };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryReferents;

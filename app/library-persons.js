@@ -38,6 +38,13 @@ window.LibraryPersons = (() => {
     const keys = Object.keys(L).filter(k => k.split(' ')[0] === n).sort(), same = keys.filter(k => plain(L[k][0]) === plain(he));
     return (letter && same.find(k => k === n + ' ' + letter)) || same[0] || keys[0] || null;
   }
+  // DAHPN-Kennzeichnungen einer Person: zur gezeigten Namensform passend (Jakob statt „Ehrenname von Jakob“), sonst alle; ohne Doppelte
+  const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
+  const cons = s => String(s || '').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => FIN[c]);
+  function labels(i, he) {
+    const all = (window.PERSONS_DAHPN || {})[i] || [], k = he ? cons(he) : '', pick = all.filter(x => x[3] === k);
+    const seen = new Set(); return (pick.length ? pick : all).filter(x => !seen.has(x[0]) && seen.add(x[0]));
+  }
   const FLAG = { a: 'Vorfahr', d: 'Stammvater', f: 'Gründer', '?': 'unsicher' };
   function section(lemma, place, { esc, jumpTo }) {
     return load().then(T => {
@@ -57,7 +64,7 @@ window.LibraryPersons = (() => {
         const p = T.p[i], refs = R.get(i) || [], sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
         const forms = p[0].map(f => `<bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small>`).join(' · ');
         const open = here || (k === 0 && list.length === 1);
-        const dahpn = (window.PERSONS_DAHPN || {})[i] || []; // [[Kennzeichnung, Artikel-ID, Nummer], …]
+        const dahpn = labels(i); // [[Kennzeichnung, Artikel-ID, Nummer, Name], …]
         const who = dahpn.length ? `<div class="psWho">${dahpn.map(([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</div>` : '';
         return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small>${who}</summary>`
           + row('Eltern', p[2]) + row('Geschwister', p[3]) + row('Partner', p[4]) + row('Kinder', p[5])
@@ -72,6 +79,6 @@ window.LibraryPersons = (() => {
       return sec;
     });
   }
-  return { load, personsFor, lemmaKey, section };
+  return { load, personsFor, lemmaKey, labels, section };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;
