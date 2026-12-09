@@ -3738,3 +3738,7 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #abarbPanel .abBook { margin: 12px 0 4px; }
 #abarbPanel .abChips { display: flex; flex-wrap: wrap; gap: 4px; }
 #apBody .abGoOv { cursor: pointer; color: var(--accent, #6aa0ff); }
+#wcBody .dahpnSec .dahpnKom { margin: 4px 0 2px; }
+#wcBody .dahpnSec .dahpnKom > summary { cursor: pointer; font-size: 13px; color: var(--muted); }
+#wcBody .dahpnSec .dahpnKomT { margin: 3px 0 0 14px; line-height: 1.55; }
+#wcBody .dahpnSec .dahpnKomT a { cursor: pointer; }

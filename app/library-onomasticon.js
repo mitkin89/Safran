@@ -20,6 +20,13 @@ function loadD() {
   if (ddata()) return Promise.resolve(ddata());
   return dLoading ||= window.loadScript('dahpn-data.js', ddata).then(ddata, e => { dLoading = null; throw e; });
 }
+// Kommentare (Begründung der Deutung), getrennt und erst für die Namensdeutung geladen
+let cLoading = null;
+const cdata = () => window.DAHPN_COMMENTS || null;
+function loadC() {
+  if (cdata()) return Promise.resolve(cdata());
+  return cLoading ||= window.loadScript('dahpn-comments.js', cdata).then(cdata, e => { cLoading = null; throw e; });
+}
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
 const dkey = c => c.replace(/[ךםןףץ]/g, x => FIN[x]);
 // Übersetzung des Namens nach DAHPN: zuerst die inschriftliche, sonst die biblische Analyse
@@ -130,9 +137,11 @@ function create(host) {
   }
   // Wortkarte: Namensdeutung nach DAHPN (biblische Analyse; gleiche Konsonanten, Schlussformen gleich)
   const DURL = id => `https://www.dahpn.gwi.uni-muenchen.de/name/?id=${id}&type=bib&db=261`;
+  // Bibelstellen im Kommentar („Gen 25,26“) verlinken; der Kommentar ist beim Bauen auf wenige Tags bereinigt
+  const link = h => { try { return window.AutoRef ? window.AutoRef.link(h, { last: '' }) : h; } catch { return h; } };
   async function dahpn(lemmaHead, gloss) {
     if (!lemmaHead || !isPerson(gloss)) return null;
-    let D; try { D = await loadD(); } catch { return null; }
+    let D, C = null; try { [D, C] = await Promise.all([loadD(), loadC().catch(() => null)]); } catch { return null; }
     const es = D?.b[dkey(cons(lemmaHead))]; if (!es || !es.length) return null;
     const sec = document.createElement('section'); sec.className = 'wcSec dahpnSec';
     const row = (lab, v) => v ? `<span><small class="muted">${esc(t(lab))}</small> ${v}</span>` : '';
@@ -142,9 +151,11 @@ function create(host) {
         + `<div class="dahpnRow">${[row('Bedeutungsfeld', esc(sem)), row('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), row('Basis', esc(bas)), row('Wurzel', esc([wur, wkl].filter(Boolean).join(', ')))].filter(Boolean).join(' · ')}</div>`
         + ((lxx || vg) ? `<div class="dahpnRow">${[row('LXX', esc(lxx)), row('Vulgata', esc(vg))].filter(Boolean).join(' · ')}</div>` : '')
         + (dist ? `<div class="dahpnRow muted">${esc(dist.split(':')[0])}</div>` : '') // die Belege selbst stehen bei der Person (Stellenliste)
+        + (C?.b?.[id] ? `<details class="dahpnKom"${es.length === 1 ? ' open' : ''}><summary>${esc(t('Begründung der Deutung'))}</summary><div class="dahpnKomT">${link(C.b[id])}</div></details>` : '')
         + `</div>`).join('')
       + `<p class="muted onomaNote">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</p>`;
     sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));
+    sec.addEventListener('click', e => { const a = e.target.closest('a.aref[data-sref]'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.jumpTo?.(a.dataset.sref, e.metaKey || e.ctrlKey); });
     return sec;
   }
   return { section, block, richelle, richelleSearch, dahpn, lookup, load };
