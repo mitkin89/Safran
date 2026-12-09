@@ -1,0 +1,65 @@
+// Bezüge im hebräischen Text (MACULA Hebrew, CC BY 4.0): worauf ein Pronomen, ein Suffix oder das Subjekt eines Verbs verweist.
+// Daten: referents/<Buch>.js (tools/macula-referents/build.py), nur für Westminster-Wörter in genau ausgerichteten Versen.
+// Jede Gruppe fasst zusammen, was dasselbe meint (Name, „er“, „sein“, „ich“ in seiner Rede, die Verbformen).
+window.LibraryReferents = (() => {
+  'use strict';
+  const loading = new Map();
+  const KIND = { p: 'Pronomen/Suffix', s: 'Subjekt des Verbs', n: 'genannt' };
+  function load(book) {
+    if (window.MACULA_REF && window.MACULA_REF[book]) return Promise.resolve(window.MACULA_REF[book]);
+    if (!loading.has(book)) loading.set(book, window.loadScript('referents/' + book + '.js', () => window.MACULA_REF && window.MACULA_REF[book]).then(() => (window.MACULA_REF && window.MACULA_REF[book]) || null, () => null));
+    return loading.get(book);
+  }
+  // Bezeichnung einer Gruppe: hebräische Form und Glosse aus den OSHB-Lemmata (deutsch, sonst englisch)
+  function label(D, g) {
+    const [strong, he] = D.labels[g] || ['', ''];
+    const L = window.OSHB_LEMMAS, l = L && (L[String(parseInt(strong, 10))] || L[String(strong).replace(/^0+/, '')]);
+    const gloss = l ? ((window.I18N && window.I18N.lang === 'de' && l[2]) || l[1] || '') : '';
+    return { he, gloss };
+  }
+  // Wörter einer Gruppe im Kapitel: [[vers, index, art], …]
+  function members(D, chap, g) {
+    const out = [], ch = D.ch[String(chap)] || {};
+    for (const [k, list] of Object.entries(ch)) for (const [gg, kind] of list) if (gg === g) { const [v, i] = k.split(':').map(Number); out.push([v, i, kind]); }
+    return out;
+  }
+  const at = (D, chap, verse, index) => ((D.ch[String(chap)] || {})[verse + ':' + index] || []);
+
+  // Markierung im Leser: alle Wörter einer Gruppe im offenen Kapitel; bleibt beim Neuaufbau des Textes erhalten
+  function create({ root, context, westminsterWords }) {
+    let state = null, frame = 0;
+    const bar = document.createElement('div'); bar.id = 'refMarkStatus'; bar.hidden = true;
+    const text = document.createElement('span'); text.setAttribute('role', 'status');
+    const close = document.createElement('button'); close.type = 'button'; close.textContent = '✕'; close.setAttribute('aria-label', I18N.t('Bezüge nicht mehr markieren')); close.onclick = () => clear();
+    bar.append(text, close); document.body.appendChild(bar);
+    function sync() {
+      frame = 0;
+      root.querySelectorAll('.w.ref-mark').forEach(w => { w.classList.remove('ref-mark'); delete w.dataset.refKind; });
+      const c = context();
+      if (state && (!c || c.book !== state.book || String(c.chap) !== String(state.chap))) state = null;
+      let n = 0;
+      if (state) {
+        const byVerse = new Map();
+        for (const [v, i, kind] of state.members) { if (!byVerse.has(v)) byVerse.set(v, []); byVerse.get(v).push([i, kind]); }
+        for (const row of root.querySelectorAll('.row[data-l]')) {
+          const list = byVerse.get(+row.dataset.l); if (!list) continue;
+          for (const words of westminsterWords(row)) for (const [i, kind] of list) { const w = words[i]; if (w) { w.classList.add('ref-mark'); w.dataset.refKind = kind; n++; } }
+        }
+      }
+      bar.hidden = !state;
+      if (state) { text.textContent = I18N.t('{} · {} Stellen im Kapitel, die dasselbe meinen', state.title, n); bar.style.left = Math.max(8, root.getBoundingClientRect().left + 8) + 'px'; }
+    }
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(sync); };
+    function clear() { state = null; sync(); }
+    async function mark(book, chap, g) {
+      const D = await load(book); if (!D) return 0;
+      const l = label(D, g);
+      state = { book, chap: String(chap), g, members: members(D, chap, g), title: l.he + (l.gloss ? ' ' + l.gloss : '') };
+      sync(); return state.members.length;
+    }
+    new MutationObserver(schedule).observe(root, { childList: true, subtree: true });
+    return { mark, clear, sync, active: () => state && { book: state.book, chap: state.chap, g: state.g } };
+  }
+  return { load, label, members, at, create, KIND };
+})();
+if (typeof module !== 'undefined') module.exports = window.LibraryReferents;

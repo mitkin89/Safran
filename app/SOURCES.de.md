@@ -156,6 +156,12 @@ Alle 39 Bücher liegen als zusätzliche hebräische Version „Westminster Lenin
 
 Quelle und Lizenz: Original work of the Open Scriptures Hebrew Bible available at <https://github.com/openscriptures/morphhb> – Text (WLC) gemeinfrei, Lemma und Morphologie CC BY 4.0. Lemma-Tabelle aus <https://github.com/openscriptures/HebrewLexicon> (`oshb-lemmas.js`). Konverter: `tools/oshb/`.
 
+### Bezüge: worauf ein Pronomen oder Verb verweist (MACULA Hebrew)
+
+`referents/<Buch>.js`: zu Pronomen, Suffixen, Demonstrativa und Verbsubjekten das Wort, auf das sie verweisen, zusammengefasst zu „allem, was dasselbe meint“ (Name, „er“, „sein“, „ich“ in seiner Rede, die Verbformen). Ein Klick auf ein solches Wort zeigt den Bezug im Wort-Popup und kann alle Stellen im Kapitel markieren, auch in der Interlinear-Zeile.
+
+Quelle und Lizenz: MACULA Hebrew Linguistic Datasets, Clear Bible, Inc. und Groves Center, <https://github.com/Clear-Bible/macula-hebrew> (Commit `47db250b`), CC BY 4.0 – Attribute `participantref` und `subjref` in `WLC/lowfat`. Übernommen werden nur Verse, deren Wörter genau mit dem Westminster-Text oben übereinstimmen (dieselbe Ausrichtung wie bei der Syntaxsuche); ein Verweis auf mehrere („wir“) verschmilzt sie nicht; gleiche Eigennamen werden nur innerhalb eines Kapitels verbunden. Über MACULAs Verweise hinaus wird nichts ergänzt. Konverter: `tools/macula-referents/build.py`.
+
 ## Aleppo-Kodex, Targumim und Parallelstellen (ETCBC / CACCHT)
 
 - **Aleppo-Kodex** – alle 39 Bücher als hebräische Version „Aleppo-Kodex (מקרא על פי המסורה, ETCBC-CACCHT)". Text: „מקרא על פי המסורה", he.wikisource.org, Datensatz von Martijn Naaijer ([MartijnNaaijer/aleppo](https://github.com/MartijnNaaijer/aleppo)), Lizenz **CC BY-SA 4.0** (<https://creativecommons.org/licenses/by-sa/4.0/>). Änderungen: Umwandlung in Kapitel/Verse, im Lesetext steht das Qere statt des Ketiv. Dieser Text bleibt unter CC BY-SA. Konverter: `tools/aleppo/`.
