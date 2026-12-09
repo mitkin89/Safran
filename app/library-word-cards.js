@@ -264,13 +264,35 @@ window.LibraryWordCards = (() => {
     fmShowTab();
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
-    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Strong-Nummer: Nummer des Eintrags in Strongs Konkordanz, die übliche Zählung hebräischer Wörter'))}"`}>${!family && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma))}</span>`);
+    host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort (alle Formen im Tanach)'))}">${host.esc(I18N.t('Im Tanach suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Strong-Nummer: Nummer des Eintrags in Strongs Konkordanz, die übliche Zählung hebräischer Wörter'))}"`}>${!family && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma))}</span>`);
     const ST = await loadStems(); if (token !== wcToken) return;
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
     wcRender(token, cur);
     // Personenname auf Fundstücken der Eisenzeit II (onomasticon.net), unter der Verteilung
     if (!family && lem && window.LibraryOnomasticon) { onoma ||= window.LibraryOnomasticon.create(host); onoma.dahpn(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { const o = card.querySelector('.onomaSec'), after = card.querySelector('.wcSec'); o ? o.before(sec) : after ? after.after(sec) : card.append(sec); } }); onoma.section(lem[0], lem[1]).then(sec => { if (sec && token === wcToken) { const after = card.querySelector('.dahpnSec') || card.querySelector('.wcSec'); after ? after.after(sec) : card.append(sec); } }); }
+    // Ort dieses Namens (Karte, OpenBible): Ereignisse am Ort aus der Gliederung und Orte in der Nähe
+    if (!family && lem && window.__mapPlacesForHe && /^[A-ZÄÖÜ]/.test(lem[1] || '')) {
+      const places = window.__mapPlacesForHe(lem[0]).slice(0, 2);
+      if (places.length) {
+        const sec = document.createElement('section'); sec.className = 'wcSec plSec';
+        const render = () => {
+          sec.innerHTML = places.map(i => {
+            const P = window.__mapPlace(i), near = window.__mapNearby(i, 8);
+            return `<h4>📍 ${host.esc(I18N.t('Ort'))}: ${host.esc(P.name)} <small>${host.esc([P.type, I18N.t(P.n === 1 ? '1 Stelle' : '{} Stellen', P.n)].filter(Boolean).join(' · '))}</small> <button type="button" class="plMap" data-pl="${i}">🗺 ${host.esc(I18N.t('Auf der Karte zeigen'))}</button></h4>`
+              + `<div class="plEv">${window.__mapEvents(i, () => { if (sec.isConnected) render(); }) || ''}</div>`
+              + (near.length ? `<div class="sub"><b>${host.esc(I18N.t('In der Nähe'))}</b></div><div class="plNear">${near.map(q => `<button type="button" class="plNb" data-pl="${q.i}" title="${host.esc([q.type, I18N.t(q.n === 1 ? '1 Stelle' : '{} Stellen', q.n)].filter(Boolean).join(' · '))}">${host.esc(q.name)}${q.he ? ` <bdi lang="he" dir="rtl">${host.esc(q.he.split(/[,;(]/)[0])}</bdi>` : ''} <small class="muted">${Math.round(q.km)} km</small></button>`).join('')}</div>` : '');
+          }).join('');
+        };
+        render();
+        sec.addEventListener('click', e => {
+          const m = e.target.closest('[data-pl]'); if (m) { window.__mapQGo(+m.dataset.pl); return; }
+          const all = e.target.closest('.evall[data-refs]'); if (all) { e.preventDefault(); host.jumpTo(all.dataset.refs, false); return; }
+          const ev = e.target.closest('.olr.ev[data-ref]'); if (ev) host.jumpTo(ev.dataset.ref, false);
+        });
+        const o = card.querySelector('.onomaSec,.dahpnSec'), after = card.querySelector('.wcSec'); o ? o.before(sec) : after ? after.after(sec) : card.append(sec);
+      }
+    }
     // Person(en) dieses Namens mit Verwandten und Stellen (STEPBible TIPNR); die der angeklickten Stelle zuerst
     if (!family && lem && window.LibraryPersons && /^[A-ZÄÖÜ]/.test(lem[1] || '')) window.LibraryPersons.section(lemma, info?.place, { esc: host.esc, jumpTo: r => host.jumpTo(r, false) }).then(sec => {
       if (!sec || token !== wcToken) return;
@@ -1806,7 +1828,7 @@ window.LibraryWordCards = (() => {
     box.addEventListener('mouseover',start);box.addEventListener('focusin',start);
     box.addEventListener('mouseout',stop);box.addEventListener('focusout',stop);
   }
-  host.$('#fmHead').addEventListener('click', e => { const scope=e.target.closest('[data-wc-scope]');if(scope){wcScope(scope.dataset.wcScope==='family');return;}const hom=e.target.closest('.wcTrHm[data-lem]');if(hom){wcTrLemma(hom.dataset.lem);return;}const b = e.target.closest('.wdict'); if (b) host.openDict(b.dataset.q,dictionaryScope()||null,b.dataset.sedraId); });
+  host.$('#fmHead').addEventListener('click', e => { const scope=e.target.closest('[data-wc-scope]');if(scope){wcScope(scope.dataset.wcScope==='family');return;}const hom=e.target.closest('.wcTrHm[data-lem]');if(hom){wcTrLemma(hom.dataset.lem);return;}const b = e.target.closest('.wdict'); if (b) host.openDict(b.dataset.q,dictionaryScope()||null,b.dataset.sedraId); const sr = e.target.closest('.wsearch'); if (sr) host.searchTanakh?.(sr.dataset.q); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !host.$('#formsPanel').dataset.embedded && !host.$('#formsPanel').hidden && !host.$('#formsPanel').classList.contains('docked') && !document.querySelector('dialog[open]')) closeForms(); });
   // Belegstellen einer Form: nach Büchern geordnet, als Zeile unter der Tabellenzeile
   function fmBook(b) { // griechische Bücher in zwei Fassungen tragen ein Kennzeichen: „Judges (B)“, „Daniel (Theodotion)“

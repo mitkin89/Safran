@@ -466,7 +466,7 @@ window.LibraryMap = (() => {
   const mapRange = r => { const m = String(r).trim().match(/^(\d+)(?::(\d+))?(?:\s*[-–]\s*(\d+)(?::(\d+))?)?$/); if (!m) return null; const c1 = +m[1], v1 = m[2] ? +m[2] : 1;
     const [c2, v2] = m[3] && m[4] ? [+m[3], +m[4]] : m[3] && m[2] ? [c1, +m[3]] : m[3] ? [+m[3], 9999] : [c1, m[2] ? v1 : 9999]; return [c1 * 10000 + v1, c2 * 10000 + v2]; };
   const mapPlain = s => String(s || '').normalize('NFD').replace(/[֑-ׇ]/g, '');
-  function mapEvents(i) {
+  function mapEvents(i, onReady) {
     const p = BM.places[i]; if (typeof host.olOwnCache === 'undefined') return '';
     const byBook = new Map(); p[4].forEach(e => { if (!mapPerOk(e) || mapCorp(e[0]) !== 'Tanach') return; (byBook.get(e[0]) || byBook.set(e[0], []).get(e[0])).push(e[1] * 10000 + e[2]); });
     if (!byBook.size) return '';
@@ -475,7 +475,7 @@ window.LibraryMap = (() => {
     const here = [], seen = [];
     for (const [b, vs] of [...byBook].sort((a, c) => a[0] - c[0])) {
       const book = BM.books[b], ol = host.olOwnCache.get(book);
-      if (ol === undefined) { waiting = true; host.olOwn(book).then(() => { if (MP.sel === i) mapInfo(); }).catch(() => {}); continue; } if (!ol) continue;
+      if (ol === undefined) { waiting = true; host.olOwn(book).then(() => { if (onReady) onReady(); else if (MP.sel === i) mapInfo(); }).catch(() => {}); continue; } if (!ol) continue;
       ol.sections.forEach(sec => (sec.items || []).forEach(it => { const r = mapRange(it.ref); if (!r || !vs.some(v => v >= r[0] && v <= r[1])) return;
         const inPlace = String(it.place_en || '').toLowerCase().includes(en) || (he.length > 1 && mapPlain(it.place).includes(he));
         (inPlace ? here : seen).push({ ref: book + ' ' + String(it.ref).replace('–', '-'), show: String(it.ref).replace('-', '–'), book, text: T(it, 'text'), time: T(it, 'time'), place: T(it, 'place') }); }));
@@ -782,6 +782,16 @@ window.LibraryMap = (() => {
   window.__mapQFindStrict = q => { const f = mqFold(q).trim(); if (f.length < 3) return []; return mapQFind(q).filter(i => { const k = mqKeys[i]; return k && (k[0].startsWith(f) || k[1].startsWith(f) || k[2].split(/\s+/).some(w => w.startsWith(f))); }); };
   window.__mapPlace = i => { const p = BM && BM.places[i]; return p ? { name: p[0], he: mapHe(p), n: (p[4] || []).length, type: mapTypeT(p[1]) } : null; };
   window.__mapQGo = mapQGo;
+  // Für die Wortkarte: Orte mit diesem hebräischen Namen (Konsonanten), Ereignisse am Ort (aus der Gliederung) und Orte in der Nähe
+  const mqCons = s => mapPlain(s).replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => ({ 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' })[c]);
+  window.__mapPlacesForHe = he => { const k = mqCons(he); if (k.length < 2) return [];
+    return BM.places.map((p, i) => [p, i]).filter(([p]) => p[5] && p[4].length && String(p[5]).split(/[,;/(]/).some(x => mqCons(x) === k)).sort((a, b) => b[0][4].length - a[0][4].length).map(([, i]) => i); };
+  window.__mapEvents = (i, onReady) => mapEvents(i, onReady);
+  window.__mapNearby = (i, n = 8, maxKm = 30) => { const p = BM.places[i], d = (a, b) => Math.hypot((a[2] - b[2]) * 95, (a[3] - b[3]) * 111);
+    const seen = new Set([p[0]]); // gleichnamige Orte nur einmal (die Karte führt z. B. zwei Gilgal nahe beieinander)
+    return BM.places.map((q, j) => [j, d(p, q)]).filter(([j, k]) => j !== i && k > 0.3 && k <= maxKm && BM.places[j][4].length && !BM.places[j][7]).sort((a, b) => a[1] - b[1])
+      .filter(([j]) => !seen.has(BM.places[j][0]) && seen.add(BM.places[j][0])).slice(0, n)
+      .map(([j, k]) => ({ i: j, name: BM.places[j][0], he: mapHe(BM.places[j]), km: k, type: mapTypeT(BM.places[j][1]), n: BM.places[j][4].length })); };
   host.$('#mapAnetAll')?.addEventListener('click', () => window.__anetMapAll?.());
   host.$('#mapInscrAll')?.addEventListener('click', () => window.__inscrMapAll?.());
   window.__MP = MP; window.__mapCount = (t, r) => mapForRef(t, r).length;

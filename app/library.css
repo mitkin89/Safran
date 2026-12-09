@@ -565,6 +565,15 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #rOut .w.ref-mark[data-ref-kind="p"], #rOut .w.ref-mark[data-ref-kind="s"] { background: color-mix(in srgb, var(--accent) 16%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 4px; }
 #rOut .ilg:has(> .ilw .w.ref-mark) > .ilt { background: color-mix(in srgb, var(--accent) 22%, transparent); border-radius: 3px; }
 #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="p"]) > .ilt, #rOut .ilg:has(> .ilw .w.ref-mark[data-ref-kind="s"]) > .ilt { background: color-mix(in srgb, var(--accent) 12%, transparent); text-decoration: underline dotted var(--accent); text-underline-offset: 3px; }
+#wcBody .plSec h4 { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+#wcBody .plSec .plMap { margin-inline-start: auto; font-size: 12px; }
+#wcBody .plSec .olr.ev { cursor: pointer; padding: 2px 0; }
+#wcBody .plSec .olr.ev .rf { color: var(--accent); margin-inline-end: 6px; }
+#wcBody .plSec .olr.ev .evm { display: block; font-size: 12px; color: var(--muted); }
+#wcBody .plSec .evall { cursor: pointer; color: var(--accent); font-size: 12px; margin-inline-start: 6px; }
+#wcBody .plSec .plNear { display: flex; flex-wrap: wrap; gap: 4px; margin: 4px 0; }
+#wcBody .plSec .plNb { font-size: 13px; padding: 1px 8px; }
+#fmHead .fmBtns { display: inline-flex; flex-direction: column; gap: 4px; margin-inline-start: auto; }
 #wcBody .psSec .psPerson { margin: 4px 0; }
 #wcBody .psSec summary { cursor: pointer; }
 #wcBody .psSec .psWho { margin: 1px 0 0 14px; font-size: 13px; }
