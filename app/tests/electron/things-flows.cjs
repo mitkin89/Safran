@@ -17,12 +17,14 @@ module.exports=async({js,waitFor,book})=>{
  await js("[...document.querySelectorAll('#apBody .apBox[data-b=things] [data-th-pos]')].find(b=>/אבן/.test(b.textContent.replace(/[\u0591-\u05C7]/g,''))).click()");
  await waitFor("!document.querySelector('#refMarkStatus').hidden&&document.querySelectorAll('#rOut .w.ref-mark').length>=2",'Steine markiert');
  // Kategorie im Tanach: Stein (Stoffe) – Ergebnisliste, Sprung, Markierung
- await js("[...document.querySelectorAll('#apBody .apBox[data-b=things] .apThSearch')].find(b=>b.closest('.apThGrp').textContent.includes('Stein')).click()");
- await waitFor("document.querySelector('#apBody .apThRes [data-th-ref]')",'Kategoriesuche Stein',120000);
+ await js("[...document.querySelectorAll('#apBody .apBox[data-b=things] .apThSearch')].find(b=>b.nextElementSibling?.textContent.includes('Stein')).click()");
+ await waitFor("document.querySelector('#apBody .apThRes .apThWord')",'Kategoriesuche: Wörter der Gruppe',120000);
+ await js("[...document.querySelectorAll('#apBody .apThRes .apThWord')].find(b=>/אבן/.test(b.textContent.replace(/[\u0591-\u05C7]/g,''))).click()");
+ await waitFor("document.querySelector('#apBody .apThRes [data-th-ref]')",'Stellen von Stein');
  const res=await js("document.querySelector('#apBody .apThRes').textContent");
  assert(/1 Mose|Genesis/.test(res),'Treffer in Genesis');
  await js("[...document.querySelectorAll('#apBody .apThRes [data-th-ref]')].find(a=>a.dataset.thBook==='Genesis'&&a.dataset.thRef==='28:11').click()");
  await waitFor("/\\b28\\b/.test(document.querySelector('#rSection').selectedOptions[0]?.textContent||'')&&document.querySelectorAll('#rOut .w.ref-mark').length>=2",'Sprung nach Gen 28 mit Markierung');
- await js("document.querySelector('#refMarkStatus button').click()");
+ await js("document.querySelector('#refMarkStatus .rmClear').click()");
  console.log('Electron: Dinge im Überblick und Kategoriesuche bestanden.');
 };

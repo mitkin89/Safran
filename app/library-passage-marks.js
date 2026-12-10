@@ -5,7 +5,13 @@ function create({root,getKey}){
   let state=null,frame=0;
   const bar=document.createElement('div');bar.id='passageMarkStatus';bar.hidden=true;
   const text=document.createElement('span');text.setAttribute('role','status');
-  const close=document.createElement('button');close.type='button';close.textContent='✕';close.setAttribute('aria-label',I18N.t('Wortmarkierungen entfernen'));close.onclick=()=>clear();bar.append(text,close);document.body.appendChild(bar);
+  const close=document.createElement('button');close.type='button';close.textContent='✕';close.setAttribute('aria-label',I18N.t('Wortmarkierungen entfernen'));close.onclick=()=>clear();
+  // ▲▼: von Vers zu Vers mit markierten Wörtern
+  let pos=-1;const rows=()=>[...root.querySelectorAll('.row[data-l]')].filter(r=>r.querySelector('[data-passage-mark]'));
+  const go=k=>{const rs=rows();if(!rs.length)return;pos=((k%rs.length)+rs.length)%rs.length;const r=rs[pos];r.scrollIntoView({block:'center',behavior:'auto'});r.classList.add('flash');setTimeout(()=>r.classList.remove('flash'),900);nav.textContent=(pos+1)+'/'+rs.length;};
+  const mk=(t,title,cls,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.title=title;b.className=cls;b.onclick=fn;return b;};
+  const nav=document.createElement('span');nav.className='pmCnt';
+  bar.append(text,mk('▲',I18N.t('Vorheriger Vers'),'pmPrev',()=>go(pos<0?-1:pos-1)),nav,mk('▼',I18N.t('Nächster Vers'),'pmNext',()=>go(pos+1)),close);document.body.appendChild(bar);
   function sync(){frame=0;
     if(state&&state.key!==getKey())state=null;
     root.querySelectorAll('[data-passage-mark]').forEach(w=>delete w.dataset.passageMark);
@@ -33,7 +39,7 @@ function create({root,getKey}){
   }
   const schedule=()=>{if(!frame)frame=requestAnimationFrame(sync);};
   function clear(){state=null;sync();}
-  function set(value){state={...value,ids:new Set(value.ids),verses:new Set(value.verses)};sync();}
+  function set(value){state={...value,ids:new Set(value.ids),verses:new Set(value.verses)};pos=-1;nav.textContent='';sync();}
   new MutationObserver(schedule).observe(root,{childList:true,subtree:true});
   window.addEventListener('resize',schedule);
   return {set,clear,sync,snapshot:()=>state&&{mode:state.mode,scope:state.scope,key:state.key}};

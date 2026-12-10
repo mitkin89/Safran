@@ -57,7 +57,8 @@ module.exports=async({win,js,waitFor,book})=>{
  await js("document.querySelector('#rSection').dispatchEvent(new Event('change',{bubbles:true}))");
  await waitFor("document.querySelector('#rOut .w[data-passage-mark=rare]')",'Markierungen nach erneutem Zeilenaufbau');
  assert.equal(await js("[...document.querySelectorAll('#rOut .w[data-passage-mark]')].map(w=>w.dataset.l).join('|')"),marksBefore,'Gleiche Markierungen nach neuem Layout');
- await js("document.querySelector('#passageMarkStatus button').click()");
+ await js("document.querySelector('#passageMarkStatus .pmNext').click()");await waitFor("/^1\\/\\d+/.test(document.querySelector('#passageMarkStatus .pmCnt').textContent)",'▼ springt zum ersten markierten Vers');
+ await js("document.querySelector('#passageMarkStatus button:last-child').click()");
  assert(await js("!document.querySelector('#rOut [data-passage-mark]')&&document.querySelector('#passageMarkStatus').hidden"),'Markierungen jederzeit ausschaltbar');
  await js("document.querySelector('#apBody [data-scope=c] .apSeg [data-seg=lead]').click()");
  assert(await js("document.querySelector('#rOut .w[data-passage-mark=lead]')&&!document.querySelector('#rOut .w[data-passage-mark=rare]')"),'Häufigkeitsmarkierung eigener Modus');

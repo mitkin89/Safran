@@ -4058,7 +4058,7 @@
         const items = [...by.values()].sort((a, b) => b.vs.size - a.vs.size || Math.min(...a.vs) - Math.min(...b.vs)).map(e => {
           const f = T.p[e.i][0].find(x => x[2] === e.strong) || T.p[e.i][0][0], who = PS.labels(e.i, f[0]).map(x => x[0]).join(' · ');
           const key = PS.lemmaKey(f[2], f[0], f[3]), lg = key && L[key] && I18N.lang === 'de' ? PS.cleanGloss(L[key][2]) : '', de = PS.deOk(lg, f[1]) ? lg : f[1];
-          const chip = `<button type="button" class="apChip" data-ps-strong="${e.strong}" title="${esc([who, f[1] !== de ? f[1] : '', I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen')].filter(Boolean).join(' · '))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(de)}${whole && e.vs.size > 1 ? ` <small class="muted">×${e.vs.size}</small>` : ''}</button>`;
+          const chip = `<button type="button" class="apChip" data-ps-strong="${e.strong}"${key ? ` data-ps-lemma="${esc(key)}"` : ''} title="${esc([who, f[1] !== de ? f[1] : '', I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen')].filter(Boolean).join(' · '))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(de)}${whole && e.vs.size > 1 ? ` <small class="muted">×${e.vs.size}</small>` : ''}</button>`;
           const card = key ? `<button type="button" class="apPsCard" data-ps-key="${esc(key)}" title="${esc(I18N.t('Wortkarte mit Verwandten und Stellen öffnen'))}">📇</button>` : '';
           return whole ? chip : `<div class="apPsRow">${chip}<small class="muted">${esc(who)}</small>${card}</div>`;
         });
@@ -4067,7 +4067,7 @@
         const psStrong = new Set([...by.values()].map(e => String(e.strong))), plHe = new Set((mapUI.MP?.cur || []).map(c => apCons(apPlaceHe(c.i))));
         const peoples = D ? TH.overview(D, chap, whole ? null : v).peoples.filter(x => { const k = x.key && L[x.key]; return !psStrong.has(String(parseInt(x.strong, 10))) && !(k && plHe.has(apCons(k[0]))); }) : [];
         const pchips = peoples.map(x => { const l = L[x.key] || [], gl = I18N.lang === 'de' && l[2] ? PS.cleanGloss(l[2]) : l[1] || '';
-          return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(x.pos))}" data-th-title="${esc((l[0] || '') + ' ' + gl)}" title="${esc('SDBH: ' + TH.name(x.code).de + ' · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${x.pos.length > 1 ? ` <small class="muted">×${x.pos.length}</small>` : ''}</button>`; });
+          return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(x.pos))}" data-th-key="${esc(x.key || '')}" data-th-title="${esc((l[0] || '') + ' ' + gl)}" title="${esc('SDBH: ' + TH.name(x.code).de + ' · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${x.pos.length > 1 ? ` <small class="muted">×${x.pos.length}</small>` : ''}</button>`; });
         const html = (whole ? (items.length ? `<div class="apChips">${items.join('')}</div>` : '') : items.join(''))
           + (pchips.length ? `<div class="apThGrid"><span class="apThG muted">${esc(I18N.t('Völker'))}</span><div class="apThChips">${pchips.join('')}</div></div>` : '')
           + (items.length || pchips.length ? `<p class="apSrcLine muted">STEPBible TIPNR · DAHPN${pchips.length ? ' · SDBH/MACULA' : ''}</p>` : '');
@@ -4085,7 +4085,7 @@
         let n = 0;
         const html = `<div class="apThGrid">` + o.groups.map(g => `<button type="button" class="apThG apThSearch" data-th-code="grp:${g.id}" title="${esc(I18N.t('Alle Stellen dieser Gruppe im Tanach'))}">${esc(I18N.t(g.label))}</button><div class="apThChips">`
           + g.items.map(it => { n++; const l = LEM[it.key] || [], gl = (I18N.lang === 'de' && l[2]) || l[1] || '';
-            return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-th-title="${esc((l[0] || '') + (gl ? ' ' + gl : ''))}" title="${esc(TH.name(it.code).de + ' (SDBH: ' + TH.name(it.code).en + ') · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>').join('') + '</div>';
+            return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-th-key="${esc(it.key || '')}" data-th-grp="${g.id}" data-th-title="${esc((l[0] || '') + (gl ? ' ' + gl : ''))}" title="${esc(TH.name(it.code).de + ' (SDBH: ' + TH.name(it.code).en + ') · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>').join('') + '</div>';
         const pick = `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Feinere Kategorie im Tanach suchen …'))}</option>${TH.codes().filter(c => !c.startsWith('003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select></div>`;
         const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie im Tanach'))} · SDBH/MACULA Hebrew</p>`;
         apSet('things', n, n ? pick + html + src : ''); apRestore();
@@ -4142,6 +4142,19 @@
     const d = b === 'legends' ? $('#lkBody > details.lkLeg') : want ? $$('#lkBody > details[data-c]').find(x => want.includes(x.dataset.c)) : $$('#lkBody > details[data-c]').find(x => ![].concat(...Object.values(AP_LKCATS), 'commentary').includes(x.dataset.c));
     if (d) { d.open = true; requestAnimationFrame(() => d.scrollIntoView({ block: 'start' })); }
   }
+  // Aktionen für die Markierungsleiste: Wortkarte des Lemmas; Nachschlagewerk zur Sache (Pflanzen: Löw, Gegenstände/Stoffe/Bauten/Nahrung: Krauss), sonst Wörterbuch
+  const apActCard = key => key ? [{ label: I18N.t('Wortkarte'), title: I18N.t('Wortkarte öffnen'), run: () => { apRemember(); wordCardsUI.openForms(key, { lemma: key }, 'card'); } }] : [];
+  function apActDict(key, grp) {
+    const he = key && (window.OSHB_LEMMAS || {})[key]?.[0]; if (!he) return [];
+    const want = grp === 'plants' ? 'Löw' : ['objects', 'stuff', 'buildings', 'food'].includes(grp) ? 'Krauss' : null, d = want && linksUI.localDictFor(want);
+    return d ? [{ label: d.name.split(/[,(]/)[0].trim(), title: d.name, run: () => openDict(he, { id: d.id, name: d.name }) }] : [{ label: I18N.t('Wörterbuch'), title: I18N.t('Im Wörterbuch nachschlagen'), run: () => openDict(he) }];
+  }
+  // Stellen eines Kartenorts im Kapitel: SDBH-Ortsnamen, deren Lemma (Konsonanten) zum hebräischen Namen des Ortes passt
+  async function apPlacePositions(i) {
+    const TH = window.LibraryThings, D = TH && await TH.load(view.group.title).catch(() => null); if (!D) return [];
+    const he = apCons(apPlaceHe(i)), L = window.OSHB_LEMMAS || {}; if (!he) return [];
+    return TH.overview(D, apChap(view.sections[view.idx]), null).places.filter(x => L[x.key] && apCons(L[x.key][0]) === he).flatMap(x => x.pos);
+  }
   function apPlace(i) { // Karte öffnen, die Orte des Verses hervorheben und den angeklickten wählen
     const v = AP.whole ? null : linksUI.verseOf(cmtRow); if (!mapUI.BM) return;
     if ($('#mapPanel').hidden) mapUI.mapOpen();
@@ -4190,7 +4203,9 @@
     const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition
     const av = e.target.closest('.anV'); if (av) { anetUI.gotoVerse(av.dataset.v, () => { AP.whole = false; }); return; } // ANET-Fach: Versnummer -> Vers wählen
     const de = e.target.closest('.apDE'); if (de) { openDict(de.dataset.q, de.dataset.did ? { id: de.dataset.did, name: de.dataset.dn || '' } : null); return; } // im Wörterbuch des angeklickten Fachs (sonst gewinnt Levy mit demselben Stichwort)
-    const thp = e.target.closest('[data-th-pos]'); if (thp) { refShared().markList(view.group.title, apChap(view.sections[view.idx]), thp.dataset.thTitle, JSON.parse(thp.dataset.thPos).map(([v, i]) => [v, i, 'n'])); return; }
+    // Klick: markieren und zur ersten Stelle springen; ⇧-Klick: zur Markierung hinzufügen; Aktionen (Wortkarte, Wörterbuch, Karte) in der Leiste unten
+    const thp = e.target.closest('[data-th-pos]'); if (thp) { const key = thp.dataset.thKey;
+      refShared().markList(view.group.title, apChap(view.sections[view.idx]), thp.dataset.thTitle, JSON.parse(thp.dataset.thPos).map(([v, i]) => [v, i, 'n']), { add: e.shiftKey, jump: true, actions: [...apActCard(key), ...apActDict(key, thp.dataset.thGrp)] }); return; }
     const ths = e.target.closest('.apThSearch'); if (ths) { apThingsSearch(ths.closest('.apC'), ths.dataset.thCode); return; }
     const thb = e.target.closest('.apThBack'); if (thb) { apRender(); return; }
     const thr = e.target.closest('[data-th-ref]'); if (thr) { e.preventDefault(); const [book, cv] = [thr.dataset.thBook, thr.dataset.thRef]; const ok = await jumpTo(book + ' ' + cv); if (ok !== false) { const chap = cv.split(':')[0], list = await window.LibraryThings.positions(book, chap, thr.dataset.thCode, thr.dataset.thStrong); refShared().markList(book, chap, window.LibraryThings.name(thr.dataset.thCode).de, list); } return; }
@@ -4198,10 +4213,14 @@
     const psm = e.target.closest('[data-ps-strong]'); if (psm && window.LibraryReferents) { // Person: alle Erwähnungen im Kapitel markieren (Bezüge aus MACULA)
       const book = view.group.title, ch = apChap(view.sections[view.idx]), R = window.LibraryReferents, D = await R.load(book);
       const g = D && R.groupForStrong(D, ch, psm.dataset.psStrong);
-      if (g != null) refShared().mark(book, ch, g);
+      if (g != null) refShared().mark(book, ch, g, { add: e.shiftKey, jump: true, actions: apActCard(psm.dataset.psLemma) });
       return;
     }
-    const pl = e.target.closest('[data-place]'); if (pl) { apPlace(+pl.dataset.place); return; }
+    const pl = e.target.closest('[data-place]'); if (pl) { // Ort: Erwähnungen im Kapitel markieren (SDBH-Namen), „Karte“ in der Leiste; ohne Treffer gleich die Karte
+      const i = +pl.dataset.place, pos = await apPlacePositions(i);
+      if (!pos.length) { apPlace(i); return; }
+      refShared().markList(view.group.title, apChap(view.sections[view.idx]), pl.textContent.trim(), pos.map(([v, k]) => [v, k, 'n']), { add: e.shiftKey, jump: true, actions: [{ label: '🗺 ' + I18N.t('Karte'), title: I18N.t('Auf der Karte zeigen'), run: () => apPlace(i) }] });
+      return; }
     const tp = e.target.closest('[data-slug]'); if (tp) { outlineUI.openTopic(tp.dataset.slug, false); return; }
     const nt = e.target.closest('.apNote'); if (nt) { const n = notesUI.notesAll.find(x => x.id === nt.dataset.id); if (n) notesUI.openNoteDlg(n, { canDelete: true }); return; }
     const a = e.target.closest('a[data-ref]');

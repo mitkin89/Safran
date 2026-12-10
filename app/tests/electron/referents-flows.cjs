@@ -18,7 +18,7 @@ module.exports=async({js,waitFor,book})=>{
  assert(marked.some(x=>x==='46:n'),'der Haufen selbst (31,46) markiert: '+marked);
  assert(marked.some(x=>x==='47:p'),'„ihn“ in 31,47 als Verweis markiert');
  // Markierung bleibt beim Neuaufbau, verschwindet mit ✕
- await js("document.querySelector('#refMarkStatus button').click()");
+ await js("document.querySelector('#refMarkStatus .rmClear').click()");
  await waitFor("document.querySelector('#refMarkStatus').hidden&&!document.querySelector('#rOut .w.ref-mark')",'Markierung entfernt');
  console.log('Electron: Bezüge (MACULA) im Wort-Popup und Markierung im Kapitel bestanden.');
 };

@@ -49,6 +49,26 @@ module.exports=async({js,waitFor,book})=>{
  assert(/Laban/.test(ps)&&/Jacob|Jakob|Israel/.test(ps)&&/Rachel|Rahel/.test(ps),'Personen in Gen 31: '+ps.slice(0,200));
  await js("[...document.querySelectorAll('#apBody .apBox[data-b=persons] [data-ps-strong]')].find(b=>b.dataset.psStrong==='3290').click()");
  await waitFor("!document.querySelector('#refMarkStatus').hidden&&document.querySelectorAll('#rOut .w.ref-mark').length>30",'Jakob im Kapitel markiert');
- await js("document.querySelector('#refMarkStatus button').click()");
+ // Leiste: Vers 1/n mit ▲▼, Aktion „Wortkarte“; ⇧-Klick fügt Laban in zweiter Farbe hinzu, „nur gemeinsame“ beschränkt auf Verse mit beiden
+ await waitFor("/^1\\/\\d+/.test(document.querySelector('#refMarkStatus .rmCnt')?.textContent||'')",'erste Stelle angesprungen');
+ assert(await js("!!document.querySelector('#refMarkStatus .rmAct')"),'Aktion Wortkarte in der Leiste');
+ const n1=await js("+document.querySelector('#refMarkStatus .rmCnt').textContent.split('/')[1].split(' ')[0]");
+ await js("document.querySelector('#refMarkStatus .rmNext').click()");
+ await waitFor("/^2\\//.test(document.querySelector('#refMarkStatus .rmCnt').textContent)",'nächster Vers');
+ await js("{const b=[...document.querySelectorAll('#apBody .apBox[data-b=persons] [data-ps-strong]')].find(b=>/Laban/.test(b.textContent));b.dispatchEvent(new MouseEvent('click',{bubbles:true,shiftKey:true}))}");
+ await waitFor("document.querySelectorAll('#refMarkStatus .rmE').length===2&&document.querySelector('#rOut .w.ref-mark[data-ref-slot=\"1\"]')",'zweiter Eintrag in eigener Farbe');
+ await js("document.querySelector('#refMarkStatus .rmBoth').click()");
+ await waitFor("document.querySelector('#refMarkStatus .rmBoth').getAttribute('aria-pressed')==='true'",'nur gemeinsame Verse');
+ const nb=await js("+(document.querySelector('#refMarkStatus .rmCnt').textContent.match(/(\\d+) Vers/)||[0,0])[1]");
+ assert(nb>0&&nb<n1,'gemeinsame Verse '+nb+' < '+n1);
+ await js("document.querySelector('#refMarkStatus .rmAct').click()");
+ await waitFor("/לבן|לָבָן/.test(document.querySelector('#fmHead .fmLem')?.textContent||'')",'Wortkarte aus der Leiste');
+ // Ort: markiert seine Erwähnungen, „Karte“ in der Leiste zeigt ihn auf der Karte
+ console.log('PL',await js("[...document.querySelectorAll('#apBody [data-place]')].map(b=>b.textContent.trim()).join(' | ')"));
+ await js("[...document.querySelectorAll('#apBody [data-place]')].find(b=>/Gilead|גלעד/.test(b.textContent)).click()");
+ await waitFor("document.querySelectorAll('#refMarkStatus .rmE').length===1&&/Gilead|גלעד/.test(document.querySelector('#refMarkStatus .rmE').textContent)&&document.querySelectorAll('#rOut .w.ref-mark').length>=2",'Gilead markiert');
+ await js("[...document.querySelectorAll('#refMarkStatus .rmAct')].find(b=>/Karte|Map/.test(b.textContent)).click()");
+ await waitFor("!document.querySelector('#mapPanel').hidden",'Karte aus der Leiste');
+ await js("document.querySelector('#refMarkStatus .rmClear').click()");
  console.log('Electron: Personen (TIPNR) in der Wortkarte bestanden.');
 };

@@ -622,6 +622,19 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #refMarkStatus{position:fixed;bottom:12px;z-index:25;max-width:min(600px,85vw);display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-inline-start:4px solid var(--accent);border-radius:8px;padding:6px 10px;font-size:12px;box-shadow:0 2px 12px #0003}
 #refMarkStatus[hidden]{display:none}
 #refMarkStatus button{padding:1px 6px;font:inherit}
+#refMarkStatus{max-width:min(860px,92vw);flex-wrap:wrap}
+#refMarkStatus .rmNames{display:inline-flex;gap:6px;flex-wrap:wrap}
+#refMarkStatus .rmE{display:inline-flex;align-items:center;gap:2px;padding:0 6px;border-radius:10px;background:var(--rm-c);font-weight:600}
+#refMarkStatus .rmDrop{border:0;background:none;padding:0 2px}
+#refMarkStatus .rmCnt{color:var(--muted);font-variant-numeric:tabular-nums}
+#refMarkStatus .rmBoth[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 18%,transparent)}
+#refMarkStatus .rmAct{border-color:var(--accent)}
+/* Farben je Eintrag (bis zu drei): erster wie bisher die Akzentfarbe, dann Orange und Grün */
+#refMarkStatus .rmE[data-slot="0"],#rOut .w.ref-mark[data-ref-slot="0"]{--rm-c:color-mix(in srgb,var(--accent) 28%,transparent)}
+#refMarkStatus .rmE[data-slot="1"],#rOut .w.ref-mark[data-ref-slot="1"]{--rm-c:color-mix(in srgb,#e8913a 34%,transparent)}
+#refMarkStatus .rmE[data-slot="2"],#rOut .w.ref-mark[data-ref-slot="2"]{--rm-c:color-mix(in srgb,#4fb36b 32%,transparent)}
+#rOut .w.ref-mark[data-ref-slot]{background:var(--rm-c)}
+#rOut .w.ref-mark[data-ref-slot][data-ref-kind="p"],#rOut .w.ref-mark[data-ref-slot][data-ref-kind="s"]{background:color-mix(in srgb,var(--rm-c) 60%,transparent)}
 #wpop .refSec .refLine { margin: 2px 0; }
 #wpop .refSec .refMarkBtn { margin-inline-start: 4px; font-size: 12px; }
 .macula-roles h4 { margin: 0 0 4px; }
@@ -3793,3 +3806,4 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #apBody .apThMore { font: inherit; font-size: 12px; border: 0; background: none; color: var(--muted); cursor: pointer; }
 #apBody .apThSel2 { margin: 8px 0 2px; }
 #apBody .apThHint { font-size: 12px; }
+#passageMarkStatus .pmCnt{color:var(--muted);font-variant-numeric:tabular-nums}
