@@ -41,11 +41,10 @@ module.exports = function ({out, add, root}) {
       const loc = out.places.push([wi, [c], String(h + 1)]) - 1;
       unit.forEach((w, token) => {
         words++;
-        if (!Array.isArray(w)) return;
-        const found = [...new Map(w[3].map(a => parsed[a[0]]).filter(Boolean).map(a => [JSON.stringify(a), a])).values()];
-        if (!found.length) return;
+        const form = tokens[token].replace(/^[^\u05d0-\u05ea]+|[^\u05d0-\u05ea'׳"״]+$/g, '') || tokens[token];
+        const found = Array.isArray(w) ? [...new Map(w[3].map(a => parsed[a[0]]).filter(Boolean).map(a => [JSON.stringify(a), a])).values()] : [];
+        if (!found.length) { if (/[\u05d0-\u05ea]/.test(form)) (out.gaps[loc] ||= []).push(token, form); return; } // context only
         indexed++;
-        const form = tokens[token].replace(/^[^א-ת]+|[^א-ת'׳"״]+$/g, '') || tokens[token];
         for (const a of found) add('hebrew', a.lemma, form, a.f, loc, token, found.length > 1 ? 'candidate' : 'source');
       });
     }));

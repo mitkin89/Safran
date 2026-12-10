@@ -3835,3 +3835,6 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 .tosefta-dictionaries button:hover { text-decoration: underline; }
 .tosefta-elsewhere ul { padding-inline-start: 1.2em; }
 .tosefta-elsewhere li a { display: inline; margin: 0; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcCorpusRef .wcCx { display: flex; flex-direction: column; gap: 1px; margin: 2px 0 8px; padding-inline-start: 8px; border-inline-start: 2px solid var(--line); font-size: 13px; color: var(--muted); }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcCorpusRef .wcCx mark { background: color-mix(in srgb, var(--accent) 25%, transparent); color: var(--fg, inherit); border-radius: 3px; padding: 0 2px; }
+:is(#wcBody,#fmBody,#fmCorpusBody) .wcCorpusRef .wcCxHe { font-size: 15px; }

@@ -146,3 +146,11 @@ test('Vienna Tosefta words carry Maʾagarim lemmas at their halakha and open the
  const first=rows.flatMap(r=>r.hits.map(h=>({...h,form:r.form,f:r.features}))).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===0&&h.label==='1'&&h.id.endsWith(':1'));
  assert.equal(first.form,'קורין');assert.deepEqual(JSON.parse(JSON.stringify(first.f)),{lemma:['קרא'],pos:['Verb'],stem:['Qal'],tense:['Partizip aktiv']});
 });
+
+test('context lines include words without a lemma and work for the Tosefta',()=>{
+ const rows=model.extra('ארץ',false);
+ const m=model.unique(model.filter(rows,'Mishnah',{})).find(h=>h.title==='Mishnah Berakhot'&&h.path[0]===0&&h.label==='5'&&h.token===30);
+ assert(model.mishnahContext(m,0).he.some(x=>x.t==="מצרִ'"));
+ const t=model.unique(model.filter(rows,'Tosefta',{})).find(h=>h.title==='Tosefta Berakhot (Lieberman)'&&h.path[0]===2&&h.label==='15'&&h.token===2);
+ assert.equal(model.mishnahContext(t,0).he.map(x=>x.t).join(' '),'העומדים בחוצה לארץ מכוונין את לבם כנגד');
+});

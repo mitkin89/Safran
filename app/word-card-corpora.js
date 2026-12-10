@@ -21,6 +21,7 @@ function create(D,{GM,Forms,Morph}){
      const loc=packed[i],token=packed[i+1],[work,path,label]=D.places[loc];
      const [title,version,rel,corpus]=D.works[work];
      const hit={id:'x'+loc+':'+token,loc,title,version,rel,corpus,path,label,n:1,targetForms:[form],field:D.field?.[loc]};
+     if(corpus==='Tosefta')hit.token=token;
      if(corpus==='Mishnah'){
       const translations=D.mishnah?.translations[loc];
       hit.token=token;
@@ -107,12 +108,13 @@ function create(D,{GM,Forms,Morph}){
  // Kontext eines Mischna-Belegs: die Handschriftformen ±W Wörter um das Wort und die Wiedergaben dieser Wörter
  // (in der Reihenfolge des hebräischen Satzes, gleiche Wiedergaben hintereinander nur einmal). Der Index Ort → Formen
  // wird beim ersten Aufruf einmal aus dem Lemma-Verzeichnis aufgebaut.
- let mishnahForms=null;
+ let mishnahForms=null;const CONTEXT=new Set(['Mishnah','Tosefta']);
  function mishnahContext(hit,edition,W=4){
   if(hit?.loc==null||hit.token==null)return null;
   if(!mishnahForms){mishnahForms=new Map();
-   for(const rows of Object.values(D.hebrew))for(const [form,,packed] of rows)for(let i=0;i<packed.length;i+=2){const loc=packed[i];if(D.works[D.places[loc][0]][3]!=='Mishnah')continue;
-    let a=mishnahForms.get(loc);if(!a)mishnahForms.set(loc,a=[]);a[packed[i+1]]=form;}}
+   for(const rows of Object.values(D.hebrew))for(const [form,,packed] of rows)for(let i=0;i<packed.length;i+=2){const loc=packed[i];if(!CONTEXT.has(D.works[D.places[loc][0]][3]))continue;
+    let a=mishnahForms.get(loc);if(!a)mishnahForms.set(loc,a=[]);a[packed[i+1]]=form;}
+   for(const [loc,gaps] of Object.entries(D.gaps||{})){let a=mishnahForms.get(+loc);if(!a)mishnahForms.set(+loc,a=[]);for(let i=0;i<gaps.length;i+=2)if(!a[gaps[i]])a[gaps[i]]=gaps[i+1];}}
   const forms=mishnahForms.get(hit.loc)||[],tr=D.mishnah?.translations[hit.loc]||[],n=Math.max(forms.length,tr.length/2),a=Math.max(0,hit.token-W),b=Math.min(n,hit.token+W+1);
   const he=[];for(let t=a;t<b;t++)if(forms[t])he.push({t:forms[t],on:t===hit.token});
   const de=[];let last=-1;for(let t=a;t<b;t++){const k=tr[t*2+edition];if(!k||k===last)continue;const x=D.mishnah.text[k];last=k;if(x)de.push({t:edition===1?recase(x):x,on:t===hit.token});}

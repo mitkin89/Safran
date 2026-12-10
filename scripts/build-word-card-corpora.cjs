@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const root=path.resolve(__dirname,'../app'),GC=require('../app/greek-corpus'),MM=require('../app/mishnah-morph'),crypto=require('node:crypto');
 const load=file=>{const c={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),c);return Object.values(c.window)[0];};
 const manual=load('greek-corpus-manual.js'),manifest=require('../app/bundled/manifest.json').items;
-const out={works:[],places:[],greek:{},hebrew:{},coverage:{}};
+const out={works:[],places:[],greek:{},hebrew:{},coverage:{},gaps:{}};
 function add(lang,lemma,form,morph,loc,token,status,root){
  const lex=out[lang][lemma]||(out[lang][lemma]=new Map()),key=JSON.stringify([form,morph,status,root]);
  if(!lex.has(key))lex.set(key,root?[form,morph,[],status,root]:[form,morph,[],status]);lex.get(key)[2].push(loc,token);
@@ -54,7 +54,7 @@ for(const [title,item] of Object.entries(catalog)){
       const w=tokens[token],index=offsets.get(w.start+'|'+w.end);
       const de=translations.get(ref+'|'+index);
       translated.push(textId(de?.hoffmann),textId(de?.goldschmidt));
-      const form=D.forms[id],seen=new Set();
+      const form=D.forms[id],seen=new Set();let indexed=false;
       for(const analysis of form.analyses){
         const lemma=MM.headLemma(analysis),parts=analysis.morph.slice(1).split('/');
         const head=parts.find(p=>/^[NVA]/.test(p))||parts.find(p=>/^[PD]/.test(p))||parts[0];
@@ -63,8 +63,10 @@ for(const [title,item] of Object.entries(catalog)){
         if(seen.has(key))continue;
         seen.add(key);
         if(root){const heads=details.roots[root]||=new Set();heads.add(lemma);}
-        add('hebrew',lemma,form.word,morph,loc,token,form.status==='reviewed'?'reviewed':'candidate',root);
+        add('hebrew',lemma,form.word,morph,loc,token,form.status==='reviewed'?'reviewed':'candidate',root);indexed=true;
       }
+      // Words without a lemma still belong in the context line of a neighbouring occurrence.
+      if(!indexed&&form?.word)(out.gaps[loc]||=[]).push(token,form.word);
     });
     if(translated.some(Boolean))details.translations[loc]=translated;
   }));

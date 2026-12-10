@@ -116,5 +116,7 @@ window.MishnahWordCard = (() => {
   editions.forEach((name,i)=>sections.push(name,lines(state.api.mishnahRenderings(state.hits,i).map(([label,hits])=>[label,hits.length]))));
   return sections.join('\n');
  }
- return {overview,copyText};
+ // Kontext unter einem Beleg der Stellenlisten (Mischna mit beiden Ausgaben, Tosefta nur hebräisch)
+ function refContext(state,hit,esc){return hit?.token!=null&&ctxOn()?context(state,hit,hit.corpus==='Mishnah'?[0,1]:[0],esc):'';}
+ return {overview,copyText,refContext};
 })();
