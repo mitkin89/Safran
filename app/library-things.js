@@ -110,7 +110,20 @@ window.LibraryThings = (() => {
     const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i])) && (!strong || list[list.length - 1] === strong)) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
     return out;
   }
+  // Kategorien eines Wortes (OSHB-Schlüssel „5158 a“, „929“) nach domains/lexicon.js: häufigste zuerst, weitere ab einem Fünftel der Belege
+  const loadLexicon = () => window.SDBH_LEXICON ? Promise.resolve(window.SDBH_LEXICON) : (loading.get('lexicon') || (loading.set('lexicon', window.loadScript('domains/lexicon.js', () => window.SDBH_LEXICON).then(() => window.SDBH_LEXICON || null, () => null)), loading.get('lexicon')));
+  async function categoriesOf(lemma) {
+    const m = /^(\d+)\s*([a-z]?)$/.exec(String(lemma || '').trim()); if (!m) return [];
+    const [L] = await Promise.all([loadLexicon(), loadLabels()]); if (!L) return [];
+    const n = m[1].padStart(4, '0'), list = L[n + m[2]] || (!m[2] && L[n + 'a']) || L[n] || [];
+    const total = list.reduce((s, x) => s + x[1], 0), de = !!window.I18N && window.I18N.lang === 'de', t = x => window.I18N ? window.I18N.t(x) : x;
+    return list.filter(([, c], i) => i === 0 || c * 5 >= total).slice(0, 3).map(([code, count]) => {
+      let k = code; while (de && k.length > 3 && !DE[k]) k = k.slice(0, -3);
+      const fine = de ? DE[k] : name(code).en, g = group(code), top = g ? t(g[1]) : t(DE[code.slice(0, 6)] || '');
+      return { code, n: count, total, top, fine: fine === top ? '' : fine, en: name(code).en };
+    });
+  }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
-  return { load, loadLabels, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
+  return { load, loadLabels, categoriesOf, name, inChapter, overview, finest, search, positions, lemmaKey, codes, BOOKS, DE, GROUPS };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryThings;

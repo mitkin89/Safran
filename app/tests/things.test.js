@@ -44,3 +44,12 @@ test('Überblick Gen 41: Obergruppen, jedes Wort einmal, Namen getrennt, Homonym
   assert(o.peoples.some(x => de(x) === 'Hebräer') && o.places.some(x => /Nil/.test(de(x))), 'Völker und Ortsnamen getrennt');
   assert(!all.some(x => x.code.startsWith('003')), 'keine Namen unter „Dinge“');
 });
+test('Wortkarte: Kategorie eines Wortes nach Strong (נַחַל Land und Natur › Geländeformen; אֶרֶץ Land)', async () => {
+  const nahal = await TH.categoriesOf('5158 a');
+  assert.equal(nahal[0].top, 'Land und Natur'); assert.equal(nahal[0].fine, 'Geländeformen');
+  const eretz = await TH.categoriesOf('776');
+  assert.equal(eretz.length, 1); assert.equal(eretz[0].fine, 'Land');
+  const elohim = await TH.categoriesOf('430');
+  assert.equal(elohim[0].top, 'Wesen'); assert.equal(elohim[0].fine, 'Gottheiten');
+  assert.deepEqual(await TH.categoriesOf('xyz'), []);
+});

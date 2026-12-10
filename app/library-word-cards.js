@@ -279,6 +279,11 @@ window.LibraryWordCards = (() => {
     host.$('#fmHead .fmGloss')?.insertAdjacentHTML('afterend',fmHomonyms(D,lemma,mdl.members));
     const cur = info && info.m ? window.Forms.analyze(info.word, info.m, info.l) : null;
     host.$('#fmHead').insertAdjacentHTML('beforeend', `${lem ? `<span class="fmBtns"><button class="wdict" type="button" data-q="${host.esc(lem[0])}">Im Wörterbuch nachschlagen</button><button class="wsearch" type="button" data-q="${host.esc(lem[0])}" title="${host.esc(I18N.t('Öffnet die Suche mit diesem Wort in der ganzen Bibliothek'))}">${host.esc(I18N.t('In der Bibliothek suchen'))}</button></span>` : ''}<span class="fmCnt"${family ? '' : ` title="${host.esc(I18N.t('Strong-Nummer: Nummer des Eintrags in Strongs Konkordanz, die übliche Zählung hebräischer Wörter'))}"`}>${!family && wcPos(lemma) ? `<b class="fmPos">${host.esc(wcPos(lemma))}</b> · ` : ''}${host.esc(family ? I18N.t('{} Belege im Tanach · {} Lemmata', wcNum(mdl.total), wcNum(mdl.members.length)) : (window.Forms.topForms(mdl, 0).kinds > 1 ? I18N.t('{} Belege im Tanach · {} verschiedene Formen · Strong {}', wcNum(mdl.total), wcNum(window.Forms.topForms(mdl, 0).kinds), lemma) : I18N.t('{} Belege im Tanach · Strong {}', wcNum(mdl.total), lemma)))}</span>`);
+    if (!family && window.LibraryThings) window.LibraryThings.categoriesOf(lemma).then(cats => { // SDBH-Kategorie neben der Wortart
+      const cnt = host.$('#fmHead .fmCnt'); if (token !== wcToken || !cats.length || !cnt || cnt.querySelector('.fmCat')) return;
+      const html = cats.map(c => `<span class="fmCat" title="${host.esc('SDBH: ' + c.en + ' · ' + I18N.t('{} von {} Belegen', wcNum(c.n), wcNum(c.total)))}">${host.esc(c.top)}${c.fine ? ' › ' + host.esc(c.fine) : ''}</span>`).join(' / ');
+      const pos = cnt.querySelector('.fmPos'); if (pos) pos.insertAdjacentHTML('afterend', ' · ' + html); else cnt.insertAdjacentHTML('afterbegin', html + ' · ');
+    }).catch(() => {});
     const ST = await loadStems(); if (token !== wcToken) return;
     const gloss = (sk, id = lemma) => { const g = ST && ST[id] && ST[id][sk]; return g ? { text: I18N.lang === 'de' ? g[0] : g[1], u: !!g[2] } : null; };
     body.innerHTML = window.Forms.render(mdl, { esc: host.esc, t: s => I18N.t(s), current: family && cur ? { ...cur, lemma } : cur, gloss, lemmaLabel: wcLemmaLabel });
