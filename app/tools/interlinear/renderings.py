@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wortkarte: Wie gibt eine wortgenau zugeordnete Übersetzung (interlin/<Buch>.js: Zunz, Breuer, Philippson, Herxheimer, Goldschmidt, Hirsch, Julius Hirsch, Mendelssohn) ein hebräisches Lemma wieder?
+"""Wortkarte: Wie gibt eine wortgenau zugeordnete Übersetzung (interlin/<Buch>.js: Zunz, Breuer, Philippson, Herxheimer, Goldschmidt, Hirsch, Julius Hirsch, Mendelssohn; dazu englisch JPS 1985 aus jps-il/<Buch>.js, siehe renderings_en.py) ein hebräisches Lemma wieder?
 Je Vorkommen des Lemmas im Westminster-Text werden die deutschen Segmente gesammelt, die diesem Wort zugeordnet sind
 (nur Segmente, deren einziges Inhaltswort dieses Wort ist; את zählt nicht als Inhaltswort). Der Text wird bereinigt
 (Satzzeichen, „und“ und Artikel am Anfang weg, klein geschrieben) und nach einem einfachen Wortstamm gruppiert
@@ -151,109 +151,118 @@ def b36(n):
     while True:
         n, r = divmod(n, 36); o = d[r] + o
         if not n: return o
-out = {}
 NAMESET = set(); NAMEC = {}  # Eigennamen (deutsche Form -> [bei Namen, bei anderen Wörtern]); bei Nicht-Namen gelten sie als Zuordnungsfehler
-for NAMES in (None, True):
- if NAMES: NAMESET = {f for f, (a, b) in NAMEC.items() if a >= 3 and a > 4 * b}
- for tr, books in IL.items():
-    if tr == 'Umschrift': continue  # Aussprache, keine Übersetzung: keine Übersetzungsstatistik
-    acc = {}  # Lemma -> Stamm -> [Anzahl, {Form: n}, [Stellen]]
-    pacc = {}  # Lemma -> (Schlüssel, Form) -> [Anzahl, {Wiedergabe: [n, {Bindewort: n}, Stamm]}, {Stamm: n}, {Lemma davor: [n, {Wiedergabe: n}, {Wort: n}]}]
-    for book, verses in books.items():
-        if book not in BOOKS: continue
-        bi = BOOKS.index(book)
-        f = glob.glob(os.path.join(R, 'bundled', 'own', book, 'he', 'Westminster*'))
-        if not f: continue
-        he = json.load(open(f[0], encoding='utf8'))['text']
-        for k, segs in verses.items():
-            c, v = map(int, k.split(':'))
-            if c > len(he) or v > len(he[c - 1]): continue
-            ws = re.findall(r'<span class="w" data-l="([^"]*)" data-m="([^"]*)"', he[c - 1][v - 1])
-            lems = [next((x.strip() for x in l.split('/') if re.search(r'\d', x)), '') for l, m in ws]
-            per = {}
-            if NAMES is None:  # erster Durchlauf sammelt nur Eigennamen (und die klein geschriebenen Wörter)
-                for idx, t in segs:
-                    LOWER.update(x for x in re.findall(r'[^\W\d_]+', t) if x == x.lower())
-                    if len(idx) == 1 and 1 <= idx[0] <= len(ws) and t[:1].isupper():
-                        c = NAMEC.setdefault(clean(t), [0, 0]); c['Np' not in mcode(*ws[idx[0] - 1])] += 1
-                continue
-            perk = {}; fks = FK.get(book, {}).get(k, [])
-            for sk, (idx, t) in enumerate(segs):
-                cidx = [i for i in idx if 1 <= i <= len(lems) and lems[i - 1] and lems[i - 1] not in FUNC]
-                if len(cidx) != 1: continue
-                per.setdefault(cidx[0], []).append(t); perk.setdefault(cidx[0], []).append((sk, t))
-            for i, ts in per.items():
-                form = clean(' '.join(ts))
-                if not form: continue
-                if form in NAMESET and 'Np' not in ws[i - 1][1]:
-                    continue  # Eigenname bei einem Nicht-Namen: Zuordnungsfehler
-                pos = mcode(*ws[i - 1])[1]
-                cw = content(form, pos)
-                if not cw or (pos in 'VN' and all(w in JUNK for w in form.lower().split())):
-                    continue  # nur Partikeln („Und“)
-                key = ' '.join(stem(w) for w in cw)
-                e = acc.setdefault(lems[i - 1], {}).setdefault(key, [0, {}, {}, {}, key, {}])
-                e[0] += 1; fl = form.lower() if not form[:1].isupper() or len(form.split()) > 1 else form
-                e[1][fl] = e[1].get(fl, 0) + 1
-                tt = ' '.join(cw); tt = tt if not form[:1].isupper() or len(cw) > 1 or cw[0] != form.lower() else form
-                e[3][tt] = e[3].get(tt, 0) + 1
-                e[2].setdefault(mcode(*ws[i - 1]), []).append(bi * 1000000 + c * 1000 + v)
-                fc = e[5].setdefault(mcode(*ws[i - 1]), {}); fc[fl] = fc.get(fl, 0) + 1  # häufigste Form je Bestimmung (Paradigmen: „er ging aus“ statt „ausgehen“)
-                # Paradigma: Wiedergabe an der Stelle genau dieser Form (Schlüssel und Form wie in der Formentabelle)
-                fk = fks[i - 1].split('|') if len(fks) == len(ws) else None
-                cj, core = para(perk[i], pos)
-                if fk and fk[0] and core:
-                    pe = pacc.setdefault(lems[i - 1], {}).setdefault((fk[0], fk[1]), [0, {}, {}, {}])
-                    pe[0] += 1
-                    ce = pe[1].setdefault(core, [0, {}, key]); ce[0] += 1; ce[1][cj] = ce[1].get(cj, 0) + 1
-                    pe[2][key] = pe[2].get(key, 0) + 1
-                    if i >= 2 and lems[i - 2]:
-                        pv = pe[3].setdefault(lems[i - 2], [0, {}, {}]); pv[0] += 1; pv[1][core] = pv[1].get(core, 0) + 1
-                        hw = fks[i - 2].split('|')[2]; pv[2][hw] = pv[2].get(hw, 0) + 1
-    res = {}
-    for lem, groups in acc.items():
-        gs = sorted(groups.values(), key=lambda g: -g[0])
-        labels, cells = [], []
-        for gi, g in enumerate(gs):
-            # Überschrift: Infinitiv (Stamm + -en), wenn die Gruppe ein Verb ist und die Form vorkommt; sonst die häufigste Grundform
-            k = g[4]; low = sum(n for t, n in g[3].items() if t == t.lower())
-            mx = max(g[3].values()); inf = [t for t in g[3] if t == t.lower() and ' ' not in t and stem(t) == k and re.search(r'(en|ern|eln)$', t) and g[3][t] * 20 >= mx]
-            verb = low * 2 > g[0] and ' ' not in k and (inf or any(re.search(r'(te|ten|test|tet|t)$', t) for t in g[3] if t == t.lower()))
-            # Präteritum statt Infinitiv („setzten“, wenn auch „setze“/„setzt“ belegt ist) -> setzen
-            inf = [t[:-3] + ('n' if t[:-3].endswith(('er', 'el')) else 'en') if t.endswith('ten') and not t.endswith('eten') and t[:-3] + 'e' in g[3] and len(t) >= 7 else t for t in inf]
-            if inf and verb: title = min(inf, key=lambda t: (len(t), -g[3].get(t, 0)))
-            elif verb:  # schwaches Verb ohne Infinitiv-Beleg: zugesagt -> zusagen, antwortete -> antworten
-                t0 = max(g[3], key=lambda t: g[3][t]); b0 = re.sub(r'(eten|ete|et|ten|te|t)$', '', t0); title = b0 + ('n' if b0.endswith(('er', 'el')) else 'en')
-                if not title.endswith(('en', 'ern', 'eln')) or len(title) < 4: title = t0
-            else:
-                mx = max(g[3].values()); same = [t for t in g[3] if ' ' not in t and t == t.lower() and stem(t) == k and g[3][t] * 5 >= mx]  # Adjektive: gut statt guten
-                title = min(same, key=lambda t: (len(t), -g[3][t])) if same and low * 2 > g[0] else max(g[3], key=lambda t: (g[3][t], -len(t)))
-            labels.append([title] + [[f, n] for f, n in sorted(g[1].items(), key=lambda x: -x[1])[:8]])
-            for code, refs in sorted(g[2].items()):
-                refs = sorted(refs); prev = 0; enc = []
-                for r in refs: enc.append(b36(r - prev)); prev = r
-                fc = g[5].get(code, {}); cells.append([gi, code, len(refs), '.'.join(enc), max(fc, key=lambda f: (fc[f], -len(f))) if fc else ''])
-        gix = {g[4]: gi for gi, g in enumerate(gs)}
-        P = {}
-        for (fkey, raw), (n, cores, gn, prev) in sorted(pacc.get(lem, {}).items()):
-            top = sorted(cores.items(), key=lambda x: (-x[1][0], x[0]))
-            cj = lambda v: [x for x in [max(v[1].items(), key=lambda y: (y[1], y[0] != ''))] if x[0]]  # häufigstes Bindewort; fehlt, wenn meist keines steht
-            row = [n, len(cores), [[c, v[0], gix[v[2]]] + [y for x in cj(v) for y in x] for c, v in top[:6]]]
-            if len(cores) > 6: row.append([[gix[g], m] for g, m in sorted(gn.items(), key=lambda x: (-x[1], gix[x[0]]))[:4]])  # sonst aus den Wiedergaben zu zählen
-            # Kollokation: ein Wort davor überwiegt (mindestens die Hälfte der Stellen) und die Wiedergabe hängt daran –
-            # die dort häufigste Wiedergabe ist sonst deutlich seltener (כֹּה אָמַר „spricht“ 94 %, sonst 33 %)
-            if n >= 10 and prev and fkey[1] == 'V':  # nur Verben: bei Nomen hinge daran bloß der Kasus (אֱלֹהֵי אֲבוֹתֵיהֶם „ihrer Väter“)
-                pl, (pn, pc, pw) = max(prev.items(), key=lambda x: (x[1][0], x[0]))
-                if pn * 2 >= n and n - pn >= 5:
-                    cin, nin = max(pc.items(), key=lambda x: (x[1], x[0]))
-                    rest = {c: v[0] - pc.get(c, 0) for c, v in cores.items() if v[0] - pc.get(c, 0) > 0}
-                    if nin >= 5 and nin / pn - rest.get(cin, 0) / (n - pn) >= 0.3:
-                        if len(row) == 3: row.append(0)
-                        row.append([max(pw.items(), key=lambda x: (x[1], x[0]))[0], pn, [cin, nin], [[c, m] for c, m in sorted(rest.items(), key=lambda x: (-x[1], x[0]))[:2]]])
-            if n == 1: row = row[2][0][:1] + row[2][0][2:4]  # Einzelbeleg: [Wiedergabe, Gruppe, Bindewort?]
-            P.setdefault(fkey, {})[raw] = row
-        res[lem] = [labels, cells, P]
-    out[tr] = res
+def group_title(g):  # Überschrift einer Gruppe (Deutsch: Infinitiv bei Verben)
+    # Überschrift: Infinitiv (Stamm + -en), wenn die Gruppe ein Verb ist und die Form vorkommt; sonst die häufigste Grundform
+    k = g[4]; low = sum(n for t, n in g[3].items() if t == t.lower())
+    mx = max(g[3].values()); inf = [t for t in g[3] if t == t.lower() and ' ' not in t and stem(t) == k and re.search(r'(en|ern|eln)$', t) and g[3][t] * 20 >= mx]
+    verb = low * 2 > g[0] and ' ' not in k and (inf or any(re.search(r'(te|ten|test|tet|t)$', t) for t in g[3] if t == t.lower()))
+    # Präteritum statt Infinitiv („setzten“, wenn auch „setze“/„setzt“ belegt ist) -> setzen
+    inf = [t[:-3] + ('n' if t[:-3].endswith(('er', 'el')) else 'en') if t.endswith('ten') and not t.endswith('eten') and t[:-3] + 'e' in g[3] and len(t) >= 7 else t for t in inf]
+    if inf and verb: title = min(inf, key=lambda t: (len(t), -g[3].get(t, 0)))
+    elif verb:  # schwaches Verb ohne Infinitiv-Beleg: zugesagt -> zusagen, antwortete -> antworten
+        t0 = max(g[3], key=lambda t: g[3][t]); b0 = re.sub(r'(eten|ete|et|ten|te|t)$', '', t0); title = b0 + ('n' if b0.endswith(('er', 'el')) else 'en')
+        if not title.endswith(('en', 'ern', 'eln')) or len(title) < 4: title = t0
+    else:
+        mx = max(g[3].values()); same = [t for t in g[3] if ' ' not in t and t == t.lower() and stem(t) == k and g[3][t] * 5 >= mx]  # Adjektive: gut statt guten
+        title = min(same, key=lambda t: (len(t), -g[3][t])) if same and low * 2 > g[0] else max(g[3], key=lambda t: (g[3][t], -len(t)))
+    return title
+def build(IL_SEL):  # zwei Durchläufe (Eigennamen sammeln, dann zählen) über die gewählten Übersetzungen
+    global NAMESET
+    out = {}
+    for NAMES in (None, True):
+     if NAMES: NAMESET = {f for f, (a, b) in NAMEC.items() if a >= 3 and a > 4 * b}
+     for tr, books in IL_SEL.items():
+        if tr == 'Umschrift': continue  # Aussprache, keine Übersetzung: keine Übersetzungsstatistik
+        acc = {}  # Lemma -> Stamm -> [Anzahl, {Form: n}, [Stellen]]
+        pacc = {}  # Lemma -> (Schlüssel, Form) -> [Anzahl, {Wiedergabe: [n, {Bindewort: n}, Stamm]}, {Stamm: n}, {Lemma davor: [n, {Wiedergabe: n}, {Wort: n}]}]
+        for book, verses in books.items():
+            if book not in BOOKS: continue
+            bi = BOOKS.index(book)
+            f = glob.glob(os.path.join(R, 'bundled', 'own', book, 'he', 'Westminster*'))
+            if not f: continue
+            he = json.load(open(f[0], encoding='utf8'))['text']
+            for k, segs in verses.items():
+                c, v = map(int, k.split(':'))
+                if c > len(he) or v > len(he[c - 1]): continue
+                ws = re.findall(r'<span class="w" data-l="([^"]*)" data-m="([^"]*)"', he[c - 1][v - 1])
+                lems = [next((x.strip() for x in l.split('/') if re.search(r'\d', x)), '') for l, m in ws]
+                per = {}
+                if NAMES is None:  # erster Durchlauf sammelt nur Eigennamen (und die klein geschriebenen Wörter)
+                    for idx, t in segs:
+                        LOWER.update(x for x in re.findall(r'[^\W\d_]+', t) if x == x.lower())
+                        if len(idx) == 1 and 1 <= idx[0] <= len(ws) and t[:1].isupper():
+                            c = NAMEC.setdefault(clean(t), [0, 0]); c['Np' not in mcode(*ws[idx[0] - 1])] += 1
+                    continue
+                perk = {}; fks = FK.get(book, {}).get(k, [])
+                for sk, (idx, t) in enumerate(segs):
+                    cidx = [i for i in idx if 1 <= i <= len(lems) and lems[i - 1] and lems[i - 1] not in FUNC]
+                    if len(cidx) != 1: continue
+                    per.setdefault(cidx[0], []).append(t); perk.setdefault(cidx[0], []).append((sk, t))
+                for i, ts in per.items():
+                    form = clean(' '.join(ts))
+                    if not form: continue
+                    if form in NAMESET and 'Np' not in ws[i - 1][1]:
+                        continue  # Eigenname bei einem Nicht-Namen: Zuordnungsfehler
+                    pos = mcode(*ws[i - 1])[1]
+                    cw = content(form, pos)
+                    if not cw or (pos in 'VN' and all(w in JUNK for w in form.lower().split())):
+                        continue  # nur Partikeln („Und“)
+                    key = ' '.join(stem(w) for w in cw)
+                    e = acc.setdefault(lems[i - 1], {}).setdefault(key, [0, {}, {}, {}, key, {}])
+                    e[0] += 1; fl = form.lower() if not form[:1].isupper() or len(form.split()) > 1 else form
+                    e[1][fl] = e[1].get(fl, 0) + 1
+                    tt = ' '.join(cw); tt = tt if not form[:1].isupper() or len(cw) > 1 or cw[0] != form.lower() else form
+                    e[3][tt] = e[3].get(tt, 0) + 1
+                    e[2].setdefault(mcode(*ws[i - 1]), []).append(bi * 1000000 + c * 1000 + v)
+                    fc = e[5].setdefault(mcode(*ws[i - 1]), {}); fc[fl] = fc.get(fl, 0) + 1  # häufigste Form je Bestimmung (Paradigmen: „er ging aus“ statt „ausgehen“)
+                    # Paradigma: Wiedergabe an der Stelle genau dieser Form (Schlüssel und Form wie in der Formentabelle)
+                    fk = fks[i - 1].split('|') if len(fks) == len(ws) else None
+                    cj, core = para(perk[i], pos)
+                    if fk and fk[0] and core:
+                        pe = pacc.setdefault(lems[i - 1], {}).setdefault((fk[0], fk[1]), [0, {}, {}, {}])
+                        pe[0] += 1
+                        ce = pe[1].setdefault(core, [0, {}, key]); ce[0] += 1; ce[1][cj] = ce[1].get(cj, 0) + 1
+                        pe[2][key] = pe[2].get(key, 0) + 1
+                        if i >= 2 and lems[i - 2]:
+                            pv = pe[3].setdefault(lems[i - 2], [0, {}, {}]); pv[0] += 1; pv[1][core] = pv[1].get(core, 0) + 1
+                            hw = fks[i - 2].split('|')[2]; pv[2][hw] = pv[2].get(hw, 0) + 1
+        res = {}
+        for lem, groups in acc.items():
+            gs = sorted(groups.values(), key=lambda g: -g[0])
+            labels, cells = [], []
+            for gi, g in enumerate(gs):
+                title = group_title(g)
+                labels.append([title] + [[f, n] for f, n in sorted(g[1].items(), key=lambda x: -x[1])[:8]])
+                for code, refs in sorted(g[2].items()):
+                    refs = sorted(refs); prev = 0; enc = []
+                    for r in refs: enc.append(b36(r - prev)); prev = r
+                    fc = g[5].get(code, {}); cells.append([gi, code, len(refs), '.'.join(enc), max(fc, key=lambda f: (fc[f], -len(f))) if fc else ''])
+            gix = {g[4]: gi for gi, g in enumerate(gs)}
+            P = {}
+            for (fkey, raw), (n, cores, gn, prev) in sorted(pacc.get(lem, {}).items()):
+                top = sorted(cores.items(), key=lambda x: (-x[1][0], x[0]))
+                cj = lambda v: [x for x in [max(v[1].items(), key=lambda y: (y[1], y[0] != ''))] if x[0]]  # häufigstes Bindewort; fehlt, wenn meist keines steht
+                row = [n, len(cores), [[c, v[0], gix[v[2]]] + [y for x in cj(v) for y in x] for c, v in top[:6]]]
+                if len(cores) > 6: row.append([[gix[g], m] for g, m in sorted(gn.items(), key=lambda x: (-x[1], gix[x[0]]))[:4]])  # sonst aus den Wiedergaben zu zählen
+                # Kollokation: ein Wort davor überwiegt (mindestens die Hälfte der Stellen) und die Wiedergabe hängt daran –
+                # die dort häufigste Wiedergabe ist sonst deutlich seltener (כֹּה אָמַר „spricht“ 94 %, sonst 33 %)
+                if n >= 10 and prev and fkey[1] == 'V':  # nur Verben: bei Nomen hinge daran bloß der Kasus (אֱלֹהֵי אֲבוֹתֵיהֶם „ihrer Väter“)
+                    pl, (pn, pc, pw) = max(prev.items(), key=lambda x: (x[1][0], x[0]))
+                    if pn * 2 >= n and n - pn >= 5:
+                        cin, nin = max(pc.items(), key=lambda x: (x[1], x[0]))
+                        rest = {c: v[0] - pc.get(c, 0) for c, v in cores.items() if v[0] - pc.get(c, 0) > 0}
+                        if nin >= 5 and nin / pn - rest.get(cin, 0) / (n - pn) >= 0.3:
+                            if len(row) == 3: row.append(0)
+                            row.append([max(pw.items(), key=lambda x: (x[1], x[0]))[0], pn, [cin, nin], [[c, m] for c, m in sorted(rest.items(), key=lambda x: (-x[1], x[0]))[:2]]])
+                if n == 1: row = row[2][0][:1] + row[2][0][2:4]  # Einzelbeleg: [Wiedergabe, Gruppe, Bindewort?]
+                P.setdefault(fkey, {})[raw] = row
+            res[lem] = [labels, cells, P]
+        out[tr] = res
+    return out
+out = build(IL)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'renderings_en.py'), encoding='utf8').read())  # Englisch (JPS 1985): eigene Regeln, eigene Durchläufe
+out.update(run_en())
 p = os.path.join(R, 'interlin-ren.js')
 open(p, 'w', encoding='utf8').write('// Wortkarte: Wiedergabe hebräischer Lemmata in den wortgenau zugeordneten Übersetzungen (interlin.js) – erzeugt von tools/interlinear/renderings.py\n'
                                     '// Format: {books, tr: {Übersetzung: {Lemma: [[Grundform, [Form, Anzahl] …] je Gruppe …], [[Gruppe, Bestimmung (OSHB-Code des Hauptworts), Anzahl, Stellen, häufigste Form bei dieser Bestimmung] …], Paradigma]}}}; Stellen: Buch*1000000+Kapitel*1000+Vers als Differenzen (Basis 36)\n'

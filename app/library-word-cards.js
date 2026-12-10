@@ -786,11 +786,11 @@ window.LibraryWordCards = (() => {
     return all;
   })().catch(() => { ilRenP = null; return null; }));
   const WC_TR_DE = new Set(['Mendelssohn', 'BuberRosenzweig', 'Zunz', 'Breuer', 'Philippson', 'Herxheimer', 'Goldschmidt', 'Hirsch', 'JuliusHirsch', 'Wolf']);
-  const WC_TR_LABEL = { Mendelssohn: 'Mendelssohn (1815)', Wolf: 'Wolf', BuberRosenzweig: 'Buber/Rosenzweig', Zunz: 'Zunz (1838)', Breuer: 'Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt (1921)', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Aquila:'Aquila', Symmachus:'Symmachus', Theodotion:'Theodotion', O: 'Onkelos', PJ: 'Pseudo-Jonathan', N: 'Neofiti 1', Q: 'Qumran-Rollen', Samaritan: 'Samaritanus', Peshitta: 'Peschitta' };
+  const WC_TR_LABEL = { JPS1985: 'JPS (1985)', Mendelssohn: 'Mendelssohn (1815)', Wolf: 'Wolf', BuberRosenzweig: 'Buber/Rosenzweig', Zunz: 'Zunz (1838)', Breuer: 'Breuer', Philippson: 'Philippson', Herxheimer: 'Herxheimer', Goldschmidt: 'Goldschmidt (1921)', Hirsch: 'S. R. Hirsch', JuliusHirsch: 'Julius Hirsch', LXX: 'Septuaginta', Aquila:'Aquila', Symmachus:'Symmachus', Theodotion:'Theodotion', O: 'Onkelos', PJ: 'Pseudo-Jonathan', N: 'Neofiti 1', Q: 'Qumran-Rollen', Samaritan: 'Samaritanus', Peshitta: 'Peschitta' };
   // Porträt im Quell-Chip (wie in der Interlinear-Auswahl): Schlüssel der Fassung -> Name in portraits/index.js; fehlt das Bild, bleibt der Chip ohne
   // Vers-Vorschau in der Wortkarte: Text aus der dort gewählten Fassung (Tabelle: „Übersetzung unter den Formen“, Überblick: Quell-Chip der Übersetzungsstatistik);
   // der Versionstitel wird wie in der Interlinear-Ansicht über IL_VT erkannt. „aus“ oder keine Auswahl: wie überall (null)
-  const WC_TR_VT = { O: host.IL_VT.Onkelos, PJ: host.IL_VT['Pseudo-Jonathan'], N: host.IL_VT.Neofiti, LXX: /^Septuaginta \(CATSS(?:, Judges A \(Codex Alexandrinus\))?\)$/, Q: /^Qumran-Rollen \(ETCBC DSS\)/, Peshitta:/^ETCBC Peshitta/, Samaritan:/^Samaritanischer Pentateuch/ };
+  const WC_TR_VT = { JPS1985: /^Tanakh:? The Holy Scriptures,? published by JPS/, O: host.IL_VT.Onkelos, PJ: host.IL_VT['Pseudo-Jonathan'], N: host.IL_VT.Neofiti, LXX: /^Septuaginta \(CATSS(?:, Judges A \(Codex Alexandrinus\))?\)$/, Q: /^Qumran-Rollen \(ETCBC DSS\)/, Peshitta:/^ETCBC Peshitta/, Samaritan:/^Samaritanischer Pentateuch/ };
   function wcDefaultSource(keys){const title=host.getBibleTranslation?.()||'';return keys.find(k=>(host.IL_VT[k]||WC_TR_VT[k])?.test(title))||keys[0];}
   const RTL = l => l === 'arc' || l === 'he' || l === 'syr';
   function wcHovPick(a) {
@@ -843,7 +843,7 @@ window.LibraryWordCards = (() => {
   async function wcTrSources(lemma) {
     const [IR, LR, TR, QR, WR, HR] = await Promise.all([loadIlRen(), loadLxxRen(), loadTgRen(), loadQRen(), loadWitnessRen(), loadHexRen()]);
     const src = {};
-    if (IR) for (const [tr, M] of Object.entries(IR.tr)) { const x = M[lemma]; if (!x) continue; src[tr] = { lang: 'de', labels: x[0].map(f => ({ forms: f })), cells: x[1].map(([g, code, n, refs, f]) => ({ g, code, n, refs, f })), para: x[2] || {} }; }
+    if (IR) for (const [tr, M] of Object.entries(IR.tr)) { const x = M[lemma]; if (!x) continue; src[tr] = { lang: tr === 'JPS1985' ? 'en' : 'de', labels: x[0].map(f => ({ forms: f })), cells: x[1].map(([g, code, n, refs, f]) => ({ g, code, n, refs, f })), para: x[2] || {} }; }
     const lx = LR && LR[lemma];
     if (lx) { // Wortgruppen aus Inhaltswort + Funktionswort (z. B. „σκότος αὐτός“) zählen als das Inhaltswort; die Originalformen bleiben je Beleg erhalten
       const FN = new Set(['αὐτός', 'ὁ', 'καί', 'σύ', 'ἐγώ', 'οὗτος', 'ἐν', 'ἐκ', 'εἰς', 'πρός', 'ἐπί', 'ὅς', 'μή', 'οὐ', 'δέ', 'γάρ', 'ἐάν', 'ὅτι', 'ἵνα', 'ἄν', 'τε']);
@@ -1041,8 +1041,8 @@ window.LibraryWordCards = (() => {
   // Vorkommen des Lemmas in einem Vers mit dem deutschen Segment der Fassung (nur Segmente, die diesem Wort allein zugeordnet sind – wie in der Zählung)
   function wcTrOcc(tr, ref, lemma) {
     const IL = window.INTERLIN, ws = wcVerseWords.get(ref) || [], m = /^(.*) (\d+:\d+)$/.exec(ref);
-    if (!WC_TR_DE.has(tr)) return ws.map((w, k) => ({ i: k + 1, he: w.he, code: w.code, de: '', cl: '' })).filter((w, k) => ws[k].lem === lemma); // Septuaginta/Targum: nur die hebräische Form, die Wiedergabe ist die Zeile selbst
-    const segs = m && IL && IL[tr] && IL[tr][m[1]] && IL[tr][m[1]][m[2]]; if (!segs || !ws.length) return [];
+    if (!WC_TR_DE.has(tr) && !(tr === 'JPS1985' && window.JPS_INTERLINEAR?.[m?.[1]])) return ws.map((w, k) => ({ i: k + 1, he: w.he, code: w.code, de: '', cl: '' })).filter((w, k) => ws[k].lem === lemma); // Septuaginta/Targum: nur die hebräische Form, die Wiedergabe ist die Zeile selbst
+    const segs = tr === 'JPS1985' ? (window.JPS_INTERLINEAR[m[1]][m[2]] || []).filter(x => x[0]?.length) : m && IL && IL[tr] && IL[tr][m[1]] && IL[tr][m[1]][m[2]]; if (!segs || !ws.length) return [];
     const per = new Map();
     segs.forEach(([idx, t], k) => { const c = idx.filter(i => i >= 1 && i <= ws.length && ws[i - 1].lem && ws[i - 1].lem !== '853'); if (c.length === 1) (per.get(c[0]) || per.set(c[0], []).get(c[0])).push([k, t]); });
     const out = [];
@@ -1065,7 +1065,7 @@ window.LibraryWordCards = (() => {
   function wcSameHtml(S,D){
     if(S.same==null)return '';
     const label=D.labels[+S.same]?.forms[0];if(!label)return '';
-    const matches=D.lang==='de' ? window.RenderingSearch.find(S.IR,S.cur,label) : window.RenderingSearch.findAncient({LXX:window.LXX_REN,targum:window.TARGUM_REN,witness:window.WITNESS_REN,hexapla:window.HEXAPLA_WORD_INDEX},S.cur,D.labels[+S.same]);
+    const matches=D.lang==='de'||D.lang==='en' ? window.RenderingSearch.find(S.IR,S.cur,label) : window.RenderingSearch.findAncient({LXX:window.LXX_REN,targum:window.TARGUM_REN,witness:window.WITNESS_REN,hexapla:window.HEXAPLA_WORD_INDEX},S.cur,D.labels[+S.same]);
     const LEM=window.OSHB_LEMMAS||{};
     const t=(s,...a)=>host.esc(I18N.t(s,...a));
     return `<section class="wcSame"><h5>${t('Gleiche Wiedergabe')}: <bdi lang="${D.lang}" dir="${RTL(D.lang)?'rtl':'ltr'}">${host.esc(label)}</bdi> · ${t(WC_TR_LABEL[S.cur])}<button type="button" class="wcSameClose" aria-label="${t('Schließen')}">✕</button></h5>
