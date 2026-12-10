@@ -300,7 +300,7 @@ window.LibraryWordCards = (() => {
         };
         render();
         sec.addEventListener('click', e => {
-          const m = e.target.closest('[data-pl]'); if (m) { window.__mapQGo(+m.dataset.pl); return; }
+          const m = e.target.closest('[data-pl]'); if (m) { (window.__mapShowPlace || window.__mapQGo)(+m.dataset.pl); return; }
           const all = e.target.closest('.evall[data-refs]'); if (all) { e.preventDefault(); host.jumpTo(all.dataset.refs, false); return; }
           const ev = e.target.closest('.olr.ev[data-ref]'); if (ev) host.jumpTo(ev.dataset.ref, false);
         });

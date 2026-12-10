@@ -25,6 +25,13 @@ module.exports=async({js,waitFor,book})=>{
  // Ort in der Nähe: Karte zeigt ihn
  await js("document.querySelector('#wcBody .plSec .plNb').click()");
  await waitFor("!document.querySelector('#mapPanel').hidden&&window.__MP.sel>=0",'Karte mit Nachbarort');
+ // Karte offen, aber hinter dem Reiter der Wortkarte: „Auf der Karte zeigen“ holt sie nach vorn
+ await js("document.querySelector('#dockTabs [data-panel=forms]').click()");
+ await waitFor("document.querySelector('#dockTabs [data-panel=forms]').getAttribute('aria-selected')==='true'&&document.querySelector('#wcBody .plSec .plMap')",'Wortkarte wieder vorn');
+ await js("window.__MP.sel=-1;document.querySelector('#wcBody .plSec .plMap').click()");
+ await waitFor("document.querySelector('#dockTabs [data-panel=map]').getAttribute('aria-selected')==='true'&&!document.querySelector('#mapPanel').hidden&&window.__MP.sel>=0",'Karte vorn mit dem Ort');
+ await js("document.querySelector('#dockTabs [data-panel=forms]').click()");
+ await waitFor("document.querySelector('#fmHead .wsearch')",'Wortkarte für die Suche');
  // „Im Tanach suchen“ öffnet die Suche
  await js("document.querySelector('#fmHead .wsearch').click()");
  await waitFor("document.querySelector('#sq').value==='יריחו'",'Suche geöffnet');
