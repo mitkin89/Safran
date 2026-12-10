@@ -421,7 +421,7 @@ function jalkut(text, matches) {
 const TRJ = { pea: 'Peah', peah: 'Peah', demai: 'Demai', kilajim: 'Kilayim', kil: 'Kilayim', schebiith: 'Sheviit', schebi: 'Sheviit', terumoth: 'Terumot', terum: 'Terumot', ter: 'Terumot',
   maaseroth: 'Maasrot', maas: 'Maasrot', maasersch: 'Maaser Sheni', maaserscheni: 'Maaser Sheni', challa: 'Challah', orla: 'Orlah', bikkurim: 'Bikkurim', bikk: 'Bikkurim',
   schekalim: 'Shekalim', schekal: 'Shekalim', schek: 'Shekalim', schebuoth: 'Shevuot', schebu: 'Shevuot', moedkatan: 'Moed Katan', moedkat: 'Moed Katan', mk: 'Moed Katan' };
-const YERG_RE = /(?<![\p{L}\d])j\.\s?((?:[A-ZÄÖÜ][a-zäöüâêôû]*\.?\s?){1,2}?)\s*(?:(\d{1,2})\s*,\s*(\d{1,2})(?![\d])(?=(?:\s*\(\s*(\d{1,2})\s*([a-d])\b)?)|(\d{1,2})\s?([a-d])(?:\s?([a-d]))?)(?![\p{L}\d])/gu;
+const YERG_RE = /(?<![\p{L}\d])(?:j|[Jj]er)\.\s?((?:[A-ZÄÖÜ][a-zäöüâêôû]*\.?\s?){1,2}?)\s*(?:(\d{1,2})\s*,\s*(\d{1,2})(?![\d])(?=(?:\s*\(\s*(\d{1,2})\s*([a-d])\b)?)|(\d{1,2})\s?([a-d])(?:\s?([a-d]))?)(?![\p{L}\d])/gu;
 function yerGerman(text, matches) {
   let m; YERG_RE.lastIndex = 0;
   while ((m = YERG_RE.exec(text))) {

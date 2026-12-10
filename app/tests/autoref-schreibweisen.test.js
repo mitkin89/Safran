@@ -50,6 +50,7 @@ test('Jalkut Schimoni nach Remes, mit Prüfung des Remes-Bereichs; Blattangaben 
 
 test('Bacher, Agada der Tannaiten: Jeruschalmi nach Blatt, Sifrê nach §, Aboth di R. Nathan, Tosefta Kelim, Amoräer-Kürzel', () => {
   assert.deepEqual(refs('j. Sota 19 a oben'), ['Jerusalem Talmud Sotah 3:4:6']);
+  assert.deepEqual(refs('Jer. Sukka 54 c oben'), ['Jerusalem Talmud Sukkah 4:3:3']);
   assert.deepEqual(refs('j. Chag. 77 c'), ['Jerusalem Talmud Chagigah 2:1:10']);
   assert.deepEqual(refs('j. Nedarim 5, 7 (39 b)'), ['Jerusalem Talmud Nedarim 5:7']);
   assert.deepEqual(refs('b. Joma 66 b'), ['Yoma 66b']);
