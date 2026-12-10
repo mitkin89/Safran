@@ -17,7 +17,7 @@ def main():
     manifest_path = ROOT / 'bundled/manifest.json'
     manifest = json.loads(manifest_path.read_text())
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--seder', choices=('Zeraim', 'Moed', 'Nezikin', 'Kodashim'), default='Zeraim')
+    parser.add_argument('--seder', choices=('Zeraim', 'Moed', 'Nezikin', 'Kodashim', 'Tahorot'), default='Zeraim')
     seder = parser.parse_args().seder
     titles = {entry['title'] for entry in manifest['items']
               if entry.get('categories', [])[:2] == ['Mishnah', 'Seder ' + seder]}
@@ -36,6 +36,13 @@ def main():
             {'ven': VT, 'context': 0, 'commentary': 0})
         with urllib.request.urlopen(url, timeout=60) as response:
             data = json.load(response)
+        if not data.get('versionTitle') and data.get('text') == []:
+            versions_url = base + 'versions/' + urllib.parse.quote(title.replace(' ', '_'))
+            with urllib.request.urlopen(versions_url, timeout=60) as response:
+                versions = json.load(response)
+            if isinstance(versions, list) and versions and all(v['versionTitle'] != VT for v in versions):
+                print(title, 'edition unavailable:', versions_url, flush=True)
+                continue
         if data.get('versionTitle') != VT or data.get('license') != 'Public Domain':
             raise ValueError('Unexpected edition or license: ' + title)
         text = data['text']

@@ -1,0 +1,1611 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "66fc814ae010490e3834fcd09920e9788ffd38554cc0fdbc85921fec57cffb72",
+      "germanMainTextSha256": "d3b18ff1496825cfe8ff11ab812e6db27f7b09e276724bfe609d01e8410785c5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SITZEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND EIN BEINER",
+          "he": [
+            1
+          ],
+          "note": "Der deutsche Haupttext hat BEINER für die mit הטהור bezeichnete reine Person; der Wortlaut bleibt am Beleg sichtbar."
+        },
+        {
+          "de": "AUF EINEM SCHIFFE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEM FLOSSE,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REITEN SIE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINEM TIERE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            11,
+            12,
+            13
+          ],
+          "note": "אף על פי ist die feste Einräumungsformel „obwohl“."
+        },
+        {
+          "de": "IHRE KLEIDER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINANDER",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Reziprozität des Berührens wird im Deutschen eigens ausgedrückt."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BERÜHREN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SITZEN SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINEM BRETTE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINER BANK,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DEM SEITENBRETTE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "BETTES",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINER STANGE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WIPPEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die Fassung eröffnet die nächste Alternative durch „oder“."
+        },
+        {
+          "de": "STIEGEN SIE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUF EINEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SCHWACHEN",
+          "he": [
+            37,
+            38
+          ],
+          "note": "שכוחו רע „dessen Kraft schwach ist“ wird im Deutschen zum Adjektiv."
+        },
+        {
+          "de": "BAUM,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SCHWACHEN",
+          "he": [
+            40,
+            41
+          ],
+          "note": "Der hebräische Relativsatz über die geringe Tragkraft wird zu einem Adjektiv."
+        },
+        {
+          "de": "ZWEIG",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "STARKEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "BAUMES,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "MIT EINEM NAGEL",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "BEFESTIGTE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ÄGYPTISCHE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "LEITER,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EINE RAMPE,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "EINEN BALKEN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "EINE TÜR,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DIE NICHT",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "MIT LEHM",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "BEFESTIGT SIND,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 60,
+          "note": "Kopula, Subjekt und Anschluss des deutschen Urteils."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 61,
+          "note": "Goldschmidt formuliert den nächsten Standpunkt präpositional."
+        },
+        {
+          "de": "R.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            63
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "גבי bezeichnet die Oberseite, die bei „auf einem Tiere“ vorausgesetzt bleibt."
+        },
+        {
+          "he": [
+            24,
+            26,
+            30,
+            50,
+            52,
+            54
+          ],
+          "reason": "Die auf vorigen Satzgliedern beruhenden Präpositionen werden in der deutschen Aufzählung nicht durchgehend wiederholt."
+        },
+        {
+          "he": [
+            32,
+            46,
+            56
+          ],
+          "reason": "בזמן „zu der Zeit, wenn“ wird im Deutschen zum Relativ- bzw. Attributsatz ohne eigene Zeitangabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4e32691bd29f3692a8b52d240440d79ec860f1c101509164dfd68712af0ceead",
+      "germanMainTextSha256": "2b12269218b5180d89403dae5265cfd3351c53e8121d8310c7b9401588a3b8f2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "[AUCH]",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der Zusatz in Klammern führt den nächsten Anwendungsfall ein."
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[ZUSAMMEN]",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Fassung macht die gemeinsame Tätigkeit ausdrücklich."
+        },
+        {
+          "de": "EINE TÜR",
+          "he": [],
+          "displayAt": 0,
+          "note": "Das Objekt ist durch מגיפין „schließen“ vorausgesetzt."
+        },
+        {
+          "de": "ZUMACHEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÖFFNEN;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER EINE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZUMACHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND DER ANDERE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ÖFFNEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WILL.",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt formuliert den Gegensatz als Absicht der beiden Personen."
+        },
+        {
+          "de": "[EBENSO AUCH],",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die Klammer knüpft den folgenden Fall an."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEN ANDEREN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER GRUBE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HERAUSZIEHT;",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutsches Redeeinleitungsverb zum Namen."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DER REINE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DEN UNREINEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HERAUSZIEHT.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[DESGLEICHEN AUCH,]",
+          "he": [],
+          "displayAt": 25,
+          "note": "Eingeklammerte deutsche Überleitung."
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "[ZUSAMMEN]",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt hebt die gemeinsame Arbeit hervor."
+        },
+        {
+          "de": "AN STRICKEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ZIEHEN;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER EINE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HIN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND DER ANDERE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "HER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ZIEHT.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "[DESGLEICHEN AUCH,]",
+          "he": [],
+          "displayAt": 37,
+          "note": "Deutsche Überleitung in Klammern."
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "[ZUSAMMEN]",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das gemeinsame Handeln ist deutsch ausdrücklich gemacht."
+        },
+        {
+          "de": "WEBEN,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "STEHEND",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SITZEND,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "MAHLEN.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die Meinung wird deutsch präpositional eingeführt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [],
+          "displayAt": 47,
+          "note": "Das hebräische „erklärt rein“ wird im Deutschen als Prädikatsadjektiv konstruiert."
+        },
+        {
+          "de": "IN ALL DIESEN FÄLLEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DER FALL,",
+          "he": [],
+          "displayAt": 51,
+          "note": "Deutsches Bezugsnomen zum Satz mit den Mahlenden."
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "[ZUSAMMEN]",
+          "he": [],
+          "displayAt": 51,
+          "note": "Ergänzung in eckigen Klammern."
+        },
+        {
+          "de": "MIT EINER",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "HANDMÜHLE",
+          "he": [
+            52,
+            53
+          ],
+          "note": "ריחים שליד „Mühle der Hand“ entspricht einem deutschen Kompositum."
+        },
+        {
+          "de": "MAHLEN.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "[ZUSAMMEN]",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die Klammer bezeichnet das gemeinsame Handeln."
+        },
+        {
+          "de": "VON",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "EINEM ESEL",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ABLADEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [],
+          "displayAt": 58,
+          "note": "Das auf den Esel rückweisende Pronomen ist beim Aufladen ergänzt."
+        },
+        {
+          "de": "AUFLADEN,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "SO SIND SIE,",
+          "he": [],
+          "displayAt": 62,
+          "note": "Das deutsche Urteil beginnt vor der eingeschobenen Bedingung."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 60,
+          "note": "Unpersönliches deutsches Subjekt der Bedingung."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "SCHWERE",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "LAST",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 61,
+          "note": "Deutsche Kopula zur Lastbeschreibung."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 63,
+          "note": "Die Fassung verbindet die Alternativen ausdrücklich."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 64,
+          "note": "Unpersönliches deutsches Subjekt der Bedingung."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "LEICHTE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "Last",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 65,
+          "note": "Kopula zum hebräischen Nominalsatz."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SIE ALLE",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 68,
+          "note": "Kopula des Reinheitsurteils."
+        },
+        {
+          "de": "REIN",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "FÜR DIE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "GEMEINDEMITGLIEDER",
+          "he": [
+            69,
+            70
+          ],
+          "note": "בני כנסת „Mitglieder der Versammlung“ ist als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "UND UNREIN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "FÜR DIE HEBE.",
+          "he": [
+            72
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13,
+            23
+          ],
+          "reason": "Die hebräischen Objektpartikeln vor der Person haben keine deutschen Einzelentsprechungen."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "Das Verb מושך ist im ersten Glied elidiert und im zweiten Glied als „zieht“ wiedergegeben."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Kaufmann hat die Alternative בין zweimal hintereinander. Das Deutsche nennt sie einmal."
+        },
+        {
+          "he": [
+            50
+          ],
+          "reason": "Die Präposition מן gehört zur Ausnahmeformel; die deutsche Wendung benötigt nach „ausgenommen“ kein „von“."
+        },
+        {
+          "he": [
+            60,
+            64
+          ],
+          "reason": "Das Possessivsuffix zu „ihre Last“ wird durch einen unbestimmten Artikel ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6fab93b891fe2837149d789f53632a726a83794204ac267d10ceae271b57c1fd",
+      "germanMainTextSha256": "3d5fe8209b5a0bd78566abbea76bfa53cbbd3f20f3675426f8e4c755dfd62e69"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SITZEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND EIN REINER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUF EINEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GROSSEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SCHIFFE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "EIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GROSSES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SCHIFF",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HEISST",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Klassifikation wird deutsch als Benennung formuliert."
+        },
+        {
+          "de": "ES,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 11,
+          "note": "Einleitung der nachgestellten Zuschreibung des Maßstabs."
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Definition wird als Bedingung umformuliert."
+        },
+        {
+          "de": "EIN MENSCH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "INS SCHAUKELN SETZEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "KANN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 18,
+          "note": "Goldschmidt stellt Sitzen auf dem Brett als Alternative dar."
+        },
+        {
+          "de": "SITZEN SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINEM BRETTE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINER BANK,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DEM SEITENBRETTE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EINES BETTES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ODER AUF",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINER STANGE,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE NICHT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WIPPEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 31,
+          "note": "Einleitung der nächsten Alternative."
+        },
+        {
+          "de": "STIEGEN SIE",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Kaufmann trennt das Verb עלו in על und ו; beide unveränderten Tokens bilden hier zusammen die Verbform."
+        },
+        {
+          "de": "AUF EINEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "STARKEN",
+          "he": [
+            34,
+            35
+          ],
+          "note": "שכוחו יפה beschreibt die Stärke des Baumes als Relativsatz."
+        },
+        {
+          "de": "BAUM,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "STARKEN",
+          "he": [
+            37,
+            38
+          ],
+          "note": "שכוחה יפה beschreibt die Tragkraft des Zweiges in einem Satz."
+        },
+        {
+          "de": "ZWEIG,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "TYRISCHE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MIT EINEM NAGEL",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "BEFESTIGTE",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ÄGYPTISCHE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "LEITER,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINE RAMPE,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "EINEN BALKEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ODER EINE TÜR,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "MIT LEHM",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "BEFESTIGT SIND,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SOGAR",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DERSELBEN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "SEITE,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 57,
+          "note": "Deutsche Kopula und Folgeanschluss des Reinheitsurteils."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "SCHLÄGT",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "EINEN UNREINEN,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 62,
+          "note": "Die deutsche Fassung ergänzt die Kopula und benennt das Subjekt."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SCHLAGT",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "EINEN REINEN,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 67,
+          "note": "Subjekt und Kopula des deutschen Urteils."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "DENN WENN",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "DER REINE",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [],
+          "displayAt": 69,
+          "note": "Goldschmidt nennt das Gegenüber ausdrücklich."
+        },
+        {
+          "de": "ENTZIEHT,",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "FÄLLT",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "DER UNREINE.",
+          "he": [
+            72
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "איזו erfragt „welches?“; die deutsche Fassung gibt die Definition ohne Frageform."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Vor Jehuda steht ein unübersetzter Rabbentitel."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "כל „jedes“ ist in Goldschmidts bedingender Definition nicht eigens quantifiziert."
+        },
+        {
+          "he": [
+            21,
+            23,
+            48
+          ],
+          "reason": "Die wiederholten Ortsanschlüsse erscheinen im Deutschen verkürzt als Aufzählung."
+        },
+        {
+          "he": [
+            28,
+            43,
+            50
+          ],
+          "reason": "בזמן weicht einer deutschen Attributkonstruktion ohne eigenes Zeitwort."
+        },
+        {
+          "he": [
+            44
+          ],
+          "reason": "Das Subjekt des Relativsatzes שהוּא „das es ist“ ist im Partizipialattribut zur Leiter mitverstanden."
+        },
+        {
+          "he": [
+            60,
+            65
+          ],
+          "reason": "Die Akkusativmarkierungen werden im Deutschen nicht eigens dargestellt."
+        },
+        {
+          "he": [
+            71
+          ],
+          "reason": "הרי leitet im Hebräischen den Folgesatz zum Fall des Unreinen ein."
+        }
+      ]
+    }
+  }
+]

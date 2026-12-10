@@ -1,0 +1,1142 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "30:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bc5e0e2643d33c221137b5af9e9d9639cde2dadcad0f414488478fcd53587982",
+      "germanMainTextSha256": "764d223cc6a31a74ccba7df0dc15e34fedf9b5c3c9a95b6d392deb207014c81e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VON GLASGERÄTEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE FLACHEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND DIE VERTIEFTEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZERBRECHEN SIE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "WERDEN SIE REIN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MACHT MAN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUS IHNEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GERÄTE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "VON DANN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "FÜR DIE UNREINHEIT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAS TABLETT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND DIE PLATTE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "AUS GLas",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "sind rein;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINE RANDLEISTE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE UNREIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DEN BODEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINER SCHÜSSEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINER PLATTE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUS GLAS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "FÜR DEN GEBRAUCH",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HERGERICHTET,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 32,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE REIN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 32,
+          "note": "Typographischer Strichpunkt."
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Fassung verdeutlicht den Gegensatz der Fälle sprachlich."
+        },
+        {
+          "de": "GLATT GEWETZT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "MIT EINER FEILE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GLATT GEFEILT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 36,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE UNREIN.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "Die Konjunktion אם wird in der deutschen Inversion „haben sie“ nicht als eigenes Wort wiedergegeben."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Das Substantiv שולי („Boden“) wird in Kaufmann vor der Platte wiederholt. Im Deutschen gilt „Boden“ für beide Gegenstände gemeinsam."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "30:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c98d71a5802ff83f650ea968a319bbc2bedcb82c0ca020dd4458f8b9bbf6f882",
+      "germanMainTextSha256": "ff531e92a0f03c44ef93a9ae02ef52bd5357035c450d032dfa4ed156b28b3b3d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN SPIEGEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINE KUMME",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ZUM SPIEGEL",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GEMACHT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE UNREIN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MAN SIE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Fassung verdeutlicht den Gegensatz der Fälle sprachlich."
+        },
+        {
+          "de": "VON VORNHEREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SPIEGEL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GEFERTIGT HAT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE REIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN LÖFFEL,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEN MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DEN TISCH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "LEGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ER ETWAS",
+          "he": [
+            19,
+            20
+          ],
+          "note": "כל שהוא bezeichnet eine beliebig kleine Menge, deutsch „etwas“."
+        },
+        {
+          "de": "FASST,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 27,
+          "note": "Goldschmidt verbindet die Teilsätze mit einer Konjunktion. Der Anschluss erfolgt bei Kaufmann ohne eigenes Bindewort."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "JOḤANAN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NURI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "30:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "16911e9aa5ce529446adb1158ab73991a490876bf9d49164806670aaf83497e9",
+      "germanMainTextSha256": "7cceb4f5b89cc702879509ce2bdbf912ed8114171d7e3e37838bfc348211bc78"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN SEINER GRÖSSEREN HÄLFTE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BESCHÄDIGTER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BECHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt stellt für den überwiegenden Defekt bereits ein selbständiges Reinheitsurteil voran. Kaufmann hat nur ein Urteil nach dem folgenden Maß."
+        },
+        {
+          "de": "IST ER",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt stellt die drei Beschädigungen als eigenen Fall neben den zuvor genannten."
+        },
+        {
+          "de": "AUF DER GRÖSSEREN HÄLFTE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AN DREI",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[STELLEN]",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die eckige Klammer benennt die zu zählenden Schadstellen."
+        },
+        {
+          "de": "BESCHÄDIGT,",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt wiederholt das Prädikat des vorigen Falls, das innerhalb der Folge שלוש ברובו nicht erneut steht."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LÄSST",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DEN GRÖSSEREN TEIL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DES WASSERS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUSLAUFEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SEI ER REIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN ER EIN LOCH HAT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND MAN ES VERSTOPFT HAT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MIT ZINN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "MIT PECH,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 26,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "MIT ZINN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SEI ER UNREIN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 28,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "MIT PECH,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SEI ER REIN.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9
+          ],
+          "reason": "אם („wenn“) ist im deutschen vorangestellten Verb „lässt“ enthalten."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "Akkusativzeichen vor der Mehrheit des Wassers, ohne eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "30:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "765f2bdfe6e54aad036715d1d93ed31aed8d39b6b1ff5679f64a0859dfc3bb32",
+      "germanMainTextSha256": "073c6ab593161c747479213f09262e92e23534c80f66f290b2a300c4527cdef0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FEHLT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VON EINEM",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "KLEINEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "FLÄSCHCHEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER HALS,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            4
+          ],
+          "note": "Goldschmidt erklärt das kleine Fläschchen hier für unrein. Kaufmann liest טהורה, „rein“."
+        },
+        {
+          "de": "FEHLT VON EINER GROSSEN [FLASCHE] DER HALS, SO IST SIE REIN.",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt unterscheidet einen zweiten Fall mit einer großen Flasche. Kaufmann geht von der kleinen Flasche direkt zum Riechgefäß über."
+        },
+        {
+          "de": "FEHLT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON EINER RIECH[FLASCHE]",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER HALS,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE REIN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "RITZT.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            11
+          ],
+          "note": "Deutsch „ritzt“ setzt einen verletzenden Rand voraus. Die Kaufmann-Transkription bietet סורחת, nicht das erwartete שורטת."
+        },
+        {
+          "de": "GROSSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "KRÜGE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DENEN",
+          "he": [
+            17
+          ],
+          "note": "Der Genitivbezug auf die Krüge steckt im Pluralsuffix von פיהם („ihre Mündung“). Das deutsche Dativpronomen drückt diesen Besitzbezug beim Fehlen aus."
+        },
+        {
+          "de": "DER HALS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FEHLT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIND UNREIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZUM EINLEGEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HERRICHTET.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EIN MÜHLENTRICHTER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUS GLAS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HEIL DIR,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "[TRAKTAT VON DEN]",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Klammer erläutert, dass der angeredete Name כלים den Traktat bezeichnet."
+        },
+        {
+          "de": "GERÄTEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "MIT ‘UNREINHEIT’",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "BIST DU EINGEZOGEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MIT ‘REINHEIT’",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ZIEHST DU AUS.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das Akkusativzeichen vor der Hand wird im Deutschen nicht eigens übersetzt."
+        }
+      ]
+    }
+  }
+]

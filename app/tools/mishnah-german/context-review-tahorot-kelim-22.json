@@ -1,0 +1,2434 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ff9ff1bec0cfffaea934c096a1f41f43e7d78d528d591509a825c827985d45d5",
+      "germanMainTextSha256": "f0dd21436604af9691263dbfd68d8133ec173b1e62b61af89fc1cb9b19b67410"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 2,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "EIN TISCH",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER EINE ANRICHTE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BESCHÄDIGT SIND,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MAN SIE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MIT MARMOR",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BELEGT HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ABER NOCH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "RAUM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VORHANDEN IST,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BECHER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HINZUSTELLEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "RAUM,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "STÜCKE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "HINZULEGEN.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "בהן („an ihnen“) ist als Ortsangabe beim verbliebenen Platz nicht besonders wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8229159b36fd4a783b15950b38c06508f70df8b70bfb87608252d0a6fff43162",
+      "germanMainTextSha256": "1adb5a6825396806eb1bc4e4b2b08b90df3782e9bd99c22d126a7d96166b0aa2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FEHLT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON EINEM TISCHE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER FÜSSE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EIN ZWEITER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FORTGENOMMEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER REIN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER DRITTE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FORTGE NOMMEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            12
+          ],
+          "note": "עד bedeutet hier „erst dann, wenn“ bei der Festlegung einer weiteren Verwendung."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DIES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BESTIMMT HAT,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE BESTIMMUNG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NÖTIG.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DASSELBE GILT AUCH",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "VON EINER ANRICHTE.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Das abgetrennte possessive ו zu מרגליו erscheint im deutschen „der Füße“ nicht als eigenes Possessivpronomen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bd022d15e1601154179f174715fb713c59343c0b816277564f2682775056bdcf",
+      "germanMainTextSha256": "0ed532a537ac788168f3ad6b95fdaecd448c016890ea36d626642333a9fea34f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FEHLT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON EINER BANK",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER FÜSSE,",
+          "he": [
+            3
+          ],
+          "note": "מראשיו bedeutet wörtlich „von ihren Enden“ oder „Köpfen“. Goldschmidt bezeichnet ihre Stützen als Füße."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 4,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE REIN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER ZWEITE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FORTGENOMMEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE REIN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HOCH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE UNREIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FEHLT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON EINER FUSSBANK",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER FÜSSE,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DASSELBE GILT AUCH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VOM SCHEMEL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VOR",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DEM SESSEL.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8
+          ],
+          "reason": "Die Inversion des deutschen Verbs bezeichnet die Bedingung אם ohne Konjunktion."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5bd3b0d85a87da9f1c32f96efc50c56bb3c1a96a3f2e324cdf39db1d5ad4bde8",
+      "germanMainTextSha256": "0b580f5b08bec2b03bcf315fbff336635ca2884597e995c3da34b81682b58ec1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN BRAUTSESSEL,",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "DEM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER SITZ",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "FEHLT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ŠAMMAJ",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER STUHLRAHMEN",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "SEI UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN EINEM BACKTROGE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BEFESTIGTER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "STUHL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DER SCHULE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ŠAMMAJ",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GEFERTIGTE.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4b7c058e1f844b353c178cbfb9404b26041a93d37e25dd47b5d52d07126f7bef",
+      "germanMainTextSha256": "619de069ccb3853a6ea3d74d552520c8643d152c171c8cf94ada3fc9449d4ebd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 6,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "VON EINEM STUHLE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BEI DEM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE SITZBRETTER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[DEN RAHMEN]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die eckige Klammer nennt die Begrenzung, über welche die Bretter nicht hinausragen."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÜBERRAGEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt wiederholt das Subjekt als Demonstrativpronomen."
+        },
+        {
+          "de": "FEHLEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER UNREIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die unpersönliche deutsche Umschreibung gibt den üblichen Gebrauch wieder."
+        },
+        {
+          "de": "EINEN SOLCHEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE SEITE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "LEGT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SITZT.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "היו als Verb der zusammengesetzten Form wird nicht ausdrücklich übersetzt."
+        },
+        {
+          "he": [
+            4
+          ],
+          "reason": "Das abgetrennte Suffix in חפויי ו bezeichnet den Bezug der Sitzbretter zum Stuhl und erhält kein deutsches Possessiv."
+        },
+        {
+          "he": [
+            9,
+            10
+          ],
+          "reason": "דרכו להיות bezeichnet den gewöhnlichen Gebrauch („es ist seine Art, …“). Die deutsche Fassung beschreibt direkt, wie man den Stuhl verwendet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "21b4d4c4bb3c47899a363f0b572eb1fd3adee69a80a5e3ce75f00b158f83ac6d",
+      "germanMainTextSha256": "23fe5b047cb51abe0e4205496251926936205d0325ad366d272682674f47a663"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "VON EINEM STUHLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS MITTELSTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SITZBRETT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FEHLT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND DIE ÄUSSEREN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VORHANDEN SIND,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER UNREIN;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "DIE ÄUSSEREN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FEHLEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DAS MITTELSTE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VORHANDEN IST,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINE HANDBREITE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BREIT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "62ab06fdcd4bcbfd3960ead5165e9126f709da0e680ca956d98fd24fba53510a",
+      "germanMainTextSha256": "34eabe7ec3ffd0c67f7ff9b1abdb4c9f68337696be029d1fe9eefb29a1c3dd15"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FEHLEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON EINEM STUHLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SITZBRETTER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "NEBENEINANDER,",
+          "he": [
+            4,
+            5,
+            6
+          ],
+          "note": "זה בצד זה („dieses neben jenem“) steht im Deutschen als ein Adverb."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EIN BRAUTSTUHL,",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "VON DEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER SITZ",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "FEHLT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung verdeutlicht den Gegensatz der Fälle sprachlich."
+        },
+        {
+          "de": "NOCH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIN BEHÄLTER",
+          "he": [
+            22,
+            23
+          ],
+          "note": "בית קבלה bezeichnet eine zur Aufnahme geeignete Höhlung; das Deutsche bündelt die Benennung in „Behälter“."
+        },
+        {
+          "de": "ZURÜCKGEBLIEBEN IST,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SEI REIN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DIE HAUPTSÄCHLICHE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[VERWENDUNG]",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die in Klammern ergänzte Verwendung erläutert, was als das Hauptsächliche gilt."
+        },
+        {
+          "de": "AUFHÖRT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HÖRT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE NEBENSÄCHLICHE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUF.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            21
+          ],
+          "reason": "בו bezeichnet die Lage des Behälters am Stuhl und wird nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "207f1368d5acedbe16fa6b1c07e4b8c4af34a61a9b6e1b6d72844b6a4203f3d1",
+      "germanMainTextSha256": "09772e58e9ddff221e1144d38b863bc8874654dd7ec115216ecae98bd9a75567"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FEHLT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VON EINEM KASTEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS OBERTEIL,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 3,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER UNREIN",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DES UNTERTEILES,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FEHLT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS UNTERTEIL,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER UNREIN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DES OBERTEILES;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "FEHLEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DAS OBERTEIL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND DAS UNTERTEIL,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER SEITENWÄNDE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER STEINMETZSITZ",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "IST",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "646eddf3ef1172b48749f5a1bea3d37051511f0a20038216a3fb9f887768f4ca",
+      "germanMainTextSha256": "8cec60ec57a7cfe65e758ba6fdbe7c6354a9c5946c2d60a7933253e8f5025ef8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEN [HOLZ]BLOCK",
+          "he": [
+            0
+          ],
+          "note": "Goldschmidt erklärt den Stoff des Blocks mit dem eingeklammerten Bestimmungswort Holz."
+        },
+        {
+          "de": "MIT RÖTEL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ODER SAFRAN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ANGESTRICHEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ODER GLATTGEHOBELT,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "עשאו פנים bezeichnet die Bearbeitung einer Fläche; der deutsche Ausdruck bündelt den Vorgang."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ES SEI DENN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MAN HAT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "[EINEN SITZ]",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der deutsche Klammerzusatz nennt den Zweck der Aushöhlung."
+        },
+        {
+          "de": "AUSGETIEFT.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINEN TRAGEKORB",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER EINEN FRUCHTKORB",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "STROH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WOLLFLOKKEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEFÜLLT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "Der deutsche Satz verbindet das Füllen mit dem dadurch erfolgenden Herrichten."
+        },
+        {
+          "de": "ZUM SITZE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HERGERICHTET,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 21,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE REIN;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HAT MAN SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MIT BINSEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SCHNUR",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ÜBERFLOCHTEN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 26,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "SIND SIE UNREIN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "בו („darin“) als Ortsbezug der Aushöhlung wird im Deutschen nicht gesondert bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "22:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "507931871151b781b2a05a61c2bd214a9d51fc4ccfc6ece793a9898ae2d2c52e",
+      "germanMainTextSha256": "1feeef16f52abc7dc1b0d9b794ba2535b9585ea724fdbd90364bbe6c21d26652"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER KAMMERSTUHL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt ergänzt die Einordnung oder Zulässigkeit, die im hebräischen Urteil ohne eigenes Prädikatsverb ausgedrückt ist."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WIRD ER GETRENNT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS LEDER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "Kaufmann hat das Pronomen היא („sie“). Goldschmidt bestimmt dessen Bezug als Lederteil, ohne ein hebräisches Wort für Leder an dieser Stelle."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DAS EISEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN.",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "DER DREIFUSS-STUHL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MIT LEDERSITZ",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "KANN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt ergänzt die Einordnung oder Zulässigkeit, die im hebräischen Urteil ohne eigenes Prädikatsverb ausgedrückt ist."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            19,
+            20
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WIRD ER GETRENNT,",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DAS LEDER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DER DREIFUSS-STUHL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE BANK",
+          "he": [
+            29
+          ],
+          "note": "Goldschmidt verwendet den Singular; der Kaufmann-Text hat hier ספסלים („Bänke“)."
+        },
+        {
+          "de": "IM BADEHAUSE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DEREN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "FÜSSE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUS HOLZ",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Der hebräische Nominalsatz kommt ohne eigenes Kopulaverb aus."
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND DEREN",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Fassung greift die Füße derselben Bank nochmals durch ein Relativpronomen auf."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUS HOLZ",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "AUS STEIN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Der hebräische Nominalsatz kommt ohne eigenes Kopulaverb aus."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DIE BRETTER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IM BADEHAUSE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "WENN MAN SIE ZUSAMMENGEFÜGT HAT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            44
+          ],
+          "note": "Kaufmann nennt hier מאיר (Meir); der deutsche Text schreibt das Urteil Aqiba zu."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die deutsche Fassung kennzeichnet die Zuschreibung mit „nach“. Im Hebräischen folgt dem Namen das Verb der Entscheidung."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "WEIL SIE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            48,
+            50
+          ],
+          "note": "אינן … אלא ist die einschränkende Konstruktion für „nur“."
+        },
+        {
+          "de": "DAZU DIENEN,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DAS WASSER",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UNTER IHNEN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ABFLIESSE.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "RÄUCHERGESTELLEINEN",
+          "he": [
+            55,
+            58
+          ],
+          "note": "Der deutsche Quelltoken verbindet das Gestell mit dem Artikel des nachfolgenden Behälters."
+        },
+        {
+          "de": "KLEIDERBEHÄLTER,",
+          "he": [
+            58,
+            59,
+            60
+          ],
+          "note": "בית קבלת כסות ist die Vorrichtung zur Aufnahme von Kleidern; das Deutsche verwendet ein Kompositum."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 61,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ES UNREIN,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 62,
+          "note": "Goldschmidt verbindet die Teilsätze mit einer Konjunktion. Der Anschluss erfolgt bei Kaufmann ohne eigenes Bindewort."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "BIENENKORBARTIG,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 64,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ES REIN.",
+          "he": [
+            64
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "Kaufmann unterscheidet טמא und טמא מת. Die deutsche Formulierung nennt hier nur den zusammengesetzten Leichenunreinheitsstatus."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Das Zahlwort שתי („beide“) erscheint im Relativanschluss „deren Füße“ nicht ausdrücklich."
+        },
+        {
+          "he": [
+            57
+          ],
+          "reason": "בה, „an/in ihm“, ist im deutschen Haben-Satz nicht eigens vertreten."
+        }
+      ]
+    }
+  }
+]

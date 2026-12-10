@@ -1,0 +1,2953 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "4fb8447086c5c34dc12e65688dd20a44737b3ee1f73aa9a776047599deb40495",
+      "germanMainTextSha256": "615484998176a8fe0e2bf1247bc0343ebe97c3a9e815ad7f2d37bd46166ae56f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI WASSERANSAMMLUNGEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GIBT ES",
+          "he": [],
+          "displayAt": 0,
+          "note": "„GIBT ES“ ergänzt die deutsche Formulierung bei שש; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SECHS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ABSTUFUNGEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS DIE ANDERE.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GRUBENWASSER.",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Grubenwasser“ verbindet מי („Wasser“) und גבאין („Gruben“) in einem Kompositum."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 11,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND DARAUF",
+          "he": [],
+          "displayAt": 13,
+          "note": "„UND DARAUF“ ergänzt die deutsche Formulierung bei שתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 13,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 21,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 23,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ומילא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 23,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GEFASSE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GESCHÖPFT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 27,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 27,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN HAT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [],
+          "candidateHe": [
+            30
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann bietet כיס („Beutel“), während Goldschmidts „Laib“ die Lesart ככר voraussetzt, die im Parallelfall 1,2 belegt ist."
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 29,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei ונפל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 33,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 35,
+          "note": "„UND“ ergänzt die deutsche Formulierung bei אם; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 37,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            38
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            7,
+            8
+          ],
+          "reason": "Kaufmann wiederholt die Stufenformel זו למעלה מזו. Goldschmidt druckt sie einmal."
+        },
+        {
+          "he": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "reason": "Der auf das Trinken eines Unreinen folgende Fall des trinkenden Reinen samt Urteil steht bei Kaufmann zweimal; die deutsche Fassung bietet den Fall einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "dfecdd089a7c4183db496a7d5b4b9d9c69e57e6b8aa4d05089c9dd081acdb474",
+      "germanMainTextSha256": "11a5fa8f13a82f281379f1751e5da577f5f71f63d4ecea291c05a5406b70b339"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GESCHÖPFT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 3,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 3,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 6,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GESCHÖPFT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 9,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ומילא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GESCHÖPFT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 13,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GESCHÖPFT HAT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 16,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei ונפל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 20,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 24,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "5e2da3532bde194715dde8ecaeeb4e1c9a2ae57f62992df1c56b331b54ef2796",
+      "germanMainTextSha256": "f20a2a951a89c7842f03f7a526ae930cdf791c8025e68cffa78558ecbca256fc"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN IST",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 3,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN HAT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 9,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GESCHÖPFT HAT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 20,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 24,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei הדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [],
+          "displayAt": 34,
+          "note": "„ER SEI“ ergänzt die deutsche Formulierung bei טמא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "MAN IHN ABGESPÜLT HAT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ABGESPÜLT HAT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "64a88ffe24b8c2f895eaed62abc0b49ad9ac08a3759fe7426fce5357da7795c2",
+      "germanMainTextSha256": "4b38c5e70fd9a7441ce487500ea2dac079e9701c3a19afa9704621f053603091"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EIN TOTER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HINEINGEFALLEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Die Präposition לתוכן und das Verb נפל vereinigen sich zu „hineingefallen“."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HINDURCHGEGANGEN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die Bewegung הילך und der Ortsanschluss בהן ergeben „hindurchgegangen“."
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 7,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN HAT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GRUBEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BRUNNENWASSER,",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Brunnenwasser“ verbindet מי und בורות."
+        },
+        {
+          "de": "GRABENWASSER,",
+          "he": [
+            15,
+            16
+          ],
+          "note": "„Grabenwasser“ verbindet מי und שיחים."
+        },
+        {
+          "de": "HÖHLENWASSER,",
+          "he": [
+            17,
+            18
+          ],
+          "note": "„Höhlenwasser“ verbindet מי und מערות."
+        },
+        {
+          "de": "HERABGEFLOSSENES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NACHDEM ES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "[ZU FLIESSEN]",
+          "he": [],
+          "displayAt": 21,
+          "note": "„[ZU FLIESSEN]“ ergänzt die deutsche Formulierung bei שפסקו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUFGEHÖRT HAT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER TAUCHBADWASSER,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SIND:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ES REGNET,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HAT ES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ZU REGNEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "AUFGEHÖRT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 40,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DIE NAHE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DER STADT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ODER DER LANDSTRASSE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "BEFINDLICHEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UND DIE FERNEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [],
+          "displayAt": 43,
+          "note": "„SOLANGE“ ergänzt die deutsche Formulierung bei עד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DIE MEISTEN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [],
+          "displayAt": 44,
+          "note": "„DA“ ergänzt die deutsche Formulierung bei שיהלכו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ZU VERKEHREN ANGEFANGEN HABEN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "reason": "Der zusätzliche Satz פסקו הגשמים הכל טהור („die Regenfälle haben aufgehört, alles ist rein“) steht nur bei Kaufmann zwischen den Bestimmungen während und nach den Regenfällen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "72fcd59ccf12a9f17979cd3bbc8cf8dfee1d9aaa6fe5c18b8872daa856f00f0e",
+      "germanMainTextSha256": "03221739f1fa2bff63d7c9d4db62792bb053f061879bb6645f8177f7f54bf173"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WANN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [],
+          "displayAt": 2,
+          "note": "„WERDEN“ ergänzt die deutsche Formulierung bei טהרתן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "SIEWIEDER",
+          "he": [
+            1
+          ],
+          "note": "Die Quelle verbindet „sie“ mit dem ergänzten „wieder“. Kaufmann fragt nach dem Zeitpunkt ihres Reinwerdens."
+        },
+        {
+          "de": "REIN?",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WENN MEHR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 6,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei משירבו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINZUGEKOMMEN IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND SIE ÜBERFLIESSEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "MEHR HINZUGEKOMMEN IST,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Konzessivformel אף על פי ist zusammen die Entsprechung von „auch wenn“; die Kaufmann-Transkription behält ihre eigene Wortteilung."
+        },
+        {
+          "de": "SIE NICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ÜBERFLIESSEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND R.",
+          "he": [],
+          "candidateHe": [
+            16
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann enthält die Schlussqualifikation „auch wenn sie nicht vermehrt wurden“, aber an diesem Anschluss weder die deutsche Zuschreibung an R. Schimon noch die einleitende Bedingung, dass sie überfließen."
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [],
+          "candidateHe": [
+            16
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann enthält die Schlussqualifikation „auch wenn sie nicht vermehrt wurden“, aber an diesem Anschluss weder die deutsche Zuschreibung an R. Schimon noch die einleitende Bedingung, dass sie überfließen."
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "candidateHe": [
+            16
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann enthält die Schlussqualifikation „auch wenn sie nicht vermehrt wurden“, aber an diesem Anschluss weder die deutsche Zuschreibung an R. Schimon noch die einleitende Bedingung, dass sie überfließen."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "candidateHe": [
+            16
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann enthält die Schlussqualifikation „auch wenn sie nicht vermehrt wurden“, aber an diesem Anschluss weder die deutsche Zuschreibung an R. Schimon noch die einleitende Bedingung, dass sie überfließen."
+        },
+        {
+          "de": "SIE ÜBERFLIESSEN,",
+          "he": [],
+          "candidateHe": [
+            16
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann enthält die Schlussqualifikation „auch wenn sie nicht vermehrt wurden“, aber an diesem Anschluss weder die deutsche Zuschreibung an R. Schimon noch die einleitende Bedingung, dass sie überfließen."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Die Konzessivformel אף על פי ist zusammen die Entsprechung von „auch wenn“; die Kaufmann-Transkription behält ihre eigene Wortteilung."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MEHR HINZUGEKOMMEN IST.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIE SIND TAUGLICH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "FÜR DIE TEIGHEBE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE HÄNDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZU WASCHEN.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "b753b915b502145e7a5055b4e80ba95d33a0a06b64c60754e513f5f3d19034df",
+      "germanMainTextSha256": "4bcd1cd83b62d95881f128475a85e8eb0ea7855d25034a0453ecf94b9ce30eda"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHERALS",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Höherals“ vereint den Vergleich למעלה und das vergleichende מ־ von מהן."
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "STEHT",
+          "he": [],
+          "displayAt": 0,
+          "note": "„STEHT“ ergänzt die deutsche Formulierung bei למעלה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HERABGEFLOSSENE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SOLANGE ES",
+          "he": [],
+          "displayAt": 3,
+          "note": "„SOLANGE ES“ ergänzt die deutsche Formulierung bei שלא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "[ZU FLIESSEN]",
+          "he": [],
+          "displayAt": 4,
+          "note": "„[ZU FLIESSEN]“ ergänzt die deutsche Formulierung bei פסקו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUFGEHÖRT HAT.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 5,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 7,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 7,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 10,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 12,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ומילא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GESCHÖPFT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "EIN UNREINER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 16,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN HAT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [],
+          "displayAt": 18,
+          "note": "„DA“ ergänzt die deutsche Formulierung bei ונפל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            21,
+            22
+          ],
+          "note": "Die Konzessivformel אף על פי ist zusammen die Entsprechung von „auch wenn“; die Kaufmann-Transkription behält ihre eigene Wortteilung."
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 23,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei שהדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 25,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GESCHÖPFT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 28,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ושתה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "EIN REINER",
+          "he": [],
+          "candidateHe": [
+            30
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann hat „trank mit einem reinen Gefäß“ (ושתה בכלי טהור). Goldschmidt nennt einen reinen Trinkenden."
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 28,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 32,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GESCHÖPFT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 35,
+          "note": "„DARAUF“ ergänzt die deutsche Formulierung bei ומילא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 35,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "GESCHÖPFT,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 39,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 39,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GESCHÖPFT HAT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 42,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei ונפל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SO IST ES,",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            45,
+            46
+          ],
+          "note": "Die Konzessivformel אף על פי ist zusammen die Entsprechung von „auch wenn“; die Kaufmann-Transkription behält ihre eigene Wortteilung."
+        },
+        {
+          "de": "MAN ES ABGESPÜLT HAT,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 49,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN IST",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "EIN REINER",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 52,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "GETRUNKEN HAT,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 54,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 55,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN IST",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UND MAN",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 58,
+          "note": "Der deutschen Präposition entspricht der Anschluss an das zuvor genannte Wasser. Der hebräische Text wiederholt keine Herkunftsangabe."
+        },
+        {
+          "de": "MIT EINEM",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "GEFÄSSE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "GESCHÖPFT HAT,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 61,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 62,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "UNREINES",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "HINEINGEKOMMEN",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 65,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei ונפל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HINEINGEFALLEN IST,",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 71,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            68,
+            69
+          ],
+          "note": "Die Konzessivformel אף על פי ist zusammen die Entsprechung von „auch wenn“; die Kaufmann-Transkription behält ihre eigene Wortteilung."
+        },
+        {
+          "de": "MAN ES",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [],
+          "displayAt": 70,
+          "note": "„DARIN“ ergänzt die deutsche Formulierung bei שהדיח; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABGESPÜLT HAT,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "ES 1ST TAUGLICH",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "FÜR DIE HEBE",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "DIE HÄNDE",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "ZU WASCHEN.",
+          "he": [
+            74
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            29
+          ],
+          "reason": "בכלי nennt das Gefäß beim Trinken. Im deutschen Text ist an dieser Stelle der Trinkende selbst rein."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "6c18d0db107651d744c1c244dcb7f1dbec6a17ff1671dfc06841c60b5a4bf829",
+      "germanMainTextSha256": "bfb02149829b10e3b491168c7245230bb9b93fbd7152be3e826fa2f50463f5f0"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "EIN TAUCHBAD,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VIERZIG",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SEÁ",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 6,
+          "note": "„[WASSER]“ ergänzt die deutsche Formulierung bei סאה; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "יש בו („es gibt darin“) entspricht der deutschen Besitzkonstruktion."
+        },
+        {
+          "de": "WORIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MAN SICH SELBER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND ANDERES",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [],
+          "displayAt": 8,
+          "note": "„KANN.“ ergänzt die deutsche Formulierung bei טובלין; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "EINE QUELLE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENIGER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EIGENEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND MEHR",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "GESCHÖPFTEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WASSER;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIE GLEICHT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DEM TAUCHBADE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "INDEM SIE",
+          "he": [],
+          "displayAt": 21,
+          "note": "„INDEM SIE“ ergänzt die deutsche Formulierung bei לטהר; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "IN EINER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "VERTIEFUNGREINIGT,",
+          "he": [
+            22,
+            21
+          ],
+          "note": "„Vertiefungreinigt“ gibt den Ort באשבורן und die Reinigungswirkung לטהר in einem Druckwort wieder."
+        },
+        {
+          "de": "UND EINER QUELLE,",
+          "he": [],
+          "candidateHe": [
+            23
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt stellt die Quelle dem Tauchbad gegenüber. Die Kaufmann-Transkription hat hier ולמעלן, nicht ולמעין."
+        },
+        {
+          "de": "INDEM MAN",
+          "he": [],
+          "displayAt": 24,
+          "note": "„INDEM MAN“ ergänzt die deutsche Formulierung bei להטביל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "KANN,",
+          "he": [],
+          "displayAt": 24,
+          "note": "„KANN,“ ergänzt die deutsche Formulierung bei להטביל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [],
+          "displayAt": 26,
+          "note": "„AUCH WENN“ ergänzt die deutsche Formulierung bei כל; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "[DAS WASSER]",
+          "he": [],
+          "displayAt": 27,
+          "note": "„[DAS WASSER]“ ergänzt die deutsche Formulierung bei שהוא; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "NOCH SO",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WENIG IST.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            16
+          ],
+          "reason": "עליו („über ihr, zu ihr hinzu“) wird beim beigemischten geschöpften Wasser nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            8,
+            9
+          ],
+          "reason": "טובלין meint das eigene, מטבילין das fremde oder sachliche Untertauchen. Die Übersetzung verwendet nur einmal das gemeinsame Verb „untertauchen“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "1:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "b769e8a3d11881a485ed5071d4af6ec4df71cb71c78ed1e6181151415f50338b",
+      "germanMainTextSha256": "9b22605c8a7de9dfcac09575c4a38556db9f18002955a82d2699890c5b55b29f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HÖHER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ANGESCHLAGENE[QUELL]WASSER,",
+          "he": [
+            3,
+            2
+          ],
+          "note": "Der deutsche Druck verbindet die Eigenschaft מוכין mit מים und der erklärenden Ergänzung „Quell“."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 6,
+          "note": "„AUCH“ ergänzt die deutsche Formulierung bei בזו; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "FLIESSEND",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Kaufmann trennt das Wort בזוחלין („im Fließen“) an der Zeilengrenze in בזו und חלין."
+        },
+        {
+          "de": "REINIGT.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ALS DIESES",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "[INTAKTE]",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Intakte“ ist die deutsche erläuternde Ergänzung zur Gegenüberstellung mit den „angeschlagenen“ Wässern."
+        },
+        {
+          "de": "QUELLWASSER,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Quellwasser“ ist hier die Wiedergabe des halachischen Ausdrucks מים חיים („lebendiges Wasser“)."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ALS TAUCHBAD",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FÜR FLUSSBEHAFTETE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZUR BESPRENGUNG",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DER AUSSÄTZIGEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND ZUM WEIHEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSERS",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Entsündigungswasser“ gibt מי חטאת als ein deutsches Nomen wieder."
+        },
+        {
+          "de": "GEEIGNET IST.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

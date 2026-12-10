@@ -1,0 +1,1676 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "44168621f01f9461abb56142c9b7ca6b9a7d5b6eed1c180611ea0ad3f766c41a",
+      "germanMainTextSha256": "2bcb1349e84c626bdaf3c17a68472934679fc2b794c04a1fcd458a81197bcf0e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Kaufmann hat טמאין „sind unrein“; Goldschmidt formuliert den ersten Satz aktiv „machen … unrein“."
+        },
+        {
+          "de": "DURCH DEN FLUSS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Bezug auf טמאין, jedoch mit abweichender Kausalität."
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "PROSELYTEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SKLAVEN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FREIGELASSENE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FREIGELASSENE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN TAUBER,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EIN BLÖDER,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EIN MINDERJÄHRIGER,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DURCH MENSCHEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "KASTRIERTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER EIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NATURKASTRAT.",
+          "he": [
+            17,
+            18
+          ],
+          "note": "סריס חמה ist die feste Bezeichnung für den seit Geburt Kastrierten."
+        },
+        {
+          "de": "EINEM GESCHLECHTSLOSEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND EINEM ZWITTER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE ERSCHWERUNGEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DES MANNES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND DIE ERSCHWERUNGEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DES WEIBES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUFZUERLEGEN:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIE SIND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WIE EIN WEIB",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DURCH BLUT[FLUSS]",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WIE EIN MANN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DURCH WEISSEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "[FLUSS]",
+          "he": [],
+          "displayAt": 30,
+          "note": "Der Übersetzer ergänzt das Bezugsnomen zum weißen Ausfluss."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [],
+          "displayAt": 31,
+          "note": "Das deutsche Urteil wiederholt das Prädikat des vorigen Glieds."
+        },
+        {
+          "de": "IHRE UNREINHEIT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 33,
+          "note": "Kopula zum hebräischen Präpositionalprädikat."
+        },
+        {
+          "de": "ZWEIFELHAFT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "עליהן „auf sie“ wird im vorangestellten deutschen Dativ der Betroffenen mitverstanden."
+        },
+        {
+          "he": [
+            14,
+            19,
+            21,
+            27,
+            32
+          ],
+          "reason": "Die einleitenden Konjunktionen der einzelnen Glieder werden in der deutschen Reihung nicht überall eigens ausgesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8b8ed260e1f160f2503cc0d28fb1dcbe8abe8bcd45865302c5d29f9ea503707d",
+      "germanMainTextSha256": "69d629527c227ded52cd6bf8a1d92de79a93f400f708544e51dca85c0db9ab37"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "NACH SIEBEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "RICHTUNGEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNTERSUCHE MAN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEN FLUSSBEHAFTETEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEI IHM",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung formuliert den Status als Feststellung bei der Person."
+        },
+        {
+          "de": "DIE FLUSSBEHAFTUNG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NOCH NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FESTGESTELLT IST:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ESSEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "TRINKEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ÜBERLASTUNG,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SPRINGEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KRANKHEIT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HINSEHEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND WOLLUSTGEDANKEN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[AN EIN WEIB]",
+          "he": [],
+          "displayAt": 16,
+          "note": "Eingeklammerte Angabe des erschlossenen Gedankeninhalts."
+        },
+        {
+          "de": "GEDACHT HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "OHNE",
+          "he": [
+            17,
+            18
+          ],
+          "note": "עד שלא verneint die zweite Handlung als zeitliche Voraussetzung; Goldschmidt gibt den Ausschluss mit „ohne“ wieder."
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 19,
+          "note": "Das deutsche Objekt verweist auf den in Klammern eingeführten Bezug."
+        },
+        {
+          "de": "ZU SEHEN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das Objekt des Sehens wird im Deutschen pronominal wiederaufgenommen."
+        },
+        {
+          "de": "GESEHEN HAT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "OHNE",
+          "he": [
+            22,
+            23
+          ],
+          "note": "עד שלא wird beim zweiten Fall mit der negativen Infinitivkonstruktion wiedergegeben."
+        },
+        {
+          "de": "AN SIE",
+          "he": [],
+          "displayAt": 24,
+          "note": "Das Objekt des Denkens ist ausdrücklich ergänzt."
+        },
+        {
+          "de": "ZU DENKEN.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 28,
+          "note": "Deutsche Verstärkung zu אפילו."
+        },
+        {
+          "de": "VIEH,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WLLD",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ODER VÖGEL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MITEINANDER",
+          "he": [
+            34,
+            35,
+            36
+          ],
+          "note": "זה עם זה „dieses mit jenem“ bezeichnet das wechselseitige Verhalten."
+        },
+        {
+          "de": "BEFASSEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GESEHEN HAT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 37,
+          "note": "Deutsch verstärkt die Einräumung durch „nur“."
+        },
+        {
+          "de": "BUNTE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINES WEIBES",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GESEHEN HAT.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SOGAR WENN",
+          "he": [],
+          "displayAt": 45,
+          "note": "Der Übersetzer führt die Erweiterung des Tatbestands ausdrücklich als Einräumung ein."
+        },
+        {
+          "de": "ER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 45,
+          "note": "Goldschmidt schränkt den Tatbestand stilistisch ein."
+        },
+        {
+          "de": "IRGEND EINE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "GEGESSEN HAT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EINE SCHLECHTE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "EINE GUTE,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "IRGEND EIN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "GETRÄNK",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "GETRUNKEN HAT.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "SIE SPRACHEN",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "ZU IHM:",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "DEMNACH",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "GIBT ES",
+          "he": [],
+          "displayAt": 57,
+          "note": "Das Deutsche formuliert אין als negative Existenz mit eigenem Verb."
+        },
+        {
+          "de": "ÜBERHAUPT",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETEN!?",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ER ERWIDERTE",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "IHNEN:",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "IHR HABT",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "FÜR FLUSSBEHAFTETE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ZU SORGEN.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "IST BEI IHM",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTUNG",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "FESTGESTELLT WORDEN,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 70,
+          "note": "Einleitung der Folge."
+        },
+        {
+          "de": "UNTERSUCHE MAN",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "MEHR.",
+          "he": [],
+          "displayAt": 69,
+          "note": "Goldschmidt verdeutlicht das Ende der Untersuchung."
+        },
+        {
+          "de": "SEIN UNVERSCHULDETER",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "UND ZWEIFELHAFTER",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "[FLUSS]",
+          "he": [],
+          "displayAt": 73,
+          "note": "Deutsches Bezugsnomen zu den beiden substantivierten Fallbezeichnungen."
+        },
+        {
+          "de": "UND",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "SEIN SAMEN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "SIND DANN",
+          "he": [],
+          "displayAt": 76,
+          "note": "Deutsche Kopula und Zeitbestimmung zum Rangprädikat."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "DIE SACHE",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "HAT EINE STÜTZE.",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "WAHRNEHMUNG,",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 82,
+          "note": "Deutsches Folgesignal."
+        },
+        {
+          "de": "UNTERSUCHE MAN",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "IHN,",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "BEI DER ZWEITEN",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "UNTERSUCHE MAN IHN,",
+          "he": [],
+          "displayAt": 84,
+          "note": "Das hebräische בשנייה setzt die zuvor ausgesprochene Entscheidung voraus; Goldschmidt wiederholt sie."
+        },
+        {
+          "de": "BEI DER DRITTEN",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "UNTERSUCHE MAN",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "HIN",
+          "he": [
+            88
+          ],
+          "note": "Goldschmidts Haupttext hat HIN an der Stelle des Objektpronomens אותו."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "MEHR.",
+          "he": [],
+          "displayAt": 86,
+          "note": "Deutsch markiert den Abbruch weiterer Untersuchung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "ELI͑EZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            90
+          ],
+          "note": "Kaufmann nennt אלעזר (Eleasar); der deutsche Text nennt Eliezer."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "BEI DER DRITTEN",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "UNTERSUCHE. MAN",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "IHN,",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "DES OPFERS.",
+          "he": [
+            98
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3
+          ],
+          "reason": "Kein deutsches Einzelwort für die Akkusativpartikel."
+        },
+        {
+          "he": [
+            74
+          ],
+          "reason": "שכבת „Erguss“ wird in der Fügung שכבת זרעו mit deutschem „Samen“ nur indirekt bezeichnet."
+        },
+        {
+          "he": [
+            92
+          ],
+          "reason": "Kaufmann nennt „bei der dritten“ vor אף בשלישית bereits einmal. Im Deutschen erscheint die Angabe einmal."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d4e0c4721fdf2902901b8e0720f83101512d8700020a218fb550e71b50b1b52c",
+      "germanMainTextSha256": "6443febb7b6bac4bfafeb5daf787db14902408571d79a332b3f36d5c87d1d20d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SAMENERGUSS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "HATTE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINEN STUNDENTAG",
+          "he": [
+            5,
+            6
+          ],
+          "note": "מעת לעת „von einem Zeitpunkt bis zum gleichen Zeitpunkt“ ist im Deutschen das Zeitmaß Stundentag."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DURCH FLUSS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt macht die Einschränkung auf den Kalendertag ausdrücklich."
+        },
+        {
+          "de": "DIESEN TAG.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ALS NICHTJUDE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAMENERGUSS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HATTE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND SICH BEKEHRT HAT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO KANN",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung gibt die Möglichkeit des Eintritts der Unreinheit modal wieder."
+        },
+        {
+          "de": "ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SOFORT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "FLUSSUNREIN",
+          "he": [
+            18,
+            17
+          ],
+          "note": "Das Kompositum verbindet die Unreinheit mit ihrer Ursache, dem Fluss."
+        },
+        {
+          "de": "SEIN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "BEI DER, DIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HATODER",
+          "he": [
+            19,
+            21
+          ],
+          "note": "Der Wortlaut verbindet „hat“ aus dem Verb der Wahrnehmung mit „oder“ aus dem nächsten Fall."
+        },
+        {
+          "de": "SICH IN GEBURTSWEHEN BEFINDET,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST ES EIN",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt ergänzt die deutsche Prädikation zum Zeitmaß."
+        },
+        {
+          "de": "STUNDENTAG.",
+          "he": [
+            22,
+            23
+          ],
+          "note": "מעת לעת bezeichnet die volle Dauer von 24 Stunden."
+        },
+        {
+          "de": "BEIM SCHLAGEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SEINES SKLAVEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IST UNTER",
+          "he": [],
+          "displayAt": 27,
+          "note": "Das Gesetzeszitat wird im Deutschen als zu deutender Ausdruck eingeführt."
+        },
+        {
+          "de": "‘TAG",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TAGE’EIN",
+          "he": [
+            29
+          ],
+          "note": "Der deutsche Haupttext schließt das Zitat und setzt den unbestimmten Artikel für das folgende Zeitmaß ohne Zwischenraum an das letzte Wort."
+        },
+        {
+          "de": "STUNDENTAG",
+          "he": [
+            30,
+            31
+          ],
+          "note": "Die hebräische Zeitformel entspricht dem deutschen Kompositum."
+        },
+        {
+          "de": "ZU VERSTEHEN.",
+          "he": [],
+          "displayAt": 30,
+          "note": "Deutsches Verb, das den zitierten Ausdruck als Definition kennzeichnet."
+        },
+        {
+          "de": "DIE DREI",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IM FALLE,",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt führt den Fall mit einem Bezugsnomen ein."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EIN HUND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "FLEISCH",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "VON EINER LEICHE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GEFRESSENHAT,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 38,
+          "note": "Deutsche Kopula zum Zeitmaß."
+        },
+        {
+          "de": "STUNDENTAGE;",
+          "he": [
+            38,
+            39
+          ],
+          "note": "מעת לעת ist die Zeitformel für die Dauer von jeweils 24 Stunden."
+        },
+        {
+          "de": "SO LANGE",
+          "he": [],
+          "displayAt": 40,
+          "note": "Der Übersetzer macht die Fortdauer des Zustands während dieser Frist ausdrücklich."
+        },
+        {
+          "de": "BLEIBT",
+          "he": [],
+          "displayAt": 40,
+          "note": "Verb des Fortbestehens zur hebräischen Nominalkonstruktion."
+        },
+        {
+          "de": "ES",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IN SEINEM ZUSTANDE.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            25
+          ],
+          "reason": "Die Objektmarkierung vor dem Sklaven hat keine eigene deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d07d1afbd7b663881689f1178f7ddc99c9a8521384c85767fa66b474191c9e09",
+      "germanMainTextSha256": "0a0d55c0eaa67b53e643fe97f2ab4d118234afac8e228fb254881065049dc78d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AUF FÜNF",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ARTEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SODASS ES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [],
+          "displayAt": 8,
+          "note": "Das deutsche Demonstrativpronomen klärt, dass der Mensch seinerseits die Kleider verunreinigt."
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN MACHT:",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die nachstehende Liste von Partizipien wird deutsch als Reihe von Mitteln eingeführt."
+        },
+        {
+          "de": "STEHEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SITZEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "LIEGEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HÄNGENUND",
+          "he": [
+            13,
+            14
+          ],
+          "note": "„Hängen“ und die Konjunktion des folgenden ונישען sind im deutschen Haupttext ohne Zwischenraum verbunden."
+        },
+        {
+          "de": "LEHNEN;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEN MENSCHEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUF SIEBEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ARTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SODASS ER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN MACHT:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DURCH",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt führt die Reihe der Haltungen und Übertragungsweisen präpositional ein."
+        },
+        {
+          "de": "STEHEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SITZEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "LIEGEN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "HÄNGEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "LEHNEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BERÜHREN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UND TRAGEN.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            17
+          ],
+          "reason": "Die Objektmarkierungen vor Lager und Mensch bilden keine eigenen deutschen Wörter."
+        },
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das erste לטמא ist in Goldschmidts Konstruktion durch die Verbindung beider Objekte mit gemeinsamem „unrein macht“ nur einmal verbal entfaltet."
+        },
+        {
+          "he": [
+            15,
+            27
+          ],
+          "reason": "Das Waw der Satz- bzw. Listenglieder wird durch Interpunktion ausgedrückt."
+        }
+      ]
+    }
+  }
+]

@@ -3,17 +3,18 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'../..'),load=file=>{const x={window:{}};vm.runInNewContext(fs.readFileSync(path.join(root,file),'utf8'),x);return x.window;};
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
-function audit({seder,name,requireApplied=false}){
+function audit({seder,name,requireApplied=false,edition}){
 const catalog=load('mishnah-german-catalog.js').MISHNAH_GERMAN_CATALOG;
 const tc=load('mishnah-textcrit-catalog.js').MISHNAH_TEXTCRIT_CATALOG;
 const records=new Map();
 for(const file of ['reviewed-prefixes.json',...fs.readdirSync(__dirname).filter(f=>/^context-review-.*\.json$/.test(f)).sort()])for(const r of JSON.parse(fs.readFileSync(path.join(__dirname,file),'utf8')))if(r.fullUnit)records.set([r.title,r.version,r.ref].join('|'),r);
-const report={scope:'All existing German main-text units in Seder '+name,units:0,germanWords:0,contextReviewedUnits:0,wordReviewedUnits:0,reviewedGermanWords:0,mappedGermanWords:0,uncertainGermanWords:0,missing:[],schemaIssues:[],unaccountedHebrew:[],unreviewedHebrewUnits:[],sourceUnitsWithoutOwnHebrew:[],unplacedGermanGroups:[],tractates:[]};
+const report={scope:(edition?edition+' main-text units':'All existing German main-text units')+' in Seder '+name,units:0,germanWords:0,contextReviewedUnits:0,wordReviewedUnits:0,reviewedGermanWords:0,mappedGermanWords:0,uncertainGermanWords:0,missing:[],schemaIssues:[],unaccountedHebrew:[],unreviewedHebrewUnits:[],sourceUnitsWithoutOwnHebrew:[],unplacedGermanGroups:[],tractates:[]};
 for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===seder)){
  const b=load(catalog[title].file).MISHNAH_GERMAN_BOOKS[title];
  const raw=load(item.file),witness=(raw.MISHNAH_TEXTCRIT||raw.MISHNAH_TEXTCRIT_BOOKS[title]).witnesses.K,k=witness.units;
  const stats={title,units:0,reviewed:0,wordReviewed:0,words:0,uncertainWords:0};
- for(const [version,v]of Object.entries(b.versions))for(const [ref,u]of Object.entries(v.units)){
+ const versions=Object.entries(b.versions).filter(([key])=>!edition||key===edition);
+ for(const [version,v]of versions)for(const [ref,u]of Object.entries(v.units)){
   const key=[title,version,ref].join('|'),r=records.get(key),n=u.text.split(/\s+/).length;
   report.units++;report.germanWords+=n;stats.units++;stats.words+=n;
   if(!k[ref])report.sourceUnitsWithoutOwnHebrew.push({title,version,ref,words:n});
@@ -57,7 +58,7 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===sed
   }
   report.contextReviewedUnits++;stats.reviewed++;
  }
- for(const [version,v]of Object.entries(b.versions)){
+ for(const [version,v]of versions){
   const targets=new Map(Object.entries(v.units).map(([ref,u])=>[ref,u.he])),seen=new Map();
   for(const [ref]of Object.entries(v.units)){
    const r=records.get([title,version,ref].join('|'));if(!r)continue;
@@ -76,8 +77,8 @@ for(const [title,item]of Object.entries(tc).filter(([,v])=>v.coordinate[0]===sed
 }
 return report;
 }
-function run(seder,name){
- const report=audit({seder,name,requireApplied:process.argv.includes('--require-applied')});
+function run(seder,name,edition){
+ const report=audit({seder,name,edition,requireApplied:process.argv.includes('--require-applied')});
  console.log(JSON.stringify(report,null,2));
  const requireWords=process.argv.includes('--require-word-reviewed');
  if(requireWords&&report.wordReviewedUnits!==report.units)process.exitCode=1;

@@ -1,0 +1,2400 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "912b0554ecd2899d9a4b17c4237f13df93f29222b072908c44ca928c9651dafb",
+      "germanMainTextSha256": "824de1507de29789614ada670beeb38a6f9d1127c049782b56b7b0a9c4eada8d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE FLUSSWAHRNEHMUNG",
+          "he": [
+            1,
+            3
+          ],
+          "note": "Das deutsche Kompositum verbindet ראייה mit שלזוב, der Bestimmung als Fluss."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GEMACHT HAT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GLEICHT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 6,
+          "note": "Das Deutsche schiebt die Zuschreibung an die Schule als Vergleichssatz ein."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINER FLUSSVERDÄCHTIGEN,",
+          "he": [
+            7
+          ],
+          "note": "שומרת ist hier die Frau, die nach einem Flusstag einen Tag abwartet; die deutsche Benennung fasst diesen Zustand zusammen."
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 13,
+          "note": "Deutsche Einleitung des eingeschobenen Schulvotums."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ERGUSSBEHAFTETEN.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "בעל קרי wird durch ein deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINE WAHRNEHMUNG GEHABT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AM ZWEITEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[TAGE]",
+          "he": [],
+          "displayAt": 18,
+          "note": "Das Bezugswort des Ordinals wird in Klammern ergänzt."
+        },
+        {
+          "de": "AUSGESETZT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND AM DRITTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WIE ZWEI,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die hebräische Nominalaussage erhält ein Subjekt und eine Kopula."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 29,
+          "note": "Der Übersetzer schiebt das Schulvotum ein."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "RICHTIGER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND DIE SCHULE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HLLLELS",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ER VERUNRELNIGE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND BENÖTIGE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "IM WASSER,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "JEDOCH SEI ER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "EINEM OPFER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BEFREIT.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "JEHTJDA",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "IN DIESEM FALLE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "PFLICHTET",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "BEI,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DASS ER KEIN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "RICHTIGER",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SEI,",
+          "he": [],
+          "displayAt": 55,
+          "note": "Deutscher Konjunktiv der abhängigen Aussage."
+        },
+        {
+          "de": "SIE STREITEN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [],
+          "displayAt": 59,
+          "note": "Die Übersetzung führt den positiven Gegenfall adversativ ein."
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "DEN FALL,",
+          "he": [
+            58
+          ],
+          "note": "Die Frage מה „was?“ wird als substantivierter Fall umschrieben."
+        },
+        {
+          "de": "WENN JEMAND",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "WIE ZWEI,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "AM ZWEITEN",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "[TAGE]",
+          "he": [],
+          "displayAt": 67,
+          "note": "Erläuterung zur Tageszahl."
+        },
+        {
+          "de": "AUSGESETZT HAT",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "UND AM DRITTEN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT.",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [],
+          "displayAt": 75,
+          "note": "Kopula und Subjekt zum Statusurteil."
+        },
+        {
+          "de": "EIN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "VOLLSTÄNDIGER",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER,",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 77,
+          "note": "Kaufmann reiht das zweite Schulvotum ohne Konjunktion an."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "ER MACHE",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "UND BENÖTIGE",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "IM WASSER,",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "JEDOCH SEI ER",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "EINEM OPFER",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "BEFREIT.",
+          "he": [
+            87
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            8,
+            9,
+            10
+          ],
+          "reason": "Die Tagesregel יום כנגד יום wird in der pauschalen deutschen Benennung der Frau nicht ausgesprochen."
+        },
+        {
+          "he": [
+            41,
+            86
+          ],
+          "reason": "Der hier zweimal im Kaufmann-Text verlangte Zusatz חיים „lebendig, fließend“ fehlt bei „Wasser“."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "Das zweite על vor „wer wahrnimmt“ ist nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "245429ded93acf6364de21e84fc2f0c1550db04ae8badb211c04fb62e78ab419",
+      "germanMainTextSha256": "7adba4f066435e24f4672951e4a4903038c3ac7c5b6937f8e6e666e697b8630c"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DRITTEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER ZÄHLUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SEINES FLUSSES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ERGUSS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO SIND,",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Fassung formuliert die Folge als Adjektivprädikat."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Einleitung des Schulvotums."
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE BEIDEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VORANGEHENDEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HINFÄLLIG,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DIE SCHULE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            16,
+            18
+          ],
+          "note": "לא … אלא „nicht … außer“ wird als Ausschlusspartikel zusammengezogen."
+        },
+        {
+          "de": "DER EINE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 17,
+          "note": "Deutsch ergänzt die Kopula."
+        },
+        {
+          "de": "HINFÄLLIG.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "JIŠMA͑ÉL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AM ZWEITEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[TAGE]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Zum Ordinal wird der Tag in Klammern ergänzt."
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 25,
+          "note": "Deutsche Kopula des Rangurteils."
+        },
+        {
+          "de": "DER VORANGEHENDE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HINFÄLLIG,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 27,
+          "note": "Deutscher Anschluss der folgenden Meinung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AM ZWEITEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "AM DRITTEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT:",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIE BEIDEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "VORANGEHENDEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "TAGE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SEIEN",
+          "he": [],
+          "displayAt": 39,
+          "note": "Deutsche Kopula zum Ergebnis der Zählung."
+        },
+        {
+          "de": "HINFÄLLIG,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND DIE SCHULE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "HILLELS",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            46,
+            48
+          ],
+          "note": "לא … אלא beschränkt das Ergebnis auf einen Tag."
+        },
+        {
+          "de": "DER EINE TAG",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 47,
+          "note": "Deutsche Kopula zum Ergebnis der Zählung."
+        },
+        {
+          "de": "HINFÄLLIG.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "JENE",
+          "he": [],
+          "displayAt": 50,
+          "note": "Zum pluralischen „sie räumen ein“ setzt Goldschmidt ein ausdrückliches Subjekt mit Bezug auf die Schule."
+        },
+        {
+          "de": "PFLICHTET JEDOCH BEI,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "DASS,",
+          "he": [],
+          "displayAt": 51,
+          "note": "Unterordnung der eingeräumten Aussage im Deutschen."
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "AM VIERTEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            53,
+            55
+          ],
+          "note": "Die ausschließende Konstruktion שלא … אלא ist deutsch eine Partikel."
+        },
+        {
+          "de": "DER EINE TAG",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "HINFÄLLIG",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "SEI.",
+          "he": [],
+          "displayAt": 54,
+          "note": "Kopula der abhängigen Rede."
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 57,
+          "note": "Der Übersetzer nimmt die vorausgegangene Regel demonstrativ auf."
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "ERGUSS",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN HAT,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "FLUSS",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "SO SIND,",
+          "he": [],
+          "displayAt": 66,
+          "note": "Deutsche Kopula der Rechtsfolge."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [],
+          "displayAt": 64,
+          "note": "Die Präposition zur Datumsangabe ist ergänzt."
+        },
+        {
+          "de": "SIEBENTEN",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "TAGE,",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "DIB VORANGEHENDEN",
+          "he": [
+            67
+          ],
+          "note": "Die deutsche Quelle druckt DIB vor „vorangehenden“, den früheren Tagen."
+        },
+        {
+          "de": "HINFÄLLIG.",
+          "he": [
+            66
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19,
+            49,
+            56
+          ],
+          "reason": "יומו bezeichnet „seinen Tag“; der Possessivbezug tritt bei „der eine“ zurück."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Die erste Wiederholung „wahrnimmt“ wird im Deutschen von beiden Zeitangaben geteilt."
+        },
+        {
+          "he": [
+            60
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Inversion „hat er“ enthalten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "aae02159795080218a8dcd12478677b8ee5cf5b2a5c2c3c29ef676d5bdaa4435",
+      "germanMainTextSha256": "6d2b6b31ef5be85a7f1e32d6c3e0824ec880ec62edad541d842fa6dbf9066514"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AN EINEM TAGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AM FOLGENDEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Fallalternative wird deutsch explizit eingeführt."
+        },
+        {
+          "de": "AN EINEM TAGE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AM FOLGENDEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINMAL,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die nächste Fallalternative erhält eine eigene Konjunktion."
+        },
+        {
+          "de": "DREIMAL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "TAGEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IN DREI",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NÄCHTEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "RICHTIGER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c64361d0a258b9871cb9955c56b0bffb40a9db21331864513702f048e099dd4c",
+      "germanMainTextSha256": "701a10b628b4e777c5d43a6977580475fd867cde5d0bc85556e248ccee7c826f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINER UNTERBRECHUNG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN DER DAUER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND ABTROCKNENS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WIE ZWEI,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WIE ZWEI,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINER UNTERBRECHUNG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IN DER DAUER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND ABTROCKNENS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "RICHTIGER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            26
+          ],
+          "reason": "כך verweist in ואחר כך auf den zuvor geschilderten Vorgang. Es wird beim deutschen „nach einer Unterbrechung“ nicht eigens pronominal wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:5",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "b01a03371127b43c51c82924b2b8ea0f9a41ee68f99b2f67df36442170c1f723",
+      "germanMainTextSha256": "c197687736b1ab380c920fbf818670099ec4c24a6f1f96ef1f9345c664a02b1d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WIE DREI,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DAS IST",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "[DIE DAUER DES WEGES]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die Klammer verdeutlicht, dass die Wegstrecke als Zeitmaß dient."
+        },
+        {
+          "de": "VON",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GADJAVAN",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Kaufmann schreibt den Ortsnamen in zwei Wörtern גד יוון; Goldschmidt in einem."
+        },
+        {
+          "de": "BIS ZUM ŠILOAḤ,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS IST",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE DAUER VON",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND ZWEIMAL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ABTROCKNEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "RICHTIGER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETER.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WAHRGENOMMEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WIE ZWEI,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "Der Folgesatz wird eigens eingeleitet."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SITZ",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND LAGER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND BENÖTIGT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DES UNTERTAUCHENS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN QUELLWASSER,",
+          "he": [
+            27,
+            28
+          ],
+          "note": "Das deutsche Kompositum gibt מים חיים „lebendiges Wasser“ wieder."
+        },
+        {
+          "de": "JEDOCH IST ER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINEM OPFER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BEFREIT.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SIE SPRECHEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die deutsche Verbrektion verlangt eine Präposition."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "LANGEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WAHRNEHMUNG",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das Bezugsnomen zu „einer“ wird aus der Fallbeschreibung wiederholt."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            35,
+            39
+          ],
+          "note": "Die Ausschlussformel לא … אלא ergibt im Deutschen „nur“."
+        },
+        {
+          "de": "IN DEM FALLE,",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt führt den Bedingungssatz durch ein Bezugsnomen ein."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "1:6",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed28e343bf18cc3241c996f3345b70bf100873a46f984eb6356f86270fe15363",
+      "germanMainTextSha256": "58ad505170a791195fb1cb4f124b8341022702ef166dd2e89e76a81d7b5b0f4d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AM TAGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND EINMAL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BEI ABENDDÄMMERUNG",
+          "he": [
+            4,
+            5
+          ],
+          "note": "בין השמשות bezeichnet als fester Zeitausdruck den Übergang zwischen den Tagen."
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die zweite Fallkonstellation wird im Deutschen mit einer Konjunktion eingeführt."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEI ABENDDÄMMERUNG",
+          "he": [
+            7,
+            8
+          ],
+          "note": "בין השמשות ist eine Zeitangabe, die das Deutsche mit einem Kompositum wiedergibt."
+        },
+        {
+          "de": "UND EINMAL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AM FOLGENDEN TAGE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO IST ES,",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die vorangestellte Folge erhält Subjekt und Kopula, bevor die Bedingung eingeschoben wird."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 12,
+          "note": "Unpersönliches deutsches Subjekt."
+        },
+        {
+          "de": "SICHER IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DASS EIN TEIL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER WAHRNEHMUNG",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZU DIESEM TAGE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND EIN TEIL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ZUM FOLGENDEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GEHÖRT,",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das Deutsche ergänzt das Verb der zeitlichen Zugehörigkeit zu den Präpositionalangaben."
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 18,
+          "note": "Das Deutsche verbindet Gewissheit über den Zeitpunkt mit der rechtlichen Gewissheit."
+        },
+        {
+          "de": "SICHER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND DES OPFERS,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Fragebedingung „ist es zweifelhaft“ verwendet die Kopula in Erststellung für das konditionale אם."
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 22,
+          "note": "Unpersönliches deutsches Subjekt."
+        },
+        {
+          "de": "ZWEIFELHAFT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "OB EIN TEIL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER WAHRNEHMUNG",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZU DIESEM TAGE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND EIN TEIL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ZUM FOLGENDEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEHÖRT,",
+          "he": [],
+          "displayAt": 25,
+          "note": "Deutsches Verb zur Zeitzugehörigkeit der beiden Teile."
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 28,
+          "note": "Das deutsche Urteil erhält Subjekt, Kopula und Folgewort."
+        },
+        {
+          "de": "SICHER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DES OPFERS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BESTEHT EIN ZWEIFEL.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [],
+          "displayAt": 33,
+          "note": "Die deutsche Datumsangabe benötigt eine Präposition."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "TAGEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BEI ABENDDÄMMERUNG",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Der feste Zeitausdruck בין השמשות wird mit dem deutschen Kompositum wiedergegeben."
+        },
+        {
+          "de": "WAHRGENOMMEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 37,
+          "note": "Das deutsche Urteil wird eigens eingeleitet."
+        },
+        {
+          "de": "BESTEHT EIN ZWEIFEL",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SOWOHL",
+          "he": [],
+          "displayAt": 38,
+          "note": "Goldschmidt kündigt die Doppelung der Rechtsfolge an."
+        },
+        {
+          "de": "HINSICHTLICH DER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNREINHEITALS",
+          "he": [
+            38,
+            39
+          ],
+          "note": "In der digitalen Quelle steht Fußnote 10 zwischen „Unreinheit“ (לטומאה) und „als“ (mit „auch“ zum zweiten Glied ולקרבן). Beim Ausblenden der Fußnote ergibt sich das ungetrennte Haupttextwort UNREINHEITALS."
+        },
+        {
+          "de": "AUCH HINSICHTLICH DES OPFERS,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 46,
+          "note": "Deutsche Einleitung des verkürzten letzten Falls."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            46
+          ],
+          "note": "Goldschmidts abschließender Fall nennt nur den Zweifel hinsichtlich der Unreinheit und entspricht damit dem letzten אחת bei Kaufmann. Der vorangehende ähnliche Fall nennt auch das Opfer und fehlt im Deutschen."
+        },
+        {
+          "de": "BEI ABENDDÄMMERUNG,",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Das deutsche Kompositum gibt die Zeitangabe בין השמשות wieder."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 49,
+          "note": "Einleitung der Folgerung."
+        },
+        {
+          "de": "BESTEHT EIN ZWEIFEL",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "reason": "Zwischen den beiden letzten Fällen hat Kaufmann eine weitere Zeile mit einer Wahrnehmung in der Dämmerung und Zweifel bei Unreinheit sowie Opfer. Goldschmidt enthält nach dem Zweitagefall nur noch den Einzelfall mit Unreinheitszweifel."
+        },
+        {
+          "he": [
+            16,
+            26
+          ],
+          "reason": "Das Suffix in ומקצתה bzw. ומיקצתה („und ein Teil davon“) ist bei Goldschmidts wiederholtem „und ein Teil“ mitverstanden."
+        }
+      ]
+    }
+  }
+]

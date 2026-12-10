@@ -1,0 +1,6650 @@
+[
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a2a5b328d5594a24b9b1dd1841315b3ee4f42912547d40dbed5f1c8589d58d8c",
+      "germanMainTextSha256": "ae2636adf1698b05cf6508f4df92a32bec3ab281ec10750fe5fc010ffbe42610"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN EINEM FLUSSE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UNTERGETAUCHT IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung markiert die Abfolge durch „darauf“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ANDEREN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VOR SICH",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HATTE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ÜBERSCHRITTEN HAT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAS ANDERE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "[WASSER]",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "DAS ERSTE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GEREINIGT.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14
+          ],
+          "note": "„Jemand“ verallgemeinert das hebräische חבירו („sein Gefährte“)."
+        },
+        {
+          "de": "IHN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IM RAUSCHE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            15
+          ],
+          "note": "„Im Rausche“ weicht vom transkribierten לשוברו („um ihn zu brechen“) ab. Eine Lesart mit שכר („betrunken“) käme dem Deutschen näher."
+        },
+        {
+          "de": "HINABGESTOSSEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SEIN VIEH,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DAS ANDERE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DAS ERSTE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEREINIGT.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 22,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung verbindet die Fallangaben hier ausdrücklich."
+        },
+        {
+          "de": "IM SCHERZE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 27,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            27,
+            28,
+            29
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "„Fluss“ wird beim zweiten Fluss nur durch das deutsche „einen anderen“ wiederaufgenommen."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Kaufmann nennt den zweiten Fluss nochmals pronominal als Ziel der Durchquerung (בו)."
+        },
+        {
+          "he": [
+            11
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            24
+          ],
+          "reason": "Der Partner im Spiel (עימו „mit ihm“) bleibt im Deutschen unausgesprochen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "7ad103ce8ec0c0d437adda6fe0ca42aad2e2319b577f236d6d824bf5184bea0d",
+      "germanMainTextSha256": "04c0db24f7489998a797ccbbff9baf4f3382e1998c6c928a4ccca2f7e8b9a9fe"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SCHWIMMT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Die deutsche Präposition „im“ ersetzt die hebräische Ortsangabe על פני („auf der Oberfläche“)."
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 6,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "DAS AUFSPRITZENDE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Übersetzung ergänzt das erschlossene Bezugswort „Wasser“ bei „das Aufspritzende“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            6,
+            7,
+            8
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "BEABSICHTIGT",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Die Verberststellung vereinigt die Bedingung ואם mit dem Verb des Beabsichtigens."
+        },
+        {
+          "de": "ER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SEINEN NÄCHSTEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZU BESPRITZEN,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das transitive „bespritzen“ fasst להתיז על („spritzen auf“) zusammen."
+        },
+        {
+          "de": "SO",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 16,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            16,
+            17,
+            18
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "MACHT JEMAND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IM WASSER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINEN VOGEL,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 26,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 26,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "DAS VERSPRITZTE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 24,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung verbindet die Fallangaben hier ausdrücklich."
+        },
+        {
+          "de": "DAS HAFTEN BLEIBENDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            26,
+            27,
+            28
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            23
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "8e39e3ebd229ee4253b51e2025b3115cf8ce3561ed936cc06d46825731c210ca",
+      "germanMainTextSha256": "42e21459b0d482a355300371067138e755107239196122a49b676914b8eb17f1"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "TRAUFENWASSER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "FRÜCHTE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GEFALLEN WAR",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MAN SIE DLRCHGEWÜHLT HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAMIT SIE ABTROCKNEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "SIND SIE,",
+          "he": [],
+          "displayAt": 9,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 6,
+          "status": "reviewed",
+          "note": "Der deutsche Satz leitet die nachgestellte Zuschreibung mit einer eigenen Partikel ein."
+        },
+        {
+          "de": "R.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "Kaufmann nennt nur ר׳ ohne den in der deutschen Fassung hinzugesetzten Namen."
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "Der Name Šimo͑n ist beim abgekürzten ר׳ in Kaufmann nicht ausgeschrieben. Ob dieser Gelehrte gemeint ist, bleibt offen."
+        },
+        {
+          "de": "SAGT,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            7
+          ],
+          "note": "Die beiden deutschen Meinungen sind im Zeugen auf nur eine Zuschreibung ר׳ אומ׳ reduziert."
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            9,
+            10,
+            11
+          ],
+          "note": "Kaufmann hat nur das negative Urteil und keine zweite Formel für das bejahende Urteil Šimo͑ns."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 8,
+          "note": "Der Übergang zu einer zweiten Meinung ist ein Zusatz gegenüber Kaufmann.",
+          "status": "reviewed"
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Auch die zweite Meinung wird im Deutschen gesondert zugeschrieben.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Die Weisen“ werden im Zeugen bei der negativen Aussage nicht ausdrücklich als Urheber genannt.",
+          "status": "reviewed"
+        },
+        {
+          "de": "SAGEN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            7
+          ],
+          "note": "Das deutsche zweite „sagen“ hat neben der einzigen Zuschreibung ר׳ אומ׳ keine sichere gesonderte Entsprechung."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "48e24dab50f876d4b0b62d42458cf6c9a647457c04d679f8b0641d250491b351",
+      "germanMainTextSha256": "27689634ba3ef649954643aa3e9399f4c7b2023f3eeb2565ebb7fd88512bfc47"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE [WASSER]GRUBE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GEMESSEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE TIEFE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE BREITE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 9,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "TRYPHON.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "DIE TIEFE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MACHE ES",
+          "he": [],
+          "displayAt": 19,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            19,
+            20,
+            21
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 22,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "DIE BREITE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MACHE ES",
+          "he": [],
+          "displayAt": 24,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            24,
+            25,
+            26
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "9de5521e47cdc072768e2db51daca51bcc229b47e3be89c1a9b2a5ebb00b384c",
+      "germanMainTextSha256": "337071e203e87cd81139c4872f2a7b717e4df09f3723ffa8da9b7373fb33820e"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE HAND,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DEN FUSS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEN STAB",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IN DIE GRUBE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GESTECKT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UM FESTZUSTELLEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [],
+          "displayAt": 13,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            13,
+            14,
+            15
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "WENN ABER",
+          "he": [],
+          "displayAt": 16,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung formuliert den Fall als ausdrückliche Bedingung."
+        },
+        {
+          "de": "UM FESTZUSTELLEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WIEVIEL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 23,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            23,
+            24,
+            25
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINEN STEIN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN EINE GRÜBE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GEWORFEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UM FESTZUSTELLEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DARIN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 36,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 37,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "DAS AUFSPRITZENDE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            37,
+            38,
+            39
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "UND",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "AM STEINE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 42,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Das erste „oder“ zwischen Hand und Fuß ist im Deutschen als Komma realisiert."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das Besitzsuffix „seine“ ist im Deutschen durch den bestimmten Artikel ersetzt."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Auch am Fuß wird das Besitzsuffix nur durch den deutschen Artikel vertreten."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "28f21d6de4b9b15dde263e07ff54f0da53d1fad7a39e59240612a36802139546",
+      "germanMainTextSha256": "b45b3e15bf8f9668e2d780b234ea2397badfdcd7d6abb1d76dccf146ad704f7a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN FELL",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "KLOPFT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT ES,",
+          "he": [],
+          "displayAt": 5,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 3,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DES WASSERS,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            5,
+            6,
+            7
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 8,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "IM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            11,
+            12,
+            13
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "IM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MACHE ES",
+          "he": [],
+          "displayAt": 20,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            20,
+            21,
+            22
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SEINE ABSICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DEM SCHMUTZE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "HERAUSKOMME.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a37216ed197e09b880b162898f345357dbd2b67d9cb2ce291ec0d2d83a71e3d2",
+      "germanMainTextSha256": "44d7ae2cc8051c31813062f1ef3cda134282863ac6104b50247c3d297eec7956"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS WASSER,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MIT DEM SCHIFFE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM BEHÄLTER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND DEN RUDERN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MITKOMMT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 6,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            6,
+            7,
+            8
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "DAS",
+          "he": [],
+          "displayAt": 9,
+          "note": "Der deutsche Text wiederholt den Relativanschluss vor der zweiten Beispielreihe.",
+          "status": "reviewed"
+        },
+        {
+          "de": "MIT DEN FALLEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEN NETZEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND DEN GARNEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MITKOMMT,",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Mitkommt“ ist in der zweiten Reihe aus der ersten ergänzt.",
+          "status": "reviewed"
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 13,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            13,
+            14,
+            15
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Die Verberststellung mit „hat“ leitet den Fall אם ein und bildet das Perfekt von נער."
+        },
+        {
+          "de": "MAN ES ABGESCHÜTTELT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            18,
+            19,
+            20
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "FÜHRT MAN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EIN SCHIFF",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IN DAS",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GROSSE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "MEER,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UM ES ZU FESTIGEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BRINGT MAN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "[GLÜHENDEN]",
+          "he": [],
+          "displayAt": 28,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "NAGEL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN DEN REGEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HINAUS,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UM IHN ZU HÄRTEN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 31,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung verbindet die Fallangaben hier ausdrücklich."
+        },
+        {
+          "de": "LEGT MAN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EIN BRANDSCHEIT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IN DEN REGEN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UM ES ZU LÖSCHEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 38,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            38,
+            39,
+            40
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            32
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "0cb539d2f214581b973d1b414febbd90143af1675a1d2fc21e87d2314afed359",
+      "germanMainTextSha256": "27b2b4c91e1c587ce82f1a0f29ced0dfa668e4f75bd58a683d19ff855e01fde7"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "[DAS WASSER AUF]",
+          "he": [],
+          "displayAt": 0,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TISCH-SCHUTZDECKE",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Das Kompositum enthält die Schutzdecke קסייה und ihren Tisch-Bezug שלשולחנות."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZIEGELMATTE",
+          "he": [
+            3,
+            4,
+            5
+          ],
+          "note": "Das deutsche Kompositum vereinigt שיפה „Matte“ und den im Zeugen auf zwei Indizes geteilten Zusatz „für Ziegel“."
+        },
+        {
+          "de": "MACHT",
+          "he": [],
+          "displayAt": 7,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            7,
+            8,
+            9
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Die Verberststellung mit „hat“ vereinigt die Bedingung ואם mit dem Perfekt von נער."
+        },
+        {
+          "de": "MAN ES ABGESCHÜTTELT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [],
+          "displayAt": 12,
+          "status": "reviewed",
+          "note": "Das deutsche Kausativverb trägt die Umschreibung der Rechtsformel mit „empfänglich“."
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            12,
+            13,
+            14
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e4d2eb5975759a9262afc7c8ef332284a69009dbd9b96b04c8f2d6af872a89c8",
+      "germanMainTextSha256": "818d2993b23710f27bc08222f3ce1109e28936d936a999a8adc32c276d4a1548"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "JEDER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "STRAHLIST",
+          "he": [
+            1
+          ],
+          "note": "„Strahlist“ ist im Quelltext ein Wort. Die Kopula ist im Deutschen ergänzt."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [],
+          "displayAt": 1,
+          "note": "„Der“ nimmt den zuvor genannten Strahl wieder auf.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HONIGS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZIPHINUND",
+          "he": [
+            5,
+            6
+          ],
+          "note": "Der Quelltext verbindet „Ziphin“ mit dem „und“ vor הצפחת."
+        },
+        {
+          "de": "DES HONIGBREIES;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE SCHULE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ŠAMMAJS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Übersetzung ergänzt das erschlossene Bezugswort „[Strahl]“ als Artikel.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DES BREIES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VON GRAUPEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 13,
+          "note": "Das Deutsche setzt „und“ zwischen die beiden Breiangaben.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VON BOHNEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NACH RÜCKWÄRTS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZIEHT.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "918abb8c3e07a061d2e5d61773ba984569afe13757c6e8072e1b4163caeece33",
+      "germanMainTextSha256": "292270aa3a156762ac7de75faea4d7e7f024ec7cbb5ec57c10fd96d2705189cd"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "GIESST MAN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON HEISSEM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN HEISSES,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "VON KALTEM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN KALTES,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 5,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung verbindet die Fallangaben hier ausdrücklich."
+        },
+        {
+          "de": "VON HEISSEM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IN KALTES,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 7,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 8,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VON KALTEM",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IN HEISSES,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON HEISSEM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN HEISSES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GIESST",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE HITZE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNTEREN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STÄRKER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die Kopula zum Komparativ steht im Deutschen ausdrücklich.",
+          "status": "reviewed"
+        },
+        {
+          "de": "SEI ES",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Fassung ergänzt die Kopula des abschließenden Urteils.",
+          "status": "reviewed"
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "Der ausdrückliche Vergleich „als die des oberen [Gefäßes]“ ist in der deutschen Fassung nur im Komparativ „stärker“ vorausgesetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "5:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "cd564c09341f6f5a375d46cb4fd1e0510742ff59e5e24c9b053e19df492b8623",
+      "germanMainTextSha256": "2ff3a15dcc0a3b152dab6c0347ae9863d4fafce70c75f6a7160ec504f1d3c9f3"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "EINE FRAU,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEREN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREINEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "TOPF",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UMRÜHRT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "IHRE HÄNDE,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SIE SCHWITZEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN IHRE HÄNDE UNREIN SIND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Der deutsche Text nennt „wenn ihre Hände unrein sind“ ausdrücklich als Voraussetzung des zweiten Falls. Kaufmann beginnt diesen Fall mit „und sie rührt in einem reinen Topf“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "UND SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "TOPF",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UMRÜHRT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "DER TOPF,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IHRE HÄNDE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SCHWITZEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIE TROPFEN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 24,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "TRAUBEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WAGSCHALE",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das deutsche „Wagschale“ umfasst כף, Schale, und מאזנים, Waage."
+        },
+        {
+          "de": "WIEGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 30,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "DER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IN DER SCHALE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "[ZURÜCKBLEIBENDE]",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Klammer verdeutlicht die Lage des Weins in der Waagschale.",
+          "status": "reviewed"
+        },
+        {
+          "de": "WEIN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "MAN IHN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DAS GEFÄSS",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GIESST.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DEM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "FALLE,",
+          "he": [],
+          "displayAt": 38,
+          "note": "„Falle“ ergänzt das deutsche Vergleichsgefüge.",
+          "status": "reviewed"
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die Übersetzung formuliert das Vergleichsbeispiel ausdrücklich als Bedingung.",
+          "status": "reviewed"
+        },
+        {
+          "de": "KÖRBE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "OLIVEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "TRAUBEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "TROPFEN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            35
+          ],
+          "reason": "Die Einleitung הרי wird neben „dies gleicht“ nicht wiedergegeben."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "Die hebräische Relativkopula zum Tropfen der Körbe erhält im Deutschen keine gesonderte Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "18ffdd30630c04a7d6d5cede8e5f3704ed75a2faafda47bb9136c787603c1a30",
+      "germanMainTextSha256": "83190baf36948473ab1dd4cab8ace54a9bc38368b5eb6a92b3e07ca30f56c9f1"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SEINE FRÜCHTE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER MADEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUF DAS DACH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GEBRACHT HAT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "TAU",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUF SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GEFALLEN IST,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 8,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH;",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Verberststellung mit „hat“ leitet den Fall ואם ein und bildet das Perfekt von נתכוון."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BEABSICHTIGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 17,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            17,
+            18,
+            19
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "HAT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EIN TAUBER,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EIN BLÖDER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ODER EIN MINDERJÄHRIGER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIE HINAUFGEBRACHT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "SIND SIE,",
+          "he": [],
+          "displayAt": 30,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Die hebräische konzessive Einleitung wird im Deutschen mit „auch wenn“ wiedergegeben."
+        },
+        {
+          "de": "ER BEABSICHTIGT HAT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "TAU",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUF SIE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "FALLE,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH,",
+          "he": [
+            31,
+            32,
+            33
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "DENN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BEI DIESEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 36,
+          "note": "Goldschmidt macht den Gegensatz zwischen Handlung und Absicht mit „nur“ ausdrücklich.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DIE HANDLUNG",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WIRKSAM",
+          "he": [],
+          "displayAt": 36,
+          "note": "„Wirksam“ erläutert das hebräische „bei ihnen gibt es [Handlung]“ als Rechtswirkung.",
+          "status": "reviewed"
+        },
+        {
+          "de": "UND",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIE ABSICHT.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            38
+          ],
+          "reason": "Das hebräische „bei ihnen“ steht in beiden Satzhälften. Das Deutsche nennt es nur beim ersten Glied."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "d4f4e9ce15d87fac6c1211e721dcf36b82e043fcea041b305c72fbe2fad03c1e",
+      "germanMainTextSha256": "da63e72ff7127fbeb36a205d7c29bb70dac302905321b087f88dd4d3d95ccd1b"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[KRAUT]BÜNDEL,",
+          "he": [
+            2
+          ],
+          "note": "Die Klammer „[Kraut]“ erläutert die Art der nur als Bündel bezeichneten Ware."
+        },
+        {
+          "de": "PRESSFEIGEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            5
+          ],
+          "note": "Goldschmidt gibt das ו der letzten Objektmarkierung disjunktiv wieder."
+        },
+        {
+          "de": "KNOBLAUCH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF DAS DACH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEBRACHT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SIE SICH HALTEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "WERDEN SIE",
+          "he": [],
+          "displayAt": 10,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH..",
+          "he": [
+            11,
+            12,
+            13
+          ],
+          "note": "Die zitierte Formel „wenn [Wasser] daraufgegeben wird“ bezeichnet die Empfänglichkeit für Unreinheit. Goldschmidt gibt ihre rechtliche Wirkung wieder."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KRAUTBÜNDEL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MÄRKTEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 18,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 19,
+          "status": "reviewed",
+          "note": "Die deutsche Präposition führt die Zuschreibung an den folgenden Gelehrten ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE FRISCHEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ALS UNREIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ERKLÄRT HAT MAN SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "JA",
+          "he": [
+            26
+          ],
+          "note": "Die rhetorische Frage וכי … wird als bekräftigende deutsche Aussage mit „ja“ formuliert."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER FLÜSSIGKEIT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUS DEM’ MUNDE.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ARTEN",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Arten“ erläutert den hebräischen Plural der Mehle.",
+          "status": "reviewed"
+        },
+        {
+          "de": "MEHL",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "FEINMEHL",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 39,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DEN MÄRKTEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SPELTGRAUPEN,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "WEIZENGRAUPEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "GERSTENGRAUPEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 43,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "ÜBERALL",
+          "he": [
+            44,
+            45
+          ],
+          "note": "„Überall“ entspricht dem hebräischen בכל מקום („an jedem Ort“)."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            3
+          ],
+          "reason": "Die hebräische Objektmarkierung wird im Deutschen nicht gesondert wiedergegeben."
+        },
+        {
+          "he": [
+            27
+          ],
+          "reason": "Die hebräische Frage nach dem Grund (מפני מה) wird im Deutschen zum Aussagesatz mit „ja nur wegen …“."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Das Fragewort „was“ der hebräischen Frage nach dem Grund steht im deutschen Aussagesatz nicht ausdrücklich."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "7988e51391f72c7f214315ae24d3e9e967d5c1c05c3dac135246d42029fb726f",
+      "germanMainTextSha256": "fe3d1962e52ff1ef6eee8a121ac0b7065054d52b898d693fce98a772ef7c3d72"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ALLE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BEFINDEN SICH IN DER ANNAHME",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER REINHEIT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITSHÄNDLER;",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Flüssigkeitshändler“ vereinigt den Händler מוכר und die Ware משקה."
+        },
+        {
+          "de": "VERKAUFEN",
+          "he": [
+            7,
+            9
+          ],
+          "note": "Die Verberststellung formuliert die Bedingung אם zusammen mit der Verkaufshandlung."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 9,
+          "status": "reviewed",
+          "note": "Die deutsche Fassung verbindet die Fallangaben hier ausdrücklich."
+        },
+        {
+          "de": "MIT DIESEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Übersetzung betont das Hinzukommen der trockenen Früchte.",
+          "status": "reviewed"
+        },
+        {
+          "de": "TROCKENE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "FRÜCHTE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 13,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FISCHE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEFINDEN SICH IN DER ANNAHME",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT;",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGT:",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STÜCKE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VOM ILTITH,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IN KÖRBEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "KOMMENDE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ÄGYPTISCHE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "FISCH",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SPANISCHE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MAKRELEBEFINDEN",
+          "he": [
+            27,
+            29
+          ],
+          "note": "Die Quelle vereinigt „Makrele“ (קולייס) mit dem Beginn des deutschen Prädikats „befinden“ zur hebräischen Urteilsformel הרי אילו."
+        },
+        {
+          "de": "SICH",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN DER ANNAHME",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER REINHEIT.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "JEDE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ART",
+          "he": [],
+          "displayAt": 34,
+          "note": "„Art“ erläutert die allgemeine Aussage über Lake.",
+          "status": "reviewed"
+        },
+        {
+          "de": "LAKE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BEFINDET SICH IN DER ANNAHME",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ALL DIESEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DINGEN,",
+          "he": [],
+          "displayAt": 38,
+          "note": "Das Deutsche fügt den Gegenstandsbegriff „Dingen“ zum hebräischen „bei allen“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "FISCHLAKE,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 41,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "EIN MANN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "AUS DEM GEMEINEN VOLKE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GLAUBHAFT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 42,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "ER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 43,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "LEUTEN",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„Leuten“ nimmt im deutschen Dativ den Ablageort אצל und die Personengruppe עם auf."
+        },
+        {
+          "de": "AUS DEM GEMEINEN VOLKE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 49,
+          "note": "Die Übersetzung bekräftigt die beschriebene Hinterlegung mit „auch“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "ZUR AUFBEWAHRUNG GIBT.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "JA͑QOB",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "REINE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "LAKE",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "ETWAS",
+          "he": [
+            64,
+            65
+          ],
+          "note": "כל שהן ist die feste Maßangabe „irgendeine Menge“."
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "GEKOMMEN,",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "SEI SIE",
+          "he": [],
+          "displayAt": 66,
+          "note": "Die Kopula der deutschen indirekten Rede ist ausdrücklich gesetzt.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            66
+          ],
+          "note": "Goldschmidt beurteilt die Mischung als „verunreinigungsfähig“. Der Zeuge hat טמא, das sonst den bereits eingetretenen Zustand „unrein“ bezeichnet."
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            30
+          ],
+          "reason": "Das hebräische demonstrative Subjekt „diese“ ist im Deutschen beim namentlich genannten Fisch mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "da4f242623bf887a177ed2df04b7f3cd637aa4d5709551e8ec3de7f5d9066d4e",
+      "germanMainTextSha256": "eb0333fe105f3dad2e28e18fd4a85d2749299de0469410836f6f151b029e3b84"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SIEBEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ARTEN VON",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die deutsche Fassung erläutert die Aufzählung mit „Arten von“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "FLÜSSIGKEITEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "TAU,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WASSER,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WEIN,",
+          "he": [],
+          "displayAt": 4,
+          "note": "Der Wein gehört zur deutschen Liste der sieben Flüssigkeiten, fehlt aber in der überlieferten Aufzählung bei Kaufmann zwischen Wasser und Öl.",
+          "status": "reviewed"
+        },
+        {
+          "de": "ÖL,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BLUT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MILCH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BIENENHONIG.",
+          "he": [
+            8,
+            9
+          ],
+          "note": "„Bienenhonig“ umfasst Grundwort דבש und Herkunft דבורין."
+        },
+        {
+          "de": "WESPENHONIG",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Wespenhonig“ umfasst דבש und die Artangabe צורעי."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 12,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZUM ESSEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ERLAUBT.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "58bc0c933fef26ac7926a9fe9b64183d6ab97996bcfab09fbf3cee0af7879c23",
+      "germanMainTextSha256": "1e8da902bd7a0ca2248235aa5947d077cc4b24b26518ccda575313d46246898e"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Überschrift wird zum Existenzsatz erweitert.",
+          "status": "reviewed"
+        },
+        {
+          "de": "UNTERARTEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES WASSERS:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DEM AUGE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DEM OHRE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER NASE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEM MUNDE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "KOMMT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Übersetzung verbindet den Harn ausdrücklich mit der vorigen Gruppe.",
+          "status": "reviewed"
+        },
+        {
+          "de": "URIN,",
+          "he": [
+            11,
+            12
+          ],
+          "note": "מי רגלים bezeichnet den Harn als feste Wendung."
+        },
+        {
+          "de": "OB",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ERWACHSENEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON KINDERN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung gestaltet auch die Frage der Absicht ausdrücklich als Alternative.",
+          "status": "reviewed"
+        },
+        {
+          "de": "GEWOLLT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNGEWOLLT",
+          "he": [
+            18,
+            19
+          ],
+          "note": "„Ungewollt“ verbindet die hebräische Verneinung mit לדעתו („mit seiner Absicht“)."
+        },
+        {
+          "de": "[ABGEGANGEN].",
+          "he": [],
+          "displayAt": 19,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "UNTERARTEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DES BLUTES:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SCHLACHTEBLUTVON",
+          "he": [
+            22,
+            23,
+            24
+          ],
+          "note": "„Schlachteblutvon“ vereint im Quelltext die Blutart דם שחיטה und die Präposition von בבהמה."
+        },
+        {
+          "de": "REINEM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VIEH,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WILD",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GEFLÜGEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ZUM TRINKEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BESTIMMTE",
+          "he": [],
+          "displayAt": 30,
+          "note": "„Bestimmte“ erläutert den im Hebräischen mit ל־ bezeichneten Zweck.",
+          "status": "reviewed"
+        },
+        {
+          "de": "ADERLASSBLUT.",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Aderlassblut“ vereinigt דם und die Entnahme durch Aderlass הקז."
+        },
+        {
+          "de": "MOLKE",
+          "he": [
+            31,
+            32
+          ],
+          "note": "מי החלב („Wasser der Milch“) ist die Molke."
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DER MILCH,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER OLIVENSCHLEIM",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DEM ÖL,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DER SCHLEIM",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "FREI",
+          "he": [
+            38,
+            39
+          ],
+          "note": "יוצא ידי bezeichnet hier das Freisein vom Öl und wird als idiomatische Wendung wiedergegeben."
+        },
+        {
+          "de": "VON",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ÖL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 38,
+          "note": "Kopula der deutschen Prädikativkonstruktion.",
+          "status": "reviewed"
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ŠIMO͑N.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            47,
+            48,
+            49
+          ],
+          "note": "Die hebräische konzessive Einleitung wird im Deutschen mit „auch wenn“ wiedergegeben."
+        },
+        {
+          "de": "ES",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "KEIN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ÖL",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ENTHÄLT.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "DAS BLUT",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DES KRIECHTIERS",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SEINEM FLEISCHE,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MACHT UNREIN",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "BEFÄHIGT.",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "WIR",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "NICHTS,",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "DIESEM",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "GLICHE.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Das Deutsche führt „aus“ beim Auge ein und lässt die Präposition vor dem Ohr mitverstehen."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Die Präposition und Konjunktion vor der Nase werden im Deutschen durch die fortlaufende Aufzählung mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "c01c8f46e7337cff2101c2fd685d3de32e0943ef4247170e8e6db53c08d862ef",
+      "germanMainTextSha256": "11ebbbbd1fd200b7800063a4911a3c7ffefe89c73416cc36039e2a0e26de3e03"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEFÄHIGT:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER FLUSS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINES FLUSSBEHAFTETEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SEIN SPEICHEL,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SEIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAME,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "שכבת זרע ist der Ausdruck für den Samenerguss."
+        },
+        {
+          "de": "SEIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "URIN,",
+          "he": [
+            8,
+            9
+          ],
+          "note": "מי רגלים bezeichnet den Harn. Die beiden Bestandteile bilden hier eine Einheit."
+        },
+        {
+          "de": "EIN VIERTELLOG",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Fassung nennt bei der Viertellog-Menge ausdrücklich Blut, Kaufmann nur die Menge „vom Toten“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VON",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEM TOTEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND DAS BLUT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAME",
+          "he": [
+            18,
+            19
+          ],
+          "note": "שכבת זרע bezeichnet als feste Verbindung den Samen."
+        },
+        {
+          "de": "MACHE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEFÄHIGT.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "A͑ZARJA",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DAS BLUT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "MACHE NICHT BEFÄHIGT.",
+          "he": [],
+          "displayAt": 28,
+          "note": "Kaufmann nennt unter Eleazar b. Azarja nur das Menstruationsblut. Das Urteil „mache nicht befähigt“ wird im Deutschen aus dem vorangegangenen Zusammenhang ausdrücklich ergänzt.",
+          "status": "reviewed"
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "VON EINEM TOTEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "MACHE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BEFÄHIGT;",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "FÄLLT",
+          "he": [
+            36,
+            37
+          ],
+          "note": "Die deutsche Verberststellung vereinigt die Bedingung ואם mit נפל."
+        },
+        {
+          "de": "ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EINEN KÜRBIS,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 40,
+          "status": "reviewed",
+          "note": "Deutsche Einleitung der Rechtsfolge ohne eigene hebräische Folgepartikel."
+        },
+        {
+          "de": "KRATZE MAN ES AB,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UND ER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 42,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e86a0e8f0933de891d59e72cb4d2af878d3a10fc773c9c1e20bff8215b8701c6",
+      "germanMainTextSha256": "9ea33eac50be2fcdfa3c30b13eb306200b841bdc5a32b6dea70cadbe3bbd9d74"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Die deutsche erste Negation hat keine sichere Grundlage in Kaufmann. Der Zeuge bietet „diese machen unrein und befähigen nicht“ (אלו מטמין ולא מכשירין)."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BEFÄHIGT.",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SCHWEISS,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "STINKENDER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ELTER,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "KOT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MIT DIESEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MITKOMMENDE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BLUT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEIT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ACHTMONATSKINDE.",
+          "he": [
+            12,
+            13
+          ],
+          "note": "„Achtmonatskind“ verbindet בן und die Altersangabe שמונה."
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUSSER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SEINEM BLUTE.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "FERNER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VON TIBERIAS,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DAS MAN GETRUNKEN HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Die hebräische konzessive Einleitung wird im Deutschen mit „auch wenn“ wiedergegeben."
+        },
+        {
+          "de": "ES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "KLAR",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ABGEHT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SCHLACHTEBLUT",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das deutsche Kompositum vereinigt דם und שחיטה."
+        },
+        {
+          "de": "VON",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREINEM",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "VLEH,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WILD",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GEFLÜGEL",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ADERLASSBLUT",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Aderlassblut“ vereinigt דם und הקז."
+        },
+        {
+          "de": "ZU HEILZWECKEN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            36
+          ],
+          "note": "Die Druckfassung nennt Eliezer, der hebräische Zeuge schreibt אלעזר (Eleazar)."
+        },
+        {
+          "de": "ERKLÄRT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[BLUTARTEN]",
+          "he": [],
+          "displayAt": 39,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "FÜR UNREIN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MILCH",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "VON EINEM MANNE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 47,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Makhshirin",
+    "version": "goldschmidt",
+    "ref": "6:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit den entsprechenden Kaufmann-Wörtern verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "46edd2a95f2dac75029a6948657b16fa07c80fd5e7dc11e3e5083d79e1ec31a0",
+      "germanMainTextSha256": "ef7d11239a6140ff4a200fe42f2da4d5260721a59ef47c32864fb35c42280779"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "ec7b1c847e37b6daba81630997929f71d30d97b76b5478aca0db9ec026d203eb",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE MILCH",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VON EINEM WEIBE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MACHT VERUNREINIGUNGSFÄHIG,",
+          "he": [
+            2
+          ],
+          "note": "Das aktive מטמא ist deutsch als Befähigung zur Verunreinigung ausgelegt."
+        },
+        {
+          "de": "OB",
+          "he": [],
+          "displayAt": 3,
+          "status": "reviewed",
+          "note": "Die deutsche Bedingung ist ausdrücklich eingeleitet; die hebräische Fallangabe beginnt ohne eigenes Bedingungswort."
+        },
+        {
+          "de": "GEWOLLT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNGEWOLLT;",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die deutsche Negativbildung „ungewollt“ bindet שלא und לרצון zusammen."
+        },
+        {
+          "de": "DIE MLLCH",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON EINEM VIEH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MACHT VERUNREINIGUNGSFÄHIG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            8,
+            10
+          ],
+          "note": "Die hebräische Ausschlussformel אינו … אלא wird deutsch durch das eine „nur“ ausgedrückt."
+        },
+        {
+          "de": "GEWOLLT.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "[DURCH EINEN SCHLUSS]",
+          "he": [],
+          "displayAt": 15,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "VOM LEICHTEREN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF DAS SCHWERERE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 17,
+          "note": "Das Deutsche setzt die Kopula zur Wiedergabe der Schlussformel ausdrücklich.",
+          "status": "reviewed"
+        },
+        {
+          "de": "[ENTGEGENGESETZT]",
+          "he": [],
+          "displayAt": 17,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "ZU FOLGERN:",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "Goldschmidt verdeutlicht die Argumentationsrichtung mit „zu folgern“. Kaufmann schließt die Formel wörtlich mit הדברים („die Dinge/Aussagen“)."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MILCH",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VON EINEM WEIBE,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            22,
+            24
+          ],
+          "note": "Die hebräische Ausschlussformel שאינו … אלא entspricht der deutschen Einschränkung „nur“."
+        },
+        {
+          "de": "FÜR KINDER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BESTIMMT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 23,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "GEWOLLT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNGEWOLLT",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Ungewollt“ enthält die Negation und die Angabe des Willens."
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG MACHT,",
+          "he": [
+            26
+          ],
+          "note": "Die Übersetzung deutet מטמא als Befähigung zur Verunreinigung."
+        },
+        {
+          "de": "UM WIEVIEL MEHR",
+          "he": [
+            18,
+            36,
+            37
+          ],
+          "note": "„Um wieviel mehr“ gibt die von מה bis אינו דין gespannte rhetorische Schlussfolgerung wieder."
+        },
+        {
+          "de": "SOLLTE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "MILCH",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "VON EINEM VIEH,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "FÜR KINDER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ERWACHSENE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BESTIMMT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GEWOLLT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNGEWOLLT",
+          "he": [
+            40,
+            41
+          ],
+          "note": "Die deutsche Negativbildung vereinigt die Negation mit לרצון."
+        },
+        {
+          "de": "UNREIN MACHEN.",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SIE ERWIDERTEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "IHM:",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "NEIN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DIE MILCH",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "VON EINEM WEIBE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UNGEWOLLT",
+          "he": [
+            49,
+            50
+          ],
+          "note": "„Ungewollt“ gibt die hebräische Negation samt לרצון wieder."
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG MACHT,",
+          "he": [
+            46
+          ],
+          "note": "Goldschmidt versteht טימא als Befähigung zur Verunreinigung."
+        },
+        {
+          "de": "VON DEM",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 51,
+          "note": "Das deutsche „auch“ hebt den mit dem Verletzungsblut begründeten Vergleich hervor.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DAS BLÜT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "EINER VERLETZUNG",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 53,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "SOLLTE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 54,
+          "note": "Das deutsche „auch“ macht die Übertragung auf das Vieh ausdrücklich.",
+          "status": "reviewed"
+        },
+        {
+          "de": "DIE MILCH",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "VON EINEM VIEH",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UNGEWOLLT",
+          "he": [
+            57,
+            58
+          ],
+          "note": "„Ungewollt“ fasst Negation und Willensangabe zusammen."
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG MACHEN,",
+          "he": [
+            54
+          ],
+          "note": "Goldschmidt versteht יטמא hier im Sinne der Empfänglichkeit."
+        },
+        {
+          "de": "VON DEM",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "DAS BLUT",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "EINER VERLETZUNG",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "IST!?",
+          "he": [],
+          "displayAt": 61,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "ER ENTGEGNETE",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "IHNEN:",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "ICH",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ERSCHWERE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "BEI DER MILCH",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "MEHR",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "BEIM BLUTE,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "ZU HEILZWECKEN",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "GEMOLKENE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "[MLLCH]",
+          "he": [],
+          "displayAt": 69,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "MACHT VERUNREINIGUNGSFÄHIG,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            71
+          ],
+          "note": "Beim Melken zu Heilzwecken hat Kaufmann das Zustandsadjektiv טמא (unrein). Goldschmidt spricht vom Verunreinigungsfähigmachen."
+        },
+        {
+          "de": "[DAS BLUT]",
+          "he": [],
+          "displayAt": 72,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "VOM ADERLÄSSE",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "ZU HEILZWECKEN",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 74,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "SIE ERWIDERTEN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "IHM:",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "KÖRBE",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "OLIVEN",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "TRAUBEN",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "BEWEISEN",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "[ÜAS ENTGEGENGESETZTE]:",
+          "he": [],
+          "displayAt": 80,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "AUS IHNEN",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "KOMMENDE",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEIT",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            85
+          ],
+          "note": "Goldschmidt versteht den in Kaufmann genannten Zustand טמאים als Wirkung der erwünschten Flüssigkeit."
+        },
+        {
+          "de": "ERWÜNSCHT",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "VERUNREINIGUNGSFÄHIG,",
+          "he": [
+            85
+          ],
+          "note": "Goldschmidts „verunreinigungsfähig“ deutet die Angabe טמאים von der rechtlichen Wirkung her."
+        },
+        {
+          "de": "UND",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "ERWÜNSCHT",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "IST SIE",
+          "he": [],
+          "displayAt": 88,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            88
+          ]
+        },
+        {
+          "de": "ER ENTGEGNETE",
+          "he": [
+            89
+          ]
+        },
+        {
+          "de": "IHNEN:",
+          "he": [
+            90
+          ]
+        },
+        {
+          "de": "NEIN,",
+          "he": [
+            91
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            92
+          ]
+        },
+        {
+          "de": "IHR",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 93,
+          "note": "Das deutsche Objektpronomen bezieht sich auf die Aussage des Gesprächspartners.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VON KÖRBEN",
+          "he": [
+            94
+          ]
+        },
+        {
+          "de": "OLIVEN",
+          "he": [
+            95
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "TRAUBEN",
+          "he": [
+            96
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            93
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "ANFANGS",
+          "he": [
+            97
+          ]
+        },
+        {
+          "de": "EINE SPEISE",
+          "he": [
+            98
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "SPÄTER",
+          "he": [
+            99
+          ]
+        },
+        {
+          "de": "EINE FLÜSSIGKEIT",
+          "he": [
+            100
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 100,
+          "note": "Deutsche Kopula des abschließenden Nominalsatzes.",
+          "status": "reviewed"
+        },
+        {
+          "de": "WOLLT IHR",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 101,
+          "note": "Das deutsche Objektpronomen wiederholt den Gegenstand der Behauptung.",
+          "status": "reviewed"
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 101,
+          "note": "Das deutsche „auch“ hebt die Übertragung auf die Milch hervor.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VON DER MILCH",
+          "he": [
+            102
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            101
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "ANFANGS",
+          "he": [
+            103
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "SPÄTER",
+          "he": [
+            104
+          ]
+        },
+        {
+          "de": "EINE FLÜSSIGKEIT",
+          "he": [
+            105
+          ]
+        },
+        {
+          "de": "IST!?",
+          "he": [],
+          "displayAt": 105,
+          "note": "Die deutsche Kopula ist ausdrücklich ergänzt.",
+          "status": "reviewed"
+        },
+        {
+          "de": "SOWEIT",
+          "he": [
+            106,
+            107
+          ],
+          "note": "„Soweit“ fasst עד כן („bis hierher“) zusammen."
+        },
+        {
+          "de": "GING",
+          "he": [
+            108
+          ]
+        },
+        {
+          "de": "DIE KONTROVERSE.",
+          "he": [
+            109
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            111
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            112
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            110
+          ]
+        },
+        {
+          "de": "VON HIER",
+          "he": [
+            113
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            114
+          ]
+        },
+        {
+          "de": "RICHTETEN",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "WIR",
+          "he": [
+            115
+          ]
+        },
+        {
+          "de": "EINEN EINWAND",
+          "he": [
+            116
+          ]
+        },
+        {
+          "de": "GEGEN IHN:",
+          "he": [
+            117
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            118
+          ]
+        },
+        {
+          "de": "REGENWASSER",
+          "he": [
+            118,
+            119
+          ],
+          "note": "Das deutsche Kompositum vereinigt מי und גשמים."
+        },
+        {
+          "de": "BEWEIST",
+          "he": [
+            120
+          ]
+        },
+        {
+          "de": "[DAS ENTGEGENGESETZTE]:",
+          "he": [],
+          "displayAt": 120,
+          "status": "reviewed",
+          "note": "Der eingeklammerte Ausdruck nennt ausdrücklich, was die hebräische Fassung im Zusammenhang voraussetzt."
+        },
+        {
+          "de": "ES",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 123,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "ANFANGS",
+          "he": [
+            121
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "SPÄTER",
+          "he": [
+            122
+          ]
+        },
+        {
+          "de": "EINE FLÜSSIGKEIT,",
+          "he": [
+            123
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            124
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            124
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            125
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            124,
+            126
+          ],
+          "note": "„Nur“ gibt die Einschränkung אינן … אלא wieder."
+        },
+        {
+          "de": "ERWÜNSCHT",
+          "he": [
+            127
+          ]
+        },
+        {
+          "de": "UNREIN!?",
+          "he": [
+            125
+          ]
+        },
+        {
+          "de": "ER ENTGEGNETE",
+          "he": [
+            128
+          ]
+        },
+        {
+          "de": "UNS:",
+          "he": [
+            129
+          ]
+        },
+        {
+          "de": "NEIN,",
+          "he": [
+            130
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            131
+          ]
+        },
+        {
+          "de": "IHR",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [],
+          "displayAt": 132,
+          "note": "„Dies“ nennt im Deutschen den Gegenstand der Behauptung.",
+          "status": "reviewed"
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 132,
+          "note": "Die Übersetzung kennzeichnet die Übertragung mit einer zusätzlichen Partikel.",
+          "status": "reviewed"
+        },
+        {
+          "de": "VOM",
+          "he": [
+            133
+          ]
+        },
+        {
+          "de": "REGENWASSER",
+          "he": [
+            133,
+            134
+          ],
+          "note": "„Regenwasser“ vereinigt מי und גשמין."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            132
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            135
+          ]
+        },
+        {
+          "de": "IN SEINER MEHRHEIT",
+          "he": [
+            136
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            135
+          ]
+        },
+        {
+          "de": "FÜR MENSCHEN",
+          "he": [
+            137
+          ]
+        },
+        {
+          "de": "BESTIMMT",
+          "he": [],
+          "displayAt": 137,
+          "note": "Die Übersetzung verdeutlicht den Zweck der Präpositionalangabe durch „bestimmt“.",
+          "status": "reviewed"
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 137,
+          "note": "Die Kopula steht im Deutschen ausdrücklich.",
+          "status": "reviewed"
+        },
+        {
+          "de": "SONDERN",
+          "he": [
+            138
+          ]
+        },
+        {
+          "de": "FÜR DEN BODEN",
+          "he": [
+            139
+          ]
+        },
+        {
+          "de": "UND DIE BÄUME,",
+          "he": [
+            140
+          ]
+        },
+        {
+          "de": "DIE MILCH",
+          "he": [
+            142
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            141
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 143,
+          "status": "reviewed",
+          "note": "Ausdrückliche Kopula des deutschen Nominalsatzes."
+        },
+        {
+          "de": "IN IHRER MEHRHEIT",
+          "he": [
+            141
+          ]
+        },
+        {
+          "de": "FÜR MENSCHEN",
+          "he": [
+            143
+          ]
+        },
+        {
+          "de": "BESTIMMT.",
+          "he": [],
+          "displayAt": 143,
+          "note": "„Bestimmt“ erläutert die hebräische bloße Zweckangabe לאדם.",
+          "status": "reviewed"
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

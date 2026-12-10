@@ -1,0 +1,1983 @@
+[
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "07ca6d3ff938c29d322a6756d521a3726d13903fedb56993f570af931ed74ad1",
+      "germanMainTextSha256": "d97177ba7cd2c7edba459de53d8f9838ae2fd96dedb2d2c383d0b497049be00d"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BEIM MENSCHEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WOLLFÄDEN,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Wollfäden“ fasst חוטי צמר zusammen."
+        },
+        {
+          "de": "FLACHSFÄDEN",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Flachsfäden“ fasst חוטי פשתן zusammen."
+        },
+        {
+          "de": "UND BÄNDER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AM KOPFE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DER MÄDCHEN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE AUS WOLLE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND HAAR",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "TRENNEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DAS WASSER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IN DIESE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINDRINGT.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "205b5244e413e5b433969836d77f736d36789b651880145a9eacd2b074c769c9",
+      "germanMainTextSha256": "92de4325847eef288e9259e7f4f04327f9d8b6119cfcb10b139b87516614f8bb"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAARWULSTE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF DEM HERZEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "AM BARTE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND AN DER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "INTIMEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BEI EINEM WEIBE,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUGENFLUSS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DES AUGES,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SCHORF",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER WUNDE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND DAS PFLASTER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DARAUF,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "VERTROCKNETER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAFT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SCHMUTZKRUSTEN",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Schmutzkrusten“ kombiniert גלדי (Krusten) und צואה (Schmutz)."
+        },
+        {
+          "de": "AM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "KÖRPER,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "TEIG",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [],
+          "candidateHe": [
+            21
+          ],
+          "status": "uncertain",
+          "note": "Kaufmann hat שעל (auf), Goldschmidt „unter“ dem Nagel."
+        },
+        {
+          "de": "EINEM NAGEL,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SCHWEISSKÜGELCHEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SCHLAMMIGER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "LEHM,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "TÖPFERLEHM",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Töpferlehm“ ist der Lehm טיט der Töpfer היוצרין."
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SCHLAMMSPRITZER.",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Schlammspritzer“ bezeichnet גץ יווני mit einem Kompositum."
+        },
+        {
+          "de": "WELCHER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HEISST",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SCHLAMMIGER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "LEHM?",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAS IST",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GRUBENLEHM,",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Grubenlehm“ verbindet טיט und הבורות."
+        },
+        {
+          "de": "WIE ES HEISST:",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "er zog mich herauf",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "aus der Grube",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "des Verderbens,",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "aus dem",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "schlammigen",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "Lehm.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "TÖPFERLEHM,",
+          "he": [
+            47,
+            48
+          ],
+          "note": "„Töpferlehm“ ist der Lehm טיט der Töpfer היוצרין."
+        },
+        {
+          "de": "DEM WORTLAUTE GEMÄSS.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ERKLÄRT",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "BEIM TÖPFERLEHM",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ALS REIN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "BEIM KLEBELEHM",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "ALS UNREIN.",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "SCHLAMMSPRITZER,",
+          "he": [
+            56,
+            57
+          ],
+          "note": "„Schlammspritzer“ bezeichnet גץ יווני mit einem Kompositum."
+        },
+        {
+          "de": "DAS SIND",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DIE ZAPFEN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "AUF DER STRASSE.",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "MIT DIESEN",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "[BEHAFTET]",
+          "he": [],
+          "displayAt": 63,
+          "note": "„[BEHAFTET]“ ergänzt die deutsche Formulierung bei בהן; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DARF MAN SICH SELBER",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "ANDERES",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN;",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "JEDER",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "ART",
+          "he": [],
+          "displayAt": 69,
+          "note": "„ART“ ergänzt die deutsche Formulierung bei הטיט; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "LEHM",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "DARF MAN UNTERTAUCHEN,",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "FEUCHT",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "MAN DARF",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "MIT DEM STAUBE",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "AN DEN",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "FÜSSEN.",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "ELNEN KESSEL",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "DARF MAN",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "MIT DEM RUSSE",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "UNTERTAUCHEN,",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "VIELMEHR",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "MUSS MAN",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [],
+          "displayAt": 86,
+          "note": "„IHN“ ergänzt die deutsche Formulierung bei שיפשף; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "VORHER",
+          "he": [],
+          "displayAt": 86,
+          "note": "„VORHER“ ergänzt die deutsche Formulierung bei שיפשף; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "ABREIBEN.",
+          "he": [
+            86
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            43,
+            44,
+            45,
+            46
+          ],
+          "reason": "Das Kaufmann-Zitat fährt mit „und er stellte meine Füße auf einen Felsen“ fort (ויקם על סלע רגלי). Goldschmidt beendet das Zitat beim schlammigen Lehm."
+        },
+        {
+          "he": [
+            64
+          ],
+          "reason": "ולא verneint die zweite Art des Untertauchens nochmals. Die deutsche Negation „nicht“ gilt für beide."
+        },
+        {
+          "he": [
+            81
+          ],
+          "reason": "Die Objektpartikel את markiert das folgende Objekt; Deutsch gibt es ohne eigenes Wort wieder."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "2afdd4d907e8a99042f54f668b8528c0d5812cd4ee84e1f9f93efbcbee32aef1",
+      "germanMainTextSha256": "4deb8c3122d59aa2e24567922f3824bfdb6c81dae7f00cea0fd26adab8949025"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HAARWULSTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUF DEM KOPFE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ACHSELHÖHLE",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Achselhöhle“ entspricht בית השחי."
+        },
+        {
+          "de": "UND AN DER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "INTIMEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BEÍ EINEM MANNE.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "candidateHe": [
+            11
+          ],
+          "status": "uncertain",
+          "note": "Der Druck nennt Elie͑zer, der Kaufmann-Text אלעזר (Eleasar)."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINERLEI",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [],
+          "displayAt": 13,
+          "note": "„OB“ ergänzt die deutsche Formulierung bei אחד; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "BEI EINEM MANNE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI EINEM WEIBE:",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ACHTET",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DARAUF,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "GELTE ES ALS TRENNUNG,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ACHTET MAN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GELTE ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "8ddf6237a0c1d07270c280b815e391667b75989e3b47b38d3cda6d03b23e648d",
+      "germanMainTextSha256": "0913716d30f96bd71dfbf648ddd4e6e3c372dda65c7968c184e742cb90f0f089"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "AUGENFLUSS",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IM AUGE,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SCHORF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WUNDE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WEICHER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAFT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "FEUCHTER",
+          "he": [],
+          "candidateHe": [
+            7
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidts „feuchter“ beschreibt die Beschaffenheit. Kaufmann hat ולכלוכי („die Beschmutzungen/Spuren von“), ohne eigenes Wort für Feuchtigkeit."
+        },
+        {
+          "de": "SCHMUTZ",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "KÖRPER,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SCHMUTZ",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINEM NAGEL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND EIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NACHHÄNGENDER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NAGEL.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIE FLAUMHÄRCHEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINES KINDES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DAS HÄUTCHEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUF EINER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WUNDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WIRD UNREIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND MACHT UNREIN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "01afaef88e8ade209aaf8202c84bb33bbbd69c3adc420e802ada748cb76ef4ad",
+      "germanMainTextSha256": "b1eeb57fd845af2887c96027779626a0b4f9a764cdad6871d50f0e9bccadd13f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GILT ALS TRENNUNG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BEI GERÄTEN:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "PECH",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND MYRRHE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GLASSGEFÄSSEN,",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Glassgefässen“ fasst כלי זכוכית zusammen."
+        },
+        {
+          "de": "OB",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "INNEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "AUSSEN;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEM TISCHE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINER PLATTE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND AUF",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINER BANK",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GELTEN SIE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [],
+          "candidateHe": [
+            17
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt versteht die Reinlichkeit als Zustand der Möbel („wenn sie sauber/schmutzig sind“). Der Kaufmann-Text reiht mit ועל die so bezeichneten Gegenstände an."
+        },
+        {
+          "de": "SAUBER",
+          "he": [],
+          "candidateHe": [
+            18
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt versteht die Reinlichkeit als Zustand der Möbel („wenn sie sauber/schmutzig sind“). Der Kaufmann-Text reiht mit ועל die so bezeichneten Gegenstände an."
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "ALS TRENNUNG,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [],
+          "candidateHe": [
+            20
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt versteht die Reinlichkeit als Zustand der Möbel („wenn sie sauber/schmutzig sind“). Der Kaufmann-Text reiht mit ועל die so bezeichneten Gegenstände an."
+        },
+        {
+          "de": "SCHMUTZIG",
+          "he": [],
+          "candidateHe": [
+            21
+          ],
+          "status": "uncertain",
+          "note": "Goldschmidt versteht die Reinlichkeit als Zustand der Möbel („wenn sie sauber/schmutzig sind“). Der Kaufmann-Text reiht mit ועל die so bezeichneten Gegenstände an."
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BETTEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DES HAUSHERRN",
+          "he": [
+            26,
+            27
+          ],
+          "note": "„Hausherr“ gibt בעל הבית mit einem Wort wieder."
+        },
+        {
+          "de": "GELTEN SIE ALS TRENNUNG,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUF SOLCHEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DES ARMEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GELTEN SIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUF DEM",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "LASTENSATTEL",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "EINES PRIVATMANNES",
+          "he": [
+            35,
+            36
+          ],
+          "note": "„Privatmann“ gibt die Personenbezeichnung בעל הבית mit einem Wort wieder."
+        },
+        {
+          "de": "GELTEN SIE ALS TRENNUNG,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "AUF DEM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DER SCHLAUCHFÜHRER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "GELTEN SIE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "AUF EINER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SATTELDECKE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "GELTEN SIE ALS TRENNUNG.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [],
+          "candidateHe": [
+            45
+          ],
+          "status": "uncertain",
+          "note": "Der deutsche Druck hat „R.“; Kaufmann schreibt den Titel רבן, Rabban."
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "GAMLIEL",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ZUR GRÖSSE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "EINES ITALISCHEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ASSARS.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            13
+          ],
+          "reason": "ועל wiederholt das vor der Aufzählung stehende „auf“ beim zweiten Möbelstück. Deutsch führt die Präposition weiter."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "501ba856fd03cbb8f57ae5f67eedd75c68bcfc366484488e3aaa7f2f7eb0bfc8",
+      "germanMainTextSha256": "6af293918ebf93f8ba041eb79af14e1cbb9326fff1cd9d1561ce8e2f41d6112f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "[SCHMUTZFLECKE]",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt ergänzt in Klammern den fraglichen Belag der Kleidungsstücke. Kaufmann beginnt mit „auf den Kleidern“."
+        },
+        {
+          "de": "AN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "KLEIDERN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GELTEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEITE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF BEIDEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SEITEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GELTEN SIE ALS TRENNUNG.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IM NAMEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JIŠMA͑ÉLS,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SEITE.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEI GEBILDETEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SEITE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BEI PLEBEJERN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt formuliert den hebräischen Fallansatz als ausdrücklichen Bedingungssatz."
+        },
+        {
+          "de": "AUF BEIDEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SEITEN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Mikvaot",
+    "version": "goldschmidt",
+    "ref": "9:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit Kaufmann verglichen; deutsche Ergänzungen, ausgelassene Bestandteile und abweichende Lesarten getrennt ausgewiesen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "77ec7d3c654bf7179947e5915c2c6a35749f1d78d49be773b89acbb008912588",
+      "germanMainTextSha256": "6ed446b759da13ea8cde79baada5003d85e2c2e4b3fb302b265ef462da60fa7f"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "c03ee50851b9890ae9f644cd2ad4167dd2ee87619c5699a09ec0d70870e68de6",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "AUF DEM VORTUCH",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DER PECHARBEITER,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER TÖPFER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER BAUMBESCHNEIDER",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Baumbeschneider“ verbindet מפסלי („Beschneider“) mit אילנות („Bäume“)."
+        },
+        {
+          "de": "GELTEN SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUF DEM",
+          "he": [],
+          "displayAt": 11,
+          "note": "„AUF DEM“ ergänzt die deutsche Formulierung bei שלקייצים; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "DER FEIGENTROCKNER.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE REGEL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HIERBEI",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST:",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Fassung ergänzt die für das Urteil benötigte Kopula oder das Satzsubjekt."
+        },
+        {
+          "de": "WER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ACHTET,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FÜR DEN",
+          "he": [],
+          "displayAt": 19,
+          "note": "„FÜR DEN“ ergänzt die deutsche Formulierung bei חוצץ; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "GELTEN SIE ALS TRENNUNG,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ACHTET,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "FÜR DEN",
+          "he": [],
+          "displayAt": 24,
+          "note": "„FÜR DEN“ ergänzt die deutsche Formulierung bei חוצץ; an dieser Stelle steht dafür kein eigenes hebräisches Wort."
+        },
+        {
+          "de": "GELTEN SIE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ALS TRENNUNG.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            13
+          ],
+          "reason": "כיוצא בהן („ebenso wie bei ihnen“) unterstreicht die Gleichbehandlung der Feigentrockner mit den anderen Berufen. Goldschmidt hat für אף und diesen Zusatz nur das eine „ebenso“."
+        }
+      ]
+    }
+  }
+]

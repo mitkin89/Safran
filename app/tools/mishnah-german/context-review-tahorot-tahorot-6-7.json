@@ -1,0 +1,6902 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "904b70c66c87c6ae22da779eeb87749644c29365cd3e9e6fdadbc86e18fa138e",
+      "germanMainTextSha256": "20b3649b2f3e83acc626ceeddc74c7ca388f3d4dd968aeb1002b9a7396204836"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EIN ORT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            2,
+            3
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WURDE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND DARAUF WIEDER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "GEWORDEN IST,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WÄHREND ES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "WÄHREND ES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WAU,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16
+          ],
+          "note": "WAU steht im deutschen Haupttext an der Stelle der erwarteten Kopula WAR; כשהוא gibt den zeitlichen Bezug an."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IN EINEM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "PRIVATGEBIETE",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "IN LEBENSGEFAHR WAR,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND MAN IHN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NACH EINEM",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND DARAUF ZURÜCK",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NACH EINEM",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "PRIVATGEBIETE",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "GEBRACHT HAT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "IM ZWEIFEL,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "WENN ES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            31
+          ],
+          "note": "Die deutsche Präposition macht die Beziehung zum Gebiet ausdrücklich; רשות steht hier ohne Präfix."
+        },
+        {
+          "de": "PUIVATGEBIET,",
+          "he": [
+            31,
+            32
+          ],
+          "note": "PUIVATGEBIET steht so im deutschen Text, offenbar für PRIVATGEBIET. Der Gegensatz zu רשות הרבים und die Wiederholung der Regel sichern die Sachbeziehung."
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "WENN ES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            36
+          ],
+          "note": "Das Deutsche setzt für die Lage im Gebiet eine Präposition; רשות steht hier ohne Präfix."
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UNTERBRECHE.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19,
+            38
+          ],
+          "reason": "Bei beiden wiederholten Reinheitsentscheidungen nennt Kaufmann ספיקו erneut. Im Deutschen bleibt der Zweifel aus dem ersten Glied vorausgesetzt."
+        },
+        {
+          "he": [
+            4,
+            8
+          ],
+          "reason": "Das Übergangsverb ונעשה ist im Deutschen einmal ohne einleitendes „und“, beim zweiten Mal zusammen mit dem vorausgehenden Rückkehrverb wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "7de567769f1ec6ad51428618dbc7e6757c5cc53a5cbb41e0b7737898b9abc192",
+      "germanMainTextSha256": "6a562cb06bc6209e2a0a3bcfa73e111d52a515b2528888a6e3a791a1b1f97998"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IN",
+          "he": [],
+          "displayAt": 1,
+          "note": "„In“ führt die Fallzählung als Rahmen der Entscheidung ein; im Hebräischen steht die Zahl unmittelbar vor ספיקות."
+        },
+        {
+          "de": "VIER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FÄLLEN DES ZWEIFELS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ERKLÄRT ES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND DIE WEISEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ERKLÄREN ES ALS REIN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND ZWAR:",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DER UNREINE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GESTANDEN HAT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DER REINE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VORÜBERGEGANGEN IST,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DER REINE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GESTANDEN HAT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND DER UNREINE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "VORÜBERGEGANGEN IST,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DAS UNREINE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "UND DAS REINE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SICH BEFUNDEN HAT,",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Sich befunden hat“ ergänzt die Ortsangabe der beiden Gegenstände zu einem deutschen Satz."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DAS REINE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "UND DAS UNREINE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SICH BEFUNDEN HAT,",
+          "he": [],
+          "displayAt": 26,
+          "note": "Auch die umgekehrte Ortsverteilung steht bei Kaufmann ohne eigenes Verb für das Sichbefinden."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 28,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "ES ZWEIFELHAFT IST OB",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER BERÜHRT HAT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ER BEZELTET HAT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "BEZELTET HAT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ER GESCHÜTTELT HAT",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GESCHÜTTELT HAT,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "JOHOŠUA͑",
+          "he": [
+            44
+          ],
+          "note": "Der deutsche Haupttext schreibt hier JOHOŠUA͑, oben JEHOŠUA͑; beide Nennungen entsprechen יהושע."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 46,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "539404182e341912daf6bef1b7eb0a807c4b1c88f8639a494d818f44e87dd679",
+      "germanMainTextSha256": "ef505e59d7588cc3ecf50d8de7ac47fae37d6a9c9b663e0e2d9ddc3a23ed6f72"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "note": "Der Schlusssatz כל שאת יכול לרבות ספיקות gehört in der deutschen Zählung zu 6,4. Die beiden Läden stehen bei Kaufmann in umgekehrter Reihenfolge zur deutschen Aufzählung.",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN BAUM",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "STEHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND DIE UNREINHEIT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 6,
+          "note": "Das deutsche reflexive Verb erläutert die hebräische Ortsangabe בתוכו."
+        },
+        {
+          "de": "AUF DIESEM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt setzt zur Ortsangabe eine Verbform von „sich befinden“."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUF DIESEN",
+          "he": [
+            8
+          ],
+          "note": "לראשו bedeutet genauer „auf seinen Wipfel“; die Übersetzung verweist allgemein auf den Baum."
+        },
+        {
+          "de": "GESTIEGEN IST,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 10,
+          "note": "Das Objekt des Berührens bezeichnet die Unreinheit. Kaufmann nennt es bei נגע nicht separat."
+        },
+        {
+          "de": "BERÜHRT HAT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IN EIN LOCH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GESTECKT HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN DEM",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Übersetzung ergänzt das Objekt „sie“ aus dem vorausgehenden Satz."
+        },
+        {
+          "de": "BERÜHRT HAT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 28,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EIN LADEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "GEÖFFNET",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "IN DIESEN",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die Richtung auf den Laden ist in נכנס implizit; ein eigenes Demonstrativpronomen fehlt."
+        },
+        {
+          "de": "HINEINGEGANGEN WAR",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "BESTEHT EIN ZWEIFEL, OB ER DA ETWAS BERÜHRT HAT ODER NICHT BERÜHRT HAT, SO IST ER BEI DIESEM ZWEIFEL REIN.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            41
+          ],
+          "note": "Der eingeschobene zweite hypothetische Fall über die Berührung im Laden mit eigenem Reinheitsurteil fehlt in Kaufmann. Nach ספיקו טהור folgt unmittelbar שתי חניות. Der Anker bezeichnet die Textgrenze."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 42,
+          "note": "Das deutsche „es“ eröffnet die Existenzkonstruktion; Kaufmann nennt die beiden Läden unmittelbar."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "LÄDEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 42,
+          "note": "Bei „zwei Läden“ ist im Deutschen eine Kopula ergänzt."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UND EINER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 48,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "ER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "IN EINEN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 51,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "IN DEN UNREINEN",
+          "he": [
+            55
+          ],
+          "note": "Goldschmidt nennt zuerst den unreinen Laden. Kaufmann nennt ihn als zweite Alternative; die Zuordnung folgt dem Adjektiv טמאה."
+        },
+        {
+          "de": "(HINEINGEGANGEN WAR)",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "IN DEN REINEN",
+          "he": [
+            52
+          ],
+          "note": "Der reine Laden steht bei Kaufmann vor dem unreinen; Goldschmidt kehrt die Reihenfolge um."
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 58,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "BEI DIESEM ZWEIFEL",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            58
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das Präteritum von היה vor dem Partizip עומד wird durch das deutsche Präsens vereinfacht."
+        },
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das Besitzsuffix an ידו („seine Hand“) ist beim deutschen bestimmten Artikel mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "f25fed9b6cf24ff2773190287e1362df4504b4d67e277356b88ce6305b6795fe",
+      "germanMainTextSha256": "222e314cdfa2581623aa9bd03e519b60fb66d5a357d53c72ce78e1bd384d0246"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "crossUnitSources": {
+      "6:3": {
+        "he": [
+          "אילן",
+          "שהיה",
+          "עומד",
+          "ברשות",
+          "הרבים",
+          "והטומאה",
+          "בתוכו",
+          "עלה",
+          "לראשו",
+          "ספק",
+          "נגע",
+          "ספק",
+          "לא",
+          "נגע",
+          "ספיקו",
+          "טמא",
+          "היכניס",
+          "ידו",
+          "לחור",
+          "שיש",
+          "בו",
+          "טומאה",
+          "ספק",
+          "נגע",
+          "ספק",
+          "לא",
+          "נגע",
+          "ספיקו",
+          "טמא",
+          "חנות",
+          "שהיא",
+          "טמאה",
+          "ופתוחה",
+          "לרשות",
+          "הרבים",
+          "ספק",
+          "ניכנס",
+          "ספק",
+          "לא",
+          "ניכנס",
+          "ספיקו",
+          "טהור",
+          "שתי",
+          "חניות",
+          "אחת",
+          "טמאה",
+          "ואחת",
+          "טהורה",
+          "ניכנס",
+          "לאחת",
+          "מהן",
+          "ספק",
+          "לטהורה",
+          "נכנס",
+          "ספק",
+          "לטמאה",
+          "ניכנס",
+          "ספיקו",
+          "טמא",
+          "כל",
+          "שאת",
+          "יכול",
+          "לרבות",
+          "ספיקות",
+          "וספק",
+          "ספיקות",
+          "ברשות",
+          "היחיד",
+          "טמא",
+          "ברשות",
+          "הרבים",
+          "טהור"
+        ],
+        "heWordsSha256": "539404182e341912daf6bef1b7eb0a807c4b1c88f8639a494d818f44e87dd679"
+      }
+    },
+    "note": "Die allgemeine Regel am Anfang dieses deutschen Abschnitts ist der Schluss von Kaufmann 6,3 (כל שאת יכול לרבות ספיקות). Ab „Zum Beispiel“ beginnt Kaufmann 6,4.",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "SOVIEL",
+          "he": [
+            59
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "DU",
+          "he": [
+            60
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            59
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "ZWEIFEL",
+          "he": [
+            63
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "UND",
+          "he": [
+            64
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "DOPPELZWEIFEL",
+          "he": [
+            64,
+            65
+          ],
+          "heRef": "6:3",
+          "note": "„Doppelzweifel“ vereinigt ספק ספיקות, einen Zweifel über weitere Zweifel."
+        },
+        {
+          "de": "HÄUFEN",
+          "he": [
+            62
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "KANNST,",
+          "he": [
+            61
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            68
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "IMMER",
+          "he": [],
+          "displayAt": 68,
+          "heRef": "6:3",
+          "note": "„Immer“ betont die allgemeine Geltung des Urteils; nach der Bedingung folgt im Hebräischen unmittelbar die Entscheidung."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            66
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            66,
+            67
+          ],
+          "heRef": "6:3",
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            68
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 69,
+          "heRef": "6:3",
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            69
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            70
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            69
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            71
+          ],
+          "heRef": "6:3"
+        },
+        {
+          "de": "ZUM BEISPIEL.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN DIE DURCHGANGSGASSE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND DIE UNREINHEIT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 4,
+          "note": "Das reflexive Ortsverb ist im Deutschen für die hebräische Ortsangabe בחצר ergänzt."
+        },
+        {
+          "de": "IN EINEM HOFE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [],
+          "displayAt": 4,
+          "note": "„Befindet“ bildet mit „sich“ das ergänzte deutsche Prädikat zur Ortsangabe."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 5,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ER HINEINGEGANGEN WAR",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 10,
+          "note": "„Oder“ kennzeichnet den nächsten, bei Kaufmann unmittelbar angeschlossenen Fall."
+        },
+        {
+          "de": "[SOGAR]",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die geklammerte Steigerung steht als Erklärung beim Übergang vom Hof zum Haus."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 11,
+          "note": "Der deutsche Satz ergänzt ein reflexives Verb zur hebräischen Ortsangabe."
+        },
+        {
+          "de": "IN EINEM HAUSE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das Sichbefinden ist in der nominalen Ortsangabe vorausgesetzt."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ER HINEINGEGANGEN WAR",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND AUCH WENN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DA",
+          "he": [],
+          "displayAt": 18,
+          "note": "„Da“ nimmt Hof bzw. Haus auf. נכנס nennt hier keinen eigenen Ort."
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 19,
+          "note": "„Noch“ kennzeichnet einen zusätzlichen verbleibenden Zweifel."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "[DIE UNREINHEIT]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Klammer verdeutlicht das weibliche Subjekt von היתה, die Unreinheit."
+        },
+        {
+          "de": "DORT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DORT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND AUCH WENN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DORT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 29,
+          "note": "„Noch“ verdeutlicht, dass eine weitere Frage offenbleibt."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DAS ERFORDERLICHE QUANTUM",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HATTE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DAS ERFORDERLICHE QUANTUM",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt wiederholt die zuvor genannte Menge. Kaufmann sagt beim verneinten Fall nur שאין בה, „dass sie es nicht enthält“."
+        },
+        {
+          "de": "HATTE,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND AUCH WENN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 37,
+          "note": "„Es“ verweist auf das erforderliche Maß; Kaufmann wiederholt כשיעור nicht."
+        },
+        {
+          "de": "HATTE,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 39,
+          "note": "Das Deutsche markiert den nächsten Zweifel als verbleibende Möglichkeit."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ÜBERHAUPT",
+          "he": [],
+          "displayAt": 40,
+          "note": "„Überhaupt“ unterstreicht die Unsicherheit über die Eigenschaft des Gegenstands."
+        },
+        {
+          "de": "EINE UNREINE SACHE WAR",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EINE REINE,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UND AUCH WENN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ES EINE UNREINE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "AVAR,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            44
+          ],
+          "note": "AVAR steht im deutschen Haupttext, offenbar für WAR. Das hebräische טמאה bildet ein nominales Prädikat ohne eigene Kopula."
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 45,
+          "note": "„Noch“ stellt den Zweifel an der Berührung als letzten der Reihe heraus."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 46,
+          "note": "„Sie“ ist als Objekt der Berührung aus dem vorigen Satz ergänzt."
+        },
+        {
+          "de": "BERÜHRT HAT",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "IN DIESEM ZWEIFEL",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DES HINEINGEHENS",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "SEI ER REIN,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 58,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DER BERÜHRUNG",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "MIT DER UNREINHEIT",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "SEI ER UNREIN.",
+          "he": [
+            61
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            35
+          ],
+          "reason": "בה („in ihm/ihr“) ist in der deutschen verneinten Besitzkonstruktion nur mitverstanden."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "032a67868644ae93d7df6a56bdd774f5fc01852c9da72b5567d1cb58927edd93",
+      "germanMainTextSha256": "c4bb841448041fc170838b1ba159677c4cb7ae9d993f0ab0d461db9f3cb1e9ba"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REGENZEIT",
+          "he": [
+            2,
+            3
+          ],
+          "note": "„Regenzeit“ bezeichnet die Tage (ימות) der Regenfälle (הגשמים) zusammen."
+        },
+        {
+          "de": "DURCH EINE EBENE",
+          "he": [
+            1
+          ],
+          "note": "לבקעה bezeichnet die Bewegung in die Ebene hinein. Goldschmidt schreibt „durch eine Ebene“."
+        },
+        {
+          "de": "GEGANGEN IST",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            6
+          ],
+          "note": "פלונית bestimmt ein bestimmtes, ungenanntes Feld. Das Deutsche formuliert „einem der Felder“."
+        },
+        {
+          "de": "DER FELDER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINE UNREINHEIT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Übersetzung ergänzt zur hebräischen Ortsbestimmung ein Verb des Sichbefindens."
+        },
+        {
+          "de": "UND ER SAGT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ER SEI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DORT",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Dort“ fasst למקום הלז („zu jenem Ort“) in einem Ortsadverb zusammen."
+        },
+        {
+          "de": "GEGANGEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WISSE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ABER NICHT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JENES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "FELD",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BETRETEN HABE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "BETRETEN HABE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21
+          ],
+          "note": "Goldschmidt nennt R. Eliezer, der Kaufmann-Haupttext hat אלעזר (Eleazar)."
+        },
+        {
+          "de": "REIN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Kaufmann setzt שדה in den Singular. Goldschmidts „einem der Felder“ benutzt im Genitiv den Plural."
+        },
+        {
+          "he": [
+            8,
+            14,
+            19
+          ],
+          "reason": "Goldschmidt wechselt zur indirekten Rede in der dritten Person. Die hebräischen Verben gehören zur unmittelbaren Aussage in der ersten Person."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "1729a36ddc2dc023ec78f73ae389e0579a73e025e93589c4b0cf3c2b000f891f",
+      "germanMainTextSha256": "e261ff0f3e3c2b50f2439b3bc6d5a137a7f5676064a917a6ef5d44180e15ff07"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            1
+          ],
+          "note": "Die Ortsangabe wird im Deutschen mit „auf“ eingeleitet; im Hebräischen stehen ספק und רשות unmittelbar nebeneinander."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "GILT ES ALS UNREIN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            4
+          ],
+          "note": "עד bezeichnet die Grenze. Die deutsche Formulierung „solange … nicht“ drückt dieselbe Frist mit Verneinung aus."
+        },
+        {
+          "de": "ER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            4
+          ],
+          "note": "Die Negation gehört zum deutschen Ausdruck „solange … nicht“ für עד."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ER HABE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "BERÜHRT;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BEI EINEM ZWEIFEL",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            9
+          ],
+          "note": "Goldschmidt schließt das Gebiet mit „auf“ an; das hebräische רשות steht ohne Präfix."
+        },
+        {
+          "de": "ÖFFENTLICHEM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "GEBIETE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GILT ES ALS REIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            12
+          ],
+          "note": "„Solange … nicht“ gibt die durch עד bezeichnete Grenze wieder."
+        },
+        {
+          "de": "ER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            12
+          ],
+          "note": "Die Verneinung gehört zur deutschen Umschreibung von עד."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ER HABE BERÜHRT.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WELCHES",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Die interrogative Wendung אי זו wird durch das eine Fragewort „welches“ wiedergegeben."
+        },
+        {
+          "de": "HEISST",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Kaufmann fragt nach רשות היחיד, Privatgebiet. Goldschmidt druckt „öffentliches Gebiet“; die gegensätzliche Bestimmung bleibt offen."
+        },
+        {
+          "de": "GEBIET?",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "[BEISPIELSWEISE]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Das geklammerte Adverb kennzeichnet die Antwort als Beispiel."
+        },
+        {
+          "de": "DIE STEGE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VON BETH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GILGOLUND",
+          "he": [
+            22,
+            23
+          ],
+          "note": "GILGOL und die Konjunktion UND sind über die Fußnotengrenze zusammengeschrieben. גולגול benennt den Ort, וכן schließt den Vergleich an."
+        },
+        {
+          "de": "IHRESGLEICHEN;",
+          "he": [
+            24,
+            25
+          ],
+          "note": "„Ihresgleichen“ vereint den Vergleich כיוצא mit dem pronominalen Bezug בהן."
+        },
+        {
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 26,
+          "note": "Das deutsche Demonstrativpronomen nimmt die Stege als Subjekt des neuen Satzes wieder auf."
+        },
+        {
+          "de": "GELTEN ALS",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            26,
+            27
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ŠABBATHSUND",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Im Haupttext hängen ŠABBATHS und UND zusammen. לשבת bezeichnet den Sabbat, das Waw von ורשות verbindet den nächsten Rechtsbereich."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DIE STEGE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "VON BETH",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "GILGOL",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            35,
+            40
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "DESHALB",
+          "he": [],
+          "displayAt": 41,
+          "note": "„Deshalb“ kündigt den folgenden deutschen Kausalsatz an."
+        },
+        {
+          "de": "GENANNT,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WEIL SIE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            42,
+            43
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES EINEN",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND HINSICHTLICH DES ANDEREN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "GELTEN.",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "STEGE,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "IN GRUBEN,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "GRÄBEN,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "HÖHLEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            49
+          ],
+          "note": "Goldschmidt zählt zusätzlich „Höhlen“ auf. Kaufmann hat nur Gruben, Gräben und Keltern; die benachbarte Kategorie לשיחים ist kein gesichertes Wortäquivalent."
+        },
+        {
+          "de": "UND KELTERN",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "MÜNDEN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "GELTEN ALS",
+          "he": [],
+          "displayAt": 51,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            51,
+            52
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 54,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7,
+            14
+          ],
+          "reason": "Die Berührung wird bei Kaufmann in direkter Rede in der ersten Person bestätigt oder verneint; das Deutsche hat indirekte Rede in der dritten Person."
+        },
+        {
+          "he": [
+            49
+          ],
+          "reason": "Das Waw vor den Gräben wird im Deutschen durch ein Komma ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "761ea0a9277ae7da5ec8675a35315aba8a43cddef516f7f5d3336843e936dd0d",
+      "germanMainTextSha256": "7f66bd3e75194b241cd75cc05db50d58237a454efb44ec6a32cce76ad97d4a19"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE EBENE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GILT",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "IM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SOMMER",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Sommer“ bezeichnet die Jahreszeit der ימים der heißen Sonne (ימות החמה)."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 3,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            3,
+            4
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 6,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND IN DER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REGENZEIT",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Regenzeit“ fasst die Tage und die sie kennzeichnenden Regenfälle zusammen."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES EINEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND DES ANDEREN.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "565a2b1ee0f38d8e4a092697886f40276cb27c4b600d209dc5373d49f22951ad",
+      "germanMainTextSha256": "0ef669d126301cc6a51ed4a419b7c85579de07d0f97bf76160f5a2c424af82fa"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE BASILIKAGILT",
+          "he": [
+            0
+          ],
+          "note": "BASILIKAGILT verbindet im Haupttext Gebäudename und deutsches Zusatzverb. Kaufmann nennt die Basilika בסילקי und reiht unmittelbar ihren Rechtsstatus an."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIEHT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "TÜR",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "STEHEND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE EINTRETENDEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "HINAUSGEHENDEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "AN DER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "TÜR,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GELTE SIE ALS",
+          "he": [],
+          "displayAt": 22,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            22,
+            23
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES EINEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND HINSICHTLICH DES ANDEREN,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WENN ABER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "GELTE SIE ALS",
+          "he": [],
+          "displayAt": 28,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            28,
+            29
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 31,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            10
+          ],
+          "reason": "Die Bedingung אם ist in der deutschen Verberststellung „sieht man …“ enthalten."
+        },
+        {
+          "he": [
+            16,
+            18
+          ],
+          "reason": "Das direkte Objekt ist im Deutschen durch den Akkusativ ausgedrückt. Das Waw von ואת erscheint als „und“."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Das Waw des im Deutschen vorangestellten Seh-Verbs bleibt ohne selbstständige Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "d82f65e9e4d303004fd1a1704e17f1dff6877fd3f1fbc44e9b93fcb6d111298b",
+      "germanMainTextSha256": "eaed3087f2ce94dc048661120a1ab3b41b2d6f1f5b9284a7b46f391d2313c2e8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "note": "Kaufmann schließt die Regel zum Ladenpodium und zum durchquerten Hof an. Diesen Text enthält Goldschmidt 6,10.",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE DURCHGANGSHALLEGILT",
+          "he": [
+            0
+          ],
+          "note": "DURCHGANGSHALLEGILT ist im Haupttext über den Fußnotenanschluss zusammengezogen. הפרן benennt die Durchgangshalle; GILT macht die folgende nominale Einordnung verbal."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 4,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND EBENSO",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "[DER RAUM]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Klammer verdeutlicht, dass die Seiten als Raumflächen bewertet werden; הצדדין bezeichnet die Seiten."
+        },
+        {
+          "de": "AN DEN SEITEN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MEIR",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER RAUM",
+          "he": [],
+          "displayAt": 12,
+          "note": "Goldschmidt wiederholt die räumliche Erläuterung bei der Meinung Meïrs."
+        },
+        {
+          "de": "AN DEN SEITEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GELTE ALS",
+          "he": [],
+          "displayAt": 13,
+          "note": "„Gelte als“ formuliert die hebräische nominale Einordnung als indirekte Rede."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES EINEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND HINSICHTLICH DES ANDEREN.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "6:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "germanMainTextSha256": "7055f1a092e5557e5311446a36de3c67857239b4db435b97e1eb3bff8761c676"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "crossUnitSources": {
+      "6:9": {
+        "he": [
+          "הפרן",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה",
+          "וכן",
+          "הצדדין",
+          "ר'",
+          "מאיר",
+          "אומ'",
+          "הצדדין",
+          "רשות",
+          "היחיד",
+          "לכך",
+          "ולכך",
+          "האסטוונות",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה",
+          "חצר",
+          "שהרבים",
+          "ניכנסים",
+          "בזו",
+          "ויוצאין",
+          "בזו",
+          "רשות",
+          "היחיד",
+          "לשבת",
+          "ורשות",
+          "הרבים",
+          "לטומאה"
+        ],
+        "heWordsSha256": "d82f65e9e4d303004fd1a1704e17f1dff6877fd3f1fbc44e9b93fcb6d111298b"
+      }
+    },
+    "note": "Der ganze deutsche Abschnitt steht unter eigener Nummer. Seine beiden Fälle entsprechen dem Schluss von Kaufmann 6,9, ab האסטוונות und ab חצר.",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS LADENPODIUMGILT",
+          "he": [
+            17
+          ],
+          "heRef": "6:9",
+          "note": "LADENPODIUMGILT steht als ein Token im Haupttext. האסטוונות bezeichnet die Baulichkeit im Plural; der deutsche Singular und das angehängte Verb formulieren die Einordnung im Nominalsatz."
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 18,
+          "heRef": "6:9",
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            18,
+            19
+          ],
+          "heRef": "6:9",
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            20
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "UND",
+          "he": [
+            21
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 21,
+          "heRef": "6:9",
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            22
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            21
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            23
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "EIN HOF,",
+          "he": [
+            24
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "DURCH DEN",
+          "he": [
+            25
+          ],
+          "heRef": "6:9",
+          "note": "Goldschmidt formuliert den Durchgang durch den Hof ausdrücklich. Im Hebräischen verknüpft das ש־ die Angaben zum Hinein- und Hinausgehen mit חצר."
+        },
+        {
+          "de": "DIE MENGE",
+          "he": [
+            25
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "AN DER EINEN SEITE",
+          "he": [
+            27
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "HINEIN-",
+          "he": [
+            26
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "UND",
+          "he": [
+            28
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "AN DER ANDEREN SEITE",
+          "he": [
+            29
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "HINAUSGEHT,",
+          "he": [
+            28
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "GILT ALS",
+          "he": [],
+          "displayAt": 30,
+          "heRef": "6:9",
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "PRIVATGEBIET",
+          "he": [
+            30,
+            31
+          ],
+          "heRef": "6:9",
+          "note": "Das Kompositum „Privatgebiet“ verbindet רשות (Gebiet) mit היחיד (des Einzelnen)."
+        },
+        {
+          "de": "HINSICHTLICH DES ŠABBATHS",
+          "he": [
+            32
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "UND",
+          "he": [
+            33
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "displayAt": 33,
+          "heRef": "6:9",
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "ÖFFENTLICHES",
+          "he": [
+            34
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "GEBIET",
+          "he": [
+            33
+          ],
+          "heRef": "6:9"
+        },
+        {
+          "de": "HINSICHTLICH DER UNREINHEIT.",
+          "he": [
+            35
+          ],
+          "heRef": "6:9"
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "f3ab1eaaa0ad179812cdbca47e3e5b2c69e7f9941e1016dca35bf52db779552d",
+      "germanMainTextSha256": "f1aff2b6db2f9ac9561500e25d0bdac4687db83eb817c2e165bbbd64ba846180"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EIN TÖPFER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SEINE TÖPFE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HAT STEHEN LASSEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "TRINKEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HINUNTERGEGANGEN IST,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE INNEREN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DIE ÄUSSEREN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DIES.GILT",
+          "he": [
+            14,
+            15
+          ],
+          "note": "DIES.GILT ist zusammengeschrieben. דבר׳ verweist auf die Aussage, אמורים („gesagt“) drückt ihre Geltung im betreffenden Fall aus."
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Nur“ macht die Einschränkung auf den ersten Fall ausdrücklich."
+        },
+        {
+          "de": "IN DEM FALLE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "SIE LOSE STEHEN,",
+          "he": [
+            16
+          ],
+          "note": "במותרות bezeichnet die losen, ungebundenen Töpfe. Das deutsche „stehen“ erläutert hier ihre Anordnung."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZUSAMMENGEBUNDEN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SEINEN SCHLÜSSEL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINEM MANNE AUS DEM GEMEINEN VOLKE",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Mann“ bezeichnet den Angehörigen der festen Personenkategorie עם הארץ. Das ל־ entspricht dem Dativ."
+        },
+        {
+          "de": "ÜBERGEBEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ER HAT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            27,
+            30
+          ],
+          "note": "„Nur“ fasst den negativen Rahmen שלא … אלא zusammen."
+        },
+        {
+          "de": "DIE AUFBEWAHRUNG",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DES SCHLÜSSELS",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ÜBERTRAGEN.",
+          "he": [
+            28
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "את ist der Marker des direkten Objekts; im Deutschen ist das Objekt „seine Töpfe“ durch die Syntax bestimmt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "c514e261cbb06b89d1584c035a3724cba1e873d3cbbf90d4a111997cf8f5117b",
+      "germanMainTextSha256": "98315b29aa6b478bfcaa67c3fcf6f250dddcab6e269d8e55a7c3290c795e59ba"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 0,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEINEM HAUSE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEN MANN AUS DEM GEMEINEN VOLKE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Mann aus dem gemeinen Volke“ ist eine Umschreibung der festen Personenbezeichnung עם הארץ."
+        },
+        {
+          "de": "WACH",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ZURÜCKGELASSEN HAT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WACH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Übersetzung verbindet die aufgezählten Fälle mit „oder“. Kaufmann reiht die Zustände unmittelbar aneinander."
+        },
+        {
+          "de": "SCHLAFEND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SCHLAFEND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 11,
+          "note": "Das zweite „oder“ gliedert die Fallreihe im Deutschen."
+        },
+        {
+          "de": "WACH",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SCHLAFEND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [],
+          "displayAt": 14,
+          "note": "Im ersten Urteil steht bei Kaufmann nur טהור; Goldschmidt benennt das Haus als Subjekt."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das deutsche „aber“ setzt den letzten Fall ausdrücklich von den vorherigen ab."
+        },
+        {
+          "de": "SCHLAFEND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND IHN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WACH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "–so",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN SEI ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NUR,",
+          "he": [
+            25,
+            27
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "SOWEIT",
+          "he": [
+            28,
+            29
+          ],
+          "note": "„Soweit“ fasst die räumliche Begrenzung עד מקום zusammen."
+        },
+        {
+          "de": "ER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "AUSSTRECKEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND BERÜHREN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            33
+          ],
+          "reason": "את markiert die Hand als direktes Objekt."
+        },
+        {
+          "he": [
+            34
+          ],
+          "reason": "Das Suffix von ידו bezieht die Hand auf die handelnde Person. Der deutsche Artikel lässt diesen Bezug implizit."
+        },
+        {
+          "he": [
+            23
+          ],
+          "reason": "Das einleitende Waw vor der Gegenmeinung der Weisen entfällt in der deutschen Satzgliederung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "64ab55d23838f055f7a996bd5eacf77e6919471891bb02ff0b62c592e86c3b46",
+      "germanMainTextSha256": "77e61f248860a578c3917099e3a49a8f4da8e8c566737507c906d63a252140ff"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HANDWERKER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SEINEM HAUSE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZURÜCKGELASSEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "–SO",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN SEI ES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NUR,",
+          "he": [
+            11,
+            13
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "SO",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WEIT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IHRE HAND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "AUSSTRECKEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND BERÜHREN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "KÖNNEN.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14,
+            20
+          ],
+          "reason": "Die Transkription markiert an diesen Positionen unleserliche Zeichen mit □. Ihnen wird keine deutsche Wortbedeutung zugewiesen."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "את markiert das direkte Objekt „ihre Hand“."
+        },
+        {
+          "he": [
+            9
+          ],
+          "reason": "Das Waw vor der Gegenmeinung erscheint im Deutschen als Satzgrenze ohne eigenes Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "19ec4de46b0c48b24a7a8e46744d6cccfe5e2704c5753452011e16f79ca3d982",
+      "germanMainTextSha256": "d78096213b8b9d0acf1891ea60f6ebfa760100ddc5eb6fc58f92183528835584"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DIE FRAU",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINES GENOSSEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE FRAU",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINES MENSCHEN AUS DEM GEMEINEN VOLKE",
+          "he": [
+            4,
+            5
+          ],
+          "note": "עם הארץ ist die feste Bezeichnung für einen Angehörigen des gemeinen Volkes."
+        },
+        {
+          "de": "IN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "IHREM HAUSE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MAHLEND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZURÜCKGELASSEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 9,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DIE MÜHLE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "STILLGESTANDEN HAT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 14,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DIE MÜHLE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "STILLGESTANDEN HAT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            16,
+            18
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "SOWEIT",
+          "he": [
+            19,
+            20
+          ],
+          "note": "„Soweit“ fasst עד מקום („bis zu der Stelle“) in einem Wort zusammen."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUSSTRECKEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND BERÜHREN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WAREN ES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ES KANN",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Es kann“ kennzeichnet das geschilderte Verhalten als mögliche Erklärung der Unreinheit. Kaufmann hat hier kein Modalverb."
+        },
+        {
+          "de": "DIE EINE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GEMAHLEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND DIE ANDERE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "HERUMGETASTET",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [],
+          "displayAt": 38,
+          "note": "Der Infinitiv „haben“ bildet mit „kann“ die deutsche Vermutungsform über die beiden Frauen. Bei Kaufmann stehen gegenwärtige Partizipien."
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ES SEI UNREIN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            44,
+            46
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "SOWEIT",
+          "he": [
+            47,
+            48
+          ],
+          "note": "Das deutsche „soweit“ gibt die Reichweitenangabe עד מקום wieder."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DIE HAND",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "AUSSTRECKEN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UND BERÜHREN",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "KÖNNEN.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "טמא wird vor der Reichweitenbegrenzung wiederholt; im Deutschen ist das Urteil aus dem vorherigen Satz mitverstanden."
+        },
+        {
+          "he": [
+            24,
+            52
+          ],
+          "reason": "Die beiden את markieren die Hand als direktes Objekt und erhalten kein deutsches Wort."
+        },
+        {
+          "he": [
+            25,
+            53
+          ],
+          "reason": "Das Deutsche hat „die Hand“, während Kaufmann einmal ein Suffix für ihre (einer Frau), einmal für ihre (mehrerer Personen) setzt."
+        },
+        {
+          "he": [
+            42
+          ],
+          "reason": "Die deutsche Fassung schließt die Weisen als neuen Satz an, ohne die hebräische Konjunktion wiederzugeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "b13bafefde83eb8c6a9bbd77caddd19aeaf04192931b126a093ad51d12e4006f",
+      "germanMainTextSha256": "eec4fa8aa892dfaff641ec79c449824ee61c05ae8fc51904ded11c86bfcb36f3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINEN MENSCHEN AUS DEM GEMEINEN VOLKE",
+          "he": [
+            1,
+            2
+          ],
+          "note": "עם הארץ ist die feste Bezeichnung für einen Angehörigen des gemeinen Volkes."
+        },
+        {
+          "de": "IN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEINEM HAUSE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZURÜCKGELASSEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UM ES ZU BEWACHEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 19,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE EINGEHENDEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE AUSGEHENDEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SEHEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "KONNTE,",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Konnte“ deutet das Sehen als Möglichkeit zur Beobachtung; רואה nennt nur das Sehen."
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GETRÄNKE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "OFFENE",
+          "he": [
+            17,
+            18
+          ],
+          "note": "פת und וחין bilden in der Transkription zusammen das Adjektiv פתוחין, „offen“."
+        },
+        {
+          "de": "TONGEFÄSSE",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Das Kompositum „Tongefäße“ vereinigt כלי (Gefäße) und חרש (Tonware)."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "LAGER,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SITZE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            25
+          ],
+          "note": "„Mit … versehene“ gibt מוקפים wieder, das Anlegen oder Umschließen mit dem folgenden Verschluss."
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            26
+          ],
+          "note": "Der Artikel gehört zum dicht anliegenden Verschluss צמיד פתיל. Der Begriff „Deckel“ bezeichnet hier צמיד, der Zusatz „festschließend“ die dichte Befestigung."
+        },
+        {
+          "de": "FESTSCHLIESSENDEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DECKEL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "VERSEHENE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "TONGEFÄSSE",
+          "he": [
+            23,
+            24
+          ],
+          "note": "Das Kompositum „Tongefäße“ vereinigt כלי (Gefäße) und חרש (Tonware)."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "KONNTE",
+          "he": [],
+          "displayAt": 31,
+          "note": "Das deutsche Modalverb verdeutlicht die fehlende Beobachtungsmöglichkeit; bei Kaufmann steht „er sieht nicht“."
+        },
+        {
+          "de": "ER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Fassung setzt den Gegenfall mit „aber“ ausdrücklich ab."
+        },
+        {
+          "de": "DIE EINGEHENDEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DIE AUSGEHENDEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SEHEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 43,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SELBST WENN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [],
+          "displayAt": 39,
+          "note": "Das Demonstrativpronomen bezeichnet den überwachten Menschen. Bei Kaufmann steht nur das Partizip „geführt“."
+        },
+        {
+          "de": "GEFÜHRT WERDEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "MUSS",
+          "he": [],
+          "displayAt": 39,
+          "note": "„Muss“ formuliert die Hilfsbedürftigkeit ausdrücklich."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            40
+          ],
+          "note": "Kaufmann wiederholt אפילו („selbst [wenn]“). Goldschmidt schließt die zweite Möglichkeit mit „oder“ an."
+        },
+        {
+          "de": "GEFESSELT IST,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            43
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            9,
+            11,
+            33,
+            36
+          ],
+          "reason": "Die Akkusativpartikeln bei den Eintretenden und Hinausgehenden bleiben als Objektmarker unübersetzt. Das Waw von ואת ist beim ersten Paar als „und“ erhalten."
+        },
+        {
+          "he": [
+            14,
+            22
+          ],
+          "reason": "Vor Getränken und Sitzen drückt die Übersetzung die Aufzählung mit Kommas statt mit dem Waw aus."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Das אם des Gegenfalls erscheint in der bedingenden Verberststellung „Konnte er …“."
+        },
+        {
+          "he": [
+            32,
+            35
+          ],
+          "reason": "Die deutsche Verneinung erscheint nur einmal bei „nicht sehen“; das hebräische לא … ולא kennzeichnet beide Objektgruppen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "cc853291f194f85f879be1203d8b0e35bb69fc5db8a4dad82efc4005f5a1f1d1",
+      "germanMainTextSha256": "19c5af69a9d8cf5c1e66d389bd6c1da36c5f5cb2d522922a9c568d2f1bc2163b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WAREN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "STEUEREINNEHMER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN HAUS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS HAUS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EIN NICHTJUDE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MIT IHNEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE, GLAUBHAFT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Fassung führt die Aussage als Wenn-Satz ein; Kaufmann hat den Infinitiv לומ׳."
+        },
+        {
+          "de": "SIE SAGEN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIE SEIEN EINGETRETEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HABEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NICHTS",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BERÜHRT.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WAREN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DIEBE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EIN HAUS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            20,
+            22
+          ],
+          "note": "„Nur“ fasst die hebräische Einschränkung durch Verneinung und אלא zusammen."
+        },
+        {
+          "de": "DIE STELLE,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [],
+          "displayAt": 24,
+          "note": "Der Relativsatz erläutert den Aufenthaltsort der Diebe. Hebräisch steht die knappe Fügung „Ort der Füße der Diebe“."
+        },
+        {
+          "de": "DIE (FÜSSE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER) DIEBE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BETRETEN HABEN.",
+          "he": [],
+          "displayAt": 24,
+          "note": "„Betreten haben“ erklärt das örtliche Verhältnis, das Kaufmann mit מקום רגלי bezeichnet. Ein Verb des Betretens wird dort nicht wiederholt."
+        },
+        {
+          "de": "WAS",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MACHEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN?",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "GETRÄNKE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "OFFENE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "TONGEFÄSSE,",
+          "he": [
+            31,
+            32
+          ],
+          "note": "Das Kompositum „Tongefäße“ vereinigt כלי (Gefäße) und חרש (Tonware)."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "LAGER,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SITZE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            39
+          ],
+          "note": "„Mit … versehene“ beschreibt die Umfassung מוקפין durch den anschließend genannten dichten Verschluss."
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "FESTSCHLIESSENDEN",
+          "he": [
+            41
+          ],
+          "note": "פתיל bezeichnet die Befestigung des Verschlusses; „festschließenden“ verdeutlicht deren Wirkung."
+        },
+        {
+          "de": "DECKEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "VERSEHENE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "TONGEFÄSSE",
+          "he": [
+            37,
+            38
+          ],
+          "note": "Das Kompositum „Tongefäße“ vereinigt כלי (Gefäße) und חרש (Tonware)."
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EIN NICHTJUDE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "MIT IHNEN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "EIN WEIB,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 50,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            50
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            43
+          ],
+          "reason": "Die beiden אם werden jeweils durch deutsche Verberststellung wiedergegeben („Ist …“, „War …“)."
+        },
+        {
+          "he": [
+            12,
+            15
+          ],
+          "reason": "Die Verben stehen bei Kaufmann in direkter Rede (wir traten ein, wir berührten nicht); Goldschmidt formuliert indirekte Rede in der dritten Person."
+        },
+        {
+          "he": [
+            26,
+            30,
+            36
+          ],
+          "reason": "Das Waw vor der Frage und das jeweilige Waw vor Getränken bzw. Sitzen ist im Deutschen nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "82a3ac2f59fcb8e349ce0554363d17d2fec6a2a86b88ceafe8350935e9ef84bf",
+      "germanMainTextSha256": "0778e28f7a1d3f38df86d1c2d82bbcb7392e41ea9167e6409d544bac442abdb6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SEINE KLEIDER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN EINER FENSTERNISCHE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DER BADEDIENER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZURÜCKGELASSEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "A͑ZARJA",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "[DER BADEDIENER]",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die Klammer nennt den Badediener als Geber des Schlüssels. שיתן drückt nur das Geben und das männliche Subjekt aus."
+        },
+        {
+          "de": "IHM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEN SCHLÜSSEL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINE SLEGELMARKE",
+          "he": [
+            20
+          ],
+          "note": "SLEGELMARKE steht so im deutschen Text, offenbar für SIEGELMARKE; חותם bezeichnet das Siegel."
+        },
+        {
+          "de": "ÜBERGEBEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN ZEICHEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DARAN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "GEMACHT HAT.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HAT JEMAND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SEINE SACHEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "VON EINER KELTERUNG",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ZUR KELTERUNG",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DES NÄCHSTEN",
+          "he": [
+            32
+          ],
+          "note": "הבאה bestimmt die nächste Kelterung."
+        },
+        {
+          "de": "JAHRES",
+          "he": [],
+          "displayAt": 32,
+          "note": "„Jahres“ erklärt die nächste Kelterung als Ereignis des folgenden Jahres. Eine Jahresbezeichnung steht bei Kaufmann nicht."
+        },
+        {
+          "de": "ZURÜCKGELASSEN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SEINE SACHEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 35,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "BEI EINEM JISRAÉLITEN,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NUR WENN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DIESER SAGT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HABE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DARAUF GEACHTET,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SIE ZU BEHÜTEN.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            17,
+            27
+          ],
+          "reason": "Die Akkusativpartikeln markieren Kleider, Schlüssel bzw. Sachen als direktes Objekt."
+        },
+        {
+          "he": [
+            5,
+            12
+          ],
+          "reason": "Die mit □ gekennzeichneten Positionen haben in der Transkription keinen lesbaren Wortlaut; sie bleiben ohne deutsche Zuordnung."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "Vor dem Anbringen des Zeichens wiederholt Kaufmann עד („bis“). Goldschmidt formuliert die zweite Alternative ohne erneutes „nur wenn“."
+        },
+        {
+          "he": [
+            30
+          ],
+          "reason": "זו („diese“) bestimmt die erste Kelterung; Goldschmidt setzt nur den unbestimmten Artikel."
+        },
+        {
+          "he": [
+            38
+          ],
+          "reason": "בליבי („in meinem Sinn“) erscheint als indirekte Rede „er … darauf geachtet“. Der konkrete Ausdruck für das Herz bzw. den Sinn entfällt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "e2b9970da64cd6dfcd72a5b9547587dfd132612c71e62e51a6c1eb920585afd4",
+      "germanMainTextSha256": "871291e0e3f3d62977ac0dc04d7d3e06e0b5fb23c5c2c986b464a780a8f9130e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[EIN PRIESTER],",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die Klammer bestimmt die im Hebräischen allgemein durch מי („wer“) bezeichnete Person als Priester."
+        },
+        {
+          "de": "DER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WAR,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            5
+          ],
+          "note": "Das Reflexivpronomen trägt den Rückbezug auf den Handelnden; Kaufmann nennt ausdrücklich sein לב („Herz“, seine Aufmerksamkeit)."
+        },
+        {
+          "de": "DES ESSENS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "[VON HEBE]",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die Klammer identifiziert das Essen mit dem Genuss von Hebe. Ein Objekt wie תרומה steht bei מלאכל nicht."
+        },
+        {
+          "de": "ENTSAGT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "VON IHM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FERN HALTEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "SEINE HÄNDE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WAREN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND ER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            21
+          ],
+          "note": "Der deutsche Rückbezug „sich“ entspricht der auf die Person bezogenen Aufgabe der Aufmerksamkeit in הסיע את לבו."
+        },
+        {
+          "de": "DES ESSENS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[VON HEBE]",
+          "he": [],
+          "displayAt": 22,
+          "note": "Auch hier ergänzt die Klammer die Hebe als Speise aus dem Zusammenhang."
+        },
+        {
+          "de": "ENTSAGT HAT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "GELTEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SEINE HÄNDE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ALS UNREIN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ER SAGT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WISSE,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SEINE HÄNDE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN SEIEN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GESCHÄFTIG SIND.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            0
+          ],
+          "reason": "Goldschmidt konkretisiert das allgemeine מי („wer“) durch den geklammerten Priester."
+        },
+        {
+          "he": [
+            4,
+            20
+          ],
+          "reason": "את markiert die Aufmerksamkeit bzw. das Herz als Objekt."
+        },
+        {
+          "he": [
+            5,
+            21
+          ],
+          "reason": "Die Wendung הסיע את לבו („seinen Sinn abwenden“) erscheint als reflexives „sich … entsagen“; „Herz“ erhält kein eigenes deutsches Substantiv."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "שדרך bezeichnet die Gewohnheit; das Deutsche begründet mit dem üblichen Verhalten, ohne „es ist die Art“ zu wiederholen."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Der Possessivbezug des wörtlichen „meine Hände“ wechselt in der indirekten Rede zu „seine Hände“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "7:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "14bb9f1125fa0567e577d7adcb4e58d6a94e2cdbf48bc6b98643fb54332bde80",
+      "germanMainTextSha256": "0184ce55386e1e0e11c05d9fe13f686d49bff6551c94e6ab02658f89afd80d88"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HINEINGEGANGEN WAR,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FÜR EINEN ARMEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BROT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "HERAUSZUBRINGEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND BEIM HERAUSKOMMEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "NEBEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BROTLAIBEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "STEHEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DESGLEICHEN AUCH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HINAUSGEGANGEN WAR,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IHRE GEFÄHRTIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "KOHLEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINEM KOCHTOPFE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SCHÜREN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FINDET,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ELEA͑ZAR",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "PILA",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SPRACH:",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WESHALB",
+          "he": [
+            32,
+            33
+          ],
+          "note": "„Weshalb“ vereinigt מפני מה, wörtlich „aus welchem Grund“."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 34,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 37,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "REIN?",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "WEIBER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "NASCHHAFT SIND,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            42
+          ],
+          "note": "Goldschmidt verbindet die Begründungen mit „und“; Kaufmann führt den zweiten Satz durch ש־ ein."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "VERDÄCHTIG IST,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DEN TOPF",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "IHRER GEFÄHRTIN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "AUFZUDECKEN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UM ZU WISSEN,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "KOCHT.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            31
+          ],
+          "reason": "וכי eröffnet bzw. betont die rhetorische Frage. Das Deutsche setzt unmittelbar mit „weshalb“ ein."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "אלא leitet die Antwort wörtlich mit „vielmehr“ ein; der Übergang ist in der deutschen Begründung nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            45
+          ],
+          "reason": "את kennzeichnet den Topf als direktes Objekt."
+        }
+      ]
+    }
+  }
+]

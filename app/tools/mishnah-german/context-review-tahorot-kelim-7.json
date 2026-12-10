@@ -1,0 +1,2414 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f2d58b30d18024b6265e8c6208b037cb8858da7e9321178327c2adfa4648b267",
+      "germanMainTextSha256": "b1ada453172ce1c409639763d220bd0b61f21e2374846a90ece06070a6005156"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 0,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "EIN HEIZKORB",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DEN HAUSGEBRAUCH",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„DEN HAUSGEBRAUCH“ ist die deutsche Entsprechung der festen Fügung שלבעלי בתים."
+        },
+        {
+          "de": "WENIGER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALS DREI",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HANDBREITEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DURCHBROCHEN WIRD,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 7,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER UNREIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WEIL MAN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNTEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HEIZEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND DER TOPF",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "KOCHEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KANN;",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "Die Angabe „KANN;“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "MEHR,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14
+          ],
+          "note": "Die Deutsche Ausgabe hat „mehr“ (יתר). Die Kaufmann-Transkription bietet die auffällige Form יתדר; das zusätzliche ד wird nicht stillschweigend korrigiert."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 16,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINEN STEIN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "GERÖLL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HINEINGETAN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 21,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "BLEIBT ER REIN;",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HAT MAN IHN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MIT LEHM",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "VERSCHMIERT,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 24,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "VON DANN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AB",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "FÜR DIE UNREINHEIT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EMPFÄNGLICH.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WAR",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ES,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WORAUF",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "Das deutsche „WORAUF“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SICH BEZOG",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "Die Angabe „SICH BEZOG“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "BEI SEINER ERWIDERUNG",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "HINSICHTLICH EINES OFENS,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DEN MAN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "EINE GRUBE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EINE ZISTERNE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GESETZT HAT.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            15
+          ],
+          "reason": "מיכן „als das“ ist nach „mehr“ mitverstanden."
+        },
+        {
+          "he": [
+            36
+          ],
+          "reason": "Goldschmidt nennt die Grube ohne das Wort פי „Öffnung“."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "Die Präposition wird vor „Zisterne“ nicht nochmals gesetzt."
+        },
+        {
+          "he": [
+            40
+          ],
+          "reason": "Auch die zweite Öffnung פי vor „Zisterne“ wird nicht ausdrücklich genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "152f554840d5d62c632a1ac30b38999df3e6b99ede7ef4214bb96bc3a1c7b27b",
+      "germanMainTextSha256": "452661de3c88eb970b22af59c8db28fd6e8ce5cb37ddb42bdcf74cca09b29f65"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DIE WÄRMEPLATTE,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "VERTIEFUNGEN",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„VERTIEFUNGEN“ ist die deutsche Entsprechung der festen Fügung בית קיבול."
+        },
+        {
+          "de": "FÜR DIE TÖPFE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "KOCHHERD",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUFNEHMENDES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GEFÄSS",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DIE SEITEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "BEIM KOCHHERDE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 21,
+          "note": "Das deutsche „UND“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BREITEIST",
+          "he": [
+            21,
+            25
+          ],
+          "note": "Das im Druck ungetrennte „BREITEIST“ enthält Bestandteile zu הרחב מטהר."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "Das deutsche „UND“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 26,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DESGLEICHEN AUCH,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 30,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINEN KORB",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UMSTÜLPT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            34,
+            35
+          ],
+          "note": "„OBEN“ ist die deutsche Entsprechung der festen Fügung על גביו."
+        },
+        {
+          "de": "EINEN KOCHHERD",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "HERRICHTET.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "Das gesonderte Besitzwort שלו zu den Seiten ist im Deutschen nicht ausgedrückt."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "בהן nimmt die Seiten pronominal wieder auf; das Deutsche hat nur das direkte Objekt „die Seiten“."
+        },
+        {
+          "he": [
+            22
+          ],
+          "reason": "Das Besitzwort שלו bei der Breite ist im Deutschen nicht eigens gesetzt."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Akkusativmarker vor dem Korb ohne eigenes deutsches Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bf933c56292606c8da2cd1e31682a719185f8a9ebbffe3894cf1b447e453826f",
+      "germanMainTextSha256": "15492fec9c4408955c27c040e4daa0668a35e1f2e3a973d294d0373c1c77ac16"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN KOCHHERD",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN DER LÄNGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GETEILT WORDEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 3,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER REIN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 4,
+          "note": "Das deutsche „UND“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 4,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "IN DER BREITE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EIN KOCHOFEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GETEILT WORDEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IN DER LÄNGE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IN DER BREITE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 12,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER HOF",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "KOCHHERDESIST,",
+          "he": [
+            14,
+            20
+          ],
+          "note": "Das im Druck ungetrennte „KOCHHERDESIST,“ enthält Bestandteile zu הכירה מטמא."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "FINGERBREITEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HOCH IST,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "WENIGER,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 25,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DURCH DEN ḤOHLRAUM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "BERECHNET MAN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIES?",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "JIŠMA͑ÉL",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGTE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "MAN LEGE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DEN BRATSPIESS",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "VON OBEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            39
+          ],
+          "note": "Goldschmidt legt den Spieß von oben nach unten an. Kaufmann hat מלמטן למעלן, von unten nach oben."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            40
+          ],
+          "note": "Goldschmidt legt den Spieß von oben nach unten an. Kaufmann hat מלמטן למעלן, von unten nach oben."
+        },
+        {
+          "de": "UNTENAN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            40,
+            36
+          ],
+          "note": "Der Quelltoken „UNTENAN“ verbindet das Richtungswort mit der Verbpartikel zu „lege … an“. Das Ziel ist bei Kaufmann ausdrücklich „oben“ (למעלן)."
+        },
+        {
+          "de": "UND",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DIESEM ENTSPRECHEND",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DER HOHLRAUM",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "JA͑QOB",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "DER KOCHHERD",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 51,
+          "note": "Die Angabe „AUCH“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DER HOF",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WIRD",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "DER HOF",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "DER KOCHHERD",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            56
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            24
+          ],
+          "reason": "מכן „als das“ wird im deutschen „weniger“ mitverstanden."
+        },
+        {
+          "he": [
+            37
+          ],
+          "reason": "Der hebräische Akkusativmarker wird vor dem Bratspieß nicht gesondert ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1a527c2ecd5847a7894df5bd152fc2d0e3ad185c0c5c40af1def276e1f1c8818",
+      "germanMainTextSha256": "07b851896834dfb8bdf1ed9d624c3cd8d915ff4f914dd7ea906bf90dde85760d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KOCHHERDE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            1,
+            2
+          ],
+          "note": "המופ(r)שת ist in der Transkription über die zwei Wortindizes מופ und רשת verteilt. Das deutsche Partizip „getrennt“ gibt das eine Verb wieder."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 10,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FINGERBREITEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HOCH IST,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 13,
+          "note": "Das deutsche „ABER“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "WENIGER,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "FLACH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HALTEFÜSSE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "KOCHHERDESSIND,",
+          "he": [
+            20,
+            24
+          ],
+          "note": "Das im Druck ungetrennte „KOCHHERDESSIND,“ enthält Bestandteile zu כירה מטמין."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 22,
+          "note": "Das deutsche „SIE“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "FINGERBREITEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HOCH SIND,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 23,
+          "note": "Die Angabe „HOCH SIND,“ ergänzt die deutsche Ausgabe aus dem Zusammenhang."
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 27,
+          "note": "Das deutsche „UND“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 27,
+          "note": "„WENN“ führt den Fall im Deutschen ein. Das hebräische Beispiel beginnt unmittelbar mit seinem Gegenstand."
+        },
+        {
+          "de": "WENIGER,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 32,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "ERST RECHT",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„ERST RECHT“ ist die deutsche Entsprechung der festen Fügung כל שכן."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "VIER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SIND.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14
+          ],
+          "reason": "„Als das“ (מיכן) wird bei „weniger“ mitverstanden."
+        },
+        {
+          "he": [
+            28
+          ],
+          "reason": "Der Vergleichsbezug מיכן wird nach dem zweiten „weniger“ nicht gesondert ausgedrückt."
+        }
+      ]
+    },
+    "note": "Das Ende der Kaufmann-Einheit über den fortgenommenen Fuß und zwei einander gegenüberstehende Füße (Wörter 36–63) folgt bei Goldschmidt zu Beginn von 7,5."
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "a88c9c40b8c15098a1eb777865b1798b330d2c911e863c64a84ec650c8fdef14",
+      "germanMainTextSha256": "33cd442603f285740f166bdf1d964c45024d5e12413fd449252b1fb72fd5c26d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [
+            36
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "EINER",
+          "he": [
+            37
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "VON IHNEN",
+          "he": [
+            38
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "FORTGENOMMEN WORDEN,",
+          "he": [
+            36
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 39,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE UNREIN",
+          "he": [
+            39
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "DURCH BERÜHRUNG,",
+          "he": [
+            40
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "NICHT ABER",
+          "he": [
+            41
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE UNREIN",
+          "he": [
+            42
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "DURCH DEN HOHLRAUM",
+          "he": [
+            43
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "–",
+          "he": [],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SO",
+          "he": [
+            44
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            46
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 47,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            48
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE REIN.",
+          "he": [
+            49
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "WAREN ES",
+          "he": [
+            50
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "[VON VORNHEREIN]",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 50,
+          "note": "Die Angabe „[VON VORNHEREIN]“ ergänzt die deutsche Ausgabe aus dem Zusammenhang.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 51,
+          "note": "Die Angabe „NUR“ ergänzt die deutsche Ausgabe aus dem Zusammenhang.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            51
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "EINER",
+          "he": [
+            52
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "GEGENÜBER",
+          "he": [
+            53
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "DEM ANDEREN,",
+          "he": [
+            54
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 55,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE UNREIN",
+          "he": [
+            55
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            56
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM",
+          "he": [
+            57
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "–",
+          "he": [],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SO",
+          "he": [
+            58
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "R.",
+          "he": [
+            59
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            60
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 61,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt.",
+          "heRef": "7:4"
+        },
+        {
+          "de": "R.",
+          "he": [
+            61
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            62
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE REIN.",
+          "he": [
+            63
+          ],
+          "heRef": "7:4"
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HÖHER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ALS",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            2
+          ],
+          "note": "„Höher als drei“ enthält einen Vergleich. Kaufmann hat גבוהים שלש אצבעות („drei Finger hoch“) ohne komparative Präposition vor שלש."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "FINGERBREITEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 6,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNTERHALB",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "OBERHALB",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 11,
+          "note": "Das deutsche „ABER“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "SIND SIE UNREIN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NICHT ABER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DURCH DEN HOHLRAUM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 19,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND SIE REIN.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "RAGEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DEN RAND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "HINAUS,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 29,
+          "note": "„SO“ eröffnet im Deutschen die Folgeaussage."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "INNERHALB",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "FINGERBREITEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND DURCH DEN HOHLRAUM,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "FINGERBREITEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 35,
+          "note": "Das deutsche „ABER“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DURCH DEN HOHLRAUM",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "–",
+          "he": []
+        },
+        {
+          "de": "SO",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MEÍR;",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 43,
+          "note": "„Nach“ leitet den Urheber der Entscheidung ein; im Hebräischen ist dieser Subjekt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "SIND SIE REIN.",
+          "he": [
+            45
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    },
+    "crossUnitSources": {
+      "7:4": {
+        "he": [
+          "היתה",
+          "מופ",
+          "רשת",
+          "מן",
+          "הכירה",
+          "בזמן",
+          "שהיא",
+          "גבוהה",
+          "שלש",
+          "אצבעות",
+          "מטמא",
+          "במגע",
+          "ובאויר",
+          "פחותה",
+          "מיכן",
+          "או",
+          "שהיתה",
+          "חלקה",
+          "טהורה",
+          "פטפוטי",
+          "כירה",
+          "שלשה",
+          "שלשלש",
+          "אצבעות",
+          "מטמין",
+          "במגע",
+          "ובאוויר",
+          "פחות",
+          "מיכן",
+          "כל",
+          "שכן",
+          "הן",
+          "טמאין",
+          "אפילו",
+          "הן",
+          "ארבעה",
+          "ניטל",
+          "אחד",
+          "מהן",
+          "מיטמין",
+          "במגע",
+          "ואינן",
+          "מיטמין",
+          "באוויר",
+          "דב'",
+          "ר'",
+          "מאיר",
+          "ר'",
+          "שמעון",
+          "מטהר",
+          "עשה",
+          "שנים",
+          "זה",
+          "כנגד",
+          "זה",
+          "מטמין",
+          "במגע",
+          "ובאוויר",
+          "דברי",
+          "ר'",
+          "מאיר",
+          "ר'",
+          "שמעון",
+          "מטהר"
+        ],
+        "heWordsSha256": "1a527c2ecd5847a7894df5bd152fc2d0e3ad185c0c5c40af1def276e1f1c8818"
+      }
+    },
+    "note": "Die ersten beiden Zweifüßefälle stehen in Kaufmann am Ende von 7,4. Der Wechsel zu Kaufmann 7,5 erfolgt erst bei der Höhenangabe."
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "7:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise am Kaufmann-Zeugen geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8a0109b7ba0ec05da1ed511ab6421fc5cd0f54e36ab4933bc7902d30d6060af8",
+      "germanMainTextSha256": "56f358344506548e3bc942540adc25ba25dc32fb801f5f94622c1aeda9108375"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BERECHNET MAN",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Kaufmann teilt das Partizip משערין in die zwei Wortindizes משער und ין. „Berechnet man“ entspricht dieser ganzen Form."
+        },
+        {
+          "de": "DIES?",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SAGTE,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "MAN LEGE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAS LINEAL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZWISCHEN DIESE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "Das deutsche „WAS“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "AUSSERHALB",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "LINEALS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 14,
+          "note": "„IST,“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "IST REIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND WAS",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "Das deutsche „UND WAS“ entfaltet den syntaktischen Anschluss der Übersetzung."
+        },
+        {
+          "de": "INNERHALB",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "LINEALS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "status": "reviewed",
+          "displayAt": 18,
+          "note": "„IST,“ ergänzt das deutsche Prädikat in dem hebräischen Nominalsatz."
+        },
+        {
+          "de": "UND DER RAUM",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DES LINEALS,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SIND UNREIN.",
+          "he": [
+            21
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  }
+]

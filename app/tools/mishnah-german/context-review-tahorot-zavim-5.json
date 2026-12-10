@@ -1,0 +1,4204 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1a77d6349add501fcd17646d63ee55c0e0842b1265537a721baa0dbd5ffc2ff4",
+      "germanMainTextSha256": "1f9e8a289486e8a2115cf870fb700ec23434e2fc3e7b835e50679dc9e0da2485"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN FLUSSBEHAFTETEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DEN FLUSSBEHAFTETEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "BEWEGT,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "BEWEGT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ABSPÜLGERÄTE",
+          "he": [
+            15,
+            16
+          ],
+          "note": "כלי שטף bezeichnet Gefäße, die sich durch Spülen reinigen lassen; das Deutsche bildet ein Kompositum."
+        },
+        {
+          "de": "DURCH BERÜHREN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DURCH TRAGEN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SAGTE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "EINE REGEL:",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SEINER BERÜHRUNG",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN MACHT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND HÄNDE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "TONGERÄTE",
+          "he": [
+            43,
+            44
+          ],
+          "note": "כלי חרש wird als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "ABER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "NACHDEM",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ER SICH",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "VON DEM, WAS IHN UNREIN GEMACHT HAT,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "GETRENNT HAT,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UND SPEISEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UND HÄNDE",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            57
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "Die Objektpartikel vor dem Flussbehafteten fehlt als eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            33,
+            36,
+            50,
+            54
+          ],
+          "reason": "Die Infinitivkonstruktionen להיות („zu sein“) sind im deutschen Gradprädikat enthalten."
+        },
+        {
+          "he": [
+            40,
+            42
+          ],
+          "reason": "Die zweifache Verneinung לא … ולא wird im deutschen Satz nur einmal mit „nicht“ ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0e1ad5c19172faca7921b8f29ebaaa3843563c7dee809ecc3a3b394520cd98d8",
+      "germanMainTextSha256": "21f5bfe30313614174e5ab366382dbc5b53dda7c6916aa4da6e3889abc243d4b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "UND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            3
+          ],
+          "note": "אמרו enthält ein plurales Subjekt „sie“. Goldschmidt hat das Singularpronomen „er“."
+        },
+        {
+          "de": "SAGTE",
+          "he": [
+            3
+          ],
+          "note": "Das Verb אמר ist wiedergegeben. Der Unterschied im Numerus ist beim deutschen Subjekt vermerkt."
+        },
+        {
+          "de": "NOCH",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ANDERE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REGEL.",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FLUSSBEHAFTETEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GETRAGEN WIRD,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 9,
+          "note": "Kopula zum hebräischen Rangprädikat."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "VON DEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GETRAGEN WIRD,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 14,
+          "note": "Deutsche Kopula."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Die feste hebräische Ausnahmeformel חוץ מן entspricht dem einen deutschen Wort."
+        },
+        {
+          "de": "DAS, WAS ALS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GEEIGNET IST,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND DER MENSCH.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZUM BEISPIEL:",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 23,
+          "note": "Die Übersetzung führt das Beispiel als Bedingung ein."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DEN FINGER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER MAUERSCHICHT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HÄLT",
+          "he": [],
+          "displayAt": 23,
+          "note": "Hebräisch steht „sein Finger“ mit Ortsbestimmung, deutsch wird die Haltung ausdrücklich benannt."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 27,
+          "note": "Deutsch verbindet die Ortsangabe der zweiten Person."
+        },
+        {
+          "de": "DER REINE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 28,
+          "note": "Deutsche Kopula zur Ortsangabe."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 29,
+          "note": "Folgewort."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 30,
+          "note": "Einheit der Zählung beim Weitergeben der Unreinheit."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HAT ER SICH GETRENNT, SO MACHT ER EINEN GRAD UNREIN UND EINMAL UNTAUGLICH.",
+          "he": [],
+          "displayAt": 32,
+          "note": "Goldschmidt fügt beim Fall „der Reine oben“ eine Entscheidung nach der Trennung an (ein Grad unrein, einmal untauglich). Nach אחד folgt bei Kaufmann unmittelbar „der Unreine oben“. Der ganze Satz gehört als zusätzlicher Text zum ersten Fall."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 33,
+          "note": "Kopula der deutschen Ortsangabe."
+        },
+        {
+          "de": "DER UNREINE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND DER REINE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNTEN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 37,
+          "note": "Einleitung der Folge."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 38,
+          "note": "Die hebräische Zahl steht ohne Bezugsnomen."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "HAT ER SICH GETRENNT,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 42,
+          "note": "Folgewort."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            43
+          ],
+          "note": "Nach der Trennung im Fall „der Unreine oben“ hat Kaufmann שנים, zwei. Goldschmidt zählt hier einen."
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 43,
+          "note": "Der deutsche Text nennt die Zähleinheit. Der Streitpunkt ist die vorangehende Zahl."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [],
+          "displayAt": 46,
+          "note": "Verb zur hebräischen Ortsangabe."
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "GETRÄNKE,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "EIN LAGER,",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EIN SITZ",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ODER EIN GEHÄNGE,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 52,
+          "note": "Deutsche Folgemarkierung."
+        },
+        {
+          "de": "MACHEN SIE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            53
+          ],
+          "note": "Hier steht in Kaufmann אחד („einen“). Goldschmidts Fußnote 9 nennt für diesen Fall eine abweichende Lesart שנים („zwei“) in den kursierenden Ausgaben."
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 53,
+          "note": "Die hebräische Zahl nennt den Grad ohne Substantiv."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "HABEN SIE SICH GETRENNT,",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 57,
+          "note": "Deutsche Folgemarkierung."
+        },
+        {
+          "de": "MACHEN SIE",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 58,
+          "note": "Der Grad ist als Einheit der Zählung ergänzt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "BEFINDET SICH",
+          "he": [],
+          "displayAt": 61,
+          "note": "Deutsches Verb zur Ortsangabe."
+        },
+        {
+          "de": "EIN LAGER",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "ODER EIN SITZ",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UNTEN,",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 64,
+          "note": "Folgewort."
+        },
+        {
+          "de": "MACHEN SIE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 65,
+          "note": "Die hebräische Zahl setzt die Rangzählung voraus."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "HABEN SIE SICH GETRENNT,",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 69,
+          "note": "Folgewort."
+        },
+        {
+          "de": "MACHEN SIE",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 70,
+          "note": "Deutsche Benennung der gezählten Stufen."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "BEFINDEN SICH",
+          "he": [],
+          "displayAt": 73,
+          "note": "Deutsches Verb zur Ortsangabe."
+        },
+        {
+          "de": "SPEISEN,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "GETRÄNKE",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "ODER GEHÄNGE",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "UNTEN,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 77,
+          "note": "Kopula der Reinheitsentscheidung."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            77
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            7
+          ],
+          "reason": "גבי „Oberseite“ ist beim passivischen Tragen nicht eigens bezeichnet."
+        },
+        {
+          "he": [
+            18
+          ],
+          "reason": "לטמא „unrein machen“ vor Lager und Sitz wird bei „als Lager und Sitz geeignet“ nicht ausdrücklich übersetzt."
+        },
+        {
+          "he": [
+            10,
+            23
+          ],
+          "reason": "כל („alles“) in וכל und das Possessivsuffix von אצבעו („sein Finger“) haben bei „und von dem“ bzw. „den Finger“ keine eigene Wiedergabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0fd9514f9a17caa25494f03607eb4eef55a606ff5217d49bfbe6467ff9a74c35",
+      "germanMainTextSha256": "d0fd315cdcbca26c77977e3268eac8b7d054509d8cfc7bd7237cc1d4bc6b562e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WEIL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SIE GESAGT HABEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 8,
+          "note": "Kopula im besitzanzeigenden Fall."
+        },
+        {
+          "de": "ALLES,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WAS TRÄGT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER GETRAGEN WIRD,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER MENSCH;",
+          "he": [
+            11
+          ],
+          "note": "Die Lesung האדן in der Transkription bezeichnet hier im Kontext den Menschen."
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AASE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die Fassung ergänzt die Prädikation nach dem Muster des vorigen Falls."
+        },
+        {
+          "de": "ALLES,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WAS TRÄGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ODER GETRAGEN WIRD,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18
+          ],
+          "note": "Nach הנבלה folgt in Kaufmann sofort חוץ; das erwartete Reinheitsprädikat steht nur im deutschen Text ausdrücklich."
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 20,
+          "note": "Deutsches Objektpronomen zum Bewegen des Aases."
+        },
+        {
+          "de": "BEWEGT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND WIE",
+          "he": [],
+          "displayAt": 23,
+          "note": "Deutsche Einleitung der abweichenden Meinung."
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            22
+          ],
+          "note": "Goldschmidt nennt Eliezer, der Kaufmann-Text אלעזר (Eleasar)."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 25,
+          "note": "Das deutsche Pronomen nimmt das Aas als Objekt wieder auf."
+        },
+        {
+          "de": "TRÄGT;",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "BEIM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "TOTEN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 32,
+          "note": "Kopula zum Rangprädikat."
+        },
+        {
+          "de": "ALLES,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WAS TRÄGT",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ODER GETRAGEN WIRD,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DIE BEZELTUNG,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND DER MENSCH,",
+          "he": [
+            36
+          ],
+          "note": "Kaufmann schreibt hier אדן für die Person, parallel zum ersten Fall."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [],
+          "displayAt": 39,
+          "note": "Das Opfer der Bewegung ist als deutsches Objekt ausgesprochen."
+        },
+        {
+          "de": "BEWEGT.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6,
+            16,
+            30
+          ],
+          "reason": "גבי wird in den verkürzten deutschen Rahmenangaben „beim …“ nicht einzeln übersetzt."
+        },
+        {
+          "he": [
+            10,
+            19,
+            34
+          ],
+          "reason": "Die Präposition מן in חוץ מן benötigt nach deutschem „ausgenommen“ kein eigenes Wort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "0a31cbab253dc7da2f2f3a139536ef0df5208132695a729007a2cfdba2b258f3",
+      "germanMainTextSha256": "12968fa3708e70ff07200f437bf8a21f127fe64c4d8afb11529a0e9ec4233811"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 0,
+          "note": "Deutsche Kopula zur Lagebeschreibung."
+        },
+        {
+          "de": "EIN TEIL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VOM",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UNREINENAUF",
+          "he": [
+            1,
+            2
+          ],
+          "note": "Im gebundenen Haupttext stehen „Unreinen“ und „auf“ ohne Zwischenraum."
+        },
+        {
+          "de": "DEM REINEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER EIN TEIL",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "VOM REINEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DEM UNREINEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS MIT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DEM UNREINEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VERBUNDENEAUF",
+          "he": [
+            8,
+            10
+          ],
+          "note": "Der deutsche Haupttext verbindet das zur Verbindung gehörige Partizip und die folgende Ortspräposition."
+        },
+        {
+          "de": "DEM REINEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER DAS MIT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEM REINEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "VERBUNDENE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DEM UNREINEN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 16,
+          "note": "Folgewort, Kopula und Bezugsperson des deutschen Urteils."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 20,
+          "note": "Deutsche Kopula der Bedingung."
+        },
+        {
+          "de": "EIN TEIL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "VOM UNREINEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DEM REINEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SEI ER",
+          "he": [],
+          "displayAt": 24,
+          "note": "Kopula der abhängigen Aussage."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND IST",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt schließt die Gegenbedingung ausdrücklich an."
+        },
+        {
+          "de": "EIN TEIL",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "VOM REINEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DEM UNREINEN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "SEI ER",
+          "he": [],
+          "displayAt": 29,
+          "note": "Kopula der abhängigen Aussage."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:5",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "eea61e93f9258b021c1a6d01c68a62ef9326d615e616a813c4859d41569f2b9f",
+      "germanMainTextSha256": "0b359e9f5859b7efc40ce532a355f66bf50af9de9989f94333a65418f0b4cc28"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEFINDET SICH",
+          "he": [],
+          "displayAt": 0,
+          "note": "Hebräisch steht ein nominaler Ortsausdruck."
+        },
+        {
+          "de": "DER UNREINE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEM TEILE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DES LAGERS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND DER REINE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEM TEILE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DES LAGERS,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 9,
+          "note": "Deutsch führt das Urteil mit Kopula ein."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEFINDET SICH",
+          "he": [],
+          "displayAt": 10,
+          "note": "Verb zur hebräischen Ortsangabe."
+        },
+        {
+          "de": "EIN TEIL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DES UNREINEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEM LAGER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND EIN TEIL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DES REINEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEM LAGER,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutscher Anschluss der Folge."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ES ERGIBT SICH ALSO,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Aussage über die Unreinheit wird als deutscher Nebensatz angeschlossen."
+        },
+        {
+          "de": "DIE UNREINHEIT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DURCH DEN KLEINEREN TEIL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IN IHN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HINEINKOMMT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUS IHM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "HERAUSKOMMT.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DEM LAGER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "BEFINDET",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND EIN STÜCK PAPIER",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DAZWISCHEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 35,
+          "note": "Deutsche Kopula zum Ortsadverb."
+        },
+        {
+          "de": "OB",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "OBEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNTEN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 40,
+          "note": "Kopula der Rechtsfolge."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [],
+          "displayAt": 44,
+          "note": "Deutsches Subjekt und Kopula des Urteils."
+        },
+        {
+          "de": "BEI EINEM",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "AUSSÄTZIGEN",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "STEINEREIN.",
+          "he": [
+            42,
+            44
+          ],
+          "note": "Im vorliegenden deutschen Text sind „Steine“ und „rein“ zusammengelaufen."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 47,
+          "note": "Goldschmidt nennt den Sprecher präpositional."
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [],
+          "displayAt": 48,
+          "note": "Deutsch formuliert die Unreinsprechung als Zustand."
+        },
+        {
+          "de": "BEI DIESEM",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Kaufmann hat bereits nach der ersten Lagerangabe טמא, das Urteil erscheint im deutschen Satz erst nach der zweiten Angabe."
+        },
+        {
+          "he": [
+            22,
+            23
+          ],
+          "reason": "טומאה נכנסת steht in Kaufmann unmittelbar zweimal; Goldschmidt setzt diese Wörter nur einmal."
+        },
+        {
+          "he": [
+            47
+          ],
+          "reason": "Die Redeformel wird beim deutschen „nach“ nicht als eigenes Verb wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:6",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d2299e905634634c22c4149ec3be79132b0d2ba587cb1322473bc9c652be6433",
+      "germanMainTextSha256": "eaef03c203e0e33519b6b88b85a5c9e0e60c01177704d96f03f879b4bc2a8622"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINEN FLUSSBEHAFTETEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE FLUSSBEHAFTETE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINE MENSTRUIERENDE,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINE WÖCHNERIN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEN AUSSÄTZIGEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS LAGER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER DEN SITZ",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Unreinheitsgrade werden im Deutschen als Einheit der Zahl genannt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HAT ER SICH",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der Bezug auf die zuvor berührten Dinge wird deutsch eigens wiederaufgenommen."
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "Folgemarkierung."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 14,
+          "note": "Der Grad ist die im Hebräischen vorausgesetzte Zähleinheit."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ER BERÜHRT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SCHÜTTELT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "TRÄGT",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GETRAGEN WIRD.",
+          "he": [
+            23
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "reason": "Die hebräischen Reihungskonjunktionen werden im Deutschen größtenteils als Kommas geschrieben."
+        },
+        {
+          "he": [
+            20
+          ],
+          "reason": "Die Gleichsetzungsformel אחד vor dem Tragen wird nicht eigens wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:7",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "530c6972c107fec1cf5476d2d8af33b5ae292b4c8fb1cd407c34ef5748e69657",
+      "germanMainTextSha256": "492974a323746ed07974c1eb51e9a7648c94f2c9ed58bf36bf61b8c3396a6601"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN FLUSS",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DES FLUSSBEHAFTETEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SEINEN SPEICHEL,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEINEN SAMEN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SEINEN URIN",
+          "he": [
+            6,
+            7
+          ],
+          "note": "מימי רגליו „Wasser seiner Füße“ ist die feste Umschreibung für Urin."
+        },
+        {
+          "de": "ODER DAS BLUT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 11,
+          "note": "Die gezählten Stufen werden deutsch als Grade benannt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "HAT ER SICH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 14,
+          "note": "Das Deutsche nimmt die Ursache der Berührung pronominal wieder auf."
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "Folgemarkierung."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Zahl erhält die deutsche Einheit „Grad“."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINERLEI OB",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ER BERÜHRT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SCHÜTTELT;",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            24
+          ],
+          "note": "Goldschmidts Eliezer steht Kaufmanns אלעזר gegenüber."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 27,
+          "note": "Das deutsche Objekt verweist auf die zuvor genannten Unreinheitsträger."
+        },
+        {
+          "de": "TRÄGT.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "שכבת bezeichnet den Erguss, der in der deutschen Wiedergabe „Samen“ nicht ausdrücklich vom Samen unterschieden wird."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:8",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "d14dc290e2fb4d544c530e41a1c4f7c69884479644369e1c898e9db4234433a8",
+      "germanMainTextSha256": "93f4e3db2d7b22e2758953b3c710b6e07b2148fb24ec039c9aec57c2f19060cb"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REITZEUGTRÄGT,",
+          "he": [
+            2,
+            0
+          ],
+          "note": "Fußnote 14 steht im digitalen Goldschmidt-Text zwischen „Reitzeug“ (המרכב) und „trägt“ (הנושא). Beim Ausblenden der Fußnote erscheint REITZEUGTRÄGT als ein Haupttextwort."
+        },
+        {
+          "de": "DAVON",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GETRAGEN WIRD",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER ES SCHÜTTELT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 7,
+          "note": "Die gezählten Stufen werden deutsch ausdrücklich benannt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HAT ER SICH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 10,
+          "note": "Deutsche Wiederaufnahme der Unreinheitsursache."
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 11,
+          "note": "Folgemarkierung."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die gezählte Stufe ist erklärt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "AAS",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            19,
+            20
+          ],
+          "note": "מי חטאת verbindet das Wasser mit seiner Verwendung zur Entsündigung."
+        },
+        {
+          "de": "IM QUANTUM",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZUM BESPRENGEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "TRÄGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 26,
+          "note": "Die gezählten Stufen werden deutsch ausdrücklich benannt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HAT ER SICH",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 29,
+          "note": "Deutsche Wiederaufnahme der Unreinheitsursache."
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "Folgemarkierung."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 31,
+          "note": "Der Gegensatz zur vorherigen Zweizahl wird eigens hervorgehoben."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            32
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            16,
+            18
+          ],
+          "reason": "Die hebräischen Objektpartikeln vor Reitzeug, Aas und Wasser sind nicht eigens übersetzt."
+        },
+        {
+          "he": [
+            21,
+            22
+          ],
+          "reason": "Die Relativkonstruktion שיש בהן „in denen vorhanden ist“ wird ohne eigenes Verb durch die deutsche Mengenangabe ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:9",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "80aec587eade0eda6743f9ab9dbee2e64873fcbc6e28b56919d41b1ad3311a4b",
+      "germanMainTextSha256": "a2c652f8636a776a5278023355cddbdaae631ed3bf8e28ca14c3535c2c8e8a75"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VOM AASE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINES",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "REINEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "VOGELSISST,",
+          "he": [
+            2,
+            0
+          ],
+          "note": "Fußnote 16 steht zwischen „Vogels“ (עוף) und „isst“ (האוכל). Im deutschen Haupttext ohne Fußnote erscheinen sie als VOGELSISST."
+        },
+        {
+          "de": "MACHT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Übersetzung führt die Lage im Schlund als zeitliche Bedingung ein."
+        },
+        {
+          "de": "ES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 5,
+          "note": "Das Ortsverb wird in der deutschen Fassung reflexiv konstruiert."
+        },
+        {
+          "de": "IM",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SCHLUNDE",
+          "he": [
+            5,
+            6
+          ],
+          "note": "בית הבליעה („Ort des Schluckens“) ist die Bezeichnung für den Schlund. ב in בבית wird durch „im“ ausgedrückt."
+        },
+        {
+          "de": "BEFINDET,",
+          "he": [],
+          "displayAt": 5,
+          "note": "Verb zur hebräischen Ortsangabe."
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GRADE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die Unreinheitsstufen sind im Hebräischen ohne Nomen gezählt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "STECKT ER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "KOPFIN",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Fußnote 17 steht zwischen „Kopf“ (ראשו) und „in“ (Richtungspräfix ל in לאויר). Der deutsche Haupttext ohne Fußnote enthält KOPFIN."
+        },
+        {
+          "de": "DEN HOHLRAUM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINES OFENS,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Folge erhält eine Kopula."
+        },
+        {
+          "de": "REIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER OFEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 16,
+          "note": "Kopula zum zweiten Reinheitsurteil."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT ER ES AUSGESPUCKT",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "HERUNTERGESCHLUCKT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 21,
+          "note": "Deutsches Folgesignal."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die Zahl bezieht sich auf den Verunreinigungsgrad."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [],
+          "displayAt": 25,
+          "note": "Kaufmann formuliert „wenn es [in seinem Munde ist]“. Der Deutsche macht den Essenden zum Subjekt eines zusätzlichen Verbs „haben“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MUNDE,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO IST ER,",
+          "he": [],
+          "displayAt": 31,
+          "note": "Subjekt und Kopula des abschließenden Urteils."
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ER ES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "HERUNTERGESCHLUCKT HAT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12,
+            27
+          ],
+          "reason": "Das Possessivsuffix von „sein Kopf“ und „sein Mund“ wird im Deutschen nicht als Besitzwort wiederholt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:10",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "cfdb3f69ea61632ab5d9c95c8400e1967e4b6544bd10a7fa3d5b525ec892f983",
+      "germanMainTextSha256": "20e04b3909dd64b00fec52c3ebe62e26e722ce81655224b41ab99eacf88e72df"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN KRIECHTIER,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "[MÄNNLICHEN]",
+          "he": [],
+          "displayAt": 3,
+          "note": "Der deutsche Klammerzusatz präzisiert die Herkunft des Samens."
+        },
+        {
+          "de": "SAMEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINEN LEICHENUNREINEN,",
+          "he": [
+            4,
+            5
+          ],
+          "note": "טמא מת bezeichnet den durch einen Toten Verunreinigten mit zwei Wörtern."
+        },
+        {
+          "de": "EINEN AUSSÄTZIGEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SEINER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZÄHLTAGE,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "ימי ספרו bezeichnet die Tage der Zählung und steht im Deutschen als Kompositum."
+        },
+        {
+          "de": "ENTSÜNDIGUNGSWASSER",
+          "he": [
+            9,
+            10
+          ],
+          "note": "מי חטאת ist als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IM QUANTUM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZUM BEṢPRENGEN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AAS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER DAS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REITZEUGBERÜHRT,",
+          "he": [
+            16,
+            0
+          ],
+          "note": "Im Digitaltext steht Fußnote 14 nach „Reitzeug“ (מרכב) vor „berührt“ (הנוגע). Beim Ausblenden erscheint REITZEUGBERÜHRT."
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die gezählte Stufe erhält ein Bezugsnomen."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE REGEL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "HIERBEI",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "IST:",
+          "he": [],
+          "displayAt": 22,
+          "note": "Kopula zur Einleitung der Regel."
+        },
+        {
+          "de": "WER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "VON DEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IN DER TORA",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "GENANNTEN",
+          "he": [],
+          "displayAt": 29,
+          "note": "Der Relativsatz ש בתורה sagt nur „die in der Tora [sind]“. Goldschmidt ergänzt, dass sie dort „genannt“ werden."
+        },
+        {
+          "de": "HAUPTUNREINHEITEN",
+          "he": [
+            27,
+            28
+          ],
+          "note": "אבות הטמאות „Hauptklassen der Unreinheiten“ wird als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 32,
+          "note": "Das Hebräische zählt die Stufe ohne eigenes Nomen."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "AUSGENOM MEN",
+          "he": [
+            35,
+            36
+          ],
+          "note": "Das im digitalen Quelltext mitten im Wort getrennte „ausgenommen“ übersetzt die hebräische Ausnahmeformel חוץ מן."
+        },
+        {
+          "de": "EINEN MENSCHEN;",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            37
+          ],
+          "note": "Der Kaufmann-Text hat hier האדן. Goldschmidt versteht das erwartete האדם als „einen Menschen“ und präzisiert in Fußnote 19, dass ein Toter gemeint ist."
+        },
+        {
+          "de": "HAT ER SICH",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DAVON",
+          "he": [],
+          "displayAt": 38,
+          "note": "Deutscher Objektrückbezug nach der Trennung."
+        },
+        {
+          "de": "GETRENNT,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 39,
+          "note": "Folgemarkierung."
+        },
+        {
+          "de": "MACHT ER",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GRAD",
+          "he": [],
+          "displayAt": 40,
+          "note": "Das Maß der Übertragung wird auf Deutsch als Grad benannt."
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "שכבת „Erguss“ wird neben „Samen“ nicht getrennt wiedergegeben."
+        },
+        {
+          "he": [
+            12
+          ],
+          "reason": "בהן „in ihnen“ ist bei der Angabe der unzureichenden Menge nur mitverstanden."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Das abgetrennte Relativpräfix ש wird im Deutschen durch die attributive Partizipialkonstruktion aufgenommen, ohne gesondertes Relativwort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:11",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "147f9319c99e4bede0ab1fc35e959982a6ad2fd7b423579e7136ece6d4b1c7b9",
+      "germanMainTextSha256": "b8780b69ca79b3a04447cf03dbb091e452c6eefc3a53d64314eecf8abfa9e3c8"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER ERGUSSBEHAFTETE",
+          "he": [
+            0,
+            1
+          ],
+          "note": "בעל קרי „der einen Erguss hatte“ wird als ein deutsches Nomen wiedergegeben."
+        },
+        {
+          "de": "GLEICHT DEM, DER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN KRIECHTIER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BEIGEWOHNT HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEM LEICHENUNREINEN,",
+          "he": [
+            6,
+            7
+          ],
+          "note": "טמא מת bezeichnet den durch einen Toten Verunreinigten mit zwei Wörtern."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 9,
+          "note": "Kopula der folgenden Gradbestimmung."
+        },
+        {
+          "de": "WER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINER MENSTRUIERENDEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BEIGEWOHNT HAT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [
+            10
+          ],
+          "note": "ממנו markiert den Bezugspunkt des Vergleichs; Deutsch verdeutlicht die Steigerung."
+        },
+        {
+          "de": "SCHWERER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[UNREIN],",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Übersetzung ergänzt den Bereich der strengeren Einstufung."
+        },
+        {
+          "de": "INDEM ER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "LEICHTGRADIG",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "MACHT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DASS SIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNREIN MACHEN.",
+          "he": [
+            19
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "5:12",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ee01bd2dfb97747834f07265fcaeeed60c81e0c7afd381e9ec6608c5528e7858",
+      "germanMainTextSha256": "be719b3de3e9b13aec0fb0c0ad7a6f0b48f6562563bc8c52f7c16db1fc86fc33"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FOLGENDES",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE HEBE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNTAUGLICH:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 9,
+          "note": "Der Übersetzer erläutert das Rangwort der Speise."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GEGESSEN HAT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GETRÄNKE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GETRUNKEN HAT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MIT DEM KOPFE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND DEM GRÖSSEREN TEILE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES KÖRPERS",
+          "he": [],
+          "displayAt": 15,
+          "note": "Das deutsche Nomen erläutert den Bezug des Suffixes an רובו."
+        },
+        {
+          "de": "IN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GESCHÖPFTES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GEKOMMENIST,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EIN REINER,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DEM",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung nimmt den Reinen als Betroffenen pronominal wieder auf."
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DEN KOPF",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DEN GRÖSSEREN TEIL",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DES KÖRPERS",
+          "he": [],
+          "displayAt": 23,
+          "note": "Der Übersetzer erläutert den Bezug des Suffixes an רובו."
+        },
+        {
+          "de": "DREI",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "LOG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GESCHÖPFTES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "WASSER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "GEKOMMEN SIND,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EIN BUCH,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE HÄNDE,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AM SELBEN TAGE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UNTERGETAUCHTIST,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UND SPEISEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND GERÄTE,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DURCH FLÜSSIGKEITEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNREIN GEWORDEN SIND.",
+          "he": [
+            34
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "את vor der Hebe hat hier keine eigene deutsche Entsprechung."
+        },
+        {
+          "he": [
+            5,
+            7
+          ],
+          "reason": "Das deutsche „Speise gegessen hat“ gilt für beide Ränge; Kaufmann nennt Speise und Essen in beiden Gliedern."
+        },
+        {
+          "he": [
+            21
+          ],
+          "reason": "Das Possessivsuffix „sein“ ist beim deutschen „den Kopf“ nicht explizit wiedergegeben."
+        }
+      ]
+    }
+  }
+]

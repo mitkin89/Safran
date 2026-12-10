@@ -1,0 +1,2658 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "2fbf33dfe84f7e72bb919e088bfbb21531d93da5a47eb07542aa3d601f28b02c",
+      "germanMainTextSha256": "f7cf3c0c3b989f3a0872f4f4c80b694121a51d86c2d950d2e0dcc64167174037"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SCHILDE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEBOGENE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SCHILD",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER TURNIERSCHILD",
+          "he": [
+            7,
+            8
+          ],
+          "note": "Der Schild, mit dem man bei Festspielen auftritt (שמשחקין בקומפון), wird als „Turnierschild“ bezeichnet."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[NUR]",
+          "he": [],
+          "displayAt": 10,
+          "note": "Goldschmidt ergänzt die einschränkende Erläuterung in Klammern."
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER ARABERSCHILD",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            14
+          ],
+          "note": "Goldschmidt druckt „UNREIN“. Kaufmann hat טהורה, „rein“; der Gegensatz im Rechtsurteil bleibt offen."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6433f02e109d41c03e9fda9f277cb00696b9acd989779ce6edf3516bedcaa6e5",
+      "germanMainTextSha256": "be0192b16a729da971ec9bff901a5d9515a1e930933aa58a76244e5ad7ee7d5e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "WAGEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE SESSELARTIGEN",
+          "he": [
+            3,
+            4
+          ],
+          "note": "העשויה בקתדרה ist die wie ein Sitz gefertigte Art, Deutsch benennt sie mit einem Adjektiv."
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE BETTARTIGEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 8,
+          "note": "Typographischer Strichpunkt."
+        },
+        {
+          "de": "DIE FÜR STEINE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BESTIMMT SIND,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "98dc1042abde736c172f38abb10930fef9096684c93e28bd0f82b8d9771bf673",
+      "germanMainTextSha256": "5f7d6dd6fffd03d429deaf86be57347c8585e4637c96a45c2faaa4d17899bb61"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MULDEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "LOG",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            7
+          ],
+          "note": "Goldschmidt nennt drei Kab. תשעת bei Kaufmann nennt neun."
+        },
+        {
+          "de": "KAB",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FASSENDE",
+          "he": [],
+          "displayAt": 3,
+          "note": "Die deutsche Fassung erläutert, dass die Maßangaben die Fassung der Mulde angeben."
+        },
+        {
+          "de": "MULDE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GEPLATZT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 10,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "KANN SIE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 10,
+          "note": "Typographischer Strichpunkt."
+        },
+        {
+          "de": "IST SIE GANZ,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "KANN SIE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BESONDERS GROSS,",
+          "he": [
+            17
+          ],
+          "note": "במידה ist die technische Angabe eines Großgefäßes mit dem vorgeschriebenen Fassungsmaß."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            18
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9ce4545d2309ee29679b53870730b9d47f1bfa4bf96ca4b21a106abd292cf139",
+      "germanMainTextSha256": "83bfa29f5bd731263755fc2f9a451550fb205da6103ca26f3e80e5bc0c454b4e"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TRUHEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINE TRUHE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT DER ÖFFNUNG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AN DER SEITE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IST SIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Der hebräische Nominalsatz kommt ohne eigenes Kopulaverb aus."
+        },
+        {
+          "de": "OBEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "KANN SIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BESONDERS GROSS,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 14,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST SIE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "41b5eb838f5c99095d91569a9e946ec513e5e7e7360ef90449af93ae1986ea88",
+      "germanMainTextSha256": "d1a8d69ea8812f67280a4a0cf20ece7f25e74fed6ad21922ea286641d48c6cc9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FELLDECKEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE DER BARBIERE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "MAN ISST,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE FÜR OLIVEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "c98c3e099173f812d6130bce8e4abd24df1ebcfc6b21182de1ab15c8d0e1ccc8",
+      "germanMainTextSha256": "d53b660a7fd0d9f7128020c0da2d09dd26ccca25b87460540e0fc0f2bd28e68f"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UNTERSÄTZE:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER VOR",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DEM BETTE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND VOR",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DEN SCHREIBERN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DER VOR DER ANRICHTE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": ";",
+          "he": [],
+          "displayAt": 10,
+          "note": "Typographischer Strichpunkt."
+        },
+        {
+          "de": "DER FÜR DEN SCHRANK",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "5ef8d221e7ba1930f42863b3fbfb3bd7179eb557cfe6b5c63d9750734474bcdd",
+      "germanMainTextSha256": "40d0c83978ec4aae269e56e922726de04252bb7599e65f214164041b02cadf9b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SCHREIBTAFELN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DIE PAPYRUSTAFEL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINEN WACHSBEHÄLTER",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "בית קיבול שעווה bezeichnet die Aufnahme für das Wachs, deutsch mit einem Kompositum."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            7,
+            8
+          ],
+          "note": "יש בה („an ihr ist“) drückt hier das Haben aus."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE GLATTE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            16
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6118d053b364b8c7c9ae5a066b70ec842b472319dd2762910d9600b3f481d3c0",
+      "germanMainTextSha256": "48b000237f178957fad6126641215a732ccc5887e93df4317714dd21201da969"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "BETTEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS LAGER",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BESTIMMTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS DER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "GLASERKANN",
+          "he": [
+            7,
+            8,
+            9
+          ],
+          "note": "Die zusammengeschriebene deutsche Form enthält neben der Sachbezeichnung das Hilfsverb der folgenden Aussage."
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DAS DER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SATTLERIST",
+          "he": [
+            12,
+            13,
+            14
+          ],
+          "note": "Die deutsche Kopula ist in diesem Quelltoken mit der vorangehenden Gegenstandsbezeichnung zusammengeschrieben."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:9",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "6f023c1773dbf6995400619ca6ad03a8144be593db3125388079d804b7be904d",
+      "germanMainTextSha256": "12a5cbb2b8b1e919d74499cde525850a2f0469c37fe8d5a402281fdefa117b92"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TRANSPORTKÖRBE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DER FÜR DÜNGER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            4,
+            5
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DER FÜR STROH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "DER LASTKORB",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER KAMELE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Die Transkription verteilt ein einziges grammatisches Wort auf diese beiden Kaufmann-Tokens."
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:10",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "bf5b2239a407eecb96c7e862142534e2c617063be540c01fe410205bcb9784e9",
+      "germanMainTextSha256": "319f606cf41761a0e57c4faeeb49ac77b0da5c52c79e1130ea4d99c93c4cae5b"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MATTEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DIE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZUM SITZEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GEFERTIGTE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DIE DER FÄRBER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIE DER",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "KELTERNIST",
+          "he": [
+            11,
+            12
+          ],
+          "note": "Die deutsche Kopula ist in diesem Quelltoken mit der vorangehenden Gegenstandsbezeichnung zusammengeschrieben."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:11",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "7c2cc167f94d07fc3f4147ffda5fed33d0f0790c5c1ba216cf8bf35f93175b15",
+      "germanMainTextSha256": "dee87e8f385375bd6acbeb42c0e8989156a63ff43ab2ba6cb220273d65143346"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SCHLÄUCHE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ES GIBT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "HIRTENTASCHEN:",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS FESTGESETZTE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "QUANTUMFASSEN,",
+          "he": [
+            6,
+            5
+          ],
+          "note": "Die Quelle schreibt die deutschen Wörter ohne Zwischenraum. Die getrennten hebräischen Bestandteile können innerhalb dieses deutschen Tokens nur gemeinsam angezeigt werden."
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAS FESTGESETZTE QUANTUM",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FASSEN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            13,
+            14
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE AUS FISCHHAUT",
+          "he": [
+            15,
+            16
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            17
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:12",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8c793744065b549cd136a33a1a13fb96a45142ebe0b1f308725c191e032de36c",
+      "germanMainTextSha256": "1c2e42fe49806a2d845e6200d17a6f16bfd5a7f7040f4bd0559d19743dc1d39d"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FELLE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ALS BODENDECKE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS ZUM EINWICKELN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "VON GERÄTEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt das aus der parallelen Satzhälfte erkennbare Urteil oder Prädikat."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DAS FÜR RIEMEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND SANDALENBESTIMMT",
+          "he": [
+            13
+          ],
+          "note": "Das Quelltoken vereinigt den Gegenstand und die in der Zweckangabe implizite Bestimmung."
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Kopula verbindet Subjekt und Prädikat. Der hebräische Nominalsatz kommt ohne eigenes Kopulaverb aus."
+        },
+        {
+          "de": "IST",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:13",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f2e60cee470a4105452e8c38accb25fa5738af96cd8f6fc7436df835d167e6c6",
+      "germanMainTextSha256": "b4d2f5793afe0baeaedbb4a67c31db74020f53267c4d46c8c7d53070a9ab0465"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "LAKEN:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die Ortsangabe entfaltet die Verwendung des Lakens als Liegefläche."
+        },
+        {
+          "de": "ZU LIEGEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DAS ALS VORHANG",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt ergänzt das aus der parallelen Satzhälfte erkennbare Urteil oder Prädikat."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            9,
+            10
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DAS ZUR DEKORATIONDIENENDE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:14",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "f56bd43133c98f8fd9f0269683a5263aaa53377ee2f978439eafa52e2a9f12b8",
+      "germanMainTextSha256": "c8b8bbb09bb18718506f30f91fc2ac16562cc93c9c57f4d41205f5a257563e15"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "TÜCHER:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DAS HANDTUCH",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAS DER BARBIERE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "KANN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS EINSCHLAGETUCH",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND DAS DER HARFEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER LEVITENSIND",
+          "he": [
+            12,
+            13,
+            14
+          ],
+          "note": "Der Quelltoken verbindet die Bezeichnung der Söhne Levis mit der Kopula des folgenden Urteils."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            14
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:15",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "93b095b4bd58993eb66574437ca78639ab9fbe50b84e99af6c515570fe460638",
+      "germanMainTextSha256": "3da31d4f0ab9502c1e35486466ab3b2217812df9a225162f6c3e921ca85d31f3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "LEDERHANDSCHUHE:",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE DER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WILD-",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VOGELJÄGERKÖNNEN",
+          "he": [
+            5,
+            3,
+            6
+          ],
+          "note": "Der deutsche Quelltoken verbindet die Beute, das Bestimmungswort Jäger und den Anfang des Urteils."
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DIE DER HEUSCHRECKENFÄNGER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "KÖNNEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            10,
+            11
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DIE DER",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DÖRROBST-ARBEITERSIND",
+          "he": [
+            12,
+            13
+          ],
+          "note": "Die deutsche Kopula ist in diesem Quelltoken mit der vorangehenden Gegenstandsbezeichnung zusammengeschrieben."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            13
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:16",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "9ee20706d3d2e0fe13e0c724c76938e6f4a02eb2e0dc5c7d392d3fd3d275aa07",
+      "germanMainTextSha256": "9aa17e170d94307af439b4fe08c019d6f3365b9c2e42b154ba1cfc9f77b5cb25"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "HAARNETZE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "DAS DER JUNGEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "[FRAU]",
+          "he": [
+            3
+          ],
+          "note": "ילדה bezeichnet eine weibliche Person. „Frau“ erläutert hier das substantivierte Adjektiv im Deutschen."
+        },
+        {
+          "de": "KANN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UNREIN WERDEN;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAS DER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALTENKANN",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Die zusammengeschriebene deutsche Form enthält neben der Sachbezeichnung das Hilfsverb der folgenden Aussage."
+        },
+        {
+          "de": "LEICHENUNREIN",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Der technische Reinheitsstatus טמא מת wird durch das deutsche Adjektiv „leichenunrein“ ausgedrückt; das Bestimmungswort bezeichnet die Leiche."
+        },
+        {
+          "de": "WERDEN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS DER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "STRASSENSÄNGERINIST",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            10,
+            11,
+            12
+          ],
+          "note": "Kaufmann bezeichnet eine Frau, die nach draußen geht. Weder der Beruf noch das Singen ist ausdrücklich genannt; die Quelle verbindet die interpretierende Berufsbezeichnung mit der Kopula."
+        },
+        {
+          "de": "GÄNZLICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            12
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "24:17",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext einzeln am Wortlaut der Kaufmann-Transkription geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "1d8b7084d0f6d563d9316dd0a92686e31f08a0839ba0733fe8cd72fa7ecb1b40",
+      "germanMainTextSha256": "62846a3aa6999d5a3a442c2150bb6392e9ec0beb0d168dd1c7a478e33c38cd7a"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ES GIBT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DREIERLEI",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "VORRATSKÖRBE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 1,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINEN VERBRAUCHTEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINEN HEILEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUFGEFLICKT,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DEM HEILEN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 10,
+          "note": "Der deutsche Bedingungssatz formuliert die hebräische Relativkonstruktion als eigenen Fall."
+        },
+        {
+          "de": "EINEN KLEINEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINEN GROSSEN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 13,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DEM GROSSEN;",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Übersetzung nennt ausdrücklich beide verglichenen Körbe."
+        },
+        {
+          "de": "GLEICH,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DEM INNEREN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SAGTE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": ":",
+          "he": [],
+          "displayAt": 23,
+          "note": "Typographischer Doppelpunkt."
+        },
+        {
+          "de": "HAT MAN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Das eingeklammerte Beiwort bezeichnet den vorausgesetzten Status der Schale."
+        },
+        {
+          "de": "WAGSCHALE",
+          "he": [
+            24,
+            25
+          ],
+          "note": "Das Deutsche bezeichnet den technischen Ausdruck aus Grundwort und näherer Bestimmung mit einem Kompositum."
+        },
+        {
+          "de": "AUF DEN BODEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "EINES WÄRMEKESSELS",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AUFGEFLICKT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "„So“ markiert den deutschen Folgesatz. Der hebräische Satz schließt die Entscheidung ohne eigene Folgepartikel an."
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Konjunktion führt den Fall ein. Die hebräische Verbform eröffnet ihn ohne eigene Bedingungspartikel."
+        },
+        {
+          "de": "INNEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Konjunktion führt den Fall ein. Die hebräische Verbform eröffnet ihn ohne eigene Bedingungspartikel."
+        },
+        {
+          "de": "AUSSEN,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt lässt das wiederholte Aufflicken in der Ellipse unausgesprochen."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE SEITE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "INNEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "AUSSEN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            33
+          ],
+          "reason": "טלייה („er flickte sie an“) steht ausdrücklich vor dem dritten Fall. Goldschmidt führt diesen elliptisch mit „und wenn auf die Seite“ an."
+        }
+      ]
+    }
+  }
+]

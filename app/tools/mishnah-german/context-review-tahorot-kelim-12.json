@@ -1,0 +1,2398 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "8dacc3de906ef8d318dd5df653f977dc2f16e10a49878d567b08f1c3450bc575",
+      "germanMainTextSha256": "7eabc22996f42ea22a00a71d317b112c98f5f849922f833e9a319c7aca0e22a7"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER RING",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "FÜR MENSCHEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER RING",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "FÜR VIEH,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "GERÄTE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SONSTIGEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "RINGE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER BALKEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "FÜR PFEILE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER FÜR GEFANGENE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DAS HALSEISEN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINE KETTE,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINEN VERSCHLUSS",
+          "he": [
+            20,
+            21
+          ],
+          "note": "„Verschluss“ entspricht בית נעילה, einer Einrichtung für das Verschließen."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            18,
+            19
+          ],
+          "note": "יש בה hat die Form „es gibt an ihr“ und entspricht dem deutschen Besitzverb „hat“."
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZUM FESSELN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIENT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE KETTE",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DER GETREIDEHÄNDLER",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            29,
+            30
+          ],
+          "note": "„Für den Hausgebrauch“ umschreibt שלבעלי בתים, die Zugehörigkeit zu Hausbesitzern statt zum gewerblichen Gebrauch."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DIES NUR DANN,",
+          "he": [
+            35
+          ],
+          "note": "אימתי, „wann?“, wird als einleitende Einschränkung „dies nur dann“ formuliert."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "VERSCHLUSS",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            38
+          ],
+          "note": "Goldschmidt spricht von einem Verschluss. Kaufmann hat מפתח, wörtlich „Schlüssel“."
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            37
+          ],
+          "note": "Das Hebräische prädiziert mit שהוא; das Deutsche wählt die Konstruktion „sie … hat“."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EINE SCHNECKE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "AM ENDE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ANGEBRACHT IST,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST SIE UNREIN.",
+          "he": [
+            48
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            42
+          ],
+          "reason": "היו, die Kopula zu „zwei“, wird bei Goldschmidt im zweiten Zweigsatz nicht wiederholt."
+        },
+        {
+          "he": [
+            5,
+            13,
+            29
+          ],
+          "reason": "Die Konjunktionen der hebräischen Aufzählung sind im Deutschen teilweise nur durch Satzgliederung wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "ac5063d871a810889db8fb1977430b29ef1d2acb639f5faf56a55a1df2be2c57",
+      "germanMainTextSha256": "ea67f59eec2742f918efd31f37d36ab01ec09b7a9687a23feb54bdb27a0b8e74"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER WAGEBALKEN",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Wagebalken“ vereinigt קנה (Stange) und מאזנים (Waage)."
+        },
+        {
+          "de": "DER WOLLKÄMMER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DER HAKEN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DER FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            6,
+            7
+          ],
+          "note": "Der Hausgebrauch steht für die Zuordnung zu den בעלי בתים, den Hausbesitzern."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HAKEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DIE TRAGE",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DER LASTTRÄGER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "IST REIN",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 16,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "DIE DER GEWÜRZKRÄMER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BEI DER DER GEWÜRZKRÄMER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SEI",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER VORDERE TEIL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND DER HINTERE TEIL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER HAKEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DES RUHEBETTES",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DER DER BETTSTANGEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER DES KASTENS",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DER DER FISCHREUSE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "IST REIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER DES TISCHES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DER DES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "HÖLZERNEN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "LEUCHTERS",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DIE REGEL",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HIERBEI",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "IST:",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "DER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "MIT ‘UNREINEM",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "VERBUNDEN IST,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 45,
+          "note": "Goldschmidt verbindet die beiden aufeinanderfolgenden Glieder ausdrücklich; Kaufmann reiht sie hier ohne Konjunktion aneinander."
+        },
+        {
+          "de": "DER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "MIT REINEM",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "VERBUNDEN IST,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "SIE ALLE",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ALLEIN",
+          "he": [
+            51,
+            52
+          ],
+          "note": "„Allein“ übersetzt בפני עצמן (für sich)."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            49,
+            50
+          ],
+          "reason": "אחת ואחת vereinzelt die Gegenstände nachdrücklich („jeder einzelne“). Das Deutsche fasst die Aussage mit „alle … allein“ zusammen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "f782a280f6b77d809d6c7be268a036009efe65a31298202be9fca56e3a80a233",
+      "germanMainTextSha256": "a56bfcabb293cca8b9ddd50fe6f17b000657d98500e64f8600c23f25ac2cd5b5"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "METALLENE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DECKEL",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINES KORBES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Für den Hausgebrauch“ fasst שלבעלי בתים zusammen (für Hausbesitzer)."
+        },
+        {
+          "de": "IST",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DER DER ÄRZTE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DIE TÜR",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINES SCHRANKES",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH",
+          "he": [
+            14,
+            15
+          ],
+          "note": "Auch die Tür des Schranks wird den Hausbesitzern (בעלי בתים) zugeordnet."
+        },
+        {
+          "de": "IST REIN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DIE EINES DER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ÄRZTE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            18
+          ],
+          "note": "Kaufmann nennt hier רוכלין, die Händler. Goldschmidt wiederholt die Ärzte aus dem vorangehenden Korbvergleich."
+        },
+        {
+          "de": "ISTUNREIN.",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DIE ZANGENSIND",
+          "he": [
+            20,
+            21
+          ],
+          "note": "Das Token ZANGENSIND umfasst die Zangen היתיכים und die deutsche Kopula zum Prädikat טמאין."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DIE ROSTEISEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BALKENHAKENDER",
+          "he": [
+            24,
+            25
+          ],
+          "note": "BALKENHAKENDER steht als ein Token im Haupttext. עקרב bezeichnet den Haken; DER leitet das anschließende בית הבד ein."
+        },
+        {
+          "de": "ÖLKELTER",
+          "he": [
+            25,
+            26
+          ],
+          "note": "„Ölkelter“ ist hier die feste Bezeichnung für בית הבד."
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DIE HAKEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "AN DEN WÄNDEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SIND REIN.",
+          "he": [
+            30
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Goldschmidts „R.“ unterscheidet nicht den besonderen Titel רבן."
+        },
+        {
+          "he": [
+            29
+          ],
+          "reason": "Das Hebräische bezeichnet mit ש־ die an den Wänden befindlichen Haken. Im Deutschen genügt die Präpositionalfügung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "fb01fdb97d70e6911f54ccb4a46f72544d9274f107031a05c599589c348af06b",
+      "germanMainTextSha256": "b6a776917ea2f76d39a4be207705e4d8a42c4bbcb783b189c8e70006801fc4a1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DER STIFT",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ADERLASSERSIST",
+          "he": [
+            1,
+            2
+          ],
+          "note": "ADERLASSERSIST enthält die Bezeichnung des Aderlassers הגרע und die deutsche Kopula zum Prädikat טמא."
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER DES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "STUNDENSTEINESIST",
+          "he": [
+            3,
+            4,
+            5
+          ],
+          "note": "STUNDENSTEINESIST zieht „Stundenstein“ (אבן שעות) und die Kopula des Reinheitsurteils (טהור) zusammen."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DER STIFT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DES WEBERS",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DER KASTEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DER GRÄUPNER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 14,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER WAGEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DAZU",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Dazu“ nimmt den Kasten auf. עגלה nennt den Wagen ohne eigenes Verweiswort."
+        },
+        {
+          "de": "AUS METALL,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "Das Waw vor dem Kasten wird durch einen neuen deutschen Satz wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "fa0ce92f6e6abf70392807d2cbb82d3ec012ceef7d28c90a7ba79c6b5605a71a",
+      "germanMainTextSha256": "803b21fbf505f51a78c1da2d5db00acb878724edaee2c756fd16731619cd1bb2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "EIN NAGEL,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN MAN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ÖFFNEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND ZUM SCHLIESSEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "HERGERICH TET HAT,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DEN MAN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZUR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "KONTROLLEBENUTZT,",
+          "he": [
+            8,
+            7
+          ],
+          "note": "KONTROLLEBENUTZT verbindet den Sicherungszweck לשמירה mit der Umschreibung „benutzt“ für העשוי („der gemacht ist“)."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "EIN NAGEL,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DEN MAN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZUM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ÖFFNEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINES FASSES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HERGERICHTET HAT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "A͑QIBA",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "MAN IHN GESCHMIEDET HAT.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DER NAGEL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GELDWECHSLERSIST",
+          "he": [
+            25,
+            26
+          ],
+          "note": "GELDWECHSLERSIST umfasst שלשלחני und die deutsche Kopula zum Prädikat טהור."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 29,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DINGE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 32,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "REIN:",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "DER NAGEL",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DES GELDWECHSLERS,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DER KASTEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GRÄUPNER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND DER STIFT",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DES",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "STUNDENSTEINES.",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„Stundenstein“ ist aus אבן und שעות zusammengesetzt."
+        },
+        {
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 47,
+          "note": "„Diese“ nimmt die drei Dinge ausdrücklich als Subjekt des abschließenden Urteils wieder auf."
+        },
+        {
+          "de": "SIND",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 45,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            49
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5,
+            14
+          ],
+          "reason": "בו nennt den Nagel als Mittel des Öffnens. Bei Goldschmidt ist das in „den man zum Öffnen …“ mitverstanden."
+        },
+        {
+          "he": [
+            15
+          ],
+          "reason": "Die Akkusativpartikel kennzeichnet im Deutschen das als Genitiv angeschlossene Fass."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "5dd567eb38e3c52e1dc454510abd823c02a426759b8f50f945fe4a3be848410c",
+      "germanMainTextSha256": "81dfd9b55fa2d80bc14b40d19a7c6028556ff5763497ad072e6ebe78b1776142"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "VIER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DINGE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "REIN:",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "METALLENE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DECKEL",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINES KORBES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FÜR DEN HAUSGEBRAUCH,",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Hausgebrauch“ umschreibt die Bestimmung für בעלי בתים, die Hausbesitzer."
+        },
+        {
+          "de": "DER HENKEL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DES STRIEGELS,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "UNGEFORMTE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "METALLGEUÄTEUND",
+          "he": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "note": "METALLGEUÄTEUND vereinigt das deutsche Kompositum für כלי מתכות und das Waw in וטבלה. מתכות ist in der Transkription auf מתכ und ות aufgeteilt. Die Druckform METALLGEUÄTE bleibt erhalten."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "[HÄLFTEN]",
+          "he": [],
+          "displayAt": 20,
+          "note": "Die Klammer nennt die zwei Teile Hälften; לשנים bezeichnet lediglich zwei Teile."
+        },
+        {
+          "de": "GETEILTE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "PLATTE.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "PFLICHTEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "JEDOCH",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "GAMLIÉL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BEI,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DASS,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 26,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EINE PLATTE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IN ZWEI",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[HÄLFTEN]",
+          "he": [],
+          "displayAt": 27,
+          "note": "„Hälften“ steht in deutschen Klammern; der folgende Text spricht ausdrücklich von ungleich großen Teilen."
+        },
+        {
+          "de": "GETEILT WORDEN IST,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "GRÖSSERE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND EINE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "KLEINERE,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE GRÖSSERE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND DIE KLEINERE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "REIN SEI.",
+          "he": [
+            35
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2,
+            23
+          ],
+          "reason": "Goldschmidt kürzt den Titel רבן zweimal mit „R.“ ab."
+        },
+        {
+          "he": [
+            12,
+            14
+          ],
+          "reason": "Das hebräische Aufzählungswaw vor Henkel und Rohformen wird durch Kommas wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "a87159da14f950d9b436b4befc231e9fd7f4c9d5684da2da7f63e2eb7e86c24f",
+      "germanMainTextSha256": "3d206c4c61600d17c56fa904ff1578790b5d25af861c6a24e86dd6a3be11ffbe"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EIN DENAR",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UNGÜLTIG GEWORDEN IST",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MAN IHN HERGERICHTET HAT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINEM KLEINEN MÄDCHEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AN DEN HALS",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ZU HÄNGEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "EIN SELA͑",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNTAUGLICH GEWORDEN IST",
+          "he": [
+            8,
+            9
+          ],
+          "note": "Die Transkription trennt das finale ה von שניפסלה (ungültig geworden). Beide Tokens bilden eine Verbform."
+        },
+        {
+          "de": "UND MAN IHN HERGERICHTET HAT,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DAMIT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "ZU",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WÄGEN,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BIS AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WIEVIEL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DARF ER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REDUZIERT SEIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IHN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 21,
+          "note": "„Noch“ macht die fortdauernde Erlaubnis zum Behalten der Münze ausdrücklich."
+        },
+        {
+          "de": "HALTEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ZU DÜRFEN?",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BIS AUF",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "DENARE;",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HAT ER",
+          "he": [],
+          "displayAt": 25,
+          "note": "Die Bedingung über den geringeren Wert steht bei Kaufmann nominal als „weniger als dies“. Der deutsche Satz ergänzt „hat er“."
+        },
+        {
+          "de": "WENIGER,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER ZU ZERSCHNEIDEN.",
+          "he": [
+            27
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "ק׳ steht als abgekürztes oder fragmentarisches Zeichen vor שוקל. Keine gesonderte deutsche Wiedergabe ist sicher identifizierbar."
+        },
+        {
+          "he": [
+            26
+          ],
+          "reason": "מיכן setzt den zuvor genannten Betrag als Vergleichsmaß. Im Deutschen folgt auf „weniger“ keine ausdrückliche Angabe „als dies“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "12:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "3794361736bd8dc86cc674317434e08ef53163f516029561e92b20b150cf6e42",
+      "germanMainTextSha256": "97ecc4a1658181af6f11e7e2ecf94086fe0b59f454a00df879366f0f8e124f56"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DAS FEDERMESSER,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DAS SCHREIBROHR,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER PENDEL,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DAS SENKBLEI,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "DIE PRESSPLATTEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAS LINEAL",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "UND DIE LINIERTAFEL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SIND UNREIN.",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNGEFORMTEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "HOLZGERÄTE",
+          "he": [
+            10,
+            11
+          ],
+          "note": "„Holzgeräte“ vereinigt כלי (Geräte) und עץ (Holz)."
+        },
+        {
+          "de": "SIND UNREIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE AUS BUCHSBAUMHOLZ.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "DIE AUS",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "OLIVENZWEIGEN",
+          "he": [
+            18,
+            19
+          ],
+          "note": "Das Kompositum „Olivenzweigen“ gibt גרופית (Trieb, Zweig) mit שלזית (vom Ölbaum) wieder."
+        },
+        {
+          "de": "SEIEN REIN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BIS",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "MAN SIE GEKOCHT HAT.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "reason": "Mehrere Glieder der Aufzählung sowie die Anschlussregel sind bei Kaufmann mit Waw verbunden; die Übersetzung verwendet Kommas und Satzgrenze."
+        }
+      ]
+    }
+  }
+]

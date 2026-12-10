@@ -1,0 +1,957 @@
+[
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "21:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "178ff595af5890937266d9871452efa180c54b50b97b4c19ca66976c305bc1f6",
+      "germanMainTextSha256": "e290508dce5b8571870a9ca2e1e913597b25801f29673fbe441a159641f50790"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "OBERBAUM,",
+          "he": [
+            1,
+            2
+          ],
+          "note": "„Oberbaum“ enthält den Baum בכבד und dessen Stellung העליון."
+        },
+        {
+          "de": "DEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNTERBAUM,",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Unterbaum“ enthält den Baum בכבד und dessen Stellung התחתון."
+        },
+        {
+          "de": "DIE SCHÄFTE,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DEN KAMM,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            9,
+            10
+          ],
+          "note": "„Über“ fasst die präpositionale Wendung על גבי zusammen."
+        },
+        {
+          "de": "PURPUR",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEZOGENEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FADEN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ODER EIN FADENENDE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WIEDER AUFNIMMT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 17,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Partikel markiert ausdrücklich das Verhältnis der genannten Fälle. Kaufmann reiht die Glieder hier ohne diese Partikel aneinander."
+        },
+        {
+          "de": "DU:",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            17
+          ],
+          "note": "DU: steht als auffälliger deutscher Wortlaut unmittelbar vor „SEELE“. Der Konstruktion בנפש entspricht die als Objekt genannte Seele; die genaue Lesung des deutschen Artikels bleibt offen."
+        },
+        {
+          "de": "SEELE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "DES GEWEBES,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "STEHENDE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Goldschmidt liest „stehende“ beim Kettfaden. Die vorliegende Kaufmann-Transkription lautet העומר, mit Resch statt dem für „stehend“ erwarteten Dalet."
+        },
+        {
+          "de": "KETTE,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            23,
+            24
+          ],
+          "note": "„Über“ entspricht der zweiten Wendung על גבי."
+        },
+        {
+          "de": "PURPUR",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "GEZOGENEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DOPPELFADEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ODER EIN FADENENDE,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DAS",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "MAN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIEDER AUFNIMMT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE WOLLE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AM",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SPINNROCKEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "ODER AN DER SPULE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IST REIN;",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DEN WIRTEL",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "BEVOR",
+          "he": [
+            39,
+            40
+          ],
+          "note": "„Bevor“ gibt die feste Verbindung עד שלא („bis noch nicht“) wieder."
+        },
+        {
+          "de": "ER ENTBLÖSSTIST,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST UNREIN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 43,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "NACHDEM ER ENTBLÖSST IST,",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER REIN.",
+          "he": [
+            44
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            14,
+            28
+          ],
+          "reason": "עתיד bezeichnet den beabsichtigten zukünftigen Vorgang. In der deutschen Präsensform „man … aufnimmt“ ist diese Absicht nicht gesondert ausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "21:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "42510705b9de90d04aa0226a5d14c2e2e972a72c3d2562bc86a92177ed458e0e",
+      "germanMainTextSha256": "81fb1ab5e67f1bd4397bbbf87831a606cb1532419d394f04a0aecc7f496411a1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN JOCHBALKEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE QUERSTANGE,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DAS KUMMT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER DIE SIELEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SELBST",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "WÄHREND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DER ARBEIT,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "IST REIN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Wer“ übernimmt die eingangs genannte berührende Person in die zweite Gerätegruppe."
+        },
+        {
+          "de": "DIE STERZE,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DEN PFLUGBAUM",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ODER DIE DEICHSEL,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "IST UNREIN.",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DEN",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "METALLENEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "RING,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "DIE STREICHBRETTER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER DIE PFLUGSCHARFLÜGEL,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Folgepartikel leitet das anschließende Urteil ein; Kaufmann stellt es unmittelbar hinter den Fall."
+        },
+        {
+          "de": "IST ER UNREIN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 18,
+          "note": "Die deutsche Fassung formuliert das Urteil als Angabe der rabbinischen Autorität."
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST ER,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt führt den Fall als Bedingung ein; Kaufmann beginnt ohne entsprechende Konditionalpartikel."
+        },
+        {
+          "de": "DIE STREICHBRETTER,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DIENEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            22,
+            24
+          ],
+          "note": "„Nur“ umfasst die einschränkende Wendung שאינן ... אלא."
+        },
+        {
+          "de": "DAZU,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DIE ERDE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ZU VERMEHREN.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            26
+          ],
+          "reason": "את kennzeichnet die Erde als direktes Objekt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Kelim",
+    "version": "goldschmidt",
+    "ref": "21:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext wortweise mit der Kaufmann-Transkription verglichen.",
+    "sourceHashes": {
+      "heWordsSha256": "b101d47950570ae50c712bed3afd53a3fb1fd8ef100b55888c699b5d3a145ac7",
+      "germanMainTextSha256": "adf4886c23e1c818aa35719a01a01129a04448b16daf1ab7d131bafa362a59d0"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0cefdc3b1073b0efaf9d6b9e8a455908eccf04f60649e2682ab4e52ad445ab4c",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DEN GRIFF",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DER SÄGE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AN DER EINEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER AN DER ANDEREN SEITE,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": ";",
+          "he": []
+        },
+        {
+          "de": "WER",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Wer“ wiederholt aus der vorherigen Regel die Person, die das Werkzeug berührt."
+        },
+        {
+          "de": "DEN STRICK",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ODER DIE SCHNUR,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DAS QUER-HOLZ",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "ODER DIE SPANNHÖLZER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ODER DIE PRESSE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DES ZIMMERMANNES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ODER DEN BOHRERBOGEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [],
+          "displayAt": 12,
+          "note": "„Berührt“ vervollständigt den wiederholten deutschen Bedingungssatz; Kaufmann zählt hier nur Objekte auf."
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "DEN RAHMEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "GROSSEN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SÄGE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SEI REIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE SEHNE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ODER DEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BOGENBERÜHRT,",
+          "he": [
+            26,
+            24
+          ],
+          "note": "BOGENBERÜHRT enthält den Bogen ובקשת und das an den Satzanfang gestellte Partizip הנוגע."
+        },
+        {
+          "de": "SELBST WENN",
+          "he": [
+            27,
+            28,
+            29
+          ],
+          "note": "„Selbst wenn“ entspricht der hebräischen Konzessivformel אף על פי."
+        },
+        {
+          "de": "SIE GESPANNT IST,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "IST REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DIE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "MAULWURFSFALLEIST",
+          "he": [
+            32,
+            33,
+            34
+          ],
+          "note": "MAULWURFSFALLEIST enthält die Tierbezeichnung האישות, die Falle מצודות und die Kopula zum Urteil טהורות."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "JEHUDA",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            38,
+            39
+          ],
+          "note": "„Wenn“ nimmt den zeitlichen Sinn der festen Verbindung כל זמן („solange“) auf."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GESPANNT IST,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "GELTEN",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt formuliert die Einordnung eigens verbal. Bei Kaufmann steht hier ein Nominalsatz."
+        },
+        {
+          "de": "[DIE TEILE]",
+          "he": [],
+          "displayAt": 42,
+          "note": "Die Klammer nennt die einzelnen Fallenteile als Träger der Verbindung. Im Hebräischen steht nur חיבור."
+        },
+        {
+          "de": "ALS VERBUNDEN.",
+          "he": [
+            42
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            32,
+            34
+          ],
+          "reason": "Fallen und Reinheitsurteil stehen in Kaufmann im Plural, im Deutschen steht „die Maulwurfsfalle … rein“ im Singular."
+        }
+      ]
+    }
+  }
+]

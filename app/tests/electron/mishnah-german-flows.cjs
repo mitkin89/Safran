@@ -46,7 +46,7 @@ module.exports=async({js,waitFor,book,win})=>{
  const scope=require('../fixtures/mishnah-german-sedarim.cjs')[process.env.SAFRAN_SMOKE_MISHNAH_GERMAN_SEDER||1];
  for(const title of scope.titles){
   await book(title);await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)})`,title+' German rows');
-  if(scope.name==='Kodashim'){
+  if(scope.name==='Kodashim'||scope.mixedEditionReviews){
    // Kodashim can open multiple Hebrew editions. Check the image-pointed edition by itself.
    const imageEdition='pointing read from the manuscript images';
    await js(`{const wanted=[...document.querySelectorAll('#verList input')].find(e=>e.dataset.rel.includes(${JSON.stringify(imageEdition)}));if(!wanted)throw Error('Missing image-pointed edition');if(!wanted.checked)wanted.click();}`);
@@ -66,8 +66,10 @@ module.exports=async({js,waitFor,book,win})=>{
    const c=chapterNumbers[index]-1;
    await js(`{const s=document.querySelector('#rSection');s.value=${JSON.stringify(option.value)};s.dispatchEvent(new Event('change',{bubbles:true}));}`);
    await waitFor(`[...document.querySelectorAll('#rOut .mgi-grid')].some(g=>g.dataset.mgiTitle===${JSON.stringify(title)}&&g.dataset.mgiRef.startsWith('${c+1}:')&&g.querySelector('.mgi-label'))`,title+' chapter '+(c+1));
-   assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
-   assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
+   if(!scope.mixedEditionReviews){
+    assert(await js("!document.querySelector('#rOut .mgi-machine')"),title+' preserves the reviewed sources');
+    assert(await js("[...document.querySelectorAll('#rOut .mgi-grid')].every(g=>g.parentElement.querySelector('.mgi-context-review'))"),title+' context findings shown');
+   }
    const failures=await js(`(()=>{
     const failures=[],title=${JSON.stringify(title)},book=window.MISHNAH_GERMAN_BOOKS[title];
     const grids=[...document.querySelectorAll('#rOut .mgi-grid')],chapter='${c+1}:';
@@ -91,7 +93,8 @@ module.exports=async({js,waitFor,book,win})=>{
       if(!label||label.textContent!==v.label){failures.push(ref+' '+version+' missing source label');continue;}
       const expected=version==='goldschmidt'?window.MishnahGermanInterlinear.recaseGroups(projection.groups):projection.groups; // Goldschmidt's capitals are shown in normal case
       if(pieces.length!==expected.length||pieces.some((p,i)=>+p.dataset.mgiGroup!==i||p.textContent!==expected[i].de||p.dataset.mgiOriginRef!==expected[i].originRef||+p.dataset.mgiOriginGroup!==expected[i].originGroup))failures.push(ref+' '+version+' group text or source identity');
-      if(wordReviewed){
+      if(${Boolean(scope.mixedEditionReviews)}&&pieces.some((p,i)=>!p.classList.contains('mgi-punctuation')&&p.title.includes('Wortweise geprüft')!==Boolean(expected[i].wordReviewed)))failures.push(ref+' '+version+' incorrect word review status');
+      if(wordReviewed||projection.wordReviewed){
        const summaries=[...grid.parentElement.querySelectorAll('.mgi-context-review summary')];
        if(!summaries.some(s=>s.textContent===v.label+' · Wortweise geprüft'))failures.push(ref+' '+version+' review status');
        if(!projection.wordReviewed||pieces.some(p=>!p.classList.contains('mgi-punctuation')&&!p.title.includes('Wortweise geprüft')))failures.push(ref+' '+version+' word review missing');
@@ -191,6 +194,14 @@ module.exports=async({js,waitFor,book,win})=>{
     const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
     await waitFor(`document.querySelector('${finding}')`,'variant in the required number of witnesses');
     assert(await js(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('10:1')&&e.textContent.includes('שני')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„EIN“')`),'one German witness in source 10:1 is shown at Kaufmann’s two in 10:2');
+    await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
+   }
+   if(title==='Mishnah Oktzin'&&c===1){
+    const word='.mgi-grid[data-mgi-ref="2:6"] [data-vocalized-word="2:6|17"]';
+    await waitFor(`document.querySelector('${word}.mhw,${word} .mhw')`,'Oktzin 2:6 manuscript word for the time limit');
+    await js(`{const w=document.querySelector('${word}');(w.matches('.mhw')?w:w.querySelector('.mhw')).click();}`);
+    const finding='#mishnahMorphPopup .mhm-interlinear [data-mgi-kind="uncertain"]';
+    await waitFor(`[...document.querySelectorAll('${finding}')].some(e=>e.textContent.includes('Goldschmidt')&&e.textContent.includes('2:5')&&e.textContent.includes('משירסם')&&e.querySelector('[lang=de]')?.textContent.toUpperCase()==='„BIS“')`,'Goldschmidt 2:5 marks the divergent time limit at Kaufmann 2:6');
     await js("document.querySelector('#mishnahMorphPopup .mhm-close').click()");
    }
    if(title==='Mishnah Arakhin'&&c===1){

@@ -1,0 +1,2789 @@
+[
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:1",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "988b929be69823e774f94eb744a18cd707e319d556221e63c8758daf765bf370",
+      "germanMainTextSha256": "6395dbcd0b453bf04aa922baf28d819ae88ed7e63fc7de9bb2caf221550099a2"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.JEHOŠUA͑",
+          "he": [
+            0,
+            1
+          ],
+          "note": "Die Abkürzung des Titels und der Name sind im deutschen Quelltext in einem Token zusammengeschrieben."
+        },
+        {
+          "de": "SAGTE:",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SITZT",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINE MENSTRUIERENDE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EINER REINEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF EINEM BETTE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Folge erhält eine ausdrückliche Kopula."
+        },
+        {
+          "de": "DAS KOPFTUCH",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUF IHREM KOPFE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SITZT SIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF EINEM SCHIFFE,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 18,
+          "note": "Folgesatz und Kopula sind im Deutschen ausdrücklich."
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "AUF DER SPITZE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DES MASTBAUMES",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DURCH AUFTRETEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "NIMMT SIE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINEN TROG",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "VOLL",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "AUF,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO SIND SIE,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Der deutsche Folgesatz umschließt die Fallbedingung."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "DIE LAST",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SCHWER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 26,
+          "note": "Deutsche Kopula der Bedingung."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 28,
+          "note": "Deutsch verbindet beide Bedingungen ausdrücklich."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIE LAST",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "LEICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [],
+          "displayAt": 30,
+          "note": "Deutsche Kopula der Bedingung."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "EINEN BALKENVORSPRUNG",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "GESCHLAGEN HAT",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EIN LAIB",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HERUNTERGEFALLEN IST,",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SO IST ER",
+          "he": [],
+          "displayAt": 39,
+          "note": "Der deutsche Folgesatz ergänzt die Kopula und nimmt den Laib auf."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            39
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "Der Zusatz שבספינה „der auf dem Schiffe ist“ wird nach „Mastbaum“ nicht erneut wiedergegeben."
+        },
+        {
+          "he": [
+            25,
+            29
+          ],
+          "reason": "Das Possessivsuffix an משואן bleibt bei „die Last“ unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:2",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "ed1c963f8368c5ba053e1c6d256a7edcb025396c7758a29aca3ab0c9868eca1c",
+      "germanMainTextSha256": "d68f06661bc7e8759f1f26308a17146d20563ade8a662cec8b15feb5aba2a4dd"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "DESGLEICHEN AUCH,",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der Übersetzer knüpft an den vorigen Fall an."
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DEN DACHBALKEN,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEN RAHMEN,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DIE DACHRINNE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAS BRETT,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            9,
+            10,
+            11
+          ],
+          "note": "Die drei abgekürzten Wörter אף על פי bilden die Einräumungsformel."
+        },
+        {
+          "de": "ES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt verdeutlicht, wie schwach die Befestigung sein darf."
+        },
+        {
+          "de": "MIT STRICKEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "BEFESTIGT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DEN OFEN,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DEN KASTEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "MÜHLENUNTERSATZ",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BOCK",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER HANDMÜHLE,",
+          "he": [
+            23,
+            24
+          ],
+          "note": "ריחים שליד, die Mühle der Hand, wird durch das deutsche Kompositum wiedergegeben."
+        },
+        {
+          "de": "ODER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DAS ÖLMASS",
+          "he": [
+            26
+          ],
+          "note": "סאה bezeichnet das Hohlmaß; der deutsche Ausdruck bestimmt es aus der folgenden Verwendung als Ölmaß."
+        },
+        {
+          "de": "DER ÖLMÜHLE",
+          "he": [
+            27,
+            28
+          ],
+          "note": "ריחים שלזיתים, die Mühle für Oliven, ist im Deutschen ein Kompositum."
+        },
+        {
+          "de": "GESCHLAGEN HAT.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 33,
+          "note": "Goldschmidt formuliert den zusätzlichen Fall als Bedingung."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "DEN BALKEN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DER BADEMEISTER,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SEI ER",
+          "he": [],
+          "displayAt": 36,
+          "note": "Kopula und Rückbezug auf den betroffenen Gegenstand."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            36
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            7,
+            15,
+            17,
+            19,
+            21,
+            25
+          ],
+          "reason": "Die in der hebräischen Reihung wiederholten Ortspräpositionen werden vom ersten deutschen „auf“ mitregiert."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:3",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "4c81883aa6da97adf1d5fb03144c494cd26a8524d42a349b9026bde1562cc110",
+      "germanMainTextSha256": "84e6d7ee8e1ee55e150764af0927c407f9291e0e0a047ab436f923e73b317a59"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "DIE TÜR,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEN RIEGEL,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DAS SCHLOSS,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "DAS RUDER,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DEN MÜHLENKORB,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SCHWACHEN",
+          "he": [
+            13,
+            14
+          ],
+          "note": "שכוחו רע „dessen Kraft schwach ist“ wird attributiv zusammengezogen."
+        },
+        {
+          "de": "BAUM,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SCHWACHEN",
+          "he": [
+            17,
+            18
+          ],
+          "note": "Der Relativsatz über die Tragkraft des Zweiges wird als Adjektiv wiedergegeben."
+        },
+        {
+          "de": "ZWEIG",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "STARKEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "BAUME,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MIT EINEM NAGEL",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "BEFESTIGTE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "ÄGYPTISCHE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "LEITER,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINE RAMPE,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EINEN BALKEN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "EINE TÜR,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "DIE NICHT",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "MIT LEHM",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "BEFESTIGT SIND,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "GESCHLAGEN,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 39,
+          "note": "Deutscher Anschluss und Kopula zur Entscheidung."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 40,
+          "note": "Goldschmidt wiederholt die konditionale Einleitung."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "EINEN KASTEN,",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "EINE TRUHE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "EINEN SCHRANK,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 46,
+          "note": "Deutsche Kopula der Entscheidung."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 47,
+          "note": "Die Meinung wird deutsch in einer Präpositionalgruppe eingeführt."
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "NEḤEMJA",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UND R.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 51,
+          "note": "Die aktive Reinsprechung wird deutsch als Zustand mit Kopula formuliert."
+        },
+        {
+          "de": "BEI DIESEN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            51
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            15,
+            22,
+            29,
+            31,
+            33,
+            42,
+            44
+          ],
+          "reason": "Die wiederholten Präpositionen stehen in der deutschen Aufzählung unter dem gemeinsamen „auf“."
+        },
+        {
+          "he": [
+            25,
+            35
+          ],
+          "reason": "Die Zeitangabe בזמן wird im deutschen Attribut bzw. Relativsatz nicht eigens genannt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:4",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "97bc45179161f3742c27013e1d47b819c2f22725a54d79406b4c79c00eca7ada",
+      "germanMainTextSha256": "d89ea8581786114b829aa7f157b6a0dd29fd5a2f20c3f8cf170bd36ef6328dc1"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "LIEGT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "FÜNE",
+          "he": [
+            4
+          ],
+          "note": "Die digitale Goldschmidt-Fassung hat FÜNE beim Zahlwort חמשה („fünf“)."
+        },
+        {
+          "de": "BÄNKEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "FÜNF",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SÄCKEN,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO SIND SIE,",
+          "he": [],
+          "displayAt": 11,
+          "note": "Folgesatz mit deutscher Kopula."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die Fallunterscheidung wird konditional gefasst."
+        },
+        {
+          "de": "IN DER LÄNGE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 12,
+          "note": "Deutsche Einleitung des Gegenfalls."
+        },
+        {
+          "de": "IN DER BREITE,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENN ER GESCHLAFEN HAT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 15,
+          "note": "Konjunktion zur folgenden Zweifelsfrage."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "OB ER SICH",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "AUF DIESE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UMGEDREHT HAT,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutsche Kopula des Folgesatzes."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "LIEGT",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            19
+          ],
+          "note": "Kaufmann bietet vor מוטל die Form חיה. Der Zusammenhang lässt היה מוטל („er lag“) erwarten. Das deutsche Subjekt „er“ setzt den Flussbehafteten voraus."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SECHS",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "STÜHLEN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "HÄNDE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BEIDE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "FÜSSE",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "ZWEI,",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER KOPF",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "EINEM",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND DER KÖRPER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "EINEM,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 39,
+          "note": "Deutsche Kopula des Reinheitsurteils."
+        },
+        {
+          "de": "NUR",
+          "he": [
+            38,
+            40
+          ],
+          "note": "Die Einschränkung אין … אלא wird als ein deutsches Wort ausgesprochen."
+        },
+        {
+          "de": "DER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "DER UNTER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "SEINEM KÖRPER",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "IST.",
+          "he": [],
+          "displayAt": 42,
+          "note": "Kopula des deutschen Relativsatzes."
+        },
+        {
+          "de": "STEHT ER",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "STÜHLEN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "SO SIND SIE,",
+          "he": [],
+          "displayAt": 55,
+          "note": "Die Entscheidung wird deutsch vor der Einschaltung begonnen."
+        },
+        {
+          "de": "WIE",
+          "he": [],
+          "displayAt": 50,
+          "note": "Einschub zur Angabe des Sprechers."
+        },
+        {
+          "de": "R.",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "displayAt": 52,
+          "note": "Deutsch expliziert das gemeinsame Subjekt der Stühle."
+        },
+        {
+          "de": "VON EINANDER",
+          "he": [
+            53,
+            54
+          ],
+          "note": "מזה ומזה bezeichnet die voneinander entfernte Aufstellung."
+        },
+        {
+          "de": "ENTFERNT SIND,",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            55
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "שהיה wird im deutschen Präsens „liegt“ ohne eigene Vergangenheitsmarkierung wiedergegeben."
+        },
+        {
+          "he": [
+            25,
+            29,
+            32,
+            35
+          ],
+          "reason": "Possessivsuffixe bei den vier Körperbezeichnungen erscheinen im Deutschen nicht ausdrücklich."
+        },
+        {
+          "he": [
+            28,
+            32
+          ],
+          "reason": "Die Konjunktion der Aufzählung wird vor Füßen und Kopf nicht durch „und“ wiederholt."
+        },
+        {
+          "he": [
+            10,
+            12
+          ],
+          "reason": "Die Suffixe in לאורכן und לרוחבן beziehen sich auf die Bänke bzw. Säcke. „In der Länge/Breite“ gebraucht kein entsprechendes Besitzwort."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:5",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "8afe271d05dd937ddd2c1b5bf11bfdd888246f7549bd9af5092c8a11c901e37e",
+      "germanMainTextSha256": "a1cd7357468e5e63e182a7c310458c4455bcce58e4cabf9acaefcfd3cec74be9"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN ES",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der erste Fall beginnt in der deutschen Fassung mit einer ausdrücklichen Bedingung."
+        },
+        {
+          "de": "ZEHN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MÄNTEL",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ÜBEREINANDER",
+          "he": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "note": "זו על גבי זו bezeichnet die Stapelung des einen auf dem anderen; Deutsch hat ein Ortsadverb."
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 1,
+          "note": "Deutsche Kopula der Bedingung."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 6,
+          "note": "Deutscher Anschluss des folgenden Verbs."
+        },
+        {
+          "de": "ER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            7,
+            8
+          ],
+          "note": "על גבי ist hier die feste Ortsangabe „auf“. Das Deutsche gibt beide hebräischen Wörter mit einer Präposition wieder."
+        },
+        {
+          "de": "DEM OBEREN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "GESCHLAFEN HAT,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "ישב ist „er saß“. Goldschmidt nennt als Handlung das Schlafen."
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 10,
+          "note": "Deutsche Kopula des Urteils."
+        },
+        {
+          "de": "ALLE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEFINDET SICH",
+          "he": [],
+          "displayAt": 12,
+          "note": "Der hebräische Ortsausdruck hat kein ausgedrücktes Verb."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die Übersetzung verdeutlicht den Gegensatz der beiden Waagschalen."
+        },
+        {
+          "de": "WAGSCHALE",
+          "he": [
+            13,
+            14
+          ],
+          "note": "כף מאזנים „Schale der Waage“ wird als deutsches Kompositum wiedergegeben."
+        },
+        {
+          "de": "UND DAS LAGER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ODER DER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SITZIHM",
+          "he": [
+            16,
+            17
+          ],
+          "note": "Fußnote 11 steht im digitalen Text zwischen „Sitz“ (מושב) und „ihm“ (Suffix in מכנגדו). Nach Ausblenden der Fußnote steht SITZIHM als ein Haupttextwort."
+        },
+        {
+          "de": "GEGENÜBER,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "SO SIND SIE,",
+          "he": [],
+          "displayAt": 20,
+          "note": "Kopula der Rechtsfolge."
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutscher Anschluss der Bedingung."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "DAS ÜBERGEWICHT HAT,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 21,
+          "note": "Die zweite Fallalternative wird im Deutschen konjunktional eingeleitet."
+        },
+        {
+          "de": "DIESE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DAS ÜBERGEWICHT HABEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINE EINZIGE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[SACHE]",
+          "he": [],
+          "displayAt": 27,
+          "note": "Das Bezugsnomen der Anzahl wird eingeklammert ergänzt."
+        },
+        {
+          "de": "SEI",
+          "he": [],
+          "displayAt": 28,
+          "note": "Deutscher Konjunktiv der abhängigen Aussage."
+        },
+        {
+          "de": "REIN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            28
+          ],
+          "note": "Kaufmann hat beim Einzelstück טמא „unrein“, Goldschmidt das entgegengesetzte Urteil."
+        },
+        {
+          "de": "MEHRERE",
+          "he": [
+            29
+          ],
+          "note": "Das hebräische zweite Vergleichsglied ובמרובין trägt die Konjunktion und die Präposition. Goldschmidt stellt „mehrere“ als Subjekt des zweiten Urteils voran."
+        },
+        {
+          "de": "SEIEN",
+          "he": [],
+          "displayAt": 30,
+          "note": "Deutscher Konjunktiv der abhängigen Aussage."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            30
+          ],
+          "note": "Beim Mehreren hat Kaufmann טהור „rein“, Goldschmidt dagegen „unrein“."
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 31,
+          "note": "Der Übersetzer verdeutlicht den Bezug auf den Mehrzahlfall."
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            31,
+            32
+          ],
+          "note": "שאין אחד „dass nicht eines“ wird durch ein negatives Pronomen wiedergegeben."
+        },
+        {
+          "de": "DEN GRÖSSEREN TEIL DESSELBEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "TRÄGT.",
+          "he": [
+            33
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            34
+          ],
+          "reason": "Die Akkusativpartikel ist nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:6",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "61b29f17c261f19ca486d8ab418ab8766fce35e24d84d1e7094ef5a1eb426c92",
+      "germanMainTextSha256": "e3a00b6c98ca90284efda22e4595d73275848d484015d0de2d4226867e6d36a3"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEFINDET SICH",
+          "he": [],
+          "displayAt": 0,
+          "note": "Der hebräische Satz lokalisiert den Flussbehafteten ohne eigenes Verb."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EINEN",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die deutsche Fassung stellt die erste der zweiten Schale gegenüber."
+        },
+        {
+          "de": "WAGSCHALE",
+          "he": [
+            1,
+            2,
+            3
+          ],
+          "note": "כף mit dem in der Transkription auf מא und זנים verteilten מאזנים bezeichnet eine Waagschale."
+        },
+        {
+          "de": "UND SPEISEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUF DER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "WAGSCHALE,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 8,
+          "note": "Deutsche Kopula und Bezug auf die Speisen und Getränke."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die Fassung führt den Alternativfall als deutschen Bedingungssatz ein."
+        },
+        {
+          "de": "EIN TOTER,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SO IST",
+          "he": [],
+          "displayAt": 10,
+          "note": "Kopula und Folgewort zur Reinheitsentscheidung."
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "AUSGENOMMEN",
+          "he": [
+            12,
+            13
+          ],
+          "note": "חוץ מן leitet die Ausnahme ein. Im Deutschen entspricht der ganzen Verbindung das Partizip „ausgenommen“."
+        },
+        {
+          "de": "EIN MENSCH.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "HIERIN IST ES",
+          "he": [],
+          "displayAt": 15,
+          "note": "Goldschmidt führt den Vergleich durch einen Rückbezug ein."
+        },
+        {
+          "de": "BEI EINEM FLUSSBEHAFTETEN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "STRENGER",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ALS BEI EINEM TOTEN,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UND STRENGER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 18,
+          "note": "Kopula zum zweiten Vergleich."
+        },
+        {
+          "de": "BEI EINEM TOTEN",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            20
+          ],
+          "note": "Goldschmidt kehrt die Vergleichsrichtung um. Die überlieferte Zeile nennt erneut בזב, beim Flussbehafteten."
+        },
+        {
+          "de": "ALS BEI EINEM FLUSSBEHAFTETEN.",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            21
+          ],
+          "note": "Kaufmann bietet in dieser Zeile nochmals מבמת, „als beim Toten“, vor der Begründung."
+        },
+        {
+          "de": "[FERNER]",
+          "he": [],
+          "displayAt": 22,
+          "note": "Eingeklammerte deutsche Überleitung."
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "LAGER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND SITZ",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNTER IHM",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "[UNREIN],",
+          "he": [],
+          "displayAt": 23,
+          "note": "עושה heißt „macht“. Dass Lager und Sitz unrein werden, erschließt Goldschmidt aus der anschließenden Aussage לטמא. Das eingeklammerte Adjektiv ergänzt das unausgesprochene Ergebnis."
+        },
+        {
+          "de": "SODASS SIE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "MENSCHEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN MACHEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [],
+          "displayAt": 29,
+          "note": "Goldschmidt verdeutlicht den Menschen als nunmehriges Subjekt der Übertragung."
+        },
+        {
+          "de": "KLEIDER",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNREIN MACHT,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 33,
+          "note": "Der Übersetzer verbindet die nächste Kategorie ausdrücklich."
+        },
+        {
+          "de": "DAS GEHÄNGE",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ÜBER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "IHM,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SODASS ES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UND GETRÄNKE",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UNREIN MACHT,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 37,
+          "note": "Deutscher Objektrückbezug im Vergleich."
+        },
+        {
+          "de": "DER TOTE",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UNREIN MACHT.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 41,
+          "note": "Deutsche Überleitung zum Gegenvergleich."
+        },
+        {
+          "de": "STRENGER",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "IST ES",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Vergleichskonstruktion erhält eine Kopula."
+        },
+        {
+          "de": "BEI EINEM TOTEN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DENN DER TOTE",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "DURCH BEZELTUNG",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            47
+          ],
+          "note": "„Auch“ gibt den Anschluss mit ו wieder. Den Vorgang מטמא („er verunreinigt“) formuliert Goldschmidt als Aussage über die Dauer seiner Unreinheit."
+        },
+        {
+          "de": "IST",
+          "he": [],
+          "displayAt": 48,
+          "note": "Goldschmidt formuliert den Grad der Verunreinigung nominal."
+        },
+        {
+          "de": "SEINE",
+          "he": [],
+          "displayAt": 48,
+          "note": "Die Status constructus-Verbindung טומאת שבעה bezeichnet eine siebentägige Unreinheit. Der deutsche Possessivartikel stellt den Bezug zum Toten ausdrücklich her."
+        },
+        {
+          "de": "UNREINHEIT",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EINE SIEBENTÄGIGE,",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 50,
+          "note": "Deutscher Objektrückbezug im Vergleich."
+        },
+        {
+          "de": "DER FLUSSBEHAFTETE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "UNREIN MACHT.",
+          "he": [
+            53
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            19
+          ],
+          "reason": "Das überlieferte שזב vor בזב ist im deutschen Gegenvergleich nicht separat wiedergegeben."
+        },
+        {
+          "he": [
+            43
+          ],
+          "reason": "Die Vergleichsangabe מבזב „als beim Flussbehafteten“ fehlt bei der zweiten Einleitung des strengeren Falls."
+        },
+        {
+          "he": [
+            47
+          ],
+          "reason": "Das Verb ומטמא „und er verunreinigt“ wird zu einer Zustandsaussage über seine Unreinheit umgeformt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Zavim",
+    "version": "goldschmidt",
+    "ref": "4:7",
+    "fullUnit": true,
+    "scope": "Deutscher Haupttext und Wortbezüge mit Kaufmann geprüft.",
+    "sourceHashes": {
+      "heWordsSha256": "251a33513aa62aed8429fff892ed0aa2d437e2273bb585e3c8b735cd7e591103",
+      "germanMainTextSha256": "b85bd8609046d8e1dfb24ef3f0e9da361f9bcf85f088808156fb180b179e21b6"
+    },
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "f391b806bd13006b7e59b62c7e39fd2b6293694e5e7030fc66cb03a490b62f9b",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN ER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINEM BETTE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "SITZT",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND VIER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MÄNTEL",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DEN VIER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "FÜSSEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DES BETTES",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 6,
+          "note": "Der hebräische Umstandssatz enthält keine ausdrückliche Kopula."
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 11,
+          "note": "Folgewort und Kopula der Rechtssprache im Deutschen."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ES NICHT",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "STEHENKANN;",
+          "he": [
+            15,
+            14
+          ],
+          "note": "Der deutsche Haupttext verbindet den Infinitiv mit dem Modalverb, das Hebräische führt sie getrennt."
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 18,
+          "note": "Deutsche Quellenangabe als Präposition."
+        },
+        {
+          "de": "R.",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [],
+          "displayAt": 20,
+          "note": "Goldschmidt formuliert das aktive Reinsprechen als Zustand."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EINEM VIEH",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "REITET",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND VIER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "MÄNTEL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DEN VIER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "FÜSSEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DES TIERES",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [],
+          "displayAt": 27,
+          "note": "Kopula der deutschen Umstandsangabe."
+        },
+        {
+          "de": "SO SIND SIE",
+          "he": [],
+          "displayAt": 32,
+          "note": "Folgewort und Kopula zur Reinheitsentscheidung."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [],
+          "displayAt": 35,
+          "note": "Die deutsche Fassung hebt die zusätzliche Möglichkeit des Stehens auf drei Beinen hervor."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "DREI",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "STEHEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEFINDET SICH",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "MANTEL",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "VORDERFÜSSEN,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ZWEI",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "HINTERFÜSSEN,",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "UNTER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "EINEM VORDERFUSSE",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 50,
+          "note": "Deutsche Konjunktion statt der Wiederholung „unter“ vor dem Hinterfuß."
+        },
+        {
+          "de": "EINEM HINTERFUSSE,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "SO IST ES",
+          "he": [],
+          "displayAt": 52,
+          "note": "Deutscher Anschluss und Kopula des Urteils."
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "JOSE",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "DAS PFERD",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "MACHE UNREIN",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "MIT DEN HINTERFÜSSEN",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "UND DER ESEL",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "MIT DEN VORDERFÜSSEN,",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "DENN DIE STÜTZE",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "DES PFERDES",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 63,
+          "note": "Deutsch konstruiert die Stütze als gleichsetzendes Prädikat."
+        },
+        {
+          "de": "SEINE HINTERFÜSSE",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "UND DIE STÜTZE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "DES ESELS",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [],
+          "displayAt": 67,
+          "note": "Deutsch konstruiert die Stütze als gleichsetzendes Prädikat."
+        },
+        {
+          "de": "SEINE VORDERFÜSSE.",
+          "he": [
+            68
+          ]
+        },
+        {
+          "de": "SITZT ER",
+          "he": [
+            69
+          ]
+        },
+        {
+          "de": "AUF",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "DEM BALKEN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "DER ÖLPRESSE,",
+          "he": [
+            72,
+            73
+          ],
+          "note": "בית הבד bezeichnet als Fügung die Ölpresse."
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 76,
+          "note": "Die deutsche Entscheidung erhält eine Kopula."
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "IM PRESSKORBE",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 77,
+          "note": "Deutsche Einleitung des zweiten Anwendungsfalls."
+        },
+        {
+          "de": "AUF",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "DER PRESSE",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "EINES WÄSCHERS,",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "SO SIND",
+          "he": [],
+          "displayAt": 82,
+          "note": "Kopula und Einleitung der Folge."
+        },
+        {
+          "de": "DIE GERÄTE",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "DARUNTER",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            82
+          ]
+        },
+        {
+          "de": "UND NACH",
+          "he": [],
+          "displayAt": 83,
+          "note": "Goldschmidt führt die abweichende Meinung präpositional ein."
+        },
+        {
+          "de": "R.",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "NEḤEMJA",
+          "he": [
+            84
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            85
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            3,
+            24
+          ],
+          "reason": "גבי („Oberseite“) wird nach על beim Liegen bzw. Reiten nicht gesondert bezeichnet."
+        },
+        {
+          "he": [
+            50
+          ],
+          "reason": "Die Präposition תחת „unter“ wird beim zweiten Einzelbein nicht wiederholt."
+        },
+        {
+          "he": [
+            58,
+            60
+          ],
+          "reason": "Die Possessivsuffixe der Hinter- und Vorderbeine sind deutsch durch bestimmte Artikel ersetzt."
+        },
+        {
+          "he": [
+            63,
+            67
+          ],
+          "reason": "על „auf“ wird bei der deutschen prädikativen Gleichsetzung nicht ausdrücklich wiedergegeben."
+        }
+      ]
+    }
+  }
+]

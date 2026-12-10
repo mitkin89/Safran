@@ -1,0 +1,5159 @@
+[
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "ff16f79044f671f78362caf3a34d3f1e723cf21608c7441961ee322bacdbb662",
+      "germanMainTextSha256": "50548dd3000b7b6dfcd7547fc3a8e91bb048790b4238bcdd5bc88b41d6a852b9"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "EINE FRAU",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GRÜNKRAUT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN EINEN TOPF",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EINLEGT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AUS",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DEM TOPFE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HERAUSRAGENDES",
+          "he": [],
+          "displayAt": 7,
+          "note": "„Herausragendes“ macht die räumliche Lage des Blattes außerhalb des Topfes verbal ausdrücklich."
+        },
+        {
+          "de": "BLATT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AN EINER",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "TROCKENEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BERÜHRT,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            11,
+            12,
+            13
+          ],
+          "note": "אף על פי ist eine mehrgliedrige Konzessivkonjunktion „auch wenn“."
+        },
+        {
+          "de": "ES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND ALLES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ÜBRIGE",
+          "he": [],
+          "displayAt": 19,
+          "note": "„Übrige“ grenzt den restlichen Topfinhalt vom einzelnen Blatt ab."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "BERÜHRT SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BEFEUCHTETE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "STELLE,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 29,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 30,
+          "note": "Goldschmidt verbindet den folgenden Gegenfall mit einer zusätzlichen deutschen Satzkonjunktion."
+        },
+        {
+          "de": "ES",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "UND ALLES",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "ÜBRIGE",
+          "he": [],
+          "displayAt": 35,
+          "note": "„Übrige“ erklärt den Umfang des hebräischen „alles“."
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "IST ES ZURÜCK",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "IN DEN TOPF",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "GEKOMMEN,",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 40,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 41,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "DURCH BERÜHRUNG",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "EINES LEICHENUNREINEN",
+          "he": [
+            43,
+            44
+          ],
+          "note": "„Leichenunreiner“ ist eine deutsche Zusammensetzung für טמא מת, einen durch eine Leiche Verunreinigten."
+        },
+        {
+          "de": "UNREIN",
+          "he": [],
+          "displayAt": 42,
+          "note": "Goldschmidt benennt die Folge der Berührung als Zustand der Frau ausdrücklich."
+        },
+        {
+          "de": "WAR",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [],
+          "displayAt": 45,
+          "note": "Das Pronomen nimmt das berührte Blatt wieder auf. Kaufmann nennt es im zweiten Fall nicht erneut."
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "OB",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "AN EINER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "BEFEUCHTETEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "AN EINER",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "TROCKENEN",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "STELLE,",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 57,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "ALLES",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 58,
+          "note": "Goldschmidt verbindet den folgenden Gegenfall mit einer zusätzlichen deutschen Satzkonjunktion."
+        },
+        {
+          "de": "ES",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            58
+          ]
+        },
+        {
+          "de": "DIESES",
+          "he": [
+            61
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "UND ALLES",
+          "he": [
+            63
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            64
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 65,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            65
+          ]
+        },
+        {
+          "de": "AM SELBEN TAGE,",
+          "he": [
+            67
+          ]
+        },
+        {
+          "de": "AN DEM",
+          "he": [],
+          "displayAt": 66,
+          "note": "Goldschmidt löst die Statusbezeichnung טבולת יום als deutschen Relativsatz auf."
+        },
+        {
+          "de": "SIE UNTERGETAUCHT IST,",
+          "he": [
+            66
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "NICHT REINEN",
+          "he": [
+            72
+          ]
+        },
+        {
+          "de": "HÄNDEN",
+          "he": [
+            71
+          ]
+        },
+        {
+          "de": "EINEN TOPF",
+          "he": [
+            70
+          ]
+        },
+        {
+          "de": "UMGERÜHRT HAT",
+          "he": [
+            68
+          ],
+          "note": "מנערת bezeichnet das Rütteln oder Schütteln. Goldschmidt beschreibt die Bewegung des Topfinhalts als Umrühren."
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 73,
+          "note": "Die deutsche Konjunktion schließt den Befund an das Rütteln des Topfes an."
+        },
+        {
+          "de": "FLÜSSIGKEIT",
+          "he": [
+            74
+          ]
+        },
+        {
+          "de": "AN",
+          "he": [
+            75
+          ]
+        },
+        {
+          "de": "IHREN HÄNDEN",
+          "he": [
+            76
+          ]
+        },
+        {
+          "de": "MERKT,",
+          "he": [
+            73
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 77,
+          "note": "Das deutsche „und“ setzt den vorausgehenden Nebensatz fort."
+        },
+        {
+          "de": "EIN ZWEIFEL BESTEHT, OB",
+          "he": [
+            77
+          ]
+        },
+        {
+          "de": "DIESE",
+          "he": [],
+          "displayAt": 80,
+          "note": "Das Pronomen nimmt die zuvor genannte Flüssigkeit wieder auf."
+        },
+        {
+          "de": "AUS",
+          "he": [
+            78
+          ]
+        },
+        {
+          "de": "DEM TOPFE",
+          "he": [
+            79
+          ]
+        },
+        {
+          "de": "GESPRITZT IST",
+          "he": [
+            80
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            81
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            83
+          ],
+          "note": "Die deutsche Formulierung hat die Frau als Subjekt. Bei Kaufmann ist der Strunk Subjekt von נגע."
+        },
+        {
+          "de": "EINEN STRUNK",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            82
+          ],
+          "note": "Goldschmidt nennt den Strunk als Akkusativobjekt. Kaufmann lässt ihn die Hände berühren."
+        },
+        {
+          "de": "MIT DEN HÄNDEN",
+          "he": [
+            84
+          ],
+          "note": "Wörtlich „an ihren Händen“, in der deutschen Fassung instrumental."
+        },
+        {
+          "de": "BERÜHRT HAT,",
+          "he": [
+            83
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 86,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "DAS GRÜNKRAUT",
+          "he": [
+            85
+          ]
+        },
+        {
+          "de": "UNTAUGLICH",
+          "he": [
+            86
+          ]
+        },
+        {
+          "de": "UND DER TOPF",
+          "he": [
+            87
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            88
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die finite Vergangenheit in שהיתה wird im Deutschen von der Bedingung mit Präsens aufgenommen."
+        },
+        {
+          "he": [
+            69
+          ],
+          "reason": "Der Akkusativmarker את vor dem Topf erhält kein eigenes deutsches Wort."
+        },
+        {
+          "he": [
+            84
+          ],
+          "reason": "Das Suffix „ihre“ in בידיה bleibt bei „mit den Händen“ unausgedrückt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "dd115d45e822ca5c0624f2353b872b5eb825b3a430f258fc77faf1e37bdd9878",
+      "germanMainTextSha256": "bb9a2411a7e28f2875736c7e2b9566dbf7e19608741b0fece49052b920786966"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ISST,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEI ERSTGRADIG,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt wiederholt das auf den Esser bezogene „wer“ bei der folgenden Speiseart."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "ZWEITGRADIGE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SPEISE,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SEI ZWEITGRADIG,",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [],
+          "displayAt": 10,
+          "note": "Die deutsche Fassung führt die dritte Speiseart als weiteren Relativsatz ein."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DRITTGRADIGE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SPEISE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SEI DRITTGRADIG",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "[UNREIN].",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "R.",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "JEHOŠUA͑.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WER",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ERSTGRADIGE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 19,
+          "note": "„Oder“ stellt die beiden in Kaufmann nebeneinandergestellten Gradangaben als Alternativen dar."
+        },
+        {
+          "de": "EINE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZWEITGRADIGE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ISST,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SEI ZWEITGRADIG,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND WER",
+          "he": [],
+          "displayAt": 23,
+          "note": "Der deutsche Text wiederholt die Einführung des Essers zur dritten Stufe."
+        },
+        {
+          "de": "EINE",
+          "he": [],
+          "displayAt": 23,
+          "note": "Das deutsche „eine … Speise“ entfaltet die bei Kaufmann substantivisch gebrauchte Stufe."
+        },
+        {
+          "de": "DRITTGRADIGE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SPEISE,",
+          "he": [],
+          "displayAt": 23,
+          "note": "„Speise“ wird im dritten Fall ergänzt. Kaufmann nennt nur שלישי."
+        },
+        {
+          "de": "SEI ZWEITGRADIG",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "[UNREIN]",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "FÜR HEILIGES,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [],
+          "displayAt": 26,
+          "note": "„Aber“ markiert den Gegensatz zur vorangehenden Bestimmung."
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "[UNREIN]",
+          "he": [],
+          "displayAt": 27,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "FÜR HEBE.",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "DIES GILT VON PROFANEM,",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            29
+          ],
+          "note": "Goldschmidt nennt ausdrücklich profane Speise. Kaufmann beginnt die Qualifizierung mit שנעשה und hat hier keine eigene Bezeichnung für Profanes."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "IN REINHEIT",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DER HEBE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "HERGERICHTET WORDEN IST.",
+          "he": [
+            29
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            17
+          ],
+          "reason": "Das erste אוכל bezeichnet die erstgradige Speise. Im Deutschen steht das Substantiv nur einmal für beide Grade."
+        },
+        {
+          "he": [
+            19
+          ],
+          "reason": "Die Wiederholung אוכל vor „Speise zweiten Grades“ hat in Goldschmidts zusammengezogenem Satz keine selbständige Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "893accd160f9112067d92e62223e21d4f8f305b5ae57e772b59a5044922c7fb3",
+      "germanMainTextSha256": "a027a0d5271b3866660b98d30561b11e337f0a6b8642c937741293906b0c9b61"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "PROFANES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND MACHT UNREIN;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ZWEITGRADIGES",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "MACHT UNTAUGLICH",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            5
+          ],
+          "note": "Goldschmidt formuliert kausativ „macht untauglich“, während Kaufmann פסול den Zustand der Speise selbst bezeichnet."
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "DRITTGRADIGES",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ALS GERICHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "MIT HEBE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "GEMISCHT",
+          "he": [
+            11
+          ],
+          "note": "דמע bezeichnet hier die Beimischung von Hebe. Goldschmidt drückt den Mischungsbezug mit einem eigenen Partizip aus."
+        },
+        {
+          "de": "GEGESSEN WERDEN.",
+          "he": [
+            9
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "165afa97d636170ddcbdec8951af1652f31eda71a7e6efccfbc939f4811120fc",
+      "germanMainTextSha256": "167cc10959e57e4207499e15d36a0d8f9483d050ba8625d4d29c5ad8c161c77e"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UND ZWEITGRADIG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UND MACHT UNREIN;",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "DRITTGRADIGE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "MACHT UNTAUGLICH",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            6
+          ],
+          "note": "Goldschmidt schreibt „macht untauglich“. Kaufmann פסול bezeichnet das dritte Glied selbst als untauglich."
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "VIERTGRADIGE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ALS GERICHT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "MIT HEILIGEM",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "GEMISCHT",
+          "he": [],
+          "displayAt": 11,
+          "note": "Goldschmidt erläutert die Verwendung im Gericht als ein Gemischtwerden."
+        },
+        {
+          "de": "GEGESSEN WERDEN.",
+          "he": [
+            10
+          ]
+        }
+      ],
+      "unrenderedHebrew": []
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "8ae2b3441bac4fbb58783e4818f7354529efb1f2666a1ea11f8820cb3deed75a",
+      "germanMainTextSha256": "5c4fa59bf81f9b43bc1ec086356c9cff1d3225c156607bf37f7930ab6597a227"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ERSTGRADIG,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND DRITTGRADIG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "HEILIGES",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IST UNREIN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "UND MACHT UNREIN;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "VIERTGRADIGES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MACHT UNTAUGLICH",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            7
+          ],
+          "note": "Das deutsche „macht untauglich“ stellt eine Auswirkung dar. Kaufmann erklärt die vierte Stufe selbst für untauglich (פסול)."
+        },
+        {
+          "de": "UND NICHT",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UNREIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FÜNFTGRADIGES",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DARF",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ALS GERICHT",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "MIT HEILIGEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "GEMISCHT",
+          "he": [],
+          "displayAt": 12,
+          "note": "Die Verbindung im Gericht wird im Deutschen ausdrücklich als Mischung beschrieben."
+        },
+        {
+          "de": "GEGESSEN WERDEN.",
+          "he": [
+            11
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Die Konjunktion ו beim zweiten Aufzählungsglied wird im Deutschen durch ein Komma ersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "f7653e970cf3bca8e6359b4f783a636dafd975103ee0e9dbe99b837a4cee62ae",
+      "germanMainTextSha256": "ae14aebabbfce584eadd5dc2da2a9728b0d1d13072cf1365f2e298ca867e4b76"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "PROFANES",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "PROFANE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 8,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "HEILIGE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "HEILIGE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            16
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "SIE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die deutsche Fügung „für … erforderlicher“ entfaltet den Maßstab der Reinheit."
+        },
+        {
+          "de": "HEILIGES",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ERFORDERLICHER",
+          "he": [],
+          "displayAt": 17,
+          "note": "Die Anforderung dieses Reinheitsniveaus ist nur im Deutschen ausdrücklich bezeichnet."
+        },
+        {
+          "de": "REINHEIT",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ZUBEREITET WORDEN SIND;",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ABER",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "FÜR",
+          "he": [],
+          "displayAt": 22,
+          "note": "„Für … erforderlicher“ erläutert das Reinheitsniveau der Hebe."
+        },
+        {
+          "de": "HEBE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ERFORDERLICHER",
+          "he": [],
+          "displayAt": 22,
+          "note": "Das Adjektiv „erforderlich“ präzisiert die deutsche Formulierung des Maßstabs."
+        },
+        {
+          "de": "REINHEIT",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ZUBEREITET WORDEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 24,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "MACHT ES",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "BEIM HEILIGEN",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "NOCH",
+          "he": [],
+          "displayAt": 27,
+          "note": "„Noch“ hebt die weitere Stufe der Wirkung eigens hervor."
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "אם „wenn“ erscheint im Deutschen als konditionale Verberststellung, ohne eigene Partikel."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a8a5092ef07e6e234e57bce0037e006482e8db9c21cbecec625f845214187cfa",
+      "germanMainTextSha256": "f48edf5cccdc30d3000f2311392331676bc25c1f97b8137782662cbf7b8ddb62"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            1
+          ],
+          "note": "Goldschmidt schreibt Eliezer, der Kaufmann-Text nennt אלעזר (Eleasar)."
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SEIEN",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ALLE DREI",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EINANDER GLEICH:",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 5,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "VON HEILIGEM,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 8,
+          "note": "Goldschmidt verbindet das letzte der drei Bereiche mit „und“. Kaufmann wiederholt nur שב־."
+        },
+        {
+          "de": "VON PROFANEM",
+          "he": [
+            8
+          ],
+          "note": "Kaufmann schreibt שבחולים mit Schluss-Mem. Die drei Stufen heilig, Hebe und profan sowie החולין im selben Satz sichern hier den sachlichen Bezug auf Profanes."
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "BEI HEILIGEM",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEI HEBE",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "PROFANES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 22,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "VON DIESEN ALLEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "BEI HEILIGEM",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNTAUGLICH,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "PROFANE",
+          "he": [
+            31
+          ],
+          "note": "Kaufmann schreibt חולים mit Schluss-Mem. Gemeint sind in dieser Stufenfolge die profanen Flüssigkeiten im Unterschied zu Hebe und Heiligem."
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            33,
+            34
+          ],
+          "note": "Die Handschrifttranskription trennt das auslautende י vom vorigen לאוכל ab. Zusammen bilden die unveränderten Tokens den Konstrukt für die „Speisen“ der Hebe."
+        },
+        {
+          "de": "VON HEBE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "UNTAUGLICH;",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "DRITTGRADIG",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "[UNREINES]",
+          "he": [],
+          "displayAt": 36,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "VON ALLEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "MACHT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "HEILIGE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "HEILIGE",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            41
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            20
+          ],
+          "reason": "Der Akkusativmarker את vor החולין hat keine eigene deutsche Entsprechung."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "2:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "fd11458783586a01dd6a904ae414214d25b808597ee28848b3262cf5866fafd9",
+      "germanMainTextSha256": "85f99a7085e99b51c12e335652c181c404e7ce0fec88b770f026be0096e00e3c"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WER",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EINE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 2,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "SPEISE",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "GEGESSEN HAT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "DARF SICH",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ÖLPRESSE",
+          "he": [
+            5,
+            6
+          ],
+          "note": "„Ölpresse“ fasst בית הבד, wörtlich die Anlage des Pressbalkens, zu einem deutschen Wort zusammen."
+        },
+        {
+          "de": "BETÄTIGEN.",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "PROFANES,",
+          "he": [
+            7
+          ],
+          "note": "Kaufmann schreibt im ersten Vorkommen חולים mit Schluss-Mem. כחולין im selben Satz verdeutlicht die Bezeichnung profaner Speise."
+        },
+        {
+          "de": "DAS",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "WIE",
+          "he": [
+            9,
+            10
+          ],
+          "note": "על גבי bezeichnet hier zusammen den Maßstab der Zubereitung; im Deutschen „wie“."
+        },
+        {
+          "de": "HEILIGES",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "ZUBEREITET WORDEN IST,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GLEICHT",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "PROFANEM.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            16
+          ],
+          "note": "Goldschmidt nennt Eliezer, Kaufmann schreibt אלעזר (Eleasar)."
+        },
+        {
+          "de": "B. R.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "ÇADOQ",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GLEICHE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER HEBE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 23,
+          "note": "„Und“ verbindet die Folgebestimmung mit dem deutschen Hauptsatz. Kaufmann schließt sie mit ל־ an."
+        },
+        {
+          "de": "MACHE",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZWEIMAL",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UNREIN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINMAL",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UNTAUGLICH.",
+          "he": [
+            25
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4
+          ],
+          "reason": "Das Objektsuffix ‑ם in יעשם erscheint nicht als eigenes Objekt des deutschen reflexiven „sich betätigen“."
+        },
+        {
+          "he": [
+            7
+          ],
+          "reason": "Das Einleitungs-ו wird beim Beginn des neuen deutschen Satzes nicht eigens ausgedrückt."
+        },
+        {
+          "he": [
+            12,
+            13,
+            20
+          ],
+          "reason": "Die hebräischen Feststellungen הרי אלו bzw. הרי werden im Deutschen als unmittelbare Aussage „gleicht“ / „es gleiche“ formuliert."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:1",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "1d3d4b209d61951fa26c5fb209c72236e3ed80551b30a05a42502c344e22407f",
+      "germanMainTextSha256": "b70703f488020d11ad62f5fc9db4c87bf42cdb67da8cdfa72047f2ed19cc905e"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "FLEISCHSAFT,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "GRAUPENBREI",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND MILCH",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "WERDEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SOLANGE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "BEFEUCHTENDE",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEIT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "[UNREIN];",
+          "he": [],
+          "displayAt": 9,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "GERINNEN SIE,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZWEITGRADIG;",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "WERDEN SIE",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WIEDER",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "FLÜSSIG,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 18,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "WENN SIE",
+          "he": [],
+          "displayAt": 16,
+          "note": "Der deutsche Bedingungssatz entfaltet den nominal genannten Umfang der geronnenen Masse."
+        },
+        {
+          "de": "GENAU",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EIGRÖSSE",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "HABEN,",
+          "he": [],
+          "displayAt": 16,
+          "note": "„Haben“ bildet das deutsche Prädikat zur Mengenangabe."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 19,
+          "note": "Goldschmidt führt den Gegenfall mit „und wenn“ ein."
+        },
+        {
+          "de": "MEHR",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ALS EIGRÖSSE,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "DENN SOBALD",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "TROPFEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "AUSTRITT,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WIRD ER",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DURCH DAS EIGROSSE QUANTUM",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            1
+          ],
+          "reason": "Das ו vor der zweiten Speise erscheint im Deutschen als Komma."
+        },
+        {
+          "he": [
+            8
+          ],
+          "reason": "Das ausdrückliche אלו wird beim ersten Urteil durch den schon genannten deutschen Satzgegenstand aufgenommen."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:2",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "e19b35106da3d16b687607bcdc62e24d6b505e0e371a9ead9f424bab3050f392",
+      "germanMainTextSha256": "cbeebe41a803c70352371b5b29f6ac46f6e6b3c1973219a95cefb9446eeaf2ea"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "II",
+          "he": [],
+          "displayAt": null,
+          "note": "„II“ ist die numerische Abschnittsmarke der deutschen Ausgabe."
+        },
+        {
+          "de": "R.",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "ÖL",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "BLEIBE",
+          "he": [],
+          "displayAt": 4,
+          "note": "„Bleibe“ formuliert die dauernde Gültigkeit als eigenes Verb. Kaufmann hat den Nominalsatz mit לעולם."
+        },
+        {
+          "de": "IMMER",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "ERSTGRADIG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "[UNREIN];",
+          "he": [],
+          "displayAt": 4,
+          "note": "Die eingeklammerte Bezeichnung als unrein erläutert die Gradangabe; Kaufmann nennt an dieser Stelle nur den Grad."
+        },
+        {
+          "de": "DIE WEISEN",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "SAGEN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "HONIG;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "ŠIMO͑N",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SEZORI",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "SAGT,",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WEIN.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            18
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "EIN",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "[UNREINER]",
+          "he": [],
+          "displayAt": 16,
+          "note": "Die Klammer nennt die vorausgesetzte Unreinheit des Klumpens ausdrücklich."
+        },
+        {
+          "de": "OLIVENKLUMPEN",
+          "he": [
+            16,
+            17
+          ],
+          "note": "„Olivenklumpen“ verbindet die Masse גוש mit dem Genitivattribut שלזיתין."
+        },
+        {
+          "de": "IN EINEN OFEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "GEFALLEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DIESER",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Dieser“ nennt den Ofen als Subjekt des hebräischen Passivs nochmals."
+        },
+        {
+          "de": "GEHEIZT WORDEN IST,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 23,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "WENN ER",
+          "he": [],
+          "displayAt": 21,
+          "note": "Goldschmidt führt die nominale Mengenangabe durch einen deutschen Konditionalsatz ein."
+        },
+        {
+          "de": "GENAU",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "ELGRÖSSE",
+          "he": [
+            21
+          ],
+          "note": "„ELGRÖSSE“ ist die Schreibung des deutschen Haupttexts an der Stelle der Eigröße כביצה."
+        },
+        {
+          "de": "HAT,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das deutsche „hat“ prädiziert den Umfang des Klumpens."
+        },
+        {
+          "de": "[DER OFEN]",
+          "he": [],
+          "displayAt": 23,
+          "note": "Goldschmidt erläutert in Klammern den Gegenstand des Reinheitsurteils."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UND WENN",
+          "he": [],
+          "displayAt": 24,
+          "note": "Die Quelle leitet den Gegenfall auf Deutsch ausdrücklich mit „und wenn“ ein."
+        },
+        {
+          "de": "MEHR",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ALS EIGRÖSSE,",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "DENN SOBALD",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "TROPFEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "AUSTRITT,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "WIRD ER",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DURCH DAS EIGROSSE QUANTUM",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "[DIE OLIVEN]",
+          "he": [],
+          "displayAt": 34,
+          "note": "Das eingeklammerte Subjekt nimmt die weiter oben erwähnten Oliven wieder auf."
+        },
+        {
+          "de": "LOSE,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 39,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER REIN,",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "AUCH WENN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "ES",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "HUNDERT",
+          "he": [],
+          "status": "uncertain",
+          "candidateHe": [
+            38
+          ],
+          "note": "Goldschmidt nennt „hundert“ als Anzahl, Kaufmann dagegen das Hohlmaß סאה, eine Sea."
+        },
+        {
+          "de": "SIND.",
+          "he": [
+            37
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Das ו von וחכמים wird beim deutschen Sprecherwechsel nicht eigens wiedergegeben."
+        },
+        {
+          "he": [
+            33
+          ],
+          "reason": "אם leitet die Bedingung ein; der deutsche Satz verwendet die Verberststellung „sind … lose“."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:3",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "1cd2da50cfe4bd38f4e5685aa5341532def0b38dca2c6504bfc00804717e6f88",
+      "germanMainTextSha256": "eb7deca6cb95cd0b9a8e4f8bb574ba7f1c9a50714511c1cc2fb32e2f3ce7bac1"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EIN LEICHENUNREINER",
+          "he": [
+            0,
+            1
+          ],
+          "note": "„Leichenunreiner“ ist die deutsche Entsprechung der Statusbezeichnung טמא מת."
+        },
+        {
+          "de": "OLIVEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ODER TRAUBEN",
+          "he": [
+            4
+          ],
+          "note": "Die koordinierende hebräische Konjunktion ו erscheint in der deutschen Alternative als „oder“."
+        },
+        {
+          "de": "GENAU",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "IN EIGRÖSSE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "AUSGEPRESST,",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 7,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES REIN,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DARF ER",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "KEINE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "FEUCHTE",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "STELLE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BERÜHRT HABEN;",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 13,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MEHR",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ALS ELGRÖSSE,",
+          "he": [
+            14
+          ],
+          "note": "Die Quelle schreibt hier „ELGRÖSSE“ für das hebräische Eimaß."
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES UNREIN,",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "DENN SOBALD",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "TROPFEN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "AUSTRITT,",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "WIRD ES",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "DURCH DAS EIGROSSE QUANTUM",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "EINE FLUSSBEHAFTETE,",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 30,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "AUCH",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 28,
+          "note": "„Bei“ führt im Deutschen die Mengenangabe ein."
+        },
+        {
+          "de": "EINER",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "EINZIGEN",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "BEERE",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "DENN SOBALD",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "TROPFEN",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "AUSTRITT,",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "DURCH DAS TRAGEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "HAT",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "EIN FLUSSBEHAFTETER",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "EINE ZIEGE",
+          "he": [
+            40
+          ]
+        },
+        {
+          "de": "GEMOLKEN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 42,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DIE MILCH",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "DENN SOBALD",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "DER",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "ERSTE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "TROPFEN",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "AUSTRITT,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "DURCH DAS TRAGEN",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "UNREIN.",
+          "he": [
+            47
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            22
+          ],
+          "reason": "ואם („und wenn“) wird im Deutschen durch den neuen Satz und die Verberststellung „ist es“ ausgedrückt."
+        },
+        {
+          "he": [
+            39
+          ],
+          "reason": "Der Akkusativmarker את vor der Ziege wird im Deutschen nicht eigens übersetzt."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:4",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "82c62fc3b9bf82f9f4a3a5d988f35ee84b206893da3a0d1d92d8296d21962c50",
+      "germanMainTextSha256": "774a5d06edfc8743298ff8d6d9ccbe775d306a8005afa7ab9976ee536172a81a"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            2
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "MAN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "[UNREINE]",
+          "he": [],
+          "displayAt": 1,
+          "note": "Die Klammer macht die für die Ausgangslage vorausgesetzte Unreinheit der Speisen ausdrücklich."
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "IN EIGRÖSSE",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "IN DIE SONNE",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "GELEGT HAT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "UND SIE WENIGER GEWORDENSIND,",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "EINEM TOTEN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EINEM AASE,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN LINSENGROSSES",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "VON",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "EINEM KRIECHTIERE,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "VON VERWERFLICHEM,",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON ÜBRIGGEBLIEBENEM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [],
+          "displayAt": 19,
+          "note": "Mit „oder“ gliedert Goldschmidt die letzte der aufgezählten Alternativen."
+        },
+        {
+          "de": "EIN OLIVENGROSSES",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "VON TALG,",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BEZIEHUNGSWEISE",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "IST MAN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "IHRETHALBEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "SCHULDIG",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "VERWERFLICHEM,",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "ÜBRIGGEBLIEBENEM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "UND UNREINEM;",
+          "he": [
+            30
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [],
+          "displayAt": 31,
+          "note": "Die deutsche Übersetzung führt den asyndetischen Fall mit „wenn“ ein."
+        },
+        {
+          "de": "MAN SIE",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "DARAUF",
+          "he": [],
+          "displayAt": 31,
+          "note": "„Darauf“ macht die Reihenfolge gegenüber dem vorhergehenden Austrocknen ausdrücklich."
+        },
+        {
+          "de": "IN DEN REGEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "LEGT",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "UND SIE AUFQUELLEN,",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 34,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "SIND SIE UNREIN,",
+          "he": [
+            34
+          ]
+        },
+        {
+          "de": "BEZIEHUNGSWEISE",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IST MAN",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "IHRETHALBEN",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "SCHULDIG",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WEGEN",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "VERWERFLICHEM,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "ÜBRIGGEBLIEBENEM",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "UND UNREINEM.",
+          "he": [
+            40
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            2
+          ],
+          "reason": "Das Objektsuffix in שהניחן wird vom vorher genannten deutschen Objekt „Speisen“ aufgenommen, nicht als getrenntes Pronomen übersetzt."
+        },
+        {
+          "he": [
+            9,
+            12,
+            29,
+            39
+          ],
+          "reason": "Die Konjunktion ו wird in den Aufzählungen dieser deutschen Satzglieder jeweils durch das Komma wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:5",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "dab1fe97d98efc18d7f8def42e11ff8e3e7beb7300d8e94e79b9006b0c5aff45",
+      "germanMainTextSha256": "eeccff4f83c5c5fe1daf95baf69e18aa35b0e52af409e11cb9b7e081fa6da27b"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 0,
+          "note": "Die deutsche Einleitung „bei“ führt den Geltungsbereich der Regel ein."
+        },
+        {
+          "de": "ALLEN",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "UNREINHEITEN",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "RICHTE MAN",
+          "he": [],
+          "displayAt": 2,
+          "note": "Goldschmidt macht aus dem Nominalsatz eine Handlungsanweisung „richte man sich“. Ein selbständiges Richtungsverb fehlt."
+        },
+        {
+          "de": "SICHNACH",
+          "he": [
+            2
+          ],
+          "note": "Das Haupttext-Token verbindet das Reflexivpronomen „sich“ zum deutschen Zusatzverb mit „nach“ für das vergleichende כ."
+        },
+        {
+          "de": "DER ZEIT",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DER AUFFINDUNG;",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 5,
+          "note": "„Dann“ nimmt den zuvor genannten Fundzeitpunkt ausdrücklich auf."
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 6,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GELTEN SIE ALS UNREIN,",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 7,
+          "note": "Goldschmidt verbindet den folgenden Gegenfall mit einer zusätzlichen deutschen Satzkonjunktion."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 8,
+          "note": "„Dann“ verweist auf den Fundzeitpunkt."
+        },
+        {
+          "de": "REIN,",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 9,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GELTEN SIE ALS REIN;",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 11,
+          "note": "„Dann“ verdeutlicht den Fundzeitpunkt."
+        },
+        {
+          "de": "ZUGEDECKT,",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GELTEN SIE ALS ZUGEDECKT,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [],
+          "displayAt": 13,
+          "note": "Goldschmidt verbindet den folgenden Gegenfall mit einer zusätzlichen deutschen Satzkonjunktion."
+        },
+        {
+          "de": "SIND SIE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DANN",
+          "he": [],
+          "displayAt": 14,
+          "note": "„Dann“ verdeutlicht den Fundzeitpunkt."
+        },
+        {
+          "de": "AUFGEDECKT,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 15,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "GELTEN SIE ALS AUFGEDECKT.",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "FLNDET MAN",
+          "he": [
+            17
+          ],
+          "note": "Der deutsche Haupttext schreibt „FLNDET“. Die aktive Wendung „findet man“ entspricht dem hebräischen Passiv."
+        },
+        {
+          "de": "EINE NADEL",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "VOLL",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "ROST",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ODER",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZERBROCHEN,",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 22,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST SIEREIN,",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "DENN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 23,
+          "note": "Das deutsche „bei“ setzt den Geltungsbereich des allgemeinen Satzes."
+        },
+        {
+          "de": "ALLEN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "UNREINHEITEN",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "RICHTE MAN SICH",
+          "he": [],
+          "displayAt": 25,
+          "note": "Goldschmidt gibt den hebräischen Nominalsatz als Anweisung „richte man sich“ wieder."
+        },
+        {
+          "de": "NACH DER ZEIT",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DER AUFFINDUNG.",
+          "he": [
+            26
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            4,
+            7,
+            10,
+            13
+          ],
+          "reason": "Die jeweilige Bedingung mit אם erhält im Deutschen Verberststellung („sind sie …“), ohne eigene Konditionalpartikel."
+        },
+        {
+          "he": [
+            3,
+            26
+          ],
+          "reason": "Das Suffix ‑ן an מציאתן („ihrer Auffindung“) wird durch den bestimmten Artikel wiedergegeben."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:6",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "210d192444dc8406f9a79de373b9bcabfc9a95bf9f09235220eb89c016f39135",
+      "germanMainTextSha256": "fa7509dfa152811fd9ba639d0f06d8a480ab187c8f784df8b5c668b5f4f86ae3"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WERDEN",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "EIN TAUBER,",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "EIN BLÖDER",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "ODER EIN MINDERJÄHRIGER",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "IN EINER DURCHGANGSGASSE",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "ANGETROFFEN,",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "IN DER",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "EINE UNREINHEIT",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SICH BEFINDET,",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "GELTEN",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "ALS IM ZUSTANDE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER REINHEIT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "BEFINDLICH,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "EIN",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "VOLLSINNIGER",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "ABERALS",
+          "he": [
+            12,
+            14
+          ],
+          "note": "Das deutsche Haupttext-Token verbindet „aber“ für das adversative ו mit „als“ in der deutschen Fügung zur Statusvermutung בחזקת."
+        },
+        {
+          "de": "IM ZUSTANDE",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "BEFINDLICH.",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "WAS",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "KEINEN",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VERSTAND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "ZUM BEFRAGT WERDEN",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "HAT,",
+          "he": [
+            17,
+            18
+          ],
+          "note": "אין בו bezeichnet wörtlich ein Nichtvorhandensein in der betreffenden Person. Das Deutsche verwendet „keinen Verstand … hat“."
+        },
+        {
+          "de": "GILT",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "IN EINEM ZWEIFEL",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "ALS REIN.",
+          "he": [
+            22
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            12
+          ],
+          "reason": "כל („jeder“) erscheint im Deutschen mit generischem „ein“ statt mit einem eigenen Allquantor."
+        },
+        {
+          "he": [
+            16
+          ],
+          "reason": "Das einleitende ו wird im neuen deutschen Satz nicht gesondert bezeichnet."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:7",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "a90aaf0fdf95c1232113912ab67e56911f3f27cd245fe098115099518879c346",
+      "germanMainTextSha256": "29b37e35d0688cc87a197a22d6704461298d2aec069ff24d5e837e3d53486af4"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WENN",
+          "he": [
+            1
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "EIN KIND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "LILIEN",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "IN DER HAND",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "AN DER SEITE",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "EINES BEGRÄBNISPLATZES",
+          "he": [
+            3,
+            4
+          ],
+          "note": "„Begräbnisplatz“ bezeichnet die Stätte zwischen Gräbern. בין הקברות („zwischen den Gräbern“) wird hier als ein Ortsname zusammengefasst."
+        },
+        {
+          "de": "ANGETROFFEN, WIRD,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "LILIEN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NUR",
+          "he": [
+            7,
+            9
+          ],
+          "note": "Die Einschränkung אין … אלא wird mit „nur“ ausgedrückt."
+        },
+        {
+          "de": "AN DER STELLE",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "DER UNREINHEIT",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 12,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ES REIN,",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "DENN ICH",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "NEHME AN,",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "JEMAND ANDERS",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "HABE SIE GESAMMELT",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "IHM",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "GEGEBEN.",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "EBENSO",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "IST BEI",
+          "he": [],
+          "displayAt": 20,
+          "note": "„Ist bei“ ergänzt den deutschen Satzzusammenhang zum folgenden Fall des Esels."
+        },
+        {
+          "de": "EINEM ESEL",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "GRÄBERN",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "SEIN SCHIRRZEUG",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "REIN.",
+          "he": [
+            24
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            6
+          ],
+          "reason": "Die Hand gehört dem Kind (בידו); Goldschmidt setzt den bestimmten Artikel, ohne den Besitzer ausdrücklich nachzutragen."
+        },
+        {
+          "he": [
+            10
+          ],
+          "reason": "„An der Stelle“ ersetzt den Herkunftsbezug des Präfixes מ („vom Ort der Unreinheit“) durch eine Ortsangabe."
+        }
+      ]
+    }
+  },
+  {
+    "title": "Mishnah Tahorot",
+    "version": "goldschmidt",
+    "ref": "3:8",
+    "fullUnit": true,
+    "scope": "Goldschmidts Haupttext Wort für Wort mit dem Kaufmann-Text verglichen.",
+    "reviewer": "Codex",
+    "reviewedOn": "2026-12-04",
+    "sourceHashes": {
+      "heWordsSha256": "0987b13659782856ecdac75872dd1de9cef01746c75ea3bb8da1f3247998a8e6",
+      "germanMainTextSha256": "94060a40db2ca4192251633f40638a133e97f0a619e6e93a9be2d5d5e7476451"
+    },
+    "wordReview": {
+      "reviewer": "Codex",
+      "reviewedOn": "2026-12-04",
+      "editionTextHash": "0a02ef624b0050dfa9123a252f59587e97aa3e76f84f89d94a3b0edcf23ea9ee",
+      "witnessSha256": "c476b656dbd5cd397f8641685723d3262fd82a33d3369af0ca7a5cb9df256102",
+      "groups": [
+        {
+          "de": "WIRD",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "EIN KIND",
+          "he": [
+            0
+          ]
+        },
+        {
+          "de": "MIT TEIG",
+          "he": [
+            4
+          ]
+        },
+        {
+          "de": "IN DER HAND",
+          "he": [
+            5
+          ]
+        },
+        {
+          "de": "NEBEN",
+          "he": [
+            2
+          ]
+        },
+        {
+          "de": "DEM TEIG",
+          "he": [
+            3
+          ]
+        },
+        {
+          "de": "ANGETROFFEN,",
+          "he": [
+            1
+          ]
+        },
+        {
+          "de": "SO",
+          "he": [],
+          "displayAt": 8,
+          "note": "„So“ leitet den Folgesatz ein. Kaufmann beginnt die Entscheidung ohne eigene Folgepartikel."
+        },
+        {
+          "de": "IST ER",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 6,
+          "note": "„Nach“ führt den Gewährsmann ein. Das hebräische Verb schreibt ihm das Reinheitsurteil direkt zu."
+        },
+        {
+          "de": "R.",
+          "he": [
+            6
+          ]
+        },
+        {
+          "de": "MEÍR",
+          "he": [
+            7
+          ]
+        },
+        {
+          "de": "REIN",
+          "he": [
+            8
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "NACH",
+          "he": [],
+          "displayAt": 9,
+          "note": "„Nach“ kennzeichnet die Meinung der Weisen in der deutschen Satzkonstruktion."
+        },
+        {
+          "de": "DEN WEISEN",
+          "he": [
+            9
+          ]
+        },
+        {
+          "de": "UNREIN,",
+          "he": [
+            10
+          ]
+        },
+        {
+          "de": "WEIL",
+          "he": [
+            11
+          ]
+        },
+        {
+          "de": "EIN KIND",
+          "he": [
+            12
+          ]
+        },
+        {
+          "de": "ZU",
+          "he": [
+            13
+          ]
+        },
+        {
+          "de": "BETASTENPFLEGT.",
+          "he": [
+            13,
+            11
+          ],
+          "note": "Das Haupttext-Token verbindet „betasten“ für לטפח und „pflegt“ für דרך, die Gewohnheit."
+        },
+        {
+          "de": "WENN",
+          "he": [
+            15
+          ],
+          "note": "Goldschmidt drückt den hebräischen Relativsatz mit deutscher Bedingungskonstruktion aus."
+        },
+        {
+          "de": "IM",
+          "he": [
+            16
+          ]
+        },
+        {
+          "de": "TEIG",
+          "he": [
+            14
+          ]
+        },
+        {
+          "de": "PICKLÖCHER",
+          "he": [
+            17
+          ]
+        },
+        {
+          "de": "VON HÜHNERN",
+          "he": [
+            18
+          ]
+        },
+        {
+          "de": "SIND",
+          "he": [
+            15
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "UNREINE",
+          "he": [
+            20
+          ]
+        },
+        {
+          "de": "FLÜSSIGKEITEN",
+          "he": [
+            19
+          ]
+        },
+        {
+          "de": "SICH",
+          "he": [],
+          "displayAt": 21,
+          "note": "Das deutsche Prädikat „sich befinden“ wird zur hebräischen Ortsangabe ergänzt."
+        },
+        {
+          "de": "IM",
+          "he": [
+            21
+          ]
+        },
+        {
+          "de": "HAUSE",
+          "he": [
+            22
+          ]
+        },
+        {
+          "de": "BEFINDEN,",
+          "he": [],
+          "displayAt": 21,
+          "note": "Im Hebräischen genügt die Ortsangabe, das Verb „befinden“ steht nur in der deutschen Formulierung."
+        },
+        {
+          "de": "SO",
+          "he": [
+            33
+          ]
+        },
+        {
+          "de": "SIND,",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "WENN",
+          "he": [
+            23
+          ]
+        },
+        {
+          "de": "ZWISCHEN",
+          "he": [
+            25
+          ]
+        },
+        {
+          "de": "DEN FLÜSSIGKEITEN",
+          "he": [
+            26
+          ]
+        },
+        {
+          "de": "UND DEN BROTEN",
+          "he": [
+            27
+          ]
+        },
+        {
+          "de": "SO WEIT",
+          "he": [
+            28
+          ]
+        },
+        {
+          "de": "IST,",
+          "he": [
+            24
+          ]
+        },
+        {
+          "de": "UM",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "DEN SCHNABEL",
+          "he": [
+            31
+          ]
+        },
+        {
+          "de": "AM ERDBODEN",
+          "he": [
+            32
+          ]
+        },
+        {
+          "de": "ABZUWETZEN,",
+          "he": [
+            29
+          ]
+        },
+        {
+          "de": "[DUE BROTE]",
+          "he": [
+            34
+          ],
+          "note": "Die Klammer [DUE BROTE] löst das Demonstrativ אלו („diese“) auf; „DUE“ ist die Schreibung des Haupttexts."
+        },
+        {
+          "de": "REIN;",
+          "he": [
+            35
+          ]
+        },
+        {
+          "de": "BEI EINER KUH",
+          "he": [
+            36
+          ]
+        },
+        {
+          "de": "UND EINEM HUNDE",
+          "he": [
+            37
+          ]
+        },
+        {
+          "de": "SO WEIT,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "DASS SIE SICH",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "[DIE FLÜSSIGKEIT]",
+          "he": [],
+          "displayAt": 39,
+          "note": "Die Klammer nennt die abgeleckte Flüssigkeit als Objekt ausdrücklich."
+        },
+        {
+          "de": "MIT DER ZUNGE",
+          "he": [
+            41
+          ]
+        },
+        {
+          "de": "ABLECKEN",
+          "he": [
+            39
+          ]
+        },
+        {
+          "de": "KÖNNEN,",
+          "he": [
+            38
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "BEI",
+          "he": [],
+          "displayAt": 44,
+          "note": "Die deutsche Präposition führt das übrige Vieh in Fortsetzung der vorherigen Fälle ein."
+        },
+        {
+          "de": "JEDEM",
+          "he": [
+            43
+          ]
+        },
+        {
+          "de": "ANDEREN",
+          "he": [
+            42
+          ]
+        },
+        {
+          "de": "VIEH,",
+          "he": [
+            44
+          ]
+        },
+        {
+          "de": "DASS",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "SIE",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "VON SELBST",
+          "he": [],
+          "displayAt": 46,
+          "note": "„Von selbst“ spezifiziert das im hebräischen Verb genannte Abtrocknen."
+        },
+        {
+          "de": "ABTROCKNEN",
+          "he": [
+            46
+          ]
+        },
+        {
+          "de": "KANN.",
+          "he": [
+            45
+          ]
+        },
+        {
+          "de": "R.",
+          "he": [
+            47
+          ]
+        },
+        {
+          "de": "ELIE͑ZER",
+          "he": [
+            48
+          ]
+        },
+        {
+          "de": "B.",
+          "he": [
+            49
+          ]
+        },
+        {
+          "de": "JA͑QOB",
+          "he": [
+            50
+          ]
+        },
+        {
+          "de": "ERKLÄRT SIE",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "BEI EINEM HUNDE",
+          "he": [
+            52
+          ]
+        },
+        {
+          "de": "ALS REIN,",
+          "he": [
+            51
+          ]
+        },
+        {
+          "de": "WEIL ER",
+          "he": [
+            53
+          ]
+        },
+        {
+          "de": "KLUG IST;",
+          "he": [
+            54
+          ]
+        },
+        {
+          "de": "ER",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "PFLEGT",
+          "he": [
+            56
+          ]
+        },
+        {
+          "de": "NICHT",
+          "he": [
+            55
+          ]
+        },
+        {
+          "de": "SPEISEN",
+          "he": [
+            59
+          ]
+        },
+        {
+          "de": "LIEGEN ZU LASSEN",
+          "he": [
+            57
+          ]
+        },
+        {
+          "de": "UND",
+          "he": [
+            60
+          ]
+        },
+        {
+          "de": "ZUM WASSER",
+          "he": [
+            62
+          ]
+        },
+        {
+          "de": "ZU GEHEN.",
+          "he": [
+            60
+          ]
+        }
+      ],
+      "unrenderedHebrew": [
+        {
+          "he": [
+            5
+          ],
+          "reason": "Der Besitzer der Hand ist in בידו ausdrücklich bezeichnet; im Deutschen steht „in der Hand“."
+        },
+        {
+          "he": [
+            30,
+            40,
+            58
+          ],
+          "reason": "Die hebräischen Akkusativmarker haben in den deutschen Formulierungen keinen selbständigen Ausdruck."
+        },
+        {
+          "he": [
+            31
+          ],
+          "reason": "Das Suffix „ihr“ wird bei „den Schnabel“ nur implizit ausgedrückt."
+        },
+        {
+          "he": [
+            41
+          ],
+          "reason": "לשונם trägt ein Possessivsuffix. Goldschmidt nennt die Zunge mit bestimmtem Artikel."
+        },
+        {
+          "he": [
+            61
+          ],
+          "reason": "Der Dativ לו zu „seines Weges gehen“ ist neben dem deutschen „gehen“ nicht eigens ausgedrückt."
+        }
+      ]
+    }
+  }
+]

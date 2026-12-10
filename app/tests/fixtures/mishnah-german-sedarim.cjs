@@ -103,5 +103,24 @@ module.exports={
     "words": 113432,
     "chapters": 91,
     "kaufmannChapters": 90
+  },
+  "6": {
+    "name": "Tahorot",
+    "titles": [
+      "Mishnah Kelim",
+      "Mishnah Oholot",
+      "Mishnah Negaim",
+      "Mishnah Parah",
+      "Mishnah Tahorot",
+      "Mishnah Mikvaot",
+      "Mishnah Niddah",
+      "Mishnah Makhshirin",
+      "Mishnah Zavim",
+      "Mishnah Tevul Yom",
+      "Mishnah Yadayim",
+      "Mishnah Oktzin"
+    ],
+    "chapters": 126,
+    "mixedEditionReviews": true
   }
 };
