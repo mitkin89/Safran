@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Mishnah Oholot",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "source": "https://archive.org/details/band-12",
+    "print": "Der Babylonische Talmud, Bd. XII, Berlin 1936, S. 653–690",
+    "transcription": "tools/mishnah-german/goldschmidt-band12/ahiluth.txt",
+    "license": "Public Domain",
+    "retrieved": "2026-12-10",
+    "textSha256": "56c3f480d8aae20eac5885e3aa75786d5a7f011c5972fd7e193d35975d4f19a7",
+    "units": 134
+  },
+  {
+    "title": "Mishnah Negaim",
+    "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+    "source": "https://archive.org/details/band-12",
+    "print": "Der Babylonische Talmud, Bd. XII, Berlin 1936, S. 691–726",
+    "transcription": "tools/mishnah-german/goldschmidt-band12/negaim.txt",
+    "license": "Public Domain",
+    "retrieved": "2026-12-10",
+    "textSha256": "b5c9da25ca3e9b3bb27e4c6265e1bc9323258f2bafbd84530181fc49e2371ad3",
+    "units": 115
+  }
+]

@@ -13700,6 +13700,34 @@
    ],
    "bytes": 27019,
    "hash": "1468682f4b2a3dcda53eb3becd4146e34a96a9fc"
+  },
+  {
+   "rel": "own/Mishnah Oholot/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Oholot",
+   "heTitle": "משנה אהלות",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 147167,
+   "hash": "0b65bef9bf7a281e1e96af0a9c22530486d450fa"
+  },
+  {
+   "rel": "own/Mishnah Negaim/de/Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de].json",
+   "title": "Mishnah Negaim",
+   "heTitle": "משנה נגעים",
+   "language": "English",
+   "kind": "de",
+   "versionTitle": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+   "categories": [
+    "Mishnah",
+    "Seder Tahorot"
+   ],
+   "bytes": 139616,
+   "hash": "2388d93c6df4195e08ad86ed72406817277e4bd9"
   }
  ]
 }
