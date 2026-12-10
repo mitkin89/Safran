@@ -129,7 +129,7 @@ const DE_EXTRA_RAW = {Gemüse: '001003001', Kraut: '001003001', Leuchte: '001004
   Traube: '001004003004', Schreibzeug: '001004001014', Getränk: '001006007', Kriechtier: '001001002001006', Hohlgefäß: '001004001003', Topfscherbe: '001004001003', Glas: '001006009', Ofen: '001004001007', Bank: '001004001008', Haut: '001001002', Mund: '001001002', Knochen: '001001002', Fell: '001001002',
   Röhre: '001004001', Kamm: '001004001017', Nadel: '001004001017', Messer: '001004001017', Sieb: '001004001003', Becher: '001004001003', Flasche: '001004001003'};
 const DE_EXTRA = Object.fromEntries(Object.entries(DE_EXTRA_RAW).map(([w, c]) => [deStem(w), c]));
-const deLookup = w => { const st = deStem(w); if (DE_EXTRA[st]) return DE_EXTRA[st]; if (deCat.has(st)) return deCat.get(st); for (let i = 1; i <= st.length - 4; i++) { const t = st.slice(i); if (deCat.has(t)) return deCat.get(t); } return null; };
+const deLookup = w => { const st = deStem(w); if (DE_EXTRA[st]) return DE_EXTRA[st]; if (deCat.has(st)) return deCat.get(st); for (let i = 3; i <= st.length - 5; i++) { const t = st.slice(i); if (deCat.has(t)) return deCat.get(t); } return null; }; // Vorderglied ≥ 3, Schlussteil ≥ 5 Buchstaben (sonst „Bereich“ → „Eiche“)
 const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations?.[loc]; if (!tr) return null; const votes = new Map();
   for (const [j, id] of [tr[token * 2], tr[token * 2 + 1]].entries()) { const text = MT.text[id]; if (!text) continue;
     for (const w of nounsOf(text, j === 1)) { const c = deLookup(w); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
@@ -224,6 +224,11 @@ for (const [head, rows] of Object.entries(D.hebrew)) { const k = fold(head); if 
     if (rc) { const r = rHead.get(k) || new Map(); r.set(rc, (r.get(rc) || 0) + 1); rHead.set(k, r); }
     (b.ch[p[0] + 1] ||= []).push(rc ? [+label, packed[i + 1], b.index.get(head), rc] : [+label, packed[i + 1], b.index.get(head)]);
   } } }
+// Verzeichnis der Traktate je Korpus (für die Kategoriesuche über Mischna bzw. Tosefta), in der Reihenfolge der Werke
+const index = {Mishnah: [], Tosefta: []};
+for (const [title] of books) { const wi = D.works.findIndex(w => w[0] === title); index[D.works[wi][3]].push([title, title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), wi]); }
+for (const k of Object.keys(index)) index[k] = index[k].sort((a, b) => a[2] - b[2]).map(([t, sl]) => [t, sl]);
+fs.writeFileSync(path.join(outDir, 'index.js'), 'window.WORD_CARD_CATEGORY_INDEX=' + JSON.stringify(index) + ';\n');
 for (const [title, b] of books) {
   for (const list of Object.values(b.ch)) list.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
   const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
