@@ -3750,7 +3750,7 @@
   function apRestore(){
     const state=apStates.get(AP.key);if(!state)return;
     for(const pane of $$('#apBody .apScope')){const s=state.scopes[pane.dataset.scope];if(!s)continue;
-      pane.querySelector('.apSeg button[data-seg="'+s.tab+'"]')?.click();
+      apQuiet=true;try{pane.querySelector('.apSeg button[data-seg="'+s.tab+'"]')?.click();}finally{apQuiet=false;}
       [...pane.querySelectorAll('.apMore')].forEach((x,i)=>{if(s.more[i]!==undefined&&x.hidden===s.more[i])x.nextElementSibling?.click();});
       [...pane.querySelectorAll('details')].forEach((x,i)=>{if(s.details[i]!==undefined)x.open=s.details[i];});
       const profile=pane.querySelector('.apProfile');if(profile)profile.scrollLeft=s.profile;
@@ -3761,6 +3761,7 @@
   function apToggle(force, label, restore) {
     apRemember();const wasOpen=AP.open;
     AP.open = force == null ? !AP.open : !!force;
+    if (AP.open && !wasOpen) { apMarkOn = false; apMarks?.clear(); } // frisch geöffnet: keine Markierung, bis ein Reiter angeklickt wird
     if (AP.open&&!restore&&(!wasOpen||label!=null)) AP.whole = label == null; // über den Knopf: ganzes Kapitel; über eine Zeile (Kontextmenü): dieser Vers
     $('#allPanel').hidden = !AP.open;
     $('#apBtn').classList.toggle('active', AP.open);
@@ -3770,7 +3771,7 @@
   }
   let apCur=null,apComparison='book',apStatsDataPromise=null;
   const apMarkKey=()=>view?.group&&view?.sections?.[view.idx]?view.group.key+'|'+view.sections[view.idx].k:'';
-  const apMarks=window.LibraryPassageMarks.create({root:$('#rOut'),getKey:apMarkKey});
+  var apMarks=window.LibraryPassageMarks.create({root:$('#rOut'),getKey:apMarkKey});
   function apMarkApply(mode,scope){
     const st=apCur?.[scope];if(!st){apMarks.clear();return;}
     const xs=mode==='names'?st.names:mode==='rare'?st.rareByCorpus[apComparison]:st.comparisons[apComparison];
@@ -3779,7 +3780,7 @@
   }
   // Markieren erst auf Klick (Reiter, Bereich, Vergleich); beim Öffnen und Neuaufbau bleibt nur eine schon gewählte Markierung
   // apMarkOn: einmal per Klick gewählt, folgt die Markierung auch dem Kapitelwechsel; ✕ in der Leiste oder Schließen des Überblicks setzt zurück
-  let apMarkOn=false;document.querySelector('#passageMarkStatus button')?.addEventListener('click',()=>{apMarkOn=false;});
+  var apMarkOn=false,apQuiet=false; // apQuiet: Reiter beim Wiederherstellen umgeschaltet, nicht vom Nutzer – dann nicht markierendocument.querySelector('#passageMarkStatus button')?.addEventListener('click',()=>{apMarkOn=false;});
   function apMarkRefresh(apply){if(apply)apMarkOn=true;if(!AP.open){apMarks.sync();return;}const pane=$$('#apBody .apScope').find(p=>!p.hidden),mode=pane?.querySelector('.apSeg button.on')?.dataset.seg;if(apMarkOn&&pane&&['lead','rare','names'].includes(mode))apMarkApply(mode,pane.dataset.scope);else{const mark=apMarks.snapshot();if(pane&&mark?.key===apMarkKey()&&mark.scope===pane.dataset.scope&&mark.mode===mode)apMarks.sync();else apMarks.clear();}}
 
   function apSelectEntry(button){
@@ -4181,7 +4182,9 @@
     const selection=e.target.closest('[data-ap-select]');if(selection){apSelectEntry(selection);return;}
     const statVerse=e.target.closest('[data-stat-verse]');if(statVerse){const profile=statVerse.closest('.apProfile');if(profile)profile.querySelectorAll('[data-stat-verse]').forEach(b=>b.classList.toggle('selected',b.dataset.statVerse===statVerse.dataset.statVerse));const row=$$('#rOut .row[data-l]').find(r=>r.dataset.l===statVerse.dataset.statVerse);if(row){setCmtRow(row.dataset.l);row.scrollIntoView({block:'center',behavior: 'auto'});row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),1200);}return;}
     { const sc = e.target.closest('.apScopeSw button'); if (sc) { const box = sc.closest('.apBox'); box.querySelectorAll('.apScopeSw button').forEach(b => b.classList.toggle('on', b === sc)); box.querySelectorAll('.apScope').forEach(p => { p.hidden = p.dataset.scope !== sc.dataset.scope; }); apMarkRefresh(true); return; }
-      const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope'); box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);{const tb=box.querySelector('.apCompare button[data-compare="tanakh"]');if(tb)tb.textContent=I18N.t(sg.dataset.seg==='similar'?'Andere Bücher':'Gesamter Tanach');}apMarkRefresh(true);if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
+      const sg = e.target.closest('.apScope .apSeg button'); if (sg) { const box = sg.closest('.apScope');
+        // erneuter Klick auf den gewählten Reiter („Auffällig häufig“, „Seltene Wörter“, „Namen“) hebt die Markierung auf bzw. setzt sie wieder
+        if (!apQuiet && sg.classList.contains('on') && ['lead','rare','names'].includes(sg.dataset.seg)) { const m = apMarks.snapshot(); if (m && m.mode === sg.dataset.seg && m.scope === box.dataset.scope) { apMarkOn = false; apMarks.clear(); return; } } box.querySelectorAll('.apSeg button').forEach(b => { b.classList.toggle('on', b === sg); b.setAttribute('aria-pressed',String(b === sg)); }); box.querySelectorAll('.apPane').forEach(p => { p.hidden = p.dataset.seg !== sg.dataset.seg; }); box.querySelector('.apCompare').hidden=!['lead','rare','vocab','names','profile','similar'].includes(sg.dataset.seg);{const tb=box.querySelector('.apCompare button[data-compare="tanakh"]');if(tb)tb.textContent=I18N.t(sg.dataset.seg==='similar'?'Andere Bücher':'Gesamter Tanach');}apMarkRefresh(!apQuiet);if(sg.dataset.seg==='chaptercompare')apChapterCompareMount(box);if(sg.dataset.seg==='similar')apSimilarMount(box);return; }
       const cp = e.target.closest('.apCopy'); if (cp && apCur && apCur[cp.closest('.apScope').dataset.scope]) { const LEM = window.OSHB_LEMMAS || {}, L = I18N.lang; const txt = apCur[cp.closest('.apScope').dataset.scope].vocabularyByCorpus[apComparison].vocab.map(r => { const lem = LEM[r.w.lemma]; return [lem ? lem[0] : r.w.word, lem ? (L === 'de' && lem[2] ? lem[2] : lem[1]) : '', (apComparison==='book'?r.B:r.T) + '×'].join('\t'); }).join('\n'); try { navigator.clipboard.writeText(txt); cp.classList.add('ok'); setTimeout(() => cp.classList.remove('ok'), 1200); } catch { /* egal */ } return; } }
     const w = e.target.closest('.apW'); if (w) { apRemember();wordCardsUI.openForms(w.dataset.lemma, { lemma: w.dataset.lemma, word: w.dataset.word, m: w.dataset.m, l: w.dataset.l }, 'card'); return; }
     const ax = e.target.closest('a.anExt'); if (ax) { e.preventDefault(); anetUI.openExternal(ax.dataset.url); return; } // ANET-Fach: Link zu freier Edition

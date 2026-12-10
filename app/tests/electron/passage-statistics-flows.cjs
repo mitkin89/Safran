@@ -31,6 +31,18 @@ module.exports=async({win,js,waitFor,book})=>{
  assert(await js("[...document.querySelectorAll('#apBody [data-scope=c] .apRateGraph')].every(x=>x.querySelector('.here b')&&x.querySelector('.rest b')&&x.getAttribute('aria-label').length>10)"),'Beschriftete Vergleichsbalken mit Zahlen');
  assert(await js("!document.querySelector('#apBody .apMarkTools')"),'Keine doppelte Auswahl für Markierungen');
  assert(await js("!document.querySelector('#rOut .w[data-passage-mark]')&&document.querySelector('#passageMarkStatus').hidden"),'Beim Öffnen nichts markiert, erst nach einem Klick');
+ // Klick auf den gewählten Reiter „Auffällig häufig“ markiert, ein zweiter Klick hebt die Markierung auf
+ const lead="#apBody [data-scope=c] .apSeg [data-seg=lead]";
+ await js(`document.querySelector('${lead}').click()`);
+ await waitFor("document.querySelector('#passageMarkStatus')?.dataset.mode==='lead'&&!document.querySelector('#passageMarkStatus').hidden",'Auffällig häufig markiert');
+ await js(`document.querySelector('${lead}').click()`);
+ await waitFor("document.querySelector('#passageMarkStatus').hidden&&!document.querySelector('#rOut .w[data-passage-mark]')",'zweiter Klick hebt die Markierung auf');
+ // Überblick schließen und wieder öffnen: der gemerkte Reiter markiert nicht von selbst
+ await js(`document.querySelector('${lead}').click()`);await waitFor("!document.querySelector('#passageMarkStatus').hidden",'wieder markiert');
+ await js("document.querySelector('#apClose').click()");await waitFor("document.querySelector('#allPanel').hidden",'Überblick zu');
+ await js("document.querySelector('#studyBtn').click()");await waitFor("!document.querySelector('#allPanel').hidden&&document.querySelector('#apBody [data-scope=c] .apSeg')",'Überblick über „Werkzeuge“ wieder offen');
+ await new Promise(r=>setTimeout(r,800));
+ assert(await js("document.querySelector('#passageMarkStatus').hidden&&!document.querySelector('#rOut .w[data-passage-mark]')"),'nach erneutem Öffnen nichts markiert');
  // Reader marks use the exact lemma of MT words, including prefixes.
  await js("document.querySelector('#apBody [data-scope=c] [data-compare=book]').click();document.querySelector('#apBody [data-scope=c] .apSeg [data-seg=rare]').click()");
  await waitFor("document.querySelector('#rOut .w[data-passage-mark=rare]')",'Seltene MT-Wörter farbig markiert');
