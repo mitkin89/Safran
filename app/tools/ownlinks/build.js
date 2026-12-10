@@ -4,7 +4,7 @@
 // Zählung: Stellen aus Texten, die nicht hebräisch zitieren (bundled/versification.json, Feld „cites“), rechnet autoref.js über versemap.js
 // in Sefarias Zählung um; in hebräisch zitierenden Texten werden Stellen, die es hebräisch nicht gibt, als englische Zählung
 // gelesen („Joel 3, 11“ -> Joel 4:11). Zeilen, die ein früherer Lauf mit der unveränderten Angabe geschrieben hat, werden dabei ersetzt.
-// Aufruf: node tools/ownlinks/build.js
+// Aufruf: node tools/ownlinks/build.js [--only "Titel"]   (--only: nur dieses Buch auswerten, z. B. nach dem Einbau eines neuen Textes)
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -17,7 +17,8 @@ let VCFG = { rules: [] };
 try { VCFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', 'versification.json'), 'utf8')); } catch { /* ohne Tabelle: alles hebräisch */ }
 const safe = s => String(s || '_').replace(/[\\:*?"<>|\u0000-\u001f\/]/g, '_').replace(/^\.+$/, '_').replace(/[. ]+$/, '').slice(0, 150) || '_';
 const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', 'manifest.json'), 'utf8')).items;
-const SKIP = new Set(['Legends of the Jews']); // hat schon eigene Verknüpfungen aus Ginzbergs Noten
+const SKIP = new Set(['Legends of the Jews']);
+const ONLY = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : null; // hat schon eigene Verknüpfungen aus Ginzbergs Noten
 
 // Kategorie, unter der eine Stelle im Verknüpfungs-Reiter erscheint
 const catOf = new Map();
@@ -62,7 +63,7 @@ let nRefs = 0, nConv = 0, nGuess = 0;
 const convBy = new Map(), convEx = [];
 const perBook = new Map();
 for (const e of man) {
-  if (!e.rel.startsWith('own/') || SKIP.has(e.title)) continue;
+  if (!e.rel.startsWith('own/') || SKIP.has(e.title) || (ONLY && e.title !== ONLY)) continue;
   let d;
   try { d = JSON.parse(fs.readFileSync(path.join(ROOT, 'bundled', e.rel), 'utf8')); } catch { continue; }
   // mehrteilige Werke (Objekt): Standardteil „“ unter dem Titel, weitere Teile als „Titel, Teil“ (z. B. „…, Preface“)

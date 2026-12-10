@@ -47,3 +47,17 @@ test('Jalkut Schimoni nach Remes, mit Prüfung des Remes-Bereichs; Blattangaben 
   assert.deepEqual(refs('Jalk. I, 195ᵃ'), []);               // Blatt und Spalte (Venedig 1566)
   assert.equal(A.linkMishna('<abbr>Jalk</abbr> Esth § 1049'), '<abbr>Jalk</abbr> <a class="dsrc" data-sref="Yalkut Shimoni on Nach 1049">Esth § 1049</a>');
 });
+
+test('Bacher, Agada der Tannaiten: Jeruschalmi nach Blatt, Sifrê nach §, Aboth di R. Nathan, Tosefta Kelim, Amoräer-Kürzel', () => {
+  assert.deepEqual(refs('j. Sota 19 a oben'), ['Jerusalem Talmud Sotah 3:4:6']);
+  assert.deepEqual(refs('j. Chag. 77 c'), ['Jerusalem Talmud Chagigah 2:1:10']);
+  assert.deepEqual(refs('j. Nedarim 5, 7 (39 b)'), ['Jerusalem Talmud Nedarim 5:7']);
+  assert.deepEqual(refs('b. Joma 66 b'), ['Yoma 66b']);
+  assert.deepEqual(refs('Sifrê zu Num. 11, 4 (§ 86 Anf.)'), ['Numbers 11:4', 'Sifrei Bamidbar 86']);
+  assert.deepEqual(refs('Sifrê zu Deut. § 203'), ['Sifrei Devarim 203']);
+  assert.deepEqual(refs('Aboth di R. Nathan c. 4'), ['Avot DeRabbi Natan 4']);
+  assert.deepEqual(refs('Aboth di R. Nathan, 2. Version, c. 4'), []);
+  assert.deepEqual(refs('Tos. Kelim I, 1, 6'), ['Tosefta Kelim Bava Kamma 1:6']);
+  assert.deepEqual(refs('s. Ag. d. pal. Am. II, 97, 5'), []);
+  assert.deepEqual(refs('Echa 3, 66'), ['Lamentations 3:66']);
+});

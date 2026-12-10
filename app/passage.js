@@ -6,10 +6,11 @@
   const Morph = typeof module !== 'undefined' && module.exports ? require('./morph') : window.Morph;
 
   // feste Reihenfolge der Fächer
-  const BOXES = ['stats', 'commentary', 'parallels', 'anet', 'inscr', 'legends', 'krauss', 'loew', 'rabbinic', 'halakhah', 'words', 'dicts', 'places', 'topics', 'mishtal', 'outline', 'notes', 'other'];
+  const BOXES = ['stats', 'commentary', 'parallels', 'anet', 'inscr', 'legends', 'bacher', 'krauss', 'loew', 'rabbinic', 'halakhah', 'words', 'dicts', 'places', 'topics', 'mishtal', 'outline', 'notes', 'other'];
   const LEG = 'Legends of the Jews';
   const KRAUSS = 'Talmudische Archäologie'; // Krauss: eigenes Fach wie Ginzbergs Legenden
   const LOEW = 'Flora der Juden'; // Löw: eigenes Fach wie Krauss
+  const BACHER = 'Agada der Tannaiten'; // Bacher: eigenes Fach wie Krauss
   const JOSEPHUS = ['The Antiquities of the Jews', 'The War of the Jews', 'Against Apion', 'The Life of Flavius Josephus'];
   const CAT = {
     parallels: new Set(['tanakh', 'parallelstellen', 'second temple', 'targum', 'apocrypha']),
@@ -27,6 +28,7 @@
     if (String(x.other).startsWith(LEG + ' ')) return 'legends';
     if (bookOf(x.other) === KRAUSS) return 'krauss';
     if (bookOf(x.other) === LOEW) return 'loew';
+    if (bookOf(x.other) === BACHER) return 'bacher';
     if (JOSEPHUS.includes(bookOf(x.other))) return 'parallels';
     if (CAT.parallels.has(cat)) return 'parallels';
     if (CAT.rabbinic.has(cat)) return 'rabbinic';
@@ -47,7 +49,7 @@
   // und auf die Fächer verteilen; dieselbe Zielstelle erscheint je Fach nur einmal.
   // all = true (ganzes Kapitel, v = null): auch die Kommentare zu den einzelnen Versen
   function classify(rows, v, all) {
-    const out = { commentary: [], parallels: [], legends: [], krauss: [], loew: [], rabbinic: [], halakhah: [], mishtal: [], other: [] };
+    const out = { commentary: [], parallels: [], legends: [], bacher: [], krauss: [], loew: [], rabbinic: [], halakhah: [], mishtal: [], other: [] };
     const seen = new Set();
     for (const x of rows || []) {
       if (!x || !x.other) continue;
@@ -183,6 +185,6 @@
     return { n, shown: BOXES.filter(b => n[b] > 0), total: BOXES.reduce((s, b) => s + n[b], 0) };
   }
 
-  const api = { isFunction:pos=>FUNC.test(pos||''), BOXES, KRAUSS, LOEW, stats, rabbinicGroup, RGROUPS, boxOf, sourceOf, classify, commentators, words, bare, outlineAt, spans, secNo, notesAt, placesAt, topicsAt, summary, bookOf };
+  const api = { isFunction:pos=>FUNC.test(pos||''), BOXES, KRAUSS, LOEW, BACHER, stats, rabbinicGroup, RGROUPS, boxOf, sourceOf, classify, commentators, words, bare, outlineAt, spans, secNo, notesAt, placesAt, topicsAt, summary, bookOf };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else window.Passage = api;
 })();

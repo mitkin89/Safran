@@ -28,7 +28,7 @@ const EN = {
   'Obadiah': 'obad obadiah ob obadja', 'Jonah': 'jonah jon jona', 'Micah': 'mic micah mi micha', 'Nahum': 'nah nahum', 'Habakkuk': 'hab habakkuk habakuk',
   'Zephaniah': 'zeph zephaniah zef zefanja', 'Haggai': 'hag haggai', 'Zechariah': 'zech zechariah sach sacharja', 'Malachi': 'mal malachi maleachi',
   'Psalms': 'ps psalm psalms psalmen pss', 'Proverbs': 'prov proverbs spr sprüche', 'Job': 'job hiob ijob hi', 'Song of Songs': 'song of songs|cant|hohelied|hld',
-  'Ruth': 'ruth rut', 'Lamentations': 'lam lamentations klgl klagelieder', 'Ecclesiastes': 'eccl ecclesiastes koh kohelet prediger qoh', 'Esther': 'esth esther est ester',
+  'Ruth': 'ruth rut', 'Lamentations': 'lam lamentations klgl klagelieder echa', 'Ecclesiastes': 'eccl ecclesiastes koh kohelet prediger qoh', 'Esther': 'esth esther est ester',
   'Daniel': 'dan daniel dn', 'Ezra': 'ezra esr esra', 'Nehemiah': 'neh nehemiah nehemia',
   'I Chronicles': '1 chron|1 chr|1 chronicles|i chron|i chronicles|1 chronik', 'II Chronicles': '2 chron|2 chr|2 chronicles|ii chron|ii chronicles|2 chronik'
 };
@@ -416,8 +416,48 @@ function jalkut(text, matches) {
     matches.push({ s: s0, e: e0, ref: `Yalkut Shimoni on ${part} ${num}`, book: 'Yalkut Shimoni on ' + part, nolast: true });
   }
 }
+// Jeruschalmi in älterer deutscher Schreibweise (Bacher, Agada der Tannaiten): „j. Sota 19 a“, „j. Chag. 77 c“ (Blatt und Spalte Krotoschin),
+// „j. Nedarim 5, 7“ (Kapitel, Halacha), „j. Berach. 4, 7 d“ (Kapitel, Blatt); Blatt -> Guggenheimer-Zählung über yerushalmi-pages.js
+const TRJ = { pea: 'Peah', peah: 'Peah', demai: 'Demai', kilajim: 'Kilayim', kil: 'Kilayim', schebiith: 'Sheviit', schebi: 'Sheviit', terumoth: 'Terumot', terum: 'Terumot', ter: 'Terumot',
+  maaseroth: 'Maasrot', maas: 'Maasrot', maasersch: 'Maaser Sheni', maaserscheni: 'Maaser Sheni', challa: 'Challah', orla: 'Orlah', bikkurim: 'Bikkurim', bikk: 'Bikkurim',
+  schekalim: 'Shekalim', schekal: 'Shekalim', schek: 'Shekalim', schebuoth: 'Shevuot', schebu: 'Shevuot', moedkatan: 'Moed Katan', moedkat: 'Moed Katan', mk: 'Moed Katan' };
+const YERG_RE = /(?<![\p{L}\d])j\.\s?((?:[A-ZÄÖÜ][a-zäöüâêôû]*\.?\s?){1,2}?)\s*(?:(\d{1,2})\s*,\s*(\d{1,2})(?![\d])(?=(?:\s*\(\s*(\d{1,2})\s*([a-d])\b)?)|(\d{1,2})\s?([a-d])(?:\s?([a-d]))?)(?![\p{L}\d])/gu;
+function yerGerman(text, matches) {
+  let m; YERG_RE.lastIndex = 0;
+  while ((m = YERG_RE.exec(text))) {
+    const key = nk(m[1]).replace(/[\s.]/g, ''), t = TRJ[key] || TRF[key]; if (!t || !YP || !YP[t]) continue;
+    let tail = '';
+    if (m[2]) { // Kapitel, Halacha (bei „4, 7 d“: Kapitel und Blatt)
+      const ch = +m[2], h = +m[3];
+      if (m[4] && m[5]) { const x = yerPage(t, +m[4], m[5], ch); tail = x && +x.split(':')[1] === h ? x : ch + ':' + h; }
+      else if (/^\s*[a-d](?![\p{L}])/u.test(text.slice(m.index + m[0].length))) { const x = yerPage(t, h, text.slice(m.index + m[0].length).trim()[0], ch); if (!x) continue; tail = x; } // „j. Berach. 4, 7 d“
+      else tail = ch + ':' + h;
+    } else { const v = YP[t][+m[6] + m[7]]; if (!v) continue; tail = v.split(' ')[0]; }
+    let e = m.index + m[0].length; const after = /^\s*[a-d](?![\p{L}])/u.exec(text.slice(e)); if (m[2] && !m[4] && after) e += after[0].length;
+    matches.push({ s: m.index, e, ref: `Jerusalem Talmud ${t} ${tail}`, book: 'Jerusalem Talmud ' + t, nolast: true });
+  }
+}
+// Sifrê nach Piska (Friedmann): „Sifrê zu Num. 11, 4 (§ 86“, „Sifrê zu Deut. § 203“; Aboth di R. Nathan nach Kapitel („c. 4“, nicht die 2. Version);
+// Tosefta Kelim mit Pforte: „Tos. Kelim I, 1, 6“ (Bava Kamma, Bava Metzia, Bava Batra)
+const SIFRE_RE = /(?<![\p{L}\d])Sifr[êe](?:<\/i>)?\s+(?:zu|z\.)\s+(Num(?:eri)?|Deut(?:eronomium)?)\.?(?:\s*,)?(?:\s*\d{1,2}(?:\s*,\s*\d{1,3})?)?\s*[(,]?\s*(§\s*)(\d{1,3})(?![\d])/gu;
+const ARN_RE = /(?<![\p{L}\d])(?:Aboth|Ab\.)\s+di\s+R\.\s*Nathan(?!,?\s*2\.)\s*,?\s*(?:c\.|Cap\.|Kap\.)\s*(\d{1,2})(?![\d])/gu;
+const TKEL_RE = /(?<![\p{L}\d])Tos\.\s*Kelim\s+(I{1,3})\s*,\s*(\d{1,2})\s*,\s*(\d{1,2})(?![\d])/gu;
+function bacherExtra(text, matches) {
+  let m; SIFRE_RE.lastIndex = 0;
+  while ((m = SIFRE_RE.exec(text))) {
+    const deut = /^D/.test(m[1]), n = +m[3]; if (!n || n > (deut ? 357 : 161)) continue;
+    const s = m.index + m[0].lastIndexOf(m[2]);
+    matches.push({ s, e: m.index + m[0].length, ref: `${deut ? 'Sifrei Devarim' : 'Sifrei Bamidbar'} ${n}`, book: deut ? 'Sifrei Devarim' : 'Sifrei Bamidbar', nolast: true });
+  }
+  ARN_RE.lastIndex = 0;
+  while ((m = ARN_RE.exec(text))) { const n = +m[1]; if (n && n <= 41) matches.push({ s: m.index, e: m.index + m[0].length, ref: `Avot DeRabbi Natan ${n}`, book: 'Avot DeRabbi Natan', nolast: true }); }
+  TKEL_RE.lastIndex = 0;
+  while ((m = TKEL_RE.exec(text))) { const g = ['Bava Kamma', 'Bava Metzia', 'Bava Batra'][m[1].length - 1]; matches.push({ s: m.index, e: m.index + m[0].length, ref: `Tosefta Kelim ${g} ${+m[2]}:${+m[3]}`, book: 'Tosefta Kelim ' + g, nolast: true }); }
+}
 function rabbinic(text, matches) {
   let m;
+  bacherExtra(text, matches);
+  yerGerman(text, matches);
   BAV_RE.lastIndex = 0;
   while ((m = BAV_RE.exec(text))) {
     const t = TRK[nk(m[1])]; if (!t || !t[1]) continue;
@@ -553,6 +593,8 @@ function targum(text, matches) {
     x.s -= m[0].length; x.tg = lab + ' · ' + x.ref; x.alt = x.ref; x.ref = t ? t + ' ' + v : x.ref; x.nolast = true;
   }
 }
+// „Ag. d. pal. Am. II, 97“ (Bacher, Agada der palästinensischen/babylonischen Amoräer) ist nicht Amos
+const AMOR = (text, m) => /^Am(?:or|m)?$/.test(m[1]) && /(?:pal|p|bab|b|palästinensischen|babylonischen|tann|Tann)\.?\s*(?:<\/?[a-z][^>]*>)?\s*$/.test(text.slice(Math.max(0, m.index - 30), m.index));
 function linkText(text, st) {
   const out = [];
   let i = 0;
@@ -562,6 +604,7 @@ function linkText(text, st) {
   while ((m = LAT_RE.exec(text))) {
     if (/^[a-zäöü]/.test(m[1])) continue; // „Ex. 24:10“, nicht „ex 24:10“ mitten im Satz
     if (m[1] === 'BAR') continue; // Biblical Archaeology Review, nicht Baruch
+    if (AMOR(text, m)) continue;
     const t = titleOf(m[1]); if (!t) continue;
     const ch = +m[2], v = +m[3]; if (!ch || !v || ch > 150) continue;
     matches.push({ s: m.index, e: m.index + m[0].length, ref: `${t} ${ch}:${v}` + (m[4] ? '-' + m[4] : ''), book: t, trad: TRAD_OF.get(norm(m[1]).replace(/\s/g, '')) });
@@ -573,6 +616,7 @@ function linkText(text, st) {
   ROM_RE.lastIndex = 0;
   while ((m = ROM_RE.exec(text))) {
     if (/^[a-zäöü]/.test(m[1])) continue;
+    if (AMOR(text, m)) continue;
     const t = titleOf(m[1]); if (!t) continue;
     if (!/^[IVXLC]+$/.test(m[2])) continue;
     if (/^[IVXLC]/.test(text.charAt(m.index + m[1].length))) continue; // „LVIII,1“ (Tafel) ist nicht „Lv III,1“
