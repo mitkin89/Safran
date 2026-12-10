@@ -3786,3 +3786,10 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #apBody .apPsRow { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; gap: 8px; align-items: baseline; margin: 2px 0; }
 #apBody .apSrcLine { font-size: 11px; margin: 6px 0 0; }
 #apBody .apThPick { margin: 0 0 4px; }
+/* Kategoriesuche: Unterkategorien, dann Wörter mit Anzahl, Stellen erst nach Wahl eines Wortes */
+#apBody .apThSubs, #apBody .apThWords { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+#apBody .apThSub { font: inherit; font-size: 12px; padding: 1px 9px; border-radius: 999px; }
+#apBody .apThSub[aria-pressed="true"], #apBody .apThWord[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+#apBody .apThMore { font: inherit; font-size: 12px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+#apBody .apThSel2 { margin: 8px 0 2px; }
+#apBody .apThHint { font-size: 12px; }

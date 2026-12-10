@@ -97,17 +97,17 @@ window.LibraryThings = (() => {
       const D = all[k]; if (!D) continue;
       const m = matcher(code), hit = new Set(D.codes.map((c, i) => m(c) ? i : -1).filter(i => i >= 0)); if (!hit.size) continue;
       for (const [chap, words] of Object.entries(D.ch)) for (const [vi, list] of Object.entries(words)) {
-        const c = list.slice(0, -1).find(i => hit.has(i)); if (c == null) continue;
-        const [verse, index] = vi.split(':').map(Number);
-        out.push({ book, chap: +chap, verse, index, strong: list[list.length - 1], code: D.codes[c] });
+        const cs = list.slice(0, -1).filter(i => hit.has(i)).map(i => D.codes[i]); if (!cs.length) continue;
+        const [verse, index] = vi.split(':').map(Number), strong = list[list.length - 1];
+        out.push({ book, chap: +chap, verse, index, strong, key: lemmaKey(strong), code: finest(cs) });
       }
     }
     return out.sort((a, b) => BOOKS.indexOf(a.book) - BOOKS.indexOf(b.book) || a.chap - b.chap || a.verse - b.verse || a.index - b.index);
   }
   // Wörter einer Kategorie in einem Kapitel (für die Markierung nach einem Sprung)
-  async function positions(book, chap, code) {
+  async function positions(book, chap, code, strong) { // mit strong: nur dieses Wort
     const D = await load(book); if (!D) return [];
-    const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i]))) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
+    const m = matcher(code), out = []; for (const [vi, list] of Object.entries(D.ch[String(chap)] || {})) if (list.slice(0, -1).some(i => m(D.codes[i])) && (!strong || list[list.length - 1] === strong)) { const [v, i] = vi.split(':').map(Number); out.push([v, i, 'n']); }
     return out;
   }
   const codes = () => Object.keys(window.SDBH_LABELS || DE).filter(c => !isPeople(c) && !['001', '001001', '003', '003001'].includes(c));
