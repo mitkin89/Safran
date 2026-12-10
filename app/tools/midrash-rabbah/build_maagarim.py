@@ -153,6 +153,45 @@ def spelling_matches(local, source, source_keys, exact):
     return result
 
 
+def gap_rule(pointed, source_form, analyses):
+    """Classify a single surrounded word, keeping suffix differences as parallel readings."""
+    word = key(pointed)
+    if not source_form or not all(a[1] and a[2] and str(a[2]) != '0' for a in analyses):
+        return None
+    heads = {key(a[1].split()[0].rstrip(',')) for a in analyses}
+    if {word, source_form} == {'בו', 'בה'} and heads == {'ב'}:
+        return 'pronoun'
+    if (word[:-1] == source_form[:-1] and len(word) >= 3
+            and {word[-1], source_form[-1]} == {'א', 'ה'} and heads == {word}):
+        return 'final-letter'
+    if (word[:-2] == source_form[:-2] and len(word) >= 4
+            and {word[-2:], source_form[-2:]} == {'ים', 'ין'}
+            and re.search(r'ִי[םן]$', unicodedata.normalize('NFD', pointed))
+            and (all('בינוני' in a[1] for a in analyses) or heads == {word[:-2]})):
+        return 'plural'
+    if (word == 'ו' + source_form and len(source_form) >= 2
+            and pointed.startswith(('וְ', 'וּ')) and all(not h.startswith('ו') for h in heads)):
+        return 'sefaria-conjunction'
+    if source_form == 'ו' + word and len(word) >= 2 and heads == {word} and not word.startswith('ו'):
+        return 'academy-conjunction'
+    return None
+
+
+def gap_proposals(local, source, source_keys, aligned):
+    anchors = sorted(aligned)
+    for left, right in zip(anchors, anchors[1:]):
+        if right != left + 2 or aligned[right] != aligned[left] + 2:
+            continue
+        i, j = left + 1, aligned[left] + 1
+        mm, pos, _, analyses = source[j]
+        if (local[left][0] != local[right][0] or source[j - 1][:2] != (mm, pos - 1)
+                or source[j + 1][:2] != (mm, pos + 1)):
+            continue
+        rule = gap_rule(local[i][4], source_keys[j], analyses)
+        if rule:
+            yield i, j, rule
+
+
 def build(name, sefaria, cache, out):
     title = name + ' Rabbah'
     doc = json.loads((sefaria / (title + '.json')).read_text())
@@ -161,7 +200,8 @@ def build(name, sefaria, cache, out):
             'units': {}, 'passages': [], 'readings': []}
     target = []
     for path, text in units(doc['text']):
-        tokens = [key(w) for w in words(text)]
+        forms = words(text)
+        tokens = [key(w) for w in forms]
         if not tokens:
             continue
         address = compact(path)
@@ -169,12 +209,13 @@ def build(name, sefaria, cache, out):
         chapter = next((p + 1 for p in path if isinstance(p, int)), 0)
         if path[0] == 'Petichta':
             chapter = 0
-        target.extend((address, n, chapter, w) for n, w in enumerate(tokens))
+        target.extend((address, n, chapter, token, forms[n]) for n, token in enumerate(tokens))
     passages, readings = {}, {}
     assigned = set()
     additions = []
+    gap_additions = []
 
-    def store(address, n, token, work, mm, position, wid, analyses, suggested):
+    def store(address, n, token, work, mm, position, wid, analyses, suggested, rule=None):
         if (address, n) in assigned:
             return
         assigned.add((address, n))
@@ -182,6 +223,8 @@ def build(name, sefaria, cache, out):
         reading = (token, tuple((a[1], a[2]) for a in analyses))
         if suggested:
             reading += (analyses[0][0],)
+        if rule:
+            reading += (rule,)
         if passage not in passages:
             passages[passage] = len(passages)
         if reading not in readings:
@@ -205,15 +248,22 @@ def build(name, sefaria, cache, out):
                 mm, position, wid, analyses = source[j]
                 if not all(a[1] and a[2] and str(a[2]) != '0' for a in analyses):
                     continue
-                address, n, _, token = local[i]
+                address, n, _, token, _ = local[i]
                 if suggested:
                     additions.append((address, n, token, work, mm, position, wid, analyses))
                 else:
                     store(address, n, token, work, mm, position, wid, analyses, False)
 
+        for i, j, rule in gap_proposals(local, source, source_keys, matched | relaxed):
+            address, n, _, token, _ = local[i]
+            mm, position, wid, analyses = source[j]
+            gap_additions.append((address, n, token, work, mm, position, wid, analyses, True, rule))
+
     # Also prefer exact evidence from a supplement over a spelling proposal from the main work.
     for row in additions:
         store(*row, True)
+    for row in gap_additions:
+        store(*row)
     for _, _, rows in book['units'].values():
         rows.sort(key=lambda row: row[0])
     book['passages'] = list(passages)

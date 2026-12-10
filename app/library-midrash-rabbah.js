@@ -4,6 +4,12 @@ window.MidrashRabbah = (() => {
     'Ruth', 'Esther', 'Kohelet', 'Eikhah'].map(name => name + ' Rabbah'));
   const pending = new Map(), editions = new WeakMap();
   let popup;
+  const gapNotes = {
+    plural: 'Zuordnungsvorschlag: Die Pluralendungen ־ים und ־ין wechseln an dieser Stelle.',
+    'final-letter': 'Zuordnungsvorschlag: Die Schreibweisen enden auf א und ה. Der Wörterbucheintrag bei Ma’agarim nennt die Sefaria-Form.',
+    'sefaria-conjunction': 'Zuordnungsvorschlag: Sefaria hat hier ein zusätzliches ו („und“).',
+    'academy-conjunction': 'Zuordnungsvorschlag: Ma’agarim hat hier ein zusätzliches ו („und“).'
+  };
   async function load(doc, lazy) {
     const title = doc.entry?.title;
     if (doc.entry?.kind !== 'he' || !titles.has(title) || !doc.textHash || editions.has(doc)) return;
@@ -34,13 +40,19 @@ window.MidrashRabbah = (() => {
       const [work, mm] = book.passages[passage];
       dialog.append(el('h3', 'Ma’agarim · ' + book.title));
       const list = el('ul', '');
-      const [, analyses, sourceForm] = book.readings[reading];
+      const [targetForm, analyses, sourceForm, rule] = book.readings[reading];
       if (sourceForm) {
         const form = el('bdi', sourceForm);
         form.dir = 'rtl';
         const line = el('p', 'Wortform bei Ma’agarim: ');
         line.append(form);
         dialog.append(line);
+      }
+      if (rule === 'pronoun') {
+        dialog.append(el('h3', 'Abweichende Lesart'), el('p', targetForm === 'בו'
+          ? 'Sefaria: „in ihm“ (בו). Ma’agarim: „in ihr“ (בה).'
+          : 'Sefaria: „in ihr“ (בה). Ma’agarim: „in ihm“ (בו).'),
+          el('p', 'Wörterbucheintrag zur Ma’agarim-Lesart'));
       }
       for (const [label] of analyses) {
         const item = el('li', label);
@@ -58,7 +70,7 @@ window.MidrashRabbah = (() => {
       };
       const status = sourceForm ? 'Zuordnungsvorschlag aus dem Vergleich der Schreibweisen im Kontext.'
         : 'Maschinell anhand des Wortlauts und Kontexts zugeordnet.';
-      dialog.append(list, el('p', status), link);
+      dialog.append(list, el('p', rule === 'pronoun' ? 'Parallelstelle maschinell anhand der Nachbarwörter vorgeschlagen.' : gapNotes[rule] || status), link);
     } else {
       dialog.append(el('p', 'Für dieses Wort ist die Zuordnung zu einem Ma’agarim-Lemma offen.'));
     }
@@ -109,7 +121,9 @@ window.MidrashRabbah = (() => {
         button.setAttribute('aria-haspopup', 'dialog');
         const record = evidence.get(i);
         button.title = record ? 'Ma’agarim-Wortbeleg' : 'Lemmazuordnung offen';
-        if (record && book.readings[record[1]][2]) button.title = 'Ma’agarim-Zuordnungsvorschlag';
+        if (record && book.readings[record[1]][2]) {
+          button.title = book.readings[record[1]][3] === 'pronoun' ? 'Ma’agarim-Lesart' : 'Ma’agarim-Zuordnungsvorschlag';
+        }
         button.onclick = event => {
           if (String(window.getSelection()).trim()) return;
           event.stopPropagation();

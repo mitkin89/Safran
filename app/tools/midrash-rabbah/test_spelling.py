@@ -1,6 +1,6 @@
 import unittest
 
-from build_maagarim import same_spelling_or_variant, spelling_matches
+from build_maagarim import gap_rule, same_spelling_or_variant, spelling_matches
 
 
 class SpellingAlignment(unittest.TestCase):
@@ -11,6 +11,16 @@ class SpellingAlignment(unittest.TestCase):
     def test_only_one_internal_letter(self):
         for other in ['ופדגוג', 'פדגוגי', 'פידגיוג', 'פתגוג']:
             self.assertFalse(same_spelling_or_variant('פדגוג', other))
+
+    def test_gap_requires_lexical_support(self):
+        for pointed, surface, label in [
+            ('שֶׁמָּא', 'שמה', 'שָׁם'),
+            ('בּוֹ', 'בה', 'בוא'),
+            ('וָרָד', 'רד', 'ירד'),
+            ('יָמִין', 'ימים', 'יָמִין'),
+        ]:
+            with self.subTest(pointed=pointed):
+                self.assertIsNone(gap_rule(pointed, surface, [(surface, label, '1')]))
 
     def test_single_variant_between_exact_neighbors(self):
         self.assertEqual(self.matches(['אמון', 'פדגוג', 'הוא'], ['אמון', 'פידגוג', 'הוא'],

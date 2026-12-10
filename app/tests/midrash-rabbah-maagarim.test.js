@@ -50,3 +50,21 @@ test('the two spellings of pedagogue in Bereshit Rabbah 1:1 link to distinct Aca
     assert.equal(sourcePos, pos);
   }
 });
+
+test('anchored variants retain the Academy form, position and kind of comparison', () => {
+  const cases = [
+    ['vayikra', '[0,7]', 93, 'יודעים', 'יודעין', 'plural', '000001008020 00', 43],
+    ['vayikra', '[0,3]', 226, 'שמא', 'שמה', 'final-letter', '000001004040 00', 35],
+    ['kohelet', '[0,0,0]', 160, 'וקראו', 'קראו', 'sefaria-conjunction', '001001001040 00', 20],
+    ['kohelet', '[0,1,0]', 45, 'בו', 'בה', 'pronoun', '001002001020 00', 20]
+  ];
+  for (const [file, ref, index, target, source, kind, mm, pos] of cases) {
+    const window = {};
+    vm.runInNewContext(fs.readFileSync(path.join(dir, file + '.js'), 'utf8'), {window});
+    const [book] = Object.values(window.MIDRASH_RABBAH_BOOKS);
+    const [, reading, passage, sourcePos] = book.units[ref][2].find(row => row[0] === index);
+    const [surface, , sourceForm, rule] = book.readings[reading];
+    assert.deepEqual([surface, sourceForm, rule, book.passages[passage][1], sourcePos],
+      [target, source, kind, mm, pos]);
+  }
+});
