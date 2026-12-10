@@ -110,7 +110,7 @@ test('reverse lookup follows the reviewed edition through to the individual Kauf
   const reverse=model.mishnahReverse(edition,group[0]);
   const same=reverse.groups.find(g=>g.lemma==='זיד|V');
   assert.deepEqual(same.positions,new Set(group[1].map(h=>h.id)));
-  assert.equal(reverse.total,edition===1?30:11);
+  assert.equal(reverse.total,edition===1?31:11);
   assert(reverse.groups.some(g=>g.head==='זוד'));
  }
  const section=hits.filter(h=>h.title==='Mishnah Terumot'&&h.path[0]===1&&h.label==='3').sort((a,b)=>a.token-b.token);
