@@ -50,15 +50,22 @@ window.LibraryPersons = (() => {
     const all = (window.PERSONS_DAHPN || {})[i] || [], k = he ? cons(he) : '', pick = all.filter(x => x[3] === k);
     const seen = new Set(); return (pick.length ? pick : all).filter(x => !seen.has(x[0]) && seen.add(x[0]));
   }
+  // deutsche Glosse als Name nur, wenn sie zum TIPNR-Namen passt (gleicher Anlaut-Typ, nicht nur verlängert: „Dan“ ≠ „Daniel“, „Ohel“ ≠ „Zelt“)
+  const ANL = c => /[AEIOUÄÖÜJYH]/.test(c) ? 'V' : /[KCQ]/.test(c) ? 'K' : /[SZTX]/.test(c) ? 'S' : /[VWFP]/.test(c) ? 'F' : c;
+  const deOk = (de, en) => !!de && ANL(de[0].toUpperCase()) === ANL(en[0].toUpperCase()) && !(de.toLowerCase().startsWith(en.toLowerCase()) && de.length > en.length + 2);
+  const cleanGloss = g => String(g || '').replace(/\.\s+(Vergleiche|Siehe auch|Compare|See also)\b.*$/, '').trim();
   const FLAG = { a: 'Vorfahr', d: 'Stammvater', f: 'Gründer', '?': 'unsicher' };
   function section(lemma, place, { esc, jumpTo, books, filter }) {
     return load().then(T => {
       if (!T) return null;
       const list = personsFor(T, lemma, place); if (!list.length) return null;
       const R = personRefs(T), t = s => I18N.t(s);
-      const name = i => { const f = T.p[i][0][0]; return { he: f[0], en: f[1], key: lemmaKey(f[2], f[0], f[3]) }; };
+      // Namen deutsch (OSHB-Glosse ohne „Vergleiche …“), sonst englisch (TIPNR); das Hebräische steht im Tooltip
+      const name = i => { const f = T.p[i][0][0], key = lemmaKey(f[2], f[0], f[3]), l = key && (window.OSHB_LEMMAS || {})[key];
+        const de = I18N.lang === 'de' && l && /^[A-ZÄÖÜ]/.test(l[2] || '') ? cleanGloss(l[2]) : '';
+        return { he: f[0], en: f[1], show: deOk(de, f[1]) ? de : f[1], key }; };
       const rel = x => { const i = Array.isArray(x) ? x[0] : x, flag = Array.isArray(x) ? x[1] : '', n = name(i);
-        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc(n.en)}"><bdi lang="he" dir="rtl">${esc(n.he)}</bdi> <small>${esc(n.en)}</small>${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
+        return `<button type="button" class="psRel${n.key ? ' wcHL' : ''}"${n.key ? ` data-hl="${esc(n.key)}"` : ''} title="${esc(n.he + ' · ' + n.en)}">${esc(n.show)}${flag ? ` <small class="muted">(${esc(t(FLAG[flag] || flag))})</small>` : ''}</button>`; };
       const row = (label, xs) => xs.length ? `<div class="psRow"><span class="muted">${esc(t(label))}</span> ${xs.map(rel).join(' ')}</div>` : '';
       const bookName = b => I18N.lang === 'de' ? String(window.Refs?.deNames?.(b) || b).split(' / ')[0] : b;
       // Stellen je Namensform (Jakob / Israel …), nach Buch und Kapitel; Verse, die nur DAHPN diesem Träger zuschreibt, markiert
@@ -78,61 +85,68 @@ window.LibraryPersons = (() => {
       const refsHtml = (i, sel) => {
         const F = formsOf(i); if (!F.length) return '';
         const k = Math.max(0, F.findIndex(g => g.f[2] === sel)), dl = labels(i)[0]?.[0], who = F[k].f[1] + (dl ? ' (' + dl + ')' : '');
-        const chip = (g, j) => { const n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> ${esc(g.f[1])} <small>${g.refs.length}</small>`;
-          if (j === k) return `<button type="button" class="psForm psFilter psOn" data-ps-i="${i}" data-ps-label="${esc(who)}" aria-pressed="false" title="${esc(t('Zeigt in der Verteilung nur die Stellen dieser Person'))}">${n}</button>`;
-          const key = lemmaKey(g.f[2], g.f[0], g.f[3]);
-          return key ? `<button type="button" class="psForm wcHL" data-hl="${esc(key)}" title="${esc(t('Wortkarte'))}">${n}</button>` : `<span class="psForm">${n}</span>`; };
+        // eigener Knopf: Verteilung nur für diese Person; andere Namensformen als Zeile „auch: …“ (Klick öffnet ihre Wortkarte)
+        const own = `<button type="button" class="psForm psFilter psOn" data-ps-i="${i}" data-ps-label="${esc(who)}" aria-pressed="false" title="${esc(t('Zeigt in der Verteilung nur die Stellen dieser Person'))}">${esc(t('Nur Stellen dieser Person'))} <small>${F[k].refs.length}</small></button>`;
+        const others = F.filter((_, j) => j !== k).map(g => { const key = lemmaKey(g.f[2], g.f[0], g.f[3]), n = `<bdi lang="he" dir="rtl">${esc(g.f[0])}</bdi> <small class="muted">(${g.refs.length})</small>`;
+          return key ? `<button type="button" class="psAlt wcHL" data-hl="${esc(key)}" title="${esc(g.f[1] + ' · ' + t('Wortkarte'))}">${n}</button>` : `<span class="psAlt" title="${esc(g.f[1])}">${n}</span>`; });
         const outside = (books ? F[k].refs.filter(r => !books.has(r.replace(/ \d+:\d+$/, ''))) : []);
         const extra = outside.length ? `<div class="psOut muted">${esc(t('außerdem'))} ${outside.map(r => { const m = /^(.*) (\d+):(\d+)$/.exec(r); return m ? `<a href="#" data-ps-ref="${esc(r)}">${esc(bookName(m[1]) + ' ' + m[2] + (I18N.lang === 'de' ? ',' : ':') + m[3])}</a>` : ''; }).join(' · ')}</div>` : '';
-        return `<div class="psRefs"><div class="psForms">${F.map(chip).join('')}</div>${extra}</div>`;
+        return `<div class="psRefs"><div class="psForms">${own}${others.length ? `<span class="muted">${esc(t('auch:'))}</span> ${others.join('<span class="psSep">·</span>')}` : ''}</div>${extra}</div>`;
       };
       const filterRefs = i => { const F = formsOf(i); return new Set(F.flatMap(g => g.refs)); };
       // Stammbaum, zeilenweise: Eltern (jeweils mit deren Eltern), Geschwister, die Person, dann je Partner die gemeinsamen Kinder
       // (wie in den Daten der Kinder angegeben), zuletzt Kinder ohne genannten anderen Elternteil; jeder Name öffnet seine Wortkarte
       const idx = x => Array.isArray(x) ? x[0] : x;
+      const list6 = (xs, n = 6) => xs.length <= n ? xs.map(rel).join('<span class="psSep">·</span>')
+        : xs.slice(0, n).map(rel).join('<span class="psSep">·</span>') + ` <button type="button" class="psMore">${esc(I18N.t('+{} weitere', xs.length - n))}</button><span class="psRest" hidden><span class="psSep">·</span>${xs.slice(n).map(rel).join('<span class="psSep">·</span>')}</span>`;
       const tree = i => {
         const p = T.p[i];
         if (!p[2].length && !p[3].length && !p[4].length && !p[5].length) return '';
-        const row = (label, html, cls = '') => `<div class="psFRow${cls}"><span class="psFKey muted">${esc(t(label))}</span><div class="psFVal">${html}</div></div>`;
-        const nameOf = j => name(j).en;
-        // Eltern, darunter klein deren Eltern
+        const row = (label, html) => `<div class="psFRow"><span class="psFKey muted">${esc(t(label))}</span><div class="psFVal">${html}</div></div>`;
+        // Eltern, dahinter in Klammern deren Eltern: „Israel (← Isaak, Rebekka) · Rahel (← Laban)“
         const pars = p[2].map(x => { const gp = T.p[idx(x)][2];
-          return `<div class="psFPair">${rel(x)}${gp.length ? `<span class="psFUp" title="${esc(I18N.t('Eltern von {}', nameOf(idx(x))))}"><span class="muted">←</span> ${gp.map(rel).join('')}</span>` : ''}</div>`; }).join('');
-        const f = p[0].find(x => x[2] === num(lemma)) || p[0][0]; // die Namensform des angeklickten Wortes (Jakob, nicht Israel)
-        const me = `<span class="psMe"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small></span>`;
-        // Kinder nach dem anderen Elternteil gruppieren; Reihenfolge der Gruppen nach dem ersten Kind
+          return `<span class="psFPair">${rel(x)}${gp.length ? ` <span class="psFUp muted" title="${esc(I18N.t('Eltern von {}', name(idx(x)).show))}">(← ${gp.map(rel).join(', ')})</span>` : ''}</span>`; }).join('<span class="psSep">·</span>');
+        // Kinder nach dem anderen Elternteil gruppieren (wie in den Daten der Kinder); Partner ohne gemeinsame Kinder ans Ende
         const groups = new Map(), partners = p[4].map(idx);
         for (const c of p[5]) {
           const other = T.p[idx(c)][2].map(idx).find(j => j !== i);
           const k = other == null ? -1 : other; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c);
         }
-        const kids = xs => xs.length ? `<span class="psFKids"><span class="muted">→</span> ${xs.map(rel).join('')}</span>` : '';
         const order = [...groups.keys()].filter(k => k !== -1);
-        for (const j of partners) if (!groups.has(j)) order.push(j); // Partner ohne gemeinsame Kinder ans Ende
-        const couples = order.map(j => `<div class="psFPair psFCpl">${rel(p[4].find(x => idx(x) === j) ?? j)}${kids(groups.get(j) || [])}</div>`).join('');
+        for (const j of partners) if (!groups.has(j)) order.push(j);
+        const couples = order.map(j => `<div class="psFCpl">${rel(p[4].find(x => idx(x) === j) ?? j)}${(groups.get(j) || []).length ? ` <span class="muted">→</span> ${groups.get(j).map(rel).join('<span class="psSep">·</span>')}` : ''}</div>`).join('');
         const rest = groups.get(-1) || [];
         return `<div class="psFam">`
-          + (p[2].length ? row('Eltern', pars, ' psFDown') : '')
-          + (p[3].length ? row('Geschwister', p[3].map(rel).join('')) : '')
-          + `<div class="psFRow psFMe"><span class="psFKey"></span><div class="psFVal">${me}</div></div>`
-          + (couples ? row(p[1] === 'F' ? 'Partner und Kinder' : 'Frauen und Kinder', couples, ' psFDown') : '')
-          + (rest.length ? row(couples ? 'weitere Kinder' : 'Kinder', `<div class="psFPair">${rest.map(rel).join('')}</div>`, ' psFDown') : '')
+          + (p[2].length ? row('Eltern', pars) : '')
+          + (p[3].length ? row('Geschwister', list6(p[3])) : '')
+          + (couples ? row(p[1] === 'F' ? 'Partner und Kinder' : 'Frauen und Kinder', couples) : '')
+          + (rest.length ? row(couples ? 'weitere Kinder' : 'Kinder', list6(rest, 8)) : '')
           + '</div>';
       };
+      // Kennzeichnungen (DAHPN): die zur angeklickten Namensform; genealogische zuerst, poetische/umschreibende („po. …“) zuletzt
+      const GEN = /\b(Sohn|Tochter|Frau|Mann|Vater|Mutter|Bruder|Schwester|Enkel|Nachfahre|Nachkomme|Vorfahre|Großvater|Ahn)/;
+      const kennz = (i, he) => labels(i, he).slice().sort((a, b) => (GEN.test(b[0]) - GEN.test(a[0])) || (/^[a-zäöü]/.test(a[0]) - /^[a-zäöü]/.test(b[0])));
+      const kz = ([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`;
+      const verses = n => esc(I18N.t(n === 1 ? '1 Vers' : '{} Verse', n));
       const person = ({ i, here }, k) => {
-        const p = T.p[i], refs = R.get(i) || [], sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
-        const forms = p[0].map(f => `<bdi lang="he" dir="rtl">${esc(f[0])}</bdi> <small>${esc(f[1])}</small>`).join(' · ');
-        const open = here || (k === 0 && list.length === 1);
-        const dahpn = labels(i); // [[Kennzeichnung, Artikel-ID, Nummer, Name], …]
-        const who = dahpn.length ? `<div class="psWho">${dahpn.map(([label, id]) => `${esc(label)}${id ? ` <a class="dahpnSrc" href="#" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}`).join(' · ')}</div>` : '';
-        return `<details class="psPerson"${open ? ' open' : ''}><summary>${sex ? `<span class="psSex">${sex}</span> ` : ''}${forms}${here ? ` <b class="psHere">${esc(t('an dieser Stelle'))}</b>` : ''} <small class="muted">${esc(I18N.t(refs.length === 1 ? '1 Stelle' : '{} Stellen', refs.length))}</small>${who}</summary>`
-          + tree(i)
-          + refsHtml(i, num(lemma)) + '</details>';
+        const p = T.p[i], refs = R.get(i) || [], f = p[0].find(x => x[2] === num(lemma)) || p[0][0], ks = kennz(i, f[0]);
+        const fk = lemmaKey(f[2], f[0], f[3]), fl = fk && (window.OSHB_LEMMAS || {})[fk], fde = I18N.lang === 'de' && fl ? cleanGloss(fl[2]) : '';
+        const nm = { ...name(i), show: deOk(fde, f[1]) ? fde : f[1] }, sex = p[1] === 'F' ? '♀' : p[1] === 'M' ? '♂' : '';
+        if (k > 0) // weitere Namensträger: eine Zeile – Kennzeichnung (oder Name), rechts die Zahl der Verse
+          return `<details class="psPerson psOther"><summary><span class="psTitle">${ks.length ? kz(ks[0]) : `${esc(nm.show)} <bdi lang="he" dir="rtl" class="muted">${esc(f[0])}</bdi>`}</span><span class="psN muted">${verses(refs.length)}</span></summary>`
+            + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${refsHtml(i, num(lemma))}</div></details>`;
+        // die gemeinte Person (an dieser Stelle, sonst die häufigste): Karte mit Akzent
+        return `<details class="psPerson psMain" open><summary><span class="psTitle"><span class="psMe" title="${esc(f[0] + ' · ' + f[1])}">${sex ? `<span class="psSex">${sex}</span> ` : ''}${esc(nm.show)} <small>${esc(f[1] !== nm.show ? f[1] : '')}</small></span>${ks.length ? `<span class="psKz">${kz(ks[0])}</span>` : ''}</span>`
+          + `<span class="psN">${here ? `<b class="psHere">${esc(t('an dieser Stelle'))}</b> ` : ''}<span class="muted">${verses(refs.length)}</span></span></summary>`
+          + `<div class="psBody">${ks.length > 1 ? `<div class="psAlso muted">${esc(t('auch:'))} ${ks.slice(1).map(kz).join(' · ')}</div>` : ''}${tree(i)}${refsHtml(i, num(lemma))}</div></details>`;
       };
       const sec = document.createElement('section'); sec.className = 'wcSec psSec';
-      sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Personen dieses Namens'))}${list.length > 1 ? ` <small>(${list.length})</small>` : ''} <small>STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>` + list.slice(0, 40).map(person).join('');
+      const ps = list.slice(0, 40).map(person);
+      sec.innerHTML = `<h4>${esc(t(list.length === 1 ? 'Person' : 'Wer ist gemeint?'))}${list.length > 1 ? ` <small>${esc(I18N.t('{} Personen dieses Namens', list.length))}</small>` : ''}<span class="wcSrc">STEPBible TIPNR · <a class="dahpnSrc" href="#" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>`
+        + ps[0] + (ps.length > 1 ? `<div class="psOthersH muted">${esc(t('Weitere Namensträger'))}</div>` + ps.slice(1).join('') : '');
       sec.addEventListener('click', e => {
         const a = e.target.closest('[data-ps-ref]'); if (a) { e.preventDefault(); jumpTo(a.dataset.psRef); return; }
+        const mo = e.target.closest('.psMore'); if (mo) { mo.hidden = true; mo.nextElementSibling.hidden = false; return; }
         const fb = e.target.closest('.psFilter'); if (fb && filter) { const on = fb.getAttribute('aria-pressed') !== 'true';
           sec.querySelectorAll('.psFilter').forEach(x => x.setAttribute('aria-pressed', String(on && x === fb)));
           filter(on ? filterRefs(+fb.dataset.psI) : null, fb.dataset.psLabel); return; }
@@ -142,6 +156,6 @@ window.LibraryPersons = (() => {
     });
   }
   const refs = i => (window.TIPNR ? personRefs(window.TIPNR).get(i) : null) || [];
-  return { load, personsFor, lemmaKey, labels, refs, section };
+  return { load, personsFor, lemmaKey, labels, refs, section, cleanGloss };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;

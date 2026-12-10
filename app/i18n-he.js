@@ -290,6 +290,7 @@ window.I18N_HE = {
 "Lädt …": "טוען …",
 "Zu diesem Wort sind keine Formen verzeichnet.": "לא נמצאו צורות למילה זו.",
 "{} Belege im Tanach · {} verschiedene Formen · Strong {}": "{} מופעים בתנ״ך · {} צורות שונות · Strong {}",
+"{} Belege im Tanach · Strong {}": "{} מופעים בתנ״ך · Strong {}",
 "alle {} Verse zeigen": "הצגת כל {} הפסוקים",
 "{}× in {} Versen": "{}× ב־{} פסוקים",
 "Nur im Tanach belegte Formen (Westminster Leningrad Codex, OSHB), ohne Akzente; die Zahl nennt die Häufigkeit. Vorsilben wie ו, ב, כ, ל, מ, ש sind abgetrennt, wo das Wort dann für sich lesbar bleibt; Artikel, wajjiqtol/wᵉqatal und Infinitiv mit Präposition stehen wie belegt, ebenso das Perfekt mit ו, das die OSHB nicht als wᵉqatal bestimmt (Unterzeile „mit ו“). Unvokalisierte Ketiv-Formen fehlen.": "רק צורות המתועדות בתנ״ך (כתר לנינגרד, OSHB), ללא טעמים; המספר מציין את השכיחות. אותיות השימוש ו, ב, כ, ל, מ, ש הוסרו כשהמילה נשארת קריאה בפני עצמה; ה״א הידיעה, ויקטול/וקטל ומקור עם מילת יחס מוצגים כפי שהם, וכן עבר עם ו שה־OSHB אינו מנתח כ״וקטל״ (שורת משנה „עם ו“). צורות כתיב לא מנוקדות אינן מוצגות.",

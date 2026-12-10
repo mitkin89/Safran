@@ -144,16 +144,16 @@ function create(host) {
     let D, C = null; try { [D, C] = await Promise.all([loadD(), loadC().catch(() => null)]); } catch { return null; }
     const es = D?.b[dkey(cons(lemmaHead))]; if (!es || !es.length) return null;
     const sec = document.createElement('section'); sec.className = 'wcSec dahpnSec';
-    const row = (lab, v) => v ? `<span><small class="muted">${esc(t(lab))}</small> ${v}</span>` : '';
-    sec.innerHTML = `<h4>${esc(t('Namensdeutung'))} <small><a class="dahpnSrc" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></small></h4>`
+    // Kopfzeile: Form, Umschrift, Übersetzung; darunter ein zweispaltiges Raster (Bezeichnung | Wert); Belegzahl nur im Tooltip des ↗
+    const cell = (lab, v) => v ? `<span class="muted">${esc(t(lab))}</span><span>${v}</span>` : '';
+    sec.innerHTML = `<h4>${esc(t('Namensdeutung'))}<span class="wcSrc"><a class="dahpnSrc" data-url="https://www.dahpn.gwi.uni-muenchen.de/" title="${esc(t('Datenbank „Althebräische Personennamen“ (LMU München), CC BY-SA 4.0'))}">DAHPN</a></span></h4>`
       + es.map(([form, tr, ue, sem, str, bas, wur, wkl, lxx, vg, dist, sex, id]) => `<div class="dahpnE">`
-        + `<div><span dir="rtl" lang="he">${esc(form)}</span>${tr ? ` <i>${esc(tr)}</i>` : ''}${ue ? ` · <b>„${esc(ue)}“</b>` : ''}${id ? ` <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN'))}">↗</a>` : ''}</div>`
-        + `<div class="dahpnRow">${[row('Bedeutungsfeld', esc(sem)), row('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), row('Basis', esc(bas)), row('Wurzel', esc([wur, wkl].filter(Boolean).join(', ')))].filter(Boolean).join(' · ')}</div>`
-        + ((lxx || vg) ? `<div class="dahpnRow">${[row('LXX', esc(lxx)), row('Vulgata', esc(vg))].filter(Boolean).join(' · ')}</div>` : '')
-        + (dist ? `<div class="dahpnRow muted">${esc(dist.split(':')[0])}</div>` : '') // die Belege selbst stehen bei der Person (Stellenliste)
-        + (C?.b?.[id] ? `<details class="dahpnKom"${es.length === 1 ? ' open' : ''}><summary>${esc(t('Begründung der Deutung'))}</summary><div class="dahpnKomT">${link(C.b[id])}</div></details>` : '')
+        + `<div class="dahpnHead"><span dir="rtl" lang="he">${esc(form)}</span>${tr ? ` <i>${esc(tr)}</i>` : ''}${ue ? ` · <b>„${esc(ue)}“</b>` : ''}${id ? ` <a class="dahpnSrc" data-url="${esc(DURL(id))}" title="${esc(t('Artikel bei DAHPN') + (dist ? ' · ' + dist.split(':')[0] : ''))}">↗</a>` : ''}</div>`
+        + `<div class="dahpnGrid">${[cell('Bedeutungsfeld', esc(sem)), cell('Bau', esc([str, sex === 'f' ? t('weiblich') : ''].filter(Boolean).join(', '))), cell('Basis', esc(bas)), cell('Wurzel', esc([wur, wkl].filter(Boolean).join(', '))), cell('LXX', esc(lxx)), cell('Vulgata', esc(vg))].join('')}</div>`
+        + (C?.b?.[id] ? `<details class="dahpnKom"><summary>${esc(t('Begründung der Deutung'))}</summary><div class="dahpnKomT">${link(C.b[id])}</div></details>` : '')
         + `</div>`).join('')
       + `<p class="muted onomaNote">${esc(t('Quelle: DAHPN (LMU München), CC BY-SA 4.0'))}</p>`;
+    const ue0 = es.find(e => e[2]); if (ue0) { sec.dataset.meaning = ue0[2]; sec.dataset.he = ue0[0]; }
     sec.querySelectorAll('.dahpnSrc').forEach(a => a.addEventListener('click', e => { e.preventDefault(); window.api?.openExternal?.(a.dataset.url); }));
     sec.addEventListener('click', e => { const a = e.target.closest('a.aref[data-sref]'); if (!a) return; e.preventDefault(); e.stopPropagation(); host.jumpTo?.(a.dataset.sref, e.metaKey || e.ctrlKey); });
     return sec;

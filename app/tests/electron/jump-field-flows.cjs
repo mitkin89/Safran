@@ -21,7 +21,7 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor(`${rows}.filter(t=>t.startsWith('👤')).length>=2`,'mehrere Personen Henoch');
  await js(`{const i=${rows}.findIndex(t=>t.startsWith('👤')&&/7 Stellen|7 places/.test(t));document.querySelectorAll('#suggest .si')[i].dispatchEvent(new MouseEvent('mousedown',{bubbles:true}))}`);
  await waitFor("document.querySelector('#wcBody .psSec .psPerson[open] .psHere')",'Wortkarte mit dieser Person');
- assert(/Methuselah/.test(await js("document.querySelector('#wcBody .psSec .psPerson[open]').textContent")),'Henoch, Vater Metuschelachs');
+ assert(/Methuselah|Metuschelach/.test(await js("document.querySelector('#wcBody .psSec .psPerson[open]').textContent")),'Henoch, Vater Metuschelachs');
  await js("document.querySelector('#rTitle').click()");
  await type('Lachisch');
  await waitFor(`${rows}.some(t=>t.startsWith('🗺')&&/Lachish/.test(t))`,'Ort Lachisch');
