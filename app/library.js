@@ -4022,7 +4022,7 @@
     // Kommentare und Parallelstellen haben eigene Fenster (Kommentar-Bereich, Verknüpfungen) und stehen hier nicht mehr;
     // Personen und Orte zuerst, dann die Statistik
     const overviewSections = P.BOXES.filter(b => !['words', 'dicts', 'commentary', 'parallels', 'places', 'persons', 'things'].includes(b));
-    overviewSections.unshift('persons', 'places', 'things');
+    { const at = overviewSections.indexOf('anet'); overviewSections.splice(at < 0 ? 0 : at, 0, 'persons', 'places', 'things'); } // nach der Statistik, vor den altorientalischen Parallelen
     overviewSections.splice(overviewSections.indexOf('loew') + 1, 0, 'dicts');
     body.innerHTML = overviewSections.map(b => {
       const items = boxes[b], n = items ? items.length : 0, w = !items && wait[b];

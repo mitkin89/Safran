@@ -43,7 +43,8 @@ module.exports=async({js,waitFor,book})=>{
  await waitFor("document.querySelector('#apBody .apBox[data-b=persons]:not([hidden]) [data-ps-strong]')",'Fach Personen');
  assert(!(await js("!!document.querySelector('#apBody .apBox[data-b=commentary],#apBody .apBox[data-b=parallels]')")),'keine Kommentare/Parallelstellen im Überblick');
  const order=await js("[...document.querySelectorAll('#apBody .apBox')].map(b=>b.dataset.b).filter(b=>['stats','persons','places','anet'].includes(b))");
- assert.deepEqual(order.slice(0,3),['persons','places','stats'],'Reihenfolge: '+order);
+ assert.deepEqual(order.slice(0,3),['stats','persons','places'],'Reihenfolge: '+order);
+ assert(await js("(()=>{const b=[...document.querySelectorAll('#apBody .apBox')].map(x=>x.dataset.b);return b.indexOf('things')<b.indexOf('anet')})()"),'Dinge vor den altorientalischen Parallelen');
  const ps=await js("document.querySelector('#apBody .apBox[data-b=persons]').textContent");
  assert(/Laban/.test(ps)&&/Jacob|Jakob|Israel/.test(ps)&&/Rachel|Rahel/.test(ps),'Personen in Gen 31: '+ps.slice(0,200));
  await js("[...document.querySelectorAll('#apBody .apBox[data-b=persons] [data-ps-strong]')].find(b=>b.dataset.psStrong==='3290').click()");
