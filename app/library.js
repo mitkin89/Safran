@@ -3685,8 +3685,20 @@
   // die Verteilung auf die Fächer macht passage.js. Das Fenster folgt dem gewählten Vers (Klick auf die Versnummer, j/k, ▲▼).
   var AP = { open: false, token: 0, t: null, key: '', whole: false }; // whole: ganzes Kapitel bzw. ganze Seite statt eines Verses
   const AP_CAP = 6;
+  // Namen im Überblick: Hebräisch zuerst, dann deutsch (OSHB-Glosse, wenn sie zum Namen passt), englischer Name im Tooltip
+  let apHeDe = null;
+  const apCons = h => String(h || '').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => ({ 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' })[c]);
+  function apDeOfHe(he, en) {
+    const L = window.OSHB_LEMMAS; if (!L || I18N.lang !== 'de') return '';
+    if (!apHeDe) { apHeDe = new Map(); for (const v of Object.values(L)) if (/^[A-ZÄÖÜ]/.test(v[1] || '') && v[2]) { const k = apCons(v[0]); if (!apHeDe.has(k)) apHeDe.set(k, window.LibraryPersons.cleanGloss(v[2])); } }
+    const de = apHeDe.get(apCons(he)) || ''; return window.LibraryPersons.deOk(de, en || de) ? de : '';
+  }
+  const apPlaceHe = i => { const p = mapUI.BM.places[i]; return String(p[5] || '').split(/[,;/]/)[0].trim(); };
+  const apPlaceName = i => { const p = mapUI.BM.places[i], he = apPlaceHe(i), de = apDeOfHe(he, p[0]);
+    return `${he ? `<bdi lang="he" dir="rtl">${esc(he)}</bdi> ` : ''}${esc(de || p[0])}`; };
+  const apPlaceTitle = i => { const p = mapUI.BM.places[i]; return ` title="${esc(p[0] + (p[9] ? ' · ' + p[9] : ''))}"`; };
   const AP_META = {
-    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen'], things: ['📦', 'Dinge'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], abarb: ['❔', 'Abarbanels Fragen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
+    commentary: ['💬', 'Kommentare'], parallels: ['⇄', 'Parallelstellen'], persons: ['👤', 'Personen und Völker'], things: ['📦', 'Dinge'], anet: ['🏛', 'Altorientalische Parallelen (COS · ANET)'], inscr: ['🪨', 'Inschriften und Papyri'], abarb: ['❔', 'Abarbanels Fragen'], legends: ['❧', 'Legenden (Ginzberg)'], krauss: ['🏺', 'Talmudische Archäologie (Krauss)'], loew: ['🌿', 'Flora der Juden (Löw)'], rabbinic: ['📜', 'Talmud & Midrasch'], halakhah: ['⚖', 'Halacha'],
     words: ['א', 'Wörter'], stats: ['∑', 'Statistik'], dicts: ['📖', 'In Wörterbüchern'], places: ['🗺', 'Orte'], topics: ['🏷', 'Themen'], mishtal: ['↔', 'Mischna ↔ Talmud'], outline: ['☰', 'Gliederung / Mizwa'], notes: ['★', 'Notizen'], other: ['🔗', 'Weitere Verknüpfungen'],
   };
   const apName = b => { const t = I18N.t(AP_META[b][1]); return t.charAt(0).toUpperCase() + t.slice(1); }; // „Orte“ ist englisch sonst klein („places“)
@@ -3975,7 +3987,7 @@
       boxes.mishtal = refs.map(r => ent({ other: r }, '', I18N.t(isM ? 'im Talmud' : 'in der Mischna')));
     }
     { let ids = []; try { ids = mapUI.BM && !mapUI.MP.over ? (whole ? (mapUI.MP.cur || []).map(c => c.i) : v != null ? P.placesAt(mapUI.MP.cur, v) : []) : []; } catch { ids = []; }
-      boxes.places = ids.map(i => `<button type="button" class="apChip" data-place="${i}">${mapUI.mapName(i)}</button>`); }
+      boxes.places = ids.map(i => `<button type="button" class="apChip" data-place="${i}"${apPlaceTitle(i)}>${apPlaceName(i)}</button>`); }
     { const ts = chap && (v != null || whole) && outlineUI.tpSecKey === title + ' ' + chap ? (whole ? outlineUI.tpSec : P.topicsAt(outlineUI.tpSec, v)) : [];
       boxes.topics = ts.map(r => `<button type="button" class="apChip" data-slug="${esc(r.slug)}">${esc(outlineUI.tpName(r))}${r.he && L !== 'he' ? ` <span class="he muted" lang="he" dir="rtl">${esc(r.he)}</span>` : ''}</button>`); }
     { const ns = whole ? (notesUI.notesAll || []).filter(n => n.key === g.key && n.sk === s.k) : P.notesAt(notesUI.notesAll, g.key, s.k, label, v);
@@ -4011,18 +4023,31 @@
     }
     // ----- Personen (STEPBible TIPNR, Kennzeichnung aus DAHPN): im Vers bzw. im ganzen Kapitel; Klick markiert alle Erwähnungen im Kapitel -----
     if (wait.persons) {
-      window.LibraryPersons.load().then(T => {
+      Promise.all([window.LibraryPersons.load(), wordCardsUI.lazyScript('oshb-lemmas.js', () => window.OSHB_LEMMAS).catch(() => null)]).then(async ([T]) => {
         if (token !== AP.token) return;
         const by = new Map(), add = (cv, list) => { for (const [strong, i] of list) { const e = by.get(i) || { i, strong, vs: new Set() }; e.vs.add(+cv.split(':')[1]); by.set(i, e); } };
         const rs = (T && T.r[title]) || {};
         if (whole) { for (const [cv, list] of Object.entries(rs)) if (cv.split(':')[0] === String(chap)) add(cv, list); }
         else add(chap + ':' + v, rs[chap + ':' + v] || []);
+        // ganzes Kapitel: Chips „Hebräisch Deutsch ×Verse“, Kennzeichnung im Tooltip; einzelner Vers: Zeilen mit Kennzeichnung
+        const PS = window.LibraryPersons, L = window.OSHB_LEMMAS || {};
         const items = [...by.values()].sort((a, b) => b.vs.size - a.vs.size || Math.min(...a.vs) - Math.min(...b.vs)).map(e => {
-          const f = T.p[e.i][0].find(x => x[2] === e.strong) || T.p[e.i][0][0], who = window.LibraryPersons.labels(e.i, f[0]).map(x => x[0]).join(' · ');
-          const key = window.LibraryPersons.lemmaKey(f[2], f[0], f[3]);
-          return `<div class="ent apPerson"><button type="button" class="apChip" data-ps-strong="${e.strong}" title="${esc(I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen'))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(f[1])}</button>${who ? ` <small class="muted">${esc(who)}</small>` : ''}${whole ? ` <small class="muted">${esc(I18N.t(e.vs.size === 1 ? '1 Vers' : '{} Verse', e.vs.size))}</small>` : ''}${key ? ` <button type="button" class="apPsCard" data-ps-key="${esc(key)}" title="${esc(I18N.t('Wortkarte mit Verwandten und Stellen öffnen'))}">📇</button>` : ''}</div>`;
+          const f = T.p[e.i][0].find(x => x[2] === e.strong) || T.p[e.i][0][0], who = PS.labels(e.i, f[0]).map(x => x[0]).join(' · ');
+          const key = PS.lemmaKey(f[2], f[0], f[3]), lg = key && L[key] && I18N.lang === 'de' ? PS.cleanGloss(L[key][2]) : '', de = PS.deOk(lg, f[1]) ? lg : f[1];
+          const chip = `<button type="button" class="apChip" data-ps-strong="${e.strong}" title="${esc([who, f[1] !== de ? f[1] : '', I18N.t('Alle Erwähnungen im Kapitel markieren: Name, Pronomen, Suffixe und Verbformen')].filter(Boolean).join(' · '))}"><bdi lang="he" dir="rtl">${esc(f[0])}</bdi> ${esc(de)}${whole && e.vs.size > 1 ? ` <small class="muted">×${e.vs.size}</small>` : ''}</button>`;
+          const card = key ? `<button type="button" class="apPsCard" data-ps-key="${esc(key)}" title="${esc(I18N.t('Wortkarte mit Verwandten und Stellen öffnen'))}">📇</button>` : '';
+          return whole ? chip : `<div class="apPsRow">${chip}<small class="muted">${esc(who)}</small>${card}</div>`;
         });
-        apSet('persons', items.length, items.length ? apList(items) : ''); apRestore();
+        // Völker und Gruppen (SDBH-Namen), soweit nicht schon Person oder Ort im Kapitel
+        const TH = window.LibraryThings, D = TH && await TH.load(title).catch(() => null); if (token !== AP.token) return;
+        const psStrong = new Set([...by.values()].map(e => String(e.strong))), plHe = new Set((mapUI.MP?.cur || []).map(c => apCons(apPlaceHe(c.i))));
+        const peoples = D ? TH.overview(D, chap, whole ? null : v).peoples.filter(x => { const k = x.key && L[x.key]; return !psStrong.has(String(parseInt(x.strong, 10))) && !(k && plHe.has(apCons(k[0]))); }) : [];
+        const pchips = peoples.map(x => { const l = L[x.key] || [], gl = I18N.lang === 'de' && l[2] ? PS.cleanGloss(l[2]) : l[1] || '';
+          return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(x.pos))}" data-th-title="${esc((l[0] || '') + ' ' + gl)}" title="${esc('SDBH: ' + TH.name(x.code).de + ' · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${x.pos.length > 1 ? ` <small class="muted">×${x.pos.length}</small>` : ''}</button>`; });
+        const html = (whole ? (items.length ? `<div class="apChips">${items.join('')}</div>` : '') : items.join(''))
+          + (pchips.length ? `<div class="apThGrid"><span class="apThG muted">${esc(I18N.t('Völker'))}</span><div class="apThChips">${pchips.join('')}</div></div>` : '')
+          + (items.length || pchips.length ? `<p class="apSrcLine muted">STEPBible TIPNR · DAHPN${pchips.length ? ' · SDBH/MACULA' : ''}</p>` : '');
+        apSet('persons', items.length + pchips.length, html); apRestore();
       }).catch(() => { if (token === AP.token) apSet('persons', 0, ''); });
     }
     // ----- Dinge (SDBH-Kategorien aus MACULA/MARBLE): je Kategorie die Wörter; Klick markiert sie im Kapitel, 🔍 sucht die Kategorie im ganzen Tanach -----
@@ -4030,16 +4055,16 @@
       const TH = window.LibraryThings;
       Promise.all([TH.load(title), TH.loadLabels(), wordCardsUI.lazyScript('oshb-lemmas.js', () => window.OSHB_LEMMAS)]).then(([D]) => {
         if (token !== AP.token) return;
-        const groups = D ? TH.inChapter(D, chap, whole ? null : v) : [], LEM = window.OSHB_LEMMAS || {};
+        // acht feste Obergruppen (Körper, Tiere, Pflanzen, Nahrung, Gegenstände, Bauten, Land und Natur, Stoffe) + Sonstiges; jedes Wort einmal,
+        // in seiner genauesten SDBH-Kategorie (im Tooltip); Namen stehen bei „Personen und Völker“ bzw. „Orte“; Klick auf die Gruppe sucht im Tanach
+        const o = D ? TH.overview(D, chap, whole ? null : v) : { groups: [] }, LEM = window.OSHB_LEMMAS || {};
         let n = 0;
-        const html = groups.map(({ code, items }) => {
-          const nm = TH.name(code);
-          return `<div class="apThGrp"><h5 class="apGrp" title="${esc('SDBH: ' + nm.en)}">${esc(nm.de)} <button type="button" class="apThSearch" data-th-code="${esc(code)}" title="${esc(I18N.t('Alle Stellen dieser Kategorie im Tanach'))}">🔍 ${esc(I18N.t('im Tanach'))}</button></h5>`
-            + items.map(it => { n++; const l = LEM[it.key] || [], gl = (I18N.lang === 'de' && l[2]) || l[1] || '';
-              return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-th-title="${esc((l[0] || '') + (gl ? ' ' + gl : ''))}" title="${esc(I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>';
-        }).join('');
-        const pick = `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Kategorie im ganzen Tanach suchen …'))}</option>${TH.codes().map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select></div>`;
-        apSet('things', n, n ? html + pick : ''); apRestore();
+        const html = `<div class="apThGrid">` + o.groups.map(g => `<button type="button" class="apThG apThSearch" data-th-code="grp:${g.id}" title="${esc(I18N.t('Alle Stellen dieser Gruppe im Tanach'))}">${esc(I18N.t(g.label))}</button><div class="apThChips">`
+          + g.items.map(it => { n++; const l = LEM[it.key] || [], gl = (I18N.lang === 'de' && l[2]) || l[1] || '';
+            return `<button type="button" class="apChip" data-th-pos="${esc(JSON.stringify(it.pos))}" data-th-title="${esc((l[0] || '') + (gl ? ' ' + gl : ''))}" title="${esc(TH.name(it.code).de + ' (SDBH: ' + TH.name(it.code).en + ') · ' + I18N.t('Im Kapitel markieren'))}"><bdi lang="he" dir="rtl">${esc(l[0] || '')}</bdi> ${esc(gl)}${it.pos.length > 1 ? ` <small class="muted">×${it.pos.length}</small>` : ''}</button>`; }).join('') + '</div>').join('') + '</div>';
+        const pick = `<div class="apThPick"><select class="apThSel" aria-label="${esc(I18N.t('Kategorie im ganzen Tanach suchen'))}"><option value="">${esc(I18N.t('Feinere Kategorie im Tanach suchen …'))}</option>${TH.codes().filter(c => !c.startsWith('003')).map(c => `<option value="${esc(c)}">${'\u2003'.repeat(Math.max(0, c.length / 3 - 2))}${esc(TH.name(c).de)}</option>`).join('')}</select></div>`;
+        const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort markiert es im Kapitel, Klick auf die Gruppe sucht sie im Tanach'))} · SDBH/MACULA Hebrew</p>`;
+        apSet('things', n, n ? pick + html + src : ''); apRestore();
       }).catch(() => { if (token === AP.token) apSet('things', 0, ''); });
     }
     // ----- In Wörterbüchern: Artikel, die diese Stelle zitieren (Rückwärtsindex der Wörterbuch-Zitate) -----

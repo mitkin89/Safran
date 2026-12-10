@@ -614,8 +614,6 @@ body.stack-split #dictPanel:not(.more) :is(#dictFullL, #dictNoteMode, #dictStar,
 #wcBody .psSec .psOut { margin: 4px 0 0; font-size: 12px; }
 #wcBody .psSec .psRefs a { margin-inline-end: 6px; }
 #wcBody .wcPsF { margin-inline-start: 6px; padding: 1px 8px; font-size: 12px; border: 1px solid var(--accent); border-radius: 10px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: inherit; cursor: pointer; }
-#apBody .apThGrp { margin: 2px 0 6px; }
-#apBody .apThGrp h5 { display: flex; gap: 6px; align-items: baseline; }
 #apBody .apThSearch { font-size: 11px; padding: 0 6px; margin-inline-start: auto; }
 #apBody .apThPick { margin-top: 6px; }
 #apBody .apThSel { max-width: 100%; }
@@ -3778,3 +3776,13 @@ details.tuBand > summary { cursor: pointer; padding: 3px 0; }
 #wcBody .wcGram > summary h4::before { content: "▸ "; color: var(--muted); }
 #wcBody .wcGram[open] > summary h4::before { content: "▾ "; }
 #wcBody .wcGram > summary h4 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 6px; padding-bottom: 3px; font-size: 14px; border-bottom: 1px solid var(--line); }
+/* Überblick: Personen/Orte/Dinge als einheitliche Chips „Hebräisch Deutsch ×n“; Dinge in Obergruppen, Etikett links */
+#apBody .apChips { display: flex; flex-wrap: wrap; gap: 4px; }
+#apBody .apThGrid { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 10px; align-items: baseline; margin: 6px 0 2px; }
+#apBody .apThG { font: inherit; font-size: 12px; color: var(--muted); background: none; border: 0; padding: 2px 0; text-align: end; cursor: pointer; white-space: nowrap; }
+#apBody button.apThG:hover { color: var(--accent); text-decoration: underline; }
+#apBody button.apThG:hover::after { content: " 🔍"; font-size: 10px; }
+#apBody .apThChips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
+#apBody .apPsRow { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; gap: 8px; align-items: baseline; margin: 2px 0; }
+#apBody .apSrcLine { font-size: 11px; margin: 6px 0 0; }
+#apBody .apThPick { margin: 0 0 4px; }

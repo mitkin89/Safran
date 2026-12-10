@@ -45,7 +45,7 @@ module.exports=async({js,waitFor,book})=>{
  const order=await js("[...document.querySelectorAll('#apBody .apBox')].map(b=>b.dataset.b).filter(b=>['stats','persons','places','anet'].includes(b))");
  assert.deepEqual(order.slice(0,3),['persons','places','stats'],'Reihenfolge: '+order);
  const ps=await js("document.querySelector('#apBody .apBox[data-b=persons]').textContent");
- assert(/Laban/.test(ps)&&/Jacob|Israel/.test(ps)&&/Rachel/.test(ps),'Personen in Gen 31: '+ps.slice(0,200));
+ assert(/Laban/.test(ps)&&/Jacob|Jakob|Israel/.test(ps)&&/Rachel|Rahel/.test(ps),'Personen in Gen 31: '+ps.slice(0,200));
  await js("[...document.querySelectorAll('#apBody .apBox[data-b=persons] [data-ps-strong]')].find(b=>b.dataset.psStrong==='3290').click()");
  await waitFor("!document.querySelector('#refMarkStatus').hidden&&document.querySelectorAll('#rOut .w.ref-mark').length>30",'Jakob im Kapitel markiert');
  await js("document.querySelector('#refMarkStatus button').click()");

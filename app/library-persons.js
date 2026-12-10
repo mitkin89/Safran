@@ -156,6 +156,6 @@ window.LibraryPersons = (() => {
     });
   }
   const refs = i => (window.TIPNR ? personRefs(window.TIPNR).get(i) : null) || [];
-  return { load, personsFor, lemmaKey, labels, refs, section, cleanGloss };
+  return { load, personsFor, lemmaKey, labels, refs, section, cleanGloss, deOk };
 })();
 if (typeof module !== 'undefined') module.exports = window.LibraryPersons;

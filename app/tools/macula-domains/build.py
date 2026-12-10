@@ -14,7 +14,7 @@ Ausgabe: app/domains/<Buch>.js: window.SDBH_DOM[<Buch>] = {codes:[…], ch:{c:{"
          app/domains/labels.js: window.SDBH_LABELS = {code: englische Bezeichnung}
 Aufruf: python3 build.py <macula-hebrew>
 """
-import json, sys
+import json, re, sys
 from collections import defaultdict
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -62,6 +62,7 @@ def build(book, code, chapters, number, src):
     rows = [(f'{c}:{v}', [((c, v, n), ''.join(x for _, x in sorted(ws[n].items()))) for n in sorted(ws)])
             for (c, v), ws in sorted(verses.items()) if (c, v) not in ambiguous]
     projected, verified = project_words(rows, tokens, proof, 'qere')
+    wlem = {f'{c}:{v}': re.findall(r'<span class="w" data-l="([^"]*)" data-m="[^"]*">', h) for c, chv in enumerate(doc['text'], 1) for v, h in enumerate(chv, 1)}
     codes, cidx, ch = [], {}, defaultdict(dict)
     def index(x):
         if x not in cidx: cidx[x] = len(codes); codes.append(x)
@@ -72,6 +73,11 @@ def build(book, code, chapters, number, src):
         if not locs or len(locs) != 1 or len(locs[0][1]) != 1: continue
         ref, i = locs[0][0], locs[0][1][0]
         cc, vv = ref.split(':')
+        # Homonyme: MACULA nennt oft nur die Nummer („899“), das Westminster-Wort trägt das genaue OSHB-Lemma („899 b“ Gewand, nicht „899 a“ Treulosigkeit)
+        ol = (wlem.get(ref) or [])[i:i + 1]
+        if ol and strong.isdigit():
+            m = re.match(r'^(\d+)(?: ([a-z]))?$', ol[0].split('/')[-1].strip())
+            if m and m.group(2) and int(m.group(1)) == int(strong): strong = strong + m.group(2)
         ch[cc][f'{vv}:{i}'] = [index(x) for x in cs] + [strong]
     payload = dict(source=SOURCE, codes=codes, ch=ch)
     text = HEAD + 'window.SDBH_DOM=window.SDBH_DOM||{};window.SDBH_DOM[' + json.dumps(book) + ']=' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + ';\n'
@@ -84,6 +90,7 @@ def main():
     load_marble(src)
     labels = json.loads((src / 'sources' / 'MARBLE' / 'SDBH' / 'domain-label-mapping-1.json').read_text(encoding='utf-8'))
     (ROOT / 'domains' / 'labels.js').write_text(HEAD + 'window.SDBH_LABELS=' + json.dumps({k: v for k, v in labels.items() if k.startswith('001') or k in ('003', '003001') or keep(k)}, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
+    assert len(BOOKS) == 39 and (src / 'WLC' / 'lowfat').is_dir(), 'nur die 39 Bücher des Tanach aus MACULA Hebrew (WLC/lowfat), nichts aus dem NT'
     for number, (book, code, chapters) in enumerate(BOOKS, start=1):
         if not only or book in only: build(book, code, chapters, number, src)
 
