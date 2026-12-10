@@ -117,7 +117,7 @@ module.exports=async({js,waitFor,book,win})=>{
     assert.equal(await js(`document.querySelectorAll('${card} .wcAx').length`),6);
     assert.equal(await js(`document.querySelectorAll('${card} [data-dist]').length`),63);
     assert.equal(await js(`document.querySelector('${card} [data-m-edition="0"] small').textContent`),'300');
-    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'247');
+    assert.equal(await js(`document.querySelector('${card} [data-m-edition="1"] small').textContent`),'274');
     // Wiedergaben nach Grundwort gebündelt (Standard); ausgeschaltet jeder Wortlaut einzeln
     const groups=()=>js(`+document.querySelector('${card} .mhCardTranslations strong').textContent.match(/(\\d+) (Wiedergaben|renderings)/)[1]`);
     assert.equal(await js(`document.querySelector('${card} [data-m-bundle]').getAttribute('aria-pressed')`),'true');

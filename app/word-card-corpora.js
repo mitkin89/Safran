@@ -115,7 +115,7 @@ function create(D,{GM,Forms,Morph}){
     let a=mishnahForms.get(loc);if(!a)mishnahForms.set(loc,a=[]);a[packed[i+1]]=form;}}
   const forms=mishnahForms.get(hit.loc)||[],tr=D.mishnah?.translations[hit.loc]||[],n=Math.max(forms.length,tr.length/2),a=Math.max(0,hit.token-W),b=Math.min(n,hit.token+W+1);
   const he=[];for(let t=a;t<b;t++)if(forms[t])he.push({t:forms[t],on:t===hit.token});
-  const de=[];let last=-1;for(let t=a;t<b;t++){const k=tr[t*2+edition];if(!k||k===last)continue;const x=D.mishnah.text[k];last=k;if(x)de.push({t:x,on:t===hit.token});}
+  const de=[];let last=-1;for(let t=a;t<b;t++){const k=tr[t*2+edition];if(!k||k===last)continue;const x=D.mishnah.text[k];last=k;if(x)de.push({t:edition===1?recase(x):x,on:t===hit.token});}
   return {he,de,before:a>0,after:b<n};
  }
  // Resolve the clicked German rendering across the selected edition. Only the reviewed
