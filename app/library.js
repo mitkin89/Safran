@@ -3918,15 +3918,16 @@
       if (token !== AP.token) return;
       const fold = x => String(x || '').normalize('NFD').replace(/[^\u05d0-\u05ea]/g, '').replace(/[ךםןףץ]/g, c => 'כמנפצ'['ךםןףץ'.indexOf(c)]);
       const list = (P?.ch?.[chap] || []).filter(([vv]) => verse == null || vv === +verse), words = new Map();
-      for (const [vv, , hi] of list) { const head = P.heads[hi], w = words.get(head) || { head, n: 0, verses: new Set() }; w.n++; w.verses.add(vv); words.set(head, w); }
+      for (const [vv, , hi, code] of list) { const head = P.heads[hi], w = words.get(head) || { head, n: 0, codes: [] }; w.n++; if (code) w.codes.push(code); words.set(head, w); }
       const groups = new Map(), put = (key, label, w, tip) => { if (!groups.has(key)) groups.set(key, { label, items: [] }); groups.get(key).items.push({ ...w, tip }); };
+      const desc = code => { const d = TH.describeList([[code, 1]])[0]; return d.top + (d.fine ? ' › ' + d.fine : ''); };
       for (const w of words.values()) {
-        const c = W?.[fold(w.head)]; if (!c) continue;
-        const sdl = TH.rabbinicSdbh(c, w.head), sd = sdl ? TH.describeList(sdl)[0] : null, g = sd && TH.GROUPS.find(x => x[2](sd.code));
-        const tip = [sd ? (sd.top + (sd.fine ? ' › ' + sd.fine : '') + ' (' + I18N.t('wie im Tanach') + ')') : '', ...(c.l || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
+        const c = W?.[fold(w.head)], main = TH.rabbinicMain(c, w.head, w.codes), g = main && TH.GROUPS.find(x => x[2](main.code));
+        const loew = c?.l && (!main || TH.plantCode(main.code)) ? c.l : null;
+        const tip = [main ? desc(main.code) + ' (' + I18N.t(main.src === 'de' ? 'nach den deutschen Übersetzungen' : 'wie im Tanach') + ')' : '', ...(loew || []).slice(0, 1).map(x => 'Löw: ' + x[0]), ...(c?.k || []).slice(0, 2).map(x => 'Krauss: ' + x[0])].filter(Boolean).join('\n');
         if (g && g[0] !== 'other') put(g[0], g[1], w, tip);
-        else if (c.l) put('plants', 'Pflanzen', w, tip);
-        else if (c.k) { const top = c.k[0][0].split(' › ')[0]; put('k:' + top, 'Krauss: ' + top, w, tip); }
+        else if (loew) put('plants', 'Pflanzen', w, tip);
+        else if (!main && c?.k) { const top = c.k[0][0].split(' › ')[0]; put('k:' + top, 'Krauss: ' + top, w, tip); }
       }
       const order = [...TH.GROUPS.map(g => g[0])], keys = [...groups.keys()].sort((a, b) => { const x = order.indexOf(a), y = order.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y) || a.localeCompare(b); });
       const corpus = /^Tosefta /.test(title) ? 'Tosefta' : 'Mishnah';
@@ -3934,7 +3935,7 @@
       const html = `<div class="apThGrid">` + keys.map(k => { const g = groups.get(k); g.items.sort((a, b) => b.n - a.n || a.head.localeCompare(b.head, 'he'));
         return `<span class="apThG muted">${esc(I18N.t(g.label))}</span><div class="apThChips">` + g.items.map(it => { n++;
           return `<button type="button" class="apChip" data-rc-head="${esc(it.head)}" data-rc-corpus="${corpus}" title="${esc(it.tip + '\n' + I18N.t('Wortkarte öffnen'))}"><bdi lang="he" dir="rtl">${esc(it.head)}</bdi>${it.n > 1 ? ` <small class="muted">${it.n}</small>` : ''}</button>`; }).join('') + '</div>'; }).join('') + '</div>';
-      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort öffnet die Wortkarte'))} · SDBH/MACULA (${esc(I18N.t('wie im Tanach'))}) · Löw · Krauss</p>`;
+      const src = `<p class="apSrcLine muted">${esc(I18N.t('Klick auf ein Wort öffnet die Wortkarte'))} · ${esc(I18N.t('Kategorien nach den deutschen Übersetzungen (Mischnajot, Goldschmidt) und dem Tanach'))} (SDBH/MACULA) · Löw · Krauss</p>`;
       apSet('things', n, n ? html + src : ''); apRestore();
     } catch { if (token === AP.token) apSet('things', 0, ''); }
   }

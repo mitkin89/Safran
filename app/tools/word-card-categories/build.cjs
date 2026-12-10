@@ -98,11 +98,41 @@ for (const [k, h] of heads) { if (!h.noun) continue; const all = byCons.get(k) |
 
 const out = Object.fromEntries([...words].sort((a, b) => a[0].localeCompare(b[0])));
 for (const w of Object.values(out)) for (const f of ['k', 'l']) if (w[f]) w[f] = w[f].slice(0, 6);
-fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
+// 5b. Deutsche Wiedergaben: aus den Tanach-Interlinearen (interlin-ren.js) je deutschem Wortstamm die SDBH-Kategorien der Wörter,
+// die so übersetzt werden („Krug“ → Gefäße, „Leuchter“ → Leuchter). Damit wird jede Mischna-Stelle über ihre Wiedergabe
+// bei Mischnajot und Goldschmidt eingeordnet; die Wiedergabe entscheidet auch zwischen Homographen (חצב „Krug“, nicht Meerzwiebel).
+const deStem = w => { let x = String(w).toLowerCase().replace(/ß/g, 'ss').replace(/th/g, 't').replace(/[äöü]/g, c => ({ä: 'a', ö: 'o', ü: 'u'})[c]).replace(/[^a-z]/g, '');
+  for (const e of ['ern', 'er', 'en', 'es', 'e', 'n', 's']) if (x.length > e.length + 2 && x.endsWith(e)) { x = x.slice(0, -e.length); break; } return x; };
+const DE_SKIP = new Set('der die das den dem des ein eine einen einem einer eines und oder zu zum zur im in ins am an auf von vom bei beim mit für aus nach über unter vor als wie so auch nicht kein keine sein seine ihr ihre ihren sich man es er sie wird werden ist sind war hat haben dass daß wenn ob aber denn da dann'.split(' '));
+const IR = load('interlin-ren.js').INTERLIN_REN, deMap = new Map();
+for (const [ed, lemmas] of Object.entries(IR.tr)) { if (ed === 'JPS1985') continue;
+  for (const [key, [labels]] of Object.entries(lemmas)) {
+    // alle Wiedergaben zählen (auch von Wörtern ohne Kategorie), damit „Worte“ (meist דָּבָר) nicht über פֶּה zu „Körper“ wird
+    const m = /^(\d+)\s*([a-z]?)$/.exec(key), n = m ? m[1].padStart(4, '0') : '', freq = POS[key]?.[1] || 0, noun = !POS[key]?.[0] || POS[key][0] === 'N';
+    const cats = m ? LEX[n + m[2]] || (!m[2] && LEX[n + 'a']) || LEX[n] : null;
+    const top = noun ? (cats || []).filter(([c, k]) => c.length > 3 && (!freq || k * 5 >= freq))[0] : null;
+    for (const group of labels) for (const [form, cnt] of group.slice(1)) {
+      const words = String(form).split(/\s+/).filter(w => w && !DE_SKIP.has(w.toLowerCase())); const st = deStem(words[words.length - 1] || ''); if (st.length < 3) continue;
+      const mm = deMap.get(st) || new Map(); mm.set('', (mm.get('') || 0) + cnt); if (top) mm.set(top[0], (mm.get(top[0]) || 0) + cnt); deMap.set(st, mm); } } }
+// eindeutige Stämme: mindestens drei Belege, die häufigste Kategorie mit mindestens 60 %
+// eindeutige Stämme: mindestens fünf Belege, und mindestens 75 % aller Tanach-Wiedergaben dieses Stamms tragen dieselbe Kategorie
+const deCat = new Map(); for (const [st, mm] of deMap) { const tot = mm.get('') || 0, all = [...mm].filter(([c]) => c).sort((a, b) => b[1] - a[1]); if (tot >= 5 && all[0] && all[0][1] >= 0.75 * tot) deCat.set(st, all[0][0]); }
+// nur Substantive der Wiedergabe: bei Mischnajot großgeschriebene Wörter (außer am Satzanfang, wenn sie nicht als Substantiv bekannt sind),
+// bei Goldschmidt (Großschrift) die Wörter, die er selbst großschreibt (mishnah-german-case.js); so wird „wegen“ nicht zu „Weg“
+const NOUNS = new Set(load('mishnah-german-case.js').MISHNAH_GERMAN_CAPITALISED);
+const nounsOf = (text, caps) => { const ws = text.split(/[\s,.;:!?()\[\]„“"…]+/).filter(Boolean);
+  return ws.filter((w, i) => { const l = w.toLowerCase(); if (DE_SKIP.has(l)) return false; if (caps) return NOUNS.has(l.normalize('NFC').replace(/\p{M}/gu, ''));
+    return /^[A-ZÄÖÜ]/.test(w) && (i > 0 || NOUNS.has(l)); }); };
+const MT = D.mishnah, renderCode = (loc, token) => { const tr = MT?.translations?.[loc]; if (!tr) return null; const votes = new Map();
+  for (const [j, id] of [tr[token * 2], tr[token * 2 + 1]].entries()) { const text = MT.text[id]; if (!text) continue;
+    for (const w of nounsOf(text, j === 1)) { const c = deCat.get(deStem(w)); if (c) votes.set(c, (votes.get(c) || 0) + 1); } }
+  const best = [...votes].sort((a, b) => b[1] - a[1]); return best.length && (best.length === 1 || best[0][1] > best[1][1]) ? best[0][0] : null; };
+const isPlantCode = c => c.startsWith('001003') || c.startsWith('001004003');
+
 // 6. Je Traktat die Wörter mit Kategorie: Kapitel → [[Absatz, Wort, Grundform-Nr.], …] für den Überblick „Dinge“
 const outDir = path.join(ROOT, 'word-card-categories'); fs.rmSync(outDir, {recursive: true, force: true}); fs.mkdirSync(outDir);
-const books = new Map();
-for (const [head, rows] of Object.entries(D.hebrew)) { const k = fold(head); if (!out[k]) continue;
+const books = new Map(), rHead = new Map();
+for (const [head, rows] of Object.entries(D.hebrew)) { const k = fold(head); if (!out[k] && !heads.get(k)?.noun) continue;
   for (const [, morph, packed] of rows) {
    // nur Gattungsnamen: Mischna mit Hauptsegment Nc…, Tosefta ohne Verb-, Namen- oder Partikelangabe
    const noun = typeof morph === 'string' ? /^Nc/.test(String(morph).replace(/^H/, '').split('/').find(x => /^[NVA]/.test(x)) || '') : !morph?.pos?.length;
@@ -112,12 +142,17 @@ for (const [head, rows] of Object.entries(D.hebrew)) { const k = fold(head); if 
     const b = books.get(title) || {heads: [], index: new Map(), ch: {}, seen: new Set()}; books.set(title, b);
     if (!b.index.has(head)) b.index.set(head, b.heads.push(head) - 1);
     const sig = p[0] + ':' + label + ':' + packed[i + 1] + ':' + k; if (b.seen.has(sig)) continue; b.seen.add(sig);
-    (b.ch[p[0] + 1] ||= []).push([+label, packed[i + 1], b.index.get(head)]);
+    const rc = corpus === 'Mishnah' ? renderCode(packed[i], packed[i + 1]) : null; if (!rc && !out[k]) continue;
+    if (rc) { const r = rHead.get(k) || new Map(); r.set(rc, (r.get(rc) || 0) + 1); rHead.set(k, r); }
+    (b.ch[p[0] + 1] ||= []).push(rc ? [+label, packed[i + 1], b.index.get(head), rc] : [+label, packed[i + 1], b.index.get(head)]);
   } } }
 for (const [title, b] of books) {
   for (const list of Object.values(b.ch)) list.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
   const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   fs.writeFileSync(path.join(outDir, slug + '.js'), 'window.WORD_CARD_CATEGORY_PLACES=window.WORD_CARD_CATEGORY_PLACES||{};window.WORD_CARD_CATEGORY_PLACES[' + JSON.stringify(title) + ']=' + JSON.stringify({heads: b.heads, ch: b.ch}) + ';\n');
 }
+// je Grundform die Kategorien ihrer deutschen Wiedergaben in der Mischna (r), häufigste zuerst
+for (const [k, r] of rHead) { const w = out[k] || (out[k] = {}); w.r = [...r].sort((a, b) => b[1] - a[1]); }
+fs.writeFileSync(path.join(ROOT, 'word-card-categories.js'), '// Erzeugt von tools/word-card-categories/build.cjs. SDBH-Kategorien aus MACULA Hebrew (CC BY-SA 4.0); Löw und Krauss nach ihren Registern in Safran.\nwindow.WORD_CARD_CATEGORIES=' + JSON.stringify(out) + ';\n');
 const count = f => Object.values(out).filter(w => w[f]).length;
-console.log({heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
+console.log({rendering: rHead.size, deStems: deCat.size, heads: heads.size, withCategory: Object.keys(out).length, sdbh, loew: count('l'), krauss: count('k')});
